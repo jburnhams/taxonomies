@@ -51,7 +51,7 @@ round draws from that population.
 | Stage | Covers | Facets | Status |
 |---|---|---|---|
 | 1. Kernel | the words every part uses (voice, take, teacher, student, reference clip, style, synthetic data, held-out set, listening test, LLM judge, ...) and the split into areas | set A (Jonathan 2026-11-27): `area`, `modality`, `trait` ([`facets.md`](./facets.md)) | in use 2026-11-27 after one round; round 2 passed 2026-11-28 |
-| 2. Evaluation | `area` = `evaluation`: how a judgement is made, who judges, what the output is set against ([`stage-2/`](./stage-2/)) | options: set A `component`, `judge`, `reference` ([`facets.md`](./facets.md#stage-2-evaluation-area)) | started 2026-11-28 (Jonathan: "yes to all"); facet set to choose |
+| 2. Evaluation | `area` = `evaluation`: how a judgement is made, who judges, what the output is set against ([`stage-2/`](./stage-2/)) | set A `component`, `judge`, `reference` ([`facets.md`](./facets.md#stage-2-evaluation-area)) | started 2026-11-28 (Jonathan: "yes to all"); set A chosen 2026-11-28 |
 | 3. Generation | `area` = `generation`: what is changed to make the output his, and whose data it learns from ([`stage-3/`](./stage-3/)) | options: set A `method`, `origin` ([`facets.md`](./facets.md#stage-3-generation-area)) | started 2026-11-28; facet set to choose |
 | 4+. Other areas | `elicitation`, `preparation`, `representation`, `operations`, `governance`, in the order the work reaches them (J10) | per area | not started |
 

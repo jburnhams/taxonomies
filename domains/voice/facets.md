@@ -156,7 +156,7 @@ Changes made from it (all before the glossary was written):
 
 ## Stage 2: evaluation area
 
-**Status**: options for Jonathan (process step 4), 2026-11-28. Samples:
+**Status**: set A chosen by Jonathan, 2026-11-28 (process step 4, decision card). Round 1 kit in [`stage-2/rounds/round-1/`](./stage-2/rounds/round-1/). Samples:
 [`stage-2/samples.md`](./stage-2/samples.md). Terms:
 [`stage-2/harvest.md`](./stage-2/harvest.md).
 
@@ -186,7 +186,7 @@ still apply to them. The questions below are ones that only this area asks.
   for voice. Here "person" is either Jonathan or other people, and the difference matters
   more than any other.
 
-**Set A (recommended)**: component, judge, reference.
+**Set A (chosen)**: component, judge, reference.
 
 ### Component (`component`)
 
