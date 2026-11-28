@@ -5,6 +5,8 @@ named on each line (G1); Jonathan can reverse any of them.
 
 ## 2026-11-28
 
+- **add** 13 stage-2 terms (`primary-test`, `milestone-test`, `hidden-reference`, `mos-predictor`, `system-level-agreement`, `clip-level-agreement`, `judge-bias`, `position-bias`, `self-preference`, `diagnostic`, `test-case`, `identification-test`, `instruction-following`) and 11 stage-3 terms (`augmentation`, `voice-conversion`, `distillation`, `inference-time-search`, `refinement`, `model-collapse`, `real-to-synthetic-ratio`, `vocoder`, `codec`, `speaker-encoder`, `bake-off`), all `candidate`, from the stage harvests. **Redefine** (clarified) `llm-judge`: audio language models named in the scope; back to `candidate` for the stage-2 name test (M8). Proposed by: Claude.
+
 - **decide** stage 2 facet set A (`component`, `judge`, `reference`), by Jonathan on the decision card (process step 4). **Add** the round-1 kits for stages 2 and 3 (`stage-N/rounds/round-1/`, 40 items each, prompts from `make_stage_prompts.py`, seeds 81-83 and 91-93); **decide** stage 3 facet set A (`method`, `origin`), by Jonathan on the decision card. Proposed by: Claude.
 
 - **add** stages 2 (evaluation) and 3 (generation), after Jonathan said "yes to all" to starting both (process steps 1-5). Each has seeded samples drawn at voice-research `5af9937` by `sample_area.py` (seed 20261128): evaluation 122 items, generation 132. Each also has a harvest made with `count_area.py`, and facet options with a bare-facet test in `facets.md`. Recommended sets: evaluation `component`, `judge`, `reference`; generation `method`, `origin`. Competency questions 14-24. Proposed by: Claude; the facet sets are Jonathan's choice.

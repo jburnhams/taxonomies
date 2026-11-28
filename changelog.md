@@ -10,6 +10,8 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 - `domains/voice/stage-2/`, `stage-3/`: **new**. `items.csv`, `samples.md` and `harvest.md` for each.
 - `domains/voice/facets.md`: stage 2 sets A-C (A: `component`, `judge`, `reference`) and stage 3 sets A-C (A: `method`, `origin`), each with a 12-item bare-facet test.
 - `domains/voice/scope.md`, `changelog.md`: stage rows, and competency questions 14-24.
+- Jonathan chose set A for both stages. `domains/voice/stage-2/rounds/round-1/`, `stage-3/rounds/round-1/`: **new** round-1 kits, made by `make_stage_prompts.py` (**new**).
+- `domains/voice/glossary.md`: 24 `candidate` stage terms (13 evaluation, 11 generation); `llm-judge` scope names audio judges and goes back to `candidate` (M8).
 
 **Voice taxonomy: update for the new research (branch `claude/project-thread-h8atpn`)**. Jonathan pointed to the research pass that added 39 sources to voice-research (PR #4, `5af9937`). The facets still sort every new source, and four new concepts enter as `candidate`.
 

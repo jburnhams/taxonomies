@@ -9,8 +9,8 @@ until stage 1 passes its rounds (spec G3).
 
 **Status**: stage 1 in use from 2026-11-27, after round 1 and the name test passed
 ([`scope.md`](./scope.md)). 15 values of facet set A (chosen by Jonathan 2026-11-27,
-[`facets.md`](./facets.md)) and 51 kernel terms, plus 18 `candidate` values of the stage 2 and 3 facet options (set A,
-2026-11-28; `llm-judge`, `automatic-metric`, `real-data` and `synthetic-data` also serve as values). 59 are `approved` (`style` after round 2). Seven are `candidate`:
+[`facets.md`](./facets.md)) and 51 kernel terms, plus 18 `candidate` values of the stage 2 and 3 facets (set A,
+chosen 2026-11-28; `llm-judge`, `automatic-metric`, `real-data` and `synthetic-data` also serve as values), and 24 `candidate` stage 2 and 3 terms. 58 are `approved` (`style` after round 2; `llm-judge` went back to `candidate` in the stage-2 revision pass). The kernel's other `candidate` entries:
 `coaching`, `demonstration` "coaching demo" and `whole-voice` failed or changed in round 2, and
 `assisted-message`, `preference-data`, `reward` and `style-instruction` were added on 2026-11-28
 from the research update at voice-research `5af9937`; all wait for the next round. Field rules:
@@ -443,7 +443,7 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 
 - **Definition**: Data is a method value for making output more his by making or mixing what the model is trained on.
 - **Scope**: Includes synthetic data, augmentation, voice conversion, the real-to-synthetic ratio, model collapse and what is kept out of the training pool. Excludes checks on each take (`preparation`).
-- **Aliases**: training data, augmentation
+- **Aliases**: training data
 - **Example**: [spoken-synthetic-augmentation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-synthetic-augmentation.md), ratio and recipe.
 - **Near miss**: Preparation: cleaning and labelling his takes is preparation; making new training audio from them is data.
 - **Kind**: happening
@@ -491,6 +491,323 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 - **Warrant**: ratio 60 / 37; mixed 55 / 36; model collapse 20 / 11
 - **History**: 2026-11-28 added (candidate), stage 3 set A value, before Jonathan chooses the set; redone if he picks another.
 
+
+## Evaluation terms (stage 2, `candidate`)
+
+### primary test (`primary-test`)
+
+- **Definition**: A primary test is a pairwise judgement by Jonathan of system outputs against each other and against his own real take or real message, which is the outcome that counts.
+- **Scope**: Includes "which sounds more like you saying this?" and "which would you rather send?", blind, both display orders, ties and "neither" allowed, run every round. Excludes listening tests with other people at milestones (`milestone-test`).
+- **Aliases**: primary outcome, his blind A/B
+- **Example**: [spoken-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-evaluation.md), What we conclude 2: Jonathan's blind A/B.
+- **Near miss**: A milestone test: also blind and paired, but by other listeners and only at milestones.
+- **Kind**: happening
+- **Broader**: `pairwise-judgement`
+- **Related**: `jonathan`, `real-reference`, `milestone-test`
+- **Status**: candidate
+- **Warrant**: primary outcome or test 3 / 3; sounds like me or you 29 / 15
+- **History**: 2026-11-28 added (candidate), stage 2 harvest.
+
+### milestone test (`milestone-test`)
+
+- **Definition**: A milestone test is a listening test with people other than Jonathan, run only when a model reaches a milestone.
+- **Scope**: Includes CCR or MUSHRA with his real take as the hidden reference, and a few people who know his voice. Excludes the per-round primary test.
+- **Aliases**: milestone listening test
+- **Example**: [spoken-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-evaluation.md), What we conclude 2: then, for milestones, a listening test.
+- **Near miss**: A primary test: run every round, by Jonathan only.
+- **Kind**: happening
+- **Broader**: `listening-test`
+- **Status**: candidate
+- **Warrant**: milestone 2 / 2
+- **History**: 2026-11-28 added (candidate), stage 2 harvest.
+
+### hidden reference (`hidden-reference`)
+
+- **Definition**: A hidden reference is a real take of Jonathan's, placed unlabelled among the outputs in a listening test, against which the outputs are rated.
+- **Scope**: Includes the hidden reference in MUSHRA and a real take in a CCR or A/B set. Excludes the reference clip given to a cloning model (`reference-clip`).
+- **Aliases**: MUSHRA reference
+- **Example**: [spoken-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-evaluation.md), In one line: MUSHRA with his real take as the hidden reference.
+- **Near miss**: A reference clip: also one of his real takes, but given to the model to copy, so it can never also be the hidden reference.
+- **Kind**: role
+- **Related**: `real-reference`, `held-out-set`
+- **Status**: candidate
+- **Warrant**: hidden reference 13 / 3
+- **History**: 2026-11-28 added (candidate), stage 2 harvest.
+
+### MOS predictor (`mos-predictor`)
+
+- **Definition**: A MOS predictor is an automatic metric that is a model trained to predict the mean opinion score listeners would give.
+- **Scope**: Includes UTMOS, UTMOSv2, DNSMOS, NISQA and Audiobox Aesthetics PQ. Excludes speaker similarity and WER, which are not trained on ratings.
+- **Aliases**: naturalness predictor, quality predictor, UTMOS
+- **Example**: [spoken-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-evaluation.md), audio LLM judges: Predictors.
+- **Near miss**: A listening test: the predictor imitates one, and inherits its question and its listeners' preferences (UTMOS scored flattened accented clones above real speech).
+- **Kind**: thing
+- **Broader**: `automatic-metric`
+- **Status**: candidate
+- **Warrant**: predictor 68 / 30; UTMOS, DNSMOS, NISQA, Audiobox 246 / 41
+- **History**: 2026-11-28 added (candidate), stage 2 harvest.
+
+### system-level agreement (`system-level-agreement`)
+
+- **Definition**: System-level agreement is a property of a judge or metric: how well it ranks whole systems or checkpoints in the order people do.
+- **Scope**: Includes Spearman or Pearson over system means, and Elo rank agreement. Excludes agreement on single clips or messages (`clip-level-agreement`).
+- **Aliases**: system-level correlation, system SRCC
+- **Example**: [spoken-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-evaluation.md), audio LLM judges: rank systems well, single clips badly.
+- **Near miss**: Clip-level agreement: the same judge can rank systems at ρ 0.77-0.94 and single clips at 0.20-0.26.
+- **Kind**: property
+- **Related**: `clip-level-agreement`, `judge-quality`
+- **Status**: candidate
+- **Warrant**: system-level 15 / 7
+- **History**: 2026-11-28 added (candidate), stage 2 harvest.
+
+### clip-level agreement (`clip-level-agreement`)
+
+- **Definition**: Clip-level agreement is a property of a judge or metric: how well its verdict on one take or message matches people's.
+- **Scope**: Includes utterance- and sentence-level correlation, and per-pair accuracy. Excludes ranking whole systems (`system-level-agreement`).
+- **Aliases**: utterance-level, sentence-level, per-clip agreement
+- **Example**: [spoken-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-evaluation.md), audio LLM judges: per-clip agreement stays low.
+- **Near miss**: System-level agreement: high there does not license accepting a single take.
+- **Kind**: property
+- **Related**: `system-level-agreement`, `use`
+- **Status**: candidate
+- **Warrant**: clip, utterance or sentence level, per clip or take 82 / 48
+- **History**: 2026-11-28 added (candidate), stage 2 harvest.
+
+### judge bias (`judge-bias`)
+
+- **Definition**: A judge bias is a property of an LLM judge or listener that moves its verdict for a reason other than the quality asked about.
+- **Scope**: Includes position, length, loudness and self-preference biases, label bias, and a shared-extractor bias between method and judge. Excludes a judge that is simply noisy.
+- **Aliases**: bias, judge shortcut
+- **Example**: [written-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/written-evaluation.md), LLM judges: position bias and self-preference.
+- **Near miss**: Low clip-level agreement: a judge can be unbiased and still unreliable on single clips.
+- **Kind**: property
+- **Related**: `judge-quality`, `position-bias`, `self-preference`
+- **Status**: candidate
+- **Warrant**: bias 83 / 31; louder, longer, livelier
+- **History**: 2026-11-28 added (candidate), stage 2 harvest.
+
+### position bias (`position-bias`)
+
+- **Definition**: A position bias is a judge bias toward whichever output is shown first or second.
+- **Scope**: Includes order effects in pairwise LLM judging and in A/B listening. Excludes a preference for longer output.
+- **Aliases**: order effect, order bias
+- **Example**: [papers/not-fair-evaluators/README.md](https://github.com/jburnhams/voice-research/blob/5af9937/papers/not-fair-evaluators/README.md), swapping the order flipped verdicts.
+- **Near miss**: Both orders: the procedure that corrects for it, not the bias.
+- **Kind**: property
+- **Broader**: `judge-bias`
+- **Status**: candidate
+- **Warrant**: position bias, both orders, display order 35 / 15
+- **History**: 2026-11-28 added (candidate), stage 2 harvest.
+
+### self-preference (`self-preference`)
+
+- **Definition**: Self-preference is a judge bias of an LLM judge toward text it recognises as its own model's.
+- **Scope**: Includes recognising its own generations and favouring them, and the effect of telling a judge which text is its own. Excludes a preference for one style shared by many models.
+- **Aliases**: self-bias, self-recognition bias
+- **Example**: [written-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/written-evaluation.md), LLM judges: self-preference.
+- **Near miss**: Position bias: about order, not authorship of the text.
+- **Kind**: property
+- **Broader**: `judge-bias`
+- **Status**: candidate
+- **Warrant**: self-preference 33 / 6
+- **History**: 2026-11-28 added (candidate), stage 2 harvest.
+
+### diagnostic (`diagnostic`)
+
+- **Definition**: A diagnostic is an automatic metric reported beside the primary test to explain a result, not to decide it.
+- **Scope**: Includes WER with the en-GB normaliser, calibrated similarity, F0, rate and pause distributions per style, real-time factor, size and the watermark check. Excludes the primary outcome.
+- **Aliases**: diagnostics, secondary measure
+- **Example**: [spoken-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-evaluation.md), What we conclude 6: diagnostics beside it.
+- **Near miss**: A reward: the same score used to train or choose outputs.
+- **Kind**: role
+- **Broader**: `automatic-metric`
+- **Status**: candidate
+- **Warrant**: diagnostic 11 / 7
+- **History**: 2026-11-28 added (candidate), stage 2 harvest.
+
+### test case (`test-case`)
+
+- **Definition**: A test case is a text or situation written to probe a model, not taken from Jonathan's real data.
+- **Scope**: Includes EmergentTTS-Eval's LLM-grown hard sentences, accent word lists, emotion-congruent texts and instruction probes. Excludes his held-out real takes and messages (`held-out-set`).
+- **Aliases**: test sentence, probe, hard case
+- **Example**: [papers/emergenttts-eval/README.md](https://github.com/jburnhams/voice-research/blob/5af9937/papers/emergenttts-eval/README.md), 1,645 hard cases grown from seed sentences.
+- **Near miss**: A held-out set: his real data, kept from training; a test case has no real version of him to compare with unless he records it.
+- **Kind**: thing
+- **Related**: `held-out-set`, `request`
+- **Status**: candidate
+- **Warrant**: test cases, sets or sentences 61 / 35
+- **History**: 2026-11-28 added (candidate), stage 2 harvest.
+
+### identification test (`identification-test`)
+
+- **Definition**: An identification test is a listening test in which people choose which style or emotion they hear from a fixed list.
+- **Scope**: Includes forced-choice emotion identification with unbiased hit rates, and "real or acted?". Excludes rating how strong a style is.
+- **Aliases**: forced-choice identification, emotion identification
+- **Example**: [spoken-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-evaluation.md), Evidence: expression is tested by forced-choice identification.
+- **Near miss**: A pairwise judgement: chooses between two outputs, not between labels.
+- **Kind**: happening
+- **Broader**: `listening-test`
+- **Status**: candidate
+- **Warrant**: identification or hit rate 20 / 9
+- **History**: 2026-11-28 added (candidate), stage 2 harvest.
+
+### instruction following (`instruction-following`)
+
+- **Definition**: Instruction following is a property of a TTS model: how well its output matches a style instruction.
+- **Scope**: Includes InstructTTSEval's APS, DSD and RP, I-MOS, and judging a cloned voice that is given an instruction. Excludes matching a style label from a fixed list (an `identification-test`).
+- **Aliases**: instruction-following score
+- **Example**: [papers/voxcpm2/README.md](https://github.com/jburnhams/voice-research/blob/5af9937/papers/voxcpm2/README.md), InstructTTSEval, and no result for clone plus instruction.
+- **Near miss**: Coaching effect: how well Jonathan's take matches a requested style is his delivery, not a model's.
+- **Kind**: property
+- **Related**: `style-instruction`, `request`
+- **Status**: candidate
+- **Warrant**: instruction following, InstructTTSEval 20 / 6
+- **History**: 2026-11-28 added (candidate), stage 2 harvest.
+
+## Generation terms (stage 3, `candidate`)
+
+### augmentation (`augmentation`)
+
+- **Definition**: Augmentation is a process that makes more training data by transforming existing speech or text.
+- **Scope**: Includes splicing his real takes at parse boundaries, speed and pitch shifts, F0-conditioned augmentation, and distribution augmentation. Excludes new audio made by a model in his voice (`synthetic-data`, `voice-conversion`).
+- **Aliases**: data augmentation
+- **Example**: [spoken-synthetic-augmentation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-synthetic-augmentation.md), ratio and recipe.
+- **Near miss**: Synthetic data: made by a model; augmented real takes stay `real-data`.
+- **Kind**: happening
+- **Related**: `data`, `synthetic-data`
+- **Status**: candidate
+- **Warrant**: augment- 75 / 30
+- **History**: 2026-11-28 added (candidate), stage 3 harvest.
+
+### voice conversion (`voice-conversion`)
+
+- **Definition**: Voice conversion is a process that changes the speaker of a recording while keeping its words and delivery.
+- **Scope**: Includes converting other people's expressive speech into his timbre, and his neutral takes into another style. Excludes cloning from text (`voice-cloning`).
+- **Aliases**: VC, cross-speaker style transfer
+- **Example**: [spoken-synthetic-augmentation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-synthetic-augmentation.md), cross-speaker style transfer by voice conversion.
+- **Near miss**: Voice cloning: speaks new text in his voice; voice conversion changes the voice of an existing recording.
+- **Kind**: happening
+- **Related**: `synthetic-data`, `augmentation`
+- **Status**: candidate
+- **Warrant**: voice conversion 22 / 16
+- **History**: 2026-11-28 added (candidate), stage 3 harvest.
+
+### distillation (`distillation`)
+
+- **Definition**: Distillation is a process that trains a smaller model on a larger model's outputs.
+- **Scope**: Includes training the student on teacher audio, pseudo-labels, and distilling a local judge from a strong one. Excludes fine-tuning on his real data.
+- **Aliases**: knowledge distillation
+- **Example**: [spoken-student.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-student.md), reproduce tiny-voca on teacher data.
+- **Near miss**: Fine-tuning: trains on his real data as targets; distillation trains on a model's outputs.
+- **Kind**: happening
+- **Related**: `teacher`, `student`, `weights`
+- **Status**: candidate
+- **Warrant**: distill- 22 / 15
+- **History**: 2026-11-28 added (candidate), stage 3 harvest.
+
+### inference-time search (`inference-time-search`)
+
+- **Definition**: Inference-time search is a process that generates several outputs and keeps the one a reward scores best.
+- **Scope**: Includes best-of-N, reranking and Llasa's verifier-guided search. Excludes refining one draft with a critic (`refinement`).
+- **Aliases**: best-of-N, reranking, test-time search
+- **Example**: [spoken-teachers.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-teachers.md), 2025-2026 additions: inference-time search.
+- **Near miss**: A diagnostic: a score that only reports; when the same model also chooses outputs, gains are partly on it.
+- **Kind**: happening
+- **Related**: `reward`, `input`
+- **Status**: candidate
+- **Warrant**: best-of, rerank, inference-time 35 / 19
+- **History**: 2026-11-28 added (candidate), stage 3 harvest.
+
+### refinement (`refinement`)
+
+- **Definition**: Refinement is a process that improves one draft over several passes using a critic's feedback.
+- **Scope**: Includes LLM critique-and-revise loops for his messages and edit-based rewriting. Excludes choosing among independent outputs (`inference-time-search`).
+- **Aliases**: critique and revise, self-refinement
+- **Example**: [written-methods.md](https://github.com/jburnhams/voice-research/blob/5af9937/written-methods.md), refinement.
+- **Near miss**: An LLM judge: refinement's critic is one only when its score is reported.
+- **Kind**: happening
+- **Related**: `llm-judge`, `input`
+- **Status**: candidate
+- **Warrant**: refine-, critic- 48 / 11
+- **History**: 2026-11-28 added (candidate), stage 3 harvest.
+
+### model collapse (`model-collapse`)
+
+- **Definition**: Model collapse is a property of a model trained on generated data: it loses the rare and extreme parts of the real distribution over rounds.
+- **Scope**: Includes the loss of tails and variance when a student trains on teacher output, and recursive style drift from training on accepted drafts. Excludes one bad teacher.
+- **Aliases**: collapse, recursive drift
+- **Example**: [spoken-synthetic-augmentation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-synthetic-augmentation.md), Evidence: model collapse; keep 10% real.
+- **Near miss**: Flattened prosody from a reward: also loses variety, but from what is rewarded, not from generated data.
+- **Kind**: property
+- **Related**: `mixed-data`, `synthetic-data`
+- **Status**: candidate
+- **Warrant**: model collapse, collapse 20 / 11
+- **History**: 2026-11-28 added (candidate), stage 3 harvest.
+
+### real-to-synthetic ratio (`real-to-synthetic-ratio`)
+
+- **Definition**: A real-to-synthetic ratio is a property of a training set: how much synthetic data it holds for each unit of his real data.
+- **Scope**: Includes the planned about 1:10 and the 0, 1, 5, 10 and 20 hour tests. Excludes the share of other people's data in pretraining.
+- **Aliases**: ratio, synthetic ratio
+- **Example**: [spoken-synthetic-augmentation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-synthetic-augmentation.md), What we conclude: plan for about 1:10.
+- **Near miss**: Model collapse: what too much synthetic data does over rounds; the ratio is the dial.
+- **Kind**: property
+- **Related**: `mixed-data`
+- **Status**: candidate
+- **Warrant**: ratio 60 / 37
+- **History**: 2026-11-28 added (candidate), stage 3 harvest.
+
+### vocoder (`vocoder`)
+
+- **Definition**: A vocoder is a part of a speech model that turns acoustic features into a waveform.
+- **Scope**: Includes HiFi-GAN, ISTFTNet heads and source-filter heads. Excludes codecs that also tokenise speech (`codec`).
+- **Aliases**: waveform generator
+- **Example**: [papers/hifigan/README.md](https://github.com/jburnhams/voice-research/blob/5af9937/papers/hifigan/README.md), near-human vocoder quality.
+- **Near miss**: A codec: also produces waveforms, but from discrete tokens it also encodes.
+- **Kind**: thing
+- **Related**: `architecture`, `codec`
+- **Status**: candidate
+- **Warrant**: vocoder 71 / 34
+- **History**: 2026-11-28 added (candidate), stage 3 harvest.
+
+### codec (`codec`)
+
+- **Definition**: A codec is a part of a speech model that encodes audio into discrete tokens and decodes tokens back into audio.
+- **Scope**: Includes neural audio codecs and speech tokenizers used by LLM-based TTS. Excludes vocoders that take continuous features (`vocoder`).
+- **Aliases**: speech tokenizer, audio codec
+- **Example**: [papers/llasa/README.md](https://github.com/jburnhams/voice-research/blob/5af9937/papers/llasa/README.md), its codec caps resynthesis SIM.
+- **Near miss**: A vocoder: decodes only, from continuous features.
+- **Kind**: thing
+- **Related**: `architecture`, `vocoder`
+- **Status**: candidate
+- **Warrant**: codec 44 / 19; speech tokens or tokenizer 36 / 16
+- **History**: 2026-11-28 added (candidate), stage 3 harvest.
+
+### speaker encoder (`speaker-encoder`)
+
+- **Definition**: A speaker encoder is a part of a speech model that turns a reference clip into a speaker representation the model conditions on.
+- **Scope**: Includes MiniMax-Speech's learnable encoder and pretrained speaker-embedding models used as conditioning. Excludes a speaker verifier used only to score (`automatic-metric`).
+- **Aliases**: speaker conditioner
+- **Example**: [papers/minimax-speech/README.md](https://github.com/jburnhams/voice-research/blob/5af9937/papers/minimax-speech/README.md), a learnable speaker encoder.
+- **Near miss**: An identity embedding: what the encoder produces; the encoder is the part that makes it.
+- **Kind**: thing
+- **Related**: `identity-embedding`, `reference-clip`
+- **Status**: candidate
+- **Warrant**: speaker encoder or embedding 60 / 33
+- **History**: 2026-11-28 added (candidate), stage 3 harvest.
+
+### bake-off (`bake-off`)
+
+- **Definition**: A bake-off is a happening in which candidate teachers are each run zero-shot and lightly fine-tuned on the same data and compared.
+- **Scope**: Includes experiment S2's VoxCPM2, Qwen3-TTS, IndexTTS2 and CosyVoice runs on the same 20-30 minutes. Excludes comparing students.
+- **Aliases**: teacher bake-off
+- **Example**: [spoken-teachers.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-teachers.md), Revised conclusion: the bake-off.
+- **Near miss**: A benchmark: a published fixed suite; a bake-off is our own comparison on his data.
+- **Kind**: happening
+- **Related**: `teacher`, `primary-test`
+- **Status**: candidate
+- **Warrant**: bake-off 27 / 19
+- **History**: 2026-11-28 added (candidate), stage 3 harvest.
 
 ## Kernel terms (stage 1)
 
@@ -1057,16 +1374,16 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 ### LLM judge (`llm-judge`)
 
 - **Definition**: An LLM judge is a role of a language model that is asked to rate or compare outputs.
-- **Scope**: Includes pairwise and absolute judges, judges given examples (TICL), and critics in refinement loops when their score is used. Excludes automatic metrics and the model that generated the output judging itself without a separate call.
+- **Scope**: Includes pairwise and absolute judges, audio language models judging speech, judges given examples (TICL), and critics in refinement loops when their score is used. Excludes automatic metrics and the model that generated the output judging itself without a separate call.
 - **Aliases**: LLM-as-a-judge, LLM rater, LLM evaluator, judge model
 - **Example**: [written-evaluation.md](https://github.com/jburnhams/voice-research/blob/d02cddc/written-evaluation.md), LLM judges: position bias and self-preference.
 - **Near miss**: A critic in refinement: also an LLM rating output, but its job is to improve the draft, so it is part of `generation` unless its score is reported.
 - **Kind**: role
 - **Facet**: `judge` (stage 2 value, candidate)
 - **Matches**: broadMatch `prompts:second-model`
-- **Status**: approved
+- **Status**: candidate
 - **Warrant**: judge 264 / 34; LLM-as-a-judge
-- **History**: 2026-11-27 added. 2026-11-27 approved (stage 1 round 1 and name test passed).
+- **History**: 2026-11-27 added. 2026-11-27 approved (stage 1 round 1 and name test passed). 2026-11-28 redefine (clarified, stage 2 revision pass): audio language models judging speech named in the scope; back to candidate for the stage-2 name test (M8).
 
 ### calibration (`calibration`)
 
