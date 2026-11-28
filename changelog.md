@@ -4,6 +4,11 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-28
 
+**Voice taxonomy: stage 3 round 3 passes (branch `claude/project-thread-h8atpn`, PR #35)**. The third round, on 40 fresh items, passes on both facets after the second `origin` revision.
+
+- `domains/voice/stage-3/rounds/round-3/results.md`: **new**.
+- `domains/voice/facets.md`, `changelog.md`: agreement lines and the operation.
+
 **Voice taxonomy: round 2 of stages 2 and 3, and a stage-3 round 3 (branch `claude/project-thread-h8atpn`, PR #35)**. Round 2 ran on omarchy. Evaluation passes again; generation's `origin` misses the pair threshold by 0.01 and goes to a third round on fresh items.
 
 - `domains/voice/stage-2/rounds/round-2/results.md`, `stage-3/rounds/round-2/results.md`: **new**.

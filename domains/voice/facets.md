@@ -351,7 +351,7 @@ still apply.
     style inputs.
 - **Order**: from run time to training to data to the model's design.
 - **Unsorted**: none yet.
-- **Agreement**: Fleiss' κ 0.89, openai-gemini 0.84; 2026-11-28, round 2, 32 in-area items of 40, same raters. Round 1: 0.94, 0.91.
+- **Agreement**: Fleiss' κ 0.97, openai-gemini 1.00; 2026-11-28, round 3, 36 in-area items of 40, Claude Opus 5.5, GPT-6.2-Astra, Gemini 4 Carbon High. Round 1: 0.94, 0.91; round 2: 0.89, 0.84.
 
 ### Origin (`origin`)
 
@@ -378,7 +378,7 @@ still apply.
     how much of a fixed total comes from the target speaker.
 - **Order**: his, a model's, other people's; the mix last.
 - **Unsorted**: none yet.
-- **Agreement**: **failed** round 2 on the pair: Fleiss' κ 0.71, openai-gemini 0.59; 2026-11-28, 32 in-area items, same raters ([results](stage-3/rounds/round-2/results.md)). Round 1: 0.57, 0.45. Revised again for round 3.
+- **Agreement**: Fleiss' κ 0.77, openai-gemini 0.73; 2026-11-28, round 3, 36 in-area items, same raters ([results](stage-3/rounds/round-3/results.md)). Failed rounds 1 (0.57, 0.45) and 2 (0.71, 0.59) before the rule "judge the method as used for Jonathan". `mixed-data` is thin (3 items, none in round 3).
 
 ### Set B: method, origin, model
 
