@@ -468,10 +468,10 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 ### others' data (`others-data`)
 
 - **Definition**: Others' data is an origin value for speech or text from people other than Jonathan.
-- **Scope**: Includes pretraining corpora, other speakers' expressive speech, other authors' style data and generic preference data. Excludes their speech converted into his timbre (`synthetic-data`).
+- **Scope**: Includes pretraining corpora when they are the item's point, other speakers' expressive speech, other authors' style data, one other speaker's corpus used to learn a style, and generic preference data. Excludes their speech converted into his timbre (`synthetic-data`) and a model only tested on others that is given his reference clip or texts (`real-data`).
 - **Aliases**: other speakers' data, corpora
 - **Example**: [spoken-synthetic-augmentation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-synthetic-augmentation.md), cross-speaker style transfer.
-- **Near miss**: Synthetic data: others' speech voice-converted into his timbre is model-made, so synthetic.
+- **Near miss**: Real data: a zero-shot model benchmarked on other speakers copies his reference clip when used here, so real data; others' data is what the method itself learns from.
 - **Kind**: thing
 - **Facet**: `origin`
 - **Status**: candidate
@@ -481,7 +481,7 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 ### mixed data (`mixed-data`)
 
 - **Definition**: Mixed data is an origin value for an item about combining real, synthetic and others' data.
-- **Scope**: Includes the real-to-synthetic ratio, mixed training, keeping some real data to stop model collapse, and real plus teacher data for a student. Excludes an item that uses one kind only.
+- **Scope**: Includes the real-to-synthetic ratio, mixed training, keeping some real data to stop model collapse, real plus teacher data for a student, and how much of a fixed total comes from the target speaker. Excludes an item that uses one kind only, and model outputs used only as the losing side of a preference pair (`real-data`).
 - **Aliases**: mixed training
 - **Example**: [spoken-synthetic-augmentation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-synthetic-augmentation.md), model collapse: keep 10% real.
 - **Near miss**: Both: the modality value for an item that applies to both voices; mixed data is about data from several sources at once.

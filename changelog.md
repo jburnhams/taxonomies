@@ -4,6 +4,15 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-28
 
+**Voice taxonomy: round 1 of stages 2 and 3, and round-2 kits (branch `claude/project-thread-h8atpn`, PR #35)**. Round 1 ran on omarchy for both stages. Evaluation passes on every facet but has only 24 in-area items, so it needs a second round; generation's `origin` fails and is redefined.
+
+- `domains/voice/stage-2/rounds/round-1/results.md`, `name-test/results.md`, and the same for `stage-3`: **new**. Scores, disagreements and name-test outcomes.
+- `domains/voice/facets.md`: agreement lines for `component`, `judge`, `reference`, `method` and `origin`; the `origin` principle and values now judge the method as used for Jonathan, not the paper's test set.
+- `domains/voice/glossary.md`: scope of `others-data` and `mixed-data`, and the near miss of `others-data`, take the same edge.
+- `domains/voice/make_stage_prompts.py`: the stage-3 `origin` rule, and a stage-2 `reference` rule for items that name no comparison.
+- `domains/voice/stage-2/rounds/round-2/`, `stage-3/rounds/round-2/`: **new** kits on the held items (30 and 40).
+- `domains/voice/changelog.md`: the operations.
+
 **Voice taxonomy: start stages 2 (evaluation) and 3 (generation) (branch `claude/project-thread-h8atpn`)**. Jonathan asked for both stages to start. Each has samples, a term harvest and facet options with a bare-facet test, ready for his choice of facets.
 
 - `domains/voice/sample_area.py`, `count_area.py`: **new**. Seeded area samples and word counts at voice-research `5af9937`.

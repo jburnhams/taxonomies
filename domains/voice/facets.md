@@ -204,7 +204,7 @@ still apply to them. The questions below are ones that only this area asks.
     teacher, a milestone or a reported claim.
 - **Order**: the life of an evaluation: what is judged, by what, how it is asked, what it decides.
 - **Unsorted**: none yet.
-- **Agreement**: not yet tested.
+- **Agreement**: Fleiss' κ 0.95, openai-gemini 0.93; 2026-11-28, round 1, 24 in-area items of 40 (below M3's 30, so round 2 follows), Claude Opus 5.5, GPT-6.2-Astra, Gemini 4 Carbon High.
 
 ### Judge (`judge`)
 
@@ -223,7 +223,7 @@ still apply to them. The questions below are ones that only this area asks.
   - `any-judge`: the item holds for every judge.
 - **Order**: the person first, then other people, then models; the general case last.
 - **Unsorted**: none yet.
-- **Agreement**: not yet tested.
+- **Agreement**: Fleiss' κ 0.95, openai-gemini 0.93; 2026-11-28, round 1, 24 in-area items of 40, same raters. Round 2 follows to reach M3's 30.
 
 ### Reference (`reference`)
 
@@ -240,7 +240,7 @@ still apply to them. The questions below are ones that only this area asks.
     list, instruction following, keeping the words (WER against the text).
 - **Order**: from nothing, to another output, to his real data, to what was asked.
 - **Unsorted**: none yet.
-- **Agreement**: not yet tested.
+- **Agreement**: Fleiss' κ 0.95, openai-gemini 1.00; 2026-11-28, round 1, 24 in-area items of 40, same raters. Round 2 follows, with a rule added for items that name no comparison.
 
 ### Set B: component and judge
 
@@ -351,24 +351,31 @@ still apply.
     style inputs.
 - **Order**: from run time to training to data to the model's design.
 - **Unsorted**: none yet.
-- **Agreement**: not yet tested.
+- **Agreement**: Fleiss' κ 0.94, openai-gemini 0.91; 2026-11-28, round 1, 31 in-area items of 40, same raters.
 
 ### Origin (`origin`)
 
 - **Question**: Whose data does it learn from or copy?
-- **Principle**: the source of the speech or text the method uses to sound like a
-  person.
+- **Principle**: the source of the speech or text the method uses to sound like
+  Jonathan, when it is used as the item says. Judge the method, not the paper's test
+  set: a model tested on other speakers but given his reference clip, his takes or his
+  messages is `real-data` (revised after round 1, where one rater read the test sets).
 - **Kind**: property
 - **Values**: `real-data`, `synthetic-data`, `others-data`, `mixed-data`
-  - `real-data`: his real takes or messages (the stage-1 term).
+  - `real-data`: his real takes or messages (the stage-1 term), including zero-shot
+    cloning from his reference clip, few-shot prompts with his texts, fine-tuning on his
+    takes, and his takes rearranged. A model's own outputs used only as the losing side
+    of a pair or as a failed draft (DITTO, TICL) leave it `real-data`.
   - `synthetic-data`: made by a model: teacher audio, voice-converted audio, generated
     text (the stage-1 term).
-  - `others-data`: other people's corpora, speakers or raters: pretraining, others' style
-    data, generic preference data.
-  - `mixed-data`: the item is about combining them: ratios, real plus synthetic, collapse.
+  - `others-data`: the method itself learns from other people's corpora, speakers or
+    raters: pretraining as the point, others' expressive or style data, one other
+    speaker's corpus used to learn a style, generic preference data.
+  - `mixed-data`: the item is about combining them: ratios, real plus synthetic, collapse,
+    how much of a fixed total comes from the target speaker.
 - **Order**: his, a model's, other people's; the mix last.
 - **Unsorted**: none yet.
-- **Agreement**: not yet tested.
+- **Agreement**: **failed** round 1: Fleiss' κ 0.57, openai-gemini 0.45; 2026-11-28, 31 in-area items of 40, same raters. One rater read the papers' test sets; the principle was revised for round 2 ([results](stage-3/rounds/round-1/results.md)).
 
 ### Set B: method, origin, model
 
