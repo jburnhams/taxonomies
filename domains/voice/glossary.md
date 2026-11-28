@@ -9,7 +9,8 @@ until stage 1 passes its rounds (spec G3).
 
 **Status**: stage 1 in use from 2026-11-27, after round 1 and the name test passed
 ([`scope.md`](./scope.md)). 15 values of facet set A (chosen by Jonathan 2026-11-27,
-[`facets.md`](./facets.md)) and 51 kernel terms. 59 are `approved` (`style` after round 2). Seven are `candidate`:
+[`facets.md`](./facets.md)) and 51 kernel terms, plus 18 `candidate` values of the stage 2 and 3 facet options (set A,
+2026-11-28; `llm-judge`, `automatic-metric`, `real-data` and `synthetic-data` also serve as values). 59 are `approved` (`style` after round 2). Seven are `candidate`:
 `coaching`, `demonstration` "coaching demo" and `whole-voice` failed or changed in round 2, and
 `assisted-message`, `preference-data`, `reward` and `style-instruction` were added on 2026-11-28
 from the research update at voice-research `5af9937`; all wait for the next round. Field rules:
@@ -254,6 +255,243 @@ Links to `prompts` terms are in [`map.md`](./map.md).
 - **Warrant**: voice 1,000+ (every doc); voice clon- 127
 - **History**: 2026-11-27 added. 2026-11-27 redefine: scope says a part named through a metric or model counts as named; 6 of 8 round-1 `trait` disagreements involved this value. 2026-11-28 redefine: near miss for judge biases (round-2 splits `h07`, `h13`); both name-test readers read the label right, stays candidate for one more round.
 
+## Evaluation facet values (stage 2, `candidate`)
+
+Set A of [`facets.md`](./facets.md#stage-2-evaluation-area). `llm-judge` and `automatic-metric` are also `judge` values.
+
+### test material (`test-material`)
+
+- **Definition**: Test material is a part of an evaluation that is what gets judged: the items, references and splits.
+- **Scope**: Includes held-out sets, splits by session and text, leakage rules, test cases, sentence lists and the real takes used as references. Excludes who judges them (`judge-quality`).
+- **Example**: [spoken-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-evaluation.md), What we conclude: held-out real takes chosen before training.
+- **Near miss**: Procedure: how many items each judge sees is `procedure`; which items they are is test material.
+- **Kind**: thing
+- **Facet**: `component`
+- **Status**: candidate
+- **Warrant**: held-out 135 / 86; test cases or sets 61 / 35; split 121 / 57
+- **History**: 2026-11-28 added (candidate), stage 2 set A value, before Jonathan chooses the set; redone if he picks another.
+
+### judge quality (`judge-quality`)
+
+- **Definition**: Judge quality is a part of an evaluation that is whether a judge or metric can be trusted.
+- **Scope**: Includes agreement with people at system and clip level, biases, blind spots, and calibration on his data. Excludes how a trusted judge is asked (`procedure`).
+- **Example**: [spoken-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-evaluation.md), audio LLM judges: rank systems well, single clips badly.
+- **Near miss**: Use: whether a trusted judge may accept a take is `use`; whether it can be trusted is judge quality.
+- **Kind**: property
+- **Facet**: `component`
+- **Status**: candidate
+- **Warrant**: agreement or correlation 224 / 66; bias 83 / 31; calibrat- 67 / 35
+- **History**: 2026-11-28 added (candidate), stage 2 set A value, before Jonathan chooses the set; redone if he picks another.
+
+### procedure (`procedure`)
+
+- **Definition**: A procedure is a part of an evaluation that is how a judgement is asked for and reported.
+- **Scope**: Includes the question's wording, the scale, pairing and display order, ties, the number of raters and items, and the statistics reported. Excludes which items are judged (`test-material`).
+- **Example**: [spoken-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-evaluation.md), Evidence: wording and scale move MOS.
+- **Near miss**: Judge quality: a bias found in a judge is judge quality; a rule that corrects for it (both orders) is procedure.
+- **Kind**: thing
+- **Facet**: `component`
+- **Status**: candidate
+- **Warrant**: significance or statistics 113 / 61; both orders or display order 35 / 15
+- **History**: 2026-11-28 added (candidate), stage 2 set A value, before Jonathan chooses the set; redone if he picks another.
+
+### use (`use`)
+
+- **Definition**: A use is a part of an evaluation that is what a result is allowed to decide.
+- **Scope**: Includes accepting a take, comparing checkpoints, choosing a teacher, a milestone, the primary outcome, and what may be reported as a claim. Excludes whether the judge is good enough (`judge-quality`).
+- **Example**: [spoken-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-evaluation.md), What we conclude: the primary test and milestone tests.
+- **Near miss**: Judge quality: "rank systems well, single clips badly" is judge quality; "never accept a take on it" is use.
+- **Kind**: role
+- **Facet**: `component`
+- **Status**: candidate
+- **Warrant**: primary outcome or test 3 / 3; milestone 2 / 2; checkpoint; accept
+- **History**: 2026-11-28 added (candidate), stage 2 set A value, before Jonathan chooses the set; redone if he picks another.
+
+### Jonathan (`jonathan`)
+
+- **Definition**: Jonathan is a judge who is the person whose voice it is.
+- **Scope**: Includes the primary test, his accent word list, "sounds like me", "would you rather send?" and his sense of ownership. Excludes other people who know him (`listeners`).
+- **Aliases**: him, the speaker, the author
+- **Example**: [written-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/written-evaluation.md), What we conclude: his blind pairwise choice is the primary outcome.
+- **Near miss**: Listeners: also people, but not him; the coverage audit says no source compares the two.
+- **Kind**: role
+- **Facet**: `judge`
+- **Status**: candidate
+- **Warrant**: sounds like me or you 29 / 15; ownership
+- **History**: 2026-11-28 added (candidate), stage 2 set A value, before Jonathan chooses the set; redone if he picks another.
+
+### listener (`listeners`)
+
+- **Definition**: A listener is a judge who is a person other than Jonathan, rating or comparing outputs.
+- **Scope**: Includes crowd and expert listeners and readers, MOS and MUSHRA panels, and people who know him. Excludes Jonathan himself (`jonathan`).
+- **Aliases**: raters, readers, human raters, crowd
+- **Example**: [spoken-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-evaluation.md), Evidence: wording and scale move MOS.
+- **Near miss**: Jonathan: also a person judging, but the one whose voice it is.
+- **Kind**: role
+- **Facet**: `judge`
+- **Status**: candidate
+- **Warrant**: listener 240 / 80; rater 80 / 48
+- **History**: 2026-11-28 added (candidate), stage 2 set A value, before Jonathan chooses the set; redone if he picks another.
+
+### any judge (`any-judge`)
+
+- **Definition**: Any judge is a judge value for an item that holds whoever judges.
+- **Scope**: Includes held-out set and leakage rules, statistics rules and test-case design that apply to every judge. Excludes an item about one judge's bias.
+- **Example**: [spoken-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-evaluation.md), What we conclude: held-out real takes chosen by text and session.
+- **Near miss**: Whole voice: the trait value for an item that names no part; any judge is for an item that names no judge.
+- **Kind**: role
+- **Facet**: `judge`
+- **Status**: candidate
+- **Warrant**: held-out 135 / 86 (rules that name no judge)
+- **History**: 2026-11-28 added (candidate), stage 2 set A value, before Jonathan chooses the set; redone if he picks another.
+
+### alone (`alone`)
+
+- **Definition**: Alone is a reference value for a judgement of an output on its own, against nothing.
+- **Scope**: Includes MOS and ACR, naturalness predictors, AI-text detectors and a classifier describing the output. Excludes a classifier checked against what was asked (`request`).
+- **Aliases**: absolute, no reference
+- **Example**: [spoken-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-evaluation.md), Evidence: UTMOS scored flattened clones above real accented speech.
+- **Near miss**: Other output: CMOS and A/B compare two outputs; MOS rates one alone.
+- **Kind**: property
+- **Facet**: `reference`
+- **Status**: candidate
+- **Warrant**: MOS 270 / 62; UTMOS or DNSMOS 246 / 41
+- **History**: 2026-11-28 added (candidate), stage 2 set A value, before Jonathan chooses the set; redone if he picks another.
+
+### another output (`other-output`)
+
+- **Definition**: Another output is a reference value for a judgement of an output against another system's or checkpoint's output.
+- **Scope**: Includes A/B between systems, Elo, CMOS and pairwise LLM judging. Excludes A/B against his real take (`real-reference`).
+- **Example**: [spoken-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-evaluation.md), audio LLM judges: pairwise judges rank systems.
+- **Near miss**: Real reference: the primary test sets outputs against his own real take, which is a real reference even though it is pairwise.
+- **Kind**: property
+- **Facet**: `reference`
+- **Status**: candidate
+- **Warrant**: pairwise or A/B 196 / 73; Elo 29 / 10
+- **History**: 2026-11-28 added (candidate), stage 2 set A value, before Jonathan chooses the set; redone if he picks another.
+
+### real reference (`real-reference`)
+
+- **Definition**: Real reference is a reference value for a judgement of an output against real human speech or writing.
+- **Scope**: Includes speaker similarity to his real take, the hidden reference in MUSHRA, authorship against his corpus, held-out real data, and another author's real text when a metric's method is the point. Excludes what was asked for (`request`).
+- **Aliases**: reference-based
+- **Example**: [spoken-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-evaluation.md), What we conclude: the primary test against his own real take.
+- **Near miss**: Request: a word list he chose is what was asked; his recording of it is the real reference.
+- **Kind**: property
+- **Facet**: `reference`
+- **Status**: candidate
+- **Warrant**: real take 72 / 48; speaker similarity 249 / 67; authorship 220 / 42
+- **History**: 2026-11-28 added (candidate), stage 2 set A value, before Jonathan chooses the set; redone if he picks another.
+
+### request (`request`)
+
+- **Definition**: Request is a reference value for a judgement of an output against what it was asked to be.
+- **Scope**: Includes identifying the requested style, the accent word list, instruction following, and WER against the text it was asked to say. Excludes his real take of the same text (`real-reference`).
+- **Aliases**: requested target
+- **Example**: [spoken-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-evaluation.md), Evidence: forced-choice emotion identification with unbiased hit rates.
+- **Near miss**: Alone: a classifier's label that only describes the output is alone; checked against the requested style, it is request.
+- **Kind**: property
+- **Facet**: `reference`
+- **Status**: candidate
+- **Warrant**: identification or hit rate 20 / 9; instruction following 20 / 6; WER 592 / 127
+- **History**: 2026-11-28 added (candidate), stage 2 set A value, before Jonathan chooses the set; redone if he picks another.
+
+## Generation facet values (stage 3, `candidate`)
+
+Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `synthetic-data` are also `origin` values.
+
+### input (`input`)
+
+- **Definition**: Input is a method value for making output more his by changing what the model is given at run time, with no training.
+- **Scope**: Includes reference clips and zero-shot cloning, style instructions, few-shot examples, retrieval, style profiles, refinement and inference-time search. Excludes anything that changes weights (`weights`, `preference`).
+- **Aliases**: prompting, conditioning, in-context
+- **Example**: [spoken-teachers.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-teachers.md), the bake-off: each teacher zero-shot and lightly fine-tuned.
+- **Near miss**: Weights: the same teacher fine-tuned on 20-30 minutes is weights; given only a reference clip, it is input.
+- **Kind**: happening
+- **Facet**: `method`
+- **Status**: candidate
+- **Warrant**: zero-shot 185 / 57; few-shot or examples 346 / 98; retrieval 184 / 32
+- **History**: 2026-11-28 added (candidate), stage 3 set A value, before Jonathan chooses the set; redone if he picks another.
+
+### weight training (`weights`)
+
+- **Definition**: Weight training is a method value for making output more his by training a model on target outputs.
+- **Scope**: Includes fine-tuning, adapters and LoRA, partial fine-tuning, training from scratch and distillation into a student. Excludes training on choices or scores (`preference`).
+- **Aliases**: training on targets
+- **Example**: [spoken-student.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-student.md), reproduce tiny-voca on his speech plus teacher data.
+- **Near miss**: Preference: DPO also changes weights, but from pairs of choices, not targets.
+- **Kind**: happening
+- **Facet**: `method`
+- **Status**: candidate
+- **Warrant**: fine-tun- 458 / 105; LoRA or adapters 238 / 38
+- **History**: 2026-11-28 added (candidate), stage 3 set A value, before Jonathan chooses the set; redone if he picks another.
+
+### preference (`preference`)
+
+- **Definition**: Preference is a method value for making output more his by training a model on choices or scores.
+- **Scope**: Includes DPO and listwise optimisation on preference data, RL with a reward, RLAIF, and learning from his edits. Excludes choices used only to judge (`evaluation`).
+- **Aliases**: preference training, post-training
+- **Example**: [papers/no-verifiable-reward-prosody/README.md](https://github.com/jburnhams/voice-research/blob/5af9937/papers/no-verifiable-reward-prosody/README.md), DPO on 200 pairs per round.
+- **Near miss**: Weights: training on his takes as targets; preference training says which of two outputs is better.
+- **Kind**: happening
+- **Facet**: `method`
+- **Status**: candidate
+- **Warrant**: preference 232 / 52; DPO, GRPO, RL 167 / 33; reward 111 / 35
+- **History**: 2026-11-28 added (candidate), stage 3 set A value, before Jonathan chooses the set; redone if he picks another.
+
+### data (`data`)
+
+- **Definition**: Data is a method value for making output more his by making or mixing what the model is trained on.
+- **Scope**: Includes synthetic data, augmentation, voice conversion, the real-to-synthetic ratio, model collapse and what is kept out of the training pool. Excludes checks on each take (`preparation`).
+- **Aliases**: training data, augmentation
+- **Example**: [spoken-synthetic-augmentation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-synthetic-augmentation.md), ratio and recipe.
+- **Near miss**: Preparation: cleaning and labelling his takes is preparation; making new training audio from them is data.
+- **Kind**: happening
+- **Facet**: `method`
+- **Status**: candidate
+- **Warrant**: synthetic 197 / 73; augment- 75 / 30; ratio 60 / 37
+- **History**: 2026-11-28 added (candidate), stage 3 set A value, before Jonathan chooses the set; redone if he picks another.
+
+### architecture (`architecture`)
+
+- **Definition**: Architecture is a method value for making output more his by changing the model's design.
+- **Scope**: Includes vocoders, codecs and speech tokens, speaker encoders, style inputs, and model size. Excludes training the same design further (`weights`).
+- **Aliases**: model design
+- **Example**: [spoken-student.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-student.md), Evidence: explicit prosody helps.
+- **Near miss**: Operations: model size for speed or cost is operations; size or a style input chosen to sound more like him is architecture.
+- **Kind**: thing
+- **Facet**: `method`
+- **Status**: candidate
+- **Warrant**: vocoder or codec 121 / 46; speaker encoder or embedding 60 / 33
+- **History**: 2026-11-28 added (candidate), stage 3 set A value, before Jonathan chooses the set; redone if he picks another.
+
+### others' data (`others-data`)
+
+- **Definition**: Others' data is an origin value for speech or text from people other than Jonathan.
+- **Scope**: Includes pretraining corpora, other speakers' expressive speech, other authors' style data and generic preference data. Excludes their speech converted into his timbre (`synthetic-data`).
+- **Aliases**: other speakers' data, corpora
+- **Example**: [spoken-synthetic-augmentation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-synthetic-augmentation.md), cross-speaker style transfer.
+- **Near miss**: Synthetic data: others' speech voice-converted into his timbre is model-made, so synthetic.
+- **Kind**: thing
+- **Facet**: `origin`
+- **Status**: candidate
+- **Warrant**: corpus 164 / 65 (stage 1); dataset 183 / 80
+- **History**: 2026-11-28 added (candidate), stage 3 set A value, before Jonathan chooses the set; redone if he picks another.
+
+### mixed data (`mixed-data`)
+
+- **Definition**: Mixed data is an origin value for an item about combining real, synthetic and others' data.
+- **Scope**: Includes the real-to-synthetic ratio, mixed training, keeping some real data to stop model collapse, and real plus teacher data for a student. Excludes an item that uses one kind only.
+- **Aliases**: mixed training
+- **Example**: [spoken-synthetic-augmentation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-synthetic-augmentation.md), model collapse: keep 10% real.
+- **Near miss**: Both: the modality value for an item that applies to both voices; mixed data is about data from several sources at once.
+- **Kind**: thing
+- **Facet**: `origin`
+- **Status**: candidate
+- **Warrant**: ratio 60 / 37; mixed 55 / 36; model collapse 20 / 11
+- **History**: 2026-11-28 added (candidate), stage 3 set A value, before Jonathan chooses the set; redone if he picks another.
+
+
 ## Kernel terms (stage 1)
 
 ### voice (`voice`)
@@ -301,6 +539,7 @@ Links to `prompts` terms are in [`map.md`](./map.md).
 - **Example**: [voice-design/data-collection.md](https://github.com/jburnhams/voice-research/blob/d02cddc/voice-design/data-collection.md), what to record and keep now.
 - **Near miss**: Voice-converted audio in his timbre: it sounds like him, but a model made it, so it is synthetic data. An assisted message: real data, but tagged and kept out of the reference corpus (`assisted-message`).
 - **Kind**: thing
+- **Facet**: `origin` (stage 3 value, candidate)
 - **Related**: `synthetic-data`
 - **Status**: approved
 - **Warrant**: real 393 / 97 ("real takes", "real data"); genuine
@@ -327,6 +566,7 @@ Links to `prompts` terms are in [`map.md`](./map.md).
 - **Example**: [spoken-synthetic-augmentation.md](https://github.com/jburnhams/voice-research/blob/d02cddc/spoken-synthetic-augmentation.md), how much teacher audio.
 - **Near miss**: A demonstration: generated audio too, but played to Jonathan as a cue, not used as data.
 - **Kind**: thing
+- **Facet**: `origin` (stage 3 value, candidate)
 - **Related**: `real-data`, `teacher`
 - **Status**: approved
 - **Warrant**: synthetic 178 / 62; augment- 85 / 31; pseudo- 18
@@ -782,6 +1022,7 @@ Links to `prompts` terms are in [`map.md`](./map.md).
 - **Example**: [spoken-dataset-qa.md](https://github.com/jburnhams/voice-research/blob/d02cddc/spoken-dataset-qa.md), automatic checks and their limits.
 - **Near miss**: An LLM judge: also a model, but it answers a question in words.
 - **Kind**: thing
+- **Facet**: `judge` (stage 2 value, candidate)
 - **Status**: approved
 - **Warrant**: metric 151 / 62; WER 247
 - **History**: 2026-11-27 added. 2026-11-27 approved (stage 1 round 1 and name test passed).
@@ -821,6 +1062,7 @@ Links to `prompts` terms are in [`map.md`](./map.md).
 - **Example**: [written-evaluation.md](https://github.com/jburnhams/voice-research/blob/d02cddc/written-evaluation.md), LLM judges: position bias and self-preference.
 - **Near miss**: A critic in refinement: also an LLM rating output, but its job is to improve the draft, so it is part of `generation` unless its score is reported.
 - **Kind**: role
+- **Facet**: `judge` (stage 2 value, candidate)
 - **Matches**: broadMatch `prompts:second-model`
 - **Status**: approved
 - **Warrant**: judge 264 / 34; LLM-as-a-judge

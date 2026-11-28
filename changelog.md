@@ -4,6 +4,13 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-28
 
+**Voice taxonomy: start stages 2 (evaluation) and 3 (generation) (branch `claude/project-thread-h8atpn`)**. Jonathan asked for both stages to start. Each has samples, a term harvest and facet options with a bare-facet test, ready for his choice of facets.
+
+- `domains/voice/sample_area.py`, `count_area.py`: **new**. Seeded area samples and word counts at voice-research `5af9937`.
+- `domains/voice/stage-2/`, `stage-3/`: **new**. `items.csv`, `samples.md` and `harvest.md` for each.
+- `domains/voice/facets.md`: stage 2 sets A-C (A: `component`, `judge`, `reference`) and stage 3 sets A-C (A: `method`, `origin`), each with a 12-item bare-facet test.
+- `domains/voice/scope.md`, `changelog.md`: stage rows, and competency questions 14-24.
+
 **Voice taxonomy: update for the new research (branch `claude/project-thread-h8atpn`)**. Jonathan pointed to the research pass that added 39 sources to voice-research (PR #4, `5af9937`). The facets still sort every new source, and four new concepts enter as `candidate`.
 
 - `domains/voice/glossary.md`: new `candidate` entries `assisted-message`, `preference-data`, `reward` and `style-instruction`. The near miss of `fine-tuning` points to `preference-data`; `real-data` now reads "produced or sent", so assisted messages are real data, tagged (from review on PR #34).

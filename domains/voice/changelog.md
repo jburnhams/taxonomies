@@ -5,6 +5,8 @@ named on each line (G1); Jonathan can reverse any of them.
 
 ## 2026-11-28
 
+- **add** stages 2 (evaluation) and 3 (generation), after Jonathan said "yes to all" to starting both (process steps 1-5). Each has seeded samples drawn at voice-research `5af9937` by `sample_area.py` (seed 20261128): evaluation 122 items, generation 132. Each also has a harvest made with `count_area.py`, and facet options with a bare-facet test in `facets.md`. Recommended sets: evaluation `component`, `judge`, `reference`; generation `method`, `origin`. Competency questions 14-24. Proposed by: Claude; the facet sets are Jonathan's choice.
+
 - **add** `assisted-message`, `preference-data`, `reward` and `style-instruction` as `candidate`, after
   the research update at voice-research `5af9937` (39 new sources). **Redefine** (clarified, non-breaking)
   the near miss of `fine-tuning` (now points to `preference-data`), and the definition, scope and near
