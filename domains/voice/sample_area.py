@@ -31,7 +31,7 @@ AREAS = {
         head=r"\b(teachers?|students?|clon\w*|fine[- ]tun\w*|adapt\w*|LoRA|synthe\w*|augment\w*|generat\w*|preference|DPO|RL\b|reward|retriev\w*|few[- ]shot|prompting|distill\w*|voice conversion)\b",
         src=r"\b(TTS|text[- ]to[- ]speech|speech synthesis|synthesi\w*|clon\w*|fine[- ]tun\w*|adapt\w*|LoRA|voice conversion|codec|vocoder|generat\w*|preference optim\w*|DPO|RLAIF|reward|retriev\w*|personali[sz]\w*|style transfer|few[- ]shot|in-context|distill\w*|language model\w* (writing|assistant))\b"),
 }
-SETS = [("", 40), ("t", 12), ("r", 40), ("h", 40)]  # build, bare-facet test, round-1 test, held
+SETS = [("", 40), ("t", 12), ("r", 40), ("h", 40), ("f", 40)]  # build, bare-facet test, round-1 test, held (round 2), fresh (round 3)
 
 
 def population(area, root):

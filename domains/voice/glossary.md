@@ -468,7 +468,7 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 ### others' data (`others-data`)
 
 - **Definition**: Others' data is an origin value for speech or text from people other than Jonathan.
-- **Scope**: Includes pretraining corpora when they are the item's point, other speakers' expressive speech, other authors' style data, one other speaker's corpus used to learn a style, and generic preference data. Excludes their speech converted into his timbre (`synthetic-data`) and a model only tested on others that is given his reference clip or texts (`real-data`).
+- **Scope**: Includes pretraining corpora when they are the item's point, other speakers' expressive speech, other authors' style data, one other speaker's corpus used to learn a style, others' speech with machine-written captions, and generic preference data or rewards. Excludes their speech converted into his timbre (`synthetic-data`), and a model or architecture only tested on others' corpora that would be given or trained on his data here (`real-data`).
 - **Aliases**: other speakers' data, corpora
 - **Example**: [spoken-synthetic-augmentation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-synthetic-augmentation.md), cross-speaker style transfer.
 - **Near miss**: Real data: a zero-shot model benchmarked on other speakers copies his reference clip when used here, so real data; others' data is what the method itself learns from.

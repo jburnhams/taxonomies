@@ -204,7 +204,7 @@ still apply to them. The questions below are ones that only this area asks.
     teacher, a milestone or a reported claim.
 - **Order**: the life of an evaluation: what is judged, by what, how it is asked, what it decides.
 - **Unsorted**: none yet.
-- **Agreement**: Fleiss' κ 0.95, openai-gemini 0.93; 2026-11-28, round 1, 24 in-area items of 40 (below M3's 30, so round 2 follows), Claude Opus 5.5, GPT-6.2-Astra, Gemini 4 Carbon High.
+- **Agreement**: Fleiss' κ 0.91, openai-gemini 0.93; 2026-11-28, round 2, 22 in-area items of 30, Claude Opus 5.5, GPT-6.2-Astra, Gemini 4 Carbon High. Round 1: 0.95, 0.93 (24 items); 46 in all. `use` is thin (3 items).
 
 ### Judge (`judge`)
 
@@ -223,7 +223,7 @@ still apply to them. The questions below are ones that only this area asks.
   - `any-judge`: the item holds for every judge.
 - **Order**: the person first, then other people, then models; the general case last.
 - **Unsorted**: none yet.
-- **Agreement**: Fleiss' κ 0.95, openai-gemini 0.93; 2026-11-28, round 1, 24 in-area items of 40, same raters. Round 2 follows to reach M3's 30.
+- **Agreement**: Fleiss' κ 0.82, openai-gemini 0.87; 2026-11-28, round 2, 22 in-area items, same raters. Round 1: 0.95, 0.93. `jonathan` was used by no test item: its 3 items fell in the build set ([results](stage-2/rounds/round-2/results.md)).
 
 ### Reference (`reference`)
 
@@ -240,7 +240,7 @@ still apply to them. The questions below are ones that only this area asks.
     list, instruction following, keeping the words (WER against the text).
 - **Order**: from nothing, to another output, to his real data, to what was asked.
 - **Unsorted**: none yet.
-- **Agreement**: Fleiss' κ 0.95, openai-gemini 1.00; 2026-11-28, round 1, 24 in-area items of 40, same raters. Round 2 follows, with a rule added for items that name no comparison.
+- **Agreement**: Fleiss' κ 0.92, openai-gemini 0.88; 2026-11-28, round 2, 22 in-area items, same raters, after a rule for items that name no comparison. Round 1: 0.95, 1.00.
 
 ### Set B: component and judge
 
@@ -351,7 +351,7 @@ still apply.
     style inputs.
 - **Order**: from run time to training to data to the model's design.
 - **Unsorted**: none yet.
-- **Agreement**: Fleiss' κ 0.94, openai-gemini 0.91; 2026-11-28, round 1, 31 in-area items of 40, same raters.
+- **Agreement**: Fleiss' κ 0.89, openai-gemini 0.84; 2026-11-28, round 2, 32 in-area items of 40, same raters. Round 1: 0.94, 0.91.
 
 ### Origin (`origin`)
 
@@ -365,17 +365,20 @@ still apply.
   - `real-data`: his real takes or messages (the stage-1 term), including zero-shot
     cloning from his reference clip, few-shot prompts with his texts, fine-tuning on his
     takes, and his takes rearranged. A model's own outputs used only as the losing side
-    of a pair or as a failed draft (DITTO, TICL) leave it `real-data`.
+    of a pair or as a failed draft (DITTO, TICL) leave it `real-data`. So does a model
+    or architecture paper whose test corpus (LJ Speech, VCTK) is not its point: it would
+    be trained on or given his data here (added after round 2).
   - `synthetic-data`: made by a model: teacher audio, voice-converted audio, generated
     text (the stage-1 term).
   - `others-data`: the method itself learns from other people's corpora, speakers or
     raters: pretraining as the point, others' expressive or style data, one other
-    speaker's corpus used to learn a style, generic preference data.
+    speaker's corpus used to learn a style, others' speech with machine-written captions
+    (the speech decides, not its labels), generic preference data or rewards.
   - `mixed-data`: the item is about combining them: ratios, real plus synthetic, collapse,
     how much of a fixed total comes from the target speaker.
 - **Order**: his, a model's, other people's; the mix last.
 - **Unsorted**: none yet.
-- **Agreement**: **failed** round 1: Fleiss' κ 0.57, openai-gemini 0.45; 2026-11-28, 31 in-area items of 40, same raters. One rater read the papers' test sets; the principle was revised for round 2 ([results](stage-3/rounds/round-1/results.md)).
+- **Agreement**: **failed** round 2 on the pair: Fleiss' κ 0.71, openai-gemini 0.59; 2026-11-28, 32 in-area items, same raters ([results](stage-3/rounds/round-2/results.md)). Round 1: 0.57, 0.45. Revised again for round 3.
 
 ### Set B: method, origin, model
 

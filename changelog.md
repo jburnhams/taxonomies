@@ -4,6 +4,14 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-28
 
+**Voice taxonomy: round 2 of stages 2 and 3, and a stage-3 round 3 (branch `claude/project-thread-h8atpn`, PR #35)**. Round 2 ran on omarchy. Evaluation passes again; generation's `origin` misses the pair threshold by 0.01 and goes to a third round on fresh items.
+
+- `domains/voice/stage-2/rounds/round-2/results.md`, `stage-3/rounds/round-2/results.md`: **new**.
+- `domains/voice/facets.md`, `glossary.md`, `make_stage_prompts.py`: agreement lines; one more `origin` rule (model and architecture papers, captions, rewards).
+- `domains/voice/sample_area.py`, `stage-3/items.csv`, `stage-3/samples.md`: a fresh set of 40 by the same seeded draw; earlier sets unchanged.
+- `domains/voice/stage-3/rounds/round-3/`: **new** kit.
+- `domains/voice/changelog.md`: the operations.
+
 **Voice taxonomy: round 1 of stages 2 and 3, and round-2 kits (branch `claude/project-thread-h8atpn`, PR #35)**. Round 1 ran on omarchy for both stages. Evaluation passes on every facet but has only 24 in-area items, so it needs a second round; generation's `origin` fails and is redefined.
 
 - `domains/voice/stage-2/rounds/round-1/results.md`, `name-test/results.md`, and the same for `stage-3`: **new**. Scores, disagreements and name-test outcomes.
