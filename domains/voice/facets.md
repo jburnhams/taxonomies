@@ -302,7 +302,7 @@ Changes made from the test, before any glossary entry:
 
 ## Stage 3: generation area
 
-**Status**: options for Jonathan (process step 4), 2026-11-28. Samples:
+**Status**: set A chosen by Jonathan, 2026-11-28 (process step 4, decision card). Round 1 kit in [`stage-3/rounds/round-1/`](./stage-3/rounds/round-1/). Samples:
 [`stage-3/samples.md`](./stage-3/samples.md). Terms:
 [`stage-3/harvest.md`](./stage-3/harvest.md).
 
@@ -329,7 +329,7 @@ still apply.
   - `origin` is a quality of the data.
   - `model` is a role.
 
-**Set A (recommended)**: method, origin.
+**Set A (chosen)**: method, origin.
 
 ### Method (`method`)
 
