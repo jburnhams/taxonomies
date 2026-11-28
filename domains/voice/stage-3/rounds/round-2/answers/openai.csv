@@ -1,0 +1,41 @@
+id,in_area,method,origin,note
+gh01,yes,input,real-data,unsure whose examples supply the style controls
+gh02,no,input,real-data,The bake-off standardises reference clips across teachers
+gh03,yes,input,real-data,
+gh04,yes,data,mixed-data,
+gh05,no,data,others-data,The pipeline cleans and filters found recordings
+gh06,yes,input,real-data,
+gh07,yes,data,mixed-data,
+gh08,yes,data,real-data,
+gh09,yes,preference,real-data,The likelihood gain scores examples for retriever training
+gh10,yes,architecture,others-data,
+gh11,yes,input,real-data,
+gh12,no,weights,others-data,
+gh13,yes,input,real-data,
+gh14,yes,data,synthetic-data,
+gh15,no,input,real-data,
+gh16,yes,input,real-data,
+gh17,no,input,real-data,The comparison tests whether models act on remembered preferences
+gh18,yes,architecture,others-data,
+gh19,yes,weights,real-data,
+gh20,yes,preference,others-data,
+gh21,no,input,others-data,The finding concerns how EmotionML categories encode arousal
+gh22,yes,weights,real-data,
+gh23,no,data,synthetic-data,
+gh24,yes,weights,real-data,
+gh25,yes,preference,real-data,
+gh26,yes,weights,real-data,
+gh27,yes,weights,real-data,
+gh28,yes,preference,real-data,unsure who supplied the samples or preferences
+gh29,yes,input,real-data,
+gh30,yes,data,synthetic-data,The filters decide which teacher audio enters training
+gh31,yes,data,synthetic-data,
+gh32,yes,architecture,real-data,
+gh33,yes,data,synthetic-data,
+gh34,no,data,others-data,The corpus builders segment and check existing recordings
+gh35,yes,data,synthetic-data,The model-generated captions supply the training labels
+gh36,yes,data,synthetic-data,
+gh37,no,weights,real-data,unsure whose private examples would be used
+gh38,yes,architecture,others-data,unsure whose speech supplies the token training data
+gh39,yes,architecture,real-data,unsure whose recordings train the student's duration model
+gh40,yes,input,real-data,
