@@ -2,22 +2,26 @@
 """Write judge-prompt.md from drafts.csv (M9 step 3), as voice's stage-2 probes do.
 
 The judges see each draft, where it cites and the passage it rests on, never `kind`, `target`
-or the facets, so they judge the writing and not the taxonomy. Drafts are shuffled (seed 91)
-so the order does not group the targets. Usage, from this folder: python3 make_judge_prompt.py
+or the facets, so they judge the writing and not the taxonomy. Drafts are shuffled so the order
+does not group the targets. Usage, from this folder:
+
+    python3 make_judge_prompt.py                                      # pass 1: drafts.csv, seed 91
+    python3 make_judge_prompt.py revised.csv judge-prompt-2.md 92     # pass 2: the revision
 """
-import csv, io, random
+import csv, io, random, sys
 from pathlib import Path
 
 HERE = Path(__file__).parent
-rows = list(csv.DictReader(open(HERE / "drafts.csv")))
-random.Random(91).shuffle(rows)
+src, out, seed = (sys.argv[1:4] + ["drafts.csv", "judge-prompt.md", "91"][len(sys.argv) - 1:])[:3]
+rows = list(csv.DictReader(open(HERE / src)))
+random.Random(int(seed)).shuffle(rows)
 buf = io.StringIO()
 w = csv.writer(buf, lineterminator="\n")
 w.writerow(["id", "draft", "cites", "source_passage"])
 for r in rows:
     w.writerow([r["id"], r["draft"], r["cites"], r["source_passage"]])
 
-(HERE / "judge-prompt.md").write_text(f"""# Judge prompt: probe drafts for a research repo
+(HERE / out).write_text(f"""# Judge prompt: probe drafts for a research repo
 
 You are checking short draft items before they are used as test items. Do not look anything up and do not read any files.
 

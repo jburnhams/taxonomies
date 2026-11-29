@@ -40,3 +40,7 @@ shortlist goes to probe round 4.
   [round 1](../rounds/round-1/README.md).
 - The drafter revises once on their notes; the shortlist keeps drafts that two of the three
   judges pass as faithful and plain, ranked by `ambiguous`, keeping the near-miss share.
+- Pass 1 ran on omarchy (answers `dabbc75`; Gemini rerun once for unquoted commas). Two of
+  three judges passed 14 of 32. All 32 are revised once in [`revised.csv`](./revised.csv)
+  ([`make_revised.py`](./make_revised.py)); pass 2 (`judge-prompt-2.md`) and
+  [round 4](../rounds/round-4/README.md) follow. Results and the shortlist: [`shortlist.md`](./shortlist.md).
