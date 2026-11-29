@@ -19,7 +19,7 @@ after [round 3](../round-3/results.md): the doc and heading in brackets do not n
 
 - [`items.csv`](./items.csv): `w01`-`w32`.
 - `prompt-claude.md`, `prompt-openai.md`, `prompt-gemini.md`: regenerate with `python3 make_prompts.py`
-  (`KIT` is pinned once the answers are in).
+  (`KIT` is pinned to `7531e38`).
 - `answers/<rater>.csv` (header `id,area,subject,authority,population,note`) and `answers/<rater>-raw.md`.
 
 ## Scoring

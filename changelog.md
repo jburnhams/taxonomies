@@ -4,6 +4,8 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-29
 
+**Learning probe round 4 scored (branch `claude/project-thread-s4pqve`).** All 26 shortlisted written probes land where they were written, so every stage-1 value now has at least five items. Adoption is next. See `domains/learning/changelog.md`.
+
 **Learning round 3 scored, written probe drafts (branch `claude/project-thread-s4pqve`).** The quoted items fill science, oral language and older pupils; 30 written drafts go to three judges for practice, engagement, compliance and adult. See `domains/learning/changelog.md`.
 
 **Learning probe round kit (branch `claude/project-thread-s4pqve`).** 37 quoted items from learning-research's later-key-stage sources, for the seven thin values. See `domains/learning/changelog.md`.

@@ -16,9 +16,9 @@ FACETS = [("area", "Which part of the work is it about?"),
           ("authority", "How far does it bind Flashtap?"),
           ("population", "Which learners does the evidence come from?")]
 
-# Round 4 reads the glossary and facets as they are now; pin KIT here (as rounds 1-3 do) once
-# its answers are in, so a rerun reproduces the prompts the raters saw.
-KIT = None
+# Round 4 is archived: read the glossary and facets as they were at the kit commit, so a
+# rerun reproduces the prompts the raters saw (pinned once its answers were in, as rounds 1-3).
+KIT = "7531e38"
 
 
 def at_kit(name):

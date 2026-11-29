@@ -2,6 +2,13 @@
 
 ## 2026-11-29
 
+**Probe judges, pass 2; shortlist; round 4 scored (branch `claude/project-thread-s4pqve`).** Pass 2 and round 4 ran on omarchy together (answers `c69c106`, `3fb2de4`).
+- `probes/judgements/*-2.csv` (from omarchy): the three judges on the 32 revised drafts.
+- `probes/shortlist.md`: pass 2 and the shortlist, 26 of 32 (14 targets, 12 near misses), committed (`48d83af`) before round 4 was read.
+- `rounds/round-4/results.md` **new**: all 14 shortlisted targets get their value and all 12 near misses go to their neighbour, unanimously. `practice` 8, `engagement` 6, `governance` 8, `adult` 6 items across rounds 1-4, so every value has five or more. Fleiss' κ (all 32): 0.96 area, 0.74 subject, 0.94 authority, 1.00 population. `w29` is SPLIT on `area` (not the facet it probes).
+- `rounds/round-4/make_prompts.py`: pinned to its kit (`7531e38`); the prompts are unchanged. `rounds/round-4/README.md`: the same.
+- `probes/README.md`, `scope.md`: status. Step 10 (adopt) is next.
+
 **Probe judges, pass 1; revision; round 4 kit (branch `claude/project-thread-s4pqve`, PR #46).** The three judges ran on omarchy (answers `dabbc75`).
 - `probes/judgements/` (from omarchy): Claude, OpenAI and Gemini scores for the 32 drafts.
 - `probes/shortlist.md` **new**: pass 1, draft by draft. Two of three judges passed 14 of 32 (9 targets, 5 near misses); OpenAI and Gemini mostly flagged words the passage does not give.
