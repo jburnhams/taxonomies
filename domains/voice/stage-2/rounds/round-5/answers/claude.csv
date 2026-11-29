@@ -1,0 +1,6 @@
+id,in_area,component,judge,reference,note
+ex01,yes,judge-quality,llm-judge,real-reference,
+ex02,yes,test-material,jonathan,request,"fixed word list is what is judged; the list is what was asked"
+ex03,yes,procedure,jonathan,real-reference,"pairwise between drafts, but his real replies are an arm, so taken as the primary test against his real writing; other-output also arguable"
+ex04,yes,procedure,automatic-metric,request,"WER against the text asked for; reporting and normaliser rule, not use"
+ex05,yes,judge-quality,jonathan,alone,"test-retest consistency of him as judge; item names no comparison"

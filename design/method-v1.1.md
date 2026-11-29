@@ -1,6 +1,6 @@
 # Method version 1.1: changes for large domains (proposed)
 
-**In one line**: eight changes to process v1 and spec v1 that the prompts domain needs
+**In one line**: nine changes to process v1 and spec v1 that the prompts domain needs
 because it is about thirty times the size of ux: build in stages, draw samples by a
 written rule, test on more items, rate with three model families, and say how a rater run
 through an agent CLI is kept clean.
@@ -12,7 +12,7 @@ little about any one of them. So we split the work into stages, test on bigger s
 and use three raters instead of two, one of them not from the family that wrote the
 definitions.
 
-**Status**: proposed 2026-11-26, not adopted (◆ J20-J22, J24-J26, J33 in
+**Status**: proposed 2026-11-26, not adopted (◆ J20-J22, J24-J26, J33, J34 in
 [`decisions.md`](./decisions.md)). The prompts domain (`domains/prompts/`) follows these
 proposals while they are open, as v1 did with its open recommendations; each one says
 what it changes. When Jonathan adopts them, they are folded into
@@ -179,6 +179,43 @@ three ways that matter:
   clarification or even breaking changes".
 - **Changes**: process steps 3 (harvest takes the backlog and starts with the revision
   pass) and 10 (adoption needs changed entries retested); spec §1 lists `backlog.md`.
+
+## M9. A value too thin in the test rounds gets probe items, refined and shortlisted by LLM judges (◆ J34)
+
+- **Change**: after a stage's rounds, every facet value used by fewer than five test items
+  (M3) gets **probe items**, rated in a probe round of their own.
+  1. **Quote first.** Take items quoted as written from the domain repo's docs that were
+     outside the stage's population (a design doc, an experiment table), so no one saw them
+     while building. Cells are joined with their column names and links cut to their text;
+     nothing else is reworded.
+  2. **Write the rest.** Where quoting gives too few, the drafting agent writes about three
+     times the number needed: each one sentence or two in the repo's register, citing the
+     doc or source it rests on. At least half the drafts are about a **near miss** of the
+     thin value (its neighbours in the facet), so that a third survive the shortlist and the
+     round does not give the value away. (First use, voice stage 2, 2026-11-29: 4 of 10
+     target drafts passed both judges but only 1 of 5 near misses.)
+  3. **Refine and shortlist.** Two LLM judges from the families other than the drafter's
+     (for 2026-11: OpenAI and Gemini, run as M6) score every draft, without being shown the
+     facets or their values: *faithful* (could it sit in the repo, and does the cited source
+     say it?), *plain* (no definition or facet word copied in), and *ambiguous enough* (would
+     a careful reader have to think?). The drafter revises once on their notes. The
+     shortlist keeps drafts both judges pass as faithful and plain, ranked by the third
+     score, with the near-miss share kept.
+  4. **Rate.** The usual three raters sort the probes in a probe round, each in a fresh
+     empty folder (M6). Probe rounds are scored on their own and recorded as
+     **indicative**: they show the value can be applied, not agreement on the population.
+     A value whose probes split or go to a neighbour returns to the revision pass (M8).
+- **Why**: spec T8 asks that "every value [be] used at least once" and M3 asks for five,
+  but a random draw from a small population can miss a rare value entirely. In voice
+  stage 2 the three items where Jonathan judges were all drawn into the build set and the
+  122-item population was exhausted, so no test could reach the value. Hand-picking items
+  for one value tells raters what to expect; mixing in near misses and keeping the
+  judges blind to the facets is the guard (reasoning). Judges from other families keep
+  the drafter from grading its own wording, as M4 does for raters (reasoning). Jonathan
+  asked for it on 2026-11-29: "should be standard for you to write probe items where
+  missing, you can use multiple llm judges to refine and shortlist them".
+- **Changes**: process step 8 (a probe round after the test rounds when a value is
+  thin); spec T8 (probe rounds are indicative and listed apart).
 
 ## Not changed
 

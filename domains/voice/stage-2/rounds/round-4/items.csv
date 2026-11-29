@@ -1,0 +1,9 @@
+id,item,from
+ew01,"A month after a session he repeats a subset of its pairs, to measure his own consistency.",written-evaluation.md
+ew02,"At a milestone, a few people who know his voice score a set of clips on a MUSHRA-style scale, with his real take hidden among them.",spoken-evaluation.md
+ew03,"For each pair of generated drafts, the log keeps his choice (A, B, tie or neither), the text he actually sent and a reason class: facts, audience, tone, style, length or taste.",voice-design/data-collection.md
+ew04,An audio LLM judge may compare systems or checkpoints only after its agreement with his choices has been checked on a frozen 50-sentence judging set; it never accepts or rejects a take.,voice-design/spoken.md
+ew05,The ceiling for an authorship score compares his held-out messages with his other messages in the same medium and recipient class; the floor uses his correspondents' messages in the same threads.,written-evaluation.md
+ew06,Each of his judgements is stored with its display order and how long he took.,written-evaluation.md
+ew07,"In blind A/B pairs, played in both orders with ties allowed, he hears a system clip against his own real take and says which sounds more like him saying it.",spoken-evaluation.md
+ew08,"For the accent test, he judges the system's clips on a fixed British word list: BATH/TRAP, LOT, non-rhotic r, T-glottalling, and his own pronunciations from the PLS lexicon.",spoken-evaluation.md

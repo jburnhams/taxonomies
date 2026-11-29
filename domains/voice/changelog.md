@@ -3,7 +3,35 @@
 Every change as a named operation (spec G4), newest day first. The approving agent is
 named on each line (G1); Jonathan can reverse any of them.
 
+## 2026-11-29
+
+- **record** judge pass 3 (`1fc6652`) and stage 2 round 5 (`23a071d`): 2 of 5 drafts shortlisted, both unanimous `jonathan`; the value now has 6 in-area test items, all unanimous (M9, indicative). Proposed by: Claude.
+
+- **record** judge pass 2 (`a87e751`): 3 of 8 revised drafts pass both judges; stage 2 round 4 (`6a4cbb1`): all three shortlisted items unanimous on every facet; `jonathan` at 4 in-area test items. **add** a second probe batch (5 drafts, judge prompt 3, round-5 kit). Proposed by: Claude.
+
+- **record** the first judge pass on the probe drafts (`7032103`): 1 of 9 passed both judges; 7 revised once on their notes, `d06` dropped. **add** judge pass 2 and the stage-2 round-4 rater kit on the 8 revised drafts (M9). Proposed by: Claude.
+
+- **record** stage 3 round 4 (probes, `b0b5183`): 9 of 9 in the area, the 3 mixing items unanimous `mixed-data` (6 test items in all); `gp03` to Unsorted (his A/B choices on generated clips; proposed `real-data`). **record** stage 2 round 3 results. Proposed by: Claude.
+
+- **record** stage 2 round 3 (quoted probes, `b334485`): 6 of 12 in the area (the experiment rows went to generation or elicitation by majority); `jonathan` unanimous on 5 of 12 items, 2 of them in the area. **add** 9 written probe drafts (`stage-2/probes/`) and a judge prompt (M9 steps 2-3). Proposed by: Claude.
+
+- **add** stage 3 round 4: 9 probe items quoted from the design docs (`gp01`-`gp09`; 3 about mixing data, 6 near misses), because `mixed-data` had 3 test items (M9). Proposed by: Claude.
+
+- **add** stage 2 round 3: 12 probe items quoted from voice-research's design docs (`ep01`-`ep12`), to test the `judge` value `jonathan` and the thin `use`, after Jonathan chose "Write probe items first" on the decision card. Picked by hand, so indicative. Proposed by: Claude.
+
 ## 2026-11-28
+
+- **record** stage 3 round 3 (`f8a5c79`): 36 of 40 in the area; Fleiss' κ `method` 0.97, `origin` 0.77; openai-gemini 1.00, 0.73; pass (J23). `mixed-data` thin (3 items over three rounds). Proposed by: Claude.
+
+- **record** stage 2 round 2 (`bb891c3`): 22 of 30 in the area; Fleiss' κ `component` 0.91, `judge` 0.82, `reference` 0.92; openai-gemini 0.93, 0.87, 0.88; pass (J23), 46 in-area test items over two rounds. Gap: no test item used `jonathan` (its 3 items are in the build set; the population is exhausted), `use` has 3; put to Jonathan. **record** stage 3 round 2: `method` 0.89 (pair 0.84), pass; `origin` 0.71, pair 0.59, **fail**. **redefine** (clarified) `origin` and the scope of `others-data` again: model and architecture papers take the data they would be given here; the speech decides, not its captions; rewards not about him are others' data. **add** a fresh set `gf01`-`gf40` (same seeded draw continued) and the round-3 kit. Proposed by: Claude.
+
+- **record** stage 2 round 1 (run on omarchy, `509744e`): 24 of 40 items in the area; Fleiss' κ `component`, `judge` and `reference` 0.95, openai-gemini 0.93, 0.93, 1.00; pass (J23), but below M3's 30 items, so round 2 on the 30 held items. Name test 22 of 25 pass; `identification-test`, `test-case` and `use` stay `candidate`. **record** stage 3 round 1: 31 of 40 in the area; `method` 0.94 (pair 0.91), pass; `origin` 0.57 (pair 0.45), **fail**: one rater read the papers' test sets. Name test 20 of 20 pass. **redefine** (clarified) the `origin` principle and values in `facets.md`, and the scope of `others-data` and `mixed-data` (and the near miss of `others-data`): judge the method as used for Jonathan, not the paper's test set; own outputs used only as negatives leave it `real-data`. **add** the round-2 kits (`stage-2/rounds/round-2/`, 30 items; `stage-3/rounds/round-2/`, 40 items) with a `reference` rule for items that name no comparison. Proposed by: Claude.
+
+- **add** 13 stage-2 terms (`primary-test`, `milestone-test`, `hidden-reference`, `mos-predictor`, `system-level-agreement`, `clip-level-agreement`, `judge-bias`, `position-bias`, `self-preference`, `diagnostic`, `test-case`, `identification-test`, `instruction-following`) and 11 stage-3 terms (`augmentation`, `voice-conversion`, `distillation`, `inference-time-search`, `refinement`, `model-collapse`, `real-to-synthetic-ratio`, `vocoder`, `codec`, `speaker-encoder`, `bake-off`), all `candidate`, from the stage harvests. **Redefine** (clarified) `llm-judge`: audio language models named in the scope; back to `candidate` for the stage-2 name test (M8). Proposed by: Claude.
+
+- **decide** stage 2 facet set A (`component`, `judge`, `reference`), by Jonathan on the decision card (process step 4). **Add** the round-1 kits for stages 2 and 3 (`stage-N/rounds/round-1/`, 40 items each, prompts from `make_stage_prompts.py`, seeds 81-83 and 91-93); **decide** stage 3 facet set A (`method`, `origin`), by Jonathan on the decision card. Proposed by: Claude.
+
+- **add** stages 2 (evaluation) and 3 (generation), after Jonathan said "yes to all" to starting both (process steps 1-5). Each has seeded samples drawn at voice-research `5af9937` by `sample_area.py` (seed 20261128): evaluation 122 items, generation 132. Each also has a harvest made with `count_area.py`, and facet options with a bare-facet test in `facets.md`. Recommended sets: evaluation `component`, `judge`, `reference`; generation `method`, `origin`. Competency questions 14-24. Proposed by: Claude; the facet sets are Jonathan's choice.
 
 - **add** `assisted-message`, `preference-data`, `reward` and `style-instruction` as `candidate`, after
   the research update at voice-research `5af9937` (39 new sources). **Redefine** (clarified, non-breaking)

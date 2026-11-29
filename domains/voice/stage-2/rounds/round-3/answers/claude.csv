@@ -1,0 +1,13 @@
+id,in_area,component,judge,reference,note
+ep01,no,use,any-judge,other-output,"generation comparison (fine-tune vs prompting); judge not named for the pairwise"
+ep02,no,procedure,jonathan,request,"coaching is preparation; forced-choice style identification checked against the requested style"
+ep03,no,use,jonathan,real-reference,"choosing a teacher model is generation; first decision rule is his pairwise choice vs real take"
+ep04,no,use,any-judge,real-reference,"amount of synthetic data is generation; judge for the pairwise not named"
+ep05,yes,use,jonathan,real-reference,"primary outcome; real replies mixed in"
+ep06,yes,test-material,any-judge,real-reference,"unsure: first named is the held-out set, taken as held-out real data"
+ep07,yes,judge-quality,llm-judge,other-output,
+ep08,no,use,any-judge,other-output,"minutes of data per kind is preparation/generation; compared with the previous step"
+ep09,yes,use,llm-judge,other-output,
+ep10,yes,judge-quality,automatic-metric,request,"first named metric is WER, measured against the text"
+ep11,no,use,jonathan,other-output,"example selection is generation; his pairwise choice between arms"
+ep12,yes,use,jonathan,real-reference,

@@ -1,0 +1,6 @@
+id,item,from
+ex01,LLM judges are validated on a human-labelled set of his real-vs-generated pairs before they are used.,written-evaluation.md
+ex02,"For the accent test, he judges pronunciations on a fixed British word list covering BATH/TRAP, LOT, non-rhotic r, T-glottalling and his own pronunciations from the PLS lexicon.",spoken-evaluation.md
+ex03,"He makes a blind pairwise choice between drafts, answering ""which would you rather send?"" with A, B, tie or neither, and his real replies are mixed in as one arm.",written-evaluation.md
+ex04,"Beside the primary test, WER is reported with the en-GB normaliser.",spoken-evaluation.md
+ex05,"A month after a session, he repeats a subset of it to measure his own consistency.",written-evaluation.md

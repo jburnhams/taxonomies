@@ -1,0 +1,9 @@
+id,in_area,component,judge,reference,note
+ew01,yes,judge-quality,jonathan,other-output,
+ew02,yes,procedure,listeners,real-reference,
+ew03,no,procedure,jonathan,other-output,
+ew04,yes,use,llm-judge,other-output,
+ew05,yes,judge-quality,automatic-metric,real-reference,
+ew06,yes,procedure,jonathan,alone,
+ew07,yes,procedure,jonathan,real-reference,
+ew08,yes,test-material,jonathan,request,

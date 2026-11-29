@@ -1,0 +1,13 @@
+id,in_area,component,judge,reference,note
+ep01,yes,use,any-judge,other-output,
+ep02,no,procedure,jonathan,request,Coaching is assessed on his own takes before training
+ep03,yes,use,jonathan,real-reference,
+ep04,yes,use,any-judge,real-reference,
+ep05,yes,use,jonathan,other-output,unsure whether real replies are paired references or mixed-in controls
+ep06,yes,test-material,any-judge,real-reference,
+ep07,yes,judge-quality,llm-judge,other-output,
+ep08,yes,use,any-judge,other-output,
+ep09,yes,use,llm-judge,other-output,
+ep10,yes,judge-quality,automatic-metric,request,WER is the first check named
+ep11,yes,use,jonathan,other-output,
+ep12,yes,use,jonathan,real-reference,

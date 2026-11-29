@@ -51,7 +51,9 @@ round draws from that population.
 | Stage | Covers | Facets | Status |
 |---|---|---|---|
 | 1. Kernel | the words every part uses (voice, take, teacher, student, reference clip, style, synthetic data, held-out set, listening test, LLM judge, ...) and the split into areas | set A (Jonathan 2026-11-27): `area`, `modality`, `trait` ([`facets.md`](./facets.md)) | in use 2026-11-27 after one round; round 2 passed 2026-11-28 |
-| 2+. Areas | one at a time, in the order the repo's work reaches them (J10). Likely first: `evaluation` (most warrant: MOS 189, WER 247, judge 264, metric 151 uses) or `generation` (teacher 223, student 206, fine-tun- 329; after the 2026-11-28 update preference 247, DPO 108, reward 111) | per area | not started |
+| 2. Evaluation | `area` = `evaluation`: how a judgement is made, who judges, what the output is set against ([`stage-2/`](./stage-2/)) | set A `component`, `judge`, `reference` ([`facets.md`](./facets.md#stage-2-evaluation-area)) | started 2026-11-28 (Jonathan: "yes to all"); set A chosen 2026-11-28 |
+| 3. Generation | `area` = `generation`: what is changed to make the output his, and whose data it learns from ([`stage-3/`](./stage-3/)) | set A `method`, `origin` ([`facets.md`](./facets.md#stage-3-generation-area)) | started 2026-11-28; set A chosen 2026-11-28 |
+| 4+. Other areas | `elicitation`, `preparation`, `representation`, `operations`, `governance`, in the order the work reaches them (J10) | per area | not started |
 
 ## Competency questions (stage 1)
 
@@ -70,6 +72,23 @@ Answered from `facets.md` and `glossary.md` alone (T10).
 11. What is the difference between zero-shot cloning, fine-tuning and an adapter?
 12. What is the difference between retrieval, few-shot examples and a style profile for the written voice?
 13. Which words here mean the same as a `prompts` term, and which only look the same?
+
+## Competency questions (stage 2, evaluation)
+
+14. Which evaluations does Jonathan judge himself, and which do other people, LLM judges or metrics judge?
+15. Which judgements set the output against his real take, which against another output, which against what was asked, and which judge it alone?
+16. Which findings are about whether a judge can be trusted, and which about what a result is allowed to decide?
+17. What is the difference between system-level and clip-level agreement, and which judges are trusted only at system level?
+18. What is the primary test, and how does it differ from a listening test and a milestone test?
+19. What is the difference between a held-out set and a test case?
+
+## Competency questions (stage 3, generation)
+
+20. Which methods change only the model's input, which train its weights on his data, and which train it on choices or scores?
+21. Which findings are about making or mixing training data, and whose data does each use?
+22. What is the difference between augmentation, voice conversion and synthetic data?
+23. What is the difference between a reward, preference data and a style instruction?
+24. What is the difference between fine-tuning, partial fine-tuning, an adapter and distillation?
 
 ## Out of scope
 

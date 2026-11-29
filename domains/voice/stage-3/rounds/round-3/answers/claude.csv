@@ -1,0 +1,41 @@
+id,in_area,method,origin,note
+gf01,yes,input,others-data,"unsure: style class texts are sentiment/emotion sets, not his"
+gf02,yes,input,real-data,
+gf03,yes,weights,real-data,
+gf04,yes,weights,real-data,
+gf05,no,input,others-data,"unsure: evaluation item, no method fits"
+gf06,yes,data,synthetic-data,"unsure: editing by instruction could be input"
+gf07,yes,weights,others-data,
+gf08,yes,input,others-data,"unsure: prebuilt voices, not his clip; tags lean representation"
+gf09,yes,input,real-data,
+gf10,yes,data,synthetic-data,
+gf11,yes,weights,real-data,
+gf12,yes,input,real-data,
+gf13,yes,architecture,real-data,
+gf14,yes,data,mixed-data,"unsure: budget split across speakers, could be others-data"
+gf15,yes,preference,real-data,"unsure: simulated GPT-4o users could make it others-data"
+gf16,yes,input,real-data,
+gf17,no,input,real-data,"evaluation harness; generation scripts are its first part"
+gf18,yes,architecture,real-data,
+gf19,yes,input,real-data,
+gf20,yes,input,real-data,
+gf21,yes,input,real-data,
+gf22,yes,data,others-data,"unsure: pipeline could be preparation"
+gf23,yes,input,real-data,
+gf24,yes,weights,real-data,
+gf25,yes,weights,real-data,
+gf26,yes,input,real-data,
+gf27,yes,input,real-data,
+gf28,yes,weights,real-data,
+gf29,yes,input,real-data,
+gf30,yes,weights,real-data,
+gf31,yes,data,others-data,
+gf32,yes,architecture,real-data,
+gf33,no,architecture,synthetic-data,"unsure: governance item, no method fits"
+gf34,no,input,others-data,"unsure: evaluation item, no method fits"
+gf35,yes,input,real-data,
+gf36,yes,weights,real-data,
+gf37,yes,weights,real-data,
+gf38,yes,input,real-data,
+gf39,yes,architecture,real-data,
+gf40,yes,architecture,real-data,

@@ -2,7 +2,85 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-11-29
+
+**Voice taxonomy: `jonathan` covered by probes; M9 asks for more near misses (branch `claude/project-thread-h8atpn`, PR #35)**.
+
+- `domains/voice/stage-2/rounds/round-5/results.md`: **new**.
+- `domains/voice/facets.md`: `judge` agreement line names the probe rounds.
+- `design/method-v1.1.md`: M9 step 2 asks for half the drafts to be near misses, after only 1 of 5 survived the judges in its first use.
+- `domains/voice/changelog.md`: the operation.
+
+**Voice taxonomy: written probe round 4 and a second batch (branch `claude/project-thread-h8atpn`, PR #35)**.
+
+- `domains/voice/stage-2/rounds/round-4/results.md`: **new**.
+- `domains/voice/stage-2/probes/drafts-2.csv`, `judge-prompt-3.md`, `domains/voice/stage-2/rounds/round-5/`: **new**.
+- `domains/voice/changelog.md`: the operations.
+
+**Voice taxonomy: probe drafts revised after the judges (branch `claude/project-thread-h8atpn`, PR #35)**.
+
+- `domains/voice/stage-2/probes/`: `shortlist.md`, `revised.csv` and `judge-prompt-2.md` (**new**).
+- `domains/voice/stage-2/rounds/round-4/`: **new** rater kit on the revised drafts.
+- `domains/voice/changelog.md`: the operations.
+
+**Voice taxonomy: results of the quoted probe rounds (branch `claude/project-thread-h8atpn`, PR #35)**.
+
+- `domains/voice/stage-2/rounds/round-3/results.md`, `stage-3/rounds/round-4/results.md`: **new**.
+- `domains/voice/facets.md`: `gp03` to `origin`'s Unsorted line.
+- `domains/voice/changelog.md`: the operations.
+
+**Voice taxonomy: written probes for `jonathan` (branch `claude/project-thread-h8atpn`, PR #35)**. The quoted probes left `jonathan` at 2 in-area items, so drafts are written and sent to two judges, as M9 says.
+
+- `domains/voice/stage-2/probes/`: **new** drafts, judge prompt and README.
+- `domains/voice/changelog.md`: the operation.
+
+**Voice taxonomy: probe items for `mixed-data` (branch `claude/project-thread-h8atpn`, PR #35)**. M9 applied to stage 3's thin value.
+
+- `domains/voice/stage-3/rounds/round-4/`: **new** kit, 9 quoted items.
+- `domains/voice/changelog.md`: the operation.
+
+**Method: probe items for thin values (M9, J34) (branch `claude/project-thread-h8atpn`, PR #35)**. Jonathan asked that writing probe items be standard wherever a value is untested, with several LLM judges to refine and shortlist them.
+
+- `design/method-v1.1.md`: **new** M9. Values with fewer than five test items get probes: quoted from outside the population first, then written (a third near misses), scored by two judges from other families without seeing the facets, and rated as an indicative probe round.
+- `design/decisions.md`: J34.
+
+**Voice taxonomy: probe items for the evaluation stage (branch `claude/project-thread-h8atpn`, PR #35)**. Jonathan chose to test the `jonathan` judge value with probe items before accepting stage 2.
+
+- `domains/voice/stage-2/rounds/round-3/`: **new** kit, 12 items quoted from the design docs.
+- `domains/voice/changelog.md`: the operation.
+
 ## 2026-11-28
+
+**Voice taxonomy: stage 3 round 3 passes (branch `claude/project-thread-h8atpn`, PR #35)**. The third round, on 40 fresh items, passes on both facets after the second `origin` revision.
+
+- `domains/voice/stage-3/rounds/round-3/results.md`: **new**.
+- `domains/voice/facets.md`, `changelog.md`: agreement lines and the operation.
+
+**Voice taxonomy: round 2 of stages 2 and 3, and a stage-3 round 3 (branch `claude/project-thread-h8atpn`, PR #35)**. Round 2 ran on omarchy. Evaluation passes again; generation's `origin` misses the pair threshold by 0.01 and goes to a third round on fresh items.
+
+- `domains/voice/stage-2/rounds/round-2/results.md`, `stage-3/rounds/round-2/results.md`: **new**.
+- `domains/voice/facets.md`, `glossary.md`, `make_stage_prompts.py`: agreement lines; one more `origin` rule (model and architecture papers, captions, rewards).
+- `domains/voice/sample_area.py`, `stage-3/items.csv`, `stage-3/samples.md`: a fresh set of 40 by the same seeded draw; earlier sets unchanged.
+- `domains/voice/stage-3/rounds/round-3/`: **new** kit.
+- `domains/voice/changelog.md`: the operations.
+
+**Voice taxonomy: round 1 of stages 2 and 3, and round-2 kits (branch `claude/project-thread-h8atpn`, PR #35)**. Round 1 ran on omarchy for both stages. Evaluation passes on every facet but has only 24 in-area items, so it needs a second round; generation's `origin` fails and is redefined.
+
+- `domains/voice/stage-2/rounds/round-1/results.md`, `name-test/results.md`, and the same for `stage-3`: **new**. Scores, disagreements and name-test outcomes.
+- `domains/voice/facets.md`: agreement lines for `component`, `judge`, `reference`, `method` and `origin`; the `origin` principle and values now judge the method as used for Jonathan, not the paper's test set.
+- `domains/voice/glossary.md`: scope of `others-data` and `mixed-data`, and the near miss of `others-data`, take the same edge.
+- `domains/voice/make_stage_prompts.py`: the stage-3 `origin` rule, and a stage-2 `reference` rule for items that name no comparison.
+- `domains/voice/stage-2/rounds/round-2/`, `stage-3/rounds/round-2/`: **new** kits on the held items (30 and 40).
+- `domains/voice/changelog.md`: the operations.
+
+**Voice taxonomy: start stages 2 (evaluation) and 3 (generation) (branch `claude/project-thread-h8atpn`)**. Jonathan asked for both stages to start. Each has samples, a term harvest and facet options with a bare-facet test, ready for his choice of facets.
+
+- `domains/voice/sample_area.py`, `count_area.py`: **new**. Seeded area samples and word counts at voice-research `5af9937`.
+- `domains/voice/stage-2/`, `stage-3/`: **new**. `items.csv`, `samples.md` and `harvest.md` for each.
+- `domains/voice/facets.md`: stage 2 sets A-C (A: `component`, `judge`, `reference`) and stage 3 sets A-C (A: `method`, `origin`), each with a 12-item bare-facet test.
+- `domains/voice/scope.md`, `changelog.md`: stage rows, and competency questions 14-24.
+- Jonathan chose set A for both stages. `domains/voice/stage-2/rounds/round-1/`, `stage-3/rounds/round-1/`: **new** round-1 kits, made by `make_stage_prompts.py` (**new**).
+- `domains/voice/glossary.md`: 24 `candidate` stage terms (13 evaluation, 11 generation); `llm-judge` scope names audio judges and goes back to `candidate` (M8).
 
 **Voice taxonomy: update for the new research (branch `claude/project-thread-h8atpn`)**. Jonathan pointed to the research pass that added 39 sources to voice-research (PR #4, `5af9937`). The facets still sort every new source, and four new concepts enter as `candidate`.
 
