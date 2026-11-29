@@ -1,0 +1,109 @@
+# Recommending taxonomy: facets
+
+**In one line**: three options for the questions that sort every source and finding in recommending-research.
+The recommendation is set A, which asks which part of the engine an item is about, which use it applies to,
+and what kind of evidence stands behind it. Waiting for Jonathan's choice (process step 4).
+
+**In plain words**: a facet is a question you can ask of any item, with a short list of answers. With set A you
+could find, for example, "every finding about exploration that applies to elearning and was shown only in
+simulation". The research pass and the designs most often need that kind of question. Stage 1 only needs facets
+that work across the whole repo. The elearning and media stages get finer ones later (proposal M1).
+
+**Status**: options, 2026-11-29. No glossary entries are written until a set is chosen.
+
+## How these were found
+
+- **Compared unlike items** (constant comparison) in the build sample (60 items drawn by [`sample.py`](./sample.py); `samples.md` with the item text is held back until Jonathan agrees the private repo's text may be copied here, as he did for `learning`):
+  - a dataset's random exposures (`b26`);
+  - a Flashtap update rule (`b28`);
+  - an xAPI statement (`b18`);
+  - the BBC's editorial review (`b05`);
+  - a regret bound (`b10`).
+
+  Each of these is about one part of the engine, applies to one use or to all, and rests on a different kind of
+  evidence: a live test, a public dataset, a classroom study, a simulation, theory, a description, or our own
+  proposal.
+- **Reused the scope's competency questions**: CQ1 gives `area`, CQ2 gives `evidence` and CQ3 gives `use`
+  ([scope.md](./scope.md)). The values of `area` follow the research agenda's questions Q1-Q14, grouped, and the
+  framework's chapters 4-13.
+- **Checked against general categories** (OBO Foundry Table 1):
+  - `area` is a process, the part of the engine's work;
+  - `use` is a role, the application;
+  - `evidence` is a quality of the item.
+- **Tried on the build sample**: one sorter, not a round. Every item took one value of each facet. The counts are
+  in the tables below. In a first try, a single `selection` value took 18 of 60 items, so it was split into
+  `selection` and `planning`.
+
+## Set A (recommended): area, use, evidence
+
+### Area (`area`)
+
+- **Question**: which part of the engine is it about?
+- **Principle**: the part of the engine that would change if the item were acted on.
+- **Values** (build-sample count in brackets):
+  - `signals` (4): what observations mean: implicit feedback, exposure and examination, duration, position, evidence weights.
+  - `representation` (4): how items and people are described: embeddings, entities, external graphs, profiles, retrieval indexes.
+  - `prediction` (5): outcome models: acceptance, engagement, fulfilment, delayed outcomes, the model ladder and baselines.
+  - `selection` (10): choosing now: the scoring rule, ranking, slates, diversity, page composition.
+  - `planning` (8): choosing with the future in mind: instrumental value, sequences, lookahead, RL.
+  - `exploration` (4): trying the uncertain: bandits, Thompson sampling, eligible sets, propensities as an explorer's output.
+  - `values` (4): what the application wants beyond engagement: desirability, lambda, guardrails, editorial and survey input.
+  - `evaluation` (12): telling whether it works: offline protocol, off-policy estimates, online designs, simulators.
+  - `records` (8): what is logged and in what format: decision and exposure records, event standards, datasets.
+  - `governance` (1): law, children's safeguards, privacy, minimisation.
+
+### Use (`use`)
+
+- **Question**: which use does it apply to?
+- **Principle**: the application where acting on it would change something.
+- **Values**:
+  - `elearning` (15): choosing a learner's next activity, Flashtap first.
+  - `media` (18): video and audiobook libraries.
+  - `any` (27): the engine in general.
+
+### Evidence (`evidence`)
+
+- **Question**: what kind of evidence stands behind it?
+- **Principle**: the strongest support the item itself reports, taking the item as written. For a source, this is
+  its own method. For a finding, it is the method behind the claim.
+- **Values**:
+  - `live-test` (6): an online test on a production platform, which is the authors' claim for that platform.
+  - `public-data` (12): offline results on a public dataset or benchmark.
+  - `small-study` (7): a classroom, lab or small user study with real people.
+  - `simulation` (2): results from a simulator only.
+  - `theory` (5): a proof, derivation or textbook argument.
+  - `account` (7): a description, specification or position with no data, such as a standard, a blog post or an essay.
+  - `proposal` (21): our own decision, experiment or open question.
+
+### Checks
+
+- **Mutual exclusivity**:
+  - A finding that cites both a live test and a dataset takes the strongest support it states, which is the live test.
+  - "Exploration" in a slate takes `exploration`.
+- **Independence**: all three facets vary across one another in the build sample. For example, `evaluation`
+  items include all three uses and five of the evidence values.
+- **Counts**: no facet has more than ten values, so test T6 is met.
+
+## Set B: set A plus `stance`
+
+Set B adds a fourth facet, `stance` (`finding`, `decision`, `experiment`, `correction`, `open`), to say what an
+item does.
+
+- **For**: it answers "every correction to the framework" or "every open question about slates" directly.
+- **Against**: the heading an item sits under already says this (Evidence, For us, Corrections, Open), so a
+  script can settle it and raters add nothing. It also needs an extra value for sources.
+
+## Set C: area as framework sections
+
+Set C replaces `area` with the framework chapter the item bears on (§4 data model through §13 evaluation).
+
+- **For**: an item is placed straight against Jonathan's document.
+- **Against**: it ties the taxonomy to framework v0.1, which our design already reorders. Several chapters hold
+  two or more areas: §9 holds cold start, adaptation, exploration and policy control. A change to the framework
+  would mean sorting every item again.
+
+## Recommendation
+
+Set A. Each facet answers a competency question (1: `area`, 2: `evidence`, 3: `use`), every value occurred in
+the build sample, and none needs more than ten values. Set B's `stance` is better as a field `sample.py` fills
+in from the heading. Set C's mapping to the framework is better kept as a note on each `area` value.

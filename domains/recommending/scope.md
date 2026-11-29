@@ -30,9 +30,9 @@ Built with the method in [`design/process.md`](../../design/process.md) (version
   recommending-research and Flashtap. Where they conflict, Jonathan's reading wins.
 - **Owner**: Jonathan. Agents approve changes that pass T1-T6 with a logged reason; Jonathan reviews
   [`changelog.md`](./changelog.md) and can veto (J8, spec G1).
-- **Status**: `draft`, 2026-11-29. Steps 0, 1 and 3 started (this file, [`harvest.md`](./harvest.md), from
-  the framework document alone). Step 2 (samples) waits for the first source writeups, so items include
-  sources and findings as in `learning`; then step 4 (facet options, for Jonathan to choose).
+- **Status**: `draft`, 2026-11-29. Steps 0 to 3 done (this file, the samples drawn by [`sample.py`](./sample.py),
+  [`harvest.md`](./harvest.md)); step 4 has three facet options in [`facets.md`](./facets.md) for Jonathan to
+  choose from.
 
 ## Step 0: start, and reuse
 
