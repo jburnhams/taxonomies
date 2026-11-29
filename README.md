@@ -66,6 +66,8 @@ Changes for large domains are proposed in
 - [`domains/learning/`](./domains/learning/scope.md): `jburnhams/learning-research` (early years to KS1
   curriculum, learning science and adaptive learning, for Flashtap), stage 1 started 2026-11-29: facet set A chosen,
   51 glossary candidates, round 1 next.
+- [`domains/recommending/`](./domains/recommending/scope.md): `jburnhams/recommending-research` (an adaptive,
+  desirability-guided recommender for video, audiobooks and elearning), started 2026-11-29: scope and a first harvest.
 
 ## Domains and the explorer site
 

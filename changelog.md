@@ -4,6 +4,9 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-29
 
+**Recommending: samples drawn, facet options (branch `claude/project-thread-118554`).** `domains/recommending/sample.py` and `facets.md` **new** (sets A, B, C; A recommended). See `domains/recommending/changelog.md`.
+
+**Start the recommending domain (branch `claude/project-thread-118554`).** Jonathan asked for recommending-research to use this process. `domains/recommending/` **new**: `scope.md` (steps 0-1, three stages, 13 competency questions), `harvest.md` (first pass over the framework document: 10 synonym sets, 11 homonyms), and placeholder `glossary.md`, `requests.md`, `map.md`, `changelog.md`. `README.md` lists the domain. `.github/ISSUE_TEMPLATE/term-request.yml`: `learning` and `recommending` added to the domain list (`learning` was missing).
 **Learning round 3 scored, written probe drafts (branch `claude/project-thread-s4pqve`).** The quoted items fill science, oral language and older pupils; 30 written drafts go to three judges for practice, engagement, compliance and adult. See `domains/learning/changelog.md`.
 
 **Learning probe round kit (branch `claude/project-thread-s4pqve`).** 37 quoted items from learning-research's later-key-stage sources, for the seven thin values. See `domains/learning/changelog.md`.
