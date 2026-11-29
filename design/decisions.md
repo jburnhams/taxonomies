@@ -50,6 +50,7 @@ while it is open. J14 was decided the same day (table above).
 | J25 | Rules for a rater run through an agent CLI (empty folder, read-only, record CLI and model) | Yes (M6) | spec T8 ("using only"); reasoning | process step 8 |
 | J26 | An item is a heading plus its opening text; raters sort the mechanism | Yes (M7) | Denton §2.3 step 4; the prompts bare-facet test | process steps 2, 5 |
 | J33 | Each stage keeps a term backlog, revises earlier entries by G4 operations, and retests what it changed | Yes (M8), asked for by Jonathan 2026-11-27 | Z39.19 §11.3.1, §11.3.1.1, §11.3.1.3; Denton §2.3 step 7 | process steps 3, 10; spec §1 |
+| J34 | A facet value with fewer than five test items gets probe items: quoted first, then written, refined and shortlisted by two LLM judges blind to the facets, rated as an indicative probe round | Yes (M9), asked for by Jonathan 2026-11-29 ("should be standard"); the procedure details are proposed | spec T8 ("every value used"); M3; reasoning | process step 8; spec T8 |
 
 ## Can wait until it comes up
 

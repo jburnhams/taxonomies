@@ -1,4 +1,4 @@
-# Voice stage-2, round 3: probe items for the `jonathan` value
+# Voice stage-2, round 3: probe items for the `jonathan` value (M9)
 
 **In one line**: the same three raters sort 12 probe items, quoted from voice-research's
 design docs, so that the `judge` value `jonathan` (and the thin `component` value `use`) is
