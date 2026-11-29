@@ -1,0 +1,6 @@
+id,faithful,plain,ambiguous,rewrite,note
+n01,yes,no,1,"Jonathan chooses which of two replies he would rather send without knowing where they came from, can answer “tie” or “neither”, and sometimes sees one of his real replies in the pair.","Jonathan clearly makes the choice, but “one arm” makes a simple comparison sound technical."
+n02,yes,yes,1,,The timing and purpose of the repeat are both explicit.
+n03,yes,yes,1,,The technical terms name features on the word list and the sentence says who listens and judges.
+n04,no,yes,2,"To check the LLM judges, the researchers compare their choices with human labels on pairs of replies, one written by Jonathan and one generated.","The passage specifies how the judges are checked, but “before they are used” adds a timing rule."
+n05,yes,no,2,"Alongside the main test, the repo reports word error rate using the en-GB normaliser.","“WER is reported” leaves the reader to unpack the acronym to see what is being measured."
