@@ -2,6 +2,11 @@
 
 ## 2026-11-29
 
+**Round 2 scored (branch `claude/project-thread-s4pqve`).** Round 2 ran on omarchy on the held-out sample (answers `645aac3`).
+- `rounds/round-2/results.md` **new**: J23 passes on all four facets (Fleiss' κ 0.93 area, 0.94 subject, 0.94 authority, 0.83 population; openai-gemini 0.92, 0.91, 0.92, 0.80). `h22` goes to Unsorted. Across both rounds, seven values have fewer than five items: practice, engagement, governance, oral-language, science, school-age and adult.
+- `rounds/round-2/name-test/results.md` **new**: 5 of 8 labels pass, and 51 of 54 pass across the glossary (94%).
+- `glossary.md`: `research` gets its old label back (correction: "primary research", from round 1, missed with both readers). `statute` gains a near miss for another country's statutory standards (`h15`).
+
 **Round 1 scored; relabels and T10 terms; round 2 kit (branch `claude/project-thread-s4pqve`).** Round 1 ran on omarchy (answers `2cf8374`).
 - `rounds/round-1/results.md` **new**: J23 passes on all four facets (Fleiss' κ 0.96 area, 0.85 subject, 0.98 authority, 0.91 population; openai-gemini 0.97, 0.84, 0.97, 0.90). Nothing Unsorted. Ten values have fewer than five items and `science` has none.
 - `rounds/round-1/name-test/results.md` **new**: 46 of 51 labels pass (90%).
