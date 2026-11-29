@@ -62,6 +62,9 @@ D=[
 ("d28","near","adult","L1","Of the 317 spacing experiments, 85% were with young adults and 29 comparisons with preschool children, and none tested children over long intervals.","papers/cepeda-2006-distributed-practice","L1","85% young adults, 29 preschool comparisons, no long-interval child data"),
 ("d29","near","adult","L6","Half-life regression without per-word features gave 12.0% more next-day activity across 3.3 million Duolingo learners.","papers/settles-2016-half-life-regression","L6","the version without per-word features gave +12.0% next-day activity across 3.3M learners"),
 ("d30","near","adult","L6","FSRS-6 has 21 parameters, and its default first stabilities run from 0.21 to 8.30 days.","repos/fsrs-algorithm-wiki","L6","FSRS-6 has 21 parameters, default first stabilities 0.21-8.30 days"),
+# second batch (review, 2026-11-29): two more near misses, so near misses are half (16 of 32)
+("d31","near","engagement","L3","In ICAP's order, interactive beats constructive, constructive beats active and active beats passive, and tapping one answer is active.","papers/chi-2014-icap","L3","ICAP: Interactive > Constructive > Active > Passive; tapping one answer is Active"),
+("d32","near","governance","L8","Competence, autonomy and relatedness support a learner's own wish to play, and controlling settings undermine it.","papers/ryan-2000-sdt","L8","Competence, autonomy and relatedness support intrinsic motivation; controlling contexts undermine it"),
 ]
 SRC={"K":"papers/kornell-2008-spacing-induction/README.md","R":"papers/reddy-2016-unbounded-learning/README.md"}
 w=csv.writer(sys.stdout,lineterminator="\n")

@@ -2,6 +2,11 @@
 
 ## 2026-11-29
 
+**Probe review fixes (branch `claude/project-thread-s4pqve`, PR #46).** Codex review.
+- `probes/make_drafts.py`, `probes/drafts.csv`, `probes/judge-prompt.md`: two more near misses (`d31` ICAP, `d32` self-determination theory), so near misses are 16 of 32, the half M9 asks for (correction: the first batch had 14 of 30).
+- `probes/quote.py`: a finding that is a light edit of one in the same doc at `d6e1959` (difflib ratio ≥ 0.8) is no longer counted as new. `quoted.csv` is unchanged (37 items). Before the fix, rewording one old bullet in a test copy added a 38th item; with the fix it does not.
+- `probes/README.md`, `scope.md`: counts.
+
 **Round 3 scored; written probe drafts (branch `claude/project-thread-s4pqve`).** Round 3 ran on omarchy (answers `732e089`).
 - `rounds/round-3/results.md` **new**: Fleiss' κ 0.97 area, 0.71 subject, 0.88 authority, 0.95 population (indicative). `science` goes from 0 to 27 items, `oral-language` 4 to 8, `school-age` 4 to 13. `practice`, `engagement`, `governance` and `adult` gain none. Every `subject` split is science against cross-subject.
 - `rounds/round-3/make_prompts.py`: reads the glossary and facets at its kit commit (`1e2b363`). The archived prompts are unchanged.

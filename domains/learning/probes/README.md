@@ -2,7 +2,7 @@
 
 **In one line**: values that stayed under five items get probes. Round 3 rated the 37 items
 quoted from learning-research (step 1). It filled `science`, `oral-language` and
-`school-age` but gave nothing to `practice`, `engagement`, `governance` or `adult`, so 30
+`school-age` but gave nothing to `practice`, `engagement`, `governance` or `adult`, so 32
 drafts are written here for those four (step 2). Three judges score them (step 3) and the
 shortlist goes to probe round 4.
 
@@ -15,19 +15,19 @@ shortlist goes to probe round 4.
 ## Step 2: written drafts
 
 - [`make_drafts.py`](./make_drafts.py) writes [`drafts.csv`](./drafts.csv) from learning-research
-  `c1a68ff` and fails if a quoted passage is not in the file it names. Drafted by Claude.
+  `c1a68ff`. `d31` and `d32` were added after review to bring the near misses to half and fails if a quoted passage is not in the file it names. Drafted by Claude.
 - Columns: `id`, `kind` (`target` or `near`), `target` (the value a target is written for, or
   the value a near miss sits next to), the draft (written as a topic-doc finding, with its
   [doc / heading]), `from`, `cites` and `source_passage`. `kind` and `target` are never
   shown to the judges or raters.
-- 16 targets and 14 near misses (47%), about three times the six items needed (practice 1,
+- 16 targets and 16 near misses (half, as M9 asks), about five times the six items needed (practice 1,
   engagement 1, governance 1, adult 3):
 
 | Value | Targets | Near misses, and the neighbour they belong to |
 |---|---|---|
 | `practice` | 4: testing effect, spacing, fixed vs expanding gaps, interleaving | 4: a forgetting model (`learner-model`), review rate and RL policies (`sequencing`), multiple-choice lures (`instruction`) |
-| `engagement` | 4: tangible rewards, competition in games, choice, the score | 3: feedback and praise, spoken words for pre-readers (`instruction`), the ICO on stopping (`governance`) |
-| `governance` | 4: profiling, WCAG targets, WHO screen time, data privacy law | 3: distracting free apps, cheers, an adult beside the child (`engagement`) |
+| `engagement` | 4: tangible rewards, competition in games, choice, the score | 4: feedback and praise, spoken words for pre-readers, ICAP's order (`instruction`), the ICO on stopping (`governance`) |
+| `governance` | 4: profiling, WCAG targets, WHO screen time, data privacy law | 4: distracting free apps, cheers, an adult beside the child, self-determination theory (`engagement`) |
 | `adult` | 4: spacing gaps (1,354 adults), repeated retrieval (college students), interleaved painters (undergraduates), the Leitner arrival rate (Mechanical Turk workers) | 4: praise in children and students, the spacing literature's ages (`mixed-age`); Duolingo learners, FSRS parameters (`unstated`) |
 
 ## Step 3: judges and shortlist
