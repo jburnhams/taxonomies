@@ -5,6 +5,8 @@ named on each line (G1); Jonathan can reverse any of them.
 
 ## 2026-11-29
 
+- **record** stage 3 round 4 (probes, `b0b5183`): 9 of 9 in the area, the 3 mixing items unanimous `mixed-data` (6 test items in all); `gp03` to Unsorted (his A/B choices on generated clips; proposed `real-data`). **record** stage 2 round 3 results. Proposed by: Claude.
+
 - **record** stage 2 round 3 (quoted probes, `b334485`): 6 of 12 in the area (the experiment rows went to generation or elicitation by majority); `jonathan` unanimous on 5 of 12 items, 2 of them in the area. **add** 9 written probe drafts (`stage-2/probes/`) and a judge prompt (M9 steps 2-3). Proposed by: Claude.
 
 - **add** stage 3 round 4: 9 probe items quoted from the design docs (`gp01`-`gp09`; 3 about mixing data, 6 near misses), because `mixed-data` had 3 test items (M9). Proposed by: Claude.
