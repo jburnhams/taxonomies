@@ -4,6 +4,11 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-29
 
+**Voice taxonomy: probe items for `mixed-data` (branch `claude/project-thread-h8atpn`, PR #35)**. M9 applied to stage 3's thin value.
+
+- `domains/voice/stage-3/rounds/round-4/`: **new** kit, 9 quoted items.
+- `domains/voice/changelog.md`: the operation.
+
 **Method: probe items for thin values (M9, J34) (branch `claude/project-thread-h8atpn`, PR #35)**. Jonathan asked that writing probe items be standard wherever a value is untested, with several LLM judges to refine and shortlist them.
 
 - `design/method-v1.1.md`: **new** M9. Values with fewer than five test items get probes: quoted from outside the population first, then written (a third near misses), scored by two judges from other families without seeing the facets, and rated as an indicative probe round.
