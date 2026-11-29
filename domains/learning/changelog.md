@@ -10,6 +10,7 @@
   - `cross-subject` gains a near miss for two subjects named; `unstated` gains a scope note that headings do not name learners.
   - T10: **test**, **probe** and **affect** are added as `candidate`, "learning goal" becomes an alias of `curriculum-objective`, and `key-stage` says the EYFS is not a key stage.
   - The veto list is updated.
+- `rounds/round-1/make_prompts.py`: reads the glossary and facets at the kit commit (`12acbe3`), so a rerun reproduces the archived prompts (review).
 - `rounds/round-2/` **new**: kit on the held-out sample `h01`-`h45` (seeds 71-73; `subject` exempt from the first-named rule) and an 8-label name test.
 - T10, from `facets.md` and `glossary.md`: Q1 is answered by `area`, Q2 by `authority` and Q3 by `population`. Q4 is answered by `skill`, `curriculum-objective` (with "learning goal") and `item`, and Q5 by `key-stage`, `phonics-phase` and `difficulty-step`. Q6 is answered by `mastery-learning`, `teaching-for-mastery`, `learner-state` and `mastery-threshold`, and Q7 by `assessment`, `test`, `probe`, `attempt` and `item`. Q8 is answered by `prerequisite`, `progression` and `learning-trajectory`, Q9 by `retrieval-practice`, `spaced-practice` and `interleaving`, and Q10 by `learner-model`, `knowledge-tracing` and `item-response-theory`. Q11 is answered by `engagement` (motivation) and `affect`, whose scope says what software can see. Q12 is answered by `governance` (compliance) and Q13 by `map.md`.
 
