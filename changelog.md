@@ -4,6 +4,8 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-29
 
+**Start the recommending domain (branch `claude/project-thread-118554`).** Jonathan asked for recommending-research to use this process. `domains/recommending/` **new**: `scope.md` (steps 0-1, three stages, 13 competency questions), `harvest.md` (first pass over the framework document: 10 synonym sets, 11 homonyms), and placeholder `glossary.md`, `requests.md`, `map.md`, `changelog.md`. `README.md` lists the domain. `.github/ISSUE_TEMPLATE/term-request.yml`: `learning` and `recommending` added to the domain list (`learning` was missing).
+
 **Learning round 1 scored, round 2 kit (branch `claude/project-thread-s4pqve`).** Round 1 passes J23 on all four facets and T9 at 90%. Five values are relabelled and three T10 terms added. See `domains/learning/changelog.md`.
 
 **Learning round 1 kit (branch `claude/project-thread-s4pqve`).** `domains/learning/rounds/round-1/` **new**: 45 items, three shuffled rater prompts and the 51-label name test; Jonathan confirmed item text may be public, as for voice. See `domains/learning/changelog.md`.
