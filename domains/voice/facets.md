@@ -377,7 +377,7 @@ still apply.
   - `mixed-data`: the item is about combining them: ratios, real plus synthetic, collapse,
     how much of a fixed total comes from the target speaker.
 - **Order**: his, a model's, other people's; the mix last.
-- **Unsorted**: none yet.
+- **Unsorted**: [`gp03`](./stage-3/rounds/round-4/items.csv) (his A/B choices on generated clips kept as preference data), 2026-11-29: real-data / synthetic-data / synthetic-data. The edge (his choices between two model outputs) is open: the choices are his, the clips are not. Proposed answer for the next round: `real-data`, as the `preference-data` entry calls them his. Probe round 4 otherwise put all 3 `mixed-data` items unanimous (6 test items in all).
 - **Agreement**: Fleiss' κ 0.77, openai-gemini 0.73; 2026-11-28, round 3, 36 in-area items, same raters ([results](stage-3/rounds/round-3/results.md)). Failed rounds 1 (0.57, 0.45) and 2 (0.71, 0.59) before the rule "judge the method as used for Jonathan". `mixed-data` is thin (3 items, none in round 3).
 
 ### Set B: method, origin, model

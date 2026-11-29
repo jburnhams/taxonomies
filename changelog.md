@@ -4,6 +4,12 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-29
 
+**Voice taxonomy: results of the quoted probe rounds (branch `claude/project-thread-h8atpn`, PR #35)**.
+
+- `domains/voice/stage-2/rounds/round-3/results.md`, `stage-3/rounds/round-4/results.md`: **new**.
+- `domains/voice/facets.md`: `gp03` to `origin`'s Unsorted line.
+- `domains/voice/changelog.md`: the operations.
+
 **Voice taxonomy: written probes for `jonathan` (branch `claude/project-thread-h8atpn`, PR #35)**. The quoted probes left `jonathan` at 2 in-area items, so drafts are written and sent to two judges, as M9 says.
 
 - `domains/voice/stage-2/probes/`: **new** drafts, judge prompt and README.
