@@ -1,0 +1,13 @@
+id,in_area,component,judge,reference,note
+ep01,no,use,jonathan,other-output,
+ep02,no,procedure,jonathan,request,
+ep03,no,use,jonathan,real-reference,
+ep04,no,use,jonathan,real-reference,
+ep05,yes,use,jonathan,other-output,
+ep06,yes,test-material,any-judge,alone,
+ep07,yes,judge-quality,llm-judge,other-output,
+ep08,no,use,jonathan,other-output,
+ep09,yes,use,llm-judge,other-output,
+ep10,yes,judge-quality,automatic-metric,request,
+ep11,no,procedure,jonathan,other-output,
+ep12,yes,use,jonathan,real-reference,
