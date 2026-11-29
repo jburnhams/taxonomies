@@ -1,0 +1,112 @@
+# Learning taxonomy: facets
+
+**In one line**: four proposed sorting questions for every source and finding in learning-research (which part
+of the work, which subject, how much authority, and which learners), offered as set A with two alternatives,
+for Jonathan to choose (process step 4).
+
+**In plain words**: a facet is a question you can ask of any item, with a short list of answers. With set A you
+could find, for example, "every research finding about practice that was tested on children of Flashtap's
+ages", which is the question a design doc most often needs. Stage 1 only needs facets that work across the
+whole repo; the curriculum and adaptive-learning areas get finer ones in stages 2 and 3 (proposal M1).
+
+**Status**: proposal, 2026-11-29. No set is chosen; no glossary entries are written for the values until one
+is (T6 then checks them).
+
+## How these were found
+
+- **Compared unlike items** (constant comparison) in the build sample: a curriculum's times-table placement
+  (`b19`), a scheduler's memory model (`b35`), WHO's screen-time limit (`b37`), a rule for report wording
+  (`b55`) and a reading meta-analysis (`b02`). Each is about one part of the work (what is learned, how it is
+  practised, how software chooses, safety); each is about a subject or about none; each has a different
+  standing (law, advice, research, our own proposal); and the research ones differ most in who was studied.
+- **Reused the repo's own questions**: the agenda's areas C and L and its questions C1-C10, L1-L12 give the
+  area values; the source folders (`curricula/`, `guidance/`, `reviews/`, `papers/`, `specs/`) give the
+  authority values; CLAUDE.md's rule that an effect size is "the authors' claim for their population" and
+  competency question 3 give the population facet.
+- **Checked against general categories** (OBO Foundry Table 1): `area` is a part of the work, `subject` a
+  thing (the content), `authority` a quality of the item, `population` a role (who was studied).
+- **Tried on the build sample** (60 items, one sorter, not a round): every item took one value of each facet.
+  Counts in the tables below.
+
+## Set A (recommended): area, subject, authority, population
+
+### Area (`area`)
+
+- **Question**: Which part of the work is it about?
+- **Principle**: the part of teaching a child through Flashtap that would change if the item were acted on.
+- **Values**: `content`, `instruction`, `practice`, `sequencing`, `learner-model`, `assessment`, `engagement`, `evaluation`, `governance`
+- **Value notes**:
+  - `content`: what is learned and in what order: curricula, objectives, progressions, skill graphs, packs.
+  - `instruction`: how something new is taught: explicit teaching, worked examples, demonstrations,
+    feedback, representations, teaching approaches (mastery, Montessori, play).
+  - `practice`: how learning is consolidated: retrieval, spacing, interleaving, fluency practice, review.
+  - `sequencing`: how software chooses what comes next and how hard: difficulty, target success rates,
+    policies, bandits, schedulers.
+  - `learner-model`: how what a learner knows is estimated: BKT, IRT, Elo, deep knowledge tracing,
+    cognitive diagnosis, forgetting models.
+  - `assessment`: how knowing is observed and judged: tests, checks, item design, distractors, transfer
+    forms, teacher assessment.
+  - `engagement`: motivation, rewards, games, affect, the adult's part in play.
+  - `evaluation`: how to tell whether the whole thing teaches: trials, outcome measures, metrics.
+  - `governance`: law, privacy, safety, screen time, accessibility.
+- **Build sample**: content 14, instruction 12, sequencing 9, practice 8, assessment 4, learner-model 4,
+  engagement 4, governance 3, evaluation 2.
+
+### Subject (`subject`)
+
+- **Question**: Which subject is it about?
+- **Values**: `maths`, `literacy`, `oral-language`, `science`, `cross-subject`
+- **Value notes**: `literacy` covers reading, phonics, spelling and writing; `oral-language` covers talk and
+  vocabulary; `cross-subject` is for items that hold for any subject (a spacing result, a privacy rule). It is
+  not a catch-all: it is used only when the item names no subject or several.
+- **Build sample**: cross-subject 35, maths 11, literacy 8, oral-language 4, science 2.
+
+### Authority (`authority`)
+
+- **Question**: How far does it bind Flashtap?
+- **Principle**: who stands behind the item and what follows if Flashtap ignores it (competency question 2).
+- **Values**: `statute`, `guidance`, `review`, `research`, `proposal`
+- **Value notes**:
+  - `statute`: law, statutory frameworks and regulators' codes (EYFS, NC, ICO Children's code).
+  - `guidance`: official or professional advice that does not bind (Development Matters, NCETM, WHO).
+  - `review`: a synthesis of studies (meta-analysis, practice guide, panel, inspectorate review).
+  - `research`: one study or one model or tool.
+  - `proposal`: our own conclusion or design (a "For Flashtap" bullet, `design/`).
+- **Build sample**: research 18, review 15, proposal 13, statute 8, guidance 6.
+
+### Population (`population`)
+
+- **Question**: Which learners does the evidence come from?
+- **Principle**: the learners the source studied or the curriculum is written for, by the curricula's own
+  labels; Flashtap never sorts a learner by age, but it must know when a finding is carried over from older
+  learners (competency question 3).
+- **Values**: `early-years`, `school-age`, `adult`, `mixed-age`, `unstated`
+- **Value notes**: `early-years` is the EYFS to the end of KS1 or its equivalents (preschool to Grade 2);
+  `school-age` is older pupils; `mixed-age` spans both; `unstated` is for items with no learners named
+  (a model's maths, our own proposals).
+- **Build sample**: early-years 26, unstated 16, mixed-age 9, school-age 5, adult 4.
+
+## Set B: area split into two levels
+
+As set A, but `area` becomes two facets: `field` (`curriculum`, `learning-science`, `adaptive-software`,
+`governance`) and a finer `topic` with the agenda's 22 questions as values.
+
+- **For**: matches the agenda and Jonathan's two broad areas word for word.
+- **Against**: 22 values breaks T6 (at most a dozen); the topic list is a list of questions, which will change
+  as research does, so items would need re-sorting.
+
+## Set C: evidence strength in place of authority
+
+As set A, but `authority` is replaced by `design` (`law-or-guidance`, `randomised`, `quasi-experimental`,
+`correlational`, `meta-analysis`, `opinion`, `simulation`).
+
+- **For**: answers "how good is this evidence" directly.
+- **Against**: a finding in a topic doc often cites several designs, and our own proposals have none; raters
+  will disagree more (the voice domain's experience with mixed items). Better as a stage 3 facet for
+  `research` and `review` items only.
+
+## Recommendation
+
+Set A. Each facet answers a competency question (1: area, 2: authority, 3: population; subject sorts every
+curriculum question), every value occurred in the build sample, and none needs more than nine values. Set B's
+split is kept for stage 2 and 3 facets, and set C's `design` is a natural stage 3 facet.
