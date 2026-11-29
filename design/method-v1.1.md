@@ -194,13 +194,16 @@ three ways that matter:
      thin value (its neighbours in the facet), so that a third survive the shortlist and the
      round does not give the value away. (First use, voice stage 2, 2026-11-29: 4 of 10
      target drafts passed both judges but only 1 of 5 near misses.)
-  3. **Refine and shortlist.** Two LLM judges from the families other than the drafter's
-     (for 2026-11: OpenAI and Gemini, run as M6) score every draft, without being shown the
-     facets or their values: *faithful* (could it sit in the repo, and does the cited source
+  3. **Refine and shortlist.** Three LLM judges, one from each rater family including the
+     drafter's (for 2026-11: Claude, OpenAI and Gemini, run as M6), score every draft,
+     without being shown the facets or their values: *faithful* (could it sit in the repo, and does the cited source
      say it?), *plain* (no definition or facet word copied in), and *ambiguous enough* (would
      a careful reader have to think?). The drafter revises once on their notes. The
-     shortlist keeps drafts both judges pass as faithful and plain, ranked by the third
-     score, with the near-miss share kept.
+     shortlist keeps drafts that at least two of the three judges pass as faithful and
+     plain, ranked by the third score, with the near-miss share kept. (Jonathan,
+     2026-11-29, chose three judges and two of three over the first version's two
+     non-Claude judges who both had to agree; voice stage 2's probes ran under the first
+     version.)
   4. **Rate.** The usual three raters sort the probes in a probe round, each in a fresh
      empty folder (M6). Probe rounds are scored on their own and recorded as
      **indicative**: they show the value can be applied, not agreement on the population.
@@ -210,8 +213,8 @@ three ways that matter:
   stage 2 the three items where Jonathan judges were all drawn into the build set and the
   122-item population was exhausted, so no test could reach the value. Hand-picking items
   for one value tells raters what to expect; mixing in near misses and keeping the
-  judges blind to the facets is the guard (reasoning). Judges from other families keep
-  the drafter from grading its own wording, as M4 does for raters (reasoning). Jonathan
+  judges blind to the facets is the guard (reasoning). With three families judging and two of three needed, the drafter's own family cannot pass a
+  draft alone, as M4 does for raters (reasoning). Jonathan
   asked for it on 2026-11-29: "should be standard for you to write probe items where
   missing, you can use multiple llm judges to refine and shortlist them".
 - **Changes**: process step 8 (a probe round after the test rounds when a value is

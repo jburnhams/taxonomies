@@ -5,6 +5,10 @@ named on each line (G1); Jonathan can reverse any of them.
 
 ## 2026-11-29
 
+- **merge** `coaching` into `style-instruction`, and **rename** `style-instruction` "style instruction" → "delivery direction" (ID kept): one term for a cue on how to say a line, whether shown to Jonathan or sent to a TTS model; the receiver is sorted by `area`. `coaching` is `deprecated`, Replaced by `style-instruction`. Decided by Jonathan on the interview card. Breaking: write "delivery direction" for "coaching" and "style instruction"; "coaching demo" and "coaching experiment" (S1) keep their names.
+- **rename** `identification-test` "identification test" → "style identification test" (ID kept, old label an alias), with a near miss for telling his voice from a clone. Decided by Jonathan.
+- **redefine** (clarified) `origin`: his choices or edits on generated outputs are `real-data` even when both sides are model-made; `gp03` leaves Unsorted. Decided by Jonathan.
+
 - **record** judge pass 3 (`1fc6652`) and stage 2 round 5 (`23a071d`): 2 of 5 drafts shortlisted, both unanimous `jonathan`; the value now has 6 in-area test items, all unanimous (M9, indicative). Proposed by: Claude.
 
 - **record** judge pass 2 (`a87e751`): 3 of 8 revised drafts pass both judges; stage 2 round 4 (`6a4cbb1`): all three shortlisted items unanimous on every facet; `jonathan` at 4 in-area test items. **add** a second probe batch (5 drafts, judge prompt 3, round-5 kit). Proposed by: Claude.

@@ -11,8 +11,8 @@ until stage 1 passes its rounds (spec G3).
 ([`scope.md`](./scope.md)). 15 values of facet set A (chosen by Jonathan 2026-11-27,
 [`facets.md`](./facets.md)) and 51 kernel terms, plus 18 `candidate` values of the stage 2 and 3 facets (set A,
 chosen 2026-11-28; `llm-judge`, `automatic-metric`, `real-data` and `synthetic-data` also serve as values), and 24 `candidate` stage 2 and 3 terms. 58 are `approved` (`style` after round 2; `llm-judge` went back to `candidate` in the stage-2 revision pass). The kernel's other `candidate` entries:
-`coaching`, `demonstration` "coaching demo" and `whole-voice` failed or changed in round 2, and
-`assisted-message`, `preference-data`, `reward` and `style-instruction` were added on 2026-11-28
+`demonstration` "coaching demo" and `whole-voice` failed or changed in round 2 (`coaching` was merged into `style-instruction` on 2026-11-29), and
+`assisted-message`, `preference-data`, `reward` and `style-instruction` ("delivery direction") were added on 2026-11-28
 from the research update at voice-research `5af9937`; all wait for the next round. Field rules:
 [`design/spec.md` §4](../../design/spec.md#4-glossarymd). Counts:
 [`harvest.md`](./harvest.md). Examples link to voice-research (private) at `d02cddc`, or `5af9937` for entries added 2026-11-28.
@@ -50,16 +50,16 @@ Links to `prompts` terms are in [`map.md`](./map.md).
    a runtime size). It is not a catch-all of the "other" kind: it is used only when no
    part is named.
 10. **`operations`** is flagged by T3 as a possible plural; a mass noun, as in `prompts`.
-11. **`coaching`** may need a new label: in both name tests, readers took it as feedback on a
-   take, which its scope excludes. "Style cue" (from its alias "cue") is the option to test
-   next round.
+11. **`coaching`** was merged into `style-instruction`, relabelled "delivery direction",
+   on 2026-11-29 (Jonathan): readers took "coaching" as feedback on a take, and the only
+   difference from a style instruction was who receives it, which `area` already sorts.
 
 ## Area values (`area`)
 
 ### elicitation (`elicitation`)
 
 - **Definition**: Elicitation is an area of the work that covers what Jonathan is asked to record or write, and how he is asked.
-- **Scope**: Includes recording prompts and scripts, coverage of sounds and styles, coaching and demonstrations, recording sessions and their order, and choosing what to record next (active learning). Excludes what is done with a take once recorded (`preparation`).
+- **Scope**: Includes recording prompts and scripts, coverage of sounds and styles, delivery directions and coaching demos, recording sessions and their order, and choosing what to record next (active learning). Excludes what is done with a take once recorded (`preparation`).
 - **Aliases**: recording design, script design, data collection
 - **Example**: [spoken-elicitation.md](https://github.com/jburnhams/voice-research/blob/d02cddc/spoken-elicitation.md), script design and emotion elicitation.
 - **Near miss**: A held-out intelligibility list such as the Harvard sentences: he reads it, but it is chosen to test the output, so it is `evaluation` when the point is the test.
@@ -638,18 +638,18 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 - **Warrant**: test cases, sets or sentences 61 / 35
 - **History**: 2026-11-28 added (candidate), stage 2 harvest.
 
-### identification test (`identification-test`)
+### style identification test (`identification-test`)
 
-- **Definition**: An identification test is a listening test in which people choose which style or emotion they hear from a fixed list.
+- **Definition**: A style identification test is a listening test in which people choose which style or emotion they hear from a fixed list.
 - **Scope**: Includes forced-choice emotion identification with unbiased hit rates, and "real or acted?". Excludes rating how strong a style is.
-- **Aliases**: forced-choice identification, emotion identification
+- **Aliases**: identification test, forced-choice identification, emotion identification
 - **Example**: [spoken-evaluation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-evaluation.md), Evidence: expression is tested by forced-choice identification.
-- **Near miss**: A pairwise judgement: chooses between two outputs, not between labels.
+- **Near miss**: A pairwise judgement: chooses between two outputs, not between labels. Telling his real voice from a clone ("real or generated?" against his take) is a pairwise judgement with a real reference, not this.
 - **Kind**: happening
 - **Broader**: `listening-test`
 - **Status**: candidate
 - **Warrant**: identification or hit rate 20 / 9
-- **History**: 2026-11-28 added (candidate), stage 2 harvest.
+- **History**: 2026-11-28 added (candidate), stage 2 harvest. 2026-11-29 rename: "identification test" → "style identification test" (ID kept), by Jonathan's decision; both name-test readers read it as picking his voice out.
 
 ### instruction following (`instruction-following`)
 
@@ -897,7 +897,7 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 - **Example**: [spoken-elicitation.md](https://github.com/jburnhams/voice-research/blob/d02cddc/spoken-elicitation.md), §1, sound coverage.
 - **Near miss**: A reference clip: also called a "prompt" in the teacher papers, but it is audio a model copies, not text he reads.
 - **Kind**: thing
-- **Related**: `take`, `coaching`
+- **Related**: `take`, `style-instruction`
 - **Status**: approved
 - **Warrant**: prompt 426 / 96 (all senses); script 50; "prompt set"
 - **History**: 2026-11-27 added. 2026-11-27 approved (stage 1 round 1 and name test passed).
@@ -923,9 +923,10 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 - **Near miss**: A style label in the canonical record: the same word may be shown as coaching, but in the record it is the requested style.
 - **Kind**: thing
 - **Related**: `demonstration`, `requested-style`
-- **Status**: candidate
+- **Status**: deprecated
+- **Replaced by**: `style-instruction`
 - **Warrant**: coach- 39 / 16; cue
-- **History**: 2026-11-27 added. 2026-11-27 redefine: scope excludes feedback after a take; a name-test reader read "coaching" as live direction. 2026-11-28 stays candidate: both round-2 name-test readers read it as feedback on takes; a relabel ("style cue") is for Jonathan.
+- **History**: 2026-11-27 added. 2026-11-27 redefine: scope excludes feedback after a take; a name-test reader read "coaching" as live direction. 2026-11-28 stays candidate: both round-2 name-test readers read it as feedback on takes; a relabel ("style cue") is for Jonathan. 2026-11-29 merged into `style-instruction` ("delivery direction") by Jonathan's decision; kept for lookup (G5).
 
 ### coaching demo (`demonstration`)
 
@@ -935,7 +936,7 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 - **Example**: [voice-design/data-collection.md](https://github.com/jburnhams/voice-research/blob/d02cddc/voice-design/data-collection.md), §1.2, how each prompt is given.
 - **Near miss**: Synthetic data: also generated audio, but trained on, not played to him. A few-shot example: shows a model what to write; a coaching demo is only ever played to Jonathan. A walkthrough of how coaching works: a coaching demo is one clip of a style, not a demonstration of the process.
 - **Kind**: thing
-- **Related**: `coaching`
+- **Related**: `style-instruction`
 - **Status**: candidate
 - **Warrant**: demonstration, demo 71 / 34
 - **History**: 2026-11-27 added. 2026-11-27 rename: "demonstration" → "coaching demo" (ID kept); both name-test readers read "demonstration" as an example shown to a model. 2026-11-28 redefine: near miss for "walkthrough of the process"; one of two round-2 name-test readers read it so. Stays candidate.
@@ -958,7 +959,7 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 - **Scope**: Includes zero-shot cloning models and fine-tuned ones (Qwen3-TTS, IndexTTS2, CosyVoice) and, for writing, a large language model whose drafts train a smaller one. Excludes a TTS used only for demonstrations.
 - **Aliases**: teacher model
 - **Example**: [spoken-teachers.md](https://github.com/jburnhams/voice-research/blob/d02cddc/spoken-teachers.md), choosing a teacher.
-- **Near miss**: Azure TTS in coaching: it generates speech, but never his and never for training.
+- **Near miss**: Azure TTS in a delivery direction (a coaching demo): it generates speech, but never his and never for training.
 - **Kind**: role
 - **Related**: `student`, `synthetic-data`
 - **Status**: approved
@@ -1155,7 +1156,7 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 
 ### requested style (`requested-style`)
 
-- **Definition**: A requested style is a style that a recording prompt, coaching or a model input asks for.
+- **Definition**: A requested style is a style that a recording prompt, a delivery direction or a model input asks for.
 - **Scope**: Includes the EmotionML annotation of what was asked. Excludes what was actually heard (`observed-style`).
 - **Aliases**: intended style, target style
 - **Example**: [spoken-style-representation.md](https://github.com/jburnhams/voice-research/blob/d02cddc/spoken-style-representation.md), "requested vs observed".
@@ -1191,19 +1192,19 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 - **Warrant**: label 216 / 75; tag 118 / 23; caption 14
 - **History**: 2026-11-27 added. 2026-11-27 approved (stage 1 round 1 and name test passed).
 
-### style instruction (`style-instruction`)
+### delivery direction (`style-instruction`)
 
-- **Definition**: A style instruction is a text in words, given to a text-to-speech model with the text to speak, that describes how to say it.
-- **Scope**: Includes VoxCPM2's bracketed instruction, Fish Audio S2's inline instructions, Gemini TTS's style string, OpenAI's `instructions`, EmoVoice's freestyle text prompt, and an LLM-written delivery description when it is sent to the model. Excludes a word from a fixed list or a bracketed audio tag (`style-label`), markup (`markup`), a description of what was heard (an observed `style-label`, such as a caption), and the reference clip.
-- **Aliases**: instruction, delivery description, style string, style prompt, text prompt (TTS)
-- **Example**: [spoken-style-representation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-style-representation.md), instructions in words now steer cloned voices.
-- **Near miss**: A style label: names a style from a list; an instruction describes it in free words. A requested style: what is asked for; a style instruction is one way of asking. A model prompt: the text sent to a language model; a style instruction goes to a TTS model, beside the text it speaks. Coaching: the same delivery description shown to Jonathan is coaching; sent to the model, it is a style instruction.
+- **Definition**: A delivery direction is a cue in words or images, given with a text to be spoken, that says how to say it: shown or played to Jonathan before a take, or sent to a text-to-speech model.
+- **Scope**: Includes, for Jonathan, a style label, an emoji, a colour, a scenario card and a coaching demo before or after the first take; for a model, VoxCPM2's bracketed instruction, Fish Audio S2's inline instructions, Gemini TTS's style string, OpenAI's `instructions`, EmoVoice's freestyle text prompt, and an LLM-written delivery description when it is sent to the model. Who receives it is sorted by `area`: shown to Jonathan, `elicitation`; sent to a model, `generation`. Excludes the text itself, feedback on a take after it is recorded ("try that warmer", a retake request), markup (`markup`), a description of what was heard (an observed `style-label`, such as a caption), and the reference clip.
+- **Aliases**: style instruction, instruction, delivery description, style string, style prompt, text prompt (TTS)
+- **Example**: [spoken-style-representation.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-style-representation.md), instructions in words now steer cloned voices; [spoken-elicitation.md](https://github.com/jburnhams/voice-research/blob/d02cddc/spoken-elicitation.md), §3, coaching.
+- **Near miss**: A style label: names a style from a list; a direction may use one, but in the canonical record the word is the requested style. A requested style: what is asked for; a delivery direction is one way of asking. A model prompt: the text sent to a language model; a delivery direction goes to Jonathan or to a TTS model, beside the text to be spoken. Instruction following and the coaching experiment (S1) test the same kind of direction on different receivers, so they stay separate terms.
 - **Kind**: thing
-- **Related**: `requested-style`, `style-label`, `markup`, `reference-clip`, `coaching`
+- **Related**: `requested-style`, `style-label`, `markup`, `reference-clip`, `demonstration`, `instruction-following`
 - **Matches**: relatedMatch `prompts:model-prompt`
 - **Status**: candidate
-- **Warrant**: instruction 216 / 54 (all senses); style string, style prompt, text prompt, freestyle 20 / 14; delivery description
-- **History**: 2026-11-28 added (candidate) after the research update at voice-research `5af9937` (39 new sources).
+- **Warrant**: instruction 216 / 54 (all senses); coach- 39 / 16; style string, style prompt, text prompt, freestyle 20 / 14; cue, delivery description
+- **History**: 2026-11-28 added (candidate) after the research update at voice-research `5af9937` (39 new sources). 2026-11-29 merge: `coaching` merged in and the label renamed "style instruction" → "delivery direction" (ID kept), by Jonathan's decision; the receiver is told apart by `area`, not by two terms.
 
 ### markup (`markup`)
 
