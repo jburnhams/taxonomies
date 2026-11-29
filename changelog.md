@@ -4,6 +4,8 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-29
 
+**Learning probe round kit (branch `claude/project-thread-s4pqve`).** 37 quoted items from learning-research's later-key-stage sources, for the seven thin values. See `domains/learning/changelog.md`.
+
 **Learning round 2 scored (branch `claude/project-thread-s4pqve`).** J23 passes on all four facets again, and T9 is at 94%. Seven thin values go to probe items next. See `domains/learning/changelog.md`.
 
 **Learning round 1 scored, round 2 kit (branch `claude/project-thread-s4pqve`).** Round 1 passes J23 on all four facets and T9 at 90%. Five values are relabelled and three T10 terms added. See `domains/learning/changelog.md`.

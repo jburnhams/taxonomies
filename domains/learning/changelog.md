@@ -2,6 +2,11 @@
 
 ## 2026-11-29
 
+**Probe round on quoted items (branch `claude/project-thread-s4pqve`).** Jonathan asked to bring in later key stages where subjects are light. learning-research gained 13 science and spoken-language sources and a science topic (`2c13025`).
+- `probes/quote.py` **new**: every item learning-research has now that was not in the `d6e1959` population. It found 37. `probes/quoted.csv` **new**.
+- `rounds/round-3/` **new**: probe kit (M9 step 1) for the 37 items, seeds 81-83.
+- `rounds/round-2/make_prompts.py`: reads the glossary and facets at its kit commit (`4f40985`), as round 1's does. The archived prompts are unchanged.
+
 **Round 2 scored (branch `claude/project-thread-s4pqve`).** Round 2 ran on omarchy on the held-out sample (answers `645aac3`).
 - `rounds/round-2/results.md` **new**: J23 passes on all four facets (Fleiss' κ 0.93 area, 0.94 subject, 0.94 authority, 0.83 population; openai-gemini 0.92, 0.91, 0.92, 0.80). `h22` goes to Unsorted. Across both rounds, seven values have fewer than five items: practice, engagement, governance, oral-language, science, school-age and adult.
 - `rounds/round-2/name-test/results.md` **new**: 5 of 8 labels pass, and 51 of 54 pass across the glossary (94%).
