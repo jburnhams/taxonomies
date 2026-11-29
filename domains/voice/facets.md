@@ -48,7 +48,7 @@ after round 1 passed J23 on every facet ([results](./rounds/round-1/results.md))
 - **Values**: `elicitation`, `preparation`, `representation`, `generation`, `evaluation`, `operations`, `governance`
 - **Value notes** (the one-line descriptions used in the bare test):
   - `elicitation`: what Jonathan is asked to record or write, and how: recording prompts,
-    coverage, coaching, demonstrations, sessions, choosing what to record next.
+    coverage, delivery directions, coaching demos, sessions, choosing what to record next.
   - `preparation`: turning raw takes and messages into training data: transcripts,
     alignment, checks on each take, labels, cleaning, what is kept out of the pool.
   - `representation`: how a voice or a style is written down or encoded: markup,
@@ -367,7 +367,9 @@ still apply.
     takes, and his takes rearranged. A model's own outputs used only as the losing side
     of a pair or as a failed draft (DITTO, TICL) leave it `real-data`. So does a model
     or architecture paper whose test corpus (LJ Speech, VCTK) is not its point: it would
-    be trained on or given his data here (added after round 2).
+    be trained on or given his data here (added after round 2). So do his choices or edits
+    on generated outputs, even when both sides are model-made: the choice is his (Jonathan,
+    2026-11-29).
   - `synthetic-data`: made by a model: teacher audio, voice-converted audio, generated
     text (the stage-1 term).
   - `others-data`: the method itself learns from other people's corpora, speakers or
@@ -377,7 +379,7 @@ still apply.
   - `mixed-data`: the item is about combining them: ratios, real plus synthetic, collapse,
     how much of a fixed total comes from the target speaker.
 - **Order**: his, a model's, other people's; the mix last.
-- **Unsorted**: [`gp03`](./stage-3/rounds/round-4/items.csv) (his A/B choices on generated clips kept as preference data), 2026-11-29: real-data / synthetic-data / synthetic-data. The edge (his choices between two model outputs) is open: the choices are his, the clips are not. Proposed answer for the next round: `real-data`, as the `preference-data` entry calls them his. Probe round 4 otherwise put all 3 `mixed-data` items unanimous (6 test items in all).
+- **Unsorted**: none. [`gp03`](./stage-3/rounds/round-4/items.csv) (his A/B choices on generated clips kept as preference data; real-data / synthetic-data / synthetic-data, 2026-11-29) was answered by Jonathan the same day: `real-data`, the choice is his. To retest in the next round on this facet.
 - **Agreement**: Fleiss' κ 0.77, openai-gemini 0.73; 2026-11-28, round 3, 36 in-area items, same raters ([results](stage-3/rounds/round-3/results.md)). Failed rounds 1 (0.57, 0.45) and 2 (0.71, 0.59) before the rule "judge the method as used for Jonathan". `mixed-data` is thin (3 items, none in round 3).
 
 ### Set B: method, origin, model

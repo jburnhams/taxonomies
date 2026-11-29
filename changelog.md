@@ -4,6 +4,14 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-29
 
+**Voice taxonomy and method: Jonathan's interview answers (branch `claude/project-thread-h8atpn`)**. Jonathan asked to be interviewed on the open questions and answered four cards.
+
+- `domains/voice/glossary.md`: `coaching` merged into `style-instruction`, relabelled "delivery direction" (`coaching` deprecated, kept for lookup); "identification test" renamed "style identification test"; uses updated.
+- `domains/voice/facets.md`, `make_stage_prompts.py`: `origin` counts his choices on generated outputs as `real-data`; `gp03` answered.
+- `domains/voice/map.md`, `scope.md`: the new label.
+- `design/method-v1.1.md`, `design/decisions.md`: M9 now uses three judges, Claude included, and a draft needs two of three; J34 adopted.
+- `domains/voice/changelog.md`: the operations, with a Breaking line for the merge.
+
 **Voice taxonomy: `jonathan` covered by probes; M9 asks for more near misses (branch `claude/project-thread-h8atpn`, PR #35)**.
 
 - `domains/voice/stage-2/rounds/round-5/results.md`: **new**.

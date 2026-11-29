@@ -87,7 +87,7 @@ Answered from `facets.md` and `glossary.md` alone (T10).
 20. Which methods change only the model's input, which train its weights on his data, and which train it on choices or scores?
 21. Which findings are about making or mixing training data, and whose data does each use?
 22. What is the difference between augmentation, voice conversion and synthetic data?
-23. What is the difference between a reward, preference data and a style instruction?
+23. What is the difference between a reward, preference data and a delivery direction?
 24. What is the difference between fine-tuning, partial fine-tuning, an adapter and distillation?
 
 ## Out of scope
