@@ -1,0 +1,61 @@
+# Name test: openai guesses
+
+- **CLI**: codex-cli 0.172.0, `codex exec --skip-git-repo-check --sandbox read-only --ephemeral --ignore-user-config --ignore-rules -m gpt-6.2-astra -c model_reasoning_effort=high -c web_search=disabled --json -o answer -`, prompt on stdin.
+- **Model**: `gpt-6.2-astra`, reasoning effort high. Read-only sandbox, user config and MCP servers not loaded, web search off; the event log shows no tool calls.
+- **Run**: 2026-11-29T18:29:28Z to 2026-11-29T18:29:58Z (UTC), 30 s. Tokens: 18861 in, 1093 out (0 reasoning), on the ChatGPT plan.
+- **Not removable**: Codex's own system prompt, and the user's global `~/.codex/AGENTS.md` (about this machine's repos, nothing about taxonomies).
+- Prompt: the whole of `prompt.md` (kit commit `12acbe3`), copied alone into a fresh empty temp directory and run from there, as the only input, in a session separate from the rating runs. API keys removed from the environment (billed to the plan).
+
+## Reply (verbatim)
+
+- adult: The evidence comes from studies of adult learners.
+- assessment: This is how the app gathers evidence about what a learner can do.
+- attempt: One attempt is a single try by a learner at answering a round.
+- content: This is the material learners encounter in rounds, such as pictures, words, sounds and quantities.
+- cross-subject: The work applies to more than one subject.
+- curriculum objective: This is a statement of what a curriculum expects a learner to know or be able to do.
+- difficulty step: This is one move up or down in how demanding a round is while it tests the same skill.
+- distractor: This is a picture the learner can choose that looks plausible but does not answer the prompt.
+- early years: This refers to children in the stage of education up to the end of Reception in England, or its equivalent elsewhere.
+- engagement: This is how readily a learner takes part in rounds and stays involved.
+- evaluation: This is how the team checks whether the app or a design choice achieves its intended learning outcome.
+- fluency: A learner shows fluency when they can use a skill accurately, readily and with little effort.
+- governance: This covers who can make decisions about the work, what rules they follow and how decisions are recorded.
+- grown-up: This is the app’s everyday term for a parent, carer or teacher who supports the child.
+- guidance: A source with this label recommends an approach and leaves room for judgment about how to apply it.
+- instruction: This is how the app introduces or explains something a learner is meant to learn.
+- interleaving: This means mixing rounds that call for different skills so the learner practises recognising which skill to use.
+- item: This is one specific question the learner can answer, including its prompt, picture choices and correct answer.
+- item response theory: This is a way to model the probability of a correct answer from the learner’s ability and properties of the item, such as its difficulty.
+- item template: This is a reusable pattern for making different items that test the same thing.
+- key stage: This is a named span of school years in the English curriculum with expectations for what pupils learn during it.
+- knowledge tracing: This means using a sequence of answers to estimate how a learner’s grasp of a skill changes over time.
+- learner: This is the person doing the rounds whose responses inform what the app offers next.
+- learner model: This is the method the app uses to represent what a learner knows and update that estimate as evidence arrives.
+- learner state: This is the model’s current estimate of what one learner can do at a particular point in time.
+- learning trajectory: This is a likely path through the intermediate understandings a learner develops on the way to a skill.
+- literacy: This covers learning to read and write, including making sense of written language.
+- mastery learning: This is an approach that gives learners the teaching and practice they need to reach a defined level of understanding before moving on.
+- mastery threshold: This is the amount or strength of evidence the app requires before treating a skill as mastered.
+- maths: This covers mathematical learning, including number, shape, pattern and measure.
+- mechanic: This is the rule for how a round works, such as hearing a prompt and tapping the matching picture.
+- misconception: This is a mistaken idea that can explain a learner’s pattern of wrong answers.
+- mixed age: The evidence comes from learners across multiple age groups.
+- oral language: This covers understanding and using spoken language, including vocabulary and sentence structure.
+- phonics phase: This is a stage in a phonics teaching sequence that introduces particular sound–letter relationships and ways to use them.
+- practice: These are opportunities to use a skill repeatedly so it becomes more secure.
+- prerequisite: This is something a learner needs to know or do before a particular skill is within reach.
+- progression: This is how skills within an area build from simpler to more advanced forms.
+- proposal: This is an idea put forward for consideration whose adoption is still open.
+- research: This is evidence from studies that can inform the app’s design.
+- retrieval practice: This means prompting the learner to recall something previously learned, such as which sound a letter represents.
+- review: This is a return to earlier work or learning to check whether it still holds up.
+- school age: The evidence comes from children in the school years beyond the early-years stage.
+- science: This covers learning about the natural and physical world through observation, comparison and explanation.
+- sequencing: This is the decision about which skill or round to present next given what the learner has already done.
+- skill: This is a specific, observable ability that a round can give evidence about, such as matching a numeral to a quantity.
+- spaced practice: This means revisiting a skill after gaps in time to help the learning last.
+- statute: This label marks a requirement set by law for the curriculum or setting the source covers.
+- teaching for mastery: This is a teaching approach, especially in maths, that develops deep understanding through small connected steps, examples and representations.
+- transfer: A learner shows transfer when they can apply a skill to a new example, task or setting.
+- unstated: The source leaves the relevant detail unspecified, such as the ages of the learners studied.

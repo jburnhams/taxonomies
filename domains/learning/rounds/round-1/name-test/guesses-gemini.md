@@ -1,0 +1,61 @@
+# Name test: gemini guesses
+
+- **CLI**: Antigravity `agy` 1.5.20, `agy -p "<prompt>" --output-format json --print-timeout 1800s --disable-slash-commands --sandbox --model gemini-4-carbon-high`.
+- **Model**: `gemini-4-carbon-high` (Gemini 4 Carbon, High). No MCP servers configured; 1 turn.
+- **Run**: 2026-11-29T18:29:28Z to 2026-11-29T18:34:19Z (UTC), 291 s. Tokens: 10829 in, 18009 out (16367 thinking), on the Google AI plan.
+- **Not removable**: Antigravity's own system prompt.
+- Prompt: the whole of `prompt.md` (kit commit `12acbe3`), copied alone into a fresh empty temp directory and run from there, as the only input, in a session separate from the rating runs. API keys removed from the environment (billed to the plan).
+
+## Reply (verbatim)
+
+- adult: Adult study participants (such as university students) from whom a cited research finding comes, flagged so evidence from adults is not assumed without care to hold for young children.
+- assessment: Gathering and interpreting evidence from a learner's responses in rounds to estimate what they currently know and can do, whether for initial placement or ongoing checks.
+- attempt: A single recorded learner response to an item—capturing what was shown, which picture was tapped, correctness, and timing—used as behavioural evidence of ability.
+- content: The learner-facing educational material—pictures, spoken prompts, words, and item sets—specified or produced to populate Flashtap's rounds.
+- cross-subject: Skills, research questions, or design work that span multiple curriculum subjects rather than belonging to a single subject like maths or literacy.
+- curriculum objective: A specific learning goal or attainment statement from an external curriculum framework that Flashtap maps its skills against.
+- difficulty step: A graded level of challenge within a skill or item template—such as varying option count or distractor similarity—used to step demand up or down smoothly.
+- distractor: An incorrect picture option shown alongside the right answer in a tap-the-right-picture item, chosen to require genuine skill or surface specific misconceptions.
+- early years: The pre-primary childhood phase (roughly birth to age 5, such as England's EYFS through Reception), identifying both early-childhood curricula and research evidence gathered from children in that age range.
+- engagement: Sustaining a young child's attention, enjoyment, and willingness to keep playing rounds without letting superficial rewards distort learning or evidence quality.
+- evaluation: Testing and judging how well Flashtap's adaptive models, items, or design choices perform overall, as distinct from assessing an individual learner.
+- fluency: Accurate, effortless, and reasonably quick performance on a skill showing that recognition or retrieval has become automatic beyond slow initial accuracy.
+- governance: The repo's rules, quality standards, and decision-making conventions for how research claims, curriculum mappings, and design changes are structured and approved.
+- grown-up: A parent, carer, or teacher who sets up, supervises, or supports a young learner's use of Flashtap.
+- guidance: Official non-statutory curriculum or teaching advice (such as government curriculum guidance documents) that informs alignment without carrying legal force.
+- instruction: Explicit teaching, modelling, or corrective scaffolding that shows a learner how a concept works, contrasted with unguided practice or assessment rounds.
+- interleaving: Mixing items from different, potentially confusable skills within the same round or session rather than practising a single skill in an isolated block, helping learners discriminate what each prompt requires.
+- item: A single concrete tap-the-right-picture prompt together with its target picture and distractor choices presented during a round.
+- item response theory: A family of psychometric models linking latent learner ability and item properties—such as difficulty, discrimination, and guessing probability—to the likelihood of a correct tap.
+- item template: A reusable blueprint or parameterized specification defining how prompts, correct targets, and distractors are systematically generated for concrete items.
+- key stage: An official multi-year phase of a national school curriculum (such as Key Stage 1 in England for roughly ages 5 to 7), used for curriculum alignment rather than locking learners by age.
+- knowledge tracing: Sequential probabilistic modelling that updates estimates of a learner's mastery of specific skills across successive attempts over time.
+- learner: The young child playing Flashtap whose abilities are inferred from attempt evidence and used to decide what comes next.
+- learner model: The statistical and algorithmic machinery that infers a learner's abilities and skill mastery from their response history to drive adaptive choices.
+- learner state: The stored snapshot at a given moment of an individual learner's estimated skill mastery, ability parameters, uncertainty, and practice history.
+- learning trajectory: A research-grounded developmental model uniting a learning goal, successive levels of children's thinking as understanding develops, and tasks matched to help learners move between levels.
+- literacy: Early reading, phonics, print awareness, and written-word decoding or comprehension as a curriculum subject area.
+- mastery learning: The adaptive progression principle in which learners continue practising a skill until demonstrating required proficiency before advancing to dependent skills, rather than moving on by age or schedule.
+- mastery threshold: The quantitative cutoff—such as a target mastery probability or ability confidence level—at which the learner model counts a skill as sufficiently mastered.
+- maths: Early mathematics—including counting, subitising, number relations, arithmetic, shape, and measure—as a curriculum subject area.
+- mechanic: The interactive round rule and interface pattern—such as tapping the matching picture from a grid in response to a spoken prompt—through which the learner acts.
+- misconception: A systematic, predictable misunderstanding or faulty rule driving wrong taps (as opposed to a random slip or guess), which targeted distractors can diagnose.
+- mixed age: Research evidence drawn from a study sample or synthesis that combines learners across multiple distinct age brackets.
+- oral language: Spoken vocabulary, listening comprehension, and understanding spoken language as a foundational subject domain distinct from reading print.
+- phonics phase: An ordered stage within a systematic synthetic phonics programme grouping which grapheme-phoneme correspondences and blending or segmenting skills are learned together.
+- practice: Active rounds designed to consolidate and strengthen a skill through repeated doing, as distinct from initial instruction or pure assessment.
+- prerequisite: A foundational skill that a learner needs to hold before they are ready to succeed on a dependent target skill in the skill graph.
+- progression: The ordered developmental or curricular sequence in which concepts and skills build from early foundations to more advanced capability across a strand or subject.
+- proposal: A concrete design recommendation or specification put forward in the repo for how an aspect of Flashtap should work, grounded in the research.
+- research: Work in the repo that gathers, synthesises, and evaluates external curriculum frameworks and learning-science literature to build Flashtap's evidence base.
+- retrieval practice: Strengthening memory and learning by requiring the learner to actively recall or recognize the right answer from memory during a round rather than passively viewing it.
+- review: A structured critique or check of a proposal, research synthesis, or curriculum mapping in the repo to verify its evidence rigour, accuracy, and internal consistency.
+- school age: Primary or secondary school-aged children (roughly ages 5 to 18) as the learner population from whom a cited study's empirical evidence comes.
+- science: Early science and understanding of the natural and physical world—such as living things, materials, and everyday phenomena—as a curriculum subject area.
+- sequencing: The adaptive policy and logic that chooses which skill, round, or item comes next for a learner based on their learner state, prerequisites, and practice schedules.
+- skill: A discrete, teachable, and measurable unit of capability in Flashtap's domain model that items target and the learner model tracks.
+- spaced practice: Scheduling repeated practice of a skill across separated time intervals and sessions rather than massing it at once so retention endures over time.
+- statute: A legally binding curriculum law or statutory framework (such as England's statutory EYFS requirements or National Curriculum programmes of study) representing mandatory official expectations.
+- teaching for mastery: The curriculum pedagogy—prominent in English primary maths—emphasizing deep conceptual understanding through structured representations, variation, and small connected steps.
+- transfer: A learner's ability to apply a learned skill successfully to novel items, unfamiliar visual depictions, or related contexts beyond the exact examples practised.
+- unstated: Marks cited research where the source does not report which learner age group or population the evidence comes from, keeping applicability limits explicit.
