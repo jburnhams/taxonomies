@@ -2,6 +2,36 @@
 
 ## 2026-11-29
 
+**Probe judges, pass 1; revision; round 4 kit (branch `claude/project-thread-s4pqve`, PR #46).** The three judges ran on omarchy (answers `dabbc75`).
+- `probes/judgements/` (from omarchy): Claude, OpenAI and Gemini scores for the 32 drafts.
+- `probes/shortlist.md` **new**: pass 1, draft by draft. Two of three judges passed 14 of 32 (9 targets, 5 near misses); OpenAI and Gemini mostly flagged words the passage does not give.
+- `probes/make_revised.py`, `probes/revised.csv`, `probes/judge-prompt-2.md` **new**: every draft revised once as `w01`-`w32`; three passages widened within the same bullet.
+- `probes/make_judge_prompt.py`: takes the input, output and seed, so pass 2 uses the same script.
+- `rounds/round-4/` **new**: probe round on the 32 revised drafts, seeds 101-103, items shuffled (seed 104). `subject` now ignores the bracketed heading, and a subject's own vocabulary is that subject (after round 3).
+- `probes/README.md`, `scope.md`: status.
+
+**Probe review fixes (branch `claude/project-thread-s4pqve`, PR #46).** Codex review.
+- `probes/make_drafts.py`, `probes/drafts.csv`, `probes/judge-prompt.md`: two more near misses (`d31` ICAP, `d32` self-determination theory), so near misses are 16 of 32, the half M9 asks for (correction: the first batch had 14 of 30).
+- `probes/quote.py`: a finding that is a light edit of one in the same doc at `d6e1959` (difflib ratio ≥ 0.8) is no longer counted as new. `quoted.csv` is unchanged (37 items). Before the fix, rewording one old bullet in a test copy added a 38th item; with the fix it does not.
+- `probes/README.md`, `scope.md`: counts.
+
+**Round 3 scored; written probe drafts (branch `claude/project-thread-s4pqve`).** Round 3 ran on omarchy (answers `732e089`).
+- `rounds/round-3/results.md` **new**: Fleiss' κ 0.97 area, 0.71 subject, 0.88 authority, 0.95 population (indicative). `science` goes from 0 to 27 items, `oral-language` 4 to 8, `school-age` 4 to 13. `practice`, `engagement`, `governance` and `adult` gain none. Every `subject` split is science against cross-subject.
+- `rounds/round-3/make_prompts.py`: reads the glossary and facets at its kit commit (`1e2b363`). The archived prompts are unchanged.
+- `glossary.md`: `oral-language` gains a near miss: a subject's own vocabulary is that subject (`q19`, `q29`, `q35`).
+- `probes/README.md`, `probes/make_drafts.py`, `probes/drafts.csv`, `probes/make_judge_prompt.py`, `probes/judge-prompt.md` **new**: 30 drafts from learning-research `c1a68ff` (16 targets, 14 near misses) for the four values, and the judges' prompt (M9 steps 2-3).
+- `scope.md`: status.
+
+**Probe round on quoted items (branch `claude/project-thread-s4pqve`).** Jonathan asked to bring in later key stages where subjects are light. learning-research gained 13 science and spoken-language sources and a science topic (`2c13025`).
+- `probes/quote.py` **new**: every item learning-research has now that was not in the `d6e1959` population. It found 37. `probes/quoted.csv` **new**.
+- `rounds/round-3/` **new**: probe kit (M9 step 1) for the 37 items, seeds 81-83.
+- `rounds/round-2/make_prompts.py`: reads the glossary and facets at its kit commit (`4f40985`), as round 1's does. The archived prompts are unchanged.
+
+**Round 2 scored (branch `claude/project-thread-s4pqve`).** Round 2 ran on omarchy on the held-out sample (answers `645aac3`).
+- `rounds/round-2/results.md` **new**: J23 passes on all four facets (Fleiss' κ 0.93 area, 0.94 subject, 0.94 authority, 0.83 population; openai-gemini 0.92, 0.91, 0.92, 0.80). `h22` goes to Unsorted. Across both rounds, seven values have fewer than five items: practice, engagement, governance, oral-language, science, school-age and adult.
+- `rounds/round-2/name-test/results.md` **new**: 5 of 8 labels pass, and 51 of 54 pass across the glossary (94%).
+- `glossary.md`: `research` gets its old label back (correction: "primary research", from round 1, missed with both readers). `statute` gains a near miss for another country's statutory standards (`h15`).
+
 **Round 1 scored; relabels and T10 terms; round 2 kit (branch `claude/project-thread-s4pqve`).** Round 1 ran on omarchy (answers `2cf8374`).
 - `rounds/round-1/results.md` **new**: J23 passes on all four facets (Fleiss' κ 0.96 area, 0.85 subject, 0.98 authority, 0.91 population; openai-gemini 0.97, 0.84, 0.97, 0.90). Nothing Unsorted. Ten values have fewer than five items and `science` has none.
 - `rounds/round-1/name-test/results.md` **new**: 46 of 51 labels pass (90%).
