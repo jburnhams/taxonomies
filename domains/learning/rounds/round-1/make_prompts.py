@@ -5,7 +5,7 @@ One prompt per rater, each with the values and definitions in a different seeded
 (spec T8: shuffle values for model raters), as voice's round 1 does. Usage, from this
 folder: python3 make_prompts.py
 """
-import re, random
+import re, random, subprocess
 from pathlib import Path
 
 HERE = Path(__file__).parent
@@ -16,10 +16,20 @@ FACETS = [("area", "Which part of the work is it about?"),
           ("authority", "How far does it bind Flashtap?"),
           ("population", "Which learners does the evidence come from?")]
 
-gl = (DOMAIN / "glossary.md").read_text()
+# Round 1 is archived: read the glossary and facets as they were at the kit commit, so a
+# rerun reproduces the prompts the raters saw, not the definitions revised after its results.
+KIT = "12acbe3"
+
+
+def at_kit(name):
+    rel = (DOMAIN / name).resolve().relative_to(Path(subprocess.check_output(["git", "rev-parse", "--show-toplevel"], cwd=HERE, text=True).strip()))
+    return subprocess.check_output(["git", "show", f"{KIT}:{rel.as_posix()}"], cwd=HERE, text=True)
+
+
+gl = at_kit("glossary.md")
 entries = {m.group(2): m.group(0).strip() for m in
            re.finditer(r"^### (.+?) \(`([\w-]+)`\)\n.*?(?=^##|\Z)", gl, re.M | re.S)}
-fa = (DOMAIN / "facets.md").read_text()
+fa = at_kit("facets.md")
 values = {}
 for fid, _ in FACETS:
     m = re.search(rf"^### \w+ \(`{fid}`\)\n.*?^- \*\*Values\*\*: (.*?)$", fa, re.M | re.S)
