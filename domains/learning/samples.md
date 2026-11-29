@@ -15,8 +15,8 @@ items, 184 sources (`curricula/`, `guidance/`, `reviews/`, `papers/`, `specs/`, 
 "In one line") and 203 findings (bullets of 60 characters or more in `curriculum-*.md`, `learning-*.md` and
 `design/*.md`, nested bullets included). Each kind is shuffled and spread evenly, then cut into the sets, so
 every set has about the same mix (48% sources). The round and held-out sets are 45 each: five per value of the largest set-A facet (`area`, 9 values), method v1.1 M3. Item text is cut near 300 characters (M7). learning-research is
-private, so the links open only for Jonathan; the item text is copied here as voice's is (J34), which is his
-call to confirm for this domain. No item names or describes a child. No hand removals.
+private, so the links open only for Jonathan; the item text is copied here as voice's is, by
+Jonathan's choice for this domain (2026-11-29). No item names or describes a child. No hand removals.
 
 ## Build sample (60)
 

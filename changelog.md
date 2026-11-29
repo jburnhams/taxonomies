@@ -4,6 +4,10 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-29
 
+**Learning round 1 scored, round 2 kit (branch `claude/project-thread-s4pqve`).** Round 1 passes J23 on all four facets and T9 at 90%. Five values are relabelled and three T10 terms added. See `domains/learning/changelog.md`.
+
+**Learning round 1 kit (branch `claude/project-thread-s4pqve`).** `domains/learning/rounds/round-1/` **new**: 45 items, three shuffled rater prompts and the 51-label name test; Jonathan confirmed item text may be public, as for voice. See `domains/learning/changelog.md`.
+
 **Term intake: three voice requests answered (branch `claude/project-thread-45zxvv`)**. Jonathan asked to see the new requests; `term.py intake --write` found three open `term-request` issues from the voice-research taxonomy pass, all `new`, all answered `candidate`.
 
 - `domains/voice/requests.md`: `issue-37`, `issue-38`, `issue-39` logged and answered.

@@ -2,6 +2,22 @@
 
 ## 2026-11-29
 
+**Round 1 scored; relabels and T10 terms; round 2 kit (branch `claude/project-thread-s4pqve`).** Round 1 ran on omarchy (answers `2cf8374`).
+- `rounds/round-1/results.md` **new**: J23 passes on all four facets (Fleiss' κ 0.96 area, 0.85 subject, 0.98 authority, 0.91 population; openai-gemini 0.97, 0.84, 0.97, 0.90). Nothing Unsorted. Ten values have fewer than five items and `science` has none.
+- `rounds/round-1/name-test/results.md` **new**: 46 of 51 labels pass (90%).
+- `glossary.md`:
+  - Relabels, IDs kept: `governance` → **compliance**, `review` → **evidence review**, `research` → **primary research**, `early-years` → **early childhood**, `school-age` → **older pupil**. Each old label is kept as an alias.
+  - `cross-subject` gains a near miss for two subjects named; `unstated` gains a scope note that headings do not name learners.
+  - T10: **test**, **probe** and **affect** are added as `candidate`, "learning goal" becomes an alias of `curriculum-objective`, and `key-stage` says the EYFS is not a key stage.
+  - The veto list is updated.
+- `rounds/round-1/make_prompts.py`: reads the glossary and facets at the kit commit (`12acbe3`), so a rerun reproduces the archived prompts (review).
+- `rounds/round-2/` **new**: kit on the held-out sample `h01`-`h45` (seeds 71-73; `subject` exempt from the first-named rule) and an 8-label name test.
+- T10, from `facets.md` and `glossary.md`: Q1 is answered by `area`, Q2 by `authority` and Q3 by `population`. Q4 is answered by `skill`, `curriculum-objective` (with "learning goal") and `item`, and Q5 by `key-stage`, `phonics-phase` and `difficulty-step`. Q6 is answered by `mastery-learning`, `teaching-for-mastery`, `learner-state` and `mastery-threshold`, and Q7 by `assessment`, `test`, `probe`, `attempt` and `item`. Q8 is answered by `prerequisite`, `progression` and `learning-trajectory`, Q9 by `retrieval-practice`, `spaced-practice` and `interleaving`, and Q10 by `learner-model`, `knowledge-tracing` and `item-response-theory`. Q11 is answered by `engagement` (motivation) and `affect`, whose scope says what software can see. Q12 is answered by `governance` (compliance) and Q13 by `map.md`.
+
+**Round 1 kit (branch `claude/project-thread-s4pqve`).** Jonathan confirmed item text may be copied into this public repo, as for voice.
+- `rounds/round-1/` **new**: `README.md`, `items.csv` (the 45 round items), `make_prompts.py` and three rater prompts (values and definitions shuffled per rater, seeds 61-63), `name-test/prompt.md` (51 labels).
+- `samples.md`: the item-text note records his choice.
+
 **Facet set A chosen; glossary candidates (branch `claude/project-thread-s4pqve`).** Jonathan chose set A (area, subject, authority, population) on the decision card.
 - `facets.md`: set A marked chosen.
 - `glossary.md`: 24 `candidate` facet values and 27 `candidate` kernel terms (skill, curriculum objective, key stage, phonics phase, difficulty step, mastery learning, teaching for mastery, mastery threshold, learner state, ...); "mastery" alone gets no entry. `check_domain.py`: 51 terms, two T3 plural flags on mass nouns (`maths`, `early years`), noted for veto.
