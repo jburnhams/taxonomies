@@ -10,10 +10,12 @@ learning-research (private) at `d6e1959`.
 
 ## Label choices for Jonathan's veto (J8)
 
-1. **`maths`** and **`early years`** are flagged by T3 as possible plurals; both are mass nouns (as voice's
-   `operations`).
-2. **`review`** as an authority value means an evidence review only; reviewing a skill again is spacing
+1. **`maths`** is flagged by T3 as a possible plural; it is a mass noun (as voice's `operations`).
+2. **`evidence review`** as an authority value means a synthesis of studies only; reviewing a skill again is spacing
    (`practice`), and the 2025 Curriculum and Assessment Review, an official report that does not bind, is `guidance`.
+   Round 1's name test relabelled five values (see `rounds/round-1/name-test/results.md`): `compliance`
+   (was governance), `evidence review` (review), `primary research` (research), `early childhood` (early years),
+   `older pupil` (school age). IDs are unchanged.
 3. **`cross-subject`** and **`unstated`** are not catch-alls: they are used only when an item names no subject
    or no learners.
 4. **`population`** values use the curricula's stage labels, never ages, because Flashtap never sorts a learner by age.
@@ -124,18 +126,18 @@ learning-research (private) at `d6e1959`.
 - **Warrant**: effect size 117 / 53; agenda L9, L11
 - **History**: 2026-11-29 added (facet set A chosen by Jonathan).
 
-### governance (`governance`)
+### compliance (`governance`)
 
-- **Definition**: Governance is an area of the work that covers the rules a learning app for children must keep.
+- **Definition**: Compliance is an area of the work that covers the rules a learning app for children must keep.
 - **Scope**: Includes data protection, profiling, child safety, screen time, accessibility and AI guidance. Excludes design choices made for learning reasons (`engagement`, `instruction`).
-- **Aliases**: safety, privacy
+- **Aliases**: governance, safety, privacy
 - **Example**: [learning-safety-privacy.md](https://github.com/jburnhams/learning-research/blob/d6e1959/learning-safety-privacy.md).
 - **Near miss**: WHO's screen-time advice is `governance`, though it is guidance, not law: `authority` sorts that.
 - **Kind**: thing
 - **Facet**: `area`
 - **Status**: candidate
 - **Warrant**: statutory 150 / 55; agenda L10
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 relabelled from "governance" (to "compliance": "safety and privacy" failed T3) after the round 1 name test: both readers took "governance" for the repo's own decision rules.
 
 ## Subject values (`subject`)
 
@@ -197,12 +199,12 @@ learning-research (private) at `d6e1959`.
 - **Scope**: Includes learning-science results, learner models, privacy rules and engagement findings not tied to a subject. Not a catch-all: an item that names one subject takes that value.
 - **Aliases**: general learning
 - **Example**: [learning-memory-practice.md](https://github.com/jburnhams/learning-research/blob/d6e1959/learning-memory-practice.md).
-- **Near miss**: A spacing study on maths facts: it names maths, so `maths`.
+- **Near miss**: A spacing study on maths facts: it names maths, so `maths`. A framework with a numeracy guide and a literacy guide names two subjects, so `cross-subject`, even when one is named first.
 - **Kind**: thing
 - **Facet**: `subject`
 - **Status**: candidate
 - **Warrant**: agenda area L
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 near miss for two subjects named (round 1: 6 of 7 `subject` disagreements were maths against cross-subject).
 
 ## Authority values (`authority`)
 
@@ -232,31 +234,31 @@ learning-research (private) at `d6e1959`.
 - **Warrant**: guidance 268 / 69; non-statutory 55 / 31
 - **History**: 2026-11-29 added (facet set A chosen by Jonathan).
 
-### review (`review`)
+### evidence review (`review`)
 
-- **Definition**: Review is a level of authority that rests on a synthesis of many studies.
+- **Definition**: Evidence review is a level of authority that rests on a synthesis of many studies.
 - **Scope**: Includes meta-analyses, practice guides, evidence panels and inspectorate research reviews. Excludes one study (`research`) and reviewing a skill again (`practice`).
-- **Aliases**: evidence review, meta-analysis
+- **Aliases**: review, meta-analysis
 - **Example**: [reviews/nrp-2000](https://github.com/jburnhams/learning-research/blob/d6e1959/reviews/nrp-2000/).
 - **Near miss**: Ofsted's subject report: inspection findings from visits, sorted `review` because it synthesises many schools.
 - **Kind**: thing
 - **Facet**: `authority`
 - **Status**: candidate
 - **Warrant**: review 776 / 134 (all senses)
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 relabelled from "review" after the round 1 name test: both readers took "review" for checking work again.
 
-### research (`research`)
+### primary research (`research`)
 
-- **Definition**: Research is a level of authority that rests on one study, model or tool.
+- **Definition**: Primary research is a level of authority that rests on one study, model or tool.
 - **Scope**: Includes single trials, observational studies, simulations, model papers and code repositories. Excludes syntheses (`review`).
-- **Aliases**: primary study
+- **Aliases**: research, primary study
 - **Example**: [papers/rohrer-2015-interleaved-rct](https://github.com/jburnhams/learning-research/blob/d6e1959/papers/rohrer-2015-interleaved-rct/).
 - **Near miss**: A theory review such as Ryan and Deci 2000 with no pooled effects: `research`, one argument, not a synthesis.
 - **Kind**: thing
 - **Facet**: `authority`
 - **Status**: candidate
 - **Warrant**: papers/ 75 folders, repos/ 9
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 relabelled from "research" after the round 1 name test: one reader took "research" for the repo's own research work.
 
 ### proposal (`proposal`)
 
@@ -273,31 +275,31 @@ learning-research (private) at `d6e1959`.
 
 ## Population values (`population`)
 
-### early years (`early-years`)
+### early childhood (`early-years`)
 
-- **Definition**: Early years is a population of learners from the EYFS to the end of KS1, or the same stage elsewhere.
+- **Definition**: Early childhood is a population of learners from birth to the end of KS1, or the same stage elsewhere.
 - **Scope**: Includes preschool, Reception, Year 1 and 2, kindergarten to Grade 2, P1-P2. Ages appear only as the curricula's labels.
-- **Aliases**: young children
+- **Aliases**: early years, young children
 - **Example**: [papers/outhwaite-2019-maths-apps-rct](https://github.com/jburnhams/learning-research/blob/d6e1959/papers/outhwaite-2019-maths-apps-rct/).
 - **Near miss**: A meta-analysis of ages 6-25: `mixed-age`.
 - **Kind**: thing
 - **Facet**: `population`
 - **Status**: candidate
 - **Warrant**: EYFS, Reception, KS1 labels throughout; competency question 3
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 relabelled from "early years" after the round 1 name test: both readers stopped "early years" at Reception (England's EYFS), not the end of KS1; also clears the T3 plural flag.
 
-### school age (`school-age`)
+### older pupil (`school-age`)
 
-- **Definition**: School age is a population of learners older than KS1 and still at school.
+- **Definition**: Older pupil is a population of learners older than KS1 and still at school.
 - **Scope**: Includes KS2 onwards and Grade 3 onwards.
-- **Aliases**: older pupils
+- **Aliases**: school age, older pupils
 - **Example**: [papers/rohrer-2015-interleaved-rct](https://github.com/jburnhams/learning-research/blob/d6e1959/papers/rohrer-2015-interleaved-rct/), Grade 7.
 - **Near miss**: A KS2 test framework: `school-age`, though Flashtap reads it for KS1 content it assumes.
 - **Kind**: thing
 - **Facet**: `population`
 - **Status**: candidate
 - **Warrant**: grade 491 / 68; competency question 3
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 relabelled from "school age" after the round 1 name test: one reader took "school age" to include ages 5-7.
 
 ### adult (`adult`)
 
@@ -328,7 +330,7 @@ learning-research (private) at `d6e1959`.
 ### unstated (`unstated`)
 
 - **Definition**: Unstated is a population of learners value used when the item names no learners.
-- **Scope**: Includes our own proposals, models described in maths, laws and datasets with no ages. Not a catch-all: an item that names learners takes their value.
+- **Scope**: Includes our own proposals, models described in maths, laws and datasets with no ages. Not a catch-all: an item that names learners takes their value. A topic doc's heading ("to the end of KS1") sets the doc's scope and does not name the item's learners.
 - **Aliases**: no population
 - **Example**: [repos/fsrs-algorithm-wiki](https://github.com/jburnhams/learning-research/blob/d6e1959/repos/fsrs-algorithm-wiki/).
 - **Near miss**: A law written for children: `early-years` when it names the age range, else `unstated`.
@@ -336,7 +338,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `population`
 - **Status**: candidate
 - **Warrant**: build sample 16 of 60
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 scope note on headings (round 1, `r15`, `r27`).
 
 ## Kernel terms
 
@@ -356,7 +358,7 @@ learning-research (private) at `d6e1959`.
 
 - **Definition**: Curriculum objective is a statement in a curriculum of what a learner should know or do, in its owner's words.
 - **Scope**: Includes Early Learning Goals, programme of study statements, Scotland's experiences and outcomes and benchmarks, Australia's content descriptions, US standards and ready-to-progress criteria. Each keeps its owner's label and code.
-- **Aliases**: objective, learning objective, learning outcome, attainment target, content description, standard
+- **Aliases**: objective, learning goal, learning objective, learning outcome, attainment target, content description, standard
 - **Example**: [curricula/england-eyfs-framework](https://github.com/jburnhams/learning-research/blob/d6e1959/curricula/england-eyfs-framework/): the 17 ELGs.
 - **Near miss**: A Flashtap skill: ours, finer-grained, and mapped to objectives, not one of them.
 - **Kind**: thing
@@ -367,7 +369,7 @@ learning-research (private) at `d6e1959`.
 ### key stage (`key-stage`)
 
 - **Definition**: Key stage is a curriculum stage of England's national curriculum, spanning school years.
-- **Scope**: Includes KS1 (Years 1-2) and KS2 (Years 3-6). Other curricula's stages (Scotland's levels, US grades) are mapped to it, not called key stages.
+- **Scope**: Includes KS1 (Years 1-2) and KS2 (Years 3-6). Other curricula's stages (Scotland's levels, US grades) are mapped to it, not called key stages, and so is the EYFS, the stage before KS1, which is a statutory framework of its own and not a key stage.
 - **Aliases**: KS
 - **Example**: [curricula/england-nc-maths](https://github.com/jburnhams/learning-research/blob/d6e1959/curricula/england-nc-maths/).
 - **Near miss**: A phonics phase: a stage of a programme, not of the curriculum (`phonics-phase`).
@@ -661,3 +663,38 @@ learning-research (private) at `d6e1959`.
 - **Warrant**: grown-up 77 / 48; teacher 285 / 94; harvest synonym set 7
 - **History**: 2026-11-29 added.
 
+### test (`test`)
+
+- **Definition**: Test is a fixed set of items given to judge what a learner knows at one time, scored the same way for everyone.
+- **Scope**: Includes national tests and checks (the KS1 tests, the phonics screening check, the reception baseline) and a study's outcome measure. Excludes the testing effect, which is a way of learning (`retrieval-practice`).
+- **Aliases**: check, test framework
+- **Example**: [curriculum-assessments.md](https://github.com/jburnhams/learning-research/blob/d6e1959/curriculum-assessments.md).
+- **Near miss**: The testing effect: recalling in order to learn, so `retrieval-practice`.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: test 736 / 144; harvest homonym 2; competency question 7
+- **History**: 2026-11-29 added for T10 (competency question 7).
+
+### probe (`probe`)
+
+- **Definition**: Probe is an item given to check a skill or a misconception, not to practise it.
+- **Scope**: Includes Flashtap's transfer rounds, held out of practice, and misconception probes. Excludes items whose answers feed practice (`item`).
+- **Aliases**: transfer probe, misconception probe
+- **Example**: [learning-assessment-design.md](https://github.com/jburnhams/learning-research/blob/d6e1959/learning-assessment-design.md): claim a misconception only from several probes over time.
+- **Near miss**: A practice item that happens to show a misconception: it is practised and scored, so `item`.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: probe 11 / 8; Flashtap's transfer kinds; competency question 7
+- **History**: 2026-11-29 added for T10 (competency question 7).
+
+### affect (`affect`)
+
+- **Definition**: Affect is a property of a learner that says how play feels to them at the time: enjoyment, boredom or frustration.
+- **Scope**: Includes what a learner reports (Flashtap's face ratings) and what software can only infer (quitting, long pauses, fast guessing). Excludes why a learner keeps playing, which is motivation (`engagement`).
+- **Aliases**: enjoyment, boredom, frustration
+- **Example**: [papers/wilson-2019-eighty-five-percent](https://github.com/jburnhams/learning-research/blob/d6e1959/papers/wilson-2019-eighty-five-percent/): boredom and anxiety mapped onto accuracy.
+- **Near miss**: Motivation: a reason to keep playing, not a feeling at one moment (`engagement`).
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: frustrat- 9 / 7, bored 10 / 4 (thin: harvest); agenda L8; competency question 11
+- **History**: 2026-11-29 added for T10 (competency question 11).

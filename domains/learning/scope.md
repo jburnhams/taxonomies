@@ -31,7 +31,7 @@ domains are.
 - **Owner**: Jonathan. Agents approve changes that pass T1-T6 with a logged reason; Jonathan reviews
   [`changelog.md`](./changelog.md) and can veto (J8, spec G1).
 - **Status**: `draft`, 2026-11-29. Steps 0-3 done (this file, [`samples.md`](./samples.md), [`harvest.md`](./harvest.md));
-  step 4 facet set A chosen by Jonathan; step 5 glossary candidates written; round 1 (step 6) kit in [`rounds/round-1/`](./rounds/round-1/), raters running on omarchy.
+  step 4 facet set A chosen by Jonathan; step 5 glossary candidates written; round 1 passed J23 and T9 (90%) ([`rounds/round-1/results.md`](./rounds/round-1/results.md)); round 2 on the held-out sample next, then probe items (M9) for values with fewer than five items.
 
 ## Step 0: start, and reuse
 
