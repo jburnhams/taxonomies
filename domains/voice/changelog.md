@@ -5,6 +5,8 @@ named on each line (G1); Jonathan can reverse any of them.
 
 ## 2026-11-29
 
+- **add** `speaker-verifier` (stage 2 term), `parallel-set` and `intensity-ladder` (kernel, elicitation), all `candidate`, answering requests `issue-37`, `issue-38` and `issue-39` from the voice-research taxonomy pass. **Redefine** (clarified, non-breaking) `speaker-similarity`, `speaker-encoder` and `reward` to point to `speaker-verifier`; no edge moves. Proposed by: Claude.
+
 - **merge** `coaching` into `style-instruction`, and **rename** `style-instruction` "style instruction" → "delivery direction" (ID kept): one term for a cue on how to say a line, whether shown to Jonathan or sent to a TTS model; the receiver is sorted by `area`. `coaching` is `deprecated`, Replaced by `style-instruction`. Decided by Jonathan on the interview card. Breaking: write "delivery direction" for "coaching" and "style instruction"; "coaching demo" and "coaching experiment" (S1) keep their names.
 - **rename** `identification-test` "identification test" → "style identification test" (ID kept, old label an alias), with a near miss for telling his voice from a clone. Decided by Jonathan.
 - **redefine** (clarified) `origin`: his choices or edits on generated outputs are `real-data` even when both sides are model-made; `gp03` leaves Unsorted. Decided by Jonathan.
