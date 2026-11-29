@@ -3,6 +3,10 @@
 Every change as a named operation (spec G4), newest day first. The approving agent is
 named on each line (G1); Jonathan can reverse any of them.
 
+## 2026-11-29
+
+- **add** stage 2 round 3: 12 probe items quoted from voice-research's design docs (`ep01`-`ep12`), to test the `judge` value `jonathan` and the thin `use`, after Jonathan chose "Write probe items first" on the decision card. Picked by hand, so indicative. Proposed by: Claude.
+
 ## 2026-11-28
 
 - **record** stage 3 round 3 (`f8a5c79`): 36 of 40 in the area; Fleiss' κ `method` 0.97, `origin` 0.77; openai-gemini 1.00, 0.73; pass (J23). `mixed-data` thin (3 items over three rounds). Proposed by: Claude.

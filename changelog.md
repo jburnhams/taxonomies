@@ -2,6 +2,13 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-11-29
+
+**Voice taxonomy: probe items for the evaluation stage (branch `claude/project-thread-h8atpn`, PR #35)**. Jonathan chose to test the `jonathan` judge value with probe items before accepting stage 2.
+
+- `domains/voice/stage-2/rounds/round-3/`: **new** kit, 12 items quoted from the design docs.
+- `domains/voice/changelog.md`: the operation.
+
 ## 2026-11-28
 
 **Voice taxonomy: stage 3 round 3 passes (branch `claude/project-thread-h8atpn`, PR #35)**. The third round, on 40 fresh items, passes on both facets after the second `origin` revision.
