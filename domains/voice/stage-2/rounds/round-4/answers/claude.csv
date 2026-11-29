@@ -1,0 +1,9 @@
+id,in_area,component,judge,reference,note
+ew01,yes,judge-quality,jonathan,other-output,"unsure: reference assumed from 'pairs' (generated drafts), not stated"
+ew02,yes,procedure,listeners,real-reference,"milestone use also named; MUSHRA scale and hidden reference treated as the point"
+ew03,yes,procedure,jonathan,other-output,
+ew04,yes,use,llm-judge,other-output,
+ew05,yes,test-material,automatic-metric,real-reference,"unsure: ceiling/floor are calibration bounds, could be judge-quality"
+ew06,yes,procedure,jonathan,alone,"unsure: no comparison named, display order implies pairs"
+ew07,yes,procedure,jonathan,real-reference,
+ew08,yes,test-material,jonathan,request,
