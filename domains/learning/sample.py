@@ -19,7 +19,8 @@ import csv, random, re, sys
 from pathlib import Path
 
 SEED = 20261129
-SETS = [("b", 60), ("t", 12), ("r", 40), ("h", 40)]
+# r and h at 45: five per value of the largest set-A facet (area, 9 values), method v1.1 M3
+SETS = [("b", 60), ("t", 12), ("r", 45), ("h", 45)]
 
 
 def clean(s):

@@ -97,7 +97,7 @@ Answered from `facets.md` and `glossary.md` alone (T10).
 
 ## Ending conditions (each stage)
 
-As `voice` (J23 and method v1.1), on the same round: T1-T6 clean; T7 on a fresh sample of 40 with at most
+As `voice` (J23 and method v1.1), on the same round: T1-T6 clean; T7 on a fresh sample of 45 (M3: five per value of a 9-value facet) with at most
 3 items Unsorted; T8 Fleiss' κ ≥ 0.6 on every facet across three raters from three model families, and
 Cohen's κ ≥ 0.6 between the two non-Claude raters; T9 at least 80% of preferred labels guessed right; T10 every
 competency question answered in `changelog.md`; T11 no unmarked synonym or missing facet; no facet added, split
