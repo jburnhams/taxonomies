@@ -28,4 +28,4 @@ Judges at `a87e751`, raters at `6a4cbb1` (2026-11-29). The shortlist was fixed f
 - `ew02` (r07, near miss): yes, procedure, listeners, real-reference, from all three.
 
 The 5 items that were not shortlisted are not scored. For the record, the raters agreed on
-`judge` for all 5, and `jonathan` was unanimous on the 4 where it applies.
+`judge` for all 5, and `jonathan` was unanimous on the 3 that are about him (`ew01`, `ew03`, `ew08`).
