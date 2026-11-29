@@ -5,6 +5,8 @@ named on each line (G1); Jonathan can reverse any of them.
 
 ## 2026-11-29
 
+- **record** stage 2 round 3 (quoted probes, `b334485`): 6 of 12 in the area (the experiment rows went to generation or elicitation by majority); `jonathan` unanimous on 5 of 12 items, 2 of them in the area. **add** 9 written probe drafts (`stage-2/probes/`) and a judge prompt (M9 steps 2-3). Proposed by: Claude.
+
 - **add** stage 3 round 4: 9 probe items quoted from the design docs (`gp01`-`gp09`; 3 about mixing data, 6 near misses), because `mixed-data` had 3 test items (M9). Proposed by: Claude.
 
 - **add** stage 2 round 3: 12 probe items quoted from voice-research's design docs (`ep01`-`ep12`), to test the `judge` value `jonathan` and the thin `use`, after Jonathan chose "Write probe items first" on the decision card. Picked by hand, so indicative. Proposed by: Claude.
