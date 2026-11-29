@@ -142,7 +142,7 @@ learning-research (private) at `d6e1959`.
 ### maths (`maths`)
 
 - **Definition**: Maths is a subject that covers number, measures, shape and data.
-- **Scope**: Includes early number, counting, facts, place value, the operations, geometry and statistics. Excludes general learning results tested on maths that hold for any subject (`cross-subject`).
+- **Scope**: Includes early number, counting, facts, place value, the operations, geometry and statistics. An item that names maths takes this value, even when its result may hold for other subjects; one that names no subject is `cross-subject`.
 - **Aliases**: mathematics, numeracy
 - **Example**: [curriculum-early-number.md](https://github.com/jburnhams/learning-research/blob/d6e1959/curriculum-early-number.md).
 - **Near miss**: Interleaved maths homework: the result is reported for maths, so `maths`; a review of interleaving across subjects is `cross-subject`.
