@@ -173,12 +173,12 @@ learning-research (private) at `d6e1959`.
 - **Scope**: Includes talk, listening comprehension, vocabulary and communication and language in the EYFS. Excludes reading words (`literacy`).
 - **Aliases**: communication and language, vocabulary
 - **Example**: [curriculum-oral-language.md](https://github.com/jburnhams/learning-research/blob/d6e1959/curriculum-oral-language.md).
-- **Near miss**: Listening to a word and tapping its picture: vocabulary, so `oral-language`, though Flashtap files it under words.
+- **Near miss**: Listening to a word and tapping its picture: vocabulary, so `oral-language`, though Flashtap files it under words. Teaching science's own words (force, attract): `science`, because a subject's own vocabulary is that subject, not a second one.
 - **Kind**: thing
 - **Facet**: `subject`
 - **Status**: candidate
 - **Warrant**: oral language 60+; agenda C8
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 near miss for a subject's own vocabulary (round 3: `q19`, `q29`, `q35`).
 
 ### science (`science`)
 
