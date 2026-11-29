@@ -2,6 +2,10 @@
 
 ## 2026-11-29
 
+**Round 1 kit (branch `claude/project-thread-s4pqve`).** Jonathan confirmed item text may be copied into this public repo, as for voice.
+- `rounds/round-1/` **new**: `README.md`, `items.csv` (the 45 round items), `make_prompts.py` and three rater prompts (values and definitions shuffled per rater, seeds 61-63), `name-test/prompt.md` (51 labels).
+- `samples.md`: the item-text note records his choice.
+
 **Facet set A chosen; glossary candidates (branch `claude/project-thread-s4pqve`).** Jonathan chose set A (area, subject, authority, population) on the decision card.
 - `facets.md`: set A marked chosen.
 - `glossary.md`: 24 `candidate` facet values and 27 `candidate` kernel terms (skill, curriculum objective, key stage, phonics phase, difficulty step, mastery learning, teaching for mastery, mastery threshold, learner state, ...); "mastery" alone gets no entry. `check_domain.py`: 51 terms, two T3 plural flags on mass nouns (`maths`, `early years`), noted for veto.

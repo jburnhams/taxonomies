@@ -1,0 +1,55 @@
+# Name test (T9), learning stage 1: labels shown to a fresh reader
+
+The repo is research behind Flashtap, an app of tap-the-right-picture rounds for young learners that chooses what comes next from evidence of ability, not age. It covers the curriculum (the early years to Key Stage 1 in England, and other English-speaking and international curricula) and learning science and adaptive learning. These labels name things in that repo: parts of the work, subjects, how far a source binds the app, which learners the evidence comes from, and the skills, rounds, practice and models involved. For each label below, say in one sentence what you think it means in that repo. Do not look anything up and do not read any files. Answer as a markdown list in the same order: `- <label>: <your guess>`.
+
+- adult
+- assessment
+- attempt
+- content
+- cross-subject
+- curriculum objective
+- difficulty step
+- distractor
+- early years
+- engagement
+- evaluation
+- fluency
+- governance
+- grown-up
+- guidance
+- instruction
+- interleaving
+- item
+- item response theory
+- item template
+- key stage
+- knowledge tracing
+- learner
+- learner model
+- learner state
+- learning trajectory
+- literacy
+- mastery learning
+- mastery threshold
+- maths
+- mechanic
+- misconception
+- mixed age
+- oral language
+- phonics phase
+- practice
+- prerequisite
+- progression
+- proposal
+- research
+- retrieval practice
+- review
+- school age
+- science
+- sequencing
+- skill
+- spaced practice
+- statute
+- teaching for mastery
+- transfer
+- unstated
