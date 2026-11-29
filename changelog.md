@@ -4,6 +4,12 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-29
 
+**Term intake: three voice requests answered (branch `claude/project-thread-45zxvv`)**. Jonathan asked to see the new requests; `term.py intake --write` found three open `term-request` issues from the voice-research taxonomy pass, all `new`, all answered `candidate`.
+
+- `domains/voice/requests.md`: `issue-37`, `issue-38`, `issue-39` logged and answered.
+- `domains/voice/glossary.md`: **new** entries `speaker-verifier`, `parallel-set`, `intensity-ladder`; `speaker-similarity`, `speaker-encoder` and `reward` point to `speaker-verifier`; status counts.
+- `domains/voice/changelog.md`: the operations.
+
 **Learning domain started (branch `claude/project-thread-s4pqve`)**. Jonathan asked for a taxonomy for the new learning-research repo, built by this process.
 
 - `domains/learning/` **new**: `scope.md`, `sample.py`, `items-all.csv`, `samples.md`, `harvest.md`, `facets.md` (sets A-C, A recommended), and skeleton `glossary.md`, `requests.md`, `map.md`, `changelog.md`; details in its changelog.

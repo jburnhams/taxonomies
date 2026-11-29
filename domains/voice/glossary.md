@@ -10,10 +10,10 @@ until stage 1 passes its rounds (spec G3).
 **Status**: stage 1 in use from 2026-11-27, after round 1 and the name test passed
 ([`scope.md`](./scope.md)). 15 values of facet set A (chosen by Jonathan 2026-11-27,
 [`facets.md`](./facets.md)) and 51 kernel terms, plus 18 `candidate` values of the stage 2 and 3 facets (set A,
-chosen 2026-11-28; `llm-judge`, `automatic-metric`, `real-data` and `synthetic-data` also serve as values), and 24 `candidate` stage 2 and 3 terms. 58 are `approved` (`style` after round 2; `llm-judge` went back to `candidate` in the stage-2 revision pass). The kernel's other `candidate` entries:
+chosen 2026-11-28; `llm-judge`, `automatic-metric`, `real-data` and `synthetic-data` also serve as values), and 25 `candidate` stage 2 and 3 terms (`speaker-verifier` added 2026-11-29 from a request). 58 are `approved` (`style` after round 2; `llm-judge` went back to `candidate` in the stage-2 revision pass). The kernel's other `candidate` entries:
 `demonstration` "coaching demo" and `whole-voice` failed or changed in round 2 (`coaching` was merged into `style-instruction` on 2026-11-29), and
 `assisted-message`, `preference-data`, `reward` and `style-instruction` ("delivery direction") were added on 2026-11-28
-from the research update at voice-research `5af9937`; all wait for the next round. Field rules:
+from the research update at voice-research `5af9937`, and `parallel-set` and `intensity-ladder` on 2026-11-29 from requests; all wait for the next round. Field rules:
 [`design/spec.md` §4](../../design/spec.md#4-glossarymd). Counts:
 [`harvest.md`](./harvest.md). Examples link to voice-research (private) at `d02cddc`, or `5af9937` for entries added 2026-11-28.
 Links to `prompts` terms are in [`map.md`](./map.md).
@@ -664,6 +664,19 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 - **Warrant**: instruction following, InstructTTSEval 20 / 6
 - **History**: 2026-11-28 added (candidate), stage 2 harvest.
 
+### speaker verifier (`speaker-verifier`)
+
+- **Definition**: A speaker verifier is a model that scores whether two clips are of the same speaker.
+- **Scope**: Includes WavLM-TDNN, ECAPA-TDNN and the other verification models behind SIM, SIM-o, SECS and SS, with their checkpoint and score normalisation, and the same model used to filter takes or generated clips in QA. Excludes the score it gives (`speaker-similarity`), the encoder inside a TTS model that conditions it (`speaker-encoder`), and an authorship check on writing (LUAR-based), which is a separate concept with no entry yet.
+- **Aliases**: speaker verification model, SV model, speaker check, calibrated verifier
+- **Example**: [voice-design/spoken.md](https://github.com/jburnhams/voice-research/blob/055c607/voice-design/spoken.md), §10.2: "name the verifier with every similarity number; never compare across verifiers".
+- **Near miss**: Speaker similarity: the number; the verifier is the model that produces it, so two papers' SIM figures differ when their verifiers do. A reward: the same verifier is a reward only when its score trains a model or chooses among outputs.
+- **Kind**: thing
+- **Related**: `speaker-similarity`, `identity-embedding`, `calibration`, `reward`
+- **Status**: candidate
+- **Warrant**: verifier 74 hits (both senses); speaker-check sense in spoken-dataset-qa, spoken-teachers, spoken-synthetic-augmentation, voice-design/spoken.md, data-collection.md (`verifier` field); request [#37](https://github.com/jburnhams/taxonomies/issues/37)
+- **History**: 2026-11-29 added (candidate) from request `issue-37`.
+
 ## Generation terms (stage 3, `candidate`)
 
 ### augmentation (`augmentation`)
@@ -786,7 +799,7 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 ### speaker encoder (`speaker-encoder`)
 
 - **Definition**: A speaker encoder is a part of a speech model that turns a reference clip into a speaker representation the model conditions on.
-- **Scope**: Includes MiniMax-Speech's learnable encoder and pretrained speaker-embedding models used as conditioning. Excludes a speaker verifier used only to score (`automatic-metric`).
+- **Scope**: Includes MiniMax-Speech's learnable encoder and pretrained speaker-embedding models used as conditioning. Excludes a speaker verifier used only to score (`speaker-verifier`).
 - **Aliases**: speaker conditioner
 - **Example**: [papers/minimax-speech/README.md](https://github.com/jburnhams/voice-research/blob/5af9937/papers/minimax-speech/README.md), a learnable speaker encoder.
 - **Near miss**: An identity embedding: what the encoder produces; the encoder is the part that makes it.
@@ -901,6 +914,32 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 - **Status**: approved
 - **Warrant**: prompt 426 / 96 (all senses); script 50; "prompt set"
 - **History**: 2026-11-27 added. 2026-11-27 approved (stage 1 round 1 and name test passed).
+
+### parallel set (`parallel-set`)
+
+- **Definition**: A parallel set is a group of takes of one recording prompt with neutral content, read back to back in neutral and then in each style asked for.
+- **Scope**: Includes the parallel block of a recording session, the `parallel_group` field that ties its takes together, and the neutral and styled pairs drawn from it for delivery directions, contrastive tests and large-margin training pairs (a pair kept when its `style_margin` rating is high). Excludes emotion-congruent sentences read in one style, and the same text read by different speakers (a parallel corpus in voice conversion).
+- **Aliases**: parallel block, parallel style set, parallel group, `parallel_group`
+- **Example**: [spoken-elicitation.md](https://github.com/jburnhams/voice-research/blob/055c607/spoken-elicitation.md), step 3: "the same neutral-content sentence in neutral and in each target style, back to back".
+- **Near miss**: An intensity ladder: one style at several intensities; a parallel set is one text across styles. Preference data: pairs of outputs he chose between, not pairs of his own takes.
+- **Kind**: thing
+- **Related**: `take`, `recording-prompt`, `style`, `intensity-ladder`
+- **Status**: candidate
+- **Warrant**: parallel block, set or group 6; large-margin or style margin 10 (voice-research Markdown, 2026-11-29); request [#38](https://github.com/jburnhams/taxonomies/issues/38)
+- **History**: 2026-11-29 added (candidate) from request `issue-38`.
+
+### intensity ladder (`intensity-ladder`)
+
+- **Definition**: An intensity ladder is a group of takes of one recording prompt in one style at two or three requested intensities, kept in order.
+- **Scope**: Includes the `intensity_ladder` field and its use to learn intensity as a ranking (Emo-LiPO), with a check that the takes really follow the order (8.77% of human-checked takes there did not). Excludes the intensity asked for in one take (`requested-style`).
+- **Aliases**: intensity series, `intensity_ladder`
+- **Example**: [spoken-style-representation.md](https://github.com/jburnhams/voice-research/blob/055c607/spoken-style-representation.md), "record intensity ladders (the same sentence at 2–3 requested intensities)".
+- **Near miss**: A parallel set: one text across several styles; a ladder stays in one style and changes only how strongly.
+- **Kind**: thing
+- **Related**: `take`, `requested-style`, `parallel-set`
+- **Status**: candidate
+- **Warrant**: 2 (voice-research Markdown, 2026-11-29; new from the 2026-11-28 research pass, papers/emo-lipo); request [#39](https://github.com/jburnhams/taxonomies/issues/39)
+- **History**: 2026-11-29 added (candidate) from request `issue-39`.
 
 ### recording session (`recording-session`)
 
@@ -1351,7 +1390,7 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 - **Scope**: Includes rewards in reinforcement learning (GRPO on CER and likelihood), verifiers in inference-time search (emotion2vec, Whisper, WavLM in Llasa), reward models trained on preferences, and scores from an LLM or audio LLM used as AI feedback (RLAIF). Excludes the same score reported as a result (`automatic-metric`, `llm-judge`), and Jonathan's own choices (`preference-data`).
 - **Aliases**: reward model, reward signal, verifier (in search), AI feedback
 - **Example**: [papers/no-verifiable-reward-prosody/README.md](https://github.com/jburnhams/voice-research/blob/5af9937/papers/no-verifiable-reward-prosody/README.md), GRPO on CER flattened prosody.
-- **Near miss**: An automatic metric: the same program can be both, but a metric reports and a reward steers. When one model is both, gains are partly on that model (Llasa pushed SIM above real recordings), so a reward is never also the metric that judges it. A speaker verifier: a model that checks whether two clips share a speaker; it is a reward only when used to train or choose.
+- **Near miss**: An automatic metric: the same program can be both, but a metric reports and a reward steers. When one model is both, gains are partly on that model (Llasa pushed SIM above real recordings), so a reward is never also the metric that judges it. A speaker verifier (`speaker-verifier`): a model that checks whether two clips share a speaker; it is a reward only when used to train or choose.
 - **Kind**: role
 - **Related**: `automatic-metric`, `preference-data`, `leakage`
 - **Status**: candidate
@@ -1361,13 +1400,13 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 ### speaker similarity (`speaker-similarity`)
 
 - **Definition**: Speaker similarity is an automatic metric that scores how close two clips' identity embeddings are.
-- **Scope**: Includes SIM, SIM-o, SECS and SS, which differ by verifier and cannot be compared across papers. Excludes SMOS, a listening test of similarity.
+- **Scope**: Includes SIM, SIM-o, SECS and SS, which differ by speaker verifier (`speaker-verifier`) and cannot be compared across papers. Excludes SMOS, a listening test of similarity.
 - **Aliases**: SIM, SECS, SS, cosine similarity
 - **Example**: [spoken-teachers.md](https://github.com/jburnhams/voice-research/blob/d02cddc/spoken-teachers.md), "similarity scores disagree with listeners".
 - **Near miss**: SMOS: listeners rate similarity; a person judges.
 - **Kind**: thing
 - **Broader**: `automatic-metric`
-- **Related**: `identity-embedding`
+- **Related**: `identity-embedding`, `speaker-verifier`
 - **Status**: approved
 - **Warrant**: speaker similarity, SIM, SECS, SS 190 / 45
 - **History**: 2026-11-27 added. 2026-11-27 approved (stage 1 round 1 and name test passed).
