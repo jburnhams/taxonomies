@@ -10,6 +10,11 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 - `domains/voice/glossary.md`: **new** entries `speaker-verifier`, `parallel-set`, `intensity-ladder`; `speaker-similarity`, `speaker-encoder` and `reward` point to `speaker-verifier`; status counts.
 - `domains/voice/changelog.md`: the operations.
 
+**Learning domain started (branch `claude/project-thread-s4pqve`)**. Jonathan asked for a taxonomy for the new learning-research repo, built by this process.
+
+- `domains/learning/` **new**: `scope.md`, `sample.py`, `items-all.csv`, `samples.md`, `harvest.md`, `facets.md` (sets A-C, A recommended), and skeleton `glossary.md`, `requests.md`, `map.md`, `changelog.md`; details in its changelog.
+- `README.md`: the domain listed.
+
 **Voice taxonomy and method: Jonathan's interview answers (branch `claude/project-thread-h8atpn`)**. Jonathan asked to be interviewed on the open questions and answered four cards.
 
 - `domains/voice/glossary.md`: `coaching` merged into `style-instruction`, relabelled "delivery direction" (`coaching` deprecated, kept for lookup); "identification test" renamed "style identification test"; uses updated.
