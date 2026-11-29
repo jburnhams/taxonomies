@@ -5,6 +5,8 @@ named on each line (G1); Jonathan can reverse any of them.
 
 ## 2026-11-29
 
+- **record** judge pass 3 (`1fc6652`) and stage 2 round 5 (`23a071d`): 2 of 5 drafts shortlisted, both unanimous `jonathan`; the value now has 6 in-area test items, all unanimous (M9, indicative). Proposed by: Claude.
+
 - **record** judge pass 2 (`a87e751`): 3 of 8 revised drafts pass both judges; stage 2 round 4 (`6a4cbb1`): all three shortlisted items unanimous on every facet; `jonathan` at 4 in-area test items. **add** a second probe batch (5 drafts, judge prompt 3, round-5 kit). Proposed by: Claude.
 
 - **record** the first judge pass on the probe drafts (`7032103`): 1 of 9 passed both judges; 7 revised once on their notes, `d06` dropped. **add** judge pass 2 and the stage-2 round-4 rater kit on the 8 revised drafts (M9). Proposed by: Claude.

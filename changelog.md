@@ -4,6 +4,13 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-29
 
+**Voice taxonomy: `jonathan` covered by probes; M9 asks for more near misses (branch `claude/project-thread-h8atpn`, PR #35)**.
+
+- `domains/voice/stage-2/rounds/round-5/results.md`: **new**.
+- `domains/voice/facets.md`: `judge` agreement line names the probe rounds.
+- `design/method-v1.1.md`: M9 step 2 asks for half the drafts to be near misses, after only 1 of 5 survived the judges in its first use.
+- `domains/voice/changelog.md`: the operation.
+
 **Voice taxonomy: written probe round 4 and a second batch (branch `claude/project-thread-h8atpn`, PR #35)**.
 
 - `domains/voice/stage-2/rounds/round-4/results.md`: **new**.

@@ -190,8 +190,10 @@ three ways that matter:
      nothing else is reworded.
   2. **Write the rest.** Where quoting gives too few, the drafting agent writes about three
      times the number needed: each one sentence or two in the repo's register, citing the
-     doc or source it rests on. At least a third are about a **near miss** of the thin value
-     (its neighbours in the facet), so the round does not give the value away.
+     doc or source it rests on. At least half the drafts are about a **near miss** of the
+     thin value (its neighbours in the facet), so that a third survive the shortlist and the
+     round does not give the value away. (First use, voice stage 2, 2026-11-29: 4 of 10
+     target drafts passed both judges but only 1 of 5 near misses.)
   3. **Refine and shortlist.** Two LLM judges from the families other than the drafter's
      (for 2026-11: OpenAI and Gemini, run as M6) score every draft, without being shown the
      facets or their values: *faithful* (could it sit in the repo, and does the cited source

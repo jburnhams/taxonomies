@@ -223,7 +223,7 @@ still apply to them. The questions below are ones that only this area asks.
   - `any-judge`: the item holds for every judge.
 - **Order**: the person first, then other people, then models; the general case last.
 - **Unsorted**: none yet.
-- **Agreement**: Fleiss' κ 0.82, openai-gemini 0.87; 2026-11-28, round 2, 22 in-area items, same raters. Round 1: 0.95, 0.93. `jonathan` was used by no test item: its 3 items fell in the build set ([results](stage-2/rounds/round-2/results.md)).
+- **Agreement**: Fleiss' κ 0.82, openai-gemini 0.87; 2026-11-28, round 2, 22 in-area items, same raters. Round 1: 0.95, 0.93. `jonathan` was used by no random test item (its 3 items fell in the build set), so probe rounds 3-5 (M9, 2026-11-29, indicative) tested it on 6 in-area items, all unanimous ([results](stage-2/rounds/round-5/results.md)).
 
 ### Reference (`reference`)
 
