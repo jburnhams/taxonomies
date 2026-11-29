@@ -3,7 +3,7 @@
 ## 2026-11-29
 
 **Step 2 samples drawn and step 4 facet options (branch `claude/project-thread-118554`).** After the source writeups, topics and designs were written in recommending-research.
-- `sample.py` **new**, adapted from `learning`: 527 items (94 sources, 433 findings) at recommending-research `1b3f3bd`; build 60, facet test 12, round 45, held-out 45. The item text (`samples.md`, `items-all.csv`) is not committed until Jonathan agrees it may be public.
+- `sample.py` **new**, adapted from `learning`: 527 items (94 sources, 433 findings) at recommending-research `1b3f3bd`; build 60, facet test 12, round 45, held-out 45. `samples.md` and `items-all.csv` **new**: the item text, copied by Jonathan's choice (2026-11-29).
 - `facets.md` **new**: sets A (area, use, evidence), B (A plus stance) and C (area as framework sections), with build-sample counts; A recommended. Waiting for Jonathan's choice.
 - `scope.md`: status.
 

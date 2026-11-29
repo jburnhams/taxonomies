@@ -30,7 +30,7 @@ Built with the method in [`design/process.md`](../../design/process.md) (version
   recommending-research and Flashtap. Where they conflict, Jonathan's reading wins.
 - **Owner**: Jonathan. Agents approve changes that pass T1-T6 with a logged reason; Jonathan reviews
   [`changelog.md`](./changelog.md) and can veto (J8, spec G1).
-- **Status**: `draft`, 2026-11-29. Steps 0 to 3 done (this file, the samples drawn by [`sample.py`](./sample.py),
+- **Status**: `draft`, 2026-11-29. Steps 0 to 3 done (this file, [`samples.md`](./samples.md),
   [`harvest.md`](./harvest.md)); step 4 has three facet options in [`facets.md`](./facets.md) for Jonathan to
   choose from.
 

@@ -13,7 +13,7 @@ that work across the whole repo. The elearning and media stages get finer ones l
 
 ## How these were found
 
-- **Compared unlike items** (constant comparison) in the build sample (60 items drawn by [`sample.py`](./sample.py); `samples.md` with the item text is held back until Jonathan agrees the private repo's text may be copied here, as he did for `learning`):
+- **Compared unlike items** (constant comparison) in the [build sample](./samples.md):
   - a dataset's random exposures (`b26`);
   - a Flashtap update rule (`b28`);
   - an xAPI statement (`b18`);
