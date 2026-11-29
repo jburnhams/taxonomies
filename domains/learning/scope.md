@@ -31,7 +31,7 @@ domains are.
 - **Owner**: Jonathan. Agents approve changes that pass T1-T6 with a logged reason; Jonathan reviews
   [`changelog.md`](./changelog.md) and can veto (J8, spec G1).
 - **Status**: `draft`, 2026-11-29. Steps 0-3 done (this file, [`samples.md`](./samples.md), [`harvest.md`](./harvest.md));
-  step 4 facet sets proposed in [`facets.md`](./facets.md), waiting for Jonathan's choice.
+  step 4 facet set A chosen by Jonathan; step 5 glossary candidates written; round 1 (step 6) next.
 
 ## Step 0: start, and reuse
 
@@ -55,7 +55,7 @@ domains are.
 
 | Stage | Covers | Status |
 |---|---|---|
-| 1. Kernel | the words every part uses (skill, objective, curriculum, stage, item, attempt, mastery, evidence, learner model, ...) and the split into areas | samples, harvest done; facets proposed |
+| 1. Kernel | the words every part uses (skill, objective, curriculum, stage, item, attempt, mastery, evidence, learner model, ...) and the split into areas | samples, harvest, facets (set A) done; glossary candidates; round 1 next |
 | 2. Curriculum | what is learned and in what order: subjects, strands, objectives, progressions, assessments | not started |
 | 3. Adaptive learning | how it is learned and chosen: practice effects, instruction, learner models, scheduling, engagement, evaluation | not started |
 

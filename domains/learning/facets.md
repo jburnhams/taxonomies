@@ -1,16 +1,15 @@
 # Learning taxonomy: facets
 
-**In one line**: four proposed sorting questions for every source and finding in learning-research (which part
-of the work, which subject, how much authority, and which learners), offered as set A with two alternatives,
-for Jonathan to choose (process step 4).
+**In one line**: four sorting questions for every source and finding in learning-research (which part
+of the work, which subject, how much authority, and which learners), set A, chosen by Jonathan 2026-11-29, with the two alternatives he did not take.
 
 **In plain words**: a facet is a question you can ask of any item, with a short list of answers. With set A you
 could find, for example, "every research finding about practice that was tested on children of Flashtap's
 ages", which is the question a design doc most often needs. Stage 1 only needs facets that work across the
 whole repo; the curriculum and adaptive-learning areas get finer ones in stages 2 and 3 (proposal M1).
 
-**Status**: proposal, 2026-11-29. No set is chosen; no glossary entries are written for the values until one
-is (T6 then checks them).
+**Status**: set A chosen by Jonathan, 2026-11-29 (process step 4). Its 24 values have `candidate` entries in
+[`glossary.md`](./glossary.md); they are tested in round 1.
 
 ## How these were found
 
@@ -28,7 +27,7 @@ is (T6 then checks them).
 - **Tried on the build sample** (60 items, one sorter, not a round): every item took one value of each facet.
   Counts in the tables below.
 
-## Set A (recommended): area, subject, authority, population
+## Set A (chosen): area, subject, authority, population
 
 ### Area (`area`)
 

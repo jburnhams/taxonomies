@@ -12,7 +12,7 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 **Learning domain started (branch `claude/project-thread-s4pqve`)**. Jonathan asked for a taxonomy for the new learning-research repo, built by this process.
 
-- `domains/learning/` **new**: `scope.md`, `sample.py`, `items-all.csv`, `samples.md`, `harvest.md`, `facets.md` (sets A-C, A recommended), and skeleton `glossary.md`, `requests.md`, `map.md`, `changelog.md`; details in its changelog.
+- `domains/learning/` **new**: `scope.md`, `sample.py`, `items-all.csv`, `samples.md`, `harvest.md`, `facets.md` (set A chosen by Jonathan), `glossary.md` (51 candidates), and skeleton `glossary.md`, `requests.md`, `map.md`, `changelog.md`; details in its changelog.
 - `README.md`: the domain listed.
 
 **Voice taxonomy and method: Jonathan's interview answers (branch `claude/project-thread-h8atpn`)**. Jonathan asked to be interviewed on the open questions and answered four cards.
