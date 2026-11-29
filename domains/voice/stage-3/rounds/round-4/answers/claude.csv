@@ -1,0 +1,10 @@
+id,in_area,method,origin,note
+gp01,yes,data,synthetic-data,"filtering synthetic clips out of the training pool, not checks on his takes"
+gp02,yes,input,real-data,"unsure: learning from his edits, but the result is a preference sentence retrieved at run time with no training"
+gp03,yes,preference,real-data,"unsure: both clips are generated, but the signal is his own choices"
+gp04,yes,preference,real-data,"experiment comparing generation methods; first arm is DPO on his choices"
+gp05,yes,data,mixed-data,amount of synthetic data next to real data
+gp06,yes,data,mixed-data,real vs synthetic vs mixed weighting
+gp07,yes,input,real-data,"unsure: the bake-off list includes fine-tuned teachers, but the revision is about instruction plus a cloned voice"
+gp08,yes,preference,real-data,
+gp09,yes,data,mixed-data,real-to-synthetic ratio and a real-only final fine-tune

@@ -1,0 +1,10 @@
+id,in_area,method,origin,note
+gp01,yes,data,synthetic-data,
+gp02,yes,input,real-data,
+gp03,yes,preference,synthetic-data,
+gp04,yes,preference,synthetic-data,
+gp05,yes,data,mixed-data,
+gp06,yes,data,mixed-data,
+gp07,yes,input,real-data,
+gp08,yes,preference,real-data,
+gp09,yes,data,mixed-data,
