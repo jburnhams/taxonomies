@@ -31,7 +31,7 @@ domains are.
 - **Owner**: Jonathan. Agents approve changes that pass T1-T6 with a logged reason; Jonathan reviews
   [`changelog.md`](./changelog.md) and can veto (J8, spec G1).
 - **Status**: `draft`, 2026-11-29. Steps 0-3 done (this file, [`samples.md`](./samples.md), [`harvest.md`](./harvest.md));
-  step 4 facet set A chosen by Jonathan; step 5 glossary candidates written; rounds 1 and 2 passed J23 (T8) with one item Unsorted, and T9 is at 94% ([`rounds/round-2/results.md`](./rounds/round-2/results.md)); probe items (M9) for seven values with fewer than five items are next.
+  step 4 facet set A chosen by Jonathan; step 5 glossary candidates written; rounds 1 and 2 passed J23 (T8) with one item Unsorted, and T9 is at 94% ([`rounds/round-2/results.md`](./rounds/round-2/results.md)); probe round 3 on 37 quoted items filled `science`, `oral-language` and `school-age` ([`rounds/round-3/results.md`](./rounds/round-3/results.md)); 30 written probe drafts for `practice`, `engagement`, `governance` and `adult` are with the judges ([`probes/`](./probes/README.md)).
 
 ## Step 0: start, and reuse
 

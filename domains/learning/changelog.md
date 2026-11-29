@@ -2,6 +2,13 @@
 
 ## 2026-11-29
 
+**Round 3 scored; written probe drafts (branch `claude/project-thread-s4pqve`).** Round 3 ran on omarchy (answers `732e089`).
+- `rounds/round-3/results.md` **new**: Fleiss' κ 0.97 area, 0.71 subject, 0.88 authority, 0.95 population (indicative). `science` goes from 0 to 27 items, `oral-language` 4 to 8, `school-age` 4 to 13. `practice`, `engagement`, `governance` and `adult` gain none. Every `subject` split is science against cross-subject.
+- `rounds/round-3/make_prompts.py`: reads the glossary and facets at its kit commit (`1e2b363`). The archived prompts are unchanged.
+- `glossary.md`: `oral-language` gains a near miss: a subject's own vocabulary is that subject (`q19`, `q29`, `q35`).
+- `probes/README.md`, `probes/make_drafts.py`, `probes/drafts.csv`, `probes/make_judge_prompt.py`, `probes/judge-prompt.md` **new**: 30 drafts from learning-research `c1a68ff` (16 targets, 14 near misses) for the four values, and the judges' prompt (M9 steps 2-3).
+- `scope.md`: status.
+
 **Probe round on quoted items (branch `claude/project-thread-s4pqve`).** Jonathan asked to bring in later key stages where subjects are light. learning-research gained 13 science and spoken-language sources and a science topic (`2c13025`).
 - `probes/quote.py` **new**: every item learning-research has now that was not in the `d6e1959` population. It found 37. `probes/quoted.csv` **new**.
 - `rounds/round-3/` **new**: probe kit (M9 step 1) for the 37 items, seeds 81-83.
