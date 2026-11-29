@@ -13,8 +13,8 @@ learning-research (private) at `d6e1959`.
 1. **`maths`** is flagged by T3 as a possible plural; it is a mass noun (as voice's `operations`).
 2. **`evidence review`** as an authority value means a synthesis of studies only; reviewing a skill again is spacing
    (`practice`), and the 2025 Curriculum and Assessment Review, an official report that does not bind, is `guidance`.
-   Round 1's name test relabelled five values (see `rounds/round-1/name-test/results.md`): `compliance`
-   (was governance), `evidence review` (review), `primary research` (research), `early childhood` (early years),
+   Round 1's name test relabelled five values; round 2's name test reverted one (`research`) (see `rounds/round-1/name-test/results.md`): `compliance`
+   (was governance), `evidence review` (review), `early childhood` (early years),
    `older pupil` (school age). IDs are unchanged.
 3. **`cross-subject`** and **`unstated`** are not catch-alls: they are used only when an item names no subject
    or no learners.
@@ -214,12 +214,12 @@ learning-research (private) at `d6e1959`.
 - **Scope**: Includes the EYFS framework, the national curriculum, statutory assessment frameworks and the ICO Children's code. Excludes official advice that does not bind (`guidance`).
 - **Aliases**: statutory, law
 - **Example**: [curricula/england-eyfs-framework](https://github.com/jburnhams/learning-research/blob/d6e1959/curricula/england-eyfs-framework/).
-- **Near miss**: Development Matters: published by the DfE but non-statutory, so `guidance`.
+- **Near miss**: Development Matters: published by the DfE but non-statutory, so `guidance`. The US Common Core: statutory where a state adopts it, so `statute`, though it does not bind Flashtap in England.
 - **Kind**: thing
 - **Facet**: `authority`
 - **Status**: candidate
 - **Warrant**: statutory 150 / 55
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 near miss for another country's statutory standards (round 2, `h15`).
 
 ### guidance (`guidance`)
 
@@ -247,18 +247,18 @@ learning-research (private) at `d6e1959`.
 - **Warrant**: review 776 / 134 (all senses)
 - **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 relabelled from "review" after the round 1 name test: both readers took "review" for checking work again.
 
-### primary research (`research`)
+### research (`research`)
 
-- **Definition**: Primary research is a level of authority that rests on one study, model or tool.
+- **Definition**: Research is a level of authority that rests on one study, model or tool.
 - **Scope**: Includes single trials, observational studies, simulations, model papers and code repositories. Excludes syntheses (`review`).
-- **Aliases**: research, primary study
+- **Aliases**: primary research, primary study
 - **Example**: [papers/rohrer-2015-interleaved-rct](https://github.com/jburnhams/learning-research/blob/d6e1959/papers/rohrer-2015-interleaved-rct/).
 - **Near miss**: A theory review such as Ryan and Deci 2000 with no pooled effects: `research`, one argument, not a synthesis.
 - **Kind**: thing
 - **Facet**: `authority`
 - **Status**: candidate
 - **Warrant**: papers/ 75 folders, repos/ 9
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 relabelled from "research" after the round 1 name test: one reader took "research" for the repo's own research work.
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 relabelled from "research" after the round 1 name test: one reader took "research" for the repo's own research work. 2026-11-29 relabel reverted after the round 2 name test: both readers took "primary research" for Flashtap's own playtests, worse than "research" (one miss).
 
 ### proposal (`proposal`)
 
