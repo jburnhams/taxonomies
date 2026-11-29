@@ -1,0 +1,6 @@
+id,in_area,component,judge,reference,note
+ex01,yes,judge-quality,llm-judge,real-reference,
+ex02,yes,test-material,jonathan,request,
+ex03,yes,procedure,jonathan,real-reference,
+ex04,yes,procedure,automatic-metric,request,
+ex05,yes,judge-quality,jonathan,alone,
