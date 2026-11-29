@@ -5,6 +5,8 @@ named on each line (G1); Jonathan can reverse any of them.
 
 ## 2026-11-29
 
+- **record** the first judge pass on the probe drafts (`7032103`): 1 of 9 passed both judges; 7 revised once on their notes, `d06` dropped. **add** judge pass 2 and the stage-2 round-4 rater kit on the 8 revised drafts (M9). Proposed by: Claude.
+
 - **record** stage 3 round 4 (probes, `b0b5183`): 9 of 9 in the area, the 3 mixing items unanimous `mixed-data` (6 test items in all); `gp03` to Unsorted (his A/B choices on generated clips; proposed `real-data`). **record** stage 2 round 3 results. Proposed by: Claude.
 
 - **record** stage 2 round 3 (quoted probes, `b334485`): 6 of 12 in the area (the experiment rows went to generation or elicitation by majority); `jonathan` unanimous on 5 of 12 items, 2 of them in the area. **add** 9 written probe drafts (`stage-2/probes/`) and a judge prompt (M9 steps 2-3). Proposed by: Claude.

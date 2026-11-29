@@ -4,6 +4,12 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-29
 
+**Voice taxonomy: probe drafts revised after the judges (branch `claude/project-thread-h8atpn`, PR #35)**.
+
+- `domains/voice/stage-2/probes/`: `shortlist.md`, `revised.csv` and `judge-prompt-2.md` (**new**).
+- `domains/voice/stage-2/rounds/round-4/`: **new** rater kit on the revised drafts.
+- `domains/voice/changelog.md`: the operations.
+
 **Voice taxonomy: results of the quoted probe rounds (branch `claude/project-thread-h8atpn`, PR #35)**.
 
 - `domains/voice/stage-2/rounds/round-3/results.md`, `stage-3/rounds/round-4/results.md`: **new**.
