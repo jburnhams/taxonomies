@@ -42,7 +42,8 @@ facets plus a SKOS-style glossary per bounded context, built by an iterative tes
 method, with an optional pattern layer. Templates in
 [`design/templates.md`](./design/templates.md); a first look at the two repos in
 [`design/first-look.md`](./design/first-look.md); what the stored sources suggest
-changing in [`design/source-check-2026-11-25.md`](./design/source-check-2026-11-25.md).
+changing in [`design/source-check-2026-11-25.md`](./design/source-check-2026-11-25.md);
+labels to revisit under J35 in [`design/label-audit-2026-11-30.md`](./design/label-audit-2026-11-30.md).
 
 **The method, in full**: [`design/process.md`](./design/process.md) (step by step) and
 [`design/spec.md`](./design/spec.md) (what the files contain, the rules, governance and

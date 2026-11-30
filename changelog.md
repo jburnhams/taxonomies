@@ -12,6 +12,15 @@ generation and more.
 - `README.md`: `visual` added to Domains.
 - Then: Jonathan chose facet set A; step 5 test and 53 glossary candidates (steps 5 and 6).
 
+**Label audit: paired name test and renames (branch `claude/project-thread-lu5483`).** Jonathan chose to name-test group A and apply the winners. Three readers (Claude, GPT-6.2-Astra, Gemini 3.8 Flash) guessed each old and new label blind. Five win and are renamed; "envelope" stays, because readers took "context envelope" for the whole context.
+
+- `design/label-audit-name-test/` **new**: the kit (`prompt-old.md`, `prompt-new.md`, `prompt-choice.md`, `README.md` with the rule) and `results.md`.
+- `domains/ux/glossary.md`, `facets.md`, `changelog.md`: `mode` → "screen mode", `code` → "source check", `treatment` → "decoration level", `wave` → "tell wave"; old labels as aliases; `Breaking:` line.
+- `domains/voice/glossary.md`, `changelog.md`: `preference` → "preference training"; `Breaking:` line.
+- `design/label-audit-2026-11-30.md`: status updated.
+
+**Label audit against J35 (branch `claude/project-thread-lu5483`).** Jonathan asked for every taxonomy to be checked for labels that, like "pin", were chosen because docs use them though they are clear only in context. `design/label-audit-2026-11-30.md` **new**: of 452 labels, 9 relabels recommended (prompts `envelope`; ux `mode`, `direction`, `code`; voice `preference`; recommending `values`, `records`, measurement slice, evidence weight), 14 for a second look in the next name tests, the rest kept with reasons. Nothing renamed yet; Jonathan picks. `README.md` links it. Corrected the same day after review: the two recommending relabels back to field terms ("uniform random slice", "confidence weight") had already failed the round-1 name test, so they stay; `values` and `records` passed it and move to the second-look list; ux `treatment` and `wave`, kept on warrant after the ux name test got them wrong, join the recommended relabels (now 6), with a paired name test before any is applied.
+
 **Recommending round 1 results (branch `claude/project-thread-118554`).** J23 passes; the name test is at 75%, so 15 labels are relabelled; the evidence and use rules are fixed. See `domains/recommending/changelog.md`.
 
 **Recommending round 1 scored (branch `claude/project-thread-118554`).** Third rater Gemini 3.8 Flash through strata-models (Antigravity out of quota, Mistral on NIM failed); J23 passes on all three facets. See `domains/recommending/changelog.md`.

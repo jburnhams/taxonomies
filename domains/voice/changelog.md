@@ -3,6 +3,15 @@
 Every change as a named operation (spec G4), newest day first. The approving agent is
 named on each line (G1); Jonathan can reverse any of them.
 
+
+## 2026-11-30
+
+- **rename** `preference` (stage-3 method value) "preference" → "preference training"
+  (ID kept, old label as an alias), after the J35 label audit and a paired name test
+  (`design/label-audit-name-test/results.md`, 6 of 6 against 4 of 6). Breaking: write
+  "preference training" for the method value; "preference data" is unchanged. Approved by:
+  Claude (G1), on Jonathan's choice to apply the labels that win the test.
+
 ## 2026-11-29
 
 - **add** `speaker-verifier` (stage 2 term), `parallel-set` and `intensity-ladder` (kernel, elicitation), all `candidate`, answering requests `issue-37`, `issue-38` and `issue-39` from the voice-research taxonomy pass. **Redefine** (clarified, non-breaking) `speaker-similarity`, `speaker-encoder` and `reward` to point to `speaker-verifier`; no edge moves. Proposed by: Claude.
