@@ -1,0 +1,65 @@
+# Name test (T9), recommending stage 1: labels shown to a fresh reader
+
+The repo is research for one recommendation engine that learns what a person is likely to engage with and steers them towards activities the application values, for a video library, an audiobook library and elearning (choosing which activity a children's learning app shows next). These labels name things in that repo: parts of the engine, the uses, kinds of evidence, and the engine's records, scores and choices. For each label below, say in one sentence what you think it means in that repo. Do not look anything up and do not read any files. Answer as a markdown list in the same order: `- <label>: <your guess>`.
+
+- activity
+- any use
+- behaviour policy
+- candidate
+- catalogue item
+- compliance
+- decision
+- descriptive account
+- desirability
+- desirability provider
+- desirability weight
+- elearning
+- eligible set
+- engagement
+- evaluation
+- evidence weight
+- examination
+- exploration
+- exposure
+- formal argument
+- fulfilment
+- guardrail metric
+- implicit feedback
+- instrumental value
+- interest calibration
+- live test
+- measurement slice
+- media use
+- novelty
+- offline data
+- our proposal
+- outcome
+- person
+- person's choice
+- planning
+- policy
+- prediction
+- prediction calibration
+- predictive uncertainty
+- preference
+- preference reading
+- propensity
+- ranking
+- raw event
+- records
+- representation
+- rest option
+- reward
+- satisfaction
+- selection
+- sequence mode
+- serendipity
+- signals
+- simulation
+- single pick
+- slate
+- small study
+- start mode
+- state value
+- utility
+- values

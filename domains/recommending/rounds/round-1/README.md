@@ -30,6 +30,15 @@ CLI allows, the whole prompt as the only input, the strongest model at high effo
 effort, date and tokens at the top of each raw file. Check 50 rows with the ids in `items.csv` and only the
 listed values.
 
+**Third rater (2026-11-30)**: Antigravity's `gemini-4-carbon-high` refused both runs with a 429 quota error (reset
+in about 72 h), so Jonathan chose on 2026-11-30 to finish the round with another route instead of waiting: through
+strata-models, from any family but Anthropic's and OpenAI's, with the paid Gemini key as the last resort. Mistral
+Large 4 (NVIDIA NIM, free, on a seed-64 prompt) failed on all three calls (the connection closed once, and two calls timed out at 600 s). The rater is therefore
+`gemini-3.8-flash` at thinkingLevel high through strata-models' AI Studio route, on the unchanged `prompt-gemini.md`
+(seed 63); the free key answered 503, so both calls fell through to the paid key ($0.14 in all; a `gemini-4-argon` call on the paid key,
+started before the last-resort rule was clear and then cancelled, cost $0.34 more and its answer was not used). Run details are
+at the top of `answers/gemini-raw.md` and `name-test/guesses-gemini.md`.
+
 ## Scoring
 
 From the repo root:
@@ -40,5 +49,9 @@ python3 tools/kappa.py $R/{claude,openai,gemini}.csv
 python3 tools/kappa.py $R/{openai,gemini}.csv --ref $R/claude.csv
 ```
 
-Pass (J23): Fleiss' κ ≥ 0.6 on each facet, and the openai-gemini pair κ ≥ 0.6 on each. Name test: a label passes
-when both readers' guesses fit its definition; at least 80% must pass (T9).
+Pass (J23): Fleiss' κ ≥ 0.6 on each facet, and the openai-gemini pair κ ≥ 0.6 on each.
+
+Result ([`kappa.txt`](./kappa.txt)): Fleiss' κ area 0.95, use 0.78, evidence 0.81; openai-gemini area 0.95,
+use 0.72, evidence 0.77. J23 passes on all three facets. The name test (T9) is not scored yet.
+
+Name test: a label passes when both readers' guesses fit its definition; at least 80% must pass (T9).

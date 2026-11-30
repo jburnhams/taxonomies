@@ -57,7 +57,7 @@ that work across the whole repo. The elearning and media stages get finer ones l
 ### Use (`use`)
 
 - **Question**: which use does it apply to?
-- **Principle**: the application where acting on it would change something.
+- **Principle**: the application where acting on it would change something. Where the evidence was measured (a video platform, a film dataset, a classroom) does not decide it (round 1: one rater took 8 such items as `media`).
 - **Values**: `elearning`, `media`, `any`
 - **Value notes**:
   - `elearning` (15): choosing a learner's next activity, Flashtap first.
@@ -68,7 +68,8 @@ that work across the whole repo. The elearning and media stages get finer ones l
 
 - **Question**: what kind of evidence stands behind it?
 - **Principle**: the strongest support the item itself reports, taking the item as written. For a source, this is
-  its own method. For a finding, it is the method behind the claim.
+  its own method. For a finding, it is the method behind the claim. "Strongest" is the first in this order: `live-test`, `offline-data`, `small-study`,
+  `simulation`, `theory`, `account`, `proposal` (round 1: `r10` cites offline and production results, so `live-test`).
 - **Values**: `live-test`, `offline-data`, `small-study`, `simulation`, `theory`, `account`, `proposal`
 - **Value notes**:
   - `live-test` (6): an online test on a production platform, which is the authors' claim for that platform.
