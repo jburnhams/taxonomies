@@ -2,6 +2,18 @@
 
 ## 2026-11-30
 
+**Adopt stage 1 (branch `claude/project-thread-118554`).** Jonathan chose to adopt on 2026-11-30.
+- **Adopt** stage 1 (process step 10). `scope.md` status is now `in use`, and all 61 entries in `glossary.md` are `approved`, each with a History line. How each ending condition is met:
+  - **T1-T6**: three flags remain, T3 plurals on `signals`, `values` and `records`. These are area names, explained in the label choices.
+  - **T7 and T8**: rounds 1 and 2 passed J23 (Fleiss' κ ≥ 0.76 on every facet), with one item Unsorted in each round.
+  - **T9**: 89%.
+  - **T10**: competency questions 1-3 are answered by the three facets (`area`, `evidence`, `use`), and 4-12 by the kernel entries' definitions and near misses.
+  - **T11**: the rater notes marked "unsure" in rounds 1-4 weigh two existing values against each other (for example `evaluation` or `exploration` for off-policy learning, `any` or `media` for a show-level model), and every one of them chose a listed value. None asks for a value the facets lack. The repeated pairs have near misses or rules: `planning` against `selection`, and the evidence order.
+  - **Probe rounds 3-4**: every value has at least five items.
+  - **Approval**: approved by Claude (G1). Jonathan chose to adopt and can veto any term, including the seven label choices.
+- **Put into use** (step 11): recommending-research's `CLAUDE.md` now says to use the glossary's heading words, run `changes --since` at the start of a pass, and file a `clarify` or `change` issue for a term that is unclear or wrong (J32). Its design and topic docs are switched to the relabelled words in the same pass.
+- `README.md`, `facets.md`, `scope.md`: status.
+
 **Round 4 results updated with Codex (branch `claude/project-thread-118554`).** `rounds/round-4/results.md`: the openai judge and rater columns are added. Every outcome holds. `w13` is off the shortlist (two judges found it not faithful).
 
 **Codex pass 2 and round 4 run (branch `claude/project-thread-118554`).** Jonathan asked to try Codex again and its limit had cleared: GPT-6.2-Astra (`codex exec`, effort high) wrote `probes/judgements/openai-2.csv` and `rounds/round-4/answers/openai.csv` with raw files, first run, no re-runs. It judged `w13` not faithful (says the passage does not mention students); its round-4 sorts put `v02` and `v04` on `small-study`. `results.md` not rescored.

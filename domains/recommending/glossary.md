@@ -3,12 +3,7 @@
 **In one line**: one entry per concept in recommending-research, with the word to use, the other words people
 use for it, a definition, an example and a near miss.
 
-**Status**: 12 labels relabelled after the name tests (2026-11-30, IDs kept; rounds [1](./rounds/round-1/name-test/results.md) and [2](./rounds/round-2/name-test/results.md): 15 relabelled, 3 reverted). 20 `candidate` values of facet set A (chosen by Jonathan 2026-11-30, [`facets.md`](./facets.md)) and
-41 `candidate` kernel terms that resolve the harvest's synonym sets and homonyms and answer competency questions
-4-12. "value", "model", "state" and "domain" alone get no entry (homonyms 1-3, 7): use the labelled sense. Everything
-is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
-[`design/spec.md` §4](../../design/spec.md#4-glossarymd). Counts: `grep -ioE` over recommending-research's
-`*.md` at `b153f23` (uses / files). Examples link to recommending-research (private) at `1b3f3bd`.
+**Status**: stage 1 in use since 2026-11-30, when Jonathan chose to adopt it. All 61 entries are `approved`. 12 labels were relabelled after the name tests (rounds [1](./rounds/round-1/name-test/results.md) and [2](./rounds/round-2/name-test/results.md); 15 relabelled, 3 reverted; IDs kept). "value", "model", "state" and "domain" alone get no entry (homonyms 1-3, 7): use the labelled sense. Field rules: [`design/spec.md` §4](../../design/spec.md#4-glossarymd). Counts: `grep -ioE` over recommending-research's `*.md` at `b153f23` (uses / files). Examples link to recommending-research (private) at `1b3f3bd`.
 
 ## Label choices for Jonathan's veto (J8)
 
@@ -35,9 +30,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Near miss**: A click model fitted to correct position bias in ranking: it is about what a click means, so `signals`, even though it is a model.
 - **Kind**: thing
 - **Facet**: `area`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: implicit feedback 29 / 17; position bias 17 / 8; agenda Q2
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 scope note (step 5).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 scope note (step 5). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### representation (`representation`)
 
@@ -48,9 +43,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Near miss**: A user's interest clusters used as a ranking feature: about describing the person, so `representation`; a model fitted on them is `prediction`.
 - **Kind**: thing
 - **Facet**: `area`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: embedding 212 / 38; entity 105 / 24; agenda Q4
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### prediction (`prediction`)
 
@@ -61,9 +56,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Near miss**: Calibrating an outcome model: `prediction`. Calibrating a slate to a person's mix of interests: `selection`.
 - **Kind**: thing
 - **Facet**: `area`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: outcome model 21 / 15; baseline 228 / 67; agenda Q3, Q5
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 scope note (step 5).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 scope note (step 5). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### selection (`selection`)
 
@@ -74,9 +69,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Near miss**: Enumerating every three-game slate to find the best: `selection`. Choosing an easy game now so the next target is more likely to succeed: `planning`.
 - **Kind**: thing
 - **Facet**: `area`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: ranking 195 / 62; slate 314 / 59; diversity 139 / 28; agenda Q1, Q8
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### planning (`planning`)
 
@@ -87,9 +82,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Near miss**: A contextual bandit: its actions do not change the next state, so it is `exploration` or `selection`, not `planning`.
 - **Kind**: thing
 - **Facet**: `area`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: instrumental value 14 / 9; lookahead or rollout 33 / 8; reinforcement learning 22 / 14; agenda Q10
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### exploration (`exploration`)
 
@@ -100,9 +95,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Near miss**: Novelty and serendipity in a slate: about what a person finds new, so `selection`; exploration is about what the engine does not yet know.
 - **Kind**: thing
 - **Facet**: `area`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: exploration 124 / 40; Thompson 100 / 25; bandit 377 / 48; agenda Q6
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### values (`values`)
 
@@ -113,9 +108,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Near miss**: A hard rule that blocks unsuitable items for a child profile: a rule that binds, so `governance`; a weight that promotes worthwhile items is `values`.
 - **Kind**: thing
 - **Facet**: `area`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: desirability 140 / 33; guardrail 25 / 10; lambda 101 / 16; agenda Q9
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### evaluation (`evaluation`)
 
@@ -126,9 +121,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Near miss**: Logging propensities: needed for evaluation but it is about what is recorded, so `records`; the estimator that uses them is `evaluation`.
 - **Kind**: thing
 - **Facet**: `area`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: off-policy 81 / 27; replay 104 / 28; simulator 58 / 25; agenda Q7, Q13
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### records (`records`)
 
@@ -139,9 +134,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Near miss**: A dataset's random exposures used to test an estimator: the result is `evaluation`; the dataset itself is `records`.
 - **Kind**: thing
 - **Facet**: `area`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: propensity 146 / 41; xAPI 230 / 13; dataset 390 / 66; agenda Q12
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### governance (`governance`)
 
@@ -152,9 +147,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Near miss**: A rest option that is always eligible: a safeguard, so `governance`, even though it is also a candidate in `selection`.
 - **Kind**: thing
 - **Facet**: `area`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: Children's code or ICO 36 / 12; privacy 25 / 10; minimisation 22 / 13; agenda Q14
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled from "governance" after the round 1 name test: OpenAI took it for the rules that set the engine's goals; `learning` made the same relabel. 2026-11-30 reverted to "governance" after the round 2 name test: "compliance" missed with OpenAI in round 2 (read as following a recommendation), the same one-reader miss as "governance" in round 1, so the established word is kept.
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled from "governance" after the round 1 name test: OpenAI took it for the rules that set the engine's goals; `learning` made the same relabel. 2026-11-30 reverted to "governance" after the round 2 name test: "compliance" missed with OpenAI in round 2 (read as following a recommendation), the same one-reader miss as "governance" in round 1, so the established word is kept. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 
 ## Use values (`use`)
@@ -168,9 +163,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Near miss**: A bandit tutor study with undergraduates: still `elearning`, because acting on it changes how a learner's next activity is chosen.
 - **Kind**: role
 - **Facet**: `use`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: elearning 35 / 13; Flashtap 255 / 103
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### media use (`media`)
 
@@ -181,9 +176,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Near miss**: A finding from YouTube about off-policy correction that the engine would use everywhere: `any`, though the evidence is from video.
 - **Kind**: role
 - **Facet**: `use`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: video 266 / 71; audiobook 166 / 47
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled from "media" after the round 1 name test: Gemini read it as the audio and video files.
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled from "media" after the round 1 name test: Gemini read it as the audio and video files. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### any use (`any`)
 
@@ -194,9 +189,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Near miss**: A finding from a news-click dataset: the evidence is from one platform, but if the item's claim is about the engine in general it is `any`.
 - **Kind**: role
 - **Facet**: `use`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: the engine 0 (no single word; scope CQ3)
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled from "any" after the round 1 name test: both read it as a general wildcard, not a use.
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled from "any" after the round 1 name test: both read it as a general wildcard, not a use. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 
 ## Evidence values (`evidence`)
@@ -210,9 +205,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Near miss**: Netflix's offline replay on its own logs: not a live test.
 - **Kind**: property
 - **Facet**: `evidence`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: live A/B or A/B test 61 / 25
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 scope note (step 5).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 scope note (step 5). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### offline data (`offline-data`)
 
@@ -223,9 +218,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Near miss**: A simulator built from a public dataset's statistics: `simulation`.
 - **Kind**: property
 - **Facet**: `evidence`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: public dataset 14 / 12; dataset 390 / 66; step 5 (`t11`)
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### small study (`small-study`)
 
@@ -236,9 +231,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Near miss**: A live test with millions of users: `live-test`. An offline replay of a classroom study's own logs: still `small-study`, because the people are the study's (round 1, `r34`).
 - **Kind**: property
 - **Facet**: `evidence`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: classroom, pupils or students 57 / 23
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### simulation (`simulation`)
 
@@ -249,9 +244,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Near miss**: A bound proved for an algorithm and then illustrated with a small simulation: the item's main support is `theory`.
 - **Kind**: property
 - **Facet**: `evidence`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: simulation 61 / 27; simulator 58 / 25
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### formal argument (`theory`)
 
@@ -262,9 +257,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Near miss**: A tutorial that only describes an algorithm, or a scoring formula stated without a derivation: `account` (round 1, `r22`).
 - **Kind**: property
 - **Facet**: `evidence`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: theory, theorem or proof 81 / 30
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled from "theory" after the round 1 name test: Gemini read it as a conceptual framework.
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled from "theory" after the round 1 name test: Gemini read it as a conceptual framework. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### descriptive account (`account`)
 
@@ -275,9 +270,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Near miss**: An engineering post that reports a live result: `live-test`.
 - **Kind**: property
 - **Facet**: `evidence`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: none counted (the word is ours; scope CQ2)
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled from "account" after the round 1 name test: both readers took "account" for a user account.
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled from "account" after the round 1 name test: both readers took "account" for a user account. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### our proposal (`proposal`)
 
@@ -288,9 +283,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Near miss**: A correction that quotes a source's measured result: the result's method (for example `offline-data`), not `proposal`. A correction of a source's authors: `proposal` (round 1, `r37`).
 - **Kind**: property
 - **Facet**: `evidence`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: proposal 15 / 8; the repo's For us and Open headings
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled from "proposal" after the round 1 name test: both read it as a candidate the engine proposes.
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled from "proposal" after the round 1 name test: both read it as a candidate the engine proposes. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ## Kernel terms
 
@@ -302,9 +297,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/inputs/framework-v0.1.md), §4.1 Item.
 - **Near miss**: `learning:item`, a single scored question a learner answers: a different concept, so this entry is not labelled plain "item".
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: item 832 / 103 (all senses); harvest set 1, homonym 6
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### activity (`activity`)
 
@@ -314,9 +309,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/flashtap-next-activity.md), the loop, per decision.
 - **Near miss**: A catalogue item: the activity is one configured offer of it.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: activity 322 / 78; arm 90 / 22; harvest set 1
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### candidate (`candidate`)
 
@@ -326,9 +321,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-architecture.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-architecture.md), providers and ranker.
 - **Near miss**: An activity the domain marks ineligible: never a candidate for exploration or fallback.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: candidate 174 / 50; harvest set 1
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### eligible set (`eligible-set`)
 
@@ -338,9 +333,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-exploration.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-exploration.md), caution lives in the eligible set.
 - **Near miss**: The uniform random slice's shortlist: a subset of the eligible set.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: eligible set 28 / 16
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### person (`person`)
 
@@ -350,9 +345,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), D13 per-person offsets.
 - **Near miss**: An account shared by a household: several persons.
 - **Kind**: role
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: user 818 / 106; person 225 / 75; subject 39 / 14; harvest set 2, homonym 10
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### desirability (`desirability`)
 
@@ -362,9 +357,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-values-desirability.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-values-desirability.md), desirability is a value made operational.
 - **Near miss**: Utility: the policy's combined score, of which desirability is one input.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: desirability 172 / 35; harvest set 3
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### desirability provider (`desirability-provider`)
 
@@ -374,9 +369,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), D21.
 - **Near miss**: An outcome model: predicts, does not value.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: desirability provider 10 / 6; curriculum service 67 / 40
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### utility (`utility`)
 
@@ -386,9 +381,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/flashtap-next-activity.md), score.
 - **Near miss**: Reward: what a learning algorithm is trained on, which may be one part of utility.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: utility 46 / 10; harvest set 3
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### reward (`reward`)
 
@@ -398,9 +393,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-outcomes.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-outcomes.md), never make an early proxy the reward.
 - **Near miss**: Desirability: supplied worth, which may enter the reward but is not learned from it.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: reward 280 / 55; `voice:reward`
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### state value (`state-value`)
 
@@ -410,9 +405,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-instrumental-value.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-instrumental-value.md), potential-based term.
 - **Near miss**: Values (public-service values): a different sense; see the `values` area.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: harvest homonym 1
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### desirability weight (`desirability-weight`)
 
@@ -422,9 +417,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), D16.
 - **Near miss**: A confidence weight: how much one observation counts.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: lambda 101 / 16
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### guardrail metric (`guardrail`)
 
@@ -434,9 +429,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-values-desirability.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-values-desirability.md), fix lambda.
 - **Near miss**: A hard rule: blocks activities outright rather than limiting a metric.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: guardrail 25 / 10
-- **History**: 2026-11-30 added. 2026-11-30 relabelled from "guardrail" after the round 1 name test: both took it for a hard rule, the near miss.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "guardrail" after the round 1 name test: both took it for a hard rule, the near miss. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### decision (`decision`)
 
@@ -446,9 +441,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), D1.
 - **Near miss**: An exposure: a decision may produce several exposures, or none if nothing renders.
 - **Kind**: happening
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: decision 232 / 59; harvest set 4
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### exposure (`exposure`)
 
@@ -458,9 +453,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-implicit-signals.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-implicit-signals.md), negatives come only from rendered items.
 - **Near miss**: A candidate that was scored but not rendered: no exposure, and no evidence of anything.
 - **Kind**: happening
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: exposure or impression 243 / 52
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### examination (`examination`)
 
@@ -470,9 +465,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-implicit-signals.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-implicit-signals.md), hover.
 - **Near miss**: An exposure below the fold: rendered, not examined.
 - **Kind**: happening
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: examination 83 / 22
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### person's choice (`choice`)
 
@@ -482,9 +477,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-slates.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-slates.md), choice model with a none option.
 - **Near miss**: Single pick: the engine choosing one activity, not the person.
 - **Kind**: happening
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: choice 428 / 87; harvest homonym 8
-- **History**: 2026-11-30 added. 2026-11-30 relabelled from "choice" after the round 1 name test: Gemini gave the engine's choice as well as the person's, which takes the near miss.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "choice" after the round 1 name test: Gemini gave the engine's choice as well as the person's, which takes the near miss. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### start mode (`presentation-mode`)
 
@@ -494,9 +489,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/inputs/framework-v0.1.md), §8.2.
 - **Near miss**: Selection mode: how many the engine picks, not how the person came to start.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: presentation 88 / 30; harvest set 8
-- **History**: 2026-11-30 added. 2026-11-30 relabelled from "presentation mode" after the round 1 name test: both read it as the screen layout or selection mode, the near miss.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "presentation mode" after the round 1 name test: both read it as the screen layout or selection mode, the near miss. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### raw event (`observation`)
 
@@ -506,9 +501,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-standards.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-standards.md), source of truth.
 - **Near miss**: An xAPI statement: one export format for an observation.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: observation 75 / 25; harvest set 5
-- **History**: 2026-11-30 added. 2026-11-30 relabelled from "observation" after the round 1 name test: Gemini read it as a feature snapshot at a decision.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "observation" after the round 1 name test: Gemini read it as a feature snapshot at a decision. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### preference reading (`evidence-record`)
 
@@ -518,9 +513,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), D7.
 - **Near miss**: Research evidence for a claim: the repo's other sense of "evidence", which this label avoids.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: evidence 220 / 67 (all senses); harvest homonym 5
-- **History**: 2026-11-30 added. 2026-11-30 relabelled from "evidence record" after the round 1 name test: OpenAI read it as research evidence, the near miss; Gemini as a raw log entry.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "evidence record" after the round 1 name test: OpenAI read it as research evidence, the near miss; Gemini as a raw log entry. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### outcome (`outcome`)
 
@@ -530,9 +525,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-outcomes.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-outcomes.md), an outcome registry.
 - **Near miss**: An observation: raw; an outcome is defined over observations.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: outcome 270 / 64
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### engagement (`engagement`)
 
@@ -542,9 +537,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-elearning.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-elearning.md), engagement is acceptance and a guardrail.
 - **Near miss**: Fulfilment: how far the activity's own target was met.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: engagement 209 / 47; harvest set 6
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### fulfilment (`fulfilment`)
 
@@ -554,9 +549,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/inputs/framework-v0.1.md), §7.2 F.
 - **Near miss**: Engagement: a long session can engage without fulfilling.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: fulfilment 30 / 10
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### satisfaction (`satisfaction`)
 
@@ -566,9 +561,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-values-desirability.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-values-desirability.md), ask a little, predict the rest.
 - **Near miss**: Engagement: behaviour, not a judgement.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: satisfaction 70 / 21
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### preference (`preference`)
 
@@ -578,9 +573,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-implicit-signals.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-implicit-signals.md), preference sign.
 - **Near miss**: Confidence weight: how sure we are of a preference, not the preference.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: preference or affinity 160 / 53; harvest set 7
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### ranking (`ranking`)
 
@@ -590,9 +585,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-architecture.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-architecture.md), ranker.
 - **Near miss**: Slate: a small set scored as a whole.
 - **Kind**: happening
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: rank 534 / 76; harvest set 8
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### slate (`slate`)
 
@@ -602,9 +597,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-slates.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-slates.md), building a slate.
 - **Near miss**: A ranking: items scored one by one.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: slate 308 / 57
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### single pick (`select-mode`)
 
@@ -614,9 +609,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/flashtap-next-activity.md), select mode.
 - **Near miss**: Choice: the person picking, not the engine.
 - **Kind**: happening
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: select 33 / 12; harvest homonym 8
-- **History**: 2026-11-30 added. 2026-11-30 relabelled from "select mode" after the round 1 name test: OpenAI took it for the person picking, the near miss.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "select mode" after the round 1 name test: OpenAI took it for the person picking, the near miss. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### sequence mode (`sequence-mode`)
 
@@ -626,9 +621,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-instrumental-value.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-instrumental-value.md), default for select and slate.
 - **Near miss**: A playlist: a fixed order, not replanned.
 - **Kind**: happening
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: sequence 86 / 33
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### propensity (`propensity`)
 
@@ -638,9 +633,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-counterfactual-evaluation.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-counterfactual-evaluation.md), log every decision.
 - **Near miss**: Confidence weight: about evidence, not about the policy.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: propensity 146 / 41; harvest set 9
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### confidence weight (`confidence-weight`)
 
@@ -650,9 +645,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-implicit-signals.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-implicit-signals.md), sign and weight.
 - **Near miss**: Predictive uncertainty: about a model's estimate, not one record.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: confidence 79 / 32
-- **History**: 2026-11-30 added. 2026-11-30 relabelled from "confidence weight" after the round 1 name test: Gemini took it for certainty in a predicted score, the near miss. 2026-11-30 reverted to "confidence weight" after the round 2 name test: "evidence weight" missed with both readers in round 2 (read as research evidence or a model's certainty); "confidence weight" missed with one in round 1.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "confidence weight" after the round 1 name test: Gemini took it for certainty in a predicted score, the near miss. 2026-11-30 reverted to "confidence weight" after the round 2 name test: "evidence weight" missed with both readers in round 2 (read as research evidence or a model's certainty); "confidence weight" missed with one in round 1. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### predictive uncertainty (`predictive-uncertainty`)
 
@@ -662,9 +657,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-exploration.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-exploration.md), linear Thompson sampling.
 - **Near miss**: Propensity: about the logging policy, not the model.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: uncertain 56 / 15
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### novelty (`novelty`)
 
@@ -674,9 +669,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-slates.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-slates.md), diversity.
 - **Near miss**: Exploration: new to the engine's knowledge, not to the person.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: novelty 64 / 14; harvest set 10
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### serendipity (`serendipity`)
 
@@ -686,9 +681,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-slates.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-slates.md), serendipity.
 - **Near miss**: Novelty: new but not necessarily liked.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: serendipity 41 / 11
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### policy (`policy`)
 
@@ -698,9 +693,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), D16, D17.
 - **Near miss**: A policy preset: one named configuration of a policy.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: policy 445 / 57; harvest homonym 4
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### behaviour policy (`logging-policy`)
 
@@ -710,9 +705,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-counterfactual-evaluation.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-counterfactual-evaluation.md), estimators.
 - **Near miss**: The target policy: the one being evaluated from those logs.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: logging policy 13 / 5
-- **History**: 2026-11-30 added. 2026-11-30 relabelled from "logging policy" after the round 1 name test: Gemini read it as a rule for what to log.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "logging policy" after the round 1 name test: Gemini read it as a rule for what to log. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### uniform random slice (`uniform-random-slice`)
 
@@ -722,9 +717,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), D2.
 - **Near miss**: Exploration: aims to learn and choose well, not to measure.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: random slice or share 31 / 17
-- **History**: 2026-11-30 added. 2026-11-30 relabelled from "uniform random slice" after the round 1 name test: Gemini took it for exploration traffic, the near miss. 2026-11-30 reverted to "uniform random slice" after the round 2 name test: "measurement slice" missed with both readers in round 2 (read as a segment for metrics); "uniform random slice" missed with one in round 1.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "uniform random slice" after the round 1 name test: Gemini took it for exploration traffic, the near miss. 2026-11-30 reverted to "uniform random slice" after the round 2 name test: "measurement slice" missed with both readers in round 2 (read as a segment for metrics); "uniform random slice" missed with one in round 1. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### prediction calibration (`prediction-calibration`)
 
@@ -734,9 +729,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-small-data-models.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-small-data-models.md), calibrated challengers.
 - **Near miss**: Interest calibration: the other sense of calibration.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: calibration 131 / 33 (both senses); harvest homonym 9
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### interest calibration (`interest-calibration`)
 
@@ -746,9 +741,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-slates.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-slates.md), calibration.
 - **Near miss**: Prediction calibration.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: harvest homonym 9
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### implicit feedback (`implicit-feedback`)
 
@@ -758,9 +753,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-implicit-signals.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-implicit-signals.md), Q2.
 - **Near miss**: Explicit feedback: ratings, saves and stated aims.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: implicit feedback 29 / 17; harvest homonym 11
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### instrumental value (`instrumental-value`)
 
@@ -770,9 +765,9 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [rec-instrumental-value.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-instrumental-value.md), Q10.
 - **Near miss**: Desirability: worth of the activity itself.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: instrumental 23 / 12
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### rest option (`rest-option`)
 
@@ -782,6 +777,6 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/flashtap-next-activity.md), F4.
 - **Near miss**: The none option on a slate: the person declines all; rest is offered as an activity.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: rest 59 / 28
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).

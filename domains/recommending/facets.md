@@ -9,8 +9,7 @@ could find, for example, "every finding about exploration that applies to elearn
 simulation". The research pass and the designs most often need that kind of question. Stage 1 only needs facets
 that work across the whole repo. The elearning and media stages get finer ones later (proposal M1).
 
-**Status**: set A chosen by Jonathan, 2026-11-30 (process step 4). Its 20 values have `candidate` entries in
-[`glossary.md`](./glossary.md); they are tested in step 5 and round 1.
+**Status**: set A chosen by Jonathan 2026-11-30 (process step 4) and in use since 2026-11-30 (stage 1 adopted). Its 20 values are `approved` in [`glossary.md`](./glossary.md).
 
 ## How these were found
 
