@@ -68,6 +68,8 @@ Changes for large domains are proposed in
   facet set A (area, subject, authority, population), 54 approved terms.
 - [`domains/recommending/`](./domains/recommending/scope.md): `jburnhams/recommending-research` (an adaptive,
   desirability-guided recommender for video, audiobooks and elearning), started 2026-11-29: scope and a first harvest.
+- [`domains/visual/`](./domains/visual/scope.md): `jburnhams/visual-research` (visual AI: longitudinal faces
+  first, then photo restoration and video generation), started 2026-11-30: scope, samples, harvest and facet options.
 
 ## Domains and the explorer site
 

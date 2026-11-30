@@ -1,0 +1,21 @@
+# Visual taxonomy: changelog
+
+## 2026-11-30
+
+**Samples, harvest and facet options (branch `claude/project-thread-8papnr`).** Steps 2 to 4 over
+visual-research at `809bbd5`, once its topic and design docs existed.
+- `sample.py` **new**: adapted from `recommending`; items are sources, topic and design findings, and decision
+  and experiment table rows. Seed 20261130.
+- `items-all.csv` **new**: 172 items drawn from 574.
+- `samples.md` **new**: build 60, test 12, round 50, held-out 50. Item text copying awaits Jonathan's say.
+- `harvest.md` **new**: term counts over 139,049 words, 16 synonym sets, 12 homonyms.
+- `facets.md` **new**: sets A (task, grounding, evidence; recommended), B and C, for Jonathan to choose.
+- `scope.md`: status updated.
+
+**Start the domain: scope (branch `claude/project-thread-8papnr`).** Jonathan asked for a taxonomy for
+visual-research built by this repo's process, and said the repo will grow to cover much more visual AI than
+faces (video generation, photo restoration), so the kernel is for every visual area and faces are its first
+stage-2 area.
+- `scope.md` **new**: steps 0 and 1, stages, 13 competency questions, out of scope, neighbours, ending
+  conditions.
+- `requests.md` **new**: empty.
