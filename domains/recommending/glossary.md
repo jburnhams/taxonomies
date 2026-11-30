@@ -3,7 +3,7 @@
 **In one line**: one entry per concept in recommending-research, with the word to use, the other words people
 use for it, a definition, an example and a near miss.
 
-**Status**: 15 labels relabelled after round 1's name test (2026-11-30, IDs kept; [results](./rounds/round-1/name-test/results.md)). 20 `candidate` values of facet set A (chosen by Jonathan 2026-11-30, [`facets.md`](./facets.md)) and
+**Status**: 12 labels relabelled after the name tests (2026-11-30, IDs kept; rounds [1](./rounds/round-1/name-test/results.md) and [2](./rounds/round-2/name-test/results.md): 15 relabelled, 3 reverted). 20 `candidate` values of facet set A (chosen by Jonathan 2026-11-30, [`facets.md`](./facets.md)) and
 41 `candidate` kernel terms that resolve the harvest's synonym sets and homonyms and answer competency questions
 4-12. "value", "model", "state" and "domain" alone get no entry (homonyms 1-3, 7): use the labelled sense. Everything
 is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
@@ -17,7 +17,7 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
    "user" is also the developer reading the code.
 3. **`preference reading`** (was `evidence record`), not "evidence": the repo's evidence rules use "evidence" for
    research support, and in round 1's name test one reader still took "evidence record" that way. `evidence weight`
-   (was `confidence weight`) keeps the word only in a pair a reader did not misread; round 2 retests it.
+   was tried for `confidence weight` and reverted after round 2, when both readers took it for research evidence or a model's certainty.
 4. **`person's choice`** (was `choice`) for a person's act and `single pick` (was `select mode`) for the engine's; "selection" alone is left
    to the `area` value.
 5. **`desirability weight`** for lambda, keeping "lambda" as an alias, so the docs can say what it weighs.
@@ -143,18 +143,18 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Warrant**: propensity 146 / 41; xAPI 230 / 13; dataset 390 / 66; agenda Q12
 - **History**: 2026-11-30 added (facet set A chosen by Jonathan).
 
-### compliance (`governance`)
+### governance (`governance`)
 
-- **Definition**: Compliance is an area of the engine that covers law, safeguards and privacy that bind what it may do.
+- **Definition**: Governance is an area of the engine that covers law, safeguards and privacy that bind what it may do.
 - **Scope**: Includes the ICO Children's code, profiling switches, data minimisation, retention and rules against features that make stopping hard. Excludes values the application chooses to promote (`values`).
-- **Aliases**: governance, safeguards
+- **Aliases**: safeguards, compliance
 - **Example**: [rec-children-safeguards.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-children-safeguards.md), what binds a recommender used by children in the UK (Q14).
 - **Near miss**: A rest option that is always eligible: a safeguard, so `governance`, even though it is also a candidate in `selection`.
 - **Kind**: thing
 - **Facet**: `area`
 - **Status**: candidate
 - **Warrant**: Children's code or ICO 36 / 12; privacy 25 / 10; minimisation 22 / 13; agenda Q14
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled from "governance" after the round 1 name test: OpenAI took it for the rules that set the engine's goals; `learning` made the same relabel.
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled from "governance" after the round 1 name test: OpenAI took it for the rules that set the engine's goals; `learning` made the same relabel. 2026-11-30 reverted to "governance" after the round 2 name test: "compliance" missed with OpenAI in round 2 (read as following a recommendation), the same one-reader miss as "governance" in round 1, so the established word is kept.
 
 
 ## Use values (`use`)
@@ -233,7 +233,7 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Scope**: Includes tutoring and bandit studies with tens to hundreds of learners and user studies with a handful of people. Excludes surveys of many studies, which take the method of the studies they report.
 - **Aliases**: classroom study, user study
 - **Example**: [papers/clement-2015-bandits-its/](https://github.com/jburnhams/learning-research/tree/main/papers/clement-2015-bandits-its), bandit tutors with about 400 pupils (in learning-research).
-- **Near miss**: A live test with millions of users: `live-test` An offline replay of a classroom study's own logs: still `small-study`, because the people are the study's (round 1, `r34`).
+- **Near miss**: A live test with millions of users: `live-test`. An offline replay of a classroom study's own logs: still `small-study`, because the people are the study's (round 1, `r34`).
 - **Kind**: property
 - **Facet**: `evidence`
 - **Status**: candidate
@@ -420,7 +420,7 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Scope**: Set by the application per surface and changed only by a reviewed decision against guardrails.
 - **Aliases**: lambda, bias strength
 - **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), D16.
-- **Near miss**: An evidence weight: how much one observation counts.
+- **Near miss**: A confidence weight: how much one observation counts.
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: lambda 101 / 16
@@ -642,17 +642,17 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Warrant**: propensity 146 / 41; harvest set 9
 - **History**: 2026-11-30 added.
 
-### evidence weight (`confidence-weight`)
+### confidence weight (`confidence-weight`)
 
-- **Definition**: Evidence weight is a measure of how much one evidence record counts, set by count, duration and context, separate from its sign.
+- **Definition**: Confidence weight is a measure of how much one evidence record counts, set by count, duration and context, separate from its sign.
 - **Scope**: Includes Hu et al.'s confidence and autoplay discounts.
-- **Aliases**: confidence weight, confidence
+- **Aliases**: confidence, evidence weight
 - **Example**: [rec-implicit-signals.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-implicit-signals.md), sign and weight.
 - **Near miss**: Predictive uncertainty: about a model's estimate, not one record.
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: confidence 79 / 32
-- **History**: 2026-11-30 added. 2026-11-30 relabelled from "confidence weight" after the round 1 name test: Gemini took it for certainty in a predicted score, the near miss.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "confidence weight" after the round 1 name test: Gemini took it for certainty in a predicted score, the near miss. 2026-11-30 reverted to "confidence weight" after the round 2 name test: "evidence weight" missed with both readers in round 2 (read as research evidence or a model's certainty); "confidence weight" missed with one in round 1.
 
 ### predictive uncertainty (`predictive-uncertainty`)
 
@@ -714,17 +714,17 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Warrant**: logging policy 13 / 5
 - **History**: 2026-11-30 added. 2026-11-30 relabelled from "logging policy" after the round 1 name test: Gemini read it as a rule for what to log.
 
-### measurement slice (`uniform-random-slice`)
+### uniform random slice (`uniform-random-slice`)
 
-- **Definition**: Measurement slice is a fixed share of decisions on which the engine picks uniformly among a safe shortlist of the eligible set, flagged in the log, for measurement only.
+- **Definition**: Uniform random slice is a fixed share of decisions on which the engine picks uniformly among a safe shortlist of the eligible set, flagged in the log, for measurement only.
 - **Scope**: Kept apart from the explorer.
-- **Aliases**: uniform random slice, random share, random rounds
+- **Aliases**: random share, random rounds, measurement slice
 - **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), D2.
 - **Near miss**: Exploration: aims to learn and choose well, not to measure.
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: random slice or share 31 / 17
-- **History**: 2026-11-30 added. 2026-11-30 relabelled from "uniform random slice" after the round 1 name test: Gemini took it for exploration traffic, the near miss.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "uniform random slice" after the round 1 name test: Gemini took it for exploration traffic, the near miss. 2026-11-30 reverted to "uniform random slice" after the round 2 name test: "measurement slice" missed with both readers in round 2 (read as a segment for metrics); "uniform random slice" missed with one in round 1.
 
 ### prediction calibration (`prediction-calibration`)
 

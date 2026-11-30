@@ -4,6 +4,10 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-30
 
+**Recommending round 2 scored (branch `claude/project-thread-118554`).** J23 passes again on held-out items, and T9 passes at 89%; three relabels are reverted; `records` and `small-study` still need probes. See `domains/recommending/changelog.md`.
+
+**Recommending round 2 run and scored (branch `claude/project-thread-118554`).** Same three raters as round 1 on the held-out items; J23 passes (Fleiss' κ area 0.89, use 0.76, evidence 0.81); name test run, not scored. See `domains/recommending/changelog.md`.
+
 **Start the `visual` domain (branch `claude/project-thread-8papnr`).** Jonathan asked for a taxonomy for the new
 visual-research repo by this repo's process, bearing in mind it will grow from faces to photo restoration, video
 generation and more.

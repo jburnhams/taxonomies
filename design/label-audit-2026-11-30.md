@@ -61,6 +61,11 @@ took them for their near misses, which is why they became "measurement slice" an
 "evidence weight". That is J35 working (reader evidence over the field's word), so
 they stay. `values` and `records` passed the same test, so they move to B.
 
+**Superseded 2026-11-30** (recommending round 2, [`results.md`](../domains/recommending/rounds/round-2/name-test/results.md)):
+"measurement slice" and "evidence weight" missed with both readers in round 2, where the originals
+had missed with one in round 1, so both were reverted to "uniform random slice" and "confidence
+weight". "compliance" was reverted to "governance" on the same evidence.
+
 ## B. Worth a second look (13)
 
 These are weaker cases: the label is understandable, or it is a facet value that is always
@@ -96,8 +101,8 @@ The rest pass. Some that were checked because they looked risky:
   `student`, `stance`, `prosody`, `vocoder`; learning `skill`, `item`, `attempt`,
   `interleaving`; recommending `slate`, `propensity`, `examination`, `behaviour policy`,
   `candidate` (the field's word for the scored set, though it shares a spelling with
-  the status `candidate`), and "measurement slice", "evidence weight", "start mode",
-  "single pick", which replaced field terms that readers misread (round-1 name test).
+  the status `candidate`), and "start mode" and "single pick", which replaced field terms that readers misread (round-1 name test;
+  "measurement slice" and "evidence weight" were reverted after round 2).
 - **Facet values that read clearly with their facet**: voice `both`, `alone`, `Jonathan`;
   learning `unstated`, `cross-subject`; taxonomies kinds (`thing`, `role`, `happening`)
   and stages; prompts moments.
