@@ -1,0 +1,51 @@
+id,task,grounding,evidence,note
+r01,restoration,single-image,benchmark,
+r02,evaluation,none,proposal,"unsure: evaluation vs generation for CAAE"
+r03,estimation,single-image,account,
+r04,restoration,single-image,proposal,
+r05,detection,single-image,benchmark,
+r06,restoration,single-image,proposal,
+r07,restoration,same-capture,proposal,
+r08,recognition,same-subject,proposal,
+r09,estimation,single-image,proposal,
+r10,restoration,single-image,account,
+r11,estimation,same-subject,benchmark,
+r12,evaluation,same-subject,proposal,
+r13,restoration,same-subject,proposal,
+r14,generation,none,account,"unsure: LoRA task mapping to generation"
+r15,estimation,none,proposal,
+r16,estimation,single-image,proposal,
+r17,restoration,same-subject,proposal,
+r18,estimation,single-image,proposal,
+r19,estimation,same-subject,account,
+r20,recognition,same-subject,proposal,
+r21,estimation,single-image,account,"unsure: account vs proposal for unread source under Open"
+r22,restoration,single-image,account,
+r23,restoration,same-subject,account,
+r24,records,none,proposal,"unsure: records vs geometry"
+r25,evaluation,none,account,
+r26,geometry,single-image,proposal,
+r27,evaluation,same-subject,proposal,
+r28,restoration,same-subject,account,
+r29,evaluation,same-subject,proposal,
+r30,restoration,same-subject,benchmark,
+r31,restoration,same-subject,benchmark,
+r32,recognition,none,proposal,
+r33,records,none,account,
+r34,generation,none,proposal,
+r35,generation,same-subject,account,"unsure: account vs proposal for unread source under Open"
+r36,estimation,same-subject,proposal,
+r37,geometry,none,account,"unsure: geometry vs evaluation for DINOv2"
+r38,recognition,single-image,proposal,
+r39,evaluation,same-subject,account,
+r40,restoration,same-subject,benchmark,
+r41,restoration,same-subject,proposal,
+r42,estimation,single-image,account,
+r43,evaluation,same-subject,benchmark,"unsure: evaluation vs restoration"
+r44,records,none,proposal,"unsure: records vs evaluation"
+r45,restoration,single-image,proposal,
+r46,evaluation,none,proposal,
+r47,generation,same-subject,account,
+r48,geometry,same-subject,proposal,
+r49,evaluation,same-subject,proposal,"unsure: evaluation vs geometry"
+r50,generation,same-subject,account,

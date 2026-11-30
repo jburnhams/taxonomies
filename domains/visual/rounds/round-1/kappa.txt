@@ -1,0 +1,85 @@
+$ python3 tools/kappa.py $R/{claude,openai,gemini}.csv
+raters: claude, openai, gemini; items compared: 50
+
+| Facet | Unanimous | Fleiss' kappa | claude-openai | claude-gemini | openai-gemini |
+|---|---|---|---|---|---|
+| task | 80% | 0.83 | 0.76 | 0.95 | 0.78 |
+| grounding | 80% | 0.78 | 0.81 | 0.75 | 0.79 |
+| evidence | 68% | 0.66 | 0.70 | 0.65 | 0.62 |
+
+Not unanimous (claude / openai / gemini); majority value, or SPLIT when none (M5):
+- `r02` task: estimation / records / evaluation -> SPLIT
+- `r06` task: restoration / evaluation / restoration -> restoration
+- `r18` task: estimation / evaluation / estimation -> estimation
+- `r24` task: geometry / records / records -> records
+- `r26` task: geometry / evaluation / geometry -> geometry
+- `r31` task: restoration / evaluation / restoration -> restoration
+- `r36` task: estimation / evaluation / estimation -> estimation
+- `r38` task: recognition / evaluation / recognition -> recognition
+- `r42` task: estimation / records / estimation -> estimation
+- `r48` task: geometry / evaluation / geometry -> geometry
+- `r15` grounding: single-image / single-image / none -> single-image
+- `r25` grounding: single-image / single-image / none -> single-image
+- `r26` grounding: single-image / same-capture / single-image -> single-image
+- `r29` grounding: single-image / same-subject / same-subject -> same-subject
+- `r31` grounding: single-image / single-image / same-subject -> single-image
+- `r32` grounding: single-image / population-only / none -> SPLIT
+- `r34` grounding: single-image / none / none -> none
+- `r37` grounding: single-image / single-image / none -> single-image
+- `r42` grounding: single-image / same-subject / single-image -> single-image
+- `r46` grounding: single-image / none / none -> none
+- `r02` evidence: account / proposal / proposal -> proposal
+- `r04` evidence: account / account / proposal -> account
+- `r07` evidence: theory / real-photos / proposal -> SPLIT
+- `r13` evidence: proposal / benchmark / proposal -> proposal
+- `r14` evidence: account / benchmark / account -> account
+- `r16` evidence: account / account / proposal -> account
+- `r21` evidence: proposal / proposal / account -> proposal
+- `r22` evidence: account / benchmark / account -> account
+- `r25` evidence: account / benchmark / account -> account
+- `r32` evidence: account / account / proposal -> account
+- `r34` evidence: account / proposal / proposal -> proposal
+- `r35` evidence: proposal / proposal / account -> proposal
+- `r37` evidence: benchmark / benchmark / account -> benchmark
+- `r41` evidence: proposal / benchmark / proposal -> proposal
+- `r45` evidence: theory / proposal / proposal -> proposal
+- `r47` evidence: benchmark / account / account -> account
+
+$ python3 tools/kappa.py $R/{openai,gemini}.csv --ref $R/claude.csv
+raters: openai, gemini; items compared: 50
+
+| Facet | Agreement | Cohen's kappa |
+|---|---|---|
+| task | 82% | 0.78 |
+| grounding | 86% | 0.79 |
+| evidence | 76% | 0.62 |
+
+Disagreements (openai / gemini):
+- `r02` task: records / evaluation
+- `r06` task: evaluation / restoration
+- `r18` task: evaluation / estimation
+- `r26` task: evaluation / geometry
+- `r31` task: evaluation / restoration
+- `r36` task: evaluation / estimation
+- `r38` task: evaluation / recognition
+- `r42` task: records / estimation
+- `r48` task: evaluation / geometry
+- `r15` grounding: single-image / none
+- `r25` grounding: single-image / none
+- `r26` grounding: same-capture / single-image
+- `r31` grounding: single-image / same-subject
+- `r32` grounding: population-only / none
+- `r37` grounding: single-image / none
+- `r42` grounding: same-subject / single-image
+- `r04` evidence: account / proposal
+- `r07` evidence: real-photos / proposal
+- `r13` evidence: benchmark / proposal
+- `r14` evidence: benchmark / account
+- `r16` evidence: account / proposal
+- `r21` evidence: proposal / account
+- `r22` evidence: benchmark / account
+- `r25` evidence: benchmark / account
+- `r32` evidence: account / proposal
+- `r35` evidence: proposal / account
+- `r37` evidence: benchmark / account
+- `r41` evidence: benchmark / proposal
