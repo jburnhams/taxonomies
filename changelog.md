@@ -4,6 +4,8 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-30
 
+**Recommending round 1 results (branch `claude/project-thread-118554`).** J23 passes; the name test is at 77%, so 14 labels are relabelled; the evidence and use rules are fixed. See `domains/recommending/changelog.md`.
+
 **Recommending round 1 scored (branch `claude/project-thread-118554`).** Third rater Gemini 3.8 Flash through strata-models (Antigravity out of quota, Mistral on NIM failed); J23 passes on all three facets. See `domains/recommending/changelog.md`.
 
 **Recommending: set A chosen, first glossary (branch `claude/project-thread-118554`).** 61 `candidate` entries and first mappings. See `domains/recommending/changelog.md`.

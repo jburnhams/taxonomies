@@ -3,7 +3,7 @@
 **In one line**: one entry per concept in recommending-research, with the word to use, the other words people
 use for it, a definition, an example and a near miss.
 
-**Status**: 20 `candidate` values of facet set A (chosen by Jonathan 2026-11-30, [`facets.md`](./facets.md)) and
+**Status**: 14 labels relabelled after round 1's name test (2026-11-30, IDs kept; [results](./rounds/round-1/name-test/results.md)). 20 `candidate` values of facet set A (chosen by Jonathan 2026-11-30, [`facets.md`](./facets.md)) and
 41 `candidate` kernel terms that resolve the harvest's synonym sets and homonyms and answer competency questions
 4-12. "value", "model", "state" and "domain" alone get no entry (homonyms 1-3, 7): use the labelled sense. Everything
 is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
@@ -15,11 +15,13 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 1. **`catalogue item`**, not "item": `learning:item` is a scored question, and Flashtap uses both.
 2. **`person`**, not "user" or the framework's "Subject": "subject" is `learning:subject` (maths, literacy), and
    "user" is also the developer reading the code.
-3. **`evidence record`**, not "evidence": the repo's evidence rules use "evidence" for research support.
-4. **`choice`** for a person's act and `select mode` for the engine's; "selection" alone is left to the `area`
-   value.
+3. **`preference reading`** (was `evidence record`), not "evidence": the repo's evidence rules use "evidence" for
+   research support, and in round 1's name test one reader still took "evidence record" that way. `evidence weight`
+   (was `confidence weight`) keeps the word only in a pair a reader did not misread; round 2 retests it.
+4. **`choice`** for a person's act and `single pick` (was `select mode`) for the engine's; "selection" alone is left
+   to the `area` value.
 5. **`desirability weight`** for lambda, keeping "lambda" as an alias, so the docs can say what it weighs.
-6. **`any`** is not a catch-all: it is used only when the item would change the engine the same way for every use.
+6. **`any use`** (was `any`) is not a catch-all: it is used only when the item would change the engine the same way for every use.
 7. **`signals`, `values` and `records`** are flagged by T3 as plurals; each names an area, as `learning`'s `maths` does, and the singular would mislead ("value" is homonym 1).
 
 ## Area values (`area`)
@@ -141,18 +143,18 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Warrant**: propensity 146 / 41; xAPI 230 / 13; dataset 390 / 66; agenda Q12
 - **History**: 2026-11-30 added (facet set A chosen by Jonathan).
 
-### governance (`governance`)
+### compliance (`governance`)
 
-- **Definition**: Governance is an area of the engine that covers law, safeguards and privacy that bind what it may do.
+- **Definition**: Compliance is an area of the engine that covers law, safeguards and privacy that bind what it may do.
 - **Scope**: Includes the ICO Children's code, profiling switches, data minimisation, retention and rules against features that make stopping hard. Excludes values the application chooses to promote (`values`).
-- **Aliases**: compliance, safeguards
+- **Aliases**: governance, safeguards
 - **Example**: [rec-children-safeguards.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-children-safeguards.md), what binds a recommender used by children in the UK (Q14).
 - **Near miss**: A rest option that is always eligible: a safeguard, so `governance`, even though it is also a candidate in `selection`.
 - **Kind**: thing
 - **Facet**: `area`
 - **Status**: candidate
 - **Warrant**: Children's code or ICO 36 / 12; privacy 25 / 10; minimisation 22 / 13; agenda Q14
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled from "governance" after the round 1 name test: OpenAI took it for the rules that set the engine's goals; `learning` made the same relabel.
 
 
 ## Use values (`use`)
@@ -170,31 +172,31 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Warrant**: elearning 35 / 13; Flashtap 255 / 103
 - **History**: 2026-11-30 added (facet set A chosen by Jonathan).
 
-### media (`media`)
+### media use (`media`)
 
-- **Definition**: Media is a use of the engine: the video and audiobook libraries.
-- **Scope**: Includes rows, autoplay, resumption, watch time and listening time, and catalogue enrichment for films, series and books. Excludes the engine's general machinery when nothing in the item is specific to media (`any`).
-- **Aliases**: video, audiobooks
+- **Definition**: Media use is a use of the engine: the video and audiobook libraries.
+- **Scope**: Includes rows, autoplay, resumption, watch time and listening time, and catalogue enrichment for films, series and books. Excludes the engine's general machinery when nothing in the item is specific to media (`any`), including model comparisons and baselines run on a film, book or video dataset whose claim is about models in general.
+- **Aliases**: media, video, audiobooks
 - **Example**: [rec-item-representation.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-item-representation.md), item representation without tagging (Q4).
 - **Near miss**: A finding from YouTube about off-policy correction that the engine would use everywhere: `any`, though the evidence is from video.
 - **Kind**: role
 - **Facet**: `use`
 - **Status**: candidate
 - **Warrant**: video 266 / 71; audiobook 166 / 47
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled from "media" after the round 1 name test: Gemini read it as the audio and video files.
 
-### any (`any`)
+### any use (`any`)
 
-- **Definition**: Any is a use value for an item that applies to the engine whatever the use.
+- **Definition**: Any use is a use value for an item that applies to the engine whatever the use.
 - **Scope**: Used only when acting on the item would change the engine in the same way for elearning and media. Not a catch-all for items whose use is unclear: those go to the facet's Unsorted list.
-- **Aliases**: general, all uses
+- **Aliases**: any, general, all uses
 - **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), the decision engine.
 - **Near miss**: A finding from a news-click dataset: the evidence is from one platform, but if the item's claim is about the engine in general it is `any`.
 - **Kind**: role
 - **Facet**: `use`
 - **Status**: candidate
 - **Warrant**: the engine 0 (no single word; scope CQ3)
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled from "any" after the round 1 name test: both read it as a general wildcard, not a use.
 
 
 ## Evidence values (`evidence`)
@@ -231,7 +233,7 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Scope**: Includes tutoring and bandit studies with tens to hundreds of learners and user studies with a handful of people. Excludes surveys of many studies, which take the method of the studies they report.
 - **Aliases**: classroom study, user study
 - **Example**: [papers/clement-2015-bandits-its/](https://github.com/jburnhams/learning-research/tree/main/papers/clement-2015-bandits-its), bandit tutors with about 400 pupils (in learning-research).
-- **Near miss**: A live test with millions of users: `live-test`.
+- **Near miss**: A live test with millions of users: `live-test` An offline replay of a classroom study's own logs: still `small-study`, because the people are the study's (round 1, `r34`).
 - **Kind**: property
 - **Facet**: `evidence`
 - **Status**: candidate
@@ -251,44 +253,44 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Warrant**: simulation 61 / 27; simulator 58 / 25
 - **History**: 2026-11-30 added (facet set A chosen by Jonathan).
 
-### theory (`theory`)
+### formal argument (`theory`)
 
-- **Definition**: Theory is an evidence kind from a proof, derivation or textbook argument.
+- **Definition**: Formal argument is an evidence kind from a proof, derivation or textbook argument.
 - **Scope**: Includes regret bounds, unbiasedness proofs, reward-shaping theorems and textbook definitions. Excludes descriptions without an argument (`account`).
-- **Aliases**: proof, analysis
+- **Aliases**: theory, proof, analysis
 - **Example**: [papers/ng-1999-reward-shaping/](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/papers/ng-1999-reward-shaping/), potential-based shaping.
-- **Near miss**: A tutorial that only describes an algorithm: `account`.
+- **Near miss**: A tutorial that only describes an algorithm, or a scoring formula stated without a derivation: `account` (round 1, `r22`).
 - **Kind**: property
 - **Facet**: `evidence`
 - **Status**: candidate
 - **Warrant**: theory, theorem or proof 81 / 30
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled from "theory" after the round 1 name test: Gemini read it as a conceptual framework.
 
-### account (`account`)
+### descriptive account (`account`)
 
-- **Definition**: Account is an evidence kind for a description, specification or position with no data.
-- **Scope**: Includes standards, engineering blog posts without numbers, library READMEs and position essays. Excludes our own proposals (`proposal`).
-- **Aliases**: description, position
+- **Definition**: Descriptive account is an evidence kind for a description, specification or position with no data.
+- **Scope**: Includes standards, engineering blog posts without numbers, library READMEs, position essays, and a finding that states how a method or formula works without a proof or data. Excludes our own proposals (`proposal`), and a review that reports its studies' numbers, which takes the kind of those numbers.
+- **Aliases**: account, description, position
 - **Example**: [specs/caliper/](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/specs/caliper/), the Caliper specification.
 - **Near miss**: An engineering post that reports a live result: `live-test`.
 - **Kind**: property
 - **Facet**: `evidence`
 - **Status**: candidate
 - **Warrant**: none counted (the word is ours; scope CQ2)
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled from "account" after the round 1 name test: both readers took "account" for a user account.
 
-### proposal (`proposal`)
+### our proposal (`proposal`)
 
-- **Definition**: Proposal is an evidence kind for our own decision, experiment or open question, with no evidence of its own yet.
-- **Scope**: Includes For us items, design decisions, planned experiments and Open items in recommending-research. Excludes our corrections to a source, which take that source's evidence.
-- **Aliases**: our proposal, design decision
+- **Definition**: Our proposal is an evidence kind for our own decision, experiment or open question, with no evidence of its own yet.
+- **Scope**: Includes For us items, design decisions, planned experiments and Open items in recommending-research, and our corrections to the framework, including corrections of a source's authors, licence or contents. Excludes a finding or correction that states a result read in a source, which takes that source's method.
+- **Aliases**: proposal, design decision
 - **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), the engine design.
-- **Near miss**: A correction to the framework read in a source: the evidence is the source's, not `proposal`.
+- **Near miss**: A correction that quotes a source's measured result: the result's method (for example `offline-data`), not `proposal`. A correction of a source's authors: `proposal` (round 1, `r37`).
 - **Kind**: property
 - **Facet**: `evidence`
 - **Status**: candidate
 - **Warrant**: proposal 15 / 8; the repo's For us and Open headings
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled from "proposal" after the round 1 name test: both read it as a candidate the engine proposes.
 
 ## Kernel terms
 
@@ -424,17 +426,17 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Warrant**: lambda 101 / 16
 - **History**: 2026-11-30 added.
 
-### guardrail (`guardrail`)
+### guardrail metric (`guardrail`)
 
-- **Definition**: Guardrail is a named metric that a change to the policy may not lower by more than a stated amount.
+- **Definition**: Guardrail metric is a named metric that a change to the policy may not lower by more than a stated amount.
 - **Scope**: Includes satisfaction, completion and sessions ended early.
-- **Aliases**: maximum allowable decrease
+- **Aliases**: guardrail, maximum allowable decrease
 - **Example**: [rec-values-desirability.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-values-desirability.md), fix lambda.
 - **Near miss**: A hard rule: blocks activities outright rather than limiting a metric.
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: guardrail 25 / 10
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "guardrail" after the round 1 name test: both took it for a hard rule, the near miss.
 
 ### decision (`decision`)
 
@@ -484,41 +486,41 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Warrant**: choice 428 / 87; harvest homonym 8
 - **History**: 2026-11-30 added.
 
-### presentation mode (`presentation-mode`)
+### start mode (`presentation-mode`)
 
-- **Definition**: Presentation mode is a property of how an activity reached the person: chosen by them, assigned, autoplayed, or mixed.
+- **Definition**: Start mode is a property of how an activity reached the person: chosen by them, assigned, autoplayed, or mixed.
 - **Scope**: Independent of the selection mode (framework §8.2).
-- **Aliases**: presentation
+- **Aliases**: presentation mode, presentation
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/inputs/framework-v0.1.md), §8.2.
 - **Near miss**: Selection mode: how many the engine picks, not how the person came to start.
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: presentation 88 / 30; harvest set 8
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "presentation mode" after the round 1 name test: both read it as the screen layout or selection mode, the near miss.
 
-### observation (`observation`)
+### raw event (`observation`)
 
-- **Definition**: Observation is a raw, immutable record of something that happened, as the app logged it.
+- **Definition**: Raw event is a raw, immutable record of something that happened, as the app logged it.
 - **Scope**: Includes play, pause, answer, hint and heartbeat events. Excludes any interpretation of them (`evidence record`).
-- **Aliases**: event, signal
+- **Aliases**: observation, event, signal
 - **Example**: [rec-standards.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-standards.md), source of truth.
 - **Near miss**: An xAPI statement: one export format for an observation.
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: observation 75 / 25; harvest set 5
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "observation" after the round 1 name test: Gemini read it as a feature snapshot at a decision.
 
-### evidence record (`evidence-record`)
+### preference reading (`evidence-record`)
 
-- **Definition**: Evidence record is a derived, weighted reading by the engine of one episode of observations: a preference sign, a confidence weight, exposure opportunity, intentionality and end reason.
+- **Definition**: Preference reading is a derived, weighted reading by the engine of one episode of observations: a preference sign, a confidence weight, exposure opportunity, intentionality and end reason.
 - **Scope**: One per episode, never one per raw event.
-- **Aliases**: evidence (framework §4.4)
+- **Aliases**: evidence record, evidence (framework §4.4)
 - **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), D7.
 - **Near miss**: Research evidence for a claim: the repo's other sense of "evidence", which this label avoids.
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: evidence 220 / 67 (all senses); harvest homonym 5
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "evidence record" after the round 1 name test: OpenAI read it as research evidence, the near miss; Gemini as a raw log entry.
 
 ### outcome (`outcome`)
 
@@ -604,17 +606,17 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Warrant**: slate 308 / 57
 - **History**: 2026-11-30 added.
 
-### select mode (`select-mode`)
+### single pick (`select-mode`)
 
-- **Definition**: Select mode is a selection mode in which the engine picks one activity to start.
+- **Definition**: Single pick is a selection mode in which the engine picks one activity to start.
 - **Scope**: Includes choosing Flashtap's next round.
-- **Aliases**: single selection
+- **Aliases**: select mode, single selection
 - **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/flashtap-next-activity.md), select mode.
 - **Near miss**: Choice: the person picking, not the engine.
 - **Kind**: happening
 - **Status**: candidate
 - **Warrant**: select 33 / 12; harvest homonym 8
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "select mode" after the round 1 name test: OpenAI took it for the person picking, the near miss.
 
 ### sequence mode (`sequence-mode`)
 
@@ -640,17 +642,17 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Warrant**: propensity 146 / 41; harvest set 9
 - **History**: 2026-11-30 added.
 
-### confidence weight (`confidence-weight`)
+### evidence weight (`confidence-weight`)
 
-- **Definition**: Confidence weight is a measure of how much one evidence record counts, set by count, duration and context, separate from its sign.
+- **Definition**: Evidence weight is a measure of how much one evidence record counts, set by count, duration and context, separate from its sign.
 - **Scope**: Includes Hu et al.'s confidence and autoplay discounts.
-- **Aliases**: confidence, evidence weight
+- **Aliases**: confidence weight, confidence
 - **Example**: [rec-implicit-signals.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-implicit-signals.md), sign and weight.
 - **Near miss**: Predictive uncertainty: about a model's estimate, not one record.
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: confidence 79 / 32
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "confidence weight" after the round 1 name test: Gemini took it for certainty in a predicted score, the near miss.
 
 ### predictive uncertainty (`predictive-uncertainty`)
 
@@ -700,29 +702,29 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Warrant**: policy 445 / 57; harvest homonym 4
 - **History**: 2026-11-30 added.
 
-### logging policy (`logging-policy`)
+### behaviour policy (`logging-policy`)
 
-- **Definition**: Logging policy is a policy that produced a set of logs, whose propensities an off-policy estimate needs.
+- **Definition**: Behaviour policy is a policy that produced a set of logs, whose propensities an off-policy estimate needs.
 - **Scope**: Includes the production policy whose decisions fill the log, including any random slice.
-- **Aliases**: behaviour policy
+- **Aliases**: logging policy
 - **Example**: [rec-counterfactual-evaluation.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-counterfactual-evaluation.md), estimators.
 - **Near miss**: The target policy: the one being evaluated from those logs.
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: logging policy 13 / 5
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "logging policy" after the round 1 name test: Gemini read it as a rule for what to log.
 
-### uniform random slice (`uniform-random-slice`)
+### measurement slice (`uniform-random-slice`)
 
-- **Definition**: Uniform random slice is a fixed share of decisions on which the engine picks uniformly among a safe shortlist of the eligible set, flagged in the log, for measurement only.
+- **Definition**: Measurement slice is a fixed share of decisions on which the engine picks uniformly among a safe shortlist of the eligible set, flagged in the log, for measurement only.
 - **Scope**: Kept apart from the explorer.
-- **Aliases**: random share, random rounds
+- **Aliases**: uniform random slice, random share, random rounds
 - **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), D2.
 - **Near miss**: Exploration: aims to learn and choose well, not to measure.
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: random slice or share 31 / 17
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "uniform random slice" after the round 1 name test: Gemini took it for exploration traffic, the near miss.
 
 ### prediction calibration (`prediction-calibration`)
 
