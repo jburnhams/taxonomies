@@ -13,7 +13,7 @@ model configured to act). The moment values `turn`, `tool-call` and `ending` are
 kernel entries for those concepts. Field rules: [`design/spec.md` §4](../../design/spec.md#4-glossarymd).
 Counts: [`harvest.md`](./harvest.md). Examples link to prompts at commit `a531474`.
 
-**Requests** (2026-11-28, [`requests.md`](./requests.md)): `model-prompt` split from `context-window` and `retrieval` added, both `candidate`; `handoff` widened to in-run transfers between agents.
+**Requests** (2026-11-28, [`requests.md`](./requests.md)): `model-prompt` split from `context-window` and `retrieval` added, both `candidate`; `handoff` widened to in-run transfers between agents. 2026-11-30: `pin` added as `candidate` (control area); shadow mode and workflow script went to the backlog.
 
 **Stage 3** (control area): in use from 2026-11-27. 10 values of set A (chosen by Jonathan) and 16 terms `approved`; the seven earlier entries changed by the [revision pass](./stage-3/revision.md) (`compaction`, `steer`, `handoff`, `approval`, `permission-mode`, `sandbox`, `precedence`) passed the name test and are `approved` again.
 
@@ -42,6 +42,11 @@ Counts: [`harvest.md`](./harvest.md). Examples link to prompts at commit `a53147
    `permission-mode` takes the approval sense.
 9. **`operations`** is flagged by T3 as a possible plural; it is a mass noun here
    (as in "IT operations"), kept.
+10. **`pin`** (2026-11-30, request #49) for the record of a content-bound approval,
+   rather than "content-bound approval": "pin" is the repo's own verb for it (Keel
+   "pins a digest at publish") and the asker's word. The risk is that "pin" has other
+   senses in the repo (pinned images, model pins), so the near miss names them, and the
+   T9 name test at its review will show whether readers misread it.
 
 ## Area values (`area`)
 
@@ -1514,3 +1519,16 @@ Drafted 2026-11-27 from [`backlog.md`](./backlog.md) and [`stage-3/harvest.md`](
 - **Status**: approved
 - **Warrant**: system-reminder 17 in the control docs, 51 in all; reminder 128 in all
 - **History**: 2026-11-27 split from `steer` (stage-3 revision pass R2): took its aliases "system reminder", "reminder" and "system-reminder" (the last is now the ID). 2026-11-27 approved (stage 3 adopted).
+
+### pin (`pin`)
+
+- **Definition**: A pin is a record of an approval that names the approved content by digest or exact version, so that a run refuses it or asks again when the content no longer matches.
+- **Scope**: Includes Keel's tool snapshot digests fixed when a template version is published (`tools_drift`) and its skill `resources_digest` (`skills_drift`), SEP-2640's content-bound approval of a skill, OpenCode approving `<id>@<version>`, and Codex's plugin hook approval that carries a hash of the plugin. Use it for tool definitions, skills, plugins and hooks from outside the people running the agent, whose text can change after it was approved.
+- **Aliases**: content-bound approval, digest pin, snapshot pin, hash pin
+- **Example**: [agent-design/keel/tools-and-agents.md §4a](https://github.com/jburnhams/prompts/blob/f83535a/agent-design/keel/tools-and-agents.md), a template version pins a digest at publish and a changed input schema refuses the run; [mcp-skills.md §2 item 7](https://github.com/jburnhams/prompts/blob/f83535a/mcp-skills.md).
+- **Near miss**: An `allow-list` entry or an approval remembered for the session: approves a pattern of actions, and stays good when the content behind it changes. A pinned image kept in context across turns (area `context`), a sub-agent's model pin (which `language-model` it runs) and a dependency's version pin that nobody approved: other senses of "pin" in the repo, not this term.
+- **Kind**: thing
+- **Related**: `approval`, `trust-gate`, `incoming-text`, `gate`
+- **Status**: candidate
+- **Warrant**: content-bound or per-version approval 14 in 11 files; pin(s|ned|ning) 221 in 69 files, not all in this sense (prompts `be0fd92`, from the request). Four systems: Keel, SEP-2640, OpenCode, Codex.
+- **History**: 2026-11-30 added from request [#49](https://github.com/jburnhams/taxonomies/issues/49) (`issue-49`); label named for Jonathan's veto (J8 item 10).
