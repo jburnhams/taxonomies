@@ -4,6 +4,14 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-30
 
+**Start the `visual` domain (branch `claude/project-thread-8papnr`).** Jonathan asked for a taxonomy for the new
+visual-research repo by this repo's process, bearing in mind it will grow from faces to photo restoration, video
+generation and more.
+- `domains/visual/` **new**: scope, requests, changelog, `sample.py`, items, samples, harvest and facet options
+  (steps 0 to 4); details in [its changelog](./domains/visual/changelog.md).
+- `README.md`: `visual` added to Domains.
+- Then: Jonathan chose facet set A; step 5 test and 53 glossary candidates (steps 5 and 6).
+
 **Label audit: paired name test and renames (branch `claude/project-thread-lu5483`).** Jonathan chose to name-test group A and apply the winners. Three readers (Claude, GPT-6.2-Astra, Gemini 3.8 Flash) guessed each old and new label blind. Five win and are renamed; "envelope" stays, because readers took "context envelope" for the whole context.
 
 - `design/label-audit-name-test/` **new**: the kit (`prompt-old.md`, `prompt-new.md`, `prompt-choice.md`, `README.md` with the rule) and `results.md`.
