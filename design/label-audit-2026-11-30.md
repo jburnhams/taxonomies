@@ -12,7 +12,7 @@ sibling labels in the same glossary, and the plain-English and wider-field sense
 word. Nothing here is changed yet: the relabels are proposals, and Jonathan picks which
 to apply.
 
-**Status**: proposal, for Jonathan. **Evidence**: the domain files at `main` `fa5d187`
+**Status**: group A tested and applied 2026-11-30 (Jonathan chose to name-test first and apply the winners): five renamed, `envelope` kept, see [`label-audit-name-test/results.md`](./label-audit-name-test/results.md). Group B is a proposal. **Evidence**: the domain files at `main` `fa5d187`
 (harvest homonym lists, glossary entries) were read. A few counts were taken in the domain repos where noted.
 "Established term" claims for the wider field are prior knowledge unless a source is
 named, marked ⚠ for checking.
@@ -83,6 +83,8 @@ round's name test (T9) as a paired label rather than changed now, unless Jonatha
 | learning | grown-up (`grown-up`) | Sits beside population value `adult`; both mean an adult person | "supporting adult" |
 | recommending | values, records (areas) | Plural labels (N4), and "value" has four senses there (harvest 1); both passed the round-1 name test as bare words | "objectives", "logging" (aliases) |
 | taxonomies | neighbours (`boundary`, part) | Clear only with the facet | "boundary" (alias) |
+| prompts | envelope (`envelope`) | Moved here from A: in the paired test "context envelope" read as the whole context (1 of 6 against 3 of 6), so the old label stays | "content wrapper" |
+| ux | screen mode (`mode`) | Applied from A on a tie broken by choice, but neither "mode" nor "screen mode" was guessed right by any reader | "screen purpose" |
 
 ## C. Checked and kept
 
