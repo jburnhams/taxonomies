@@ -142,7 +142,7 @@ at `809bbd5`.
 ### same subject (`same-subject`)
 
 - **Definition**: Same subject is a grounding in which the method or output uses images of the same person or thing from other captures.
-- **Scope**: Includes reference photos, galleries, personal calibration, personal adapters and per-person atlases. The subject is the person for a person-level output and the photo for a photo-level one (facets.md, step 5).
+- **Scope**: Includes reference photos, galleries, personal calibration, personal adapters and per-person atlases. The subject is the person for a person-level output and the photo for a photo-level one.
 - **Aliases**: personal, reference-based, subject-specific
 - **Example**: [faces-reference-restoration.md](https://github.com/jburnhams/visual-research/blob/809bbd5/faces-reference-restoration.md).
 - **Near miss**: BioDDM's identity guidance: the identity comes from the degraded input itself, so `single-image`.

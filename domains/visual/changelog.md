@@ -2,6 +2,13 @@
 
 ## 2026-11-30
 
+**Round 1 kit (branch `claude/project-thread-8papnr`).** Jonathan agreed (2026-11-30) that item text from
+visual-research may be copied here, as for `learning` and `recommending`. Process steps 7 and 8.
+- `rounds/round-1/` **new**: `items.csv` (`r01`-`r50`), `make_prompts.py`, three shuffled rater prompts, the name
+  test prompt for 53 labels, and a README with how to run and score them.
+- `glossary.md`: `same-subject` scope no longer points raters at `facets.md`.
+- `samples.md`: item-text note updated.
+
 **Facet set A chosen; bare facet test and glossary candidates (branch `claude/project-thread-8papnr`).** Jonathan
 chose set A (task, grounding, evidence) on the decision card. Steps 5 and 6.
 - `facets.md`: set A marked chosen; step 5 results on `t01`-`t12` (no value missing; rules for the subject of a
