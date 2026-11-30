@@ -5,30 +5,29 @@
 items.
 
 **How it was run**:
-- On omarchy on 2026-11-30, answers `ba395ad`, with Claude Opus 5.5 and Gemini 3.8 Flash (through strata-models,
-  $0.14 on the paid key).
-- Codex did not run, because the ChatGPT plan had reached its usage limit (resets 2026-12-03).
-- Under the rule fixed in advance, two agreeing judges or raters already make the two-of-three, so the third answer
-  cannot change any outcome below except `w13`'s place on the shortlist. `w13` is a near miss and does not decide
-  whether a value is filled. So the round is scored now, and Codex's answers can be added later for the record.
+- On omarchy on 2026-11-30, with Claude Opus 5.5 and Gemini 3.8 Flash (through strata-models, $0.14 on the paid
+  key), answers `ba395ad`.
+- GPT-6.2-Astra (`codex exec`) was at first blocked by the ChatGPT plan's usage limit. It ran later the same evening,
+  on Jonathan's request, answers `5f8f30f`.
+- Its answers confirm every outcome below. They also settle `w13`, which is now off the shortlist.
 
 ## Shortlist (pass 2)
 
-| Draft | claude | gemini | Shortlisted |
-|---|---|---|---|
-| `w09` R33, 215 undergraduates (target) | faithful, plain | faithful, plain | yes |
-| `w12` ZPDES, about 400 pupils (target) | faithful, plain | faithful, plain | yes |
-| `w13` simulated Type I error (near miss) | faithful, plain | not faithful ("two" conditions and "students" are not in the passage) | undecided without Codex |
-| `w14` ASSISTments logs (near miss) | faithful, plain | faithful, plain | yes |
+| Draft | claude | gemini | openai | Shortlisted |
+|---|---|---|---|---|
+| `w09` R33, 215 undergraduates (target) | faithful, plain | faithful, plain | faithful, plain | yes |
+| `w12` ZPDES, about 400 pupils (target) | faithful, plain | faithful, plain | faithful, plain | yes |
+| `w13` simulated Type I error (near miss) | faithful, plain | not faithful ("two" conditions and "students" are not in the passage) | not faithful ("students") | no |
+| `w14` ASSISTments logs (near miss) | faithful, plain | faithful, plain | faithful, plain | yes |
 
 ## Where they landed
 
-| Probe | claude | gemini | Majority (2 of 3 already) | Result |
-|---|---|---|---|---|
-| `w09` | selection, elearning, small-study | selection, elearning, small-study | `small-study` | passes |
-| `w12` | exploration, elearning, small-study | planning, elearning, small-study | `small-study` | passes |
-| `w13` | evaluation, any, simulation | evaluation, any, simulation | `simulation` | lands off `small-study` (not scored) |
-| `w14` | exploration, elearning, offline-data | exploration, elearning, offline-data | `offline-data` | passes |
+| Probe | claude | gemini | openai | Majority | Result |
+|---|---|---|---|---|---|
+| `w09` | selection, elearning, small-study | selection, elearning, small-study | selection, elearning, small-study | `small-study` (3/3) | passes |
+| `w12` | exploration, elearning, small-study | planning, elearning, small-study | exploration, elearning, small-study | `small-study` (3/3) | passes |
+| `w13` | evaluation, any, simulation | evaluation, any, simulation | evaluation, any, simulation | `simulation` | not shortlisted, so not scored |
+| `w14` | exploration, elearning, offline-data | exploration, elearning, offline-data | exploration, elearning, offline-data | `offline-data` (3/3) | passes |
 
 ## Spread after the probes (rounds 1-2 majority labels plus passing probes)
 
