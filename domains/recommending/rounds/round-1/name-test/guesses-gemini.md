@@ -1,0 +1,70 @@
+# Name test: gemini guesses
+
+- **Route**: strata-models on omarchy (commit `dd76209`), `POST /api/run/text` with model `gemini-3.8-flash-api` (Google AI Studio `generateContent`), params `{prompt, max_tokens: 32000, effort: high}`. Antigravity's `gemini-4-carbon-high` was out of quota.
+- **Model**: `gemini-3.8-flash`, thinkingLevel high. No system prompt, no tools, no web search; a separate call from the rating run.
+- **Run**: 2026-11-30T10:44:59Z to 2026-11-30T10:45:46Z (UTC), 45 s. Tokens: 361 in, 4030 out (thinking included). An earlier call timed out at 600 s on the free key; on the retry the free key answered 503 (high demand) and strata fell through to the paid key: $0.02.
+- Prompt: the whole of `prompt.md` (kit commit `79471b2`), as the only input.
+
+## Reply (verbatim)
+
+- account: The administrative or subscription container representing a household or organization that may encompass one or more individual learners or viewers.
+- activity: A discrete piece of content or interactive task offered to the user, such as a video, an audiobook chapter, or a learning exercise.
+- any: A wildcard or generic placeholder type indicating that an operation or rule can apply to all item categories or policies without restriction.
+- candidate: A catalogue item that has satisfied basic prerequisite filters and is under consideration by the engine for ranking and recommendation.
+- catalogue item: An asset entry within the platform's library of media or instructional content available to be served.
+- choice: An action or item chosen either by the recommendation engine to present or by the user to consume.
+- confidence weight: A scaling factor reflecting statistical certainty in a predicted score, used to modulate how aggressively the system acts on that score.
+- decision: The final output or resolution reached by the recommendation system at an interaction step regarding what to display.
+- desirability: A score representing how much the application or pedagogical curriculum values the user engaging with a specific item, independent of user preference.
+- desirability provider: A component or service that computes and supplies the application's institutional or pedagogical value scores for catalogue items.
+- desirability weight: A tunable parameter that controls how strongly the engine prioritizes application-valued goals over raw user engagement.
+- elearning: The domain or subsystem dedicated to educational progression and instructional tasks within the application.
+- eligible set: The filtered collection of catalogue items that currently satisfy all business logic, prerequisite, and safety rules for a specific user.
+- engagement: A measure of the user's active interaction with content, such as completion rates, watch time, or response rates.
+- evaluation: The process and tooling used to assess model performance, recommendation quality, and policy efficacy offline or online.
+- evidence record: A structured log entry capturing observations, context, actions, and resulting user reactions used for model training and auditing.
+- examination: The probability or event of a user noticing and assessing a recommended item presented to them.
+- exploration: The recommendation of items with uncertain outcomes to discover user preferences or collect unbiased data for model improvement.
+- exposure: The event or state of an item being rendered on screen where the user can see it.
+- fulfilment: The extent to which a completed activity successfully delivers its intended educational objective or user satisfaction.
+- governance: The overarching system of rules, ethics, and compliance criteria that dictates what the engine is permitted to recommend.
+- guardrail: A hard constraint or safety check designed to prevent inappropriate, excessive, or pedagogically unsound recommendations.
+- implicit feedback: Signals inferred passively from user behavior, such as dwell time, drop-offs, or skips, rather than explicit ratings.
+- instrumental value: The utility of an activity derived from how well it prepares the learner for, or unlocks access to, high-value future activities.
+- interest calibration: Adjusting recommendation distributions to match the user's true long-term spectrum of interests without over-concentrating on narrow short-term behavior.
+- live test: An online deployment or experiment, such as an A/B test or contextual bandit, running on real users in production.
+- logging policy: The defined behavior specifying which interaction contexts, action probabilities, and outcomes must be recorded for off-policy learning.
+- media: The audio and video assets handled by the system, contrasting with interactive learning tasks.
+- novelty: A metric quantifying how new, unfamiliar, or unexposed an item is to a particular user.
+- observation: A snapshot of contextual features and user state captured at a single decision point.
+- offline data: Historical interaction datasets stored and used for training, benchmarking, and counterfactual analysis without interacting with live users.
+- outcome: The measurable end result of a recommendation, such as whether the user completed an activity or achieved a learning objective.
+- person: The individual profile representing the specific child or viewer interacting with the app, distinct from the account entity.
+- planning: The algorithmic forward search or sequencing process aimed at optimizing long-term educational or engagement goals over multiple steps.
+- policy: A decision-making strategy or mathematical function that maps a user's current context to a distribution over recommendable actions.
+- prediction: An estimated numerical forecast generated by a model, such as the likelihood of engagement or activity completion.
+- prediction calibration: The statistical alignment between a model's predicted probabilities and the actual observed empirical frequencies of events.
+- predictive uncertainty: The measured lack of certainty in a model's forecast due to sparse data or high inherent noise.
+- preference: A learned profile representing a user's tastes, inclinations, and affinities across content categories.
+- presentation mode: The UI layout or delivery format used to show recommendations to the user, such as a single prompt or a multi-item shelf.
+- propensity: The computed baseline probability that a specific logging policy would select a given item in a particular context, used for unbiased counterfactual evaluation.
+- proposal: A preliminary set of recommended candidates generated by a candidate-generation stage before final scoring and ranking.
+- ranking: The sorted sequence of candidate items ordered from highest to lowest composite utility.
+- records: Stored historical logs containing interactions, decisions, model inputs, and resulting signals.
+- representation: A feature vector or latent embedding capturing the relevant properties of a user, activity, or context for machine learning models.
+- rest option: A recommendation that suggests taking a break or engaging in a passive cooldown activity to avoid user fatigue.
+- reward: The scalar optimization feedback signal provided to an algorithm that balances user engagement with application objectives.
+- satisfaction: An estimated or measured state reflecting the user's overall contentment and positive experience with an activity or session.
+- select mode: An execution configuration dictating how the final recommendation is chosen from a ranked list, such as greedy top-1 selection or stochastic sampling.
+- selection: The final chosen item or group of items extracted from candidate options to be shown to the user.
+- sequence mode: An operational configuration where the engine plans and serves an ordered chain of activities rather than a single standalone recommendation.
+- serendipity: The quality of recommending items that are unexpectedly delightful and outside the user's historical habits, yet still relevant and valuable.
+- signals: Raw contextual inputs and interaction telemetry, such as playback progress or touch events, used to infer user state and intent.
+- simulation: A synthetic environment modeling user behavior used to evaluate and benchmark recommendation policies without live deployment.
+- slate: An ordered collection or carousel of multiple recommendations presented to the user simultaneously.
+- small study: A focused, limited-scale empirical test designed to evaluate a specific algorithmic hypothesis or pedagogical intervention.
+- state value: An estimate of the expected cumulative future reward or utility starting from the user's current state under a given policy.
+- theory: The conceptual educational or behavioral framework that informs the structure of the reward functions and policy models.
+- uniform random slice: A controlled slice of traffic where recommendations are selected purely at random to explore the item space and collect unbiased training data.
+- utility: The total objective score the recommendation engine seeks to maximize, combining user engagement, satisfaction, and platform-defined value.
+- values: The foundational pedagogical, ethical, and organizational principles that define what behaviors and content the platform prioritizes and steers users toward.

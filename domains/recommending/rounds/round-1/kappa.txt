@@ -1,0 +1,63 @@
+$ python3 tools/kappa.py $R/{claude,openai,gemini}.csv
+raters: claude, openai, gemini; items compared: 50
+
+| Facet | Unanimous | Fleiss' kappa | claude-openai | claude-gemini | openai-gemini |
+|---|---|---|---|---|---|
+| area | 94% | 0.95 | 0.93 | 0.95 | 0.95 |
+| use | 82% | 0.78 | 0.92 | 0.72 | 0.72 |
+| evidence | 78% | 0.81 | 0.82 | 0.84 | 0.77 |
+
+Not unanimous (claude / openai / gemini); majority value, or SPLIT when none (M5):
+- `r01` area: records / governance / representation -> SPLIT
+- `r15` area: evaluation / exploration / evaluation -> evaluation
+- `r39` area: planning / selection / selection -> selection
+- `r03` use: any / any / media -> any
+- `r06` use: any / any / media -> any
+- `r08` use: any / any / media -> any
+- `r15` use: elearning / elearning / any -> elearning
+- `r17` use: any / any / media -> any
+- `r29` use: any / media / media -> media
+- `r35` use: any / any / media -> any
+- `r38` use: media / any / media -> media
+- `r40` use: any / any / media -> any
+- `r01` evidence: account / account / proposal -> account
+- `r10` evidence: live-test / offline-data / live-test -> live-test
+- `r17` evidence: account / offline-data / account -> account
+- `r21` evidence: offline-data / offline-data / account -> offline-data
+- `r22` evidence: account / theory / theory -> theory
+- `r24` evidence: proposal / theory / proposal -> proposal
+- `r26` evidence: offline-data / offline-data / account -> offline-data
+- `r29` evidence: offline-data / theory / offline-data -> offline-data
+- `r34` evidence: small-study / small-study / offline-data -> small-study
+- `r37` evidence: proposal / account / proposal -> proposal
+- `r49` evidence: offline-data / theory / theory -> theory
+
+$ python3 tools/kappa.py $R/{openai,gemini}.csv --ref $R/claude.csv
+raters: openai, gemini; items compared: 50
+
+| Facet | Agreement | Cohen's kappa |
+|---|---|---|
+| area | 96% | 0.95 |
+| use | 84% | 0.72 |
+| evidence | 82% | 0.77 |
+
+Disagreements (openai / gemini):
+- `r01` area: governance / representation
+- `r15` area: exploration / evaluation
+- `r03` use: any / media
+- `r06` use: any / media
+- `r08` use: any / media
+- `r15` use: elearning / any
+- `r17` use: any / media
+- `r35` use: any / media
+- `r38` use: any / media
+- `r40` use: any / media
+- `r01` evidence: account / proposal
+- `r10` evidence: offline-data / live-test
+- `r17` evidence: offline-data / account
+- `r21` evidence: offline-data / account
+- `r24` evidence: theory / proposal
+- `r26` evidence: offline-data / account
+- `r29` evidence: theory / offline-data
+- `r34` evidence: small-study / offline-data
+- `r37` evidence: account / proposal
