@@ -26,7 +26,7 @@
 
 | Here | There | Match | Note |
 |---|---|---|---|
-| `catalogue-item` | `learning:item-template` | broadMatch | a Flashtap game template is one kind of catalogue item |
+| `catalogue-item` | `learning:item-template` | narrowMatch | a Flashtap game template is one kind of catalogue item |
 | `catalogue-item` | `learning:item` | none | a scored question; the reason this label is not "item" |
 | `activity` | `learning:item` | none | a Flashtap round is an activity and holds one or more `learning` items |
 | `person` | `learning:learner` | closeMatch | the same individual; `learner` names their role in learning |

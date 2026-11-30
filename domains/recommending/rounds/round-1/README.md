@@ -3,18 +3,17 @@
 **In one line**: everything three raters need for round 1 of the recommending taxonomy's stage 1, the name test
 for its 61 labels, and how to score both.
 
-**In plain words**: three models from three families each sort the same 45 fresh items (sources and findings
+**In plain words**: three models from three families each sort the same 50 fresh items (sources and findings
 from recommending-research) using only the definitions, without seeing each other's answers. Separately, two
 readers guess what each label means from the label alone.
 
 Tests facet set A (`area`, `use`, `evidence`; [`../../facets.md`](../../facets.md)), chosen by Jonathan
-2026-11-30, after the step 5 fixes. Same three model families as `learning`'s rounds. 45 items: method v1.1 M3
-asks at least 5 per value of the largest facet; `area` has 10 values, so 45 is just under 50 and per-value counts
-are checked in the results. Item text is copied from the private repo by Jonathan's choice (2026-11-29).
+2026-11-30, after the step 5 fixes. Same three model families as `learning`'s rounds. 50 items: method v1.1 M3
+asks at least 5 per value of the largest facet, and `area` has 10 values. Item text is copied from the private repo by Jonathan's choice (2026-11-29).
 
 ## Files
 
-- [`items.csv`](./items.csv): the 45 round-1 items `r01`-`r45` from [`../../samples.md`](../../samples.md).
+- [`items.csv`](./items.csv): the 50 round-1 items `r01`-`r50` from [`../../samples.md`](../../samples.md).
 - `prompt-claude.md`, `prompt-openai.md`, `prompt-gemini.md`: the same prompt with values and definitions in a
   different order for each rater (spec T8, seeds 61-63). Self-contained: send the whole file as the only input.
   Regenerate with `python3 make_prompts.py` (set `KIT` to the kit commit first, so reruns read that version).
@@ -28,7 +27,7 @@ are checked in the results. Item text is copied from the private repo by Jonatha
 As `learning`'s round 1 ([`../../../learning/rounds/round-1/README.md`](../../../learning/rounds/round-1/README.md),
 method v1.1 M6): a new empty directory per rater holding only its prompt, read-only, tools and web off where the
 CLI allows, the whole prompt as the only input, the strongest model at high effort. Record CLI, version, model,
-effort, date and tokens at the top of each raw file. Check 45 rows with the ids in `items.csv` and only the
+effort, date and tokens at the top of each raw file. Check 50 rows with the ids in `items.csv` and only the
 listed values.
 
 ## Scoring

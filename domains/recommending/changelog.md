@@ -8,10 +8,12 @@
 - `map.md`: first mappings to `learning` and `voice`.
 - `scope.md`: status.
 
+**Review fixes (Codex on PR #48).** `sample.py`: round and held-out sets resized from 45 to 50, because M3 asks five per value of `area` (10 values); the redraw at the same commit added `r46`-`r50` and left every build, test and other round item unchanged. `samples.md`, `items-all.csv` regenerated. `map.md`: `catalogue-item` to `learning:item-template` is `narrowMatch`, not `broadMatch`.
+
 **Step 5 facet test and round 1 kit (branch `claude/project-thread-118554`).**
 - `facets.md`: step 5 results on `t01`-`t12`. Rename (G4): `public-data` to `offline-data`, because offline analysis of a platform's private logs had no value (`t11`).
 - `glossary.md`: `offline-data` relabelled; scope notes on `selection` and `prediction` (a ranker's scoring model is `prediction`, `t07`).
-- `rounds/round-1/` **new**: `items.csv` (45), `make_prompts.py`, three rater prompts, the 61-label name test, README.
+- `rounds/round-1/` **new**: `items.csv` (50), `make_prompts.py`, three rater prompts, the 61-label name test, README.
 
 ## 2026-11-29
 
