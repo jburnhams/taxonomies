@@ -40,7 +40,7 @@ Where warrant did not settle a label, the approving agent chose one (process ste
    they were renamed on 2026-11-26.
 7. **Definition form for mass nouns and names.** D1 and T4 expect "A <label> is a ...".
    Mass nouns and mode names cannot take "a", so those entries read "<Label> is a ..."
-   ("Slop is a property ...", "Operate is a mode ..."). The T4 check should accept both.
+   ("Slop is a property ...", "Operate is a screen mode ..."). The T4 check should accept both.
 8. **`component` as an aspect value** keeps the catalogue's word, although strata-react
    also calls its React parts components. The two senses agree (the aspect is about
    which parts are used and how they are styled), so no second entry; T9 will show
@@ -50,7 +50,7 @@ Where warrant did not settle a label, the approving agent chose one (process ste
 
 ### any mode (`any-mode`)
 
-- **Definition**: Any mode is a mode scope that covers every mode of screen.
+- **Definition**: Any mode is a screen-mode scope that covers every screen mode.
 - **Scope**: The value for items the repo applies everywhere. Excludes items it applies only to Persuade or only to Operate screens.
 - **Aliases**: all modes, every mode
 - **Example**: [audit.md](https://github.com/jburnhams/ux-research/blob/c742019/ux-design/skill/references/audit.md)
@@ -84,18 +84,18 @@ Where warrant did not settle a label, the approving agent chose one (process ste
 - **Warrant**: "character" 125, "personality" 17, "playful" 40, "delight" 30
 - **History**: 2026-11-25 added (round 1 harvest); 2026-11-26 approved (round 1 ending conditions met; approved by Claude, Jonathan can veto)
 
-### code (`code`)
+### source check (`code`)
 
-- **Definition**: Code is a detection method that finds an item by reading the source.
+- **Definition**: Source check is a detection method that finds an item by reading the source.
 - **Scope**: Includes rules in `slop-lint` and anything a reader of the source could spot without running it. Take it whenever reading the code is enough, even if the brief may still allow the item. For copy: code when a fixed word or phrase list finds it (benefit-speak, "Submit", "X theater"); `judgement` when you must read what the words mean for this product (does the button name its action, is the joke stock).
-- **Aliases**: src, lint, source check
+- **Aliases**: code, src, lint
 - **Example**: [ux-design/README.md §3](https://github.com/jburnhams/ux-research/blob/c742019/ux-design/README.md#3-what-the-linter-covers)
-- **Near miss**: A contrast check on token pairs done by `palette.mjs`: it reads values, not the page, so it is code; a contrast check on the rendered overrides is render.
+- **Near miss**: A contrast check on token pairs done by `palette.mjs`: it reads values, not the page, so it is a source check; a contrast check on the rendered overrides is render.
 - **Kind**: property
 - **Facet**: `detection`
 - **Status**: candidate
 - **Warrant**: catalogue "src" (and `tells.md` rule ids); "src" was mostly paths, so not counted
-- **History**: 2026-11-25 added (facet set A chosen by Jonathan); 2026-11-26 redefined: scope note widened after round 1 (`r13`, `r19`, `r30`, raters split code / judgement)
+- **History**: 2026-11-25 added (facet set A chosen by Jonathan); 2026-11-26 redefined: scope note widened after round 1 (`r13`, `r19`, `r30`, raters split code / judgement) 2026-11-30 rename from "code" (J35 label audit; paired name test, `design/label-audit-name-test/results.md`: a tie at 6 of 6, broken by all three readers choosing the new label); old label kept as an alias.
 
 ### colour (`colour`)
 
@@ -151,9 +151,9 @@ Where warrant did not settle a label, the approving agent chose one (process ste
 ### dark mode (`dark-mode`)
 
 - **Definition**: Dark mode is a theme variant that sets light content on a dark ground.
-- **Scope**: Designed as its own set of token values, not inverted. Excludes `mode`.
+- **Scope**: Designed as its own set of token values, not inverted. Excludes `mode` (screen mode).
 - **Example**: [audit.md, Robust](https://github.com/jburnhams/ux-research/blob/c742019/ux-design/skill/references/audit.md)
-- **Near miss**: A near-black Persuade page with one neon accent: a tell (wave 2), not a dark-mode theme.
+- **Near miss**: A near-black Persuade page with one neon accent: a tell (tell wave 2), not a dark-mode theme.
 - **Kind**: property
 - **Status**: approved
 - **Warrant**: "dark mode" 11
@@ -201,10 +201,10 @@ Where warrant did not settle a label, the approving agent chose one (process ste
 
 ### editorial (`editorial`)
 
-- **Definition**: Editorial is a treatment that gives a screen a composed, publication-like design meant to be kept or shared.
+- **Definition**: Editorial is a decoration level that gives a screen a composed, publication-like design meant to be kept or shared.
 - **Scope**: Only on Persuade or Experience screens.
 - **Example**: [SKILL.md §1](https://github.com/jburnhams/ux-research/blob/c742019/ux-design/skill/SKILL.md)
-- **Near miss**: Broadsheet cosplay (hairlines and dense columns on something that is not a publication): a wave 3 tell.
+- **Near miss**: Broadsheet cosplay (hairlines and dense columns on something that is not a publication): a tell from tell wave 3.
 - **Kind**: property
 - **Broader**: `treatment`
 - **Status**: approved
@@ -213,7 +213,7 @@ Where warrant did not settle a label, the approving agent chose one (process ste
 
 ### Experience (`experience`)
 
-- **Definition**: Experience is a mode in which the person on the screen is inside the work it shows.
+- **Definition**: Experience is a screen mode in which the person on the screen is inside the work it shows.
 - **Scope**: Includes portfolios, galleries and showcases. The work leads and the interface recedes.
 - **Aliases**: Experience surface, Experience mode
 - **Example**: [SKILL.md §1](https://github.com/jburnhams/ux-research/blob/c742019/ux-design/skill/SKILL.md)
@@ -289,17 +289,17 @@ Where warrant did not settle a label, the approving agent chose one (process ste
 - **Warrant**: catalogue §3c "Layout and page structure"
 - **History**: 2026-11-25 added (facet set A chosen by Jonathan); 2026-11-26 approved (round 1 ending conditions met; approved by Claude, Jonathan can veto)
 
-### mode (`mode`)
+### screen mode (`mode`)
 
-- **Definition**: A mode is a property of a screen that names what the person on it is there to do.
+- **Definition**: A screen mode is a property of a screen that names what the person on it is there to do.
 - **Scope**: Has four values: Persuade, Operate, Read and Experience. Decided first, because most rules depend on it. Excludes dark mode (use `dark-mode`).
-- **Aliases**: screen mode, surface mode
+- **Aliases**: mode, surface mode
 - **Example**: [SKILL.md §1](https://github.com/jburnhams/ux-research/blob/c742019/ux-design/skill/SKILL.md)
-- **Near miss**: Treatment: the mode says what the screen is for; the treatment says how much decoration it gets.
+- **Near miss**: Decoration level: the screen mode says what the screen is for; the decoration level says how much decoration it gets.
 - **Kind**: property
 - **Status**: approved
 - **Warrant**: "mode" 73 (11 of them "dark mode")
-- **History**: 2026-11-25 added (round 1 harvest); 2026-11-26 approved (round 1 ending conditions met; approved by Claude, Jonathan can veto)
+- **History**: 2026-11-25 added (round 1 harvest); 2026-11-26 approved (round 1 ending conditions met; approved by Claude, Jonathan can veto) 2026-11-30 rename from "mode" (J35 label audit; paired name test, `design/label-audit-name-test/results.md`: a tie at 0 of 6, broken by all three readers choosing the new label; neither label conveys the concept, so it stays on the second-look list); old label kept as an alias.
 
 ### model signature (`model-signature`)
 
@@ -353,7 +353,7 @@ Where warrant did not settle a label, the approving agent chose one (process ste
 
 ### Operate (`operate`)
 
-- **Definition**: Operate is a mode in which the person on the screen completes a task.
+- **Definition**: Operate is a screen mode in which the person on the screen completes a task.
 - **Scope**: Includes app screens, dashboards, tables, settings, editors and admin. Familiar patterns are a feature here; most character is at rest.
 - **Aliases**: Operate surface, Operate mode, product UI
 - **Example**: [product-ui.md](https://github.com/jburnhams/ux-research/blob/c742019/ux-design/skill/references/product-ui.md)
@@ -380,7 +380,7 @@ Where warrant did not settle a label, the approving agent chose one (process ste
 
 ### Persuade (`persuade`)
 
-- **Definition**: Persuade is a mode in which the person on the screen decides and acts.
+- **Definition**: Persuade is a screen mode in which the person on the screen decides and acts.
 - **Scope**: Includes landing, marketing, pricing and launch pages. Ambition shows as one committed visual idea.
 - **Aliases**: Persuade surface, Persuade mode, marketing page
 - **Example**: [SKILL.md §1](https://github.com/jburnhams/ux-research/blob/c742019/ux-design/skill/SKILL.md)
@@ -407,7 +407,7 @@ Where warrant did not settle a label, the approving agent chose one (process ste
 
 ### Read (`read`)
 
-- **Definition**: Read is a mode in which the person on the screen is there to understand something.
+- **Definition**: Read is a screen mode in which the person on the screen is there to understand something.
 - **Scope**: Includes docs, articles, changelogs and help. Ambition shows as measure, hierarchy and navigation.
 - **Aliases**: Read surface, Read mode
 - **Example**: [ui-library/patterns.md §8](https://github.com/jburnhams/ux-research/blob/c742019/ui-library/patterns.md#8-read-surfaces)
@@ -522,7 +522,7 @@ Where warrant did not settle a label, the approving agent chose one (process ste
 - **Scope**: A proper name. Reports `slop` rules (overridable, P0-P2) and `quality` rules (defects), aware of mode.
 - **Aliases**: linter, the linter
 - **Example**: [slop-lint.mjs](https://github.com/jburnhams/ux-research/blob/c742019/ux-design/skill/scripts/slop-lint.mjs)
-- **Near miss**: A render check, which needs the running page; slop-lint reads only the code.
+- **Near miss**: A render check, which needs the running page; slop-lint is a source check.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: "slop-lint" 49, "linter" 13
@@ -616,7 +616,7 @@ Where warrant did not settle a label, the approving agent chose one (process ste
 
 ### tell registry (`tell-registry`)
 
-- **Definition**: A tell registry is a dated list of tells grouped by wave, with how each is detected.
+- **Definition**: A tell registry is a dated list of tells grouped by tell wave, with how each is detected.
 - **Scope**: Names what to avoid and never what to use instead. Reviewed each quarter.
 - **Aliases**: registry, dated registry
 - **Example**: [tells.md](https://github.com/jburnhams/ux-research/blob/c742019/ux-design/skill/references/tells.md)
@@ -663,16 +663,17 @@ Where warrant did not settle a label, the approving agent chose one (process ste
 - **Warrant**: "token contract" 14
 - **History**: 2026-11-25 added (round 1 harvest); 2026-11-26 approved (round 1 ending conditions met; approved by Claude, Jonathan can veto)
 
-### treatment (`treatment`)
+### decoration level (`treatment`)
 
-- **Definition**: A treatment is a property of a screen that sets how much decoration it carries.
+- **Definition**: A decoration level is a property of a screen that sets how much decoration it carries.
 - **Scope**: Has two values: utilitarian and editorial. Most screens are utilitarian.
+- **Aliases**: treatment
 - **Example**: [SKILL.md §1](https://github.com/jburnhams/ux-research/blob/c742019/ux-design/skill/SKILL.md)
-- **Near miss**: Mode: see the near miss on `mode`.
+- **Near miss**: Screen mode: see the near miss on `mode`.
 - **Kind**: property
 - **Status**: approved
 - **Warrant**: "treatment" 9 (from Claude `artifact-design`)
-- **History**: 2026-11-25 added (round 1 harvest); 2026-11-26 approved (round 1 ending conditions met; approved by Claude, Jonathan can veto)
+- **History**: 2026-11-25 added (round 1 harvest); 2026-11-26 approved (round 1 ending conditions met; approved by Claude, Jonathan can veto) 2026-11-30 rename from "treatment" (J35 label audit; paired name test, `design/label-audit-name-test/results.md`: 6 of 6 against 1 of 6); old label kept as an alias.
 
 ### typography (`typography`)
 
@@ -689,8 +690,8 @@ Where warrant did not settle a label, the approving agent chose one (process ste
 
 ### utilitarian (`utilitarian`)
 
-- **Definition**: Utilitarian is a treatment that gives a screen considered hierarchy, spacing and palette and no flourishes.
-- **Scope**: The default treatment.
+- **Definition**: Utilitarian is a decoration level that gives a screen considered hierarchy, spacing and palette and no flourishes.
+- **Scope**: The default decoration level.
 - **Example**: [SKILL.md §1](https://github.com/jburnhams/ux-research/blob/c742019/ux-design/skill/SKILL.md)
 - **Near miss**: Plain or unstyled: utilitarian screens still have a real palette and type scale.
 - **Kind**: property
@@ -699,14 +700,15 @@ Where warrant did not settle a label, the approving agent chose one (process ste
 - **Warrant**: "utilitarian" 10
 - **History**: 2026-11-25 added (round 1 harvest); 2026-11-26 approved (round 1 ending conditions met; approved by Claude, Jonathan can veto)
 
-### wave (`wave`)
+### tell wave (`wave`)
 
-- **Definition**: A wave is a period in which one set of tells spread, often from the published fix for the set before.
+- **Definition**: A tell wave is a period in which one set of tells spread, often from the published fix for the set before.
 - **Scope**: Four so far: the median (2023-24), the decorated median (2025), the tasteful escape (2025-26) and one forming in late 2026. A property of the registry, not of every item.
+- **Aliases**: wave
 - **Example**: [ux-slop-taxonomy.md §2](https://github.com/jburnhams/ux-research/blob/c742019/ux-slop-taxonomy.md#2-the-waves-why-every-list-goes-stale)
-- **Near miss**: Drift: a wave is across products over time; drift is within one product.
+- **Near miss**: Drift: a tell wave is across products over time; drift is within one product.
 - **Kind**: happening
 - **Related**: `tell-registry`
 - **Status**: approved
 - **Warrant**: "wave(s)" 31
-- **History**: 2026-11-25 added (round 1 harvest); 2026-11-26 approved (round 1 ending conditions met; approved by Claude, Jonathan can veto)
+- **History**: 2026-11-25 added (round 1 harvest); 2026-11-26 approved (round 1 ending conditions met; approved by Claude, Jonathan can veto) 2026-11-30 rename from "wave" (J35 label audit; paired name test, `design/label-audit-name-test/results.md`: 4 of 6 against 0 of 6); old label kept as an alias.
