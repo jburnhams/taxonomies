@@ -8,7 +8,7 @@ Drawn by [`sample.py`](./sample.py) (seed 20261130, adapted from `recommending`)
 
 **Only one area so far.** Every item comes from the longitudinal-faces area, the only one the repo has. Jonathan said the repo will grow to video generation, photo restoration and more, so the facets are chosen to work across areas, and each new area brings a probe round (as `learning` did, rounds 3-4) to check them on its own items before its stage starts.
 
-**Item text** is copied from a private repo. `learning` and `recommending` do the same by Jonathan's choice; for `visual` it needs his say (no item names or shows a family member: items are research findings and paper summaries).
+**Item text** is copied from a private repo by Jonathan's choice (2026-11-30), as `learning` and `recommending` do. No item names or shows a family member: items are research findings and paper summaries.
 
 ## Build sample (60)
 

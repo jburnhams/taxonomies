@@ -113,6 +113,14 @@ The split CQ3 asks for (synthetic degradations versus web benchmarks) could be m
 synthetic, `t06`, `t10` and `t12` are real benchmark photos. It stays one value until round 1 shows whether raters
 agree on it for papers that report both.
 
+### Round 1 (2026-11-30)
+
+All three facets pass J23 (Fleiss' κ `task` 0.83, `grounding` 0.78, `evidence` 0.66;
+[results](./rounds/round-1/results.md)). The fixes are scope notes and rater rules, not new values: method results
+take the method's task, `none` only when no image of a subject is involved, a stated measured number is `benchmark`,
+and corrections are `proposal` unless they quote a measured result. Unsorted: `r02` (`task`), `r32` (`grounding`),
+`r07` (`evidence`). Round 2 tests the fixes on the held-out items.
+
 ### Checks
 
 - **Mutual exclusivity**: a reference-based restorer that also uses a burst takes `same-subject` (the wider); a

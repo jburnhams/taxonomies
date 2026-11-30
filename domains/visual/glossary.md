@@ -22,13 +22,15 @@ at `809bbd5`.
    for different things.
 5. **`3D fit`** and **`composite portrait`**, not "reconstruction": the agenda uses it for a 3D fit, a restored
    photo, a composite and its whole programme B.
-6. **`hallucination`** only for a detail known to be false; an unchecked generated detail is a **`synthesised
-   detail`**. Papers use "hallucination" for both.
+6. **`false detail`** (was `hallucination`, renamed after round 1's name test) for a detail known to be false; an
+   unchecked generated detail is a **`synthesised detail`**. Papers use "hallucination" for both, and so did both
+   readers.
 7. **`re-ageing`**, British spelling, with "aging" and "ageing" as aliases.
-8. **`real photos`** for the strongest evidence value, not "real-world": the point is real degraded images, not
-   where they came from.
-9. **`records`** and **`real photos`** are flagged by T3 as plurals: each names a task or a kind of support, as
-   `recommending`'s `records` does, and the singular would read as one record or one photo.
+8. **`real degraded photos`** (was `real photos`) for the strongest evidence value: both readers took "real photos"
+   to include any camera photo, so it did not separate this value from `benchmark`. T3 flags the plural; the singular
+   would read as one photo.
+9. **`storage`** (was `records`) and **`description only`** (was `account`): readers took "records" as documents
+   such as birth certificates, and "account" as testimony. IDs are kept.
 
 ## Task values (`task`)
 
@@ -113,7 +115,7 @@ at `809bbd5`.
 ### evaluation (`evaluation`)
 
 - **Definition**: Evaluation is a task that tells whether an output is right, and how sure we can be.
-- **Scope**: Includes metrics, protocols, hallucination detection, calibration and conformal intervals, human tests and trait audits. Excludes the model being evaluated, which takes its own task.
+- **Scope**: Includes metrics, protocols, hallucination detection, calibration and conformal intervals, human tests and trait audits. Excludes the model being evaluated, which takes its own task. An item that reports how well a method works takes the method's task; `evaluation` is for how to measure: a metric, a protocol, a test design.
 - **Aliases**: assessment, metrics
 - **Example**: [faces-fidelity-and-evaluation.md](https://github.com/jburnhams/visual-research/blob/809bbd5/faces-fidelity-and-evaluation.md).
 - **Near miss**: A calibrated age distribution: producing it is `estimation`; checking its coverage is `evaluation`.
@@ -122,27 +124,27 @@ at `809bbd5`.
 - **Matches**: `prompts:eval` is the same activity for language models: related, not the same scheme.
 - **Status**: candidate
 - **Warrant**: metric / eval / benchmark 249 / 187 / 185; agenda E01-E07
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 scope note (round 1: one rater took 7 method results as `evaluation`).
 
-### records (`records`)
+### storage (`records`)
 
-- **Definition**: Records is a task that decides what is stored about images and faces, and in what format.
+- **Definition**: Storage is a task that decides what is stored about images and faces, and in what format.
 - **Scope**: Includes provenance (C2PA, EXIF, XMP), the face store's tables, decisions and hints, export and consent. Excludes the review screens' design (`ux`).
-- **Aliases**: provenance, metadata, store
+- **Aliases**: records, provenance, metadata, store
 - **Example**: [system.md](https://github.com/jburnhams/visual-research/blob/809bbd5/design/faces/system.md), D24 export.
 - **Near miss**: Capture-type inference from EXIF: it reads a category from the file, so `estimation`.
 - **Kind**: happening
 - **Facet**: `task`
 - **Status**: candidate
 - **Warrant**: provenance 44; decision / hint 25 / 7
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled after round 1's name test (both readers read it as documents such as birth certificates).
 
 ## Grounding values (`grounding`)
 
 ### same subject (`same-subject`)
 
 - **Definition**: Same subject is a grounding in which the method or output uses images of the same person or thing from other captures.
-- **Scope**: Includes reference photos, galleries, personal calibration, personal adapters and per-person atlases. The subject is the person for a person-level output and the photo for a photo-level one (facets.md, step 5).
+- **Scope**: Includes reference photos, galleries, personal calibration, personal adapters and per-person atlases. The subject is the person for a person-level output and the photo for a photo-level one.
 - **Aliases**: personal, reference-based, subject-specific
 - **Example**: [faces-reference-restoration.md](https://github.com/jburnhams/visual-research/blob/809bbd5/faces-reference-restoration.md).
 - **Near miss**: BioDDM's identity guidance: the identity comes from the degraded input itself, so `single-image`.
@@ -194,7 +196,7 @@ at `809bbd5`.
 ### no subject evidence (`none`)
 
 - **Definition**: No subject evidence is a grounding for items that use no image or statistic about a subject.
-- **Scope**: Includes infrastructure, licences, theorems, process rules and standards. Excludes population statistics (`population-only`).
+- **Scope**: Includes infrastructure, licences, theorems, process rules and standards. Excludes population statistics (`population-only`). Use it only when the item involves no image of a subject; a method, an Open note or a correction about a method that processes images takes at least `single-image`.
 - **Aliases**: none, not applicable
 - **Example**: [system.md](https://github.com/jburnhams/visual-research/blob/809bbd5/design/faces/system.md), the GPU and queue in What already exists.
 - **Near miss**: A licence that forbids training on a dataset: still `none`, because no subject evidence is used.
@@ -202,15 +204,15 @@ at `809bbd5`.
 - **Facet**: `grounding`
 - **Status**: candidate
 - **Warrant**: Step 5: 7 of 60 build items
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 scope note (round 1: `r15`, `r34`, `r46`).
 
 ## Evidence values (`evidence`)
 
-### real photos (`real-photos`)
+### real degraded photos (`real-photos`)
 
-- **Definition**: Real photos is a kind of support in which the result was measured on real degraded, archival or operational images.
+- **Definition**: Real degraded photos is a kind of support in which the result was measured on real degraded, archival or operational images.
 - **Scope**: Includes NIST's government photos, real scans and prints, and real bursts. Excludes clean benchmark photos degraded by a script (`benchmark`). Strongest first: `real-photos`, `benchmark`, `theory`, `account`, `proposal`.
-- **Aliases**: real-world data
+- **Aliases**: real photos, real-world data
 - **Example**: [README.md](https://github.com/jburnhams/visual-research/blob/809bbd5/specs/nist-fate-age/README.md).
 - **Near miss**: A test on FFHQ with added grain: the photos are real but the degradation is synthetic, so `benchmark`.
 - **Kind**: property
@@ -218,7 +220,7 @@ at `809bbd5`.
 - **Matches**: Close to `voice:real-data`, which is about training data, not test images.
 - **Status**: candidate
 - **Warrant**: real photo / scan / real-world 54 / 28
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 relabelled after round 1's name test (both readers could not tell it from a benchmark of real photos).
 
 ### benchmark (`benchmark`)
 
@@ -237,7 +239,7 @@ at `809bbd5`.
 ### theory (`theory`)
 
 - **Definition**: Theory is a kind of support that is a proof or a derivation.
-- **Scope**: Includes theorems (Deep Sets, the perception-distortion trade-off) and closed-form results. Excludes a description with no proof (`account`).
+- **Scope**: Includes theorems (Deep Sets, the perception-distortion trade-off) and closed-form results. Excludes a description with no proof (`account`). Only when the item itself gives or reports the proof.
 - **Aliases**: proof
 - **Example**: [README.md](https://github.com/jburnhams/visual-research/blob/809bbd5/papers/deep-sets/README.md).
 - **Near miss**: DDNM's exact range-space consistency: it is derived, but the item reports timings too, so `benchmark` if it states them.
@@ -245,25 +247,25 @@ at `809bbd5`.
 - **Facet**: `evidence`
 - **Status**: candidate
 - **Warrant**: Step 5: 2 of 60 build items
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 scope note (round 1: `r07`, `r45`).
 
-### account (`account`)
+### description only (`account`)
 
-- **Definition**: Account is a kind of support that describes or claims without a measurement the item reports.
-- **Scope**: Includes model cards, standards, READMEs, a method described without its numbers, and unreadable sources. Excludes our own proposals (`proposal`).
-- **Aliases**: description, claim
+- **Definition**: Description only is a kind of support that describes or claims without a measurement the item reports.
+- **Scope**: Includes model cards, standards, READMEs, a method described without its numbers, and unreadable sources. Excludes our own proposals (`proposal`). A measured number the item states makes it `benchmark` or `real-photos`, even if the data are not named.
+- **Aliases**: account, description, claim
 - **Example**: [README.md](https://github.com/jburnhams/visual-research/blob/809bbd5/repos/meintime/README.md).
 - **Near miss**: A paper whose table shows a result: `benchmark`, if the item states the number.
 - **Kind**: property
 - **Facet**: `evidence`
 - **Status**: candidate
 - **Warrant**: Step 5: 13 of 60 build items
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 "item as written" rule (step 5, `t02`).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 "item as written" rule (step 5, `t02`). 2026-11-30 relabelled after round 1's name test (both readers read it as testimony or a provenance record). 2026-11-30 scope note (round 1: `r14`, `r22`, `r25`).
 
 ### our proposal (`proposal`)
 
 - **Definition**: Our proposal is a kind of support that is our own decision, experiment or open question, not yet tested.
-- **Scope**: Includes the design's decisions D1-D26, experiments F1-F20, corrections to the agenda and Open items. An item becomes another value once an experiment reports.
+- **Scope**: Includes the design's decisions D1-D26, experiments F1-F20, corrections to the agenda and Open items. An item becomes another value once an experiment reports. A correction to the agenda or a citation is `proposal` unless it quotes a measured result, as in `recommending`. A conclusion that cites a theorem stays `proposal`.
 - **Aliases**: proposal, our design
 - **Example**: [experiments.md](https://github.com/jburnhams/visual-research/blob/809bbd5/design/faces/experiments.md).
 - **Near miss**: A correction to the agenda that quotes a source's number: it rests on the source, so it takes that source's value.
@@ -272,7 +274,7 @@ at `809bbd5`.
 - **Matches**: Same concept as `recommending:proposal`.
 - **Status**: candidate
 - **Warrant**: D1-D26, F1-F20
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 scope note (round 1: `r02`, `r34`, `r45`).
 
 ## Kernel terms
 
@@ -626,17 +628,17 @@ at `809bbd5`.
 - **Warrant**: synthesi[sz]ed 43 / 23; unsupported 6 / 5; harvest set 8
 - **History**: 2026-11-30 added.
 
-### hallucination (`hallucination`)
+### false detail (`hallucination`)
 
-- **Definition**: Hallucination is a detail in an output that is false about the subject.
+- **Definition**: False detail is a detail in an output that is false about the subject.
 - **Scope**: Needs a ground truth or the person's other photos to show. Includes copied reference age and sibling traits.
-- **Aliases**: false detail
+- **Aliases**: hallucination
 - **Example**: [faces-fidelity-and-evaluation.md](https://github.com/jburnhams/visual-research/blob/809bbd5/faces-fidelity-and-evaluation.md), hallucination evaluation.
 - **Near miss**: `synthesised-detail`: unsupported but possibly true.
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: hallucinat- 125 / 27; harvest set 8
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled after round 1's name test (both readers read it as any unsupported detail, which is `synthesised-detail`).
 
 ### identity fidelity (`identity-fidelity`)
 
