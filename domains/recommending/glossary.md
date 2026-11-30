@@ -3,6 +3,783 @@
 **In one line**: one entry per concept in recommending-research, with the word to use, the other words people
 use for it, a definition, an example and a near miss.
 
-**Status**: no entries yet (2026-11-29). Entries are drafted at step 6, after the facets are chosen; until then
-use the framework document's words ([`harvest.md`](./harvest.md) lists them and their clashes). Field rules:
-[`design/spec.md` §4](../../design/spec.md#4-glossarymd).
+**Status**: 20 `candidate` values of facet set A (chosen by Jonathan 2026-11-30, [`facets.md`](./facets.md)) and
+41 `candidate` kernel terms that resolve the harvest's synonym sets and homonyms and answer competency questions
+4-12. "value", "model", "state" and "domain" alone get no entry (homonyms 1-3, 7): use the labelled sense. Everything
+is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
+[`design/spec.md` §4](../../design/spec.md#4-glossarymd). Counts: `grep -ioE` over recommending-research's
+`*.md` at `b153f23` (uses / files). Examples link to recommending-research (private) at `1b3f3bd`.
+
+## Label choices for Jonathan's veto (J8)
+
+1. **`catalogue item`**, not "item": `learning:item` is a scored question, and Flashtap uses both.
+2. **`person`**, not "user" or the framework's "Subject": "subject" is `learning:subject` (maths, literacy), and
+   "user" is also the developer reading the code.
+3. **`evidence record`**, not "evidence": the repo's evidence rules use "evidence" for research support.
+4. **`choice`** for a person's act and `select mode` for the engine's; "selection" alone is left to the `area`
+   value.
+5. **`desirability weight`** for lambda, keeping "lambda" as an alias, so the docs can say what it weighs.
+6. **`any`** is not a catch-all: it is used only when the item would change the engine the same way for every use.
+7. **`signals`, `values` and `records`** are flagged by T3 as plurals; each names an area, as `learning`'s `maths` does, and the singular would mislead ("value" is homonym 1).
+
+## Area values (`area`)
+
+### signals (`signals`)
+
+- **Definition**: Signals is an area of the engine that covers what observations mean as evidence of preference.
+- **Scope**: Includes implicit and explicit feedback, exposure and examination, duration and completion, position and autoplay effects, and evidence weights. Excludes the models that predict outcomes from that evidence (`prediction`).
+- **Aliases**: evidence interpretation
+- **Example**: [rec-implicit-signals.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-implicit-signals.md), implicit signals and their biases (Q2).
+- **Near miss**: A click model fitted to correct position bias in ranking: it is about what a click means, so `signals`, even though it is a model.
+- **Kind**: thing
+- **Facet**: `area`
+- **Status**: candidate
+- **Warrant**: implicit feedback 29 / 17; position bias 17 / 8; agenda Q2
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 scope note (step 5).
+
+### representation (`representation`)
+
+- **Definition**: Representation is an area of the engine that covers how items and people are described for retrieval and prediction.
+- **Scope**: Includes text and multimodal embeddings, entities, external item-item graphs, LLM-written profiles, content codes and nearest-neighbour indexes. Excludes the outcome models that use these features (`prediction`).
+- **Aliases**: item representation, enrichment
+- **Example**: [rec-item-representation.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-item-representation.md), item representation without tagging (Q4).
+- **Near miss**: A user's interest clusters used as a ranking feature: about describing the person, so `representation`; a model fitted on them is `prediction`.
+- **Kind**: thing
+- **Facet**: `area`
+- **Status**: candidate
+- **Warrant**: embedding 212 / 38; entity 105 / 24; agenda Q4
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+
+### prediction (`prediction`)
+
+- **Definition**: Prediction is an area of the engine that covers models of what will happen if an activity is offered.
+- **Scope**: Includes acceptance, engagement, fulfilment, return and learning outcomes, delayed outcomes, the model ladder and the baselines a model must beat. Includes a ranker's learned scoring model and its features. Excludes how predictions are combined into a choice (`selection`).
+- **Aliases**: outcome prediction
+- **Example**: [rec-outcomes.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-outcomes.md), multiple and delayed outcomes (Q5).
+- **Near miss**: Calibrating an outcome model: `prediction`. Calibrating a slate to a person's mix of interests: `selection`.
+- **Kind**: thing
+- **Facet**: `area`
+- **Status**: candidate
+- **Warrant**: outcome model 21 / 15; baseline 228 / 67; agenda Q3, Q5
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 scope note (step 5).
+
+### selection (`selection`)
+
+- **Definition**: Selection is an area of the engine that covers choosing what to offer now from the eligible candidates.
+- **Scope**: Includes the scoring rule, ranking, slates and choice models, diversity and calibration of a slate, and page composition. Excludes the outcome models a ranker scores with, and their features (`prediction`); choices made for their effect on later state (`planning`); and choices made to learn (`exploration`).
+- **Aliases**: policy scoring
+- **Example**: [rec-slates.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-slates.md), building a slate (Q8).
+- **Near miss**: Enumerating every three-game slate to find the best: `selection`. Choosing an easy game now so the next target is more likely to succeed: `planning`.
+- **Kind**: thing
+- **Facet**: `area`
+- **Status**: candidate
+- **Warrant**: ranking 195 / 62; slate 314 / 59; diversity 139 / 28; agenda Q1, Q8
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+
+### planning (`planning`)
+
+- **Definition**: Planning is an area of the engine that covers choosing with an activity's effect on the person's next state in view.
+- **Scope**: Includes instrumental value, reward shaping, lookahead and rollout, sequence mode and reinforcement learning. Excludes one-step choices whose value is immediate (`selection`).
+- **Aliases**: sequencing, trajectory optimisation
+- **Example**: [rec-instrumental-value.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-instrumental-value.md), instrumental value and planning beyond the next item (Q10).
+- **Near miss**: A contextual bandit: its actions do not change the next state, so it is `exploration` or `selection`, not `planning`.
+- **Kind**: thing
+- **Facet**: `area`
+- **Status**: candidate
+- **Warrant**: instrumental value 14 / 9; lookahead or rollout 33 / 8; reinforcement learning 22 / 14; agenda Q10
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+
+### exploration (`exploration`)
+
+- **Definition**: Exploration is an area of the engine that covers offering uncertain candidates in order to learn about them.
+- **Scope**: Includes epsilon-greedy, UCB and Thompson sampling, shared-feature bandits, the eligible set that bounds exploration and the propensities an explorer produces. Excludes the uniform random slice kept for measuring (`evaluation`).
+- **Aliases**: bandits
+- **Example**: [rec-exploration.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-exploration.md), exploration (Q6).
+- **Near miss**: Novelty and serendipity in a slate: about what a person finds new, so `selection`; exploration is about what the engine does not yet know.
+- **Kind**: thing
+- **Facet**: `area`
+- **Status**: candidate
+- **Warrant**: exploration 124 / 40; Thompson 100 / 25; bandit 377 / 48; agenda Q6
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+
+### values (`values`)
+
+- **Definition**: Values is an area of the engine that covers what the application wants beyond predicted engagement, and how it is traded against engagement.
+- **Scope**: Includes desirability providers, lambda, guardrails, editorial and rater input, and predicted satisfaction surveys. Excludes the law and safeguards that bind the engine (`governance`).
+- **Aliases**: objectives, value layer
+- **Example**: [rec-values-desirability.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-values-desirability.md), values beyond engagement (Q9).
+- **Near miss**: A hard rule that blocks unsuitable items for a child profile: a rule that binds, so `governance`; a weight that promotes worthwhile items is `values`.
+- **Kind**: thing
+- **Facet**: `area`
+- **Status**: candidate
+- **Warrant**: desirability 140 / 33; guardrail 25 / 10; lambda 101 / 16; agenda Q9
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+
+### evaluation (`evaluation`)
+
+- **Definition**: Evaluation is an area of the engine that covers telling whether a model or policy works.
+- **Scope**: Includes offline protocol and metrics, off-policy estimators, the uniform random slice, online and single-case designs, and simulators. Excludes the records evaluation reads (`records`).
+- **Aliases**: assessment of policies
+- **Example**: [rec-evaluation.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-evaluation.md), evaluating with tens of users (Q13).
+- **Near miss**: Logging propensities: needed for evaluation but it is about what is recorded, so `records`; the estimator that uses them is `evaluation`.
+- **Kind**: thing
+- **Facet**: `area`
+- **Status**: candidate
+- **Warrant**: off-policy 81 / 27; replay 104 / 28; simulator 58 / 25; agenda Q7, Q13
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+
+### records (`records`)
+
+- **Definition**: Records is an area of the engine that covers what is logged and in what format, and the datasets that hold such logs.
+- **Scope**: Includes decision, exposure and observation records, event and catalogue standards (xAPI, Caliper, CASE, Schema.org), and public interaction datasets. Excludes what the logged signals mean (`signals`).
+- **Aliases**: logging, data model
+- **Example**: [rec-standards.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-standards.md), event and content standards (Q12).
+- **Near miss**: A dataset's random exposures used to test an estimator: the result is `evaluation`; the dataset itself is `records`.
+- **Kind**: thing
+- **Facet**: `area`
+- **Status**: candidate
+- **Warrant**: propensity 146 / 41; xAPI 230 / 13; dataset 390 / 66; agenda Q12
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+
+### governance (`governance`)
+
+- **Definition**: Governance is an area of the engine that covers law, safeguards and privacy that bind what it may do.
+- **Scope**: Includes the ICO Children's code, profiling switches, data minimisation, retention and rules against features that make stopping hard. Excludes values the application chooses to promote (`values`).
+- **Aliases**: compliance, safeguards
+- **Example**: [rec-children-safeguards.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-children-safeguards.md), what binds a recommender used by children in the UK (Q14).
+- **Near miss**: A rest option that is always eligible: a safeguard, so `governance`, even though it is also a candidate in `selection`.
+- **Kind**: thing
+- **Facet**: `area`
+- **Status**: candidate
+- **Warrant**: Children's code or ICO 36 / 12; privacy 25 / 10; minimisation 22 / 13; agenda Q14
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+
+
+## Use values (`use`)
+
+### elearning (`elearning`)
+
+- **Definition**: Elearning is a use of the engine: choosing a learner's next activity, Flashtap first, and later which learning videos or books to offer.
+- **Scope**: Includes anything that would change Flashtap's choice of round, game, review or rest. Excludes the curriculum and learner models, which belong to the `learning` domain.
+- **Aliases**: learning, education
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/flashtap-next-activity.md), choosing Flashtap's next activity.
+- **Near miss**: A bandit tutor study with undergraduates: still `elearning`, because acting on it changes how a learner's next activity is chosen.
+- **Kind**: role
+- **Facet**: `use`
+- **Status**: candidate
+- **Warrant**: elearning 35 / 13; Flashtap 255 / 103
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+
+### media (`media`)
+
+- **Definition**: Media is a use of the engine: the video and audiobook libraries.
+- **Scope**: Includes rows, autoplay, resumption, watch time and listening time, and catalogue enrichment for films, series and books. Excludes the engine's general machinery when nothing in the item is specific to media (`any`).
+- **Aliases**: video, audiobooks
+- **Example**: [rec-item-representation.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-item-representation.md), item representation without tagging (Q4).
+- **Near miss**: A finding from YouTube about off-policy correction that the engine would use everywhere: `any`, though the evidence is from video.
+- **Kind**: role
+- **Facet**: `use`
+- **Status**: candidate
+- **Warrant**: video 266 / 71; audiobook 166 / 47
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+
+### any (`any`)
+
+- **Definition**: Any is a use value for an item that applies to the engine whatever the use.
+- **Scope**: Used only when acting on the item would change the engine in the same way for elearning and media. Not a catch-all for items whose use is unclear: those go to the facet's Unsorted list.
+- **Aliases**: general, all uses
+- **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), the decision engine.
+- **Near miss**: A finding from a news-click dataset: the evidence is from one platform, but if the item's claim is about the engine in general it is `any`.
+- **Kind**: role
+- **Facet**: `use`
+- **Status**: candidate
+- **Warrant**: the engine 0 (no single word; scope CQ3)
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+
+
+## Evidence values (`evidence`)
+
+### live test (`live-test`)
+
+- **Definition**: Live test is an evidence kind from an online experiment on a production platform.
+- **Scope**: Includes A/B tests and deployment buckets. The result is the authors' claim for their platform, population and metric. Excludes offline analyses of that platform's logs (`offline-data`).
+- **Aliases**: online A/B, industrial result
+- **Example**: [papers/zhao-2019-youtube-multitask/](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/papers/zhao-2019-youtube-multitask/), YouTube's live multitask test.
+- **Near miss**: Netflix's offline replay on its own logs: not a live test.
+- **Kind**: property
+- **Facet**: `evidence`
+- **Status**: candidate
+- **Warrant**: live A/B or A/B test 61 / 25
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 scope note (step 5).
+
+### offline data (`offline-data`)
+
+- **Definition**: Offline data is an evidence kind from offline results on logged or benchmark data, public or private.
+- **Scope**: Includes MovieLens, KuaiRand, MIND, Goodreads and UCI tasks, reproductions on them, and offline analyses of a platform's own logs (Bing cursor logs, Netflix replay). Excludes a live experiment on the platform (`live-test`).
+- **Aliases**: offline benchmark, public data, log analysis
+- **Example**: [papers/dacrema-2019-progress/](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/papers/dacrema-2019-progress/), the reproducibility study.
+- **Near miss**: A simulator built from a public dataset's statistics: `simulation`.
+- **Kind**: property
+- **Facet**: `evidence`
+- **Status**: candidate
+- **Warrant**: public dataset 14 / 12; dataset 390 / 66; step 5 (`t11`)
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+
+### small study (`small-study`)
+
+- **Definition**: Small study is an evidence kind from real people in a classroom, lab or small user study.
+- **Scope**: Includes tutoring and bandit studies with tens to hundreds of learners and user studies with a handful of people. Excludes surveys of many studies, which take the method of the studies they report.
+- **Aliases**: classroom study, user study
+- **Example**: [papers/clement-2015-bandits-its/](https://github.com/jburnhams/learning-research/tree/main/papers/clement-2015-bandits-its), bandit tutors with about 400 pupils (in learning-research).
+- **Near miss**: A live test with millions of users: `live-test`.
+- **Kind**: property
+- **Facet**: `evidence`
+- **Status**: candidate
+- **Warrant**: classroom, pupils or students 57 / 23
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+
+### simulation (`simulation`)
+
+- **Definition**: Simulation is an evidence kind from a simulator only.
+- **Scope**: Includes RecSim studies, synthetic users and our planned `flashtap engine simulate` runs once reported. Excludes proofs (`theory`).
+- **Aliases**: synthetic study
+- **Example**: [papers/ie-2019-recsim/](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/papers/ie-2019-recsim/), RecSim.
+- **Near miss**: A bound proved for an algorithm and then illustrated with a small simulation: the item's main support is `theory`.
+- **Kind**: property
+- **Facet**: `evidence`
+- **Status**: candidate
+- **Warrant**: simulation 61 / 27; simulator 58 / 25
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+
+### theory (`theory`)
+
+- **Definition**: Theory is an evidence kind from a proof, derivation or textbook argument.
+- **Scope**: Includes regret bounds, unbiasedness proofs, reward-shaping theorems and textbook definitions. Excludes descriptions without an argument (`account`).
+- **Aliases**: proof, analysis
+- **Example**: [papers/ng-1999-reward-shaping/](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/papers/ng-1999-reward-shaping/), potential-based shaping.
+- **Near miss**: A tutorial that only describes an algorithm: `account`.
+- **Kind**: property
+- **Facet**: `evidence`
+- **Status**: candidate
+- **Warrant**: theory, theorem or proof 81 / 30
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+
+### account (`account`)
+
+- **Definition**: Account is an evidence kind for a description, specification or position with no data.
+- **Scope**: Includes standards, engineering blog posts without numbers, library READMEs and position essays. Excludes our own proposals (`proposal`).
+- **Aliases**: description, position
+- **Example**: [specs/caliper/](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/specs/caliper/), the Caliper specification.
+- **Near miss**: An engineering post that reports a live result: `live-test`.
+- **Kind**: property
+- **Facet**: `evidence`
+- **Status**: candidate
+- **Warrant**: none counted (the word is ours; scope CQ2)
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+
+### proposal (`proposal`)
+
+- **Definition**: Proposal is an evidence kind for our own decision, experiment or open question, with no evidence of its own yet.
+- **Scope**: Includes For us items, design decisions, planned experiments and Open items in recommending-research. Excludes our corrections to a source, which take that source's evidence.
+- **Aliases**: our proposal, design decision
+- **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), the engine design.
+- **Near miss**: A correction to the framework read in a source: the evidence is the source's, not `proposal`.
+- **Kind**: property
+- **Facet**: `evidence`
+- **Status**: candidate
+- **Warrant**: proposal 15 / 8; the repo's For us and Open headings
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+
+## Kernel terms
+
+### catalogue item (`catalogue-item`)
+
+- **Definition**: Catalogue item is a stable piece of content or a template that the engine can offer, before any parameters are set.
+- **Scope**: Includes a film, an episode, an audiobook and a Flashtap game template. Excludes one parameterised offer of it (`activity`).
+- **Aliases**: item, title, template
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/inputs/framework-v0.1.md), §4.1 Item.
+- **Near miss**: `learning:item`, a single scored question a learner answers: a different concept, so this entry is not labelled plain "item".
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: item 832 / 103 (all senses); harvest set 1, homonym 6
+- **History**: 2026-11-30 added.
+
+### activity (`activity`)
+
+- **Definition**: Activity is an offer the engine could make a person now: a catalogue item with its parameters set, or rest.
+- **Scope**: Includes a video to play, a Flashtap round at a given difficulty step, a review and the rest or stop option. Bandit papers call it an arm, RL papers an action.
+- **Aliases**: arm, action, option
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/flashtap-next-activity.md), the loop, per decision.
+- **Near miss**: A catalogue item: the activity is one configured offer of it.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: activity 322 / 78; arm 90 / 22; harvest set 1
+- **History**: 2026-11-30 added.
+
+### candidate (`candidate`)
+
+- **Definition**: Candidate is an activity in the set the engine scores for one decision.
+- **Scope**: Includes activities from retrieval providers and Flashtap's feasible configurations. Excludes activities filtered out before scoring.
+- **Aliases**: retrieved item
+- **Example**: [rec-architecture.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-architecture.md), providers and ranker.
+- **Near miss**: An activity the domain marks ineligible: never a candidate for exploration or fallback.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: candidate 174 / 50; harvest set 1
+- **History**: 2026-11-30 added.
+
+### eligible set (`eligible-set`)
+
+- **Definition**: Eligible set is a set of the candidates that pass every hard rule for one decision, among which the policy and any explorer may choose.
+- **Scope**: Includes the domain's eligibility, prerequisites, target difficulty band and safety filters. Caution lives here, not in the explorer.
+- **Aliases**: eligible pool, suitable set
+- **Example**: [rec-exploration.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-exploration.md), caution lives in the eligible set.
+- **Near miss**: The uniform random slice's shortlist: a subset of the eligible set.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: eligible set 28 / 16
+- **History**: 2026-11-30 added.
+
+### person (`person`)
+
+- **Definition**: Person is an individual profile the engine recommends to.
+- **Scope**: Includes an adult viewer or listener and a child learner. Distinct from an account, a household and a device. For a child in Flashtap, the `learning` domain's `learner` names the same individual in its role as a learner.
+- **Aliases**: user, subject, profile
+- **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), D13 per-person offsets.
+- **Near miss**: An account shared by a household: several persons.
+- **Kind**: role
+- **Status**: candidate
+- **Warrant**: user 818 / 106; person 225 / 75; subject 39 / 14; harvest set 2, homonym 10
+- **History**: 2026-11-30 added.
+
+### desirability (`desirability`)
+
+- **Definition**: Desirability is a worth the application's domain assigns to an activity if it is meaningfully done, supplied to the engine rather than learned by it.
+- **Scope**: Includes the curriculum service's learning value and an editor's or rater's quality score. Excludes predicted engagement.
+- **Aliases**: D, domain value, benefit (in the framework's sense)
+- **Example**: [rec-values-desirability.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-values-desirability.md), desirability is a value made operational.
+- **Near miss**: Utility: the policy's combined score, of which desirability is one input.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: desirability 172 / 35; harvest set 3
+- **History**: 2026-11-30 added.
+
+### desirability provider (`desirability-provider`)
+
+- **Definition**: Desirability provider is a component, owned by a domain, that supplies desirability for each activity.
+- **Scope**: Includes Flashtap's curriculum service and an editorial or rater rubric for video.
+- **Aliases**: domain provider
+- **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), D21.
+- **Near miss**: An outcome model: predicts, does not value.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: desirability provider 10 / 6; curriculum service 67 / 40
+- **History**: 2026-11-30 added.
+
+### utility (`utility`)
+
+- **Definition**: Utility is a combined score from the policy for an activity, from which it chooses.
+- **Scope**: Includes the framework's R(u, a, c) of §7.2 and any lookahead term added to it.
+- **Aliases**: score, policy score, objective
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/flashtap-next-activity.md), score.
+- **Near miss**: Reward: what a learning algorithm is trained on, which may be one part of utility.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: utility 46 / 10; harvest set 3
+- **History**: 2026-11-30 added.
+
+### reward (`reward`)
+
+- **Definition**: Reward is a number that a learning algorithm such as a bandit is trained to increase.
+- **Scope**: Includes a bandit's reward and an RL reward. Never also the metric that judges the policy (as `voice:reward`).
+- **Aliases**: payoff
+- **Example**: [rec-outcomes.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-outcomes.md), never make an early proxy the reward.
+- **Near miss**: Desirability: supplied worth, which may enter the reward but is not learned from it.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: reward 280 / 55; `voice:reward`
+- **History**: 2026-11-30 added.
+
+### state value (`state-value`)
+
+- **Definition**: State value is an expected future utility from a person's state, V(s), as used in planning.
+- **Scope**: Includes the potential Φ(s) of potential-based shaping. Excludes the worth of one activity (`desirability`).
+- **Aliases**: V(s), value function, potential
+- **Example**: [rec-instrumental-value.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-instrumental-value.md), potential-based term.
+- **Near miss**: Values (public-service values): a different sense; see the `values` area.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: harvest homonym 1
+- **History**: 2026-11-30 added.
+
+### desirability weight (`desirability-weight`)
+
+- **Definition**: Desirability weight is a fixed number, lambda, that sets how strongly desirability pulls utility away from predicted engagement.
+- **Scope**: Set by the application per surface and changed only by a reviewed decision against guardrails.
+- **Aliases**: lambda, bias strength
+- **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), D16.
+- **Near miss**: An evidence weight: how much one observation counts.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: lambda 101 / 16
+- **History**: 2026-11-30 added.
+
+### guardrail (`guardrail`)
+
+- **Definition**: Guardrail is a named metric that a change to the policy may not lower by more than a stated amount.
+- **Scope**: Includes satisfaction, completion and sessions ended early.
+- **Aliases**: maximum allowable decrease
+- **Example**: [rec-values-desirability.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-values-desirability.md), fix lambda.
+- **Near miss**: A hard rule: blocks activities outright rather than limiting a metric.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: guardrail 25 / 10
+- **History**: 2026-11-30 added.
+
+### decision (`decision`)
+
+- **Definition**: Decision is an act of the engine choosing what to offer, with its eligible set, scores and propensities.
+- **Scope**: Includes a ranked row, a slate and one selected activity. Excludes what was then shown (`exposure`).
+- **Aliases**: recommendation
+- **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), D1.
+- **Near miss**: An exposure: a decision may produce several exposures, or none if nothing renders.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: decision 232 / 59; harvest set 4
+- **History**: 2026-11-30 added.
+
+### exposure (`exposure`)
+
+- **Definition**: Exposure is an activity rendered to a person, with its slot, position and visibility.
+- **Scope**: Includes impressions in a row and tiles on a choice screen. An exposure is not necessarily examined.
+- **Aliases**: impression, shown item
+- **Example**: [rec-implicit-signals.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-implicit-signals.md), negatives come only from rendered items.
+- **Near miss**: A candidate that was scored but not rendered: no exposure, and no evidence of anything.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: exposure or impression 243 / 52
+- **History**: 2026-11-30 added.
+
+### examination (`examination`)
+
+- **Definition**: Examination is a sign that a person actually looked at an exposure.
+- **Scope**: Includes hover, dwell and visible time. Excludes the choice itself.
+- **Aliases**: attention
+- **Example**: [rec-implicit-signals.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-implicit-signals.md), hover.
+- **Near miss**: An exposure below the fold: rendered, not examined.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: examination 83 / 22
+- **History**: 2026-11-30 added.
+
+### choice (`choice`)
+
+- **Definition**: Choice is a person's act of taking an activity from what was offered, including taking none.
+- **Scope**: Includes a tap on a game tile and pressing play. Excludes assigned and autoplayed starts.
+- **Aliases**: selection (by a person), pick
+- **Example**: [rec-slates.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-slates.md), choice model with a none option.
+- **Near miss**: Select mode: the engine choosing one activity, not the person.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: choice 428 / 87; harvest homonym 8
+- **History**: 2026-11-30 added.
+
+### presentation mode (`presentation-mode`)
+
+- **Definition**: Presentation mode is a property of how an activity reached the person: chosen by them, assigned, autoplayed, or mixed.
+- **Scope**: Independent of the selection mode (framework §8.2).
+- **Aliases**: presentation
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/inputs/framework-v0.1.md), §8.2.
+- **Near miss**: Selection mode: how many the engine picks, not how the person came to start.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: presentation 88 / 30; harvest set 8
+- **History**: 2026-11-30 added.
+
+### observation (`observation`)
+
+- **Definition**: Observation is a raw, immutable record of something that happened, as the app logged it.
+- **Scope**: Includes play, pause, answer, hint and heartbeat events. Excludes any interpretation of them (`evidence record`).
+- **Aliases**: event, signal
+- **Example**: [rec-standards.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-standards.md), source of truth.
+- **Near miss**: An xAPI statement: one export format for an observation.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: observation 75 / 25; harvest set 5
+- **History**: 2026-11-30 added.
+
+### evidence record (`evidence-record`)
+
+- **Definition**: Evidence record is a derived, weighted reading by the engine of one episode of observations: a preference sign, a confidence weight, exposure opportunity, intentionality and end reason.
+- **Scope**: One per episode, never one per raw event.
+- **Aliases**: evidence (framework §4.4)
+- **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), D7.
+- **Near miss**: Research evidence for a claim: the repo's other sense of "evidence", which this label avoids.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: evidence 220 / 67 (all senses); harvest homonym 5
+- **History**: 2026-11-30 added.
+
+### outcome (`outcome`)
+
+- **Definition**: Outcome is a registered result of an exposure, with a population, window, units and maturity rule.
+- **Scope**: Includes acceptance, fulfilment, return and next-session first-try accuracy. An outcome not yet mature is pending, not negative.
+- **Aliases**: result, label
+- **Example**: [rec-outcomes.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-outcomes.md), an outcome registry.
+- **Near miss**: An observation: raw; an outcome is defined over observations.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: outcome 270 / 64
+- **History**: 2026-11-30 added.
+
+### engagement (`engagement`)
+
+- **Definition**: Engagement is a person's taking up and continuing an activity, as behaviour shows it.
+- **Scope**: Includes starting, watching, listening and choosing to continue. Excludes whether it was worthwhile (`satisfaction`, `desirability`).
+- **Aliases**: consumption
+- **Example**: [rec-elearning.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-elearning.md), engagement is acceptance and a guardrail.
+- **Near miss**: Fulfilment: how far the activity's own target was met.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: engagement 209 / 47; harvest set 6
+- **History**: 2026-11-30 added.
+
+### fulfilment (`fulfilment`)
+
+- **Definition**: Fulfilment is a measure of how far a taken activity met its own target, as the domain defines it.
+- **Scope**: Includes finishing a film, finishing a book and meaningful participation in a round. Completion is one measure of it.
+- **Aliases**: completion, meaningful participation
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/inputs/framework-v0.1.md), §7.2 F.
+- **Near miss**: Engagement: a long session can engage without fulfilling.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: fulfilment 30 / 10
+- **History**: 2026-11-30 added.
+
+### satisfaction (`satisfaction`)
+
+- **Definition**: Satisfaction is an adult's own judgement that time on an activity was worth it.
+- **Scope**: Includes "worth your time?" answers and a model that predicts them. Never asked of a child.
+- **Aliases**: valued time, worthwhile engagement
+- **Example**: [rec-values-desirability.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-values-desirability.md), ask a little, predict the rest.
+- **Near miss**: Engagement: behaviour, not a judgement.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: satisfaction 70 / 21
+- **History**: 2026-11-30 added.
+
+### preference (`preference`)
+
+- **Definition**: Preference is a person's tendency to like and choose some activities over others.
+- **Scope**: Includes affinity for entities, mechanics and themes. Excludes desirability.
+- **Aliases**: affinity, interest, taste
+- **Example**: [rec-implicit-signals.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-implicit-signals.md), preference sign.
+- **Near miss**: Confidence weight: how sure we are of a preference, not the preference.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: preference or affinity 160 / 53; harvest set 7
+- **History**: 2026-11-30 added.
+
+### ranking (`ranking`)
+
+- **Definition**: Ranking is a selection mode that orders many activities for a person to browse.
+- **Scope**: Includes search results and long rows.
+- **Aliases**: rank mode
+- **Example**: [rec-architecture.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-architecture.md), ranker.
+- **Near miss**: Slate: a small set scored as a whole.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: rank 534 / 76; harvest set 8
+- **History**: 2026-11-30 added.
+
+### slate (`slate`)
+
+- **Definition**: Slate is a small set of activities shown together for one choice and scored as a whole, with a none option.
+- **Scope**: Includes Flashtap's two- or three-game choice screen and a short row.
+- **Aliases**: choice set
+- **Example**: [rec-slates.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-slates.md), building a slate.
+- **Near miss**: A ranking: items scored one by one.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: slate 308 / 57
+- **History**: 2026-11-30 added.
+
+### select mode (`select-mode`)
+
+- **Definition**: Select mode is a selection mode in which the engine picks one activity to start.
+- **Scope**: Includes choosing Flashtap's next round.
+- **Aliases**: single selection
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/flashtap-next-activity.md), select mode.
+- **Near miss**: Choice: the person picking, not the engine.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: select 33 / 12; harvest homonym 8
+- **History**: 2026-11-30 added.
+
+### sequence mode (`sequence-mode`)
+
+- **Definition**: Sequence mode is a selection mode in which the engine scores an activity by what it makes possible next, and replans after each outcome.
+- **Scope**: Includes lookahead and potential-based terms.
+- **Aliases**: planning mode
+- **Example**: [rec-instrumental-value.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-instrumental-value.md), default for select and slate.
+- **Near miss**: A playlist: a fixed order, not replanned.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: sequence 86 / 33
+- **History**: 2026-11-30 added.
+
+### propensity (`propensity`)
+
+- **Definition**: Propensity is a probability with which the policy showed an activity at a decision, logged at that time.
+- **Scope**: Includes the inclusion probability of each slot in a slate.
+- **Aliases**: logging probability, inclusion probability
+- **Example**: [rec-counterfactual-evaluation.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-counterfactual-evaluation.md), log every decision.
+- **Near miss**: Confidence weight: about evidence, not about the policy.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: propensity 146 / 41; harvest set 9
+- **History**: 2026-11-30 added.
+
+### confidence weight (`confidence-weight`)
+
+- **Definition**: Confidence weight is a measure of how much one evidence record counts, set by count, duration and context, separate from its sign.
+- **Scope**: Includes Hu et al.'s confidence and autoplay discounts.
+- **Aliases**: confidence, evidence weight
+- **Example**: [rec-implicit-signals.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-implicit-signals.md), sign and weight.
+- **Near miss**: Predictive uncertainty: about a model's estimate, not one record.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: confidence 79 / 32
+- **History**: 2026-11-30 added.
+
+### predictive uncertainty (`predictive-uncertainty`)
+
+- **Definition**: Predictive uncertainty is a measure of how unsure a model is of an outcome for a person and activity, as a posterior spread.
+- **Scope**: Drives Thompson sampling.
+- **Aliases**: uncertainty, posterior variance
+- **Example**: [rec-exploration.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-exploration.md), linear Thompson sampling.
+- **Near miss**: Propensity: about the logging policy, not the model.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: uncertain 56 / 15
+- **History**: 2026-11-30 added.
+
+### novelty (`novelty`)
+
+- **Definition**: Novelty is a measure of how new an activity is to a person.
+- **Scope**: Includes unseen entities and mechanics.
+- **Aliases**: newness
+- **Example**: [rec-slates.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-slates.md), diversity.
+- **Near miss**: Exploration: new to the engine's knowledge, not to the person.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: novelty 64 / 14; harvest set 10
+- **History**: 2026-11-30 added.
+
+### serendipity (`serendipity`)
+
+- **Definition**: Serendipity is an activity that is both unexpected for a person and liked by them.
+- **Scope**: Not a reward term until a proxy has been checked against what people report.
+- **Aliases**: pleasant surprise
+- **Example**: [rec-slates.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-slates.md), serendipity.
+- **Near miss**: Novelty: new but not necessarily liked.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: serendipity 41 / 11
+- **History**: 2026-11-30 added.
+
+### policy (`policy`)
+
+- **Definition**: Policy is a rule the engine uses for turning candidates, predictions and desirability into a decision.
+- **Scope**: Includes the fixed scoring rule and an explorer. A privacy or editorial policy is a different sense; RL's policy is the same idea in planning.
+- **Aliases**: recommendation policy, decision rule
+- **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), D16, D17.
+- **Near miss**: A policy preset: one named configuration of a policy.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: policy 445 / 57; harvest homonym 4
+- **History**: 2026-11-30 added.
+
+### logging policy (`logging-policy`)
+
+- **Definition**: Logging policy is a policy that produced a set of logs, whose propensities an off-policy estimate needs.
+- **Scope**: Includes the production policy whose decisions fill the log, including any random slice.
+- **Aliases**: behaviour policy
+- **Example**: [rec-counterfactual-evaluation.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-counterfactual-evaluation.md), estimators.
+- **Near miss**: The target policy: the one being evaluated from those logs.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: logging policy 13 / 5
+- **History**: 2026-11-30 added.
+
+### uniform random slice (`uniform-random-slice`)
+
+- **Definition**: Uniform random slice is a fixed share of decisions on which the engine picks uniformly among a safe shortlist of the eligible set, flagged in the log, for measurement only.
+- **Scope**: Kept apart from the explorer.
+- **Aliases**: random share, random rounds
+- **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), D2.
+- **Near miss**: Exploration: aims to learn and choose well, not to measure.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: random slice or share 31 / 17
+- **History**: 2026-11-30 added.
+
+### prediction calibration (`prediction-calibration`)
+
+- **Definition**: Prediction calibration is an agreement between predicted probabilities and observed frequencies.
+- **Scope**: Includes reliability curves and expected calibration error; needed before an outcome enters utility.
+- **Aliases**: calibration (of a model)
+- **Example**: [rec-small-data-models.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-small-data-models.md), calibrated challengers.
+- **Near miss**: Interest calibration: the other sense of calibration.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: calibration 131 / 33 (both senses); harvest homonym 9
+- **History**: 2026-11-30 added.
+
+### interest calibration (`interest-calibration`)
+
+- **Definition**: Interest calibration is a property of recommending in the proportions of a person's interests (Steck 2018).
+- **Scope**: Includes Steck's calibrated re-ranking of a row.
+- **Aliases**: calibrated recommendations
+- **Example**: [rec-slates.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-slates.md), calibration.
+- **Near miss**: Prediction calibration.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: harvest homonym 9
+- **History**: 2026-11-30 added.
+
+### implicit feedback (`implicit-feedback`)
+
+- **Definition**: Implicit feedback is a kind of behaviour from which preference is inferred without asking.
+- **Scope**: Includes plays, skips, completions and hovers. Feedback to a learner after an answer is `learning`'s sense.
+- **Aliases**: implicit signal
+- **Example**: [rec-implicit-signals.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-implicit-signals.md), Q2.
+- **Near miss**: Explicit feedback: ratings, saves and stated aims.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: implicit feedback 29 / 17; harvest homonym 11
+- **History**: 2026-11-30 added.
+
+### instrumental value (`instrumental-value`)
+
+- **Definition**: Instrumental value is a worth of an activity through what it makes possible next, not through itself.
+- **Scope**: Includes an easy familiar game that raises the chance of success on the next target.
+- **Aliases**: future gain, recovery value
+- **Example**: [rec-instrumental-value.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-instrumental-value.md), Q10.
+- **Near miss**: Desirability: worth of the activity itself.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: instrumental 23 / 12
+- **History**: 2026-11-30 added.
+
+### rest option (`rest-option`)
+
+- **Definition**: Rest option is an activity of stopping or pausing, always in the eligible set for a child and offered neutrally.
+- **Scope**: Includes stopping, pausing and asking a grown-up.
+- **Aliases**: stop, no action, none
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/flashtap-next-activity.md), F4.
+- **Near miss**: The none option on a slate: the person declines all; rest is offered as an activity.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: rest 59 / 28
+- **History**: 2026-11-30 added.
