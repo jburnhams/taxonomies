@@ -2,6 +2,17 @@
 
 ## 2026-11-30
 
+**Round 1 results and round 2 kit (branch `claude/project-thread-8papnr`).** Three raters ran on omarchy (Claude Opus
+5.5, GPT-6.2-Astra, Gemini 3.8 Flash on the paid key by Jonathan's choice). J23 passes: Fleiss' κ `task` 0.83,
+`grounding` 0.78, `evidence` 0.66. The name test passes at 92%.
+- `rounds/round-1/`: answers, raw replies, name-test guesses and `kappa.txt` (run on omarchy); `results.md` and
+  `name-test/results.md` **new**.
+- `glossary.md`: relabel `account` → "description only", `records` → "storage", `real-photos` → "real degraded
+  photos", `hallucination` → "false detail" (IDs kept); scope notes on `evaluation`, `none`, `account`, `proposal`,
+  `theory`. Label choices 6, 8 and 9 rewritten.
+- `facets.md`: round 1 summary.
+- `rounds/round-2/` **new**: held-out items `h01`-`h50`, prompts with the new rules, name test of all 53 labels.
+
 **Round 1 kit (branch `claude/project-thread-8papnr`).** Jonathan agreed (2026-11-30) that item text from
 visual-research may be copied here, as for `learning` and `recommending`. Process steps 7 and 8.
 - `rounds/round-1/` **new**: `items.csv` (`r01`-`r50`), `make_prompts.py`, three shuffled rater prompts, the name
