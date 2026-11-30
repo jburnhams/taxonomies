@@ -1,0 +1,18 @@
+$ R=domains/recommending/rounds/round-3/answers
+
+$ python3 tools/kappa.py $R/{claude,openai,gemini}.csv
+raters: claude, openai, gemini; items compared: 24
+
+| Facet | Unanimous | Fleiss' kappa | claude-openai | claude-gemini | openai-gemini |
+|---|---|---|---|---|---|
+| area | 88% | 0.90 | 0.95 | 0.85 | 0.90 |
+| use | 88% | 0.84 | 0.76 | 0.91 | 0.84 |
+| evidence | 100% | 1.00 | 1.00 | 1.00 | 1.00 |
+
+Not unanimous (claude / openai / gemini); majority value, or SPLIT when none (M5):
+- `p02` area: exploration / exploration / planning -> exploration
+- `p08` area: planning / selection / selection -> selection
+- `p17` area: selection / selection / planning -> selection
+- `p18` use: any / media / any -> any
+- `p20` use: elearning / any / any -> any
+- `p22` use: any / media / any -> any

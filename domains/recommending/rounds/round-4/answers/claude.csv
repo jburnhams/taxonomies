@@ -1,0 +1,5 @@
+id,area,use,evidence,note
+v01,exploration,elearning,offline-data,"unsure: a bandit rewarded by skill gain, which leans towards planning"
+v02,selection,elearning,small-study,"unsure: difficulty targeting as a scoring rule, which could be read as planning"
+v03,evaluation,any,simulation,"adaptive assignment in small experiments applies to any use with few users"
+v04,exploration,elearning,small-study,"unsure: ZPDES is a bandit, though the result is about the learner's progression (planning)"

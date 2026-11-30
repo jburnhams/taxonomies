@@ -1,0 +1,5 @@
+id,item,from
+v01,"[Educational recommenders and the next activity (Q11) / Evidence] On ASSISTments logs, linear Thompson sampling rewarded by each exercise's BKT skill gain reached a mean reward of 0.198, against 0.172 for plain Thompson sampling.",rec-elearning.md
+v02,"[Educational recommenders and the next activity (Q11) / Evidence] 215 undergraduates practised 80 French verb items at a predicted success rate in one of five bands between 0.4 and 0.9, or a random mix; the band had no significant effect on learning or on motivation after the session.",rec-elearning.md
+v03,"[Evaluating with tens of users (Q13) / Evidence] In simulated experiments with two equal conditions, assigning students by Thompson sampling found a significant difference 9.4% of the time, against 5.0% under uniform assignment.",rec-evaluation.md
+v04,"[Educational recommenders and the next activity (Q11) / Evidence] With about 400 pupils in 11 schools, ZPDES and RiARiT both reached harder money exercises sooner than the expert sequence, in a single session.",rec-elearning.md

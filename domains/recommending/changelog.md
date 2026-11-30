@@ -2,6 +2,25 @@
 
 ## 2026-11-30
 
+**Round 4 results updated with Codex (branch `claude/project-thread-118554`).** `rounds/round-4/results.md`: the openai judge and rater columns are added. Every outcome holds. `w13` is off the shortlist (two judges found it not faithful).
+
+**Codex pass 2 and round 4 run (branch `claude/project-thread-118554`).** Jonathan asked to try Codex again and its limit had cleared: GPT-6.2-Astra (`codex exec`, effort high) wrote `probes/judgements/openai-2.csv` and `rounds/round-4/answers/openai.csv` with raw files, first run, no re-runs. It judged `w13` not faithful (says the passage does not mention students); its round-4 sorts put `v02` and `v04` on `small-study`. `results.md` not rescored.
+
+**Round 4 scored: `small-study` filled (branch `claude/project-thread-118554`).** `rounds/round-4/results.md` **new**. `w09` and `w12` made the shortlist and landed on `small-study`, so it has 6 items. Codex was at its usage limit, but its answer cannot change any outcome that decides whether a value is filled. Every value now has five or more items, and stage 1 is ready for adoption.
+
+**Judges pass 2 and round 4 run, two of three (branch `claude/project-thread-118554`).** Claude Opus 5.5 (`claude -p`) and Gemini 3.8 Flash (strata-models, paid key after the free key's 503; Antigravity still out of quota) judged w09, w12-w14 (`probes/judgements/<judge>-2.csv`) and sorted v01-v04 (`rounds/round-4/answers/`). Codex (GPT-6.2-Astra) did not run: the ChatGPT plan's usage limit is reached until 2026-12-03 08:09. Not yet scored.
+
+**Round 3 scored; round 4 kit (branch `claude/project-thread-118554`).**
+- `rounds/round-3/results.md` **new**. Nine drafts made the shortlist, and every shortlisted probe landed where it was written to. `records` is filled (8 across rounds 1-3). `small-study` has 4.
+- `probes/revised.csv`, `probes/judge-prompt-2.md` and `probes/round-4-key.csv` **new**. Four drafts are fixed, for faithfulness to their passages.
+- `rounds/round-4/` **new**: 4 items, with prompts at seeds 141-143.
+
+**Probe judges and round 3 run (branch `claude/project-thread-118554`).** Jonathan said to continue. The three round-2 raters (Claude Opus 5.5 by `claude -p`, GPT-6.2-Astra by `codex exec`, Gemini 3.8 Flash through strata-models, Antigravity still out of quota) judged the 16 drafts (`probes/judgements/`) and sorted p01-p24 (`rounds/round-3/answers/`, `kappa.txt`); Gemini's round-3 run was repeated with a 64k token cap after the 32k one ran out. Not yet scored against the shortlist rule.
+
+**Probe items and round 3 kit (branch `claude/project-thread-118554`).** Jonathan asked to continue to the probe round. The new files are:
+- `probes/`: `quote.py`, `quoted.csv` (8 new items since `1b3f3bd`), `drafts.csv` (16 drafts for `records` and `small-study`, half near misses), `make_judge_prompt.py`, `judge-prompt.md`, `round-3-key.csv` and `README.md` (with the shortlist rule fixed in advance).
+- `rounds/round-3/`: the 24 items shuffled as `p01`-`p24`, prompts (seeds 131-133) and `README.md`.
+
 **Round 2 scored: J23 and T9 pass (branch `claude/project-thread-118554`).**
 - `rounds/round-2/results.md` **new**: Fleiss' κ area 0.89, use 0.76, evidence 0.81; `h27` evidence Unsorted; across both rounds `records` (3) and `small-study` (2) are under five (M3).
 - `rounds/round-2/name-test/results.md` **new**: 54 of 61 labels pass (89%).
