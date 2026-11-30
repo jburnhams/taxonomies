@@ -4,6 +4,8 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-30
 
+**Recommending round 4 scored (branch `claude/project-thread-118554`).** `small-study` is filled; stage 1 meets J23, T9 and M3 and is ready for Jonathan to adopt. See `domains/recommending/changelog.md`.
+
 **Recommending judges pass 2 and round 4 run (branch `claude/project-thread-118554`).** Claude and Gemini only; Codex is at its usage limit until 2026-12-03. Not yet scored. See `domains/recommending/changelog.md`.
 
 **Recommending round 3 scored (branch `claude/project-thread-118554`).** `records` is filled; `small-study` is one short, so four revised probes go to round 4. See `domains/recommending/changelog.md`.
