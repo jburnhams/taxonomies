@@ -1,0 +1,67 @@
+$ R=domains/recommending/rounds/round-2/answers
+
+$ python3 tools/kappa.py $R/{claude,openai,gemini}.csv
+raters: claude, openai, gemini; items compared: 50
+
+| Facet | Unanimous | Fleiss' kappa | claude-openai | claude-gemini | openai-gemini |
+|---|---|---|---|---|---|
+| area | 86% | 0.89 | 0.86 | 0.93 | 0.88 |
+| use | 82% | 0.76 | 0.78 | 0.79 | 0.72 |
+| evidence | 82% | 0.81 | 0.88 | 0.76 | 0.78 |
+
+Not unanimous (claude / openai / gemini); majority value, or SPLIT when none (M5):
+- `h11` area: selection / prediction / selection -> selection
+- `h21` area: prediction / representation / representation -> representation
+- `h30` area: planning / evaluation / planning -> planning
+- `h35` area: planning / selection / selection -> selection
+- `h39` area: signals / prediction / signals -> signals
+- `h42` area: selection / evaluation / selection -> selection
+- `h49` area: planning / planning / selection -> planning
+- `h07` use: any / media / any -> any
+- `h12` use: media / media / any -> media
+- `h13` use: any / elearning / any -> any
+- `h18` use: media / any / any -> any
+- `h26` use: any / media / any -> any
+- `h32` use: media / any / any -> any
+- `h45` use: elearning / elearning / any -> elearning
+- `h46` use: any / media / any -> any
+- `h47` use: media / media / any -> media
+- `h04` evidence: live-test / live-test / offline-data -> live-test
+- `h24` evidence: live-test / live-test / proposal -> live-test
+- `h27` evidence: live-test / account / offline-data -> SPLIT
+- `h36` evidence: live-test / live-test / offline-data -> live-test
+- `h43` evidence: simulation / offline-data / simulation -> simulation
+- `h44` evidence: offline-data / account / account -> account
+- `h45` evidence: small-study / small-study / offline-data -> small-study
+- `h48` evidence: simulation / simulation / account -> simulation
+- `h49` evidence: live-test / offline-data / offline-data -> offline-data
+
+$ python3 tools/kappa.py $R/{openai,gemini}.csv --ref $R/claude.csv
+raters: openai, gemini; items compared: 50
+
+| Facet | Agreement | Cohen's kappa |
+|---|---|---|
+| area | 90% | 0.88 |
+| use | 86% | 0.72 |
+| evidence | 86% | 0.78 |
+
+Disagreements (openai / gemini):
+- `h11` area: prediction / selection
+- `h30` area: evaluation / planning
+- `h39` area: prediction / signals
+- `h42` area: evaluation / selection
+- `h49` area: planning / selection
+- `h07` use: media / any
+- `h12` use: media / any
+- `h13` use: elearning / any
+- `h26` use: media / any
+- `h45` use: elearning / any
+- `h46` use: media / any
+- `h47` use: media / any
+- `h04` evidence: live-test / offline-data
+- `h24` evidence: live-test / proposal
+- `h27` evidence: account / offline-data
+- `h36` evidence: live-test / offline-data
+- `h43` evidence: offline-data / simulation
+- `h45` evidence: small-study / offline-data
+- `h48` evidence: simulation / account

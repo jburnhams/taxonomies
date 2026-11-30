@@ -1,0 +1,71 @@
+# Name test: openai guesses
+
+- **CLI**: codex-cli 0.172.0, `codex exec --skip-git-repo-check --sandbox read-only --ephemeral --ignore-user-config --ignore-rules -m gpt-6.2-astra -c model_reasoning_effort=high -c web_search=disabled --json -o answer -`, prompt on stdin.
+- **Model**: `gpt-6.2-astra`, reasoning effort high. Read-only sandbox, user config and MCP servers not loaded, web search off; the event log shows no tool calls.
+- **Run**: 2026-11-30T11:23:01Z to 2026-11-30T11:23:41Z (UTC), 40 s. Tokens: 18930 in, 1196 out (0 reasoning), on the ChatGPT plan.
+- **Not removable**: Codex's own system prompt, and the user's global `~/.codex/AGENTS.md` (about this machine's repos, nothing about taxonomies).
+- Prompt: the whole of `prompt.md` (kit commit `1868d58`, 61 labels), copied alone, read-only, into a fresh empty directory and run from there, as the only input, in a session separate from the rating runs. API keys removed from the environment (billed to the plan).
+
+## Reply (verbatim)
+
+- activity: Something the person can do, such as watch a video, listen to an audiobook or practise a skill.
+- any use: The claim or method applies across all three uses of the engine.
+- behaviour policy: The rule the engine used to choose what to show when it collected the data.
+- candidate: An activity the engine is considering for its next recommendation.
+- catalogue item: A particular entry in the library of videos, audiobooks or learning materials.
+- compliance: The extent to which a person follows the engine’s recommendation.
+- decision: One occasion when the engine chooses what to recommend to a person.
+- descriptive account: An explanation of how recommendations or people’s responses work, based on what has been observed.
+- desirability: How much the application wants a person to do a particular activity.
+- desirability provider: The person, rule or system that tells the engine how desirable each activity is.
+- desirability weight: A setting that controls how much the application’s desirability score influences a recommendation.
+- elearning: The use in which the engine chooses which learning activity a child sees next.
+- eligible set: All activities the engine is allowed to recommend to this person at this moment.
+- engagement: Whether and how much a person takes part in an activity, such as starting a video and continuing to watch.
+- evaluation: An assessment of how well the engine’s recommendations meet the intended goals.
+- evidence weight: How much a piece of evidence counts towards a conclusion.
+- examination: Whether the person actually noticed or looked at a recommendation they were shown.
+- exploration: Showing an activity the engine knows less about to learn how the person responds.
+- exposure: An occasion when the engine presents a recommendation where the person has a chance to see it.
+- formal argument: A conclusion derived from explicit assumptions using logic or mathematics.
+- fulfilment: The extent to which doing the activity achieves the purpose for which it was recommended.
+- guardrail metric: A measure monitored to catch unacceptable side effects, such as children abandoning a session more often.
+- implicit feedback: Behaviour, such as skipping or replaying an item, from which the engine infers a response.
+- instrumental value: The value of an activity because it helps bring about a later result, such as preparing a child for a harder lesson.
+- interest calibration: How closely the mix of recommendations reflects the person’s interests.
+- live test: A trial in which real people receive recommendations from the engine and their responses are measured.
+- measurement slice: A subset of observations, such as first sessions or audiobook recommendations, for which a measure is calculated separately.
+- media use: The video and audiobook cases, where a person chooses something to watch or listen to.
+- novelty: How unfamiliar a recommended activity is to the person.
+- offline data: Previously collected records that can be analysed without changing what anyone is currently shown.
+- our proposal: An idea or design the repo’s authors put forward for this engine.
+- outcome: What actually happens after a recommendation, such as a person finishing a video or a child mastering a skill.
+- person: The individual whose behaviour the engine learns from and whose next activity it tries to influence.
+- person's choice: What the individual actually decides to do after seeing the available options.
+- planning: Choosing what to recommend now while considering how it might affect later activities and outcomes.
+- policy: The rule that maps what the engine knows at a given moment to what it recommends.
+- prediction: An estimate of what the person will do or what will happen if a particular activity is recommended.
+- prediction calibration: How closely predicted probabilities match observed frequencies, such as whether about half the activities given a 50% chance of a start actually get started.
+- predictive uncertainty: How unsure the engine is about its forecast of the person’s response.
+- preference: What a person tends to favour when choosing among activities.
+- preference reading: An interpretation of what an observed choice or behaviour suggests the person prefers.
+- propensity: The probability that the policy would show a particular recommendation given what it knew at the time.
+- ranking: The order in which the engine places candidate activities according to their scores.
+- raw event: A single logged occurrence, such as a play, pause or skip, before the engine interprets it.
+- records: The stored history of what the engine showed, under what circumstances and what happened afterwards.
+- representation: The features the engine uses to describe a person, an activity or the current situation.
+- rest option: The option to take a break or end the session.
+- reward: A numerical score assigned to what happened after a recommendation and used to guide learning.
+- satisfaction: How pleased the person is with the activity or the experience of doing it.
+- selection: The engine’s act of choosing which candidate or candidates to present.
+- sequence mode: A way of recommending activities as an ordered series in which earlier choices affect what comes next.
+- serendipity: A recommendation the person would not have expected but is glad to discover.
+- signals: Observations the engine uses as clues about the person’s interests or the effects of a recommendation.
+- simulation: A test that models how people might respond to recommendations so the engine can be studied under controlled conditions.
+- single pick: A recommendation consisting of one activity.
+- slate: A group of activities presented together for the person to choose from.
+- small study: A limited empirical investigation, perhaps involving a few people or sessions, used as evidence.
+- start mode: How an activity begins, such as whether the person presses play or the application starts it automatically.
+- state value: The expected total future reward from the current situation if the engine follows a particular policy.
+- utility: An overall score for how worthwhile a possible recommendation is under the engine’s objectives.
+- values: The goals the application is designed to promote, such as helping a child learn.
