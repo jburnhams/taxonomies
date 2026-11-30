@@ -33,6 +33,7 @@ Each row gives the recommendation, the stored source it rests on (paths are in
 | J29 | Approving breaking operations (R4, R5) | **An agent approves rename, merge, deprecate; split, move or boundary change of an approved facet value needs a round on that facet first**; every breaking operation in an in-use domain named for Jonathan's veto | same | R5; spec G4, G5 when folded in |
 | J30 | Glossary versions for clients (R6) | **Changelog dates**; breaking lines end `Breaking: ...`; domain repos catch up at their next pass (amends G6 across repos) | same | R6; spec §6, G6, T12 when folded in |
 | J31 | When intake runs (R7) | **At each review, at the start of any thread on a domain, and a weekly scheduled task on Tuesday mornings** | same | R7; the scheduled task in the Taxonomies project |
+| J35 | Does warrant (how often docs use a word) decide a label when the word is ambiguous? | **No.** "The taxonomy process shouldn't overweight bad terms just because docs already say it" (2026-11-30, on request #49, where "pin" was proposed over "content-bound approval" while admitting its other senses) | the frequent word, with its other senses in a near miss | spec N2; growth R3; `domains/prompts/glossary.md` J8 item 10 |
 | J32 | The client `CLAUDE.md` lines | **Keep as merged** (look up, request on a miss, clarify or change, catch up each pass), with the request now an issue | same | prompts and ux-research `CLAUDE.md` |
 
 ## Proposed 2026-11-26 (prompts domain, method v1.1)

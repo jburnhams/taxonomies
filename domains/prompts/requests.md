@@ -16,6 +16,42 @@ answers back to the asker. Nothing here is deleted.
 
 ## Requests
 
+### workflow script (`issue-51`)
+
+- **Ask**: new
+- **Concept**: A workflow script is a program, usually written by the model and approved before it runs, that starts agents, waits for them and combines their schema-checked results in code instead of in the model's turns.
+- **Looked at**: `term.py lookup prompts "workflow script that orchestrates agents"` and `"code mode script calls tools"`: closest are `agent`, `agent-sdk` (a library, not a run-time script) and `tool` (whose scope includes code mode, where a script calls tools, not agents). The coordination area has no stage yet; swarm, topology, fan-out and board (#23-#26) are in the backlog, and this is the code-side shape of fan-out.
+- **Example**: `agent-swarms.md` §8a (Claude Code's Workflow tool, Antigravity's Dynamic Workflows) and §8e on prompts branch claude/project-thread-1jmpln (OpenCode Code Mode `agent()` and `llm()`).
+- **Warrant**: Workflow tool, Dynamic Workflows or Code Mode: 146 hits in 43 files at prompts be0fd92 (Code Mode also covers tool-calling scripts). Three harnesses ship it: Claude Code, Antigravity, OpenCode.
+- **Asked**: Weekly research pass 2026-11-30, prompts branch claude/project-thread-1jmpln (PR #56), after Jonathan asked to check the taxonomy for new terms.
+- **From**: [#51](https://github.com/jburnhams/taxonomies/issues/51)
+- **Outcome**: backlog (R3). The coordination area has no stage yet, so this is an open row in [`backlog.md`](./backlog.md), next to fan-out (#25), whose code-side form it is. Keep writing "workflow script" meanwhile (growth loop step 2). For the stage: a Code Mode script that calls tools rather than agents is the same shape in the tool use area, so the stage should decide whether one term covers both or the agent-starting kind is its own.
+- **Answered**: 2026-11-30, Claude (by-hand intake in the Taxonomies project, asked by Jonathan)
+
+### shadow mode (`issue-50`)
+
+- **Ask**: new
+- **Concept**: A shadow mode is a way of running a check, selector or second model beside the live path, recording what it would have decided without letting it change the outcome, so it can be judged before it is switched on.
+- **Looked at**: `term.py lookup prompts "shadow mode evaluation of a check"`: closest are `eval` (a set of tasks with scoring, offline; a shadow runs on live traffic) and `rule` (a decider). Neither names running a decider without effect.
+- **Example**: `agent-design/context-files.md` §12 rule 4 (Codex's eleven skill selectors "all running in shadow mode without changing what the model sees"); prompts `sources.md` "weekly pass (read 2026-11-30)" (Codex Guardian V3 shadow intake #63949, #64187, shadow board cap #64166, while Guardian V2 decides).
+- **Warrant**: `shadow` 74 hits in 26 files at prompts be0fd92 (most in this sense). Sources: Codex Guardian V3, Codex skill selection, plus the eval docs' shadow scoring.
+- **Asked**: Weekly research pass 2026-11-30, prompts branch claude/project-thread-1jmpln (PR #56), after Jonathan asked to check the taxonomy for new terms.
+- **From**: [#50](https://github.com/jburnhams/taxonomies/issues/50)
+- **Outcome**: backlog (R3). A shadow run decides nothing (it neither gates nor asks, so it has no stage-3 `response` value); what it is for is judging a decider on live traffic before switching it on, which belongs to verification or operations, and neither has a stage. Open row in [`backlog.md`](./backlog.md). Keep writing "shadow mode" meanwhile; the stage that takes it should check the label against J8 item 8 ("mode" alone is a homonym; "shadow run" is the alternative).
+- **Answered**: 2026-11-30, Claude (by-hand intake in the Taxonomies project, asked by Jonathan)
+
+### pin (`issue-49`)
+
+- **Ask**: new
+- **Concept**: A pin is an approval that is bound to the exact content it approved, by digest, so any change to that content revokes it or refuses the run.
+- **Looked at**: `term.py lookup prompts "content-bound approval"` and `"skill pin digest"`: closest are `approval` (allows an action before it runs; says nothing about binding to content or lapsing when content changes) and `write-gate` (memory writes only). Neither covers a publish-time digest that later runs are checked against.
+- **Example**: https://github.com/jburnhams/prompts/blob/claude/project-thread-1jmpln/agent-design/keel/tools-and-agents.md (§4a tool snapshots pinned at publish, `tools_drift`; §4f skills pinned by `resources_digest`, `skills_drift`); https://github.com/jburnhams/prompts/blob/claude/project-thread-1jmpln/mcp-skills.md §2 item 7 (SEP-2640 "content-bound approval") and §4 (OpenCode approves `<id>@<version>`); `agent-content-provenance.md` §6b (Codex plugin hook approval carries a hash of the plugin's contents).
+- **Warrant**: `pin(s|ned|ning)` 221 hits in 69 files at prompts be0fd92 (not all in this sense); content-bound or per-version approval 14 hits in 11 files. Four independent systems: Keel tool snapshots, SEP-2640, OpenCode, Codex #54619.
+- **Asked**: Weekly research pass 2026-11-30, prompts branch claude/project-thread-1jmpln (PR #56), after Jonathan asked to check the taxonomy for new terms.
+- **From**: [#49](https://github.com/jburnhams/taxonomies/issues/49)
+- **Outcome**: candidate, `content-bound-approval`, labelled "content-bound approval" (control area; target `incoming-text`, response `gate`): an approval that names the approved content by digest or exact version, so a run refuses it or asks again when the content no longer matches. "pin" is an alias. First added under the label "pin"; Jonathan chose "content-bound approval" the same day, before merge (J8 item 10), since "pin" has meaning only in context (pinned images, model pins). Write "content-bound approval".
+- **Answered**: 2026-11-30, Claude (by-hand intake in the Taxonomies project, asked by Jonathan)
+
 ### handoff (`issue-29`)
 
 - **Ask**: clarify

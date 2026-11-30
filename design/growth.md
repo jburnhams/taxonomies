@@ -153,7 +153,10 @@ For `clarify` or `change`, add a `### Term` section with the term's ID.
   of the term it joins (G4), and must keep T2 (one label, one term).
 - **R3. A new term enters as `candidate` with the asker's warrant.** The asker's draft
   is the starting definition, rewritten to D1-D4 and N1-N8; the asker's use is its user
-  warrant ([Z39.19 §5.3.5][z39]). If it is a facet value, or an item needing a value no
+  warrant ([Z39.19 §5.3.5][z39]). The asker's word is not the label by default: it is
+  weighed under spec N2 like any other, and a word with other senses in the domain
+  loses to a clear established term (J35, 2026-11-30); it then stays as an alias, so
+  the asker's word still finds the term. If it is a facet value, or an item needing a value no
   facet has, it also goes on the facet's **Unsorted** list (S6) and waits for the next
   round, because a new value changes what the facet's kappa measured. In a staged
   domain (method v1.1 M1), a request in an area not yet built goes into that stage's

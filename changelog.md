@@ -4,6 +4,15 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-30
 
+**Term intake: three prompts requests answered (branch `claude/project-thread-lu5483`).** Jonathan asked to see the new requests; `term.py intake --write` found three open `term-request` issues from the prompts weekly pass (#49-#51). `content-bound-approval` added as a `candidate` in the control area (Jonathan chose that label over the asker's "pin", now an alias); shadow mode and workflow script answered `backlog`, since their areas have no stage. PR #41 (the voice intake) was already merged.
+
+- `domains/prompts/requests.md`: `issue-49` to `issue-51` logged and answered.
+- `domains/prompts/glossary.md`: `content-bound-approval` **new** (candidate); J8 item 10 records Jonathan's label choice.
+- `domains/prompts/backlog.md`: two open rows (shadow mode, workflow script).
+- `domains/prompts/changelog.md`: the operations.
+- `design/spec.md` N2, `design/growth.md` R3, `design/decisions.md` J35 **new**: Jonathan's rule that warrant does not outrank clarity; an ambiguous frequent word loses to a clear established term and becomes an alias. Prompted by the "pin" label.
+- `tools/term.py`: `intake` drops a `---` comment footer from an issue field, which had run into the **Asked** field of all three records.
+
 **Recommending: set A chosen, first glossary (branch `claude/project-thread-118554`).** 61 `candidate` entries and first mappings. See `domains/recommending/changelog.md`.
 
 **Learning stage 1 adopted (branch `claude/project-thread-s4pqve`).** Jonathan chose to adopt; 54 terms `approved`, scope `in use`, and learning-research's instructions point at the glossary. See `domains/learning/changelog.md`.
