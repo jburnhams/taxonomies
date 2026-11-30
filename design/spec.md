@@ -237,6 +237,14 @@ the same **Status** field as terms; Alexander's asterisk ratings are ⚠ not sto
   so readers are led from their words to the chosen one ([Denton §2.3 step 4][den]).
   Agreement does not happen by itself: two developers pick the same name for the same
   thing with median probability 6.9% ([Feitelson et al. §III][fe]).
+  **Warrant does not outrank clarity** (J35, Jonathan, 2026-11-30): count only uses in
+  the concept's own sense, and a word the domain also uses for other concepts (a
+  harvest homonym) cannot be the preferred label however often docs use it, because it
+  breaks N1. Prefer an established term from the wider field that says what the concept
+  is on its own, even with lower warrant in the domain repo; the frequent word becomes
+  an alias. A label that is clear only in context is a homonym risk, not a basic-level
+  word (N5). The first case: request #49's "pin" (221 uses, several senses) lost to
+  "content-bound approval" (14).
 - **N3. Concepts before words.** First decide what the name must carry, then the words,
   then the name ([Feitelson et al. §§IV-V][fe]: names built this way were judged better
   two-to-one). Keep the three planes apart: what the categories are, what they are

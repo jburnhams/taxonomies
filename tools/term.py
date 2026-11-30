@@ -249,7 +249,7 @@ def issue_fields(body):
     out = {}
     for m in re.finditer(r"^### (.+?)\s*\n(.*?)(?=^### |\Z)", body or "", re.M | re.S):
         k = FIELDS.get(m.group(1).strip().lower())
-        v = m.group(2).strip()
+        v = re.split(r"^---\s*$", m.group(2), maxsplit=1, flags=re.M)[0].strip()  # drop a comment footer
         if k and v and v != "_No response_":
             out[k] = " ".join(v.split())
     return out

@@ -3,6 +3,20 @@
 Every change as a named operation (spec G4), newest day first. The approving agent is
 named on each line (G1); Jonathan can reverse any of them.
 
+## 2026-11-30
+
+- **add** `content-bound-approval` (issue #49), `candidate`, control area (target
+  `incoming-text`, response `gate`): an approval that names its content by digest or
+  exact version; alias "pin". First drafted as `pin`; Jonathan chose the label
+  "content-bound approval" before merge (J8 item 10). Proposed by: Claude; label by
+  Jonathan.
+- **record** issues #50 (shadow mode) and #51 (workflow script) answered `backlog` (R3):
+  verification, operations and coordination have no stage yet; two open rows added to
+  `backlog.md`. Approved by: Claude (G1).
+- **record** intake (`term.py intake --write`) and answers (R1) for the three requests
+  from the 2026-11-30 prompts weekly pass, by hand at Jonathan's ask ("See new
+  requests"); each issue commented and closed. Approved by: Claude (G1).
+
 ## 2026-11-28
 
 - **record** correction to the `context-window` split below: a split is breaking by
