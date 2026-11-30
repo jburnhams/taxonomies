@@ -4,6 +4,8 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-30
 
+**Recommending probe judges and round 3 run (branch `claude/project-thread-118554`).** Same three raters as round 2 judged the 16 drafts and sorted the 24 probe items; not yet scored. See `domains/recommending/changelog.md`.
+
 **Recommending probe round 3 kit (branch `claude/project-thread-118554`).** Quoted and written probes for `records` and `small-study`. See `domains/recommending/changelog.md`.
 
 **Recommending round 2 scored (branch `claude/project-thread-118554`).** J23 passes again on held-out items, and T9 passes at 89%; three relabels are reverted; `records` and `small-study` still need probes. See `domains/recommending/changelog.md`.

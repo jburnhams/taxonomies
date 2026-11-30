@@ -1,0 +1,25 @@
+id,area,use,evidence,note
+p01,exploration,elearning,offline-data,"unsure: reward is skill gain, could be planning"
+p02,exploration,elearning,small-study,"unsure: ZPDES/RiARiT are bandits, but the claim is about sequencing (planning)"
+p03,evaluation,any,account,
+p04,prediction,any,proposal,
+p05,prediction,any,proposal,
+p06,records,elearning,proposal,
+p07,records,elearning,account,"unsure: logging standard used for learning events, changes no choice"
+p08,planning,elearning,small-study,"unsure: target success rate could be selection"
+p09,selection,any,small-study,
+p10,records,elearning,account,"unsure: logging standard used for learning events, changes no choice"
+p11,evaluation,any,proposal,
+p12,prediction,any,proposal,
+p13,exploration,any,proposal,"unsure: truncated, may quote a Chapelle and Li result"
+p14,records,any,offline-data,
+p15,governance,elearning,account,
+p16,signals,any,theory,
+p17,selection,elearning,proposal,
+p18,records,any,offline-data,"unsure: film dataset, could be media"
+p19,signals,any,small-study,
+p20,evaluation,elearning,proposal,
+p21,planning,elearning,live-test,
+p22,records,any,offline-data,
+p23,evaluation,any,simulation,"unsure: students' experiments, could be elearning"
+p24,prediction,any,live-test,
