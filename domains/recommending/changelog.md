@@ -2,6 +2,8 @@
 
 ## 2026-11-30
 
+**Round 2 kit (branch `claude/project-thread-118554`).** `rounds/round-2/` **new**: the held-out items `h01`-`h50`, `make_prompts.py` with round 1's rule fixes (order for "strongest", corrections, method without proof, media datasets), prompts with seeds 71-73, a fresh name test of all 61 labels, and the README with run and scoring steps.
+
 **Round 1 results, name test, relabels and rule fixes (branch `claude/project-thread-118554`).**
 - `rounds/round-1/results.md` **new**: J23 passes (Fleiss' κ area 0.95, use 0.78, evidence 0.81); `r01` area is Unsorted (split); seven values under five items (M3).
 - `rounds/round-1/name-test/results.md` **new**: T9 47 of 61 (77%), below 80%.
