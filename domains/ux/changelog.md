@@ -3,6 +3,17 @@
 Every change as a named operation (spec G4), newest day first. The approving agent is
 named on each line (G1); Jonathan can reverse any of them.
 
+
+## 2026-11-30
+
+- **rename** `mode` "mode" → "screen mode", `code` "code" → "source check",
+  `treatment` "treatment" → "decoration level", `wave` "wave" → "tell wave" (IDs kept,
+  old labels as aliases), after the J35 label audit and a paired name test
+  (`design/label-audit-name-test/results.md`). Uses in other entries reworded; facet
+  heading "Screen mode". Breaking: write "screen mode", "source check", "decoration level"
+  and "tell wave" for these four. Approved by: Claude (G1), on Jonathan's choice to apply
+  the labels that win the test.
+
 ## 2026-11-26
 
 - **redefine** `colour`, `component`, `imagery`, `typography`, `interaction`, `copy`,

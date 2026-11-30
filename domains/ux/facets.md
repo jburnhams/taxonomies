@@ -87,7 +87,7 @@ brief allows it is the other facet, so a slop tell that a rule can find is `code
 `judgement`. Not labelled "source" because the repo's "sources" are its research
 folders (harvest homonym 7); `src` and `lint` become aliases of `code`.
 
-### Mode (`mode`)
+### Screen mode (`mode`)
 
 - **Question**: On which surfaces does it count?
 - **Principle**: the narrowest set of modes the repo says it applies to.

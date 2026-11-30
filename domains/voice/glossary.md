@@ -416,7 +416,7 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 ### weight training (`weights`)
 
 - **Definition**: Weight training is a method value for making output more his by training a model on target outputs.
-- **Scope**: Includes fine-tuning, adapters and LoRA, partial fine-tuning, training from scratch and distillation into a student. Excludes training on choices or scores (`preference`).
+- **Scope**: Includes fine-tuning, adapters and LoRA, partial fine-tuning, training from scratch and distillation into a student. Excludes training on choices or scores (`preference`, preference training).
 - **Aliases**: training on targets
 - **Example**: [spoken-student.md](https://github.com/jburnhams/voice-research/blob/5af9937/spoken-student.md), reproduce tiny-voca on his speech plus teacher data.
 - **Near miss**: Preference: DPO also changes weights, but from pairs of choices, not targets.
@@ -426,18 +426,18 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 - **Warrant**: fine-tun- 458 / 105; LoRA or adapters 238 / 38
 - **History**: 2026-11-28 added (candidate), stage 3 set A value, before Jonathan chooses the set; redone if he picks another.
 
-### preference (`preference`)
+### preference training (`preference`)
 
-- **Definition**: Preference is a method value for making output more his by training a model on choices or scores.
+- **Definition**: Preference training is a method value for making output more his by training a model on choices or scores.
 - **Scope**: Includes DPO and listwise optimisation on preference data, RL with a reward, RLAIF, and learning from his edits. Excludes choices used only to judge (`evaluation`).
-- **Aliases**: preference training, post-training
+- **Aliases**: preference, post-training
 - **Example**: [papers/no-verifiable-reward-prosody/README.md](https://github.com/jburnhams/voice-research/blob/5af9937/papers/no-verifiable-reward-prosody/README.md), DPO on 200 pairs per round.
 - **Near miss**: Weights: training on his takes as targets; preference training says which of two outputs is better.
 - **Kind**: happening
 - **Facet**: `method`
 - **Status**: candidate
 - **Warrant**: preference 232 / 52; DPO, GRPO, RL 167 / 33; reward 111 / 35
-- **History**: 2026-11-28 added (candidate), stage 3 set A value, before Jonathan chooses the set; redone if he picks another.
+- **History**: 2026-11-28 added (candidate), stage 3 set A value, before Jonathan chooses the set; redone if he picks another. 2026-11-30 rename from "preference" (J35 label audit; paired name test, `design/label-audit-name-test/results.md`: 6 of 6 against 4 of 6); old label kept as an alias.
 
 ### data (`data`)
 

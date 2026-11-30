@@ -1,0 +1,10 @@
+# Name test, choose the label
+
+Each item below gives a concept from a research repo and two candidate labels for it. For each, say which label a newcomer to the repo would understand correctly without help, and in one short clause why. Do not look anything up and do not read any files. Answer as a markdown list in the same order: `- <n>: <label> — <why>`.
+
+1. In the `prompts` repo: research into how AI agent products (Claude Code, Codex and the like) work, and designs for agent systems: a wrapper of tags and labels that a harness puts around loaded content to say where it came from and how to treat it. Labels: "envelope" or "context envelope"?
+2. In the `ux-research` repo: research into how AI agents design user interfaces and what makes the result good UX, for React and Tailwind: a property of a screen that names what the person on it is there to do (Persuade, Operate, Read, Experience). Labels: "mode" or "screen mode"?
+3. In the `ux-research` repo: research into how AI agents design user interfaces and what makes the result good UX, for React and Tailwind: a detection method that finds a design problem by reading the source, without running the page. Labels: "source check" or "code"?
+4. In the `ux-research` repo: research into how AI agents design user interfaces and what makes the result good UX, for React and Tailwind: a property of a screen that sets how much decoration it carries (editorial or utilitarian). Labels: "treatment" or "decoration level"?
+5. In the `ux-research` repo: research into how AI agents design user interfaces and what makes the result good UX, for React and Tailwind: a period in which one set of telltale AI design patterns spread, often from the published fix for the set before. Labels: "wave" or "tell wave"?
+6. In the `voice-research` repo: research into cloning one person's voice, spoken (text-to-speech) and written (messages in his style): a method for making a model's output more like his by training it on choices or scores. Labels: "preference training" or "preference"?
