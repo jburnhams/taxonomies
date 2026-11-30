@@ -121,6 +121,12 @@ take the method's task, `none` only when no image of a subject is involved, a st
 and corrections are `proposal` unless they quote a measured result. Unsorted: `r02` (`task`), `r32` (`grounding`),
 `r07` (`evidence`). Round 2 tests the fixes on the held-out items.
 
+### Round 2 (2026-11-30)
+
+Passes on the held-out items: Fleiss' κ `task` 0.87, `grounding` 0.77, `evidence` 0.91
+([results](./rounds/round-2/results.md)). Two scope notes: a generator conditioned on a photo of the person is
+`same-subject`; a ground truth is not an input, so a metric is not `same-capture`.
+
 ### Checks
 
 - **Mutual exclusivity**: a reference-based restorer that also uses a burst takes `same-subject` (the wider); a
