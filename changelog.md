@@ -4,10 +4,10 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-30
 
-**Term intake: three prompts requests answered (branch `claude/project-thread-lu5483`).** Jonathan asked to see the new requests; `term.py intake --write` found three open `term-request` issues from the prompts weekly pass (#49-#51). `pin` added as a `candidate` in the control area; shadow mode and workflow script answered `backlog`, since their areas have no stage. PR #41 (the voice intake) was already merged.
+**Term intake: three prompts requests answered (branch `claude/project-thread-lu5483`).** Jonathan asked to see the new requests; `term.py intake --write` found three open `term-request` issues from the prompts weekly pass (#49-#51). `content-bound-approval` added as a `candidate` in the control area (Jonathan chose that label over the asker's "pin", now an alias); shadow mode and workflow script answered `backlog`, since their areas have no stage. PR #41 (the voice intake) was already merged.
 
 - `domains/prompts/requests.md`: `issue-49` to `issue-51` logged and answered.
-- `domains/prompts/glossary.md`: `pin` **new** (candidate); J8 item 10 names its label for veto.
+- `domains/prompts/glossary.md`: `content-bound-approval` **new** (candidate); J8 item 10 records Jonathan's label choice.
 - `domains/prompts/backlog.md`: two open rows (shadow mode, workflow script).
 - `domains/prompts/changelog.md`: the operations.
 - `tools/term.py`: `intake` drops a `---` comment footer from an issue field, which had run into the **Asked** field of all three records.

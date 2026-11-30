@@ -5,10 +5,11 @@ named on each line (G1); Jonathan can reverse any of them.
 
 ## 2026-11-30
 
-- **add** `pin` (issue #49), `candidate`, control area (target `incoming-text`,
-  response `gate`): the record of an approval that names its content by digest or exact
-  version. Label named for Jonathan's veto as J8 item 10 ("content-bound approval" is
-  the alternative). Proposed by: Claude.
+- **add** `content-bound-approval` (issue #49), `candidate`, control area (target
+  `incoming-text`, response `gate`): an approval that names its content by digest or
+  exact version; alias "pin". First drafted as `pin`; Jonathan chose the label
+  "content-bound approval" before merge (J8 item 10). Proposed by: Claude; label by
+  Jonathan.
 - **record** issues #50 (shadow mode) and #51 (workflow script) answered `backlog` (R3):
   verification, operations and coordination have no stage yet; two open rows added to
   `backlog.md`. Approved by: Claude (G1).

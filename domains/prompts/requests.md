@@ -49,7 +49,7 @@ answers back to the asker. Nothing here is deleted.
 - **Warrant**: `pin(s|ned|ning)` 221 hits in 69 files at prompts be0fd92 (not all in this sense); content-bound or per-version approval 14 hits in 11 files. Four independent systems: Keel tool snapshots, SEP-2640, OpenCode, Codex #54619.
 - **Asked**: Weekly research pass 2026-11-30, prompts branch claude/project-thread-1jmpln (PR #56), after Jonathan asked to check the taxonomy for new terms.
 - **From**: [#49](https://github.com/jburnhams/taxonomies/issues/49)
-- **Outcome**: candidate, `pin` (control area; target `incoming-text`, response `gate`). Defined as the record, not the approving: a pin names approved content by digest or exact version, and a run refuses or asks again when the content no longer matches. Its near misses separate the repo's other senses of "pin" (a pinned image kept in context, a sub-agent's model pin, a version pin nobody approved). The label is named in the PR for Jonathan's veto, with "content-bound approval" as the alternative (J8 item 10).
+- **Outcome**: candidate, `content-bound-approval`, labelled "content-bound approval" (control area; target `incoming-text`, response `gate`): an approval that names the approved content by digest or exact version, so a run refuses it or asks again when the content no longer matches. "pin" is an alias. First added under the label "pin"; Jonathan chose "content-bound approval" the same day, before merge (J8 item 10), since "pin" has meaning only in context (pinned images, model pins). Write "content-bound approval".
 - **Answered**: 2026-11-30, Claude (by-hand intake in the Taxonomies project, asked by Jonathan)
 
 ### handoff (`issue-29`)
