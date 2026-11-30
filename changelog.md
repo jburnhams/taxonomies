@@ -4,6 +4,8 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-30
 
+**Label audit against J35 (branch `claude/project-thread-lu5483`).** Jonathan asked for every taxonomy to be checked for labels that, like "pin", were chosen because docs use them though they are clear only in context. `design/label-audit-2026-11-30.md` **new**: of 452 labels, 9 relabels recommended (prompts `envelope`; ux `mode`, `direction`, `code`; voice `preference`; recommending `values`, `records`, measurement slice, evidence weight), 14 for a second look in the next name tests, the rest kept with reasons. Nothing renamed yet; Jonathan picks. `README.md` links it.
+
 **Recommending round 1 results (branch `claude/project-thread-118554`).** J23 passes; the name test is at 75%, so 15 labels are relabelled; the evidence and use rules are fixed. See `domains/recommending/changelog.md`.
 
 **Recommending round 1 scored (branch `claude/project-thread-118554`).** Third rater Gemini 3.8 Flash through strata-models (Antigravity out of quota, Mistral on NIM failed); J23 passes on all three facets. See `domains/recommending/changelog.md`.
