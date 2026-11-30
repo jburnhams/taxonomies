@@ -17,7 +17,7 @@ FACETS = [("task", "Which task is it about?"),
 
 # Round 1 is archived: read the glossary and facets as they were at the kit commit, so a
 # rerun reproduces the prompts the raters saw, not the definitions revised after its results.
-KIT = None  # set to the kit commit once committed
+KIT = "bd7494a"
 
 
 def at_kit(name):
