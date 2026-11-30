@@ -2,6 +2,10 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-11-30
+
+**Learning stage 1 adopted (branch `claude/project-thread-s4pqve`).** Jonathan chose to adopt; 54 terms `approved`, scope `in use`, and learning-research's instructions point at the glossary. See `domains/learning/changelog.md`.
+
 ## 2026-11-29
 
 **Learning probe round 4 scored (branch `claude/project-thread-s4pqve`).** All 26 shortlisted written probes land where they were written, so every stage-1 value now has at least five items. Adoption is next. See `domains/learning/changelog.md`.

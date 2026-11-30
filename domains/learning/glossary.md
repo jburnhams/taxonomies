@@ -31,9 +31,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: A curriculum's assessment framework: it describes a test, so it is `assessment`, even though it lists content.
 - **Kind**: thing
 - **Facet**: `area`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: curriculum 520 / 104; progression 163 / 47; agenda area C
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### instruction (`instruction`)
 
@@ -44,9 +44,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: Retrieval practice with feedback: the feedback is instruction only when the item is about the feedback; about recalling, it is `practice`.
 - **Kind**: thing
 - **Facet**: `area`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: feedback 363 / 63; worked example 43 / 18; scaffold 31 / 15; agenda L3
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### practice (`practice`)
 
@@ -57,9 +57,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: A review scheduler such as FSRS: it chooses when to review, so it is `sequencing`; the spacing effect it rests on is `practice`.
 - **Kind**: thing
 - **Facet**: `area`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: retrieval 105 / 25; spac(ing/ed) 163 / 49; interleav- 90 / 21; agenda L1
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### sequencing (`sequencing`)
 
@@ -70,9 +70,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: The 85% rule: about how hard practice should be, so `sequencing`, though it is a learning-science result.
 - **Kind**: thing
 - **Facet**: `area`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: sequenc- 186 / 75; difficulty 153 / 61; agenda L2, L6
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### learner model (`learner-model`)
 
@@ -83,9 +83,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: IRT used to calibrate a national test's items: about building the test, so `assessment`.
 - **Kind**: thing
 - **Facet**: `area`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: BKT 138 / 23; knowledge tracing 24 / 12; learner model 14 / 10; agenda L5
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### assessment (`assessment`)
 
@@ -96,9 +96,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: A trial's outcome measure such as PTM5: it judges the programme, so `evaluation`.
 - **Kind**: thing
 - **Facet**: `area`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: assessment 292 / 91; check 295 / 123; item 465 / 103; agenda C9, L7
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### engagement (`engagement`)
 
@@ -109,9 +109,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: ICO standard 5 on sticky features: a rule that binds, so `governance`.
 - **Kind**: thing
 - **Facet**: `area`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: motivation 82 / 28; engagement 64 / 34; reward 84 / 19; agenda L8
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### evaluation (`evaluation`)
 
@@ -122,9 +122,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: A spacing experiment's delayed test: it measures one practice effect, so the item is `practice`; `evaluation` is for whether a whole programme or app teaches.
 - **Kind**: thing
 - **Facet**: `area`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: effect size 117 / 53; agenda L9, L11
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### compliance (`governance`)
 
@@ -135,9 +135,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: WHO's screen-time advice is `governance`, though it is guidance, not law: `authority` sorts that.
 - **Kind**: thing
 - **Facet**: `area`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: statutory 150 / 55; agenda L10
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 relabelled from "governance" (to "compliance": "safety and privacy" failed T3) after the round 1 name test: both readers took "governance" for the repo's own decision rules.
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 relabelled from "governance" (to "compliance": "safety and privacy" failed T3) after the round 1 name test: both readers took "governance" for the repo's own decision rules. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ## Subject values (`subject`)
 
@@ -150,9 +150,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: Interleaved maths homework: the result is reported for maths, so `maths`; a review of interleaving across subjects is `cross-subject`.
 - **Kind**: thing
 - **Facet**: `subject`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: maths 400+ (all files); agenda C4, C5
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### literacy (`literacy`)
 
@@ -163,9 +163,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: Vocabulary taught through shared reading: about words heard, so `oral-language`.
 - **Kind**: thing
 - **Facet**: `subject`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: phonics 416 / 70; decod- 219 / 42; agenda C6, C7
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### oral language (`oral-language`)
 
@@ -176,9 +176,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: Listening to a word and tapping its picture: vocabulary, so `oral-language`, though Flashtap files it under words. Teaching science's own words (force, attract): `science`, because a subject's own vocabulary is that subject, not a second one.
 - **Kind**: thing
 - **Facet**: `subject`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: oral language 60+; agenda C8
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 near miss for a subject's own vocabulary (round 3: `q19`, `q29`, `q35`).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 near miss for a subject's own vocabulary (round 3: `q19`, `q29`, `q35`). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### science (`science`)
 
@@ -189,9 +189,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: Sorting animals by kind in a game: `science` content practised through a sort mechanic.
 - **Kind**: thing
 - **Facet**: `subject`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: science 90+; agenda C10
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### cross-subject (`cross-subject`)
 
@@ -202,9 +202,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: A spacing study on maths facts: it names maths, so `maths`. A framework with a numeracy guide and a literacy guide names two subjects, so `cross-subject`, even when one is named first.
 - **Kind**: thing
 - **Facet**: `subject`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: agenda area L
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 near miss for two subjects named (round 1: 6 of 7 `subject` disagreements were maths against cross-subject).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 near miss for two subjects named (round 1: 6 of 7 `subject` disagreements were maths against cross-subject). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ## Authority values (`authority`)
 
@@ -217,9 +217,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: Development Matters: published by the DfE but non-statutory, so `guidance`. The US Common Core: statutory where a state adopts it, so `statute`, though it does not bind Flashtap in England.
 - **Kind**: thing
 - **Facet**: `authority`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: statutory 150 / 55
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 near miss for another country's statutory standards (round 2, `h15`).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 near miss for another country's statutory standards (round 2, `h15`). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### guidance (`guidance`)
 
@@ -230,9 +230,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: The EEF Toolkit: it synthesises studies, so `review`.
 - **Kind**: thing
 - **Facet**: `authority`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: guidance 268 / 69; non-statutory 55 / 31
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### evidence review (`review`)
 
@@ -243,9 +243,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: Ofsted's subject report: inspection findings from visits, sorted `review` because it synthesises many schools.
 - **Kind**: thing
 - **Facet**: `authority`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: review 776 / 134 (all senses)
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 relabelled from "review" after the round 1 name test: both readers took "review" for checking work again.
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 relabelled from "review" after the round 1 name test: both readers took "review" for checking work again. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### research (`research`)
 
@@ -256,9 +256,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: A theory review such as Ryan and Deci 2000 with no pooled effects: `research`, one argument, not a synthesis.
 - **Kind**: thing
 - **Facet**: `authority`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: papers/ 75 folders, repos/ 9
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 relabelled from "research" after the round 1 name test: one reader took "research" for the repo's own research work. 2026-11-29 relabel reverted after the round 2 name test: both readers took "primary research" for Flashtap's own playtests, worse than "research" (one miss).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 relabelled from "research" after the round 1 name test: one reader took "research" for the repo's own research work. 2026-11-29 relabel reverted after the round 2 name test: both readers took "primary research" for Flashtap's own playtests, worse than "research" (one miss). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### proposal (`proposal`)
 
@@ -269,9 +269,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: A finding bullet that reports a source's number: `review` or `research`, by its source.
 - **Kind**: thing
 - **Facet**: `authority`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: For Flashtap sections in 207 files
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ## Population values (`population`)
 
@@ -284,9 +284,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: A meta-analysis of ages 6-25: `mixed-age`.
 - **Kind**: thing
 - **Facet**: `population`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: EYFS, Reception, KS1 labels throughout; competency question 3
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 relabelled from "early years" after the round 1 name test: both readers stopped "early years" at Reception (England's EYFS), not the end of KS1; also clears the T3 plural flag.
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 relabelled from "early years" after the round 1 name test: both readers stopped "early years" at Reception (England's EYFS), not the end of KS1; also clears the T3 plural flag. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### older pupil (`school-age`)
 
@@ -297,9 +297,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: A KS2 test framework: `school-age`, though Flashtap reads it for KS1 content it assumes.
 - **Kind**: thing
 - **Facet**: `population`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: grade 491 / 68; competency question 3
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 relabelled from "school age" after the round 1 name test: one reader took "school age" to include ages 5-7.
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 relabelled from "school age" after the round 1 name test: one reader took "school age" to include ages 5-7. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### adult (`adult`)
 
@@ -310,9 +310,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: A Duolingo dataset with unknown ages: `unstated`.
 - **Kind**: thing
 - **Facet**: `population`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: undergraduates, college students; competency question 3
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### mixed age (`mixed-age`)
 
@@ -323,9 +323,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: A review that reports early years separately: sort by the part the item quotes.
 - **Kind**: thing
 - **Facet**: `population`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: EEF "across ages" in 12 toolkit folders
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### unstated (`unstated`)
 
@@ -336,9 +336,9 @@ learning-research (private) at `d6e1959`.
 - **Near miss**: A law written for children: `early-years` when it names the age range, else `unstated`.
 - **Kind**: thing
 - **Facet**: `population`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: build sample 16 of 60
-- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 scope note on headings (round 1, `r15`, `r27`).
+- **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-29 scope note on headings (round 1, `r15`, `r27`). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ## Kernel terms
 
@@ -350,9 +350,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [curriculum-early-number.md](https://github.com/jburnhams/learning-research/blob/d6e1959/curriculum-early-number.md): cardinality as its own skill.
 - **Near miss**: "Counting to 10" in a curriculum: an objective that maps to several skills.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: skill 636 / 163; Flashtap docs/content.md
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### curriculum objective (`curriculum-objective`)
 
@@ -362,9 +362,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [curricula/england-eyfs-framework](https://github.com/jburnhams/learning-research/blob/d6e1959/curricula/england-eyfs-framework/): the 17 ELGs.
 - **Near miss**: A Flashtap skill: ours, finer-grained, and mapped to objectives, not one of them.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: objective 49 / 30; outcome 220 / 84; goal 80 / 37; standard 343 / 94 (all senses); harvest synonym set 2
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### key stage (`key-stage`)
 
@@ -374,9 +374,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [curricula/england-nc-maths](https://github.com/jburnhams/learning-research/blob/d6e1959/curricula/england-nc-maths/).
 - **Near miss**: A phonics phase: a stage of a programme, not of the curriculum (`phonics-phase`).
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: key stage 90 / 33; harvest homonym 4
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### phonics phase (`phonics-phase`)
 
@@ -386,9 +386,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [curricula/england-letters-and-sounds](https://github.com/jburnhams/learning-research/blob/d6e1959/curricula/england-letters-and-sounds/): Phase 2 has 19 letters in 5 sets.
 - **Near miss**: A difficulty step inside a round (`difficulty-step`).
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: phase 103 / 20
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### difficulty step (`difficulty-step`)
 
@@ -398,9 +398,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [learning-difficulty.md](https://github.com/jburnhams/learning-research/blob/d6e1959/learning-difficulty.md).
 - **Near miss**: A curriculum level such as Scotland's Early level (`curriculum-objective` labels).
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: step 247 / 97; difficulty 153 / 61; harvest homonyms 3, 4
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### item template (`item-template`)
 
@@ -410,9 +410,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [learning-assessment-design.md](https://github.com/jburnhams/learning-research/blob/d6e1959/learning-assessment-design.md).
 - **Near miss**: A national test's item: one fixed item, not a recipe (`item`).
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: template in Flashtap; task model in mislevy-2003-ecd
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### item (`item`)
 
@@ -422,9 +422,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [curricula/england-phonics-screening-framework](https://github.com/jburnhams/learning-research/blob/d6e1959/curricula/england-phonics-screening-framework/).
 - **Near miss**: A round with several taps: one item when it is scored once.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: item 465 / 103; harvest homonym 10
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### mechanic (`mechanic`)
 
@@ -433,9 +433,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [curriculum-writing-spelling.md](https://github.com/jburnhams/learning-research/blob/d6e1959/curriculum-writing-spelling.md): an encoding mechanic.
 - **Near miss**: An item template: the content and parameters on top of a mechanic.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: Flashtap docs/content.md
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### attempt (`attempt`)
 
@@ -445,9 +445,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [papers/koedinger-2023-learning-rate](https://github.com/jburnhams/learning-research/blob/d6e1959/papers/koedinger-2023-learning-rate/): 7 opportunities to 80%.
 - **Near miss**: An item: the question, not the answering of it.
 - **Kind**: happening
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: attempt 57 / 37; opportunity in EDM sources
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### prerequisite (`prerequisite`)
 
@@ -457,9 +457,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [curriculum-international.md](https://github.com/jburnhams/learning-research/blob/d6e1959/curriculum-international.md): order is not evidence.
 - **Near miss**: A curriculum's year placement: convention, not a prerequisite.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: prerequisite 71 / 32
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### progression (`progression`)
 
@@ -469,9 +469,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [curricula/us-common-core-progressions](https://github.com/jburnhams/learning-research/blob/d6e1959/curricula/us-common-core-progressions/).
 - **Near miss**: Teaching along a learning trajectory: research order, not curriculum order.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: progression 163 / 47; harvest synonym set 10
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### learning trajectory (`learning-trajectory`)
 
@@ -480,9 +480,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [papers/sarnecka-2008-counting-number](https://github.com/jburnhams/learning-research/blob/d6e1959/papers/sarnecka-2008-counting-number/).
 - **Near miss**: A curriculum's year-by-year list (`progression`).
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: trajector- 18 / 10
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### retrieval practice (`retrieval-practice`)
 
@@ -492,9 +492,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [papers/rowland-2014-testing-effect](https://github.com/jburnhams/learning-research/blob/d6e1959/papers/rowland-2014-testing-effect/).
 - **Near miss**: Restudy: being shown again, no retrieval.
 - **Kind**: happening
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: retrieval 105 / 25
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### spaced practice (`spaced-practice`)
 
@@ -504,9 +504,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [papers/cepeda-2008-spacing-ridgeline](https://github.com/jburnhams/learning-research/blob/d6e1959/papers/cepeda-2008-spacing-ridgeline/).
 - **Near miss**: Interleaving: mixing kinds, not spreading in time.
 - **Kind**: happening
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: spac(ing/ed) 163 / 49
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### interleaving (`interleaving`)
 
@@ -516,9 +516,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [papers/rohrer-2015-interleaved-rct](https://github.com/jburnhams/learning-research/blob/d6e1959/papers/rohrer-2015-interleaved-rct/).
 - **Near miss**: Flashtap's breathers between runs: a pause in practice, not interleaving.
 - **Kind**: happening
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: interleav- 90 / 21
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### fluency (`fluency`)
 
@@ -528,9 +528,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [curriculum-early-number.md](https://github.com/jburnhams/learning-research/blob/d6e1959/curriculum-early-number.md): correct but slow answers.
 - **Near miss**: Accuracy alone: right answers by counting are not fluent.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: fluen- 243 / 66; automatic- 57 / 33
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### transfer (`transfer`)
 
@@ -540,9 +540,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [curriculum-international.md](https://github.com/jburnhams/learning-research/blob/d6e1959/curriculum-international.md).
 - **Near miss**: Retention: the same form later, not a new form.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: transfer 141 / 73
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### mastery learning (`mastery-learning`)
 
@@ -551,9 +551,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [learning-mastery.md](https://github.com/jburnhams/learning-research/blob/d6e1959/learning-mastery.md).
 - **Near miss**: Teaching for mastery: whole-class pace, not a criterion per learner.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: mastery 282 / 82 (all senses); harvest homonym 1
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### teaching for mastery (`teaching-for-mastery`)
 
@@ -563,9 +563,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [curriculum-maths-mastery.md](https://github.com/jburnhams/learning-research/blob/d6e1959/curriculum-maths-mastery.md).
 - **Near miss**: Mastery learning (`mastery-learning`).
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: harvest homonym 1
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### mastery threshold (`mastery-threshold`)
 
@@ -575,9 +575,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [repos/oatutor](https://github.com/jburnhams/learning-research/blob/d6e1959/repos/oatutor/).
 - **Near miss**: A target success rate for practice (`sequencing`), lower than the threshold.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: harvest homonym 1
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### learner state (`learner-state`)
 
@@ -587,9 +587,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [https://github.com/jburnhams/flashtap/blob/main/docs/content.md](https://github.com/jburnhams/flashtap/blob/main/docs/content.md).
 - **Near miss**: A mastery threshold: the cut on the estimate, not the state.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: secure 46 / 30; independent 77 / 51; harvest synonym set 3
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### knowledge tracing (`knowledge-tracing`)
 
@@ -599,9 +599,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [papers/khajah-2016-how-deep-kt](https://github.com/jburnhams/learning-research/blob/d6e1959/papers/khajah-2016-how-deep-kt/).
 - **Near miss**: Elo: a logistic ability estimate, not a knows/does-not-know state.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: BKT 138 / 23; knowledge tracing 24 / 12
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### item response theory (`item-response-theory`)
 
@@ -611,9 +611,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [papers/baker-2001-irt-basics](https://github.com/jburnhams/learning-research/blob/d6e1959/papers/baker-2001-irt-basics/).
 - **Near miss**: Knowledge tracing: a state per skill, not one scale.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: IRT 43 / 17; Elo 48 / 11
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### misconception (`misconception`)
 
@@ -623,9 +623,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [learning-assessment-design.md](https://github.com/jburnhams/learning-research/blob/d6e1959/learning-assessment-design.md).
 - **Near miss**: A slip: a one-off wrong answer.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: misconception 75 / 34
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### distractor (`distractor`)
 
@@ -635,9 +635,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [papers/roediger-2006-test-enhanced](https://github.com/jburnhams/learning-research/blob/d6e1959/papers/roediger-2006-test-enhanced/).
 - **Near miss**: A random wrong option that reveals nothing.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: distractor 45 / 23; trap 17 / 15
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### learner (`learner`)
 
@@ -647,9 +647,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [https://github.com/jburnhams/flashtap/blob/main/docs/content.md](https://github.com/jburnhams/flashtap/blob/main/docs/content.md).
 - **Near miss**: A grown-up who plays alongside (`grown-up`).
 - **Kind**: role
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: learner 521 / 138; child 982 / 140; harvest synonym set 6
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### grown-up (`grown-up`)
 
@@ -659,9 +659,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [learning-edtech-evidence.md](https://github.com/jburnhams/learning-research/blob/d6e1959/learning-edtech-evidence.md).
 - **Near miss**: A learner (`learner`).
 - **Kind**: role
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: grown-up 77 / 48; teacher 285 / 94; harvest synonym set 7
-- **History**: 2026-11-29 added.
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### test (`test`)
 
@@ -671,9 +671,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [curriculum-assessments.md](https://github.com/jburnhams/learning-research/blob/d6e1959/curriculum-assessments.md).
 - **Near miss**: The testing effect: recalling in order to learn, so `retrieval-practice`.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: test 736 / 144; harvest homonym 2; competency question 7
-- **History**: 2026-11-29 added for T10 (competency question 7).
+- **History**: 2026-11-29 added for T10 (competency question 7). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### probe (`probe`)
 
@@ -683,9 +683,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [learning-assessment-design.md](https://github.com/jburnhams/learning-research/blob/d6e1959/learning-assessment-design.md): claim a misconception only from several probes over time.
 - **Near miss**: A practice item that happens to show a misconception: it is practised and scored, so `item`.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: probe 11 / 8; Flashtap's transfer kinds; competency question 7
-- **History**: 2026-11-29 added for T10 (competency question 7).
+- **History**: 2026-11-29 added for T10 (competency question 7). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
 
 ### affect (`affect`)
 
@@ -695,6 +695,6 @@ learning-research (private) at `d6e1959`.
 - **Example**: [papers/wilson-2019-eighty-five-percent](https://github.com/jburnhams/learning-research/blob/d6e1959/papers/wilson-2019-eighty-five-percent/): boredom and anxiety mapped onto accuracy.
 - **Near miss**: Motivation: a reason to keep playing, not a feeling at one moment (`engagement`).
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: frustrat- 9 / 7, bored 10 / 4 (thin: harvest); agenda L8; competency question 11
-- **History**: 2026-11-29 added for T10 (competency question 11).
+- **History**: 2026-11-29 added for T10 (competency question 11). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).

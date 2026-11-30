@@ -30,7 +30,7 @@ domains are.
   learning-research and Flashtap. Where they conflict, Jonathan's reading wins.
 - **Owner**: Jonathan. Agents approve changes that pass T1-T6 with a logged reason; Jonathan reviews
   [`changelog.md`](./changelog.md) and can veto (J8, spec G1).
-- **Status**: `draft`, 2026-11-29. Steps 0-3 done (this file, [`samples.md`](./samples.md), [`harvest.md`](./harvest.md));
+- **Status**: stage 1 `in use`, 2026-11-30 (Jonathan chose to adopt). Steps 0-3 done (this file, [`samples.md`](./samples.md), [`harvest.md`](./harvest.md)); step 4 facet set A chosen by Jonathan; rounds 1 and 2 passed J23 (T8) with one item Unsorted, and T9 is at 94% ([`rounds/round-2/results.md`](./rounds/round-2/results.md)); probe rounds 3 and 4 brought every value to at least five items ([`rounds/round-3/results.md`](./rounds/round-3/results.md), [`rounds/round-4/results.md`](./rounds/round-4/results.md)); step 10: all 54 glossary entries `approved`; step 11: linked from learning-research's `CLAUDE.md`.
   step 4 facet set A chosen by Jonathan; step 5 glossary candidates written; rounds 1 and 2 passed J23 (T8) with one item Unsorted, and T9 is at 94% ([`rounds/round-2/results.md`](./rounds/round-2/results.md)); probe round 3 on 37 quoted items filled `science`, `oral-language` and `school-age` ([`rounds/round-3/results.md`](./rounds/round-3/results.md)); probe round 4 on 26 shortlisted written probes ([`probes/`](./probes/README.md)) put every target on its value and every near miss on its neighbour, so every value now has at least five items ([`rounds/round-4/results.md`](./rounds/round-4/results.md)). Step 10 (adopt) is next.
 
 ## Step 0: start, and reuse
@@ -55,7 +55,7 @@ domains are.
 
 | Stage | Covers | Status |
 |---|---|---|
-| 1. Kernel | the words every part uses (skill, objective, curriculum, stage, item, attempt, mastery, evidence, learner model, ...) and the split into areas | samples, harvest, facets (set A), glossary candidates, rounds 1-2 (J23 passed) and probe rounds 3-4 done; adoption next |
+| 1. Kernel | the words every part uses (skill, objective, curriculum, stage, item, attempt, mastery, evidence, learner model, ...) and the split into areas | in use 2026-11-30 after rounds 1-2 (J23 passed) and probe rounds 3-4 |
 | 2. Curriculum | what is learned and in what order: subjects, strands, objectives, progressions, assessments | not started |
 | 3. Adaptive learning | how it is learned and chosen: practice effects, instruction, learner models, scheduling, engagement, evaluation | not started |
 
