@@ -1,0 +1,5 @@
+id,faithful,plain,ambiguous,rewrite,note
+w09,yes,yes,1,,"Accurately summarizes the study setup and findings from the passage."
+w14,yes,yes,1,,"Faithfully reports the offline log evaluation comparison."
+w13,no,yes,1,"[Evaluating with tens of users (Q13) / Evidence] In simulations with equal conditions, Thompson sampling found a significant difference 9.4% of the time, against 5.0% under uniform.","The passage does not state that there were 'two' conditions or that 'students' were assigned in the simulations."
+w12,yes,yes,1,,"Faithfully restates the field trial finding from the passage."

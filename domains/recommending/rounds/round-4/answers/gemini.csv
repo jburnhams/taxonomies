@@ -1,0 +1,5 @@
+id,area,use,evidence,note
+v01,exploration,elearning,offline-data,
+v02,selection,elearning,small-study,
+v03,evaluation,any,simulation,
+v04,planning,elearning,small-study,
