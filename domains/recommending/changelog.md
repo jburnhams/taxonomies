@@ -2,6 +2,11 @@
 
 ## 2026-11-30
 
+**Round 3 scored; round 4 kit (branch `claude/project-thread-118554`).**
+- `rounds/round-3/results.md` **new**. Nine drafts made the shortlist, and every shortlisted probe landed where it was written to. `records` is filled (8 across rounds 1-3). `small-study` has 4.
+- `probes/revised.csv`, `probes/judge-prompt-2.md` and `probes/round-4-key.csv` **new**. Four drafts are fixed, for faithfulness to their passages.
+- `rounds/round-4/` **new**: 4 items, with prompts at seeds 141-143.
+
 **Probe judges and round 3 run (branch `claude/project-thread-118554`).** Jonathan said to continue. The three round-2 raters (Claude Opus 5.5 by `claude -p`, GPT-6.2-Astra by `codex exec`, Gemini 3.8 Flash through strata-models, Antigravity still out of quota) judged the 16 drafts (`probes/judgements/`) and sorted p01-p24 (`rounds/round-3/answers/`, `kappa.txt`); Gemini's round-3 run was repeated with a 64k token cap after the 32k one ran out. Not yet scored against the shortlist rule.
 
 **Probe items and round 3 kit (branch `claude/project-thread-118554`).** Jonathan asked to continue to the probe round. The new files are:
