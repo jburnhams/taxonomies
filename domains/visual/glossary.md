@@ -613,11 +613,11 @@ at `809bbd5`.
 - **Scope**: The agenda's third evidence level.
 - **Aliases**: inferred
 - **Example**: [faces-fidelity-and-evaluation.md](https://github.com/jburnhams/visual-research/blob/809bbd5/faces-fidelity-and-evaluation.md).
-- **Near miss**: `transferred-detail`: copied, not reasoned.
+- **Near miss**: `transferred-detail`: copied, not reasoned. A detail a model fills in from what it learned about faces in general is `synthesised-detail`: an inferred detail is reasoned from evidence about this subject.
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: inferred 67 / 43 (all senses); harvest set 8
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 near miss against learned priors (round 2 name test).
 
 ### synthesised detail (`synthesised-detail`)
 

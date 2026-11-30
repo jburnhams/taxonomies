@@ -2,7 +2,7 @@
 
 **In one line**: round 2 passes, on the 50 held-out items with round 1's fixes. Fleiss' κ is 0.87 on `task`,
 0.77 on `grounding` and 0.91 on `evidence` (round 1: 0.83, 0.78, 0.66); the openai-gemini pair scores 0.86, 0.80 and
-0.87. No item lacks a majority, so nothing new goes to Unsorted. The name test passes at 96%
+0.87. No item lacks a majority, so nothing new goes to Unsorted. The name test passes at 94%
 ([name-test/results.md](./name-test/results.md)).
 
 **How it was run**: on omarchy on 2026-11-30, kit `bd7494a`, answers `00f9582`. Same raters as round 1: Claude Opus
