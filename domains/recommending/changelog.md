@@ -2,6 +2,10 @@
 
 ## 2026-11-30
 
+**Probe items and round 3 kit (branch `claude/project-thread-118554`).** Jonathan asked to continue to the probe round. The new files are:
+- `probes/`: `quote.py`, `quoted.csv` (8 new items since `1b3f3bd`), `drafts.csv` (16 drafts for `records` and `small-study`, half near misses), `make_judge_prompt.py`, `judge-prompt.md`, `round-3-key.csv` and `README.md` (with the shortlist rule fixed in advance).
+- `rounds/round-3/`: the 24 items shuffled as `p01`-`p24`, prompts (seeds 131-133) and `README.md`.
+
 **Round 2 scored: J23 and T9 pass (branch `claude/project-thread-118554`).**
 - `rounds/round-2/results.md` **new**: Fleiss' κ area 0.89, use 0.76, evidence 0.81; `h27` evidence Unsorted; across both rounds `records` (3) and `small-study` (2) are under five (M3).
 - `rounds/round-2/name-test/results.md` **new**: 54 of 61 labels pass (89%).
