@@ -17,7 +17,7 @@ FACETS = [("area", "Which part of the engine is it about?"),
 
 # Round 3 is archived: read the glossary and facets as they were at the kit commit, so a
 # rerun reproduces the prompts the raters saw, not the definitions revised after its results.
-KIT = None  # set to the kit commit once committed
+KIT = "dc7b581"
 
 
 def at_kit(name):
