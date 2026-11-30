@@ -31,8 +31,8 @@ Built with the method in [`design/process.md`](../../design/process.md) (version
 - **Owner**: Jonathan. Agents approve changes that pass T1-T6 with a logged reason; Jonathan reviews
   [`changelog.md`](./changelog.md) and can veto (J8, spec G1).
 - **Status**: `draft`, 2026-11-29. Steps 0 to 3 done (this file, [`samples.md`](./samples.md),
-  [`harvest.md`](./harvest.md)); step 4 has three facet options in [`facets.md`](./facets.md) for Jonathan to
-  choose from.
+  [`harvest.md`](./harvest.md)); step 4 done (set A chosen by Jonathan 2026-11-30, [`facets.md`](./facets.md));
+  step 6 first pass: 61 `candidate` entries in [`glossary.md`](./glossary.md). Step 5 done (one rename); round 1 kit ready ([`rounds/round-1/`](./rounds/round-1/README.md)).
 
 ## Step 0: start, and reuse
 

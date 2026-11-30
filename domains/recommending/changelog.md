@@ -1,5 +1,18 @@
 # Recommending taxonomy: changelog
 
+## 2026-11-30
+
+**Facet set A chosen; first glossary (branch `claude/project-thread-118554`).** Jonathan chose set A (area, use, evidence) on 2026-11-30.
+- `facets.md`: status chosen; Values lines in the spec's form.
+- `glossary.md`: 20 `candidate` facet values and 41 `candidate` kernel terms answering competency questions 4-12; seven label choices listed for Jonathan's veto (J8), including `catalogue item`, `person` and `evidence record` to avoid clashes with `learning` and the repo's evidence rules. `check_domain.py`: 61 terms, only the three T3 plural checks, explained in the label choices.
+- `map.md`: first mappings to `learning` and `voice`.
+- `scope.md`: status.
+
+**Step 5 facet test and round 1 kit (branch `claude/project-thread-118554`).**
+- `facets.md`: step 5 results on `t01`-`t12`. Rename (G4): `public-data` to `offline-data`, because offline analysis of a platform's private logs had no value (`t11`).
+- `glossary.md`: `offline-data` relabelled; scope notes on `selection` and `prediction` (a ranker's scoring model is `prediction`, `t07`).
+- `rounds/round-1/` **new**: `items.csv` (45), `make_prompts.py`, three rater prompts, the 61-label name test, README.
+
 ## 2026-11-29
 
 **Step 2 samples drawn and step 4 facet options (branch `claude/project-thread-118554`).** After the source writeups, topics and designs were written in recommending-research.

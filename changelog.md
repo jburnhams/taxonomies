@@ -4,6 +4,8 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-30
 
+**Recommending: set A chosen, first glossary (branch `claude/project-thread-118554`).** 61 `candidate` entries and first mappings. See `domains/recommending/changelog.md`.
+
 **Learning stage 1 adopted (branch `claude/project-thread-s4pqve`).** Jonathan chose to adopt; 54 terms `approved`, scope `in use`, and learning-research's instructions point at the glossary. See `domains/learning/changelog.md`.
 
 ## 2026-11-29

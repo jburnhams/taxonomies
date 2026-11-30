@@ -1,15 +1,16 @@
 # Recommending taxonomy: facets
 
-**In one line**: three options for the questions that sort every source and finding in recommending-research.
-The recommendation is set A, which asks which part of the engine an item is about, which use it applies to,
-and what kind of evidence stands behind it. Waiting for Jonathan's choice (process step 4).
+**In one line**: three sorting questions for every source and finding in recommending-research (which part of
+the engine, which use, what kind of evidence), set A, chosen by Jonathan 2026-11-30, with the two alternatives he
+did not take.
 
 **In plain words**: a facet is a question you can ask of any item, with a short list of answers. With set A you
 could find, for example, "every finding about exploration that applies to elearning and was shown only in
 simulation". The research pass and the designs most often need that kind of question. Stage 1 only needs facets
 that work across the whole repo. The elearning and media stages get finer ones later (proposal M1).
 
-**Status**: options, 2026-11-29. No glossary entries are written until a set is chosen.
+**Status**: set A chosen by Jonathan, 2026-11-30 (process step 4). Its 20 values have `candidate` entries in
+[`glossary.md`](./glossary.md); they are tested in step 5 and round 1.
 
 ## How these were found
 
@@ -34,13 +35,14 @@ that work across the whole repo. The elearning and media stages get finer ones l
   in the tables below. In a first try, a single `selection` value took 18 of 60 items, so it was split into
   `selection` and `planning`.
 
-## Set A (recommended): area, use, evidence
+## Set A (chosen): area, use, evidence
 
 ### Area (`area`)
 
 - **Question**: which part of the engine is it about?
 - **Principle**: the part of the engine that would change if the item were acted on.
-- **Values** (build-sample count in brackets):
+- **Values**: `signals`, `representation`, `prediction`, `selection`, `planning`, `exploration`, `values`, `evaluation`, `records`, `governance`
+- **Value notes** (build-sample count in brackets):
   - `signals` (4): what observations mean: implicit feedback, exposure and examination, duration, position, evidence weights.
   - `representation` (4): how items and people are described: embeddings, entities, external graphs, profiles, retrieval indexes.
   - `prediction` (5): outcome models: acceptance, engagement, fulfilment, delayed outcomes, the model ladder and baselines.
@@ -56,7 +58,8 @@ that work across the whole repo. The elearning and media stages get finer ones l
 
 - **Question**: which use does it apply to?
 - **Principle**: the application where acting on it would change something.
-- **Values**:
+- **Values**: `elearning`, `media`, `any`
+- **Value notes**:
   - `elearning` (15): choosing a learner's next activity, Flashtap first.
   - `media` (18): video and audiobook libraries.
   - `any` (27): the engine in general.
@@ -66,14 +69,24 @@ that work across the whole repo. The elearning and media stages get finer ones l
 - **Question**: what kind of evidence stands behind it?
 - **Principle**: the strongest support the item itself reports, taking the item as written. For a source, this is
   its own method. For a finding, it is the method behind the claim.
-- **Values**:
+- **Values**: `live-test`, `offline-data`, `small-study`, `simulation`, `theory`, `account`, `proposal`
+- **Value notes**:
   - `live-test` (6): an online test on a production platform, which is the authors' claim for that platform.
-  - `public-data` (12): offline results on a public dataset or benchmark.
+  - `offline-data` (12): offline results on logged or benchmark data, public or private (was `public-data`; step 5).
   - `small-study` (7): a classroom, lab or small user study with real people.
   - `simulation` (2): results from a simulator only.
   - `theory` (5): a proof, derivation or textbook argument.
   - `account` (7): a description, specification or position with no data, such as a standard, a blog post or an essay.
   - `proposal` (21): our own decision, experiment or open question.
+
+### Step 5: bare facet test (12 items, 2026-11-30)
+
+One sorter classified `t01`-`t12` with the facet names and value notes only. All twelve took a value of each facet; four hesitated:
+
+- `t11` (Bing cursor logs): offline analysis of a platform's private logs had no `evidence` value, so `public-data` became `offline-data`.
+- `t07` (providers' tags as ranker features): `selection` or `prediction`; a ranker's scoring model and features are `prediction` (scope notes on both).
+- `t04` (an Open item naming unstored sources): an Open or not-stored note takes the area of the question its doc answers (rule for raters).
+- `t01` (build the outcome model before the explorer): `exploration` or `prediction`; the first thing named decides (rule for raters, as `learning`).
 
 ### Checks
 
