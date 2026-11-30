@@ -2,6 +2,8 @@
 
 ## 2026-11-30
 
+**Codex pass 2 and round 4 run (branch `claude/project-thread-118554`).** Jonathan asked to try Codex again and its limit had cleared: GPT-6.2-Astra (`codex exec`, effort high) wrote `probes/judgements/openai-2.csv` and `rounds/round-4/answers/openai.csv` with raw files, first run, no re-runs. It judged `w13` not faithful (says the passage does not mention students); its round-4 sorts put `v02` and `v04` on `small-study`. `results.md` not rescored.
+
 **Round 4 scored: `small-study` filled (branch `claude/project-thread-118554`).** `rounds/round-4/results.md` **new**. `w09` and `w12` made the shortlist and landed on `small-study`, so it has 6 items. Codex was at its usage limit, but its answer cannot change any outcome that decides whether a value is filled. Every value now has five or more items, and stage 1 is ready for adoption.
 
 **Judges pass 2 and round 4 run, two of three (branch `claude/project-thread-118554`).** Claude Opus 5.5 (`claude -p`) and Gemini 3.8 Flash (strata-models, paid key after the free key's 503; Antigravity still out of quota) judged w09, w12-w14 (`probes/judgements/<judge>-2.csv`) and sorted v01-v04 (`rounds/round-4/answers/`). Codex (GPT-6.2-Astra) did not run: the ChatGPT plan's usage limit is reached until 2026-12-03 08:09. Not yet scored.

@@ -1,0 +1,5 @@
+id,faithful,plain,ambiguous,rewrite,note
+w09,yes,yes,1,"[Educational recommenders and the next activity (Q11) / Evidence] In a study of 215 undergraduates who practised 80 French verb items, neither learning gains nor motivation after the session differed significantly across the five predicted success bands and the mixed group.","The rewrite makes clear that the comparison included the mixed group."
+w14,yes,yes,1,,"The draft identifies the logs, the reward used to score each exercise and the two methods being compared."
+w13,no,yes,1,"[Evaluating with tens of users (Q13) / Evidence] Even when the two conditions were equal, 9.4% of simulations found a significant difference with Thompson sampling, compared with 5.0% with uniform assignment.","The passage gives the simulated assignment methods and both rates. It does not say the simulations modeled students."
+w12,yes,yes,1,,The comparison with the expert sequence makes clear how exercise choice changed for pupils during the single session.
