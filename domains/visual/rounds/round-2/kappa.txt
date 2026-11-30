@@ -1,0 +1,59 @@
+$ python3 tools/kappa.py $R/{claude,openai,gemini}.csv
+raters: claude, openai, gemini; items compared: 50
+
+| Facet | Unanimous | Fleiss' kappa | claude-openai | claude-gemini | openai-gemini |
+|---|---|---|---|---|---|
+| task | 84% | 0.87 | 0.86 | 0.90 | 0.86 |
+| grounding | 80% | 0.77 | 0.82 | 0.70 | 0.80 |
+| evidence | 92% | 0.91 | 0.90 | 0.97 | 0.87 |
+
+Not unanimous (claude / openai / gemini); majority value, or SPLIT when none (M5):
+- `h02` task: records / records / restoration -> records
+- `h07` task: generation / evaluation / generation -> generation
+- `h16` task: evaluation / geometry / geometry -> geometry
+- `h19` task: recognition / evaluation / recognition -> recognition
+- `h35` task: records / records / estimation -> records
+- `h36` task: records / evaluation / evaluation -> evaluation
+- `h39` task: geometry / evaluation / geometry -> geometry
+- `h49` task: restoration / evaluation / restoration -> restoration
+- `h01` grounding: same-subject / single-image / single-image -> single-image
+- `h02` grounding: single-image / single-image / same-capture -> single-image
+- `h15` grounding: single-image / single-image / same-subject -> single-image
+- `h21` grounding: single-image / single-image / same-subject -> single-image
+- `h34` grounding: same-subject / single-image / single-image -> single-image
+- `h35` grounding: single-image / none / single-image -> single-image
+- `h38` grounding: same-subject / single-image / single-image -> single-image
+- `h40` grounding: single-image / single-image / same-subject -> single-image
+- `h47` grounding: single-image / single-image / same-capture -> single-image
+- `h50` grounding: single-image / none / none -> none
+- `h04` evidence: proposal / account / proposal -> proposal
+- `h16` evidence: benchmark / benchmark / proposal -> benchmark
+- `h26` evidence: proposal / benchmark / proposal -> proposal
+- `h47` evidence: account / benchmark / account -> account
+
+$ python3 tools/kappa.py $R/{openai,gemini}.csv --ref $R/claude.csv
+raters: openai, gemini; items compared: 50
+
+| Facet | Agreement | Cohen's kappa |
+|---|---|---|
+| task | 88% | 0.86 |
+| grounding | 88% | 0.80 |
+| evidence | 92% | 0.87 |
+
+Disagreements (openai / gemini):
+- `h02` task: records / restoration
+- `h07` task: evaluation / generation
+- `h19` task: evaluation / recognition
+- `h35` task: records / estimation
+- `h39` task: evaluation / geometry
+- `h49` task: evaluation / restoration
+- `h02` grounding: single-image / same-capture
+- `h15` grounding: single-image / same-subject
+- `h21` grounding: single-image / same-subject
+- `h35` grounding: none / single-image
+- `h40` grounding: single-image / same-subject
+- `h47` grounding: single-image / same-capture
+- `h04` evidence: account / proposal
+- `h16` evidence: benchmark / proposal
+- `h26` evidence: benchmark / proposal
+- `h47` evidence: benchmark / account
