@@ -32,8 +32,8 @@ Built with the method in [`design/process.md`](../../design/process.md) (version
   visual-research and strata-models. Where they conflict, Jonathan's reading wins.
 - **Owner**: Jonathan. Agents approve changes that pass T1-T6 with a logged reason; Jonathan reviews
   [`changelog.md`](./changelog.md) and can veto (J8, spec G1).
-- **Status**: started 2026-11-30: steps 0 to 4 done ([samples](./samples.md), [harvest](./harvest.md),
-  [facet options](./facets.md)); waiting for Jonathan to choose a facet set.
+- **Status**: started 2026-11-30: steps 0 to 6 done ([samples](./samples.md), [harvest](./harvest.md),
+  [facets](./facets.md), set A chosen by Jonathan, and [glossary](./glossary.md) candidates); round 1 next.
 
 ## Step 0: start, and reuse
 

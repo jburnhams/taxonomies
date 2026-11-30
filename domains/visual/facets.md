@@ -1,8 +1,8 @@
 # Visual taxonomy: facets
 
 **In one line**: three sorting questions for every source and finding in visual-research (which task, what
-subject-specific evidence the output rests on, what kind of support the item has), set A recommended, with two
-alternatives, for Jonathan to choose (process step 4).
+subject-specific evidence the output rests on, what kind of support the item has), set A, chosen by Jonathan
+2026-11-30, with the two alternatives he did not take.
 
 **In plain words**: a facet is a question you can ask of any item, with a short list of answers. With set A you
 could find, for example, "every restoration finding that leans on other photos of the same person and was only
@@ -11,7 +11,8 @@ came from this photo, from the person's other photos, or from a model's prior. S
 across the whole visual domain, so the values are chosen to hold for photo restoration and video generation too,
 not only faces. Those areas get finer facets later (method v1.1 M1).
 
-**Status**: options, 2026-11-30. Not chosen yet; no glossary entry is written until Jonathan picks a set.
+**Status**: set A chosen by Jonathan, 2026-11-30 (process step 4). Its 18 values have `candidate` entries in
+[`glossary.md`](./glossary.md); they are tested in round 1.
 
 ## How these were found
 
@@ -38,7 +39,7 @@ not only faces. Those areas get finer facets later (method v1.1 M1).
   below. In a first try `restoration` took 27 of 60 items, so geometry (3D fits, correspondence, atlases) was
   split out as its own task.
 
-## Set A (recommended): task, grounding, evidence
+## Set A (chosen): task, grounding, evidence
 
 ### Task (`task`)
 
@@ -59,7 +60,9 @@ not only faces. Those areas get finer facets later (method v1.1 M1).
 ### Grounding (`grounding`)
 
 - **Question**: what subject-specific evidence does the method or output rest on?
-- **Principle**: the widest source of evidence about this subject that the item uses. "Widest" is the first in
+- **Principle**: the widest source of evidence about this subject that the item uses. The subject is what the
+  output is about: the photo for a photo-level output (a date, a capture type), the person for a person-level one
+  (identity, age, a portrait) (step 5, `t09`). "Widest" is the first in
   this order: `same-subject`, `same-capture`, `single-image`, `population-only`, `none`.
 - **Values**: `same-subject`, `same-capture`, `single-image`, `population-only`, `none`
 - **Value notes**:
@@ -72,7 +75,8 @@ not only faces. Those areas get finer facets later (method v1.1 M1).
 ### Evidence (`evidence`)
 
 - **Question**: what kind of support stands behind it?
-- **Principle**: the strongest support the item itself reports. "Strongest" is the first in this order:
+- **Principle**: the strongest support the item itself reports, taking the item as written: a finding that
+  describes a paper's method without its numbers is `account`, even if the paper has them (step 5, `t02`). "Strongest" is the first in this order:
   `real-photos`, `benchmark`, `theory`, `account`, `proposal`.
 - **Values**: `real-photos`, `benchmark`, `theory`, `account`, `proposal`
 - **Value notes**:
@@ -91,6 +95,23 @@ not only faces. Those areas get finer facets later (method v1.1 M1).
   (method v1.1 M2), as `learning` and `recommending` did.
 - Photo restoration and video generation have no items yet. When their first topic docs land, a probe round
   checks that their items take these values without a new one (scope, stages 3 and 4).
+
+### Step 5: bare facet test (12 items, 2026-11-30)
+
+One sorter classified `t01`-`t12` with the facet names and value notes only. All twelve took a value of each facet,
+and no value was missing. Five hesitated, and each gave a rule rather than a new value:
+
+| Item | Took | Hesitation and outcome |
+|---|---|---|
+| `t02` AlbumVSR's atlas, described | geometry, same-subject, account | the paper has numbers but the item does not: evidence is the item as written (principle above) |
+| `t03` BioDDM | restoration, single-image, benchmark | looks like identity guidance, but the identity comes from the degraded input itself, so `single-image`; it becomes the near miss for `same-subject` |
+| `t04` DINOv3 in metrics, not guidance | evaluation, none, proposal | sits in the geometry doc; the task it would change is evaluation (task principle) |
+| `t08` RigFace, unreadable | generation, none, account | an unreadable source takes the task and grounding of the passage that cites it, and `account` (rule for raters) |
+| `t09` D13 review order | estimation, single-image, proposal | dating a photo from its other faces: the subject is the photo, so `single-image` (principle above); a review loop takes the task whose output it improves |
+
+The split CQ3 asks for (synthetic degradations versus web benchmarks) could be made on these items: `t03` is
+synthetic, `t06`, `t10` and `t12` are real benchmark photos. It stays one value until round 1 shows whether raters
+agree on it for papers that report both.
 
 ### Checks
 

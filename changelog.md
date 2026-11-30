@@ -10,6 +10,7 @@ generation and more.
 - `domains/visual/` **new**: scope, requests, changelog, `sample.py`, items, samples, harvest and facet options
   (steps 0 to 4); details in [its changelog](./domains/visual/changelog.md).
 - `README.md`: `visual` added to Domains.
+- Then: Jonathan chose facet set A; step 5 test and 53 glossary candidates (steps 5 and 6).
 
 **Recommending round 1 results (branch `claude/project-thread-118554`).** J23 passes; the name test is at 75%, so 15 labels are relabelled; the evidence and use rules are fixed. See `domains/recommending/changelog.md`.
 

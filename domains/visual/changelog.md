@@ -2,6 +2,14 @@
 
 ## 2026-11-30
 
+**Facet set A chosen; bare facet test and glossary candidates (branch `claude/project-thread-8papnr`).** Jonathan
+chose set A (task, grounding, evidence) on the decision card. Steps 5 and 6.
+- `facets.md`: set A marked chosen; step 5 results on `t01`-`t12` (no value missing; rules for the subject of a
+  photo-level output, evidence as written, and unreadable sources).
+- `glossary.md` **new**: 18 facet values and 35 kernel terms, all `candidate`; nine label choices listed for
+  Jonathan's veto (J8). `tools/check_domain.py` passes except two plural flags, explained there.
+- `scope.md`: status updated.
+
 **Samples, harvest and facet options (branch `claude/project-thread-8papnr`).** Steps 2 to 4 over
 visual-research at `809bbd5`, once its topic and design docs existed.
 - `sample.py` **new**: adapted from `recommending`; items are sources, topic and design findings, and decision
