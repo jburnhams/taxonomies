@@ -10,6 +10,7 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 - `domains/prompts/glossary.md`: `content-bound-approval` **new** (candidate); J8 item 10 records Jonathan's label choice.
 - `domains/prompts/backlog.md`: two open rows (shadow mode, workflow script).
 - `domains/prompts/changelog.md`: the operations.
+- `design/spec.md` N2, `design/growth.md` R3, `design/decisions.md` J35 **new**: Jonathan's rule that warrant does not outrank clarity; an ambiguous frequent word loses to a clear established term and becomes an alias. Prompted by the "pin" label.
 - `tools/term.py`: `intake` drops a `---` comment footer from an issue field, which had run into the **Asked** field of all three records.
 
 **Recommending: set A chosen, first glossary (branch `claude/project-thread-118554`).** 61 `candidate` entries and first mappings. See `domains/recommending/changelog.md`.
