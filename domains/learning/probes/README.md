@@ -44,3 +44,6 @@ shortlist goes to probe round 4.
   three judges passed 14 of 32. All 32 are revised once in [`revised.csv`](./revised.csv)
   ([`make_revised.py`](./make_revised.py)); pass 2 (`judge-prompt-2.md`) and
   [round 4](../rounds/round-4/README.md) follow. Results and the shortlist: [`shortlist.md`](./shortlist.md).
+- Pass 2 (answers `c69c106`): two of three judges passed 26 of 32, all kept as the
+  [shortlist](./shortlist.md) (14 targets, 12 near misses), fixed before round 4 was read.
+  In [round 4](../rounds/round-4/results.md) all 26 landed where they were written to.

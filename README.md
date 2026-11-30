@@ -64,8 +64,8 @@ Changes for large domains are proposed in
 - [`domains/voice/`](./domains/voice/scope.md): `jburnhams/voice-research` (spoken and
   written voice cloning), stage 1 (kernel and areas) in use since 2026-11-27, aligned with `prompts`.
 - [`domains/learning/`](./domains/learning/scope.md): `jburnhams/learning-research` (early years to KS1
-  curriculum, learning science and adaptive learning, for Flashtap), stage 1 started 2026-11-29: facet set A chosen,
-  51 glossary candidates, round 1 next.
+  curriculum, learning science and adaptive learning, for Flashtap), stage 1 (kernel and areas) in use since 2026-11-30:
+  facet set A (area, subject, authority, population), 54 approved terms.
 - [`domains/recommending/`](./domains/recommending/scope.md): `jburnhams/recommending-research` (an adaptive,
   desirability-guided recommender for video, audiobooks and elearning), started 2026-11-29: scope and a first harvest.
 

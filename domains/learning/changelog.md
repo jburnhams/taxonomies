@@ -1,6 +1,27 @@
 # Learning taxonomy: changelog
 
+## 2026-11-30
+
+**Adopt stage 1 (branch `claude/project-thread-s4pqve`, PR #47).** Jonathan chose to adopt on 2026-11-30.
+- **adopt** stage 1 (process step 10). `scope.md` status is now `in use`, and all 54 entries in `glossary.md` are `approved`, each with a History line. The ending conditions:
+  - T1-T6: one flag remains, T3 on `maths`. "Maths" is the British name of the subject, not a plural.
+  - T7 and T8: rounds 1 and 2 passed J23 with one item Unsorted.
+  - T9: 94%.
+  - T10: answered in round 1 (below).
+  - T11: none of the rater notes in rounds 1-4 asks for a value the facets lack. The notes that say "unsure" weigh two `authority` values against each other: whether a foreign curriculum binds, and whether a finding pools studies. Both cases already have near misses.
+  - Probe rounds 3-4: every value has at least five items.
+  - Approved by Claude (G1); Jonathan chose to adopt and can veto any term.
+- **put into use** (step 11): learning-research's `CLAUDE.md` now says to use the glossary's heading words, run `changes --since` at the start of a pass, and file a `clarify` or `change` issue for a term that is unclear or wrong (J32).
+- `README.md`: domain status.
+
 ## 2026-11-29
+
+**Probe judges, pass 2; shortlist; round 4 scored (branch `claude/project-thread-s4pqve`).** Pass 2 and round 4 ran on omarchy together (answers `c69c106`, `3fb2de4`).
+- `probes/judgements/*-2.csv` (from omarchy): the three judges on the 32 revised drafts.
+- `probes/shortlist.md`: pass 2 and the shortlist, 26 of 32 (14 targets, 12 near misses), committed (`48d83af`) before round 4 was read.
+- `rounds/round-4/results.md` **new**: all 14 shortlisted targets get their value and all 12 near misses go to their neighbour, unanimously. `practice` 8, `engagement` 6, `governance` 8, `adult` 6 items across rounds 1-4, so every value has five or more. Fleiss' κ (all 32): 0.96 area, 0.74 subject, 0.94 authority, 1.00 population. `w29` is SPLIT on `area` (not the facet it probes).
+- `rounds/round-4/make_prompts.py`: pinned to its kit (`7531e38`); the prompts are unchanged. `rounds/round-4/README.md`: the same.
+- `probes/README.md`, `scope.md`: status. Step 10 (adopt) is next.
 
 **Probe judges, pass 1; revision; round 4 kit (branch `claude/project-thread-s4pqve`, PR #46).** The three judges ran on omarchy (answers `dabbc75`).
 - `probes/judgements/` (from omarchy): Claude, OpenAI and Gemini scores for the 32 drafts.
