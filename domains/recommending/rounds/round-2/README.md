@@ -1,7 +1,7 @@
 # Recommending stage 1, round 2: agreement test kit
 
 **In one line**: round 2 runs the three raters on the 50 held-out items with round 1's fixes, and runs a fresh name
-test of all 61 labels, 14 of them new.
+test of all 61 labels, 15 of them new.
 
 **What changed since round 1** ([`../round-1/results.md`](../round-1/results.md)):
 - **Rules**:
@@ -9,7 +9,7 @@ test of all 61 labels, 14 of them new.
   - a correction is `proposal` unless it quotes a measured result;
   - a method or formula stated without proof or data is `account`;
   - a model comparison on a media dataset is `any`.
-- **Glossary**: 14 relabels after the name test, and the scope fixes to `proposal`, `account` and `media`.
+- **Glossary**: 15 relabels after the name test, and the scope fixes to `proposal`, `account` and `media`.
 
 ## Files
 

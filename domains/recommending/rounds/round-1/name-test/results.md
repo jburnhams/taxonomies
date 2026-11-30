@@ -1,7 +1,7 @@
 # Recommending stage 1, round 1: name test (T9) results
 
-**In one line**: 47 of 61 labels pass (77%), short of the 80% target. OpenAI missed 7 and Gemini 12. Each of the
-14 failing labels is relabelled with its ID kept, and round 2 tests them again.
+**In one line**: 46 of 61 labels pass (75%), short of the 80% target. OpenAI missed 7 and Gemini 13. Each of the
+15 failing labels is relabelled with its ID kept, and round 2 tests them again.
 
 **Readers**:
 - GPT-6.2-Astra (`codex exec`, effort high).
@@ -16,6 +16,7 @@ neither takes its near miss.
 |---|---|---|---|---|
 | account | miss | miss | Both read it as a user or household account. | `descriptive account` |
 | any | miss | miss | Both read it as a general wildcard, not a use. | `any use` |
+| choice | pass | miss | Gemini gave both the engine's choice and the person's, which takes the near miss (select mode). | `person's choice` |
 | confidence weight | pass | miss | Gemini read it as certainty in a predicted score, which is the near miss (predictive uncertainty). | `evidence weight` |
 | evidence record | miss | miss | OpenAI read it as research evidence, which is the near miss. Gemini read it as a raw log entry. | `preference reading` |
 | governance | miss | pass | OpenAI read it as the rules that set the engine's goals. This is the same miss as `learning`'s. | `compliance` |
@@ -30,12 +31,11 @@ neither takes its near miss.
 | uniform random slice | pass | miss | Gemini read it as random traffic for exploration and training, which is the near miss. | `measurement slice` |
 
 **The pattern**:
-- Seven of the 14 misses are facet values. These were shown as bare words with no facet name, so short labels
+- Seven of the 15 misses are facet values. These were shown as bare words with no facet name, so short labels
   (`account`, `any`, `media`, `proposal`, `theory`) took their everyday sense.
-- Five misses took the entry's own near miss. That means the near miss is real, and the label has to rule it out.
+- Six misses took the entry's own near miss. That means the near miss is real, and the label has to rule it out.
 
 **Passes counted with a note**:
-- `choice`: Gemini gave both senses, the engine's and the person's.
 - `elearning`: Gemini read it as a subsystem, not a use.
 - `fulfilment`: OpenAI read it as the person's hopes, which is close to `satisfaction`.
 - `preference`: Gemini read it as a learned profile.

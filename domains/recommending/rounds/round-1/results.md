@@ -2,7 +2,7 @@
 
 **In one line**: all three facets pass J23. Fleiss' κ is 0.95 on `area`, 0.78 on `use` and 0.81 on `evidence`.
 The openai-gemini pair scores 0.95, 0.72 and 0.77. Only one item has no majority on a facet: `r01`'s `area` goes to
-**Unsorted** (T7). The name test fails at 77% ([name-test/results.md](./name-test/results.md)), so 14 labels are
+**Unsorted** (T7). The name test fails at 75% ([name-test/results.md](./name-test/results.md)), so 15 labels are
 relabelled.
 
 **How it was run**: on omarchy on 2026-11-30, kit `79471b2`, answers `572d98b` and `020e4da`. The raters were:

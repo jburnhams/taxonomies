@@ -7,7 +7,6 @@ The repo is research for one recommendation engine that learns what a person is 
 - behaviour policy
 - candidate
 - catalogue item
-- choice
 - compliance
 - decision
 - descriptive account
@@ -36,6 +35,7 @@ The repo is research for one recommendation engine that learns what a person is 
 - our proposal
 - outcome
 - person
+- person's choice
 - planning
 - policy
 - prediction

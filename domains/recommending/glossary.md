@@ -3,7 +3,7 @@
 **In one line**: one entry per concept in recommending-research, with the word to use, the other words people
 use for it, a definition, an example and a near miss.
 
-**Status**: 14 labels relabelled after round 1's name test (2026-11-30, IDs kept; [results](./rounds/round-1/name-test/results.md)). 20 `candidate` values of facet set A (chosen by Jonathan 2026-11-30, [`facets.md`](./facets.md)) and
+**Status**: 15 labels relabelled after round 1's name test (2026-11-30, IDs kept; [results](./rounds/round-1/name-test/results.md)). 20 `candidate` values of facet set A (chosen by Jonathan 2026-11-30, [`facets.md`](./facets.md)) and
 41 `candidate` kernel terms that resolve the harvest's synonym sets and homonyms and answer competency questions
 4-12. "value", "model", "state" and "domain" alone get no entry (homonyms 1-3, 7): use the labelled sense. Everything
 is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
@@ -18,7 +18,7 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 3. **`preference reading`** (was `evidence record`), not "evidence": the repo's evidence rules use "evidence" for
    research support, and in round 1's name test one reader still took "evidence record" that way. `evidence weight`
    (was `confidence weight`) keeps the word only in a pair a reader did not misread; round 2 retests it.
-4. **`choice`** for a person's act and `single pick` (was `select mode`) for the engine's; "selection" alone is left
+4. **`person's choice`** (was `choice`) for a person's act and `single pick` (was `select mode`) for the engine's; "selection" alone is left
    to the `area` value.
 5. **`desirability weight`** for lambda, keeping "lambda" as an alias, so the docs can say what it weighs.
 6. **`any use`** (was `any`) is not a catch-all: it is used only when the item would change the engine the same way for every use.
@@ -474,17 +474,17 @@ is `candidate` until stage 1 passes its rounds (spec G3). Field rules:
 - **Warrant**: examination 83 / 22
 - **History**: 2026-11-30 added.
 
-### choice (`choice`)
+### person's choice (`choice`)
 
-- **Definition**: Choice is a person's act of taking an activity from what was offered, including taking none.
+- **Definition**: Person's choice is a person's act of taking an activity from what was offered, including taking none.
 - **Scope**: Includes a tap on a game tile and pressing play. Excludes assigned and autoplayed starts.
-- **Aliases**: selection (by a person), pick
+- **Aliases**: choice, selection (by a person)
 - **Example**: [rec-slates.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-slates.md), choice model with a none option.
-- **Near miss**: Select mode: the engine choosing one activity, not the person.
+- **Near miss**: Single pick: the engine choosing one activity, not the person.
 - **Kind**: happening
 - **Status**: candidate
 - **Warrant**: choice 428 / 87; harvest homonym 8
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "choice" after the round 1 name test: Gemini gave the engine's choice as well as the person's, which takes the near miss.
 
 ### start mode (`presentation-mode`)
 
