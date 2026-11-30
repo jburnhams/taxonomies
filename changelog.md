@@ -4,6 +4,8 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-11-30
 
+**Recommending stage 1 adopted (branch `claude/project-thread-118554`).** Jonathan chose to adopt; all 61 terms are approved and the scope is in use. See `domains/recommending/changelog.md`.
+
 **Recommending: Codex judges pass 2 and round 4 answers (branch `claude/project-thread-118554`).** The usage limit had cleared; both OpenAI files added. See `domains/recommending/changelog.md`.
 
 **Recommending round 4 scored (branch `claude/project-thread-118554`).** `small-study` is filled; stage 1 meets J23, T9 and M3 and is ready for Jonathan to adopt. See `domains/recommending/changelog.md`.
