@@ -167,3 +167,47 @@ T9 94%; see [`rounds/stage2-round-1/results.md`](./rounds/stage2-round-1/results
   - `hands-on-practical`: requires physical manipulatives, apparatus, fieldwork, making or first-hand enquiry.
   - `adult-mediated`: requires spoken dialogue, explanation, debate or judgement with a grown-up or peer.
   - `extended-creation`: requires sustained open-ended writing, design, performance or multi-stage project work.
+
+---
+
+## Stage 2b: Extended curriculum & mapping facets (in use, 2026-12-01)
+
+Four facets promoted from `learning-research/curriculum/schema/` pending enums so every schema enum is governed by `taxonomies` with zero homonym collisions against Stage 1. Stage 2b round 1 passed J23 with 100% unanimous agreement (Fleiss' κ = 1.00 on all four facets; T9 100%; [`rounds/stage2b-round-1/results.md`](./rounds/stage2b-round-1/results.md)).
+
+### Cognitive demand (`cognitive-demand`)
+
+- **Question**: What level of cognitive processing does this node demand?
+- **Principle**: Anderson & Krathwohl's (2001) revised cognitive process dimension.
+- **Values**: `remember`, `understand`, `apply`, `analyse`, `evaluate`, `create`
+- **Value notes**:
+  - `remember`: retrieve facts, symbols or conventions from memory.
+  - `understand`: construct meaning, classify, compare, summarise or explain.
+  - `apply`: execute a procedure, method or model in a situation.
+  - `analyse`: break into parts, distinguish structure, infer or relate evidence.
+  - `evaluate`: judge reliability, suitability or validity against criteria.
+  - `create`: plan, design or compose an original product, text or investigation.
+
+### Alignment (`alignment`)
+
+- **Question**: How closely does an external curriculum objective match the mapped canonical nodes?
+- **Principle**: degree and direction of semantic alignment in `curriculum-mapping` files (Schema.org `AlignmentObject` / 1EdTech CASE 1.1).
+- **Values**: `exact-match`, `partial-match`, `broader-than`, `narrower-than`, `enrichment-source`, `out-of-scope`
+- **Value notes**:
+  - `exact-match`: the external objective matches the mapped canonical node(s) in scope and demand.
+  - `partial-match`: overlaps substantially but differs in range, parameter bounds or depth.
+  - `broader-than`: the external objective is coarser and spans more than the mapped canonical node(s).
+  - `narrower-than`: the external objective covers only a sub-slice of the mapped canonical node(s).
+  - `enrichment-source`: cited as depth or breadth enrichment from another jurisdiction or mastery source.
+  - `out-of-scope`: recorded for completeness but deliberately not mapped to canonical nodes.
+
+### Applied theme (`applied-theme`)
+
+- **Question**: Which cross-cutting applied capability theme does this node develop?
+- **Principle**: England NC 2026 draft framework cross-curricular themes (pp. 13–20, Tables 1–2).
+- **Values**: `digital-ai-literacy`, `financial-literacy`, `media-literacy`, `learning-how-to-learn`, `oracy`, `numeracy-across-curriculum`
+
+### Framework role (`framework-role`)
+
+- **Question**: What role does this mapped external framework play?
+- **Principle**: separates statutory national curricula from advisory guidance, test frameworks and app content packs (avoiding homonyms with Stage 1 `guidance` and `assessment`).
+- **Values**: `national-curriculum`, `guidance-framework`, `assessment-framework`, `app-content`

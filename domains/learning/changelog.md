@@ -2,6 +2,11 @@
 
 ## 2026-12-01
 
+**Adopt stage 2b (extended curriculum & mapping facets) after round 1 (branch `curriculum-stage-2b`).** Promoted all 4 pending curriculum JSON schema enums into `domains/learning` (fixing Stage 1 homonyms `guidance` -> `guidance-framework` and `assessment` -> `assessment-framework`) and ran 3-family J23 agreement (110 items) + 24-label T9 name test.
+- `facets.md`, `glossary.md`: added 4 facets (`cognitive-demand`, `alignment`, `applied-theme`, `framework-role`; 22 values) and approved all 24 candidates (including `sub-skill` and `schooling-year`) -> **111 approved terms total**.
+- `rounds/stage2b-round-1/` **new**: 110 items across 4 facets, shuffled prompts, raw replies, CSVs, T9 name test, and `results.md` (Fleiss' κ **1.00** on all 4 facets; OpenAI–Gemini κ **1.00**; T9 **24/24 = 100%**).
+- T1–T6 (`python3 tools/check_domain.py domains/learning`): 111 terms checked, clean except known `maths` T3.
+
 **Add `sub-skill` and `schooling-year` (`candidate`) for deeper cross-country & lesson-level comparison (branch `curriculum-stage-2`).** Jonathan asked for a deeper canonical tree so different countries' curricula can be equated objectively (e.g. Singapore P1–P2 vs England KS1) and lesson-level Flashtap gaps computed deterministically.
 - `glossary.md`: added `sub-skill` and `schooling-year` as `candidate` terms (89 terms checked; T1–T6 clean except known `maths` T3).
 
