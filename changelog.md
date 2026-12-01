@@ -2,6 +2,10 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-01
+
+**Learning stage 2 (curriculum) adopted after round 1 (branch `curriculum-stage-2`).** Added 4 curriculum facets (`inclusion-role`, `knowledge-form`, `relation`, `teachability`) and 33 terms (87 approved total), ran 3-family J23 agreement (Fleiss' κ 0.82–1.00, 0 Unsorted) and T9 name test (94%, `curriculum leaf` relabelled to `node note`). See `domains/learning/changelog.md`.
+
 ## 2026-11-30
 
 **Recommending stage 1 adopted (branch `claude/project-thread-118554`).** Jonathan chose to adopt; all 61 terms are approved and the scope is in use. See `domains/recommending/changelog.md`.

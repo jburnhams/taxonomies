@@ -1,5 +1,20 @@
 # Learning taxonomy: changelog
 
+## 2026-12-01
+
+**Adopt stage 2 (curriculum) after round 1 (branch `curriculum-stage-2`).** Ran full three-family J23 agreement test (Claude Opus 5.5, OpenAI `gpt-6.2-astra`, Gemini 4 Neon) on 35 curriculum nodes and 35 curriculum edges, plus T9 name test on all 33 stage 2 labels (two non-Claude readers).
+- `rounds/stage2-round-1/` **new**: `nodes-items.csv`, `edges-items.csv`, `make_prompts.py`, shuffled per-rater prompts, raw replies, extracted CSVs, `name-test/` guesses, and `results.md`.
+- **Agreement (T8 / J23)**: all four facets passed on round 1 with 0 Unsorted and 0 three-way splits — `inclusion-role` Fleiss' κ 1.00 (O-G 1.00), `knowledge-form` 0.88 (O-G 0.85), `teachability` 0.82 (O-G 0.87), `relation` 1.00 (O-G 1.00).
+- **Name test (T9)**: 31/33 (94%) passed. Both readers read `curriculum leaf` as a tree leaf node rather than a linked prose document -> **relabelled** `curriculum leaf` to `node note` (ID `curriculum-leaf` unchanged; `curriculum leaf, prose leaf` kept as aliases).
+- **adopt** stage 2 (step 10, spec G1 / J8, subject to Jonathan veto): all 33 stage 2 entries in `glossary.md` moved to `approved` (87 total approved terms); `scope.md` and `facets.md` updated to `in use`.
+- T1–T6 check (`python3 tools/check_domain.py domains/learning`): 87 terms checked, clean except the known `maths` T3 mass-noun flag.
+
+**Start stage 2 (curriculum): frame, facets and candidate glossary (branch `curriculum-stage-2`).** Jonathan asked to progress the taxonomy ahead of our structured curriculum JSON schemas, incorporating England NC 2026 draft, Oak Curriculum API, 1EdTech CASE 1.1 and Schema.org `LearningResource` / `AlignmentObject`.
+- `scope.md`: marked stage 2 (`Curriculum`) `in progress`, recorded newly read external standards in Step 0, and added stage 2 competency questions 14–20.
+- `facets.md`: added four candidate stage 2 curriculum facets (`inclusion-role`, `knowledge-form`, `relation`, `teachability`; 21 values total).
+- `glossary.md`: added 33 `candidate` entries (21 facet values + 12 structural terms: `sub-subject`, `strand`, `sub-strand`, `big-idea`, `topic`, `progression-level`, `curriculum-mapping`, `curriculum-leaf`, `applied-capability`, `representation`, `transfer-form`, `parameter-dimension`).
+- T1–T6 check (`python3 tools/check_domain.py domains/learning`): 87 terms checked, clean except the known `maths` T3 mass-noun flag.
+
 ## 2026-11-30
 
 **Adopt stage 1 (branch `claude/project-thread-s4pqve`, PR #47).** Jonathan chose to adopt on 2026-11-30.
