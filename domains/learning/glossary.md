@@ -1136,9 +1136,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: `maths.number.multiplication.tables.2_5_10` as a sub-skill of `maths.number.multiplication.tables`.
 - **Near miss**: Increasing a display arrangement from a line to scattered dots within one task: a `parameter-dimension`, not a separate curriculum sub-skill.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: Cross-country curriculum diffing (England KS1 vs Singapore P1–P2) and lesson-level Flashtap gap analysis (2026-12-01)
-- **History**: 2026-12-01 added (stage 2 deepening for objective cross-country and lesson-level comparison).
+- **History**: 2026-12-01 added (stage 2 deepening). 2026-12-01 approved (stage 2b round 1 T9 92%; subject to Jonathan veto).
 
 ### schooling year (`schooling-year`)
 
@@ -1148,6 +1148,302 @@ learning-research (private) at `d6e1959`.
 - **Example**: `schooling_years: [1, 2]` aligning England KS1 (Y1–Y2), Singapore Primary 1–2, and US Grades 1–2.
 - **Near miss**: `L1` on our canonical graph: an ability-based `progression-level`, never a school year or age.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: Cross-country curriculum comparison (`curriculum-international.md` C3; 2026-12-01)
-- **History**: 2026-12-01 added (stage 2 deepening for objective cross-country comparison).
+- **History**: 2026-12-01 added (stage 2 deepening). 2026-12-01 approved (stage 2b round 1 T9 92%; subject to Jonathan veto).
+
+---
+
+## Stage 2b: Cognitive demand values (`cognitive-demand`)
+
+### remember (`remember`)
+
+- **Definition**: Remember is a cognitive demand for retrieving discrete facts, symbols, definitions or conventions directly from long-term memory.
+- **Scope**: Covers recall of number bonds, multiplication tables, GPCs, unit conversions and named classifications. Excludes explaining why (`understand`) or executing a multi-step method (`apply`).
+- **Aliases**: recall demand
+- **Example**: Recalling that there are 60 minutes in an hour or recalling 7 x 8 = 56.
+- **Near miss**: Explaining why 2/4 equals 1/2: constructs conceptual meaning, so `understand`.
+- **Kind**: property
+- **Facet**: `cognitive-demand`
+- **Status**: approved
+- **Warrant**: Anderson & Krathwohl 2001; `curriculum/schema/taxonomy-defs.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### understand (`understand`)
+
+- **Definition**: Understand is a cognitive demand for constructing meaning by classifying, comparing, interpreting, summarising or explaining relationships.
+- **Scope**: Covers grouping animals or materials by properties, explaining place value, interpreting part-whole diagrams and answering literal or sequence questions about a story. Excludes direct rote recall (`remember`) and executing procedures (`apply`).
+- **Aliases**: comprehend
+- **Example**: Explaining why a tree is classified as a plant or recognising equivalence of 2/4 and 1/2.
+- **Near miss**: Executing column subtraction on a three-digit problem: carrying out a procedure, so `apply`.
+- **Kind**: property
+- **Facet**: `cognitive-demand`
+- **Status**: approved
+- **Warrant**: Anderson & Krathwohl 2001; `curriculum/schema/taxonomy-defs.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### apply (`apply`)
+
+- **Definition**: Apply is a cognitive demand for carrying out a learned procedure, algorithm, method or representation to solve a task.
+- **Scope**: Covers blending phonemes to decode words, measuring with rulers, setting clock hands, calculating sums and differences, and constructing simple food chains or pictograms. Excludes decomposing structure or inferring unstated causes (`analyse`).
+- **Aliases**: execute procedure
+- **Example**: Using formal columnar addition to compute 348 + 275 or blending graphemes to decode an unfamiliar word.
+- **Near miss**: Judging which material is most suitable for an umbrella based on competing properties: requires criterion-based judgement, so `evaluate`.
+- **Kind**: property
+- **Facet**: `cognitive-demand`
+- **Status**: approved
+- **Warrant**: Anderson & Krathwohl 2001; `curriculum/schema/taxonomy-defs.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### analyse (`analyse`)
+
+- **Definition**: Analyse is a cognitive demand for breaking material into parts, comparing underlying structures, inferring unstated causes or relating evidence.
+- **Scope**: Covers making inferences from story dialogue, comparing fractions with different denominators, using branching classification keys, interpreting data tables and examining food-web interdependence. Excludes judging against explicit criteria (`evaluate`).
+- **Aliases**: analyze
+- **Example**: Inferring a character's motive from clues in dialogue or predicting the impact of removing a predator from a food web.
+- **Near miss**: Sorting pictures into mammals and birds by a taught rule: basic classification, so `understand`.
+- **Kind**: property
+- **Facet**: `cognitive-demand`
+- **Status**: approved
+- **Warrant**: Anderson & Krathwohl 2001; `curriculum/schema/taxonomy-defs.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### evaluate (`evaluate`)
+
+- **Definition**: Evaluate is a cognitive demand for making justified judgements about suitability, reliability, bias or validity against explicit criteria.
+- **Scope**: Covers judging whether a material is suitable for a use, evaluating source bias and misinformation in texts, and appraising whether experimental evidence supports a conclusion. Excludes producing an original design or composition (`create`).
+- **Aliases**: appraise
+- **Example**: Evaluating whether a news article contains bias or misinformation (England NC 2026 Table 2).
+- **Near miss**: Identifying the parts of an argument without judging its reliability: that is `analyse`.
+- **Kind**: property
+- **Facet**: `cognitive-demand`
+- **Status**: approved
+- **Warrant**: Anderson & Krathwohl 2001; `curriculum/schema/taxonomy-defs.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### create (`create`)
+
+- **Definition**: Create is a cognitive demand for planning, designing or composing an original text, investigation, solution or artefact.
+- **Scope**: Covers writing original narratives, designing a fair scientific test from a question, and producing a digital or physical design. Excludes executing a fixed procedure (`apply`).
+- **Aliases**: synthesise
+- **Example**: Planning and writing an original multi-paragraph story or designing a fair test controlling variables.
+- **Near miss**: Copying or tracing letter shapes accurately: routine execution, so `apply`.
+- **Kind**: property
+- **Facet**: `cognitive-demand`
+- **Status**: approved
+- **Warrant**: Anderson & Krathwohl 2001; `curriculum/schema/taxonomy-defs.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+## Stage 2b: Alignment values (`alignment`)
+
+### exact match (`exact-match`)
+
+- **Definition**: Exact match is an alignment indicating that an external curriculum objective matches the mapped canonical nodes in scope and demand.
+- **Scope**: Used in `curriculum-mapping` files when the external statement neither omits key parts of the canonical node(s) nor extends beyond them. Excludes strict subsets (`narrower-than`), strict supersets (`broader-than`) and partial overlaps (`partial-match`).
+- **Aliases**: exact alignment
+- **Example**: Mapping England Year 2 "2, 5 and 10 multiplication tables" to `maths.number.multiplication.tables.2_5_10`.
+- **Near miss**: Mapping Australia Year 2 "twos only" to `tables.2_5_10`: strict subset with nothing outside the node, so `narrower-than`.
+- **Kind**: property
+- **Facet**: `alignment`
+- **Status**: approved
+- **Warrant**: 1EdTech CASE 1.1 (`exactMatchOf`); `curriculum/schema/mapping.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (revalidated in stage 2b round 2 after boundary tightening: J23 Fleiss κ=0.97, T9 92%; subject to Jonathan veto).
+
+### partial match (`partial-match`)
+
+- **Definition**: Partial match is an alignment indicating that an external curriculum objective overlaps the mapped canonical nodes while also adding requirements outside them.
+- **Scope**: Used only when an external objective is neither a strict subset (`narrower-than`) nor a strict superset (`broader-than`) of the mapped canonical node(s), such as covering part of a node's range while extending into another range (for example, Australia Year 4 1x1–10x10 mapped to `tables.6_7_9_11_12`, which omits 11x/12x while including 1x–5x/8x). Excludes strict subsets (`narrower-than`) and full equivalence (`exact-match`).
+- **Aliases**: partial alignment
+- **Example**: Mapping Australia `AC9M4A02` (1x1 to 10x10) to `maths.number.multiplication.tables.6_7_9_11_12` or US Grade 1 (0 to 120) to `maths.number.place_value.to_100`.
+- **Near miss**: An external objective covering 2s only inside a 2/5/10 node with nothing outside it: strict subset, so `narrower-than`.
+- **Kind**: property
+- **Facet**: `alignment`
+- **Status**: approved
+- **Warrant**: `curriculum/schema/mapping.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (boundary with `narrower-than` tightened after Codex review and revalidated in stage 2b round 2: J23 Fleiss κ=0.97, T9 92%; subject to Jonathan veto).
+
+### broader alignment (`broader-than`)
+
+- **Definition**: Broader alignment is an alignment indicating that an external curriculum objective is a strict superset encompassing all of the mapped canonical nodes and more.
+- **Scope**: Used when a coarser external statement covers everything in the mapped canonical node(s) plus additional content outside them. Excludes strict subsets (`narrower-than`) and non-nested overlaps (`partial-match`).
+- **Aliases**: broader match
+- **Example**: Mapping England NC 2026 framework's whole-science disciplinary statement to `science.working_scientifically.fair_test`.
+- **Near miss**: An objective covering 2s only inside a 2/5/10 node: strict subset, so `narrower-than`.
+- **Kind**: property
+- **Facet**: `alignment`
+- **Status**: approved
+- **Warrant**: SKOS `broadMatch`; `curriculum/schema/mapping.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (revalidated in stage 2b round 2 after boundary tightening: J23 Fleiss κ=0.97, T9 92%; subject to Jonathan veto).
+
+### narrower alignment (`narrower-than`)
+
+- **Definition**: Narrower alignment is an alignment indicating that an external curriculum objective is a strict subset covering only part of a canonical node with nothing outside it.
+- **Scope**: Used whenever every requirement of the external standard falls inside the mapped canonical node(s) without covering the whole node (such as "quarters of circles" mapped to `quarter_shape`, or "twos table only" mapped to `tables.2_5_10`). Excludes strict supersets (`broader-than`) and overlaps that also add outside requirements (`partial-match`).
+- **Aliases**: narrower match
+- **Example**: Mapping Australia Year 2 "twos table only" to `maths.number.multiplication.tables.2_5_10`, or "quarters of circles" to `maths.number.fractions.quarter_shape`.
+- **Near miss**: An objective that covers part of a node while also adding requirements outside that node (such as 1x1–10x10 vs 6/7/9/11/12): that is `partial-match`.
+- **Kind**: property
+- **Facet**: `alignment`
+- **Status**: approved
+- **Warrant**: SKOS `narrowMatch`; `curriculum/schema/mapping.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (boundary with `partial-match` tightened after Codex review and revalidated in stage 2b round 2: J23 Fleiss κ=0.97, T9 92%; subject to Jonathan veto).
+
+### enrichment source (`enrichment-source`)
+
+- **Definition**: Enrichment source is an alignment indicating that an external objective is cited as the origin of a depth or breadth enrichment node in our curriculum.
+- **Scope**: Used in enrichment mapping files to trace why a non-England-statutory node (such as early pushes and pulls from Scotland/NGSS) was added at a given level. Excludes direct statutory alignment (`exact-match`).
+- **Aliases**: enrichment alignment
+- **Example**: Mapping Scotland `SCN 0-07a` to `science.forces.early_push_pull` as the source of L1 breadth enrichment.
+- **Near miss**: Mapping England Year 1 statutory materials to `science.materials.everyday_properties`: core statutory alignment, so `exact-match`.
+- **Kind**: property
+- **Facet**: `alignment`
+- **Status**: approved
+- **Warrant**: `curriculum/mappings/international-enrichment.json`; `mapping.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (revalidated in stage 2b round 2 after boundary tightening: J23 Fleiss κ=0.97, T9 92%; subject to Jonathan veto).
+
+### out of scope (`out-of-scope`)
+
+- **Definition**: Out of scope is an alignment indicating that an external curriculum objective is recorded for completeness but deliberately not mapped to canonical nodes.
+- **Scope**: Used to document statutory statements intentionally excluded from our curriculum or app scope (such as collective worship or non-digital physical performance) with a rationale note. Excludes partial coverage (`partial-match`).
+- **Aliases**: unmapped exclusion
+- **Example**: Recording an external physical education swimming requirement with `nodes: []` and an exclusion note.
+- **Near miss**: A science fair-test objective mapped to a canonical node with `hands-on-practical` teachability: in our curriculum graph even if not in Flashtap, so `exact-match`.
+- **Kind**: property
+- **Facet**: `alignment`
+- **Status**: approved
+- **Warrant**: `curriculum/schema/mapping.schema.json`; Flashtap `curriculum-uk-ks1.toml`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (revalidated in stage 2b round 2 after boundary tightening: J23 Fleiss κ=0.97, T9 92%; subject to Jonathan veto).
+
+## Stage 2b: Applied theme values (`applied-theme`)
+
+### digital AI literacy (`digital-ai-literacy`)
+
+- **Definition**: Digital AI literacy is an applied theme covering confident, creative and critical use of digital technology and artificial intelligence across subjects.
+- **Scope**: Matches England NC 2026 Table 2 (*Digital and AI Literacy*): computing solutions, GIS digital mapping, scientific modelling, digital creation and evaluating AI-generated content. Excludes financial calculation (`financial-literacy`).
+- **Aliases**: digital literacy, ai literacy
+- **Example**: Evaluating whether an AI-generated image or article is trustworthy (England NC 2026 Table 2).
+- **Near miss**: Identifying persuasive rhetoric in a printed newspaper editorial with no digital/AI element: that is `media-literacy`.
+- **Kind**: thing
+- **Facet**: `applied-theme`
+- **Status**: approved
+- **Warrant**: England NC 2026 draft framework p. 19 (Table 2)
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### financial literacy (`financial-literacy`)
+
+- **Definition**: Financial literacy is an applied theme covering money calculation, financial decision-making and resilience against financial scams across subjects.
+- **Scope**: Matches England NC 2026 Table 2 (*Financial Literacy*): maths money and change, citizenship economic decisions, and RSHE protection from financial exploitation. Excludes general arithmetic unrelated to money (`numeracy-across-curriculum`).
+- **Aliases**: money literacy
+- **Example**: Combining £ and p coins, giving change and spotting online financial scams.
+- **Near miss**: Adding two-digit numbers in an abstract sum without money context: pure maths, not `financial-literacy`.
+- **Kind**: thing
+- **Facet**: `applied-theme`
+- **Status**: approved
+- **Warrant**: England NC 2026 draft framework p. 19 (Table 2)
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### media literacy (`media-literacy`)
+
+- **Definition**: Media literacy is an applied theme covering analysis, verification and responsible creation of media content in the presence of bias and misinformation.
+- **Scope**: Matches England NC 2026 Table 2 (*Media Literacy*): English bias/persuasion analysis, history source interpretation, citizenship media rights and computing manipulation. Excludes general digital tool use (`digital-ai-literacy`).
+- **Aliases**: information literacy
+- **Example**: Analysing how language is used to influence readers and identifying bias or disinformation in texts.
+- **Near miss**: Using GIS software to plot rainfall on a digital map: digital tool use, so `digital-ai-literacy`.
+- **Kind**: thing
+- **Facet**: `applied-theme`
+- **Status**: approved
+- **Warrant**: England NC 2026 draft framework p. 19 (Table 2)
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### independent learning (`learning-how-to-learn`)
+
+- **Definition**: Independent learning is an applied theme covering metacognitive understanding of memory, practice, habits, emotions and self-regulation across subjects.
+- **Scope**: Matches England NC 2026 Table 1 (*Setting children up for the future: learning how to learn*): understanding spaced recall, working-memory limits, habit formation and questioning unhelpful thoughts. Excludes spoken discussion (`oracy`).
+- **Aliases**: study self-regulation
+- **Example**: Learning that regular recall strengthens long-term memory even after a skill feels mastered (England NC 2026 Table 1).
+- **Near miss**: Explaining a science prediction aloud to a partner: spoken communication, so `oracy`.
+- **Kind**: thing
+- **Facet**: `applied-theme`
+- **Status**: approved
+- **Warrant**: England NC 2026 draft framework pp. 16–17 (Table 1)
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### oracy (`oracy`)
+
+- **Definition**: Oracy is an applied theme covering articulating ideas, listening attentively and engaging in structured spoken discussion across every subject.
+- **Scope**: Matches England NC 2026 framework pp. 14–15 (*Oracy — speaking, listening and communicating*): expressing ideas, listening, debating, performing and subject-specific spoken vocabulary. Excludes silent reading comprehension.
+- **Aliases**: spoken communication
+- **Example**: Participating in a structured class debate weighing evidence for a scientific or historical claim.
+- **Near miss**: Decoding printed words aloud from a phonics list: word reading, not `oracy`.
+- **Kind**: thing
+- **Facet**: `applied-theme`
+- **Status**: approved
+- **Warrant**: England NC 2026 draft framework pp. 14–15; `reviews/oracy-commission-2024`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### cross-curricular numeracy (`numeracy-across-curriculum`)
+
+- **Definition**: Cross-curricular numeracy is an applied theme covering the application of mathematical fluency, measurement, data and reasoning inside other subjects.
+- **Scope**: Matches England NC 2026 framework p. 13 (*Numeracy and mathematics*): using graphs, measurements, scales, timelines and probability in science, geography, history and D&T. Excludes money-specific decisions (`financial-literacy`).
+- **Aliases**: applied numeracy
+- **Example**: Plotting experimental temperature measurements on a line graph in science.
+- **Near miss**: Calculating change from £5 in a shop problem: money-specific, so `financial-literacy`.
+- **Kind**: thing
+- **Facet**: `applied-theme`
+- **Status**: approved
+- **Warrant**: England NC 2026 draft framework p. 13
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+## Stage 2b: Framework role values (`framework-role`)
+
+### national curriculum (`national-curriculum`)
+
+- **Definition**: National curriculum is a framework role for a statutory national or state programme of study mapped onto our canonical graph.
+- **Scope**: Covers England NC 2013/2026, EYFS statutory framework, Singapore Primary syllabuses, Australia v9, Scotland CfE outcomes and Japan Course of Study. Excludes advisory progression guides (`guidance-framework`) and test specifications (`assessment-framework`).
+- **Aliases**: statutory syllabus
+- **Example**: `england-nc-2013-ks1.json` or `singapore-maths-2021.json`.
+- **Near miss**: DfE Ready-to-Progress mathematics guidance: advisory rather than statutory law, so `guidance-framework`.
+- **Kind**: role
+- **Facet**: `framework-role`
+- **Status**: approved
+- **Warrant**: `curriculum/schema/mapping.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### guidance framework (`guidance-framework`)
+
+- **Definition**: Guidance framework is a framework role for a non-binding official or professional progression document mapped onto our canonical graph.
+- **Scope**: Covers DfE Ready-to-Progress criteria, Development Matters, Scotland CfE Benchmarks, US NGSS, NCETM spines and Harlen's Big Ideas. Excludes statutory curricula (`national-curriculum`) and national test blueprints (`assessment-framework`).
+- **Aliases**: advisory framework
+- **Example**: `scotland-cfe-numeracy.json` (Benchmarks) or `us-ngss-science.json`.
+- **Near miss**: England NC 2013 statutory programme of study: binding statute, so `national-curriculum`.
+- **Kind**: role
+- **Facet**: `framework-role`
+- **Status**: approved
+- **Warrant**: `curriculum/schema/mapping.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### assessment framework (`assessment-framework`)
+
+- **Definition**: Assessment framework is a framework role for a national test, screening check or sampling specification mapped onto our canonical graph.
+- **Scope**: Covers England Phonics Screening Check, Multiplication Tables Check (MTC), KS1/KS2 SATs test frameworks, TIMSS and PIRLS. Excludes teaching programmes (`national-curriculum`) and app content packs (`app-content`).
+- **Aliases**: exam blueprint, assessment specification
+- **Example**: Mapping the Year 4 Multiplication Tables Check framework onto multiplication table sub-skills.
+- **Near miss**: A statutory Year 4 programme of study: sets what must be taught rather than a test blueprint, so `national-curriculum`.
+- **Kind**: role
+- **Facet**: `framework-role`
+- **Status**: approved
+- **Warrant**: `curriculum/schema/mapping.schema.json`; `curriculum-assessments.md`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### app content (`app-content`)
+
+- **Definition**: App content is a framework role for an interactive learning product's pack or lesson catalogue mapped onto our canonical graph.
+- **Scope**: Covers Flashtap TOML packs, Oak National Academy lesson sequences or future adaptive apps mapped for coverage and gap analysis. Excludes official national curricula (`national-curriculum`).
+- **Aliases**: content catalogue
+- **Example**: Mapping Flashtap's 13 packs onto canonical skills for `compare.py flashtap-gaps`.
+- **Near miss**: A DfE teaching framework PDF: official guidance, so `guidance-framework`.
+- **Kind**: role
+- **Facet**: `framework-role`
+- **Status**: approved
+- **Warrant**: `curriculum/schema/mapping.schema.json`; `curriculum/tools/check_flashtap.py`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).

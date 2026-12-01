@@ -1,0 +1,33 @@
+```csv
+id,applied-theme,note
+t01,digital-ai-literacy,
+t02,digital-ai-literacy,
+t03,digital-ai-literacy,
+t04,digital-ai-literacy,
+t05,digital-ai-literacy,media-literacy vs digital-ai-literacy
+t06,financial-literacy,
+t07,financial-literacy,
+t08,financial-literacy,
+t09,financial-literacy,
+t10,financial-literacy,
+t11,media-literacy,
+t12,media-literacy,
+t13,media-literacy,digital-ai-literacy vs media-literacy
+t14,media-literacy,
+t15,media-literacy,
+t16,learning-how-to-learn,
+t17,learning-how-to-learn,
+t18,learning-how-to-learn,
+t19,learning-how-to-learn,
+t20,learning-how-to-learn,
+t21,oracy,
+t22,oracy,
+t23,oracy,
+t24,oracy,
+t25,oracy,
+t26,numeracy-across-curriculum,
+t27,numeracy-across-curriculum,
+t28,numeracy-across-curriculum,
+t29,numeracy-across-curriculum,
+t30,numeracy-across-curriculum,
+```
