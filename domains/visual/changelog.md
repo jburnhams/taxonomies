@@ -2,6 +2,14 @@
 
 ## 2026-11-30
 
+**Round 2 results (branch `claude/project-thread-8papnr`).** Same three raters on the 50 held-out items. J23 passes:
+Fleiss' κ `task` 0.87, `grounding` 0.77, `evidence` 0.91. The name test passes at 94%.
+- `rounds/round-2/`: answers, raw replies, name-test guesses and `kappa.txt` (run on omarchy); `results.md` and
+  `name-test/results.md` **new**.
+- `glossary.md`: relabel `account` "description only" → "unmeasured claim", `theory` → "proof" (IDs kept, not yet
+  retested); scope notes on `same-subject` (identity-conditioned generators) and `same-capture` (ground truth); `inferred-detail` near miss against learned priors.
+- `facets.md`, `scope.md`: round 2 summary and status.
+
 **Round 1 results and round 2 kit (branch `claude/project-thread-8papnr`).** Three raters ran on omarchy (Claude Opus
 5.5, GPT-6.2-Astra, Gemini 3.8 Flash on the paid key by Jonathan's choice). J23 passes: Fleiss' κ `task` 0.83,
 `grounding` 0.78, `evidence` 0.66. The name test passes at 92%.

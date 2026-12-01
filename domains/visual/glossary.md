@@ -29,8 +29,11 @@ at `809bbd5`.
 8. **`real degraded photos`** (was `real photos`) for the strongest evidence value: both readers took "real photos"
    to include any camera photo, so it did not separate this value from `benchmark`. T3 flags the plural; the singular
    would read as one photo.
-9. **`storage`** (was `records`) and **`description only`** (was `account`): readers took "records" as documents
-   such as birth certificates, and "account" as testimony. IDs are kept.
+9. **`storage`** (was `records`) and **`unmeasured claim`** (was `account`, then `description only`): readers took
+   "records" as documents such as birth certificates, "account" as testimony and "description only" as a verbal
+   description of the person. IDs are kept.
+10. **`proof`** (was `theory`): one reader took "theory" as a framework in both rounds. `unmeasured claim` and
+   `proof` are not yet retested.
 
 ## Task values (`task`)
 
@@ -144,7 +147,7 @@ at `809bbd5`.
 ### same subject (`same-subject`)
 
 - **Definition**: Same subject is a grounding in which the method or output uses images of the same person or thing from other captures.
-- **Scope**: Includes reference photos, galleries, personal calibration, personal adapters and per-person atlases. The subject is the person for a person-level output and the photo for a photo-level one.
+- **Scope**: Includes reference photos, galleries, personal calibration, personal adapters and per-person atlases. The subject is the person for a person-level output and the photo for a photo-level one. An identity-conditioned generator (IP-Adapter, InstantID, PuLID) takes a photo of the person to make a new image: that photo is a reference photo, so `same-subject`.
 - **Aliases**: personal, reference-based, subject-specific
 - **Example**: [faces-reference-restoration.md](https://github.com/jburnhams/visual-research/blob/809bbd5/faces-reference-restoration.md).
 - **Near miss**: BioDDM's identity guidance: the identity comes from the degraded input itself, so `single-image`.
@@ -152,12 +155,12 @@ at `809bbd5`.
 - **Facet**: `grounding`
 - **Status**: candidate
 - **Warrant**: reference 732 / 85; personal calibration in faces-age-estimation.md
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 scope note (round 2: `h01`, `h34`, `h38` split).
 
 ### same capture (`same-capture`)
 
 - **Definition**: Same capture is a grounding in which the method uses several images of one capture, with no other capture of the subject.
-- **Scope**: Includes bursts, repeated scans of one print or negative, and frames of one video shot. Excludes photos of the same person from other events (`same-subject`).
+- **Scope**: Includes bursts, repeated scans of one print or negative, and frames of one video shot. Excludes photos of the same person from other events (`same-subject`). A metric that compares an output with its ground truth is not `same-capture`: the ground truth is not an input.
 - **Aliases**: multi-frame, burst
 - **Example**: [faces-restoration.md](https://github.com/jburnhams/visual-research/blob/809bbd5/faces-restoration.md), multi-scan and burst super-resolution (P0).
 - **Near miss**: Two prints made from the same negative: both copy one capture, so `same-capture`, even though they are different objects.
@@ -165,7 +168,7 @@ at `809bbd5`.
 - **Facet**: `grounding`
 - **Status**: candidate
 - **Warrant**: burst and multi-scan sections of faces-restoration.md
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 scope note (round 2: `h02`, `h47`).
 
 ### single image (`single-image`)
 
@@ -236,31 +239,31 @@ at `809bbd5`.
 - **Warrant**: benchmark 185; synthetic degrad- 22 / 16
 - **History**: 2026-11-30 added (facet set A chosen by Jonathan).
 
-### theory (`theory`)
+### proof (`theory`)
 
-- **Definition**: Theory is a kind of support that is a proof or a derivation.
+- **Definition**: Proof is a kind of support that derives the claim mathematically: a theorem or a derivation.
 - **Scope**: Includes theorems (Deep Sets, the perception-distortion trade-off) and closed-form results. Excludes a description with no proof (`account`). Only when the item itself gives or reports the proof.
-- **Aliases**: proof
+- **Aliases**: theory
 - **Example**: [README.md](https://github.com/jburnhams/visual-research/blob/809bbd5/papers/deep-sets/README.md).
 - **Near miss**: DDNM's exact range-space consistency: it is derived, but the item reports timings too, so `benchmark` if it states them.
 - **Kind**: property
 - **Facet**: `evidence`
 - **Status**: candidate
 - **Warrant**: Step 5: 2 of 60 build items
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 scope note (round 1: `r07`, `r45`).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 scope note (round 1: `r07`, `r45`). 2026-11-30 relabelled after round 2's name test (one reader read it as a framework in both rounds; not yet retested).
 
-### description only (`account`)
+### unmeasured claim (`account`)
 
-- **Definition**: Description only is a kind of support that describes or claims without a measurement the item reports.
+- **Definition**: Unmeasured claim is a kind of support that describes or claims without a measurement the item reports.
 - **Scope**: Includes model cards, standards, READMEs, a method described without its numbers, and unreadable sources. Excludes our own proposals (`proposal`). A measured number the item states makes it `benchmark` or `real-photos`, even if the data are not named.
-- **Aliases**: account, description, claim
+- **Aliases**: description only, account, description, claim
 - **Example**: [README.md](https://github.com/jburnhams/visual-research/blob/809bbd5/repos/meintime/README.md).
 - **Near miss**: A paper whose table shows a result: `benchmark`, if the item states the number.
 - **Kind**: property
 - **Facet**: `evidence`
 - **Status**: candidate
 - **Warrant**: Step 5: 13 of 60 build items
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 "item as written" rule (step 5, `t02`). 2026-11-30 relabelled after round 1's name test (both readers read it as testimony or a provenance record). 2026-11-30 scope note (round 1: `r14`, `r22`, `r25`).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 "item as written" rule (step 5, `t02`). 2026-11-30 relabelled after round 1's name test (both readers read it as testimony or a provenance record). 2026-11-30 scope note (round 1: `r14`, `r22`, `r25`). 2026-11-30 relabelled after round 2's name test (both readers read "description only" as a verbal description of the person; not yet retested).
 
 ### our proposal (`proposal`)
 
@@ -610,11 +613,11 @@ at `809bbd5`.
 - **Scope**: The agenda's third evidence level.
 - **Aliases**: inferred
 - **Example**: [faces-fidelity-and-evaluation.md](https://github.com/jburnhams/visual-research/blob/809bbd5/faces-fidelity-and-evaluation.md).
-- **Near miss**: `transferred-detail`: copied, not reasoned.
+- **Near miss**: `transferred-detail`: copied, not reasoned. A detail a model fills in from what it learned about faces in general is `synthesised-detail`: an inferred detail is reasoned from evidence about this subject.
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: inferred 67 / 43 (all senses); harvest set 8
-- **History**: 2026-11-30 added.
+- **History**: 2026-11-30 added. 2026-11-30 near miss against learned priors (round 2 name test).
 
 ### synthesised detail (`synthesised-detail`)
 

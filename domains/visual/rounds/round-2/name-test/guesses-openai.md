@@ -1,0 +1,63 @@
+# Name test: openai guesses
+
+- **CLI**: codex-cli 0.172.0, `codex exec --skip-git-repo-check --sandbox read-only --ephemeral --ignore-user-config --ignore-rules -m gpt-6.2-astra -c model_reasoning_effort=high -c web_search=disabled --json -o answer -`, prompt on stdin.
+- **Model**: `gpt-6.2-astra`, reasoning effort high. Read-only sandbox, user config and MCP servers not loaded, web search off; the event log shows no tool calls.
+- **Run**: 2026-11-30T18:26:24Z to 2026-11-30T18:27:02Z (UTC), 38 s. Tokens: 18866 in, 1043 out (0 reasoning), on the ChatGPT plan.
+- **Not removable**: Codex's own system prompt, and the user's global `~/.codex/AGENTS.md` (about this machine's repos, nothing about taxonomies).
+- Prompt: the whole of `prompt.md` (kit commit `bd7494a`), copied alone into a fresh empty temp directory and run from there, as the only input, in a session separate from the rating runs. API keys removed from the environment (billed to the plan).
+
+## Reply (verbatim)
+
+- 3D face model: A digital representation of facial shape in three dimensions.
+- 3D fit: A version of a 3D face model adjusted so its features line up with the face in a photo.
+- apparent age: How old someone looks in a particular image.
+- benchmark: A standard set of test cases and scoring rules for comparing methods.
+- biological age: An estimate of how far someone’s body has aged based on physiological signs.
+- capture: The original act of taking a photograph, which can later give rise to several prints, scans, or edits.
+- capture date: The date the original photograph was taken.
+- chronological age: The time between a person’s birth and the moment the photograph was taken.
+- composite portrait: A portrait that combines facial information from several source images.
+- degradation: A loss of image information or quality through effects such as blur, fading, scratches, or compression.
+- derivative: An image made from an existing image, such as a crop, enlargement, or restored version.
+- description only: The method’s only evidence about this person is a verbal or written description.
+- detection: Finding where faces appear in an image.
+- embedding: A numerical representation of a face that lets a method compare it with other faces.
+- estimation: Using available evidence to approximate an unknown value, such as someone’s age or a photo’s date.
+- evaluation: Checking how well a method’s results meet the criteria for its task.
+- face: One visible instance of a person’s face in an image.
+- faithfulness: How well an output preserves what the available evidence shows about the subject.
+- false detail: A detail in an output that evidence shows is wrong, such as a mole on the wrong cheek.
+- film negative: The exposed and developed film image, with tones reversed, from which a positive image can be made.
+- generation: Creating a new image from inputs such as a description or reference photos.
+- generative prior: Patterns a model has learned about how faces usually look that guide the details it produces.
+- geometry: The shape, proportions, and relative positions of facial features.
+- ground-truth image: An image accepted as showing the correct visual result for a test, such as the original used to make a deliberately blurred input.
+- hard negative: A comparison photo of a different person who looks enough like the target to make a mistaken match likely.
+- identity fidelity: How well an output preserves the features that make the person recognisable as themselves.
+- identity record: The archive entry that links a person’s name or identifier to appearances attributed to them.
+- inferred detail: A detail deduced from clues in the evidence, such as the likely path of an eyebrow across a scratch.
+- no subject evidence: The method has no information specific to the person it is depicting.
+- observed detail: A detail directly visible in the source image.
+- our proposal: An idea or approach put forward by the repo’s author.
+- person: The individual whose face may appear in many photos at different ages.
+- personal adapter: A small model component trained on examples of one person to help a larger model reproduce that person’s appearance.
+- pixel fidelity: How closely the output’s pixel values match those in a reference image at corresponding locations.
+- population only: The method draws on patterns across many people as its sole basis for a claim about this person.
+- print: A physical photograph on paper.
+- prior distribution: The probabilities assigned to possible values, such as ages, before considering the evidence in a particular case.
+- re-ageing: Depicting a particular person at a younger or older age while preserving their identity.
+- real degraded photos: Photos whose defects arose during capture, handling, storage, or digitisation.
+- recognition: Working out who a pictured face belongs to, including whether it matches someone in another photo.
+- reference photo: A photo used as evidence of a person’s appearance when creating or checking another image.
+- restoration: Repairing damage or compensating for lost image quality to recover the appearance of the original photo.
+- same capture: Two images trace back to the same shutter release, as a full print and a cropped scan of it would.
+- same subject: Two images depict the same individual, possibly years apart.
+- scan: A digital image made by digitising a physical print or film frame.
+- scan date: The date a physical photograph or film frame was digitised.
+- single image: The method has just one image as visual evidence about the person.
+- storage: How and where the archive keeps its images and associated records.
+- super-resolution: Producing a higher-resolution image by estimating detail beyond what the input pixels resolve.
+- synthesised detail: A detail the model creates because it looks plausible, such as a pattern of pores in an enlargement.
+- theory: A claim supported by reasoning from principles or assumptions.
+- trait: A characteristic of a person’s appearance, such as eye colour or the shape of their nose.
+- transferred detail: A detail taken from another image and placed into the output, such as an eyebrow shape borrowed from a clearer portrait.
