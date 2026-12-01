@@ -2,6 +2,9 @@
 
 ## 2026-12-01
 
+**Add `sub-skill` and `schooling-year` (`candidate`) for deeper cross-country & lesson-level comparison (branch `curriculum-stage-2`).** Jonathan asked for a deeper canonical tree so different countries' curricula can be equated objectively (e.g. Singapore P1–P2 vs England KS1) and lesson-level Flashtap gaps computed deterministically.
+- `glossary.md`: added `sub-skill` and `schooling-year` as `candidate` terms (89 terms checked; T1–T6 clean except known `maths` T3).
+
 **Adopt stage 2 (curriculum) after round 1 (branch `curriculum-stage-2`).** Ran full three-family J23 agreement test (Claude Opus 5.5, OpenAI `gpt-6.2-astra`, Gemini 4 Neon) on 35 curriculum nodes and 35 curriculum edges, plus T9 name test on all 33 stage 2 labels (two non-Claude readers).
 - `rounds/stage2-round-1/` **new**: `nodes-items.csv`, `edges-items.csv`, `make_prompts.py`, shuffled per-rater prompts, raw replies, extracted CSVs, `name-test/` guesses, and `results.md`.
 - **Agreement (T8 / J23)**: all four facets passed on round 1 with 0 Unsorted and 0 three-way splits — `inclusion-role` Fleiss' κ 1.00 (O-G 1.00), `knowledge-form` 0.88 (O-G 0.85), `teachability` 0.82 (O-G 0.87), `relation` 1.00 (O-G 1.00).
