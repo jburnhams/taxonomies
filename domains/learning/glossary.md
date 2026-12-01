@@ -1247,7 +1247,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `alignment`
 - **Status**: approved
 - **Warrant**: 1EdTech CASE 1.1 (`exactMatchOf`); `curriculum/schema/mapping.schema.json`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (revalidated in stage 2b round 2 after boundary tightening: J23 Fleiss κ=0.97, T9 92%; subject to Jonathan veto).
 
 ### partial match (`partial-match`)
 
@@ -1260,7 +1260,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `alignment`
 - **Status**: approved
 - **Warrant**: `curriculum/schema/mapping.schema.json`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto; boundary with `narrower-than` tightened after Codex review).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (boundary with `narrower-than` tightened after Codex review and revalidated in stage 2b round 2: J23 Fleiss κ=0.97, T9 92%; subject to Jonathan veto).
 
 ### broader alignment (`broader-than`)
 
@@ -1273,7 +1273,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `alignment`
 - **Status**: approved
 - **Warrant**: SKOS `broadMatch`; `curriculum/schema/mapping.schema.json`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (revalidated in stage 2b round 2 after boundary tightening: J23 Fleiss κ=0.97, T9 92%; subject to Jonathan veto).
 
 ### narrower alignment (`narrower-than`)
 
@@ -1286,7 +1286,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `alignment`
 - **Status**: approved
 - **Warrant**: SKOS `narrowMatch`; `curriculum/schema/mapping.schema.json`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto; boundary with `partial-match` tightened after Codex review).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (boundary with `partial-match` tightened after Codex review and revalidated in stage 2b round 2: J23 Fleiss κ=0.97, T9 92%; subject to Jonathan veto).
 
 ### enrichment source (`enrichment-source`)
 
@@ -1299,7 +1299,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `alignment`
 - **Status**: approved
 - **Warrant**: `curriculum/mappings/international-enrichment.json`; `mapping.schema.json`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (revalidated in stage 2b round 2 after boundary tightening: J23 Fleiss κ=0.97, T9 92%; subject to Jonathan veto).
 
 ### out of scope (`out-of-scope`)
 
@@ -1312,7 +1312,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `alignment`
 - **Status**: approved
 - **Warrant**: `curriculum/schema/mapping.schema.json`; Flashtap `curriculum-uk-ks1.toml`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (revalidated in stage 2b round 2 after boundary tightening: J23 Fleiss κ=0.97, T9 92%; subject to Jonathan veto).
 
 ## Stage 2b: Applied theme values (`applied-theme`)
 
