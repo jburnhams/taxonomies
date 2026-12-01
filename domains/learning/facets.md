@@ -172,7 +172,7 @@ T9 94%; see [`rounds/stage2-round-1/results.md`](./rounds/stage2-round-1/results
 
 ## Stage 2b: Extended curriculum & mapping facets (in use, 2026-12-01)
 
-Four facets promoted from `learning-research/curriculum/schema/` pending enums so every schema enum is governed by `taxonomies` with zero homonym collisions against Stage 1. Stage 2b round 1 passed J23 with 100% unanimous agreement (Fleiss' κ = 1.00 on all four facets; T9 100%; [`rounds/stage2b-round-1/results.md`](./rounds/stage2b-round-1/results.md)).
+Four facets promoted from `learning-research/curriculum/schema/` pending enums so every schema enum is governed by `taxonomies` with zero homonym collisions against Stage 1. Stage 2b round 1 passed J23 with 100% unanimous agreement (Fleiss' κ = 1.00 on all four facets; T9 92% / 22 of 24; [`rounds/stage2b-round-1/results.md`](./rounds/stage2b-round-1/results.md)).
 
 ### Cognitive demand (`cognitive-demand`)
 
@@ -194,9 +194,9 @@ Four facets promoted from `learning-research/curriculum/schema/` pending enums s
 - **Values**: `exact-match`, `partial-match`, `broader-than`, `narrower-than`, `enrichment-source`, `out-of-scope`
 - **Value notes**:
   - `exact-match`: the external objective matches the mapped canonical node(s) in scope and demand.
-  - `partial-match`: overlaps substantially but differs in range, parameter bounds or depth.
-  - `broader-than`: the external objective is coarser and spans more than the mapped canonical node(s).
-  - `narrower-than`: the external objective covers only a sub-slice of the mapped canonical node(s).
+  - `partial-match`: the external objective overlaps the mapped canonical node(s) while also adding requirements outside them (neither a strict subset nor a strict superset).
+  - `broader-than`: the external objective is a strict superset that covers all of the mapped canonical node(s) and extends beyond them.
+  - `narrower-than`: the external objective is a strict subset that covers only part of the mapped canonical node(s) with nothing outside them.
   - `enrichment-source`: cited as depth or breadth enrichment from another jurisdiction or mastery source.
   - `out-of-scope`: recorded for completeness but deliberately not mapped to canonical nodes.
 

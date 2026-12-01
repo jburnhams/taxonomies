@@ -1138,7 +1138,7 @@ learning-research (private) at `d6e1959`.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: Cross-country curriculum diffing (England KS1 vs Singapore P1–P2) and lesson-level Flashtap gap analysis (2026-12-01)
-- **History**: 2026-12-01 added (stage 2 deepening). 2026-12-01 approved (stage 2b round 1 T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2 deepening). 2026-12-01 approved (stage 2b round 1 T9 92%; subject to Jonathan veto).
 
 ### schooling year (`schooling-year`)
 
@@ -1150,7 +1150,7 @@ learning-research (private) at `d6e1959`.
 - **Kind**: property
 - **Status**: approved
 - **Warrant**: Cross-country curriculum comparison (`curriculum-international.md` C3; 2026-12-01)
-- **History**: 2026-12-01 added (stage 2 deepening). 2026-12-01 approved (stage 2b round 1 T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2 deepening). 2026-12-01 approved (stage 2b round 1 T9 92%; subject to Jonathan veto).
 
 ---
 
@@ -1167,7 +1167,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `cognitive-demand`
 - **Status**: approved
 - **Warrant**: Anderson & Krathwohl 2001; `curriculum/schema/taxonomy-defs.schema.json`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
 
 ### understand (`understand`)
 
@@ -1180,7 +1180,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `cognitive-demand`
 - **Status**: approved
 - **Warrant**: Anderson & Krathwohl 2001; `curriculum/schema/taxonomy-defs.schema.json`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
 
 ### apply (`apply`)
 
@@ -1193,7 +1193,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `cognitive-demand`
 - **Status**: approved
 - **Warrant**: Anderson & Krathwohl 2001; `curriculum/schema/taxonomy-defs.schema.json`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
 
 ### analyse (`analyse`)
 
@@ -1206,7 +1206,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `cognitive-demand`
 - **Status**: approved
 - **Warrant**: Anderson & Krathwohl 2001; `curriculum/schema/taxonomy-defs.schema.json`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
 
 ### evaluate (`evaluate`)
 
@@ -1219,7 +1219,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `cognitive-demand`
 - **Status**: approved
 - **Warrant**: Anderson & Krathwohl 2001; `curriculum/schema/taxonomy-defs.schema.json`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
 
 ### create (`create`)
 
@@ -1232,61 +1232,61 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `cognitive-demand`
 - **Status**: approved
 - **Warrant**: Anderson & Krathwohl 2001; `curriculum/schema/taxonomy-defs.schema.json`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
 
 ## Stage 2b: Alignment values (`alignment`)
 
 ### exact match (`exact-match`)
 
 - **Definition**: Exact match is an alignment indicating that an external curriculum objective matches the mapped canonical nodes in scope and demand.
-- **Scope**: Used in `curriculum-mapping` files when the external statement neither omits key parts of the canonical node(s) nor extends beyond them. Excludes range or depth differences (`partial-match`).
+- **Scope**: Used in `curriculum-mapping` files when the external statement neither omits key parts of the canonical node(s) nor extends beyond them. Excludes strict subsets (`narrower-than`), strict supersets (`broader-than`) and partial overlaps (`partial-match`).
 - **Aliases**: exact alignment
 - **Example**: Mapping England Year 2 "2, 5 and 10 multiplication tables" to `maths.number.multiplication.tables.2_5_10`.
-- **Near miss**: Mapping Australia Year 2 "twos only" to `tables.2_5_10`: narrower parameter range, so `partial-match`.
+- **Near miss**: Mapping Australia Year 2 "twos only" to `tables.2_5_10`: strict subset with nothing outside the node, so `narrower-than`.
 - **Kind**: property
 - **Facet**: `alignment`
 - **Status**: approved
 - **Warrant**: 1EdTech CASE 1.1 (`exactMatchOf`); `curriculum/schema/mapping.schema.json`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
 
 ### partial match (`partial-match`)
 
-- **Definition**: Partial match is an alignment indicating that an external curriculum objective overlaps the mapped canonical nodes but differs in parameter range, subset or depth.
-- **Scope**: Used when an external objective covers only part of a canonical node's range (such as Australia Year 4 10x10 tables vs England 12x12) or mixes matched and unmatched elements. Excludes full equivalence (`exact-match`).
+- **Definition**: Partial match is an alignment indicating that an external curriculum objective overlaps the mapped canonical nodes while also adding requirements outside them.
+- **Scope**: Used only when an external objective is neither a strict subset (`narrower-than`) nor a strict superset (`broader-than`) of the mapped canonical node(s), such as covering part of a node's range while extending into another range (for example, Australia Year 4 1x1–10x10 mapped to `tables.6_7_9_11_12`, which omits 11x/12x while including 1x–5x/8x). Excludes strict subsets (`narrower-than`) and full equivalence (`exact-match`).
 - **Aliases**: partial alignment
-- **Example**: Mapping Australia `AC9M4A02` (up to 10x10) to `maths.number.multiplication.tables.6_7_9_11_12`.
-- **Near miss**: An external objective that is a strict superset spanning multiple unmapped topics: that is `broader-than`.
+- **Example**: Mapping Australia `AC9M4A02` (1x1 to 10x10) to `maths.number.multiplication.tables.6_7_9_11_12` or US Grade 1 (0 to 120) to `maths.number.place_value.to_100`.
+- **Near miss**: An external objective covering 2s only inside a 2/5/10 node with nothing outside it: strict subset, so `narrower-than`.
 - **Kind**: property
 - **Facet**: `alignment`
 - **Status**: approved
 - **Warrant**: `curriculum/schema/mapping.schema.json`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto; boundary with `narrower-than` tightened after Codex review).
 
 ### broader alignment (`broader-than`)
 
-- **Definition**: Broader alignment is an alignment indicating that an external curriculum objective is coarser and encompasses more than the mapped canonical nodes.
-- **Scope**: Used when a high-level framework statement spans an entire strand or multiple concepts of which only some canonical nodes are linked. Excludes narrower objectives (`narrower-than`).
+- **Definition**: Broader alignment is an alignment indicating that an external curriculum objective is a strict superset encompassing all of the mapped canonical nodes and more.
+- **Scope**: Used when a coarser external statement covers everything in the mapped canonical node(s) plus additional content outside them. Excludes strict subsets (`narrower-than`) and non-nested overlaps (`partial-match`).
 - **Aliases**: broader match
 - **Example**: Mapping England NC 2026 framework's whole-science disciplinary statement to `science.working_scientifically.fair_test`.
-- **Near miss**: An objective covering 2s only inside a 2/5/10 node: smaller scope, so `partial-match` or `narrower-than`.
+- **Near miss**: An objective covering 2s only inside a 2/5/10 node: strict subset, so `narrower-than`.
 - **Kind**: property
 - **Facet**: `alignment`
 - **Status**: approved
 - **Warrant**: SKOS `broadMatch`; `curriculum/schema/mapping.schema.json`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
 
 ### narrower alignment (`narrower-than`)
 
-- **Definition**: Narrower alignment is an alignment indicating that an external curriculum objective covers only a specific sub-case inside a broader canonical node.
-- **Scope**: Used when an external standard specifies one narrow case of a canonical skill or topic without differing in general framing. Excludes coarse high-level objectives (`broader-than`).
+- **Definition**: Narrower alignment is an alignment indicating that an external curriculum objective is a strict subset covering only part of a canonical node with nothing outside it.
+- **Scope**: Used whenever every requirement of the external standard falls inside the mapped canonical node(s) without covering the whole node (such as "quarters of circles" mapped to `quarter_shape`, or "twos table only" mapped to `tables.2_5_10`). Excludes strict supersets (`broader-than`) and overlaps that also add outside requirements (`partial-match`).
 - **Aliases**: narrower match
-- **Example**: An external objective specifying only "quarters of circles" mapped to `maths.number.fractions.quarter_shape`.
-- **Near miss**: An objective that overlaps partially while also adding unrelated requirements: that is `partial-match`.
+- **Example**: Mapping Australia Year 2 "twos table only" to `maths.number.multiplication.tables.2_5_10`, or "quarters of circles" to `maths.number.fractions.quarter_shape`.
+- **Near miss**: An objective that covers part of a node while also adding requirements outside that node (such as 1x1–10x10 vs 6/7/9/11/12): that is `partial-match`.
 - **Kind**: property
 - **Facet**: `alignment`
 - **Status**: approved
 - **Warrant**: SKOS `narrowMatch`; `curriculum/schema/mapping.schema.json`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto; boundary with `partial-match` tightened after Codex review).
 
 ### enrichment source (`enrichment-source`)
 
@@ -1299,7 +1299,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `alignment`
 - **Status**: approved
 - **Warrant**: `curriculum/mappings/international-enrichment.json`; `mapping.schema.json`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
 
 ### out of scope (`out-of-scope`)
 
@@ -1312,7 +1312,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `alignment`
 - **Status**: approved
 - **Warrant**: `curriculum/schema/mapping.schema.json`; Flashtap `curriculum-uk-ks1.toml`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
 
 ## Stage 2b: Applied theme values (`applied-theme`)
 
@@ -1327,7 +1327,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `applied-theme`
 - **Status**: approved
 - **Warrant**: England NC 2026 draft framework p. 19 (Table 2)
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
 
 ### financial literacy (`financial-literacy`)
 
@@ -1340,7 +1340,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `applied-theme`
 - **Status**: approved
 - **Warrant**: England NC 2026 draft framework p. 19 (Table 2)
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
 
 ### media literacy (`media-literacy`)
 
@@ -1353,7 +1353,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `applied-theme`
 - **Status**: approved
 - **Warrant**: England NC 2026 draft framework p. 19 (Table 2)
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
 
 ### independent learning (`learning-how-to-learn`)
 
@@ -1366,7 +1366,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `applied-theme`
 - **Status**: approved
 - **Warrant**: England NC 2026 draft framework pp. 16–17 (Table 1)
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
 
 ### oracy (`oracy`)
 
@@ -1379,7 +1379,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `applied-theme`
 - **Status**: approved
 - **Warrant**: England NC 2026 draft framework pp. 14–15; `reviews/oracy-commission-2024`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
 
 ### cross-curricular numeracy (`numeracy-across-curriculum`)
 
@@ -1392,7 +1392,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `applied-theme`
 - **Status**: approved
 - **Warrant**: England NC 2026 draft framework p. 13
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
 
 ## Stage 2b: Framework role values (`framework-role`)
 
@@ -1407,7 +1407,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `framework-role`
 - **Status**: approved
 - **Warrant**: `curriculum/schema/mapping.schema.json`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
 
 ### guidance framework (`guidance-framework`)
 
@@ -1420,7 +1420,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `framework-role`
 - **Status**: approved
 - **Warrant**: `curriculum/schema/mapping.schema.json`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
 
 ### assessment framework (`assessment-framework`)
 
@@ -1433,7 +1433,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `framework-role`
 - **Status**: approved
 - **Warrant**: `curriculum/schema/mapping.schema.json`; `curriculum-assessments.md`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
 
 ### app content (`app-content`)
 
@@ -1446,4 +1446,4 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `framework-role`
 - **Status**: approved
 - **Warrant**: `curriculum/schema/mapping.schema.json`; `curriculum/tools/check_flashtap.py`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 100%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).

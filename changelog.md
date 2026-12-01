@@ -4,7 +4,7 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-01
 
-**Learning stage 2b adopted after round 1 (branch `curriculum-stage-2b`).** Promoted 4 curriculum & mapping facets (`cognitive-demand`, `alignment`, `applied-theme`, `framework-role`; 22 values) + `sub-skill` and `schooling-year` to `approved` (111 approved terms total; Fleiss' κ 1.00 across 110 items, T9 100%). See `domains/learning/changelog.md`.
+**Learning stage 2b adopted after round 1 (branch `curriculum-stage-2b`).** Promoted 4 curriculum & mapping facets (`cognitive-demand`, `alignment`, `applied-theme`, `framework-role`; 22 values) + `sub-skill` and `schooling-year` to `approved` (111 approved terms total; Fleiss' κ 1.00 across 110 items, T9 92% / 22 of 24). See `domains/learning/changelog.md`.
 
 **Learning stage 2: add `sub-skill` and `schooling-year` (`candidate`, branch `curriculum-stage-2-subskill`).** Deepens the curriculum hierarchy to support objective cross-country diffing and lesson-level Flashtap gap analysis. See `domains/learning/changelog.md`.
 

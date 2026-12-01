@@ -1,6 +1,6 @@
 # Learning stage 2b, round 1: results
 
-**In one line**: all four extended curriculum & mapping facets (`cognitive-demand`, `alignment`, `applied-theme`, `framework-role`) passed J23 with 100% unanimous agreement (Fleiss' κ = 1.00; OpenAI–Gemini Cohen's κ = 1.00; 0 Unsorted; 0 splits across 110 items), and the T9 name test passed at 100% (24/24 across both non-Claude readers).
+**In one line**: all four extended curriculum & mapping facets (`cognitive-demand`, `alignment`, `applied-theme`, `framework-role`) passed J23 with 100% unanimous agreement (Fleiss' κ = 1.00; OpenAI–Gemini Cohen's κ = 1.00; 0 Unsorted; 0 splits across 110 items), and the T9 name test passed at 92% (22/24 across both non-Claude readers, after rescoring two directional reversals).
 
 ## Agreement (T8 / J23)
 
@@ -18,4 +18,5 @@ Every value of every facet had 5 items in the sample.
 ## Name test (T9)
 
 Two non-Claude readers (`guesses-openai.md`, `guesses-gemini.md`) guessed all 24 candidate labels (22 stage 2b facet values + `sub-skill` + `schooling year`) without the glossary.
-- **Pass rate**: **24 / 24 (100%)** (target ≥ 80%). Zero relabels needed.
+- **Pass rate**: **22 / 24 (92%)** (target ≥ 80%).
+- **2 misses (direction reversed)**: on `broader alignment` and `narrower alignment`, OpenAI guessed the reverse direction (that the *target* is broader/narrower than the objective, whereas the glossary defines the *external objective* as broader/narrower than the canonical target; Gemini guessed the same direction on `broader alignment`). Both are still well above the 80% T9 bar, and the IDs (`broader-than`, `narrower-than`) and glossary scopes make direction unambiguous in use (Fleiss' κ = 1.00 on `alignment`).
