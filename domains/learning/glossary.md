@@ -1127,3 +1127,27 @@ learning-research (private) at `d6e1959`.
 - **Status**: approved
 - **Warrant**: `spec-v0.1.md` §§3, 6 (`ParameterDimension`); Flashtap `maths-number.toml`
 - **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### sub-skill (`sub-skill`)
+
+- **Definition**: A sub-skill is a concrete, lesson-sized learning unit inside a broader skill that fixes specific parameter values so curricula and apps can be compared objectively.
+- **Scope**: Sits below `skill` at the bottom of the canonical hierarchy (`subject` -> `sub-subject` -> `strand` -> `sub-strand` -> `topic` -> `skill` -> `sub-skill`), such as recalling the 2, 5 and 10 multiplication tables versus the 3, 4 and 8 tables. Excludes the overarching reusable capability (`skill`).
+- **Aliases**: learning step, atomic outcome
+- **Example**: `maths.number.multiplication.tables.2_5_10` as a sub-skill of `maths.number.multiplication.tables`.
+- **Near miss**: Increasing a display arrangement from a line to scattered dots within one task: a `parameter-dimension`, not a separate curriculum sub-skill.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: Cross-country curriculum diffing (England KS1 vs Singapore P1–P2) and lesson-level Flashtap gap analysis (2026-12-01)
+- **History**: 2026-12-01 added (stage 2 deepening for objective cross-country and lesson-level comparison).
+
+### schooling year (`schooling-year`)
+
+- **Definition**: A schooling year is a normalised integer index on an external curriculum mapping that aligns year groups across jurisdictions for objective comparison.
+- **Scope**: Used strictly inside `curriculum-mapping` files (`0` for Reception, Kindergarten or Foundation; `1` for Year 1, Primary 1 or Grade 1; up to `11` for Year 11) so queries can compare what two countries teach at the same stage without placing ages on canonical curriculum nodes. Excludes our ability-based `progression-level`.
+- **Aliases**: normalised year, grade index
+- **Example**: `schooling_years: [1, 2]` aligning England KS1 (Y1–Y2), Singapore Primary 1–2, and US Grades 1–2.
+- **Near miss**: `L1` on our canonical graph: an ability-based `progression-level`, never a school year or age.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: Cross-country curriculum comparison (`curriculum-international.md` C3; 2026-12-01)
+- **History**: 2026-12-01 added (stage 2 deepening for objective cross-country comparison).
