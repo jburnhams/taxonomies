@@ -2,6 +2,15 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-01
+
+**Weekly term intake (branch `claude/term-intake-2026-12-01`).** The scheduled Tuesday intake. Five open requests, all `voice`, from voice-research's who-is-speaking pass; no unfiled "Term requests" lists in the newest prompts or ux-research changelog entries. Nothing breaking.
+- `domains/voice/glossary.md`: **new** `candidate` entries `diarization` (#58), `speaker-identification` (#59), `enrolment` (#60) and `active-speaker-detection` (#61) in a new who-is-speaking group; `speaker-verifier` clarified (widened, non-breaking) for its use in diarization and identification (#62); J8 item 12 (spellings "diarization", "enrolment") for veto.
+- `domains/voice/facets.md`: the pass's two docs on the `area` Unsorted list; no value fits recognising who is speaking, so scope and a value wait for Jonathan and a round.
+- `domains/voice/map.md`: links to `visual:recognition`, `visual:embedding`, `visual:identity-record`.
+- `domains/voice/requests.md`, `domains/voice/changelog.md`: outcomes and operations.
+- Promotion (J28): `speaker-verifier`, `intensity-ladder` (voice) and `content-bound-approval`, `model-prompt`, `retrieval` (prompts) pass T1-T6 and are used in two or more docs; ready for a name test on omarchy, not approved here. `parallel-set` is in one doc under its label.
+
 ## 2026-11-30
 
 **Recommending stage 1 adopted (branch `claude/project-thread-118554`).** Jonathan chose to adopt; all 61 terms are approved and the scope is in use. See `domains/recommending/changelog.md`.

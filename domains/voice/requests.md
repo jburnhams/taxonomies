@@ -47,3 +47,64 @@ closes it. Rules: [`design/growth.md`](../../design/growth.md). Nothing here is 
 - **From**: [#37](https://github.com/jburnhams/taxonomies/issues/37)
 - **Outcome**: candidate, `speaker-verifier` (evaluation, stage 2 terms): the model, kept apart from `speaker-similarity` (its score), `speaker-encoder` (the part inside a TTS model) and `reward` (only when its score trains or chooses). Those three entries now point to it (clarified, non-breaking). An authorship verifier for writing (LUAR-based, also called "verifier" in voice-research) is named in its scope as a separate concept with no entry yet; request one if the written docs need it.
 - **Answered**: 2026-11-29, Claude (by-hand intake in the Taxonomies project, asked by Jonathan)
+
+### speaker verifier (`issue-62`)
+
+- **Ask**: clarify
+- **Term**: speaker-verifier
+- **Concept**: The same model (ECAPA-TDNN, CAM++, w2v-BERT 2.0) is used to cluster speakers in diarization and to match a speaker against enrolled people in speaker identification, not only to score takes or clones. Does `speaker-verifier` include those uses (its scope today lists SIM metrics and take filtering), or is the model then something else? And its area is `evaluation`; in diarization it is preparation or analysis of found recordings.
+- **Looked at**: `speaker-verifier` (scope and area), `identity-embedding` (the vector it produces).
+- **Example**: https://github.com/jburnhams/voice-research/blob/claude/project-thread-8xtijk/voice-design/speaker-recognition.md
+- **Warrant**: "speaker verifier" 6 in 5 *.md files; identity-embedding models used in diarization 175 mentions, 2026-11-30
+- **Asked**: voice-research, who-is-speaking research pass, branch claude/project-thread-8xtijk
+- **From**: [#62](https://github.com/jburnhams/taxonomies/issues/62)
+- **Outcome**: clarified, `speaker-verifier`: the same model in every use, so its scope now names giving the embeddings a diarizer clusters and scoring a speaker against each enrolment (CAM++ and w2v-BERT 2.0 added to the examples). A widening that keeps every earlier case, so non-breaking (R4). On area: a term is not sorted by area; the item that uses it is, by that use, so a diarization item is not `evaluation` because a verifier is in it. The entry stays under the stage-2 heading where it entered.
+- **Answered**: 2026-12-01, Claude, weekly intake
+
+### active speaker detection (`issue-61`)
+
+- **Ask**: new
+- **Concept**: Active speaker detection is a task that decides, for each face seen in a video, when that face is the one speaking, linking a voice to a face.
+- **Looked at**: `identity`, `identity-embedding`, `speaker-verifier`: all audio-only. Spans voice and visual; the `visual` glossary has nothing for it either (`recognition` is face identity only). It may belong in a map entry between the two domains rather than in voice alone.
+- **Example**: https://github.com/jburnhams/voice-research/blob/claude/project-thread-8xtijk/spoken-speaker-recognition.md
+- **Warrant**: "active speaker detection" 24 in 10 *.md files of voice-research, 2026-11-30
+- **Asked**: voice-research, who-is-speaking research pass, branch claude/project-thread-8xtijk
+- **From**: [#61](https://github.com/jburnhams/taxonomies/issues/61)
+- **Outcome**: candidate, `active-speaker-detection` (aliases ASD, `active-speaker`), with near miss voice activity detection. Kept in voice and linked from `map.md` as relatedMatch `visual:recognition`, since `visual` has no entry for it either.
+- **Answered**: 2026-12-01, Claude, weekly intake
+
+### enrolment (`issue-60`)
+
+- **Ask**: new
+- **Concept**: An enrolment is a set of clips known to be one person's voice, with the identity embedding made from them, that speaker identification compares new speech against; it carries its model and the dates it covers.
+- **Looked at**: `identity-embedding` (one vector; an enrolment is the person's clips plus their summary), `reference-clip` (audio given to a TTS model to copy, not to recognise), `speaker-verifier` (the model). The `visual` glossary's `embedding` names a "recognition template" (several embeddings of one person) as its near miss, the face-side twin of this.
+- **Example**: https://github.com/jburnhams/voice-research/blob/claude/project-thread-8xtijk/voice-design/speaker-recognition.md
+- **Warrant**: "enrolment" 31 in 11 *.md files of voice-research, 2026-11-30 (strata-voice's ingest already builds Jonathan's from his studio takes)
+- **Asked**: voice-research, who-is-speaking research pass, branch claude/project-thread-8xtijk
+- **From**: [#60](https://github.com/jburnhams/taxonomies/issues/60)
+- **Outcome**: candidate, `enrolment` (alias "enrollment"; spelling added to the J8 label choices for veto), with near miss `reference-clip`. `map.md` links it to `visual:embedding`, whose near miss "recognition template" is its face twin.
+- **Answered**: 2026-12-01, Claude, weekly intake
+
+### speaker identification (`issue-59`)
+
+- **Ask**: new
+- **Concept**: Speaker identification is a task that decides which of a set of known, enrolled people is speaking in a stretch of audio, or that it is none of them.
+- **Looked at**: `speaker-verifier` (the model that scores two clips; identification uses one against each enrolment), `identity` (the trait), `style-identification-test` (a listening test that picks a style label, a different sense of identification). The `visual` domain's `recognition` covers verification, identification and clustering for faces; a voice term could mirror it ("speaker recognition") if you prefer one umbrella.
+- **Example**: https://github.com/jburnhams/voice-research/blob/claude/project-thread-8xtijk/spoken-speaker-recognition.md
+- **Warrant**: "speaker identification" 7 in 4 *.md files of voice-research, 2026-11-30 (new pass; the design depends on it)
+- **Asked**: voice-research, who-is-speaking research pass, branch claude/project-thread-8xtijk
+- **From**: [#59](https://github.com/jburnhams/taxonomies/issues/59)
+- **Outcome**: candidate, `speaker-identification` (aliases speaker ID, voice identification, `speaker-id`). No umbrella "speaker recognition" term: the docs use it 4 times; `map.md` links it relatedMatch `visual:recognition`.
+- **Answered**: 2026-12-01, Claude, weekly intake
+
+### diarization (`issue-58`)
+
+- **Ask**: new
+- **Concept**: Diarization is a task that splits a recording into stretches by who is speaking, giving each speaker an anonymous label (speaker 1, speaker 2) and marking overlap, without saying who they are.
+- **Looked at**: `identity` (a trait of a voice, not a task on a recording), `identity-embedding` (the vector a diarizer clusters, not the task), `speaker-verifier` (scores two clips; a diarizer may use one inside). Near miss to settle: speaker identification (names the speaker against enrolled people; requested separately).
+- **Example**: https://github.com/jburnhams/voice-research/blob/claude/project-thread-8xtijk/spoken-speaker-recognition.md
+- **Warrant**: "diarization" 175 in 25 *.md files of voice-research (incl. stored READMEs), 2026-11-30
+- **Asked**: voice-research, who-is-speaking research pass, branch claude/project-thread-8xtijk
+- **From**: [#58](https://github.com/jburnhams/taxonomies/issues/58)
+- **Outcome**: candidate, `diarization` (aliases diarisation, speaker diarization, who spoke when, `diarize`; spelling on the J8 list for veto), near misses `speaker-identification` and voice activity detection.
+- **Answered**: 2026-12-01, Claude, weekly intake
