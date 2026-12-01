@@ -48,16 +48,28 @@ domains are.
   - The spec's entity list (Domain, Strand, CapabilityFamily, Skill, ParameterDimension, Misconception,
     DependencyEdge, CurriculumObjective, Mechanic, ItemTemplate, EvidenceModel, LearnerState, ...).
   - Educational data mining terms (knowledge component, Q-matrix, learning opportunity, slip, guess) and the
-    IEEE/LOM and Schema.org `LearningResource` / `educationalAlignment` vocabularies (prior knowledge, unchecked;
-    to read before step 6).
+    1EdTech CASE 1.1 (`CFDocument`, `CFItem`, `CFAssociation`), Schema.org (`LearningResource`, `AlignmentObject`),
+    Oak National Academy (`sequence`, `thread`, `unit`, `lesson`), and England NC 2026 draft (`sub-subject`,
+    `strand`, `sub-strand`, `substantive` vs `disciplinary`, `applied capability`) vocabularies (read 2026-12-01
+    in `learning-research`).
 
 ## Stages (proposal M1)
 
 | Stage | Covers | Status |
 |---|---|---|
 | 1. Kernel | the words every part uses (skill, objective, curriculum, stage, item, attempt, mastery, evidence, learner model, ...) and the split into areas | in use 2026-11-30 after rounds 1-2 (J23 passed) and probe rounds 3-4 |
-| 2. Curriculum | what is learned and in what order: subjects, strands, objectives, progressions, assessments | not started |
+| 2. Curriculum | what is learned and in what order: subjects, strands, big ideas, topics, levels, relations, mappings, leaves, enrichment | in use 2026-12-01 after stage 2 round 1 (J23 passed: Fleiss' κ 0.82–1.00, T9 94%, 0 Unsorted; subject to Jonathan veto) |
 | 3. Adaptive learning | how it is learned and chosen: practice effects, instruction, learner models, scheduling, engagement, evaluation | not started |
+
+## Competency questions (stage 2: curriculum)
+
+14. What is the difference between a subject, a sub-subject, a strand, a sub-strand, a big idea, a topic and a skill?
+15. Which curriculum nodes are statutory in England, which come from official guidance, and which are depth or breadth enrichment from international or mastery sources?
+16. What kind of knowledge does a curriculum node represent (factual, conceptual, procedural, disciplinary or metacognitive)?
+17. Which links between curriculum nodes are acyclic prerequisites, which are longitudinal spirals, which are taxonomic parts, and which are lateral cross-links or diagnostic confounders?
+18. Which curriculum nodes can software practise and observe directly, and which require practical enquiry, adult dialogue or extended creation?
+19. How does our canonical curriculum graph map to multiple external frameworks (England NC 2013, England NC 2026 draft, Singapore, Scotland, NGSS) without renaming their objectives or breaking stable IDs?
+20. Where do prose explanations, representations, hands-on activities and citations live relative to the structured curriculum data?
 
 ## Competency questions (stage 1)
 

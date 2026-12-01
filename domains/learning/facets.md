@@ -109,3 +109,61 @@ As set A, but `authority` is replaced by `design` (`law-or-guidance`, `randomise
 Set A. Each facet answers a competency question (1: area, 2: authority, 3: population; subject sorts every
 curriculum question), every value occurred in the build sample, and none needs more than nine values. Set B's
 split is kept for stage 2 and 3 facets, and set C's `design` is a natural stage 3 facet.
+
+---
+
+## Stage 2: Curriculum facets (in use, 2026-12-01)
+
+Four facets for items inside our structured curriculum (`area = content`), adopted ahead of the curriculum JSON
+schemas so every schema enum maps 1:1 to an `approved` controlled vocabulary term in [`glossary.md`](./glossary.md).
+Stage 2 round 1 passed J23 on all four facets (Fleiss' κ 0.82–1.00; OpenAI–Gemini Cohen's κ 0.85–1.00; 0 Unsorted;
+T9 94%; see [`rounds/stage2-round-1/results.md`](./rounds/stage2-round-1/results.md)).
+
+### Inclusion role (`inclusion-role`)
+
+- **Question**: Why is this node in our curriculum?
+- **Principle**: the provenance role of a concept or skill relative to England's statutory curriculum (competency question 15).
+- **Values**: `statutory-core`, `official-guidance`, `depth-enrichment`, `breadth-enrichment`, `prerequisite-bridge`
+- **Value notes**:
+  - `statutory-core`: required by England's statutory National Curriculum or EYFS framework.
+  - `official-guidance`: recommended by official England guidance (DfE Ready-to-Progress, Development Matters, Reading/Writing Frameworks, NCETM).
+  - `depth-enrichment`: added from mastery, disciplinary or international sources to deepen understanding at a level.
+  - `breadth-enrichment`: added from outside England's statutory programme at that level to widen scope.
+  - `prerequisite-bridge`: added to make an implicit conceptual step explicit between statutory objectives.
+
+### Knowledge form (`knowledge-form`)
+
+- **Question**: What form of knowledge does this node represent?
+- **Principle**: the epistemological nature of what is learned, grounded in England NC 2026 draft (substantive vs disciplinary, learning how to learn) and Anderson & Krathwohl (competency question 16).
+- **Values**: `factual`, `conceptual`, `procedural`, `disciplinary`, `metacognitive`
+- **Value notes**:
+  - `factual`: discrete facts, terminology, symbols and conventions recalled directly.
+  - `conceptual`: relationships, structures, classifications, models and explanatory principles.
+  - `procedural`: methods, algorithms, routines and techniques for carrying out a task.
+  - `disciplinary`: subject-specific ways of establishing claims, investigating, reasoning or creating.
+  - `metacognitive`: knowledge and regulation of how one learns, remembers, plans and monitors.
+
+### Relation (`relation`)
+
+- **Question**: How does one curriculum node connect to another?
+- **Principle**: the directed semantic relationship carried by a graph edge, grounded in `spec-v0.1.md` §3, 1EdTech CASE 1.1, Harlen's Big Ideas and Oak threads (competency question 17).
+- **Values**: `prerequisite-strong`, `facilitates`, `part-of`, `spirals-into`, `cross-link`, `confounded-by`, `misconception-of`
+- **Value notes**:
+  - `prerequisite-strong`: normally necessary before the target node; must be acyclic.
+  - `facilitates`: helpful preparation that supports but does not block the target node.
+  - `part-of`: taxonomic composition inside a parent grouping; makes no prerequisite claim.
+  - `spirals-into`: longitudinal deepening of the same big idea at a higher progression level.
+  - `cross-link`: meaningful lateral connection across strands or subjects.
+  - `confounded-by`: another skill or modality that can mask or distort evidence of this node.
+  - `misconception-of`: links a named misconception to the concept or skill it distorts.
+
+### Teachability (`teachability`)
+
+- **Question**: How can this node be taught and observed?
+- **Principle**: the primary medium required to teach and gather valid evidence for a curriculum node, separating interactive software tasks from practical enquiry and adult dialogue (competency question 18).
+- **Values**: `digital-interactive`, `hands-on-practical`, `adult-mediated`, `extended-creation`
+- **Value notes**:
+  - `digital-interactive`: can be practised and observed through self-contained interactive software tasks.
+  - `hands-on-practical`: requires physical manipulatives, apparatus, fieldwork, making or first-hand enquiry.
+  - `adult-mediated`: requires spoken dialogue, explanation, debate or judgement with a grown-up or peer.
+  - `extended-creation`: requires sustained open-ended writing, design, performance or multi-stage project work.
