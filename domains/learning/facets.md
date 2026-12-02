@@ -209,5 +209,11 @@ Four facets promoted from `learning-research/curriculum/schema/` pending enums s
 ### Framework role (`framework-role`)
 
 - **Question**: What role does this mapped external framework play?
-- **Principle**: separates statutory national curricula from advisory guidance, test frameworks and app content packs (avoiding homonyms with Stage 1 `guidance` and `assessment`).
-- **Values**: `national-curriculum`, `guidance-framework`, `assessment-framework`, `app-content`
+- **Principle**: separates statutory national curricula from non-binding official/intergovernmental guidance, independent pedagogical/published curricula, test specifications and app content packs (avoiding homonyms with Stage 1 `guidance` and `assessment`). Revalidated with 5 values in [`rounds/stage2c-round-1/results.md`](./rounds/stage2c-round-1/results.md) (Fleiss' κ = 1.00 across 25 items).
+- **Values**: `national-curriculum`, `guidance-framework`, `independent-curriculum`, `assessment-framework`, `app-content`
+- **Value notes**:
+  - `national-curriculum`: statutory national or state programme of study (England NC, EYFS, Singapore Primary, Australia v9, Japan Course of Study).
+  - `guidance-framework`: non-binding official, professional or intergovernmental standards and progression benchmarks (DfE Ready-to-Progress, Development Matters, Scotland CfE Benchmarks, US Common Core, US NGSS, UNESCO GPF).
+  - `independent-curriculum`: complete non-national pedagogical or published curriculum with its own scope and sequence (Montessori Foundation, Waldorf/Steiner, IB PYP, Beast Academy).
+  - `assessment-framework`: national or international test, screening check or sampling blueprint (Phonics Screening Check, MTC, SATs, TIMSS, PIRLS).
+  - `app-content`: interactive learning product's pack or lesson catalogue (Flashtap TOML packs, Oak National Academy sequences).

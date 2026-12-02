@@ -1,5 +1,12 @@
 # Learning taxonomy: changelog
 
+## 2026-12-02
+
+**Adopt stage 2c (`framework-role` extension + 4 curriculum-architecture/literacy terms) after round 1 (branch `learning-stage2c-independent-curriculum`).** Separates complete non-national pedagogical/published curricula (Montessori, Waldorf/Steiner, IB PYP, Beast Academy, Cambridge Primary) from official/intergovernmental advisory guidance, and promotes 4 high-warrant terms surfaced by `learning-research` KS1 English/Science & `harvest_terms.py`.
+- `facets.md`, `glossary.md`: added `independent-curriculum` as a 5th value on `framework-role` (and sharpened `guidance-framework` scope/near-miss), plus 4 approved glossary entries (`parameter-scope`, `everyday-conflict`, `phoneme-manipulation`, `morphology`) -> **116 approved terms total**.
+- `rounds/stage2c-round-1/` **new**: 25 items across all 5 `framework-role` values (5 per value), shuffled prompts, 3-family independent ratings (Claude CLI, OpenAI Codex `gpt-6.2-sol`, Gemini independent subagent), and `results.md` (**100% unanimous, Fleiss' κ = 1.00, 0 Unsorted / 0 splits**).
+- T1–T6 (`python3 tools/check_domain.py domains/learning`): 116 terms checked, clean except known `maths` T3.
+
 ## 2026-12-01
 
 **Adopt stage 2b (extended curriculum & mapping facets) after rounds 1–2 (branch `curriculum-stage-2b`).** Promoted all 4 pending curriculum JSON schema enums into `domains/learning` (fixing Stage 1 homonyms `guidance` -> `guidance-framework` and `assessment` -> `assessment-framework`) and ran 3-family J23 agreement + 24-label T9 name test.
