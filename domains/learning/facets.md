@@ -221,3 +221,35 @@ Four facets promoted from `learning-research/curriculum/schema/` pending enums s
   - `independent-curriculum`: complete non-national pedagogical or published curriculum with its own scope and sequence (Montessori Foundation, Waldorf/Steiner, IB PYP, Beast Academy).
   - `assessment-framework`: national or international test, screening check or sampling blueprint (Phonics Screening Check, MTC, SATs, TIMSS, PIRLS).
   - `app-content`: interactive learning product's pack or lesson catalogue (Flashtap TOML packs, Oak National Academy sequences).
+
+---
+
+## Stage 3: Exercise & task-design facets (2026-12-02)
+
+Two facets governing the exercise layer (`exercises/` in `learning-research`), cleanly separating curriculum content (`curriculum/`), implementation-agnostic task blueprints (`exercise` / `exercise-variant`), and concrete software or physical builds (`exercise-implementation`). Validated in [`rounds/stage3-round-1/results.md`](./rounds/stage3-round-1/results.md).
+
+### Pedagogical purpose (`pedagogical-purpose`)
+
+- **Question**: Why is the learner doing this exercise?
+- **Principle**: the primary instructional role an exercise plays in the learning cycle, distinguishing discovery, scaffolded acquisition, automaticity, transfer, misconception diagnosis and open-ended creation.
+- **Values**: `exploration`, `guided-practice`, `fluency-retrieval`, `transfer-application`, `diagnostic-probe`, `creative-expression`
+- **Value notes**:
+  - `exploration`: open-ended discovery, manipulation or inquiry to build intuition before formal instruction.
+  - `guided-practice`: scaffolded practice with hints, models or step-by-step support while acquiring a new skill.
+  - `fluency-retrieval`: rapid recall, spaced retrieval or speeded practice to consolidate automaticity on an acquired skill.
+  - `transfer-application`: applying learned skills in novel, mixed, contextual or real-world problem situations.
+  - `diagnostic-probe`: targeted check designed to surface a specific misconception or boundary error.
+  - `creative-expression`: open-ended making, composing, performing or authoring where the learner creates an original work.
+
+### Scoring mode (`scoring-mode`)
+
+- **Question**: How is evidence of the learner's performance judged?
+- **Principle**: the evaluation mechanism that turns a learner's interaction into evidence (or deliberately records no right/wrong score).
+- **Values**: `exact-auto`, `tolerance-auto`, `ai-rubric`, `adult-observed`, `self-assessed`, `unscored-exploratory`
+- **Value notes**:
+  - `exact-auto`: software checks the response deterministically against an exact target answer or finite set of valid answers.
+  - `tolerance-auto`: software scores a continuous, spatial, acoustic or motor response within a defined numeric, spatial or timing tolerance.
+  - `ai-rubric`: an AI model evaluates an open-ended spoken, written, drawn or conversational response against explicit rubric criteria.
+  - `adult-observed`: a parent, teacher or practitioner observes and judges performance directly in person or via playback.
+  - `self-assessed`: the learner checks or reflects on their own work against a model, checklist or criteria.
+  - `unscored-exploratory`: no right/wrong score is recorded; engagement, creation or open discovery is the goal.
