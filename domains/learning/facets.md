@@ -253,3 +253,44 @@ Two facets governing the exercise layer (`exercises/` in `learning-research`), c
   - `adult-observed`: a parent, teacher or practitioner observes and judges performance directly in person or via playback.
   - `self-assessed`: the learner checks or reflects on their own work against a model, checklist or criteria.
   - `unscored-exploratory`: no right/wrong score is recorded; engagement, creation or open discovery is the goal.
+
+---
+
+## Stage 3b: Exercise delivery & interaction facets (2026-12-02)
+
+Three facets governing how an `exercise` delivers feedback, who participates with the learner, and the physical or virtual environment in which it runs, ensuring every pedagogical enum in `learning-research/exercises/schema/exercise.schema.json` is taxonomy-governed. Validated in [`rounds/stage3b-round-1/results.md`](./rounds/stage3b-round-1/results.md).
+
+### Feedback style (`feedback-style`)
+
+- **Question**: How does the exercise respond to a learner's attempt or action?
+- **Principle**: the instructional feedback mechanism presented to the learner during or after an attempt.
+- **Values**: `immediate-corrective`, `explanatory-hint`, `natural-consequence`, `conversational-coaching`, `open-reflective`
+- **Value notes**:
+  - `immediate-corrective`: direct right/wrong signal (tick, chime, highlight or try-again cue) without extended explanation.
+  - `explanatory-hint`: targeted pedagogical hint, worked demonstration or misconception-specific explanation shown after an attempt.
+  - `natural-consequence`: the simulated world, physical model or visual/audio environment reacts directly to the learner's action so they observe the effect and self-correct without an explicit error message.
+  - `conversational-coaching`: interactive turn-by-turn spoken or text dialogue (human or AI) that recasts, asks Socratic follow-ups or nudges the learner forward.
+  - `open-reflective`: non-evaluative showcase, playback or reflective prompt with no right/wrong verdict.
+
+### Social mode (`social-mode`)
+
+- **Question**: Who participates with the learner during this exercise?
+- **Principle**: the interpersonal grouping supported or required by the exercise (multi-valued on an `exercise`).
+- **Values**: `solo`, `adult-co-play`, `peer-pair`, `small-group`
+- **Value notes**:
+  - `solo`: completed independently by one learner without another person actively participating.
+  - `adult-co-play`: done together with a parent, carer or teacher actively prompting, modelling or playing alongside the learner.
+  - `peer-pair`: done by two learners collaborating, taking turns or playing head-to-head.
+  - `small-group`: done by three or more learners together (e.g. circle game, ensemble music, team game or group drama).
+
+### Learning setting (`learning-setting`)
+
+- **Question**: In what physical or virtual environment does the learner perform this exercise?
+- **Principle**: the primary spatial and physical delivery context of the exercise (multi-valued on an `exercise`).
+- **Values**: `screen-seated`, `tabletop-hands-on`, `indoor-movement`, `outdoor-nature`, `vr-space`
+- **Value notes**:
+  - `screen-seated`: seated or stationary interaction with a 2D or 3D screen (tablet, laptop, desktop or phone) without physical manipulatives or whole-body movement.
+  - `tabletop-hands-on`: hands-on manipulation of real physical objects, paper, blocks, art materials or instruments at a desk or table (with or without a companion camera or screen).
+  - `indoor-movement`: whole-body physical movement, dancing, balance, drama or active games in an indoor open floor space.
+  - `outdoor-nature`: outdoor exploration, fieldwork, gardening, nature observation or outdoor physical play.
+  - `vr-space`: immersive virtual reality or spatial augmented reality inside a headset.
