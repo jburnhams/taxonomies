@@ -1,0 +1,7 @@
+- **`computing`**: Learning how computers and digital devices work, including basic programming, logical thinking, and safe use of technology.
+- **`geography`**: Learning about places, environments, maps, weather, and how people interact with the physical and human world.
+- **`history`**: Learning about past events, people, and societies, and how life has changed over time.
+- **`music`**: Learning to listen to, perform, compose, and appreciate rhythm, melody, singing, and instruments.
+- **`art`**: Creating and appreciating visual works through drawing, painting, sculpture, and other expressive media.
+- **`design technology`**: Designing, making, and evaluating practical products or solutions using materials, tools, and simple mechanisms or food.
+- **`physical education`**: Developing movement skills, physical fitness, coordination, and teamwork through sports, games, and active play.

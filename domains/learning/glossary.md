@@ -183,7 +183,7 @@ learning-research (private) at `d6e1959`.
 ### science (`science`)
 
 - **Definition**: Science is a subject that covers the natural world and how it is studied.
-- **Scope**: Includes KS1 science, understanding the world in the EYFS and later subjects not yet named. Excludes maths and literacy.
+- **Scope**: Includes KS1–KS2 biology, chemistry, physics and working scientifically, and understanding the natural world in the EYFS. Excludes maths, literacy and the foundation subjects (`computing`, `geography`, `history`, `music`, `art`, `design-technology`, `physical-education`).
 - **Aliases**: understanding the world
 - **Example**: [curriculum-beyond-core.md](https://github.com/jburnhams/learning-research/blob/d6e1959/curriculum-beyond-core.md).
 - **Near miss**: Sorting animals by kind in a game: `science` content practised through a sort mechanic.
@@ -192,6 +192,97 @@ learning-research (private) at `d6e1959`.
 - **Status**: approved
 - **Warrant**: science 90+; agenda C10
 - **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
+
+### computing (`computing`)
+
+- **Definition**: Computing is a subject value for items about computer science, algorithms, programming, information technology and digital literacy.
+- **Scope**: Covers algorithms, creating and debugging programs, logical prediction of program behaviour, creating and organising digital content, recognising everyday uses of IT and online safety. Excludes cross-curricular digital literacy inside another subject (`digital-ai-literacy` applied theme) and physical making (`design-technology`).
+- **Aliases**: ICT
+- **Example**: England NC KS1 Computing: understanding algorithms as precise instructions and debugging simple programs (`PRIMARY_national_curriculum.txt`, p. 178).
+- **Near miss**: Using an adaptive maths tablet app to practise number bonds: the subject being learned is `maths`, not `computing`.
+- **Kind**: thing
+- **Facet**: `subject`
+- **Status**: approved
+- **Warrant**: England NC 2013 Primary Computing (p. 178); `learning-research/curriculum/subjects/computing/`
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23 Fleiss κ=1.00 across 36 unseen items and T9 2/2; subject to Jonathan veto).
+
+### geography (`geography`)
+
+- **Definition**: Geography is a subject value for items about places, locations, physical and human environments, maps and fieldwork.
+- **Scope**: Covers locational knowledge (continents, oceans, countries, capitals), place comparisons, weather and climate zones, physical and human landscape vocabulary, compass directions, maps, keys and geographical fieldwork. Excludes causal Earth-and-Sun physics (`science`) and past-time chronology (`history`).
+- **Aliases**: geographical studies
+- **Example**: England NC KS1 Geography: naming the seven continents and five oceans and using simple compass directions (`PRIMARY_national_curriculum.txt`, pp. 184–185).
+- **Near miss**: Investigating why day length changes across the four seasons: a natural-science phenomenon (`science`), whereas comparing hot and cold regions near the Equator and Poles is `geography`.
+- **Kind**: thing
+- **Facet**: `subject`
+- **Status**: approved
+- **Warrant**: England NC 2013 Primary Geography (pp. 184–185); `learning-research/curriculum/subjects/geography/`
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23 Fleiss κ=1.00 across 36 unseen items and T9 2/2; subject to Jonathan veto).
+
+### history (`history`)
+
+- **Definition**: History is a subject value for items about the past, chronology, historical enquiry, continuity and change, and significant people or events.
+- **Scope**: Covers chronological awareness, changes within and beyond living memory, significant national and global events, significant historical individuals, local heritage and using stories and sources to understand how the past is represented. Excludes spatial place studies (`geography`) and fictional storytelling (`literacy`).
+- **Aliases**: school history
+- **Example**: England NC KS1 History: studying events beyond living memory such as the Great Fire of London (`PRIMARY_national_curriculum.txt`, pp. 188–189).
+- **Near miss**: Reading a fictional story set in a castle to practise inference: that is reading comprehension (`literacy`), not `history`.
+- **Kind**: thing
+- **Facet**: `subject`
+- **Status**: approved
+- **Warrant**: England NC 2013 Primary History (pp. 188–189); `learning-research/curriculum/subjects/history/`
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23 Fleiss κ=1.00 across 36 unseen items and T9 2/2; subject to Jonathan veto).
+
+### music (`music`)
+
+- **Definition**: Music is a subject value for items about singing, playing instruments, listening, composing and musical elements.
+- **Scope**: Covers expressive singing, playing tuned and untuned instruments, listening with concentration to live and recorded music, and experimenting with pitch, duration, dynamics, tempo, timbre, texture and structure. Excludes the physics of sound waves (`science`) and dance movement (`physical-education`).
+- **Aliases**: musical education
+- **Example**: England NC KS1 Music: using voices expressively and experimenting with sounds using the inter-related dimensions of music (`PRIMARY_national_curriculum.txt`, p. 196).
+- **Near miss**: Investigating how vibrating strings produce sound waves: that is `science`, not `music`.
+- **Kind**: thing
+- **Facet**: `subject`
+- **Status**: approved
+- **Warrant**: England NC 2013 Primary Music (p. 196)
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23 Fleiss κ=1.00 across 36 unseen items and T9 2/2; subject to Jonathan veto).
+
+### art (`art`)
+
+- **Definition**: Art is a subject value for items about visual drawing, painting, sculpture, craft and studying artists and designers.
+- **Scope**: Covers using materials creatively to design and make visual works, developing techniques in colour, pattern, texture, line, shape, form and space, and learning about the work of artists, craft makers and designers. Excludes functional engineered products and mechanisms (`design-technology`).
+- **Aliases**: art and design, visual art
+- **Example**: England NC KS1 Art and design: developing drawing, painting and sculpture techniques in colour, pattern and texture (`PRIMARY_national_curriculum.txt`, p. 176).
+- **Near miss**: Designing and building a wheeled vehicle with an axle to carry a load: functional engineering belongs to `design-technology`, not `art`.
+- **Kind**: thing
+- **Facet**: `subject`
+- **Status**: approved
+- **Warrant**: England NC 2013 Primary Art and design (p. 176)
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23 Fleiss κ=1.00 across 36 unseen items and T9 2/2; subject to Jonathan veto).
+
+### design technology (`design-technology`)
+
+- **Definition**: Design technology is a subject value for items about designing, making and evaluating purposeful functional products, structures, mechanisms and food preparation.
+- **Scope**: Covers iterative design criteria, selecting tools and materials to make functional prototypes, evaluating against criteria, building stronger/stiffer structures, exploring mechanisms (levers, sliders, wheels, axles) and cooking and nutrition. Excludes expressive visual artwork (`art`) and software programming (`computing`).
+- **Aliases**: design and technology, D&T
+- **Example**: England NC KS1 Design and technology: exploring levers, sliders, wheels and axles and preparing simple healthy dishes (`PRIMARY_national_curriculum.txt`, pp. 180–183).
+- **Near miss**: Painting a still-life bowl of fruit to study colour and texture: visual expression belongs to `art`, not `design-technology`.
+- **Kind**: thing
+- **Facet**: `subject`
+- **Status**: approved
+- **Warrant**: England NC 2013 Primary Design and technology (pp. 180–183)
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23 Fleiss κ=1.00 across 36 unseen items and T9 2/2; subject to Jonathan veto).
+
+### physical education (`physical-education`)
+
+- **Definition**: Physical education is a subject value for items about physical movement skills, games, gymnastics, dance, athletics and physical fitness.
+- **Scope**: Covers mastering fundamental movement skills (running, jumping, throwing, catching, balance, agility, coordination), participating in team games with simple tactics and performing dances using simple movement patterns. Excludes biological study of human organs or hygiene (`science`).
+- **Aliases**: PE
+- **Example**: England NC KS1 Physical education: developing balance, agility and coordination and participating in simple team games (`PRIMARY_national_curriculum.txt`, p. 198).
+- **Near miss**: Naming parts of the human body and explaining why exercise keeps the heart healthy: biological knowledge belongs to `science`, not `physical-education`.
+- **Kind**: thing
+- **Facet**: `subject`
+- **Status**: approved
+- **Warrant**: England NC 2013 Primary Physical education (p. 198)
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23 Fleiss κ=1.00 across 36 unseen items and T9 2/2; subject to Jonathan veto).
 
 ### cross-subject (`cross-subject`)
 
