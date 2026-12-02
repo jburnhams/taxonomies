@@ -1676,3 +1676,207 @@ learning-research (private) at `d6e1959`.
 - **Status**: approved
 - **Warrant**: Montessori Foundation Scope & Sequence (2012); Northern Ireland Thinking Skills & Personal Capabilities (pp. 8–9); Ireland Aistear (2024); `learning-research/curriculum/subjects/practical-life/`
 - **History**: 2026-12-02 added and approved (stage 2e broader-domain term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+
+### exercise (`exercise`)
+
+- **Definition**: Exercise is a pedagogical task blueprint that specifies how a learner practises, explores or demonstrates one or more curriculum skills, independent of any specific software or physical build.
+- **Scope**: Sits between curriculum nodes (`curriculum/`) and concrete software or physical builds (`exercise-implementation`). Declares pedagogical purpose, scoring mode, required platform capabilities, difficulty levers, a prose design note and one or more parameterised variants (`exercise-variant`). Excludes a single scored question (`item`) and a concrete app build (`exercise-implementation`).
+- **Aliases**: learning task blueprint
+- **Example**: A Give-N counting exercise blueprint with variants from scattered sets to 5 up to ten-frames to 10, realisable in a 2D tap app, a camera-watched block tray or a VR orchard.
+- **Near miss**: Flashtap's Python `counting.py` module: that is one concrete `exercise-implementation` of the exercise, not the blueprint itself.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/` architecture; Mislevy ECD task model separation
+- **History**: 2026-12-02 added and approved (stage 3 exercise-layer term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+
+### exercise variant (`exercise-variant`)
+
+- **Definition**: Exercise variant is a parameterised configuration of an exercise that binds concrete parameter values or ranges to specific curriculum nodes and targeted misconceptions.
+- **Scope**: Specialises a parent `exercise` by fixing parameter ranges, representations, scaffolding or capability overrides so the variant maps cleanly onto one or more `skill` or `sub-skill` nodes. Excludes the parent `exercise` blueprint and an individual generated `item`.
+- **Aliases**: task variant
+- **Example**: The `to_10_ten_frame` variant of a Give-N counting exercise, fixing `number_range: [1, 10]` and `representation: ten-frame` to map onto `maths.number.cardinality.give_n`.
+- **Near miss**: A single generated prompt asking for 7 apples: that is one `item` produced from the variant.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 exercise-layer term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+
+### platform capability (`platform-capability`)
+
+- **Definition**: Platform capability is a hardware, input, rendering or intelligence feature required by a delivery environment to run an exercise variant.
+- **Scope**: Covers input modalities (touch tap, stylus ink, speech recognition, camera vision, pose tracking, VR hand tracking), output modalities (2D canvas, audio TTS, spatial 3D, haptics, printable physical) and scoring/AI engines (deterministic scorer, pronunciation scorer, LLM dialogue). Distinct from `applied-capability` (cross-curricular curriculum themes such as financial literacy or oracy).
+- **Aliases**: runtime capability, delivery capability
+- **Example**: Requiring `speech-recognition` and `llm-dialogue` to run a conversational Irish L2 role-play exercise.
+- **Near miss**: `financial-literacy` or `oracy` tagged on a curriculum node: those are `applied-capability` themes, not `platform-capability` features.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/capabilities.json`
+- **History**: 2026-12-02 added and approved (stage 3 exercise-layer term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+
+### exercise implementation (`exercise-implementation`)
+
+- **Definition**: Exercise implementation is a concrete software game, app module, simulation or physical kit that realises one or more exercise variants.
+- **Scope**: Includes both first-party builds (such as a Flashtap `kind` module) and catalogued external-reference games, e-learning apps, simulations or physical kits (such as ScratchJr, DragonBox or Montessori apparatus) mapped to exercise variants for landscape comparison. Excludes the implementation-agnostic `exercise` blueprint.
+- **Aliases**: playable build
+- **Example**: `flashtap.kinds.counting.give_n` implementing the `to_5_scattered` and `to_10_ten_frame` variants of `exercise.give_n_collection`.
+- **Near miss**: A prose specification of how a Give-N activity should work across tablets and VR: that is the `exercise`, not an `exercise-implementation`.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/implementation.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 exercise-layer term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+
+### exploration (`exploration`)
+
+- **Definition**: Exploration is a pedagogical purpose for an exercise that invites open-ended discovery, manipulation or inquiry to build intuition before formal instruction.
+- **Scope**: Includes sandboxes, virtual manipulatives, nature walks, sensory play and "notice and wonder" investigations where learners experiment freely. Excludes scaffolded skill acquisition (`guided-practice`) and original authoring (`creative-expression`).
+- **Aliases**: discovery learning
+- **Example**: Letting a Reception learner freely drag balance-scale weights to notice what makes the beam tip.
+- **Near miss**: Completing ten timed number-bond flashcards: that is `fluency-retrieval`, not `exploration`.
+- **Kind**: role
+- **Facet**: `pedagogical-purpose`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### guided practice (`guided-practice`)
+
+- **Definition**: Guided practice is a pedagogical purpose for an exercise that provides scaffolded practice with hints, worked examples or step-by-step support while acquiring a new skill.
+- **Scope**: Includes stepped modelling, faded scaffolds, audio/visual cues and immediate explanatory hints during initial skill acquisition. Excludes unguided open discovery (`exploration`) and speeded automaticity drills (`fluency-retrieval`).
+- **Aliases**: scaffolded practice
+- **Example**: Tracing a new letter with animated stroke arrows and voice guidance while learning formation.
+- **Near miss**: Rapid-fire recall of mastered 2, 5 and 10 multiplication facts: that is `fluency-retrieval`, not `guided-practice`.
+- **Kind**: role
+- **Facet**: `pedagogical-purpose`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### fluency retrieval (`fluency-retrieval`)
+
+- **Definition**: Fluency retrieval is a pedagogical purpose for an exercise that builds rapid, accurate automaticity through spaced recall or brisk practice on an already acquired skill.
+- **Scope**: Includes spaced flashcards, retrieval sprints, automatic bond recall and quick grapheme-phoneme recognition. Excludes initial scaffolded acquisition (`guided-practice`) and novel real-world problem solving (`transfer-application`).
+- **Aliases**: fluency drill, automaticity practice
+- **Example**: Spaced quick-tap recall of number bonds to 5 without counting aids.
+- **Near miss**: Applying number bonds to solve an unfamiliar two-step shopping story problem: that is `transfer-application`, not `fluency-retrieval`.
+- **Kind**: role
+- **Facet**: `pedagogical-purpose`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### transfer application (`transfer-application`)
+
+- **Definition**: Transfer application is a pedagogical purpose for an exercise that asks learners to apply learned skills in novel, mixed, contextual or real-world problem situations.
+- **Scope**: Includes multi-step word problems, cross-topic challenges, real-world role-play conversations and applying a concept in an unfamiliar representation. Excludes isolated fact recall (`fluency-retrieval`) and open-ended artistic authoring (`creative-expression`).
+- **Aliases**: applied transfer
+- **Example**: Using learned Irish greetings and polite phrases in a simulated shopkeeper conversation.
+- **Near miss**: Repeating isolated Irish vocabulary flashcards: that is `fluency-retrieval`, not `transfer-application`.
+- **Kind**: role
+- **Facet**: `pedagogical-purpose`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### diagnostic probe (`diagnostic-probe`)
+
+- **Definition**: Diagnostic probe is a pedagogical purpose for an exercise specifically designed to surface a known misconception, boundary error or readiness gap.
+- **Scope**: Includes targeted hinge questions, misconception traps (such as testing `8 = 3 + 5` to detect an operator-only view of equals) and baseline placement checks. Excludes routine acquisition practice (`guided-practice`) and fluency drills (`fluency-retrieval`).
+- **Aliases**: error probe, readiness probe
+- **Example**: Presenting `7 = 4 + ___` alongside `4 + 3 = ___` specifically to test whether a learner treats `=` as "makes" rather than balance.
+- **Near miss**: Practising twenty mixed addition facts for speed: that is `fluency-retrieval`, not `diagnostic-probe`.
+- **Kind**: role
+- **Facet**: `pedagogical-purpose`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### creative expression (`creative-expression`)
+
+- **Definition**: Creative expression is a pedagogical purpose for an exercise where the learner authors, composes, builds or performs an original work.
+- **Scope**: Includes drawing, painting, sculpture, composing melodies, devising drama scenes, writing original stories and designing custom models. Excludes constrained discovery sandboxes (`exploration`) and convergent problem solving (`transfer-application`).
+- **Aliases**: original creation
+- **Example**: Composing and recording an original 8-beat rhythm loop to express a storm mood.
+- **Near miss**: Copying a model sentence to practise finger spaces: that is `guided-practice`, not `creative-expression`.
+- **Kind**: role
+- **Facet**: `pedagogical-purpose`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### exact auto scoring (`exact-auto`)
+
+- **Definition**: Exact auto scoring is a scoring mode in which software judges a response deterministically against an exact target answer or finite set of valid answers.
+- **Scope**: Includes multiple-choice taps, exact integer entry, ordered sequence matching, exact sorting into buckets and exact spelling match. Excludes continuous margin-of-error scoring (`tolerance-auto`) and AI rubric judgement (`ai-rubric`).
+- **Aliases**: deterministic scoring
+- **Example**: Checking whether the learner tapped the picture matching the spoken phoneme `/sh/`.
+- **Near miss**: Accepting a dragged clock hand within 5 degrees of quarter past three: that is `tolerance-auto`, not `exact-auto`.
+- **Kind**: role
+- **Facet**: `scoring-mode`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### tolerance auto scoring (`tolerance-auto`)
+
+- **Definition**: Tolerance auto scoring is a scoring mode in which software judges a continuous, spatial, acoustic or motor response within a defined threshold or margin of error.
+- **Scope**: Includes number-line placement within a percentage window, handwriting stroke-path similarity, pitch/rhythm timing accuracy and ASR pronunciation confidence thresholds. Excludes exact discrete matching (`exact-auto`) and open-ended AI rubric evaluation (`ai-rubric`).
+- **Aliases**: threshold scoring
+- **Example**: Scoring a learner's tap on a 0–100 unmarked number line as correct if within ±5 units of 47.
+- **Near miss**: Marking a typed integer `47` right or wrong: that is `exact-auto`, not `tolerance-auto`.
+- **Kind**: role
+- **Facet**: `scoring-mode`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### ai rubric scoring (`ai-rubric`)
+
+- **Definition**: Ai rubric scoring is a scoring mode in which an AI model evaluates an open-ended spoken, written, drawn or conversational response against stated rubric criteria.
+- **Scope**: Includes LLM evaluation of a learner's oral story retelling, conversational role-play in an additional language, reasoned explanation of a science prediction or multimodal vision judgement of a freehand model. Excludes deterministic thresholds (`tolerance-auto`) and human-only judgement (`adult-observed`).
+- **Aliases**: llm rubric scoring
+- **Example**: An LLM tutor scoring whether a learner's spoken explanation of why a raincoat needs waterproof fabric cites a valid material property.
+- **Near miss**: Checking whether a learner's voice amplitude matches a steady clap tempo: that is `tolerance-auto`, not `ai-rubric`.
+- **Kind**: role
+- **Facet**: `scoring-mode`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### adult observed scoring (`adult-observed`)
+
+- **Definition**: Adult observed scoring is a scoring mode in which a parent, teacher or practitioner observes and records judgement of performance directly in person or via playback.
+- **Scope**: Includes live check-offs for PE balance/teamwork, drama characterisation, practical-life chores, PSED turn-taking and parent-guided read-alouds. Excludes automated software scoring (`exact-auto`, `tolerance-auto`, `ai-rubric`) and learner self-checks (`self-assessed`).
+- **Aliases**: practitioner observed scoring
+- **Example**: A parent tapping "secure" after watching a child tie shoelaces and pour water without spilling.
+- **Near miss**: An AI model scoring a recorded audio retelling against a rubric: that is `ai-rubric`, not `adult-observed`.
+- **Kind**: role
+- **Facet**: `scoring-mode`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### self assessed scoring (`self-assessed`)
+
+- **Definition**: Self assessed scoring is a scoring mode in which the learner checks or reflects on their own work against a model, checklist or criteria.
+- **Scope**: Includes comparing one's own handwriting against an exemplar, ticking a simple picture checklist after a D&T build or reflecting on a rehearsal recording. Excludes adult judgement (`adult-observed`) and unscored free play (`unscored-exploratory`).
+- **Aliases**: learner self check
+- **Example**: A Year 2 learner checking their own story draft against a three-icon checklist (capital letters, full stops, finger spaces).
+- **Near miss**: A teacher marking the same story draft: that is `adult-observed`, not `self-assessed`.
+- **Kind**: role
+- **Facet**: `scoring-mode`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### unscored exploratory (`unscored-exploratory`)
+
+- **Definition**: Unscored exploratory is a scoring mode in which no right or wrong score is recorded because open engagement, curiosity or creative making is the goal.
+- **Scope**: Includes VR world walks, free music/art canvases, sensory outdoor nature trails and Montessori free-choice explorations where logging participation without judgement protects intrinsic motivation. Excludes learner self-checklists (`self-assessed`) and scored practice (`exact-auto`, `tolerance-auto`, `ai-rubric`, `adult-observed`).
+- **Aliases**: ungraded exploratory
+- **Example**: Exploring a 3D VR rainforest habitat to listen to animal calls and observe canopy layers with no quiz attached.
+- **Near miss**: Taking a 3D rainforest quiz where each animal habitat match is marked right or wrong: that is `exact-auto`, not `unscored-exploratory`.
+- **Kind**: role
+- **Facet**: `scoring-mode`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
