@@ -1,7 +1,7 @@
 # Voice taxonomy: map to other contexts
 
 **In one line**: which voice terms are the same as, or only look like, terms of the
-`prompts` context, so a word keeps one meaning in each context (spec C1, C3).
+`prompts` context (and, from 2026-12-01, the `visual` context), so a word keeps one meaning in each context (spec C1, C3).
 
 **In plain words**: voice-research uses some agent-design ideas (a language model, an
 eval, a model that judges). Where the idea is the same, the voice glossary uses the
@@ -38,6 +38,22 @@ the same concept.
   there): the text sent to a language model on one request. Voice keeps "model prompt",
   an alias in `prompts`, because "prompt" alone also means a recording prompt here.
   Answered 2026-11-28 ([#20](https://github.com/jburnhams/taxonomies/issues/20)).
+- `speaker-identification` relatedMatch `visual:recognition`: the `visual` task covers
+  verification, identification against a gallery and clustering for faces; the voice
+  terms split it (`speaker-verifier`, `speaker-identification`, `diarisation`) and are
+  about voices. A shared umbrella ("speaker recognition") was not added: the voice docs use
+  it 4 times. Added 2026-12-01 ([#59](https://github.com/jburnhams/taxonomies/issues/59)).
+- `enrolment` relatedMatch `visual:embedding`: the `visual` entry names a "recognition
+  template" (several embeddings of one person kept together) as its near miss, the face
+  twin of an enrolment; `visual` has no entry for it. Added 2026-12-01
+  ([#60](https://github.com/jburnhams/taxonomies/issues/60)).
+- `active-speaker-detection` relatedMatch `visual:recognition`: it ties a voice to a face
+  track whose name comes from face recognition; it belongs to neither domain alone, so it
+  sits here with the voice terms and links out. Added 2026-12-01
+  ([#61](https://github.com/jburnhams/taxonomies/issues/61)).
+- (no voice entry) **identity record**: use `visual:identity-record` for a face-store row
+  that the who-is-speaking design gives voices too (voice-research
+  `voice-design/speaker-recognition.md` R4).
 - (no voice entry) "transcript": the words of a take here; a run's record of turns in
   `prompts` (`prompts:transcript`). Not mapped: different concepts. A later stage may
   add a voice entry labelled to avoid the collision.

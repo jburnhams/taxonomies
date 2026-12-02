@@ -4,6 +4,8 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-02
 
+**British spelling for the who-is-speaking terms (branch `claude/term-intake-2026-12-01`).** Jonathan asked for British spellings when reviewing the intake PR: `diarization` becomes `diarisation` (label and ID; it was never on `main`). See `domains/voice/changelog.md`.
+
 **Learning stage 3c adopted after round 1 (branch `learning-stage3c-interaction-mechanic`).** Added the 12-value `interaction-mechanic` facet (`select-match`, `sort-classify`, `sequence-order`, `construct-manipulate`, `adjust-instrument`, `trace-draw`, `encode-compose`, `speak-recite`, `dialogue-roleplay`, `embodied-movement`, `spatial-explore`, `real-world-task`); validated across 36 unseen zero-leakage items in `rounds/stage3c-round-1` via `tools/kappa.py` (**36/36 = 100%, Cohen's κ = 1.00** across Claude & Gemini; T9 **24/24 = 100%**) -> 171 approved terms total. See `domains/learning/changelog.md`.
 
 **Learning stage 3b adopted after round 1 (branch `learning-stage3b-exercise-facets`).** Added 3 exercise delivery & interaction facets (`feedback-style`, `social-mode`, `learning-setting`; 14 terms); validated across 30 unseen zero-leakage items in `rounds/stage3b-round-1` via `tools/kappa.py` (**100% unanimous, Fleiss' κ = 1.00** on all 3 facets across Claude, OpenAI `gpt-6.2-sol`, and Gemini; T9 **28/28 = 100%**) -> 159 approved terms total. See `domains/learning/changelog.md`.
@@ -17,6 +19,13 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 **Learning stage 2c adopted after round 1 (branch `learning-stage2c-independent-curriculum`).** Added `independent-curriculum` as a 5th value on `framework-role` (revalidated across 30 fresh held-out items in `rounds/stage2c-round-1`: 100% unanimous, Fleiss' κ = 1.00 across Claude, OpenAI `gpt-6.2-sol`, and Gemini) plus 4 approved curriculum/literacy terms (`parameter-scope` relabelled to `objective parameter bound`, `everyday-conflict` relabelled to `everyday meaning clash`, `phoneme-manipulation`, `morphology`; T9 5/5 after retests) -> 116 approved terms total. See `domains/learning/changelog.md`.
 
 ## 2026-12-01
+
+**Weekly term intake (branch `claude/term-intake-2026-12-01`).** The scheduled Tuesday intake. Five open requests, all `voice`, from voice-research's who-is-speaking pass; no unfiled "Term requests" lists in the newest prompts or ux-research changelog entries. Nothing breaking.
+- `domains/voice/glossary.md`: **new** `candidate` entries `diarization` (#58), `speaker-identification` (#59), `enrolment` (#60) and `active-speaker-detection` (#61) in a new who-is-speaking group; `speaker-verifier` clarified (widened, non-breaking) for its use in diarization and identification (#62); J8 item 12 (spellings "diarization", "enrolment") for veto.
+- `domains/voice/facets.md`: the pass's two docs on the `area` Unsorted list; no value fits recognising who is speaking, so scope and a value wait for Jonathan and a round.
+- `domains/voice/map.md`: links to `visual:recognition`, `visual:embedding`, `visual:identity-record`.
+- `domains/voice/requests.md`, `domains/voice/changelog.md`: outcomes and operations.
+- Promotion (J28): `speaker-verifier`, `intensity-ladder` (voice) and `content-bound-approval`, `model-prompt`, `retrieval` (prompts) pass T1-T6 and are used in two or more docs; ready for a name test on omarchy, not approved here. `parallel-set` is in one doc under its label.
 
 **Learning stage 2b adopted after rounds 1–2 (branch `curriculum-stage-2b`).** Promoted 4 curriculum & mapping facets (`cognitive-demand`, `alignment`, `applied-theme`, `framework-role`; 22 values) + `sub-skill` and `schooling-year` to `approved` (111 approved terms total; Fleiss' κ 1.00 on `cognitive-demand`/`applied-theme`/`framework-role` in round 1, Fleiss' κ 0.97 on revised `alignment` in round 2, T9 92% / 22 of 24). See `domains/learning/changelog.md`.
 
