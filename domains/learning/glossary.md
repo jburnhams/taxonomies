@@ -2063,3 +2063,160 @@ learning-research (private) at `d6e1959`.
 - **Status**: approved
 - **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
 - **History**: 2026-12-02 added and approved (stage 3b round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items and T9 28/28; subject to Jonathan veto).
+
+
+### discrete selection (`select-match`)
+
+- **Definition**: Discrete selection is an interaction mechanic in which the learner picks, taps or pairs from discrete presented options without open building or ordering.
+- **Scope**: Includes multiple-choice taps, picture/colour/letter twins, memory-pair flipping, odd-one-out selection and toggling pre-partitioned fraction regions. Excludes assigning items into multi-item categories (`sort-classify`) and arranging items into an ordered line (`sequence-order`).
+- **Aliases**: discrete choice tap
+- **Example**: Tapping the grapheme tile `sh` from four options after hearing the phoneme `/ʃ/`.
+- **Near miss**: Dragging eight animal cards into "mammal" and "bird" buckets: that is `sort-classify`, not `select-match`.
+- **Kind**: role
+- **Facet**: `interaction-mechanic`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+
+### group classification (`sort-classify`)
+
+- **Definition**: Group classification is an interaction mechanic in which the learner assigns items into two or more labelled categories, buckets, hoops or Venn sets.
+- **Scope**: Includes sorting pictures by initial phoneme, grouping shapes by sides or symmetry, classifying household objects by material properties and placing animals into habitat sets. Excludes picking a single best option (`select-match`) and ordering items along a linear scale (`sequence-order`).
+- **Aliases**: bucket grouping
+- **Example**: Placing real spoons, sponges and keys into "rigid" and "flexible" sorting hoops on a desk.
+- **Near miss**: Putting the days of the week into chronological order from Monday to Sunday: that is `sequence-order`, not `sort-classify`.
+- **Kind**: role
+- **Facet**: `interaction-mechanic`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+
+### ordered sequencing (`sequence-order`)
+
+- **Definition**: Ordered sequencing is an interaction mechanic in which the learner arranges numbers, events, story cards, calendar units or steps into an ordered sequence.
+- **Scope**: Includes ordering numerals smallest to largest, sequencing daily routines or story scenes, arranging months of the year and ordering simple recipe or algorithm steps. Excludes grouping into unordered sets (`sort-classify`) and assembling 2D/3D models (`construct-manipulate`).
+- **Aliases**: linear ordering
+- **Example**: Dragging four illustrated cards of a frog's life cycle into chronological order from spawn to adult frog.
+- **Near miss**: Grouping animals into "lives on land" vs "lives in water": that is `sort-classify`, not `sequence-order`.
+- **Kind**: role
+- **Facet**: `interaction-mechanic`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+
+### piece manipulation (`construct-manipulate`)
+
+- **Definition**: Piece manipulation is an interaction mechanic in which the learner assembles, combines, partitions or rearranges discrete virtual or physical pieces to build a target quantity, model or structure.
+- **Scope**: Includes Give-N counter trays, base-ten block building, tangram puzzles, rectangular array builders, sentence magnet rails, coin checkout trays and tabletop gear/circuit kits. Excludes continuous dial dragging (`adjust-instrument`) and freehand sketching (`trace-draw`).
+- **Aliases**: piece construction
+- **Example**: Placing three ten-rods and four ones-cubes on a mat to construct the number 34.
+- **Near miss**: Dragging a slider to 34 on an unmarked 0–100 number line: that is `adjust-instrument`, not `construct-manipulate`.
+- **Kind**: role
+- **Facet**: `interaction-mechanic`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+
+### instrument adjustment (`adjust-instrument`)
+
+- **Definition**: Instrument adjustment is an interaction mechanic in which the learner continuously dials, slides, rotates or positions a measurement or control instrument to a target reading.
+- **Scope**: Includes dragging geared clock hands, placing a marker on a number line, tuning a pitch slider, reading/setting a thermometer or liquid beaker level and rotating a turn dial. Excludes assembling discrete blocks (`construct-manipulate`) and freehand ink strokes (`trace-draw`).
+- **Aliases**: continuous dial control
+- **Example**: Dragging the minute hand of a geared analogue clock until it shows quarter to four.
+- **Near miss**: Picking the right clock face out of four static pictures: that is `select-match`, not `adjust-instrument`.
+- **Kind**: role
+- **Facet**: `interaction-mechanic`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+
+### freehand drawing (`trace-draw`)
+
+- **Definition**: Freehand drawing is an interaction mechanic in which the learner produces guided or freehand 2D strokes using a stylus, finger, pencil or brush.
+- **Scope**: Includes letter and numeral stroke-order formation, copying polygons on a dot grid, sketching observations, painting and colour-mixing canvases. Excludes typing text or snapping code blocks (`encode-compose`) and assembling pre-cut shapes (`construct-manipulate`).
+- **Aliases**: freehand ink stroke
+- **Example**: Tracing the anticlockwise curly-caterpillar stroke of lowercase `d` with an Apple Pencil.
+- **Near miss**: Dragging letter tiles `d`, `o`, `g` into three boxes to spell "dog": that is `construct-manipulate` or `encode-compose`, not `trace-draw`.
+- **Kind**: role
+- **Facet**: `interaction-mechanic`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+
+### symbolic composition (`encode-compose`)
+
+- **Definition**: Symbolic composition is an interaction mechanic in which the learner authors, types or arranges structured symbolic or media output such as spelled words, written sentences, visual code blocks or musical loops.
+- **Scope**: Includes keyboard/tile spelling, drafting and proofreading short stories, snapping ScratchJr code sequences, composing rhythmic/melodic grid loops and creating pictograms or storyboards. Excludes freehand drawing (`trace-draw`) and multi-turn conversation (`dialogue-roleplay`).
+- **Aliases**: symbolic authoring
+- **Example**: Snapping motion and repeat blocks together in ScratchJr to programme a sprite to walk around a square.
+- **Near miss**: Drawing a picture of a robot with a stylus: that is `trace-draw`, not `encode-compose`.
+- **Kind**: role
+- **Facet**: `interaction-mechanic`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+
+### vocal recitation (`speak-recite`)
+
+- **Definition**: Vocal recitation is an interaction mechanic in which the learner produces single-turn or rhythmic spoken or sung output without multi-turn conversational back-and-forth.
+- **Scope**: Includes reading decodable words or passages aloud to an ASR coach, rhythmic skip-counting chants, repeating pure phonemes, singing nursery rhymes and orally segmenting a prompted word. Excludes multi-turn role-play or Socratic dialogue (`dialogue-roleplay`).
+- **Aliases**: oral recitation
+- **Example**: Reading a short decodable story aloud while an on-device ASR assistant tracks each word.
+- **Near miss**: Holding a six-turn spoken conversation with an animated shopkeeper in Irish: that is `dialogue-roleplay`, not `speak-recite`.
+- **Kind**: role
+- **Facet**: `interaction-mechanic`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+
+### conversational roleplay (`dialogue-roleplay`)
+
+- **Definition**: Conversational roleplay is an interaction mechanic in which the learner engages in multi-turn back-and-forth spoken or text conversation, character role-play or Socratic inquiry with a person or AI.
+- **Scope**: Includes L2 conversational role-play (e.g. Irish *Comhrá* shopkeeper), dialogic story comprehension talk, Socratic science questioning, ethical PSED dilemmas and philosophical inquiry circles. Excludes single-turn reading aloud or chanting (`speak-recite`).
+- **Aliases**: interactive dialogue
+- **Example**: Chatting back and forth with an animated character in Irish to order fruit and ask how much it costs.
+- **Near miss**: Repeating a single recorded Irish greeting after a chime: that is `speak-recite`, not `dialogue-roleplay`.
+- **Kind**: role
+- **Facet**: `interaction-mechanic`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+
+### embodied movement (`embodied-movement`)
+
+- **Definition**: Embodied movement is an interaction mechanic in which the learner performs whole-body physical actions, rhythm clapping, dance sequences, balance poses, sport movements or drama staging.
+- **Scope**: Includes pose-tracked dance mirrors, clapping steady beats, pitch-height body movement, throwing/catching drills, balance beams and acting out story characters on stage. Excludes seated screen manipulation (`select-match`, `construct-manipulate`) and outdoor habitat exploration walks (`spatial-explore`).
+- **Aliases**: whole-body action
+- **Example**: Mirroring a four-bar dance sequence of balance, turn and level change in front of a pose-tracking camera.
+- **Near miss**: Walking around a park with a compass to locate trees and ponds: that is `spatial-explore`, not `embodied-movement`.
+- **Kind**: role
+- **Facet**: `interaction-mechanic`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+
+### spatial exploration (`spatial-explore`)
+
+- **Definition**: Spatial exploration is an interaction mechanic in which the learner navigates and investigates a 3D, VR, AR or real-world outdoor environment to locate landmarks, observe phenomena or collect findings.
+- **Scope**: Includes 3D/VR coastal or historical expeditions, compass treasure hunts, outdoor minibeast and leaf-spotting walks, AR room overlays and virtual museum tours. Excludes stationary dance or balance routines (`embodied-movement`) and seated tabletop crafts (`real-world-task`).
+- **Aliases**: environment exploration
+- **Example**: Steering through a 3D village with a live compass to locate the harbour and photograph coastal features.
+- **Near miss**: Building a cardboard model of a lighthouse at a craft table: that is `real-world-task`, not `spatial-explore`.
+- **Kind**: role
+- **Facet**: `interaction-mechanic`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+
+### real-world task (`real-world-task`)
+
+- **Definition**: Real-world task is an interaction mechanic in which the learner carries out an everyday practical-life, crafting, cooking, gardening or physical tabletop board or card game routine in the physical world.
+- **Scope**: Includes Montessori pouring/dressing/tidying, D&T cutting/joining/cooking projects, planting seeds, physical dice/card/board games and real-world prayer or community routines. Excludes digital/camera manipulative block checks (`construct-manipulate`) and outdoor navigation walks (`spatial-explore`).
+- **Aliases**: practical activity
+- **Example**: Measuring flour, peeling fruit and assembling a healthy snack safely with child-safe kitchen tools.
+- **Near miss**: Arranging wooden base-ten blocks on a desk so a tablet camera can score the number 42: that is `construct-manipulate`, not `real-world-task`.
+- **Kind**: role
+- **Facet**: `interaction-mechanic`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
