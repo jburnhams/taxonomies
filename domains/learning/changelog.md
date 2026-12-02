@@ -2,6 +2,11 @@
 
 ## 2026-12-02
 
+**Adopt stage 3b (exercise delivery & interaction facets: `feedback-style`, `social-mode`, `learning-setting`) after round 1 (branch `learning-stage3b-exercise-facets`).** Completes taxonomy governance of all pedagogical enums in `learning-research/exercises/schema/exercise.schema.json` before the full exercise landscape sweep.
+- `facets.md`, `glossary.md`: added 3 new facets (14 approved terms: `feedback-style` [5], `social-mode` [4], `learning-setting` [5]) -> **159 approved terms total**.
+- `rounds/stage3b-round-1/` **new**: **30 unseen zero-leakage items** (`items-delivery.csv`), independent 3-family ratings (Claude CLI, OpenAI Codex `gpt-6.2-sol`, Gemini subagent), scored directly via `tools/kappa.py` (**30/30 = 100% unanimous, Fleiss' κ = 1.00 on all 3 facets**), T9 fresh-reader name test (`name-test/`, **28/28 = 100%**), and `results.md`.
+- T1–T6 (`python3 tools/check_domain.py domains/learning`): 159 terms checked, clean except known `maths` T3.
+
 **Adopt stage 3 (exercise-layer terms + `pedagogical-purpose` and `scoring-mode` facets) after round 1 (branch `learning-stage3-exercises`).** Cleanly separates curriculum content (`curriculum/`), implementation-agnostic task blueprints (`exercise`, `exercise-variant`, `platform-capability`), and concrete software or physical builds (`exercise-implementation`).
 - `facets.md`, `glossary.md`: added 4 exercise-layer terms and 2 new 6-value facets (`pedagogical-purpose`: `exploration`, `guided-practice`, `fluency-retrieval`, `transfer-application`, `diagnostic-probe`, `creative-expression`; `scoring-mode`: `exact-auto`, `tolerance-auto`, `ai-rubric`, `adult-observed`, `self-assessed`, `unscored-exploratory`) -> **145 approved terms total**.
 - `rounds/stage3-round-1/` **new**: **30 fresh unseen zero-leakage items** (5 per value on BOTH facets simultaneously), shuffled prompts (`make_prompts.py`), 3-family independent ratings (Claude CLI, OpenAI Codex `gpt-6.2-sol`, Gemini subagent), scored directly via `tools/kappa.py` (**30/30 = 100% unanimous, Fleiss' κ = 1.00 on both facets**), T9 fresh-reader name test (`name-test/`, **16/16 = 100%**), and `results.md`.
