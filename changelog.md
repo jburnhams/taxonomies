@@ -4,6 +4,8 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-02
 
+**Learning stage 3b & 3c Codex hardening (branch `learning-stage3bc-codex-hardening`).** Addressed all Codex P2 findings from `#77` and `#78`: expanded Stage 3b to 32 independently shuffled items (`>=5` per value, 3-family Fleiss' κ = 1.00), sharpened `encode-compose` vs `construct-manipulate` symbolic-tile precedence, and expanded Stage 3c to 60 independently shuffled items (5 per value, 3-family Fleiss' κ = 1.00, T9 36/36 = 100%). See `domains/learning/changelog.md`.
+
 **British spelling for the who-is-speaking terms (branch `claude/term-intake-2026-12-01`).** Jonathan asked for British spellings when reviewing the intake PR: `diarization` becomes `diarisation` (label and ID; it was never on `main`). See `domains/voice/changelog.md`.
 
 **Learning stage 3c adopted after round 1 (branch `learning-stage3c-interaction-mechanic`).** Added the 12-value `interaction-mechanic` facet (`select-match`, `sort-classify`, `sequence-order`, `construct-manipulate`, `adjust-instrument`, `trace-draw`, `encode-compose`, `speak-recite`, `dialogue-roleplay`, `embodied-movement`, `spatial-explore`, `real-world-task`); validated across 36 unseen zero-leakage items in `rounds/stage3c-round-1` via `tools/kappa.py` (**36/36 = 100%, Cohen's κ = 1.00** across Claude & Gemini; T9 **24/24 = 100%**) -> 171 approved terms total. See `domains/learning/changelog.md`.

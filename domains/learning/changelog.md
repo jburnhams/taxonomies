@@ -2,6 +2,11 @@
 
 ## 2026-12-02
 
+**Harden Stage 3b & Stage 3c validation per Codex P2 reviews (branch `learning-stage3bc-codex-hardening`).** Addresses all five Codex P2 findings from `#77` and `#78`:
+- `rounds/stage3b-round-1/`: expanded from 30 -> **32 items** (`>=5` per value on all 3 facets per J34/M9), added seeded per-rater value & item shuffling (`301/302/303`, T8), re-ran Claude, OpenAI Codex (`gpt-6.2-sol`), and Gemini -> **32/32 = 100% unanimous, Fleiss' κ = 1.00 on all 3 facets**.
+- `facets.md`, `glossary.md`: sharpened `encode-compose` vs `construct-manipulate` precedence (all symbolic letter/word/code/music tile assembly -> `encode-compose`; physical/spatial/quantity pieces -> `construct-manipulate`).
+- `rounds/stage3c-round-1/`: expanded from 36 -> **60 items** (5 per value across all 12 values per J34/M9), added seeded per-rater shuffling (`401/402/403`, T8), ran all 3 families (Claude, OpenAI Codex, Gemini) + 3-family T9 -> **60/60 = 100% unanimous, Fleiss' κ = 1.00; T9 36/36 = 100%**.
+
 **Adopt stage 3c (`interaction-mechanic` 12-value facet) after round 1 (branch `learning-stage3c-interaction-mechanic`).** Replaces bespoke free-text `mechanic` strings in `learning-research/exercises/` with a controlled 12-value facet (`select-match`, `sort-classify`, `sequence-order`, `construct-manipulate`, `adjust-instrument`, `trace-draw`, `encode-compose`, `speak-recite`, `dialogue-roleplay`, `embodied-movement`, `spatial-explore`, `real-world-task`) so exercises can be queried and balanced across modalities.
 - `facets.md`, `glossary.md`: added `interaction-mechanic` (12 approved T3-clean terms) -> **171 approved terms total**.
 - `rounds/stage3c-round-1/` **new**: **36 unseen zero-leakage items** (3 per value), independent ratings (Claude `sonnet`, Gemini subagent; OpenAI CLI rate-limited until 22:25), scored via `tools/kappa.py` (**36/36 = 100%, Cohen's κ = 1.00**), T9 fresh-reader name test (`name-test/`, **24/24 = 100%** across Claude & Gemini), and `results.md`.

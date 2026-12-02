@@ -310,10 +310,10 @@ A controlled 12-value facet classifying *what the learner physically or digitall
   - `select-match`: pick, tap or pair from discrete options (multiple-choice, twins, memory pairs, toggling fixed regions).
   - `sort-classify`: assign items into two or more labelled categories, buckets, hoops or Venn sets.
   - `sequence-order`: place items, numbers, events, timeline cards or steps into an ordered sequence.
-  - `construct-manipulate`: assemble, combine, partition or rearrange discrete virtual or physical pieces (blocks, counters, arrays, tangrams, circuits, word magnets) to form a target quantity, model or structure.
+  - `construct-manipulate`: assemble, combine, partition or rearrange discrete virtual or physical spatial/quantity pieces (blocks, counters, arrays, tangrams, coins, circuits) to form a target quantity, model or structure; excludes symbolic word, letter, code or music tile authoring (`encode-compose`).
   - `adjust-instrument`: continuously dial, slide or position a measurement or control instrument (clock hands, number-line slider, balance scale, ruler, turn dial).
   - `trace-draw`: produce guided or freehand 2D strokes via stylus, finger, pencil or brush (letter/numeral formation, sketching, painting, dot-grid copying).
-  - `encode-compose`: author or type structured symbolic or media output (spelling/writing text, composing music loops, snapping code blocks, building a plan).
+  - `encode-compose`: author, type or assemble structured symbolic or media output (spelling with letter tiles, building sentences with word magnets, typing/writing text, composing music grids, snapping code blocks).
   - `speak-recite`: produce single-turn or rhythmic spoken or sung output (reading aloud, chanting, pronouncing phonemes, singing) without multi-turn conversation.
   - `dialogue-roleplay`: engage in multi-turn back-and-forth spoken or text conversation, character role-play or Socratic inquiry with a person or AI.
   - `embodied-movement`: perform whole-body physical movement, dance, balance, clapping/rhythm gestures, sport actions or drama staging.
