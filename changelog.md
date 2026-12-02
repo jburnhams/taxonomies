@@ -5,6 +5,7 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 ## 2026-12-02
 
 **British spelling for the who-is-speaking terms (branch `claude/term-intake-2026-12-01`).** Jonathan asked for British spellings when reviewing the intake PR: `diarization` becomes `diarisation` (label and ID; it was never on `main`). See `domains/voice/changelog.md`.
+**Learning stage 3b adopted after round 1 (branch `learning-stage3b-exercise-facets`).** Added 3 exercise delivery & interaction facets (`feedback-style`, `social-mode`, `learning-setting`; 14 terms); validated across 30 unseen zero-leakage items in `rounds/stage3b-round-1` via `tools/kappa.py` (**100% unanimous, Fleiss' κ = 1.00** on all 3 facets across Claude, OpenAI `gpt-6.2-sol`, and Gemini; T9 **28/28 = 100%**) -> 159 approved terms total. See `domains/learning/changelog.md`.
 
 **Learning stage 3 adopted after round 1 (branch `learning-stage3-exercises`).** Added the exercise-layer vocabulary (`exercise`, `exercise-variant`, `platform-capability`, `exercise-implementation`) plus two 6-value facets (`pedagogical-purpose` and `scoring-mode`); validated across 30 unseen zero-leakage items in `rounds/stage3-round-1` (5 per value on both facets, scored via `tools/kappa.py`: **100% unanimous, Fleiss' κ = 1.00** on both facets across Claude, OpenAI `gpt-6.2-sol`, and Gemini; T9 **16/16 = 100%**) -> 145 approved terms total. See `domains/learning/changelog.md`.
 

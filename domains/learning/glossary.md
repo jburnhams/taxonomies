@@ -1880,3 +1880,186 @@ learning-research (private) at `d6e1959`.
 - **Status**: approved
 - **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
 - **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+
+### immediate corrective feedback (`immediate-corrective`)
+
+- **Definition**: Immediate corrective feedback is a feedback style that gives a direct right or wrong signal right after a learner's attempt without extended explanation.
+- **Scope**: Includes ticks, green/red highlights, chimes, streak counters or a brief "try again" shake on speeded drills and discrete selection tasks. Excludes misconception-specific worked hints (`explanatory-hint`) and environmental simulation reactions (`natural-consequence`).
+- **Aliases**: binary right-wrong cue
+- **Example**: Flashing a green tick and chime when the learner taps `7` to complete `3 + ? = 10` in a rapid fluency drill.
+- **Near miss**: Showing an animated ten-frame highlighting the 7 empty boxes after a wrong tap: that is `explanatory-hint`, not `immediate-corrective`.
+- **Kind**: role
+- **Facet**: `feedback-style`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3b round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items and T9 28/28; subject to Jonathan veto).
+
+### explanatory hint (`explanatory-hint`)
+
+- **Definition**: Explanatory hint is a feedback style that provides a targeted pedagogical hint, worked demonstration or misconception-specific explanation in response to a learner's attempt.
+- **Scope**: Includes visual scaffolding overlays, step-by-step ghost strokes, pure-phoneme replay buttons and targeted prompts addressing a detected misconception. Excludes bare right/wrong ticks (`immediate-corrective`) and multi-turn conversational back-and-forth (`conversational-coaching`).
+- **Aliases**: scaffolded hint
+- **Example**: Overlaying two unequal slices of a circle on top of each other to show why a non-equal cut does not represent quarters.
+- **Near miss**: A simple buzzer sound with no visual or verbal clue: that is `immediate-corrective`, not `explanatory-hint`.
+- **Kind**: role
+- **Facet**: `feedback-style`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3b round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items and T9 28/28; subject to Jonathan veto).
+
+### natural consequence (`natural-consequence`)
+
+- **Definition**: Natural consequence is a feedback style in which the simulated world, physical model or sensory environment reacts directly to the learner's action so they observe the outcome and self-correct without an explicit error message.
+- **Scope**: Includes physics simulations, 3D navigation where a wrong turn moves away from a landmark, musical chords sounding dissonant, or coding blocks making a sprite bump into a wall. Excludes explicit right/wrong pop-ups (`immediate-corrective`) and didactic hint overlays (`explanatory-hint`).
+- **Aliases**: environmental consequence
+- **Example**: Walking South instead of East in a 3D coastal village and visibly moving further from the lighthouse while the compass needle rotates.
+- **Near miss**: Displaying a pop-up banner saying "Wrong direction — try East": that is `immediate-corrective`, not `natural-consequence`.
+- **Kind**: role
+- **Facet**: `feedback-style`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3b round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items and T9 28/28; subject to Jonathan veto).
+
+### conversational coaching (`conversational-coaching`)
+
+- **Definition**: Conversational coaching is a feedback style that uses interactive, turn-by-turn spoken or text dialogue to recast, question or guide the learner forward.
+- **Scope**: Includes guarded LLM character role-play, Socratic voice tutors and adult-mediated dialogue prompts that adapt across multiple turns. Excludes one-shot static hint overlays (`explanatory-hint`) and non-interactive playback (`open-reflective`).
+- **Aliases**: dialogic coaching
+- **Example**: An animated Irish-speaking shopkeeper warmly recasting *"Ba mhaith liom úll, le do thoil"* and asking *"Cé mhéad úll?"* when an English-L1 child asks for an apple.
+- **Near miss**: Showing a one-line static text hint on screen with no reply loop: that is `explanatory-hint`, not `conversational-coaching`.
+- **Kind**: role
+- **Facet**: `feedback-style`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3b round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items and T9 28/28; subject to Jonathan veto).
+
+### open reflective feedback (`open-reflective`)
+
+- **Definition**: Open reflective feedback is a feedback style that presents a non-evaluative showcase, playback or reflective prompt with no right or wrong verdict.
+- **Scope**: Includes replaying a child's composed melody, displaying their artwork or recorded story in a gallery, or asking "What did you notice?" after free exploration. Excludes corrective signals (`immediate-corrective`) and error-driven hints (`explanatory-hint`).
+- **Aliases**: showcase reflection
+- **Example**: Playing back a child's invented four-bar percussion pattern and asking which sound was their favourite.
+- **Near miss**: Highlighting which claps fell off the beat in red: that is `immediate-corrective`, not `open-reflective`.
+- **Kind**: role
+- **Facet**: `feedback-style`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3b round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items and T9 28/28; subject to Jonathan veto).
+
+### solo participation (`solo`)
+
+- **Definition**: Solo participation is a social mode in which one learner completes the exercise independently without another person actively participating.
+- **Scope**: Includes independent tablet practice, self-directed tabletop block building, solo reading and solo VR exploration. Excludes exercises requiring an adult co-player (`adult-co-play`) or peers (`peer-pair`, `small-group`).
+- **Aliases**: independent solo
+- **Example**: A child independently completing a 2-minute subitising round on a tablet.
+- **Near miss**: A parent sitting beside the child reading prompts and taking turns: that is `adult-co-play`, not `solo`.
+- **Kind**: role
+- **Facet**: `social-mode`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3b round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items and T9 28/28; subject to Jonathan veto).
+
+### adult co-play (`adult-co-play`)
+
+- **Definition**: Adult co-play is a social mode in which a parent, carer or teacher actively participates alongside the learner by prompting, modelling, taking turns or co-observing.
+- **Scope**: Includes shared picture-book dialogue, parent-child cooking or practical-life routines, adult-guided phonics check-ins and live practitioner observation games. Excludes independent play (`solo`) and child-only pairs (`peer-pair`).
+- **Aliases**: guided co-play
+- **Example**: A parent and four-year-old taking turns to hide and count toy bears under a cloth while talking about how many are missing.
+- **Near miss**: Two six-year-olds playing the same hiding game together without an adult: that is `peer-pair`, not `adult-co-play`.
+- **Kind**: role
+- **Facet**: `social-mode`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3b round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items and T9 28/28; subject to Jonathan veto).
+
+### peer pair (`peer-pair`)
+
+- **Definition**: Peer pair is a social mode in which two learners work together, take turns or play head-to-head on an exercise.
+- **Scope**: Includes two-player maths board games, think-pair-share storytelling, paired ScratchJr debugging and paired throwing-and-catching drills. Excludes adult-child co-play (`adult-co-play`) and groups of three or more (`small-group`).
+- **Aliases**: paired play
+- **Example**: Two Year 1 children taking turns to place counters on a shared number-bond bingo grid.
+- **Near miss**: Five children passing a rhythm ball around a circle: that is `small-group`, not `peer-pair`.
+- **Kind**: role
+- **Facet**: `social-mode`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3b round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items and T9 28/28; subject to Jonathan veto).
+
+### small group (`small-group`)
+
+- **Definition**: Small group is a social mode in which three or more learners participate together in a shared exercise.
+- **Scope**: Includes circle-time songs, small-sided PE team games, ensemble percussion, collaborative drama scenes and group science investigations. Excludes two-child pairs (`peer-pair`) and single-learner tasks (`solo`).
+- **Aliases**: group play
+- **Example**: Four Year 2 pupils rehearsing and performing a short improvised fairy-tale scene together.
+- **Near miss**: Two pupils interviewing each other in character: that is `peer-pair`, not `small-group`.
+- **Kind**: role
+- **Facet**: `social-mode`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3b round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items and T9 28/28; subject to Jonathan veto).
+
+### screen seated (`screen-seated`)
+
+- **Definition**: Screen seated is a learning setting in which the learner interacts while seated or stationary at a 2D or 3D screen without handling physical manipulatives or moving around the room.
+- **Scope**: Includes tablet, laptop, desktop or phone exercises using touch, mouse, keyboard, stylus, joystick or microphone while seated. Excludes physical desk manipulatives (`tabletop-hands-on`), full-body indoor movement (`indoor-movement`) and immersive headsets (`vr-space`).
+- **Aliases**: seated screen
+- **Example**: Sitting at a table with an iPad and stylus to practise curly-caterpillar letter strokes.
+- **Near miss**: Arranging physical wooden base-ten blocks on a desk in front of an iPad camera: that is `tabletop-hands-on`, not `screen-seated`.
+- **Kind**: role
+- **Facet**: `learning-setting`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3b round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items and T9 28/28; subject to Jonathan veto).
+
+### tabletop hands-on (`tabletop-hands-on`)
+
+- **Definition**: Tabletop hands-on is a learning setting in which the learner manipulates real physical objects, paper, blocks, art materials or instruments at a desk, floor mat or table.
+- **Scope**: Includes Montessori trays, Cuisenaire rods, scissors and clay, tabletop science sorting and hybrid camera-watched physical manipulatives. Excludes purely on-screen seated apps (`screen-seated`), whole-room movement (`indoor-movement`) and outdoor fieldwork (`outdoor-nature`).
+- **Aliases**: desk hands-on
+- **Example**: Building two-digit numbers with physical Dienes tens rods and ones cubes on a desk mat while a tablet camera checks the arrangement.
+- **Near miss**: Dragging virtual base-ten blocks on a touchscreen with no physical blocks: that is `screen-seated`, not `tabletop-hands-on`.
+- **Kind**: role
+- **Facet**: `learning-setting`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3b round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items and T9 28/28; subject to Jonathan veto).
+
+### indoor movement (`indoor-movement`)
+
+- **Definition**: Indoor movement is a learning setting in which the learner performs whole-body physical movement, dancing, balance, drama or active games in an indoor open floor space.
+- **Scope**: Includes camera pose-tracking rhythm games, indoor PE balance/agility circuits, action songs and classroom drama staging. Excludes stationary desk manipulation (`tabletop-hands-on`) and outdoor play (`outdoor-nature`).
+- **Aliases**: active indoor space
+- **Example**: Standing in front of a living-room screen clapping a steady pulse and reaching high or low to mirror pitch contours.
+- **Near miss**: Running a compass treasure hunt across a park or school field: that is `outdoor-nature`, not `indoor-movement`.
+- **Kind**: role
+- **Facet**: `learning-setting`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3b round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items and T9 28/28; subject to Jonathan veto).
+
+### outdoor nature (`outdoor-nature`)
+
+- **Definition**: Outdoor nature is a learning setting in which the learner explores, observes, gardens or plays outdoors in a natural or local neighbourhood environment.
+- **Scope**: Includes minibeast hunts, seasonal weather observation, local geography fieldwork walks, gardening and outdoor gross-motor play. Excludes indoor gym or living-room movement (`indoor-movement`) and simulated 3D/VR worlds (`vr-space`).
+- **Aliases**: outdoor fieldwork
+- **Example**: Walking around a local park with a picture checklist to photograph three deciduous leaves and record wind direction.
+- **Near miss**: Exploring a virtual woodland inside a VR headset: that is `vr-space`, not `outdoor-nature`.
+- **Kind**: role
+- **Facet**: `learning-setting`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3b round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items and T9 28/28; subject to Jonathan veto).
+
+### VR space (`vr-space`)
+
+- **Definition**: VR space is a learning setting in which the learner interacts inside an immersive virtual reality or spatial augmented-reality headset environment.
+- **Scope**: Includes 6-DoF VR field expeditions, virtual museum visits and spatial AR overlays anchored to the room via a headset. Excludes flat-screen 3D games played seated on a tablet or monitor (`screen-seated`) and physical outdoor trips (`outdoor-nature`).
+- **Aliases**: immersive headset space
+- **Example**: Wearing a VR headset to crouch beside a virtual pond, inspect pond skaters and snap photos for a food-chain journal.
+- **Near miss**: Navigating the same 3D pond on a laptop screen with a gamepad: that is `screen-seated`, not `vr-space`.
+- **Kind**: role
+- **Facet**: `learning-setting`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3b round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items and T9 28/28; subject to Jonathan veto).
