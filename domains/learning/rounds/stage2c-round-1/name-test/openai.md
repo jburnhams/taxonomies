@@ -1,0 +1,5 @@
+- **`independent curriculum`**: A curriculum that can be taught on its own without relying on another curriculum.
+- **`parameter scope`**: Which parts of the curriculum or learning activities a setting applies to.
+- **`everyday conflict`**: Common disagreements children face, such as deciding whose turn it is.
+- **`phoneme manipulation`**: Adding, removing, swapping, or rearranging individual sounds in spoken words.
+- **`morphology`**: How meaningful word parts, such as roots, prefixes, and suffixes, combine to form words.

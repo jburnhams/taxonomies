@@ -209,7 +209,7 @@ Four facets promoted from `learning-research/curriculum/schema/` pending enums s
 ### Framework role (`framework-role`)
 
 - **Question**: What role does this mapped external framework play?
-- **Principle**: separates statutory national curricula from non-binding official/intergovernmental guidance, independent pedagogical/published curricula, test specifications and app content packs (avoiding homonyms with Stage 1 `guidance` and `assessment`). Revalidated with 5 values in [`rounds/stage2c-round-1/results.md`](./rounds/stage2c-round-1/results.md) (Fleiss' κ = 1.00 across 25 items).
+- **Principle**: separates statutory national curricula from non-binding official/intergovernmental guidance, independent pedagogical/published curricula, test specifications and app content packs (avoiding homonyms with Stage 1 `guidance` and `assessment`). Revalidated with 5 values in [`rounds/stage2c-round-1/results.md`](./rounds/stage2c-round-1/results.md) (Fleiss' κ = 1.00 across 30 items).
 - **Values**: `national-curriculum`, `guidance-framework`, `independent-curriculum`, `assessment-framework`, `app-content`
 - **Value notes**:
   - `national-curriculum`: statutory national or state programme of study (England NC, EYFS, Singapore Primary, Australia v9, Japan Course of Study).

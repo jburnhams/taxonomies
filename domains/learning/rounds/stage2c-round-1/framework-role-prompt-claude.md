@@ -13,7 +13,7 @@ Keep `note` empty unless you hesitated between two values (name them briefly wit
 - **`app-content`** (app content): App content is a framework role for an interactive learning product's pack or lesson catalogue mapped onto our canonical graph. Covers Flashtap TOML packs, Oak National Academy lesson sequences or future adaptive apps mapped for coverage and gap analysis. Excludes official national curricula (`national-curriculum`). Near miss: A DfE teaching framework PDF: official guidance, so `guidance-framework`.
 - **`assessment-framework`** (assessment framework): Assessment framework is a framework role for a national test, screening check or sampling specification mapped onto our canonical graph. Covers England Phonics Screening Check, Multiplication Tables Check (MTC), KS1/KS2 SATs test frameworks, TIMSS and PIRLS. Excludes teaching programmes (`national-curriculum`) and app content packs (`app-content`). Near miss: A statutory Year 4 programme of study: sets what must be taught rather than a test blueprint, so `national-curriculum`.
 
-## Items (25 items)
+## Items (30 items)
 
 - **f01**: England National Curriculum in England: Mathematics programmes of study (Key Stages 1 and 2, statutory DfE 2013)
 - **f02**: Singapore Ministry of Education Primary Mathematics Syllabus (P1–P6, 2021 national syllabus)
@@ -40,3 +40,8 @@ Keep `note` empty unless you hesitated between two values (name them briefly wit
 - **f23**: Khan Academy Kids Early Reading & Counting App Activity Map (mobile learning app content tree)
 - **f24**: Duolingo Math Elementary Course Unit List (interactive app skill-tree catalogue)
 - **f25**: Flashtap Literacy Phonics Pack (interactive decoding and grapheme-matching app pack)
+- **f26**: Wales Curriculum for Wales Statutory Framework: Mathematics and Numeracy Area of Learning and Experience (statutory national framework)
+- **f27**: England DfE Development Matters: Non-statutory Curriculum Guidance for the Early Years Foundation Stage (official advisory guidance)
+- **f28**: Singapore Math Dimensions Math PK–5 Publisher Curriculum Scope and Sequence (independent published mathematics curriculum)
+- **f29**: OECD Programme for International Student Assessment (PISA) Mathematics Assessment and Analytical Framework (international test blueprint)
+- **f30**: IXL Primary Maths Skill Plan Catalogue (interactive adaptive practice platform skill tree)

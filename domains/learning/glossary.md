@@ -1433,7 +1433,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `framework-role`
 - **Status**: approved
 - **Warrant**: `learning-research/curriculum/mappings/` (7 alternative frameworks added 2026-12-01)
-- **History**: 2026-12-02 added and approved (stage 2c round 1 passed J23 Fleiss κ=1.00 across 25 items; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 2c round 1 passed T8/J23 Fleiss κ=1.00 across 30 held-out items and T9 fresh-reader name test; subject to Jonathan veto).
 
 ### assessment framework (`assessment-framework`)
 
@@ -1475,19 +1475,19 @@ learning-research (private) at `d6e1959`.
 - **Kind**: property
 - **Status**: approved
 - **Warrant**: `learning-research/curriculum/schema/mapping.schema.json`; `compare.py matrix` (2026-12-01)
-- **History**: 2026-12-02 added and approved (stage 2c curriculum-architecture term; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 2c curriculum-architecture term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
 
-### everyday conflict (`everyday-conflict`)
+### everyday meaning clash (`everyday-conflict`)
 
-- **Definition**: An everyday conflict is a semantic clash in which a domain vocabulary term has a common non-technical meaning that differs from its disciplinary meaning and predictably causes learner misconceptions.
+- **Definition**: An everyday meaning clash is a semantic clash in which a domain vocabulary term has a common non-technical meaning that differs from its disciplinary meaning and predictably causes learner misconceptions.
 - **Scope**: Tracked as a boolean flag (`everyday_conflict: true`) on curriculum node vocabulary items so teaching notes and assessment distractors explicitly contrast everyday usage with subject usage. Excludes unfamiliar technical jargon that has no everyday homonym.
-- **Aliases**: everyday-technical clash, colloquial conflict
+- **Aliases**: everyday conflict, everyday-technical clash, colloquial conflict
 - **Example**: `material` in KS1 Science (everyday meaning "fabric" vs scientific meaning "the substance an object is made from") or `equals` in Maths ("makes" vs "has the same value as").
 - **Near miss**: `photosynthesis` or `grapheme`: unfamiliar technical terms with no misleading everyday meaning, so not an `everyday-conflict`.
 - **Kind**: property
 - **Status**: approved
-- **Warrant**: `learning-research/curriculum/schema/node.schema.json` (`vocabulary[].everyday_conflict`); `harvest_terms.py` (4 flagged terms across Maths and Science)
-- **History**: 2026-12-02 added and approved (stage 2c curriculum-architecture term; subject to Jonathan veto).
+- **Warrant**: `learning-research/curriculum/schema/node.schema.json` (`vocabulary[].everyday_conflict`); `harvest_terms.py` (4 flagged terms across Maths and Science); relabelled from `everyday conflict` after stage 2c T9 fresh-reader name test
+- **History**: 2026-12-02 added as `everyday conflict`, relabelled to `everyday meaning clash` after both non-Claude fresh readers read `everyday conflict` as interpersonal child disagreements (T9), retested 2/2 pass, and approved (stage 2c; subject to Jonathan veto).
 
 ### phoneme manipulation (`phoneme-manipulation`)
 
@@ -1499,7 +1499,7 @@ learning-research (private) at `d6e1959`.
 - **Kind**: happening
 - **Status**: approved
 - **Warrant**: `australia-v9-english` (`AC9EFLY10`, `AC9E1LY10`); `us-common-core-ela` (`RF.K.2e`); `english.word_reading.phoneme_manipulation`
-- **History**: 2026-12-02 added and approved (stage 2c literacy domain term; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 2c literacy domain term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
 
 ### morphology (`morphology`)
 
@@ -1511,4 +1511,4 @@ learning-research (private) at `d6e1959`.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: `england-nc-2013` Appendix 1 (Spelling); `australia-v9-english` (`AC9E1LY15`, `AC9E2LY12`); `english.transcription.ks1_spelling_morphology`
-- **History**: 2026-12-02 added and approved (stage 2c literacy domain term; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 2c literacy domain term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
