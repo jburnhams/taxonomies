@@ -8,7 +8,7 @@ Adding seven alternative and non-national frameworks in `learning-research` (Mon
 
 ## Agreement (T8 / J23)
 
-Three independent raters from three model families (Claude CLI, OpenAI Codex `gpt-6.2-sol`, Gemini independent subagent), each run with zero tools and zero web, using shuffled definitions generated directly from `glossary.md` (`make_prompts.py`, seeds 500/520/540). None of the 30 items (`f01`–`f30`) appeared in `stage2b-round-1/items-frameworks.csv`.
+Three independent raters from three model families (Claude CLI, OpenAI Codex `gpt-6.2-sol`, Gemini independent subagent), each run with zero tools and zero web, using shuffled definitions generated directly from `glossary.md` (`make_prompts.py`, seeds 500/520/540). None of the 30 items (`f01`–`f30`) appeared in `stage2b-round-1/items-frameworks.csv` or in any `framework-role` scope/example/near-miss note in `glossary.md` (T7 held-out check).
 
 | Facet | Sample | Unanimous | Fleiss' κ (3 families) | Claude–OpenAI κ | Claude–Gemini κ | OpenAI–Gemini κ | Unsorted / Splits | T8 / J23 (≥ 30 held-out items, κ ≥ 0.60) |
 |---|---|---|---|---|---|---|---|---|
@@ -29,6 +29,6 @@ Two independent non-Claude fresh readers (OpenAI `gpt-6.2-sol` in `name-test/ope
 ## Key boundary checks
 
 - **`f01`–`f06`** (New Zealand Te Mātaiaho, Finland EDUFI, Ireland Primary Maths, Wales CfW, Ontario Maths, Northern Ireland CCEA): **3/3 unanimous** `national-curriculum`.
-- **`f07`–`f12`** (UNESCO GPF, US NGSS, US Common Core ELA, Birth to 5 Matters, NCETM Spine, Australia EYLF) vs **`f13`–`f18`** (Montessori Foundation, Beast Academy, IB PYP, Waldorf/Steiner, Cambridge Primary, Singapore Dimensions Math): **3/3 unanimous** `guidance-framework` on `f07`–`f12` and `independent-curriculum` on `f13`–`f18`.
+- **`f07`–`f12`** (OECD Learning Compass 2030, Birth to 5 Matters, Australia EYLF, US Head Start ELOF, Singapore NEL, NCTM Principles & Standards) vs **`f13`–`f18`** (Singapore Math Dimensions Math, Saxon Math, Core Knowledge Sequence, Reggio Emilia, International Primary Curriculum IPC, Charlotte Mason AmblesideOnline): **3/3 unanimous** `guidance-framework` on `f07`–`f12` and `independent-curriculum` on `f13`–`f18`.
 - **`f19`–`f24`** (OECD PISA, US NAEP, Australia NAPLAN, England KS1 Reading, England KS2 GPS, EGRA): **3/3 unanimous** `assessment-framework`.
 - **`f25`–`f30`** (IXL, DoodleMaths, Reading Eggs, Sumdog, Century Tech, Teach Your Monster to Read): **3/3 unanimous** `app-content`.
