@@ -1,7 +1,8 @@
 # Stage 3b Round 1 Results (`feedback-style`, `social-mode`, `learning-setting`)
 
 - **Date**: 2026-12-02
-- **Items**: 30 unseen zero-leakage exercise delivery scenarios (`items-delivery.csv`)
+- **Items**: 32 unseen zero-leakage exercise delivery scenarios (`items-delivery.csv`, >= 5 items per value on every value of all 3 facets per J34/M9: `feedback-style` min=6, `social-mode` min=6, `learning-setting` min=5)
+- **Shuffling (T8)**: Facet value lists and item order independently shuffled per rater with reproducible seeds (`claude=301`, `openai=302`, `gemini=303`) in `make_prompts.py`.
 - **Raters**: Claude (`sonnet`), OpenAI Codex (`gpt-6.2-sol`), Gemini (`research` subagent)
 - **Scoring command**: `python3 tools/kappa.py domains/learning/rounds/stage3b-round-1/answers/claude.csv domains/learning/rounds/stage3b-round-1/answers/openai.csv domains/learning/rounds/stage3b-round-1/answers/gemini.csv`
 
@@ -9,9 +10,9 @@
 
 | Facet | Unanimous | Fleiss' κ | claude-openai | claude-gemini | openai-gemini |
 |---|---:|---:|---:|---:|---:|
-| `feedback-style` | 100% (30/30) | 1.00 | 1.00 | 1.00 | 1.00 |
-| `social-mode` | 100% (30/30) | 1.00 | 1.00 | 1.00 | 1.00 |
-| `learning-setting` | 100% (30/30) | 1.00 | 1.00 | 1.00 | 1.00 |
+| `feedback-style` | 100% (32/32) | 1.00 | 1.00 | 1.00 | 1.00 |
+| `social-mode` | 100% (32/32) | 1.00 | 1.00 | 1.00 | 1.00 |
+| `learning-setting` | 100% (32/32) | 1.00 | 1.00 | 1.00 | 1.00 |
 
 ## Fresh-reader name test (T9)
 
