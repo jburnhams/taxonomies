@@ -20,7 +20,7 @@ Keep `note` empty unless you hesitated between two values (name them briefly wit
 - **`history`** (history): History is a subject value for items about the past, chronology, historical enquiry, continuity and change, and significant people or events. Covers chronological awareness, changes within and beyond living memory, significant national and global events, significant historical individuals, local heritage and using stories and sources to understand how the past is represented. Excludes spatial place studies (`geography`) and fictional storytelling (`literacy`). Near miss: Reading a fictional story set in a castle to practise inference: that is reading comprehension (`literacy`), not `history`.
 - **`science`** (science): Science is a subject that covers the natural world and how it is studied. Includes KS1–KS2 biology, chemistry, physics and working scientifically, and understanding the natural world in the EYFS. Excludes maths, literacy and the foundation subjects (`computing`, `geography`, `history`, `music`, `art`, `design-technology`, `physical-education`). Near miss: Sorting animals by kind in a game: `science` content practised through a sort mechanic.
 
-## Items (36 items)
+## Items (50 items)
 
 - **s01**: Comparing two fractions with the same denominator using a bar model to decide which share is larger.
 - **s02**: Using a rekenrek to partition 14 into 10 and 4 before subtracting 6.
@@ -58,3 +58,17 @@ Keep `note` empty unless you hesitated between two values (name them briefly wit
 - **s34**: Scheduling spaced retrieval reviews at 1, 3 and 7 days to slow forgetting across any school topic.
 - **s35**: Designing a child-safe session timer and parent-controlled progress report for an educational tablet app.
 - **s36**: Measuring how interleaved practice across maths and spelling affects delayed retention after two weeks.
+- **s37**: Sorting a folder of class photographs into named subfolders and renaming each image file clearly.
+- **s38**: Explaining how a supermarket checkout barcode scanner looks up item prices in a digital database.
+- **s39**: Using a simple four-point compass outdoors to record which direction the school gate faces from the playground.
+- **s40**: Sorting postcard photos of harbours, valleys, offices and cliffs into natural landscape and built features.
+- **s41**: Interviewing a grandparent about how children travelled to school and bought groceries in the 1960s.
+- **s42**: Comparing two museum picture reconstructions of a Tudor street to notice what details differ between them.
+- **s43**: Tapping a pentatonic glockenspiel pattern to create a four-bar accompaniment for a class chant.
+- **s44**: Distinguishing high and low pitches played on a recorder and showing the contour with hand heights.
+- **s45**: Printing repeating leaf patterns onto fabric squares using foam rollers and block-printing ink.
+- **s46**: Drawing observational pencil studies of seashells focusing on curved line, proportion and surface texture.
+- **s47**: Joining wooden dowels with card wheels and straws to make a rolling chassis that travels straight down a ramp.
+- **s48**: Evaluating two prototype lunchbox lids to decide which clasp opens easily while keeping food sealed.
+- **s49**: Dodging defenders in a small-sided tag game by changing speed and direction into open space.
+- **s50**: Holding a controlled three-point balance on a mat for five seconds before transitioning smoothly into a roll.

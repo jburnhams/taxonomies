@@ -20,7 +20,7 @@ Keep `note` empty unless you hesitated between two values (name them briefly wit
 - **`geography`** (geography): Geography is a subject value for items about places, locations, physical and human environments, maps and fieldwork. Covers locational knowledge (continents, oceans, countries, capitals), place comparisons, weather and climate zones, physical and human landscape vocabulary, compass directions, maps, keys and geographical fieldwork. Excludes causal Earth-and-Sun physics (`science`) and past-time chronology (`history`). Near miss: Investigating why day length changes across the four seasons: a natural-science phenomenon (`science`), whereas comparing hot and cold regions near the Equator and Poles is `geography`.
 - **`computing`** (computing): Computing is a subject value for items about computer science, algorithms, programming, information technology and digital literacy. Covers algorithms, creating and debugging programs, logical prediction of program behaviour, creating and organising digital content, recognising everyday uses of IT and online safety. Excludes cross-curricular digital literacy inside another subject (`digital-ai-literacy` applied theme) and physical making (`design-technology`). Near miss: Using an adaptive maths tablet app to practise number bonds: the subject being learned is `maths`, not `computing`.
 
-## Items (36 items)
+## Items (50 items)
 
 - **s01**: Comparing two fractions with the same denominator using a bar model to decide which share is larger.
 - **s02**: Using a rekenrek to partition 14 into 10 and 4 before subtracting 6.
@@ -58,3 +58,17 @@ Keep `note` empty unless you hesitated between two values (name them briefly wit
 - **s34**: Scheduling spaced retrieval reviews at 1, 3 and 7 days to slow forgetting across any school topic.
 - **s35**: Designing a child-safe session timer and parent-controlled progress report for an educational tablet app.
 - **s36**: Measuring how interleaved practice across maths and spelling affects delayed retention after two weeks.
+- **s37**: Sorting a folder of class photographs into named subfolders and renaming each image file clearly.
+- **s38**: Explaining how a supermarket checkout barcode scanner looks up item prices in a digital database.
+- **s39**: Using a simple four-point compass outdoors to record which direction the school gate faces from the playground.
+- **s40**: Sorting postcard photos of harbours, valleys, offices and cliffs into natural landscape and built features.
+- **s41**: Interviewing a grandparent about how children travelled to school and bought groceries in the 1960s.
+- **s42**: Comparing two museum picture reconstructions of a Tudor street to notice what details differ between them.
+- **s43**: Tapping a pentatonic glockenspiel pattern to create a four-bar accompaniment for a class chant.
+- **s44**: Distinguishing high and low pitches played on a recorder and showing the contour with hand heights.
+- **s45**: Printing repeating leaf patterns onto fabric squares using foam rollers and block-printing ink.
+- **s46**: Drawing observational pencil studies of seashells focusing on curved line, proportion and surface texture.
+- **s47**: Joining wooden dowels with card wheels and straws to make a rolling chassis that travels straight down a ramp.
+- **s48**: Evaluating two prototype lunchbox lids to decide which clasp opens easily while keeping food sealed.
+- **s49**: Dodging defenders in a small-sided tag game by changing speed and direction into open space.
+- **s50**: Holding a controlled three-point balance on a mat for five seconds before transitioning smoothly into a roll.

@@ -1,4 +1,3 @@
-```csv
 id,subject,note
 s01,maths,
 s02,maths,
@@ -34,6 +33,19 @@ s31,physical-education,
 s32,physical-education,
 s33,physical-education,
 s34,cross-subject,
-s35,cross-subject,cross-subject or computing
+s35,cross-subject,cross-subject vs computing
 s36,cross-subject,
-```
+s37,computing,
+s38,computing,
+s39,geography,
+s40,geography,
+s41,history,
+s42,history,
+s43,music,
+s44,music,
+s45,art,
+s46,art,
+s47,design-technology,
+s48,design-technology,
+s49,physical-education,
+s50,physical-education,

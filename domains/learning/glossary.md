@@ -204,7 +204,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `subject`
 - **Status**: approved
 - **Warrant**: England NC 2013 Primary Computing (p. 178); `learning-research/curriculum/subjects/computing/`
-- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23 Fleiss κ=1.00 across 36 unseen items and T9 2/2; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 50 unseen items with 5 per new value and T9 2/2; subject to Jonathan veto).
 
 ### geography (`geography`)
 
@@ -217,7 +217,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `subject`
 - **Status**: approved
 - **Warrant**: England NC 2013 Primary Geography (pp. 184–185); `learning-research/curriculum/subjects/geography/`
-- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23 Fleiss κ=1.00 across 36 unseen items and T9 2/2; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 50 unseen items with 5 per new value and T9 2/2; subject to Jonathan veto).
 
 ### history (`history`)
 
@@ -230,7 +230,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `subject`
 - **Status**: approved
 - **Warrant**: England NC 2013 Primary History (pp. 188–189); `learning-research/curriculum/subjects/history/`
-- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23 Fleiss κ=1.00 across 36 unseen items and T9 2/2; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 50 unseen items with 5 per new value and T9 2/2; subject to Jonathan veto).
 
 ### music (`music`)
 
@@ -243,7 +243,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `subject`
 - **Status**: approved
 - **Warrant**: England NC 2013 Primary Music (p. 196)
-- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23 Fleiss κ=1.00 across 36 unseen items and T9 2/2; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 50 unseen items with 5 per new value and T9 2/2; subject to Jonathan veto).
 
 ### art (`art`)
 
@@ -256,7 +256,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `subject`
 - **Status**: approved
 - **Warrant**: England NC 2013 Primary Art and design (p. 176)
-- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23 Fleiss κ=1.00 across 36 unseen items and T9 2/2; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 50 unseen items with 5 per new value and T9 2/2; subject to Jonathan veto).
 
 ### design technology (`design-technology`)
 
@@ -269,7 +269,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `subject`
 - **Status**: approved
 - **Warrant**: England NC 2013 Primary Design and technology (pp. 180–183)
-- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23 Fleiss κ=1.00 across 36 unseen items and T9 2/2; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 50 unseen items with 5 per new value and T9 2/2; subject to Jonathan veto).
 
 ### physical education (`physical-education`)
 
@@ -282,7 +282,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `subject`
 - **Status**: approved
 - **Warrant**: England NC 2013 Primary Physical education (p. 198)
-- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23 Fleiss κ=1.00 across 36 unseen items and T9 2/2; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 50 unseen items with 5 per new value and T9 2/2; subject to Jonathan veto).
 
 ### cross-subject (`cross-subject`)
 
