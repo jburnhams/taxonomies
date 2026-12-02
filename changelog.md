@@ -2,6 +2,10 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-02
+
+**Learning stage 2c adopted after round 1 (branch `learning-stage2c-independent-curriculum`).** Added `independent-curriculum` as a 5th value on `framework-role` (revalidated across 30 fresh held-out items in `rounds/stage2c-round-1`: 100% unanimous, Fleiss' κ = 1.00 across Claude, OpenAI `gpt-6.2-sol`, and Gemini) plus 4 approved curriculum/literacy terms (`parameter-scope` relabelled to `objective parameter bound`, `everyday-conflict` relabelled to `everyday meaning clash`, `phoneme-manipulation`, `morphology`; T9 5/5 after retests) -> 116 approved terms total. See `domains/learning/changelog.md`.
+
 ## 2026-12-01
 
 **Learning stage 2b adopted after rounds 1–2 (branch `curriculum-stage-2b`).** Promoted 4 curriculum & mapping facets (`cognitive-demand`, `alignment`, `applied-theme`, `framework-role`; 22 values) + `sub-skill` and `schooling-year` to `approved` (111 approved terms total; Fleiss' κ 1.00 on `cognitive-demand`/`applied-theme`/`framework-role` in round 1, Fleiss' κ 0.97 on revised `alignment` in round 2, T9 92% / 22 of 24). See `domains/learning/changelog.md`.

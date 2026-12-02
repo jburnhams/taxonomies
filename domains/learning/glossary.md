@@ -1411,16 +1411,29 @@ learning-research (private) at `d6e1959`.
 
 ### guidance framework (`guidance-framework`)
 
-- **Definition**: Guidance framework is a framework role for a non-binding official or professional progression document mapped onto our canonical graph.
-- **Scope**: Covers DfE Ready-to-Progress criteria, Development Matters, Scotland CfE Benchmarks, US NGSS, NCETM spines and Harlen's Big Ideas. Excludes statutory curricula (`national-curriculum`) and national test blueprints (`assessment-framework`).
+- **Definition**: Guidance framework is a framework role for a non-binding official, professional or intergovernmental progression document mapped onto our canonical graph.
+- **Scope**: Covers DfE Ready-to-Progress criteria, Development Matters, Scotland CfE Benchmarks, US Common Core, US NGSS, UNESCO Global Proficiency Framework, NCETM spines and Harlen's Big Ideas. Excludes statutory curricula (`national-curriculum`), independent pedagogical or published curricula (`independent-curriculum`) and test blueprints (`assessment-framework`).
 - **Aliases**: advisory framework
-- **Example**: `scotland-cfe-numeracy.json` (Benchmarks) or `us-ngss-science.json`.
-- **Near miss**: England NC 2013 statutory programme of study: binding statute, so `national-curriculum`.
+- **Example**: `scotland-cfe-numeracy.json` (Benchmarks), `us-ngss-science.json` or `unesco-gpf-2026.json`.
+- **Near miss**: The Montessori Foundation Scope & Sequence: a complete independent pedagogical curriculum rather than official or intergovernmental guidance, so `independent-curriculum`.
 - **Kind**: role
 - **Facet**: `framework-role`
 - **Status**: approved
 - **Warrant**: `curriculum/schema/mapping.schema.json`
-- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto). 2026-12-02 scope sharpened to exclude `independent-curriculum` (stage 2c).
+
+### independent curriculum (`independent-curriculum`)
+
+- **Definition**: Independent curriculum is a framework role for a complete non-national pedagogical or published curriculum mapped onto our canonical graph.
+- **Scope**: Covers alternative pedagogical traditions and published multi-year programmes with their own scope and sequence — such as Montessori Foundation, Waldorf/Steiner, IB Primary Years Programme (PYP), Cambridge Primary and Beast Academy (AoPS). Excludes statutory national curricula (`national-curriculum`), official/intergovernmental advisory guidance (`guidance-framework`) and interactive software content packs (`app-content`).
+- **Aliases**: alternative curriculum, non-national curriculum
+- **Example**: `montessori-foundation.json`, `beast-academy-maths.json`, `ib-pyp-maths.json` or `waldorf-steiner.json`.
+- **Near miss**: UNESCO Global Proficiency Framework (GPF): an intergovernmental reference benchmark rather than a teaching curriculum, so `guidance-framework`.
+- **Kind**: role
+- **Facet**: `framework-role`
+- **Status**: approved
+- **Warrant**: `learning-research/curriculum/mappings/` (7 alternative frameworks added 2026-12-01)
+- **History**: 2026-12-02 added and approved (stage 2c round 1 passed T8/J23 Fleiss κ=1.00 across 30 held-out items and T9 fresh-reader name test; subject to Jonathan veto).
 
 ### assessment framework (`assessment-framework`)
 
@@ -1447,3 +1460,55 @@ learning-research (private) at `d6e1959`.
 - **Status**: approved
 - **Warrant**: `curriculum/schema/mapping.schema.json`; `curriculum/tools/check_flashtap.py`
 - **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+---
+
+## Stage 2c: Curriculum architecture and domain terms (2026-12-02)
+
+### objective parameter bound (`parameter-scope`)
+
+- **Definition**: An objective parameter bound is a concrete limit on one or more parameter dimensions recorded on a curriculum mapping objective to capture what range or subset an external framework expects at a given stage.
+- **Scope**: Stored on `curriculum-mapping` objectives (`parameter_scope`, for example `number_range: [0, 20]` or `max_denominator: 4`) and displayed by `compare.py matrix` so cross-jurisdiction comparison distinguishes range differences without splitting canonical skill nodes. Excludes the abstract axis defined on the canonical skill (`parameter-dimension`).
+- **Aliases**: parameter scope, scope bound, parameter bound
+- **Example**: `parameter_scope: {"number_range": [0, 20]}` on England Year 1 addition mapped onto `maths.number.add_sub.add_within_20`.
+- **Near miss**: `number_range` declared on a canonical skill definition: that is the abstract `parameter-dimension`, whereas `[0, 20]` on a mapping objective is an `objective parameter bound` (`parameter-scope`).
+- **Kind**: property
+- **Status**: approved
+- **Warrant**: `learning-research/curriculum/schema/mapping.schema.json`; `compare.py matrix` (2026-12-01); relabelled from `parameter scope` after stage 2c T9 fresh-reader name test
+- **History**: 2026-12-02 added as `parameter scope`, relabelled to `objective parameter bound` after both non-Claude fresh readers read `parameter scope` as configuration scope (T9), retested 2/2 pass, and approved (stage 2c; subject to Jonathan veto).
+
+### everyday meaning clash (`everyday-conflict`)
+
+- **Definition**: An everyday meaning clash is a semantic clash in which a domain vocabulary term has a common non-technical meaning that differs from its disciplinary meaning and predictably causes learner misconceptions.
+- **Scope**: Tracked as a boolean flag (`everyday_conflict: true`) on curriculum node vocabulary items so teaching notes and assessment distractors explicitly contrast everyday usage with subject usage. Excludes unfamiliar technical jargon that has no everyday homonym.
+- **Aliases**: everyday conflict, everyday-technical clash, colloquial conflict
+- **Example**: `material` in KS1 Science (everyday meaning "fabric" vs scientific meaning "the substance an object is made from") or `equals` in Maths ("makes" vs "has the same value as").
+- **Near miss**: `photosynthesis` or `grapheme`: unfamiliar technical terms with no misleading everyday meaning, so not an `everyday-conflict`.
+- **Kind**: property
+- **Status**: approved
+- **Warrant**: `learning-research/curriculum/schema/node.schema.json` (`vocabulary[].everyday_conflict`); `harvest_terms.py` (4 flagged terms across Maths and Science); relabelled from `everyday conflict` after stage 2c T9 fresh-reader name test
+- **History**: 2026-12-02 added as `everyday conflict`, relabelled to `everyday meaning clash` after both non-Claude fresh readers read `everyday conflict` as interpersonal child disagreements (T9), retested 2/2 pass, and approved (stage 2c; subject to Jonathan veto).
+
+### phoneme manipulation (`phoneme-manipulation`)
+
+- **Definition**: Phoneme manipulation is a phonemic awareness activity of orally adding, deleting or substituting an individual phoneme in a spoken word to produce a new word.
+- **Scope**: Spoken-only manipulation of single-syllable words (for example changing `/r/` to `/f/` in *run* to make *fun*, or deleting `/s/` from *stop* to make *top*), required explicitly in Australian Curriculum v9 (`AC9EFLY10`, `AC9E1LY10`: adding, deleting, substituting) and partially in US Common Core (`RF.K.2e`: adding and substituting). Excludes combining spoken phonemes (`blending`) or splitting a word into phonemes (`segmenting`).
+- **Aliases**: phoneme substitution, phoneme deletion
+- **Example**: Asking a learner to say *cat*, then change the `/c/` sound to `/m/` to say *mat*.
+- **Near miss**: Orally splitting *ship* into `/sh/-/i/-/p/`: that is `segmenting`, not `phoneme-manipulation`.
+- **Kind**: happening
+- **Status**: approved
+- **Warrant**: `australia-v9-english` (`AC9EFLY10`, `AC9E1LY10`); `us-common-core-ela` (`RF.K.2e`); `english.word_reading.phoneme_manipulation`
+- **History**: 2026-12-02 added and approved (stage 2c literacy domain term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+
+### morphology (`morphology`)
+
+- **Definition**: Morphology is a system of word structure formed from meaningful units — root words, prefixes, suffixes and inflections — and the rules governing how those units combine in spelling, reading and meaning.
+- **Scope**: Covers KS1–KS2 inflectional and derivational word building (plurals `-s`/`-es`, prefix `un-`, suffixes `-ing`/`-ed`/`-er`/`-est`/`-ment`/`-ness`/`-ful`/`-less`/`-ly`, root-word doubling and `y`->`i` changes) across England NC, Australia v9 (`AC9E1LY15`, `AC9E2LY12`) and US Common Core (`RF.2.3d`). Excludes sound-letter correspondences (`phonics`).
+- **Aliases**: word morphology, morphemic knowledge
+- **Example**: Knowing that *unhappy* combines prefix `un-` with root *happy*, or that *jumped* keeps `-ed` even though it sounds like `/t/`.
+- **Near miss**: Decoding *ship* from grapheme-phoneme correspondences `/sh/-/i/-/p/`: that is `phonics`, not `morphology`.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: `england-nc-2013` Appendix 1 (Spelling); `australia-v9-english` (`AC9E1LY15`, `AC9E2LY12`); `english.transcription.ks1_spelling_morphology`
+- **History**: 2026-12-02 added and approved (stage 2c literacy domain term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).

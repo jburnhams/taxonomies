@@ -1,0 +1,5 @@
+- **`independent curriculum`**: A standalone curriculum or learning track designed independently rather than aligned to a specific national or regional standard.
+- **`parameter scope`**: The level or boundary at which a configurable learning or adaptive-engine parameter applies (such as per learner, per skill, or system-wide).
+- **`everyday conflict`**: Common interpersonal disagreements children encounter in daily life, such as sharing or turn-taking, addressed in social-emotional learning.
+- **`phoneme manipulation`**: A phonemic awareness skill in which learners add, delete, or substitute individual speech sounds within spoken words to make new words.
+- **`morphology`**: The study of meaningful word parts—such as roots, prefixes, and suffixes—and how they combine to build and alter word meaning.
