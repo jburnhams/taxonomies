@@ -835,21 +835,21 @@ learning-research (private) at `d6e1959`.
 
 ### breadth enrichment (`breadth-enrichment`)
 
-- **Definition**: Breadth enrichment is an inclusion role for a curriculum node added from outside England's statutory programme at that level to widen subject coverage.
-- **Scope**: Includes topics introduced earlier in other jurisdictions (such as push and pull in Scotland Early level or US NGSS kindergarten) and cross-cutting themes (such as early financial or AI literacy) not yet statutory at that stage. Excludes deeper treatments of a topic already present (`depth-enrichment`).
+- **Definition**: Breadth enrichment is an inclusion role for a curriculum node added from outside England's statutory programme at that level to widen general subject coverage for all learners.
+- **Scope**: Includes topics introduced earlier in other jurisdictions (such as push and pull in Scotland Early level or US NGSS kindergarten) and cross-cutting themes (such as early financial or AI literacy) offered across general learners. Excludes deeper treatments of a topic already present (`depth-enrichment`), implicit prerequisite steps (`prerequisite-bridge`), and opt-in learner- or family-specific tracks (`optional-track`).
 - **Aliases**: enrichment breadth
 - **Example**: Grouping pushes and pulls at L1 (from Scotland Early level and US NGSS K, ahead of England Year 3).
-- **Near miss**: A finer conceptual step needed to reach a statutory objective: that is `prerequisite-bridge`.
+- **Near miss**: A selectable Catholic RE or heritage-language track enabled only for learners who opt in: that is `optional-track`, not `breadth-enrichment`.
 - **Kind**: role
 - **Facet**: `inclusion-role`
 - **Status**: approved
-- **Warrant**: learning-research C3, C11 (`curriculum-science.md`); England NC 2026 Table 2
-- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+- **Warrant**: learning-research C3, C11 (`curriculum-science.md`); England NC 2026 Table 2; Stage 2e boundary refinement
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto). 2026-12-02 scope refined in stage 2e to distinguish from `optional-track`.
 
 ### prerequisite bridge (`prerequisite-bridge`)
 
 - **Definition**: Prerequisite bridge is an inclusion role for a curriculum node added to make an implicit foundational step explicit between statutory objectives.
-- **Scope**: Includes atomic developmental milestones identified by learning-trajectory research (such as cardinality via give-N or perceptual subitising to 4) that statutory curricula assume without naming separately. Excludes optional enrichment (`depth-enrichment`, `breadth-enrichment`).
+- **Scope**: Includes atomic developmental milestones identified by learning-trajectory research (such as cardinality via give-N or perceptual subitising to 4) that statutory curricula assume without naming separately. Excludes optional enrichment (`depth-enrichment`, `breadth-enrichment`) and opt-in tracks (`optional-track`).
 - **Aliases**: bridge skill, enabling step
 - **Example**: Give-N cardinality as an explicit node between one-to-one counting and addition (`curriculum-early-number.md`).
 - **Near miss**: An optional bar-model representation for addition: helpful depth rather than a missing prerequisite step, so `depth-enrichment`.
@@ -858,6 +858,19 @@ learning-research (private) at `d6e1959`.
 - **Status**: approved
 - **Warrant**: learning-research C4 (`curriculum-early-number.md`); Flashtap `spec-v0.1.md` §4
 - **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### optional track (`optional-track`)
+
+- **Definition**: Optional track is an inclusion role for a curriculum node belonging to an opt-in, learner- or family-specific curriculum pathway enabled only when selected.
+- **Scope**: Includes denominational religious education pathways (such as Catholic RE), specific heritage or second-language tracks (such as Irish L2 for English-L1 learners), and other elective specialist modules toggled per learner. Excludes general enrichment offered across all learners (`breadth-enrichment`, `depth-enrichment`) and England statutory objectives (`statutory-core`).
+- **Aliases**: elective track, custom track
+- **Example**: Stage 1–2 Irish (`Gaeilge`, T2) oral and early-reading skills from Ireland's Primary Language Curriculum enabled as an opt-in pathway for English-L1 learners.
+- **Near miss**: General primary financial awareness (needs vs wants) added for all KS1 learners: not tied to an opt-in family/cultural pathway, so `breadth-enrichment`.
+- **Kind**: role
+- **Facet**: `inclusion-role`
+- **Status**: approved
+- **Warrant**: `learning-research/curriculum/subjects/languages/irish-l2/`, `learning-research/curriculum/subjects/religious-education/catholic/`
+- **History**: 2026-12-02 added and approved (stage 2e round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 2/2; subject to Jonathan veto).
 
 ## Stage 2: Knowledge form values (`knowledge-form`)
 
@@ -1603,3 +1616,63 @@ learning-research (private) at `d6e1959`.
 - **Status**: approved
 - **Warrant**: `england-nc-2013` Appendix 1 (Spelling); `australia-v9-english` (`AC9E1LY15`, `AC9E2LY12`); `english.transcription.ks1_spelling_morphology`
 - **History**: 2026-12-02 added and approved (stage 2c literacy domain term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+
+### personal social development (`psed`)
+
+- **Definition**: Personal social development is a whole-child learning domain covering emotional self-regulation, managing self, respectful relationships, personal boundaries and safety, citizenship and everyday wellbeing.
+- **Scope**: Covers England's EYFS PSED Prime Area (`Self-Regulation`, `Managing Self`, `Building Relationships`) and KS1 personal, social, health, citizenship and financial education (aligned with Australia v9 HPE Health, Scotland CfE Health & Wellbeing, and Northern Ireland PDMU). Kept as a domain term outside the 12-value Stage 1 `subject` facet to preserve T6.
+- **Aliases**: PSHE
+- **Example**: EYFS Managing Self ELG and KS1 personal boundaries, consent and needs-vs-wants financial awareness (`learning-research/curriculum/subjects/psed/`).
+- **Near miss**: Physical movement skills such as running, jumping and team games: that is `physical-education`, not `psed`.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: England EYFS 2026 Prime Area (p. 12); Australia v9 HPE (`AC9HPFP01`–`06`, `AC9HP2P01`–`06`); Scotland CfE HWB; `learning-research/curriculum/subjects/psed/`
+- **History**: 2026-12-02 added and approved (stage 2e broader-domain term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+
+### religious education (`religious-education`)
+
+- **Definition**: Religious education is a learning domain covering stories, beliefs, festivals, symbols, sacred places, practices, values and big questions across religious and non-religious worldviews.
+- **Scope**: Covers both multi-faith / worldviews programmes (England maintained-school locally agreed syllabuses, Scotland CfE RME) and opt-in denominational tracks (such as Catholic RE from the Irish Episcopal Conference 2015 and Education Scotland RERC). Kept as a domain term outside the 12-value Stage 1 `subject` facet to preserve T6.
+- **Aliases**: RME, RERC
+- **Example**: Exploring major festivals, sacred stories and beliefs across world religions (`scotland-eo-rme`, `RME 1-01a`–`1-09b`) or an opt-in Catholic RE track (`ireland-catholic-re-2015`).
+- **Near miss**: Studying historical timelines of past national events: that is `history`, not `religious-education`.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: Education Scotland CfE RME & RERC; Irish Episcopal Conference 2015 Catholic RE Curriculum; `learning-research/curriculum/subjects/religious-education/`
+- **History**: 2026-12-02 added and approved (stage 2e broader-domain term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+
+### additional language (`additional-language`)
+
+- **Definition**: Additional language is a learning domain covering listening, speaking, phonology, early literacy and intercultural awareness in a language beyond the learner's primary language of instruction.
+- **Scope**: Covers general early-language foundations (Scotland CfE Modern Languages `MLAN 1-*`, Ireland Aistear multilingual awareness, England KS2 Languages bridge) as well as opt-in target-language tracks such as Irish (`Gaeilge`, T2) for English-L1 learners (`ireland-primary-language`). Excludes first-language reading and writing (`literacy`) and first-language talk (`oral-language`).
+- **Aliases**: MFL
+- **Example**: Stage 1–2 Irish (`Gaeilge`, T2) oral immersion and early reading for English-L1 learners (`ireland-primary-language`, pp. 24–29).
+- **Near miss**: Blending English CVC words in Year 1 phonics: that is `literacy`, not `additional-language`.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: Education Scotland CfE Modern Languages (`MLAN 1-*`); NCCA Ireland Primary Language Curriculum (2019, English L1 / Irish L2); `learning-research/curriculum/subjects/languages/`
+- **History**: 2026-12-02 added and approved (stage 2e broader-domain term; T9 fresh-reader name test 2/2 pass; singularised from `additional languages` to satisfy T3; subject to Jonathan veto).
+
+### drama (`drama`)
+
+- **Definition**: Drama is a performing-arts learning domain covering imaginative role-play, voice and movement characterisation, devising and enacting stories, and attentive audience reflection.
+- **Scope**: Covers EYFS socio-dramatic play and KS1 characterisation, improvisation and performance (statutory in Northern Ireland The Arts, Scotland CfE Expressive Arts `EXA 0-14a`/`1-14a`/`1-15a`, and Australia v9 The Arts; embedded in England NC English Spoken Language). Excludes rhythmic dance choreography (`physical-education`) and singing or instrumental performance (`music`).
+- **Aliases**: performing arts
+- **Example**: Improvising and enacting a story in small groups using voice, posture and facial expression (`scotland-eo-expressive-arts`, `EXA 1-14a`).
+- **Near miss**: Performing a rhythmic sequence of travel, turn and jump to music: that is dance (`physical-education`), not `drama`.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: Education Scotland CfE Expressive Arts (`EXA 0-14a`, `EXA 1-14a`, `EXA 1-15a`); Northern Ireland Primary The Arts; `learning-research/curriculum/subjects/drama/`
+- **History**: 2026-12-02 added and approved (stage 2e broader-domain term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+
+### practical life (`practical-life`)
+
+- **Definition**: Practical life is a whole-child learning domain covering everyday self-care and care-of-environment routines, outdoor nature exploration and stewardship, and open-ended logic and inquiry reasoning.
+- **Scope**: Covers Montessori Practical Life (pouring, dressing, tidying, multi-step chores), outdoor nature play and gardening/stewardship (Waldorf, Forest School, Ireland Aistear, Scotland CfE `SOC 1-08a`), and visual/deductive logic puzzles and reasoned inquiry dialogue (Beast Academy, Northern Ireland Thinking Skills). Kept as a domain term outside the 12-value Stage 1 `subject` facet to preserve T6.
+- **Aliases**: life skills
+- **Example**: Pouring, fastening clothes and caring for shared spaces in Montessori Practical Life, or solving deductive logic grids in KS1 (`learning-research/curriculum/subjects/practical-life/`).
+- **Near miss**: Designing and making a wheeled toy vehicle to meet design criteria: that is `design-technology`, not `practical-life`.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: Montessori Foundation Scope & Sequence (2012); Northern Ireland Thinking Skills & Personal Capabilities (pp. 8–9); Ireland Aistear (2024); `learning-research/curriculum/subjects/practical-life/`
+- **History**: 2026-12-02 added and approved (stage 2e broader-domain term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).

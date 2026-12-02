@@ -125,14 +125,15 @@ T9 94%; see [`rounds/stage2-round-1/results.md`](./rounds/stage2-round-1/results
 ### Inclusion role (`inclusion-role`)
 
 - **Question**: Why is this node in our curriculum?
-- **Principle**: the provenance role of a concept or skill relative to England's statutory curriculum (competency question 15).
-- **Values**: `statutory-core`, `official-guidance`, `depth-enrichment`, `breadth-enrichment`, `prerequisite-bridge`
+- **Principle**: the provenance role of a concept or skill relative to England's statutory curriculum (competency question 15). Extended to 6 values in Stage 2e (`optional-track` added to separate opt-in learner/family tracks from general `breadth-enrichment`; revalidated in [`rounds/stage2e-round-1/results.md`](./rounds/stage2e-round-1/results.md)).
+- **Values**: `statutory-core`, `official-guidance`, `depth-enrichment`, `breadth-enrichment`, `prerequisite-bridge`, `optional-track`
 - **Value notes**:
   - `statutory-core`: required by England's statutory National Curriculum or EYFS framework.
   - `official-guidance`: recommended by official England guidance (DfE Ready-to-Progress, Development Matters, Reading/Writing Frameworks, NCETM).
   - `depth-enrichment`: added from mastery, disciplinary or international sources to deepen understanding at a level.
-  - `breadth-enrichment`: added from outside England's statutory programme at that level to widen scope.
+  - `breadth-enrichment`: added from outside England's statutory programme at that level to widen general subject coverage for all learners.
   - `prerequisite-bridge`: added to make an implicit conceptual step explicit between statutory objectives.
+  - `optional-track`: belongs to an opt-in, learner- or family-specific curriculum track (such as a specific heritage/additional language or denominational RE programme) enabled only when selected.
 
 ### Knowledge form (`knowledge-form`)
 
