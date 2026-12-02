@@ -1,0 +1,7 @@
+- **`computing`**: Learning how computers work and how to use them to create things and solve problems.
+- **`geography`**: Learning about places, landscapes, and how people live in and shape their surroundings.
+- **`history`**: Learning about people and events in the past and how life has changed over time.
+- **`music`**: Learning to listen to, make, and perform music through singing, playing instruments, and exploring rhythm.
+- **`art`**: Exploring and expressing ideas through drawing, painting, sculpture, and other visual forms.
+- **`design technology`**: Learning to plan, make, and test things that meet a need or solve a practical problem.
+- **`physical education`**: Developing movement skills and fitness through exercise, games, and sports.

@@ -54,10 +54,13 @@ whole repo; the curriculum and adaptive-learning areas get finer ones in stages 
 ### Subject (`subject`)
 
 - **Question**: Which subject is it about?
-- **Values**: `maths`, `literacy`, `oral-language`, `science`, `cross-subject`
+- **Values**: `maths`, `literacy`, `oral-language`, `science`, `computing`, `geography`, `history`, `music`, `art`, `design-technology`, `physical-education`, `cross-subject`
 - **Value notes**: `literacy` covers reading, phonics, spelling and writing; `oral-language` covers talk and
-  vocabulary; `cross-subject` is for items that hold for any subject (a spacing result, a privacy rule). It is
-  not a catch-all: it is used only when the item names no subject or several.
+  vocabulary; `computing`, `geography`, `history`, `music`, `art`, `design-technology` and `physical-education`
+  cover England's seven compulsory KS1 foundation subjects (added in Stage 2d, revalidated in
+  [`rounds/stage2d-round-1/results.md`](./rounds/stage2d-round-1/results.md)); `cross-subject` is for items
+  that hold for any subject (a spacing result, a privacy rule). It is not a catch-all: it is used only when
+  the item names no subject or several.
 - **Build sample**: cross-subject 35, maths 11, literacy 8, oral-language 4, science 2.
 
 ### Authority (`authority`)
