@@ -1465,17 +1465,17 @@ learning-research (private) at `d6e1959`.
 
 ## Stage 2c: Curriculum architecture and domain terms (2026-12-02)
 
-### parameter scope (`parameter-scope`)
+### objective parameter bound (`parameter-scope`)
 
-- **Definition**: A parameter scope is a concrete bound on one or more parameter dimensions recorded on a curriculum mapping objective to capture what range or subset an external framework expects at a given stage.
-- **Scope**: Stored on `curriculum-mapping` objectives (for example `number_range: [0, 20]` or `max_denominator: 4`) and displayed by `compare.py matrix` so cross-jurisdiction comparison distinguishes range differences without splitting canonical skill nodes. Excludes the abstract axis defined on the canonical skill (`parameter-dimension`).
-- **Aliases**: scope bound, parameter bound
+- **Definition**: An objective parameter bound is a concrete limit on one or more parameter dimensions recorded on a curriculum mapping objective to capture what range or subset an external framework expects at a given stage.
+- **Scope**: Stored on `curriculum-mapping` objectives (`parameter_scope`, for example `number_range: [0, 20]` or `max_denominator: 4`) and displayed by `compare.py matrix` so cross-jurisdiction comparison distinguishes range differences without splitting canonical skill nodes. Excludes the abstract axis defined on the canonical skill (`parameter-dimension`).
+- **Aliases**: parameter scope, scope bound, parameter bound
 - **Example**: `parameter_scope: {"number_range": [0, 20]}` on England Year 1 addition mapped onto `maths.number.add_sub.add_within_20`.
-- **Near miss**: `number_range` declared on a canonical skill definition: that is the abstract `parameter-dimension`, whereas `[0, 20]` on a mapping objective is a `parameter-scope`.
+- **Near miss**: `number_range` declared on a canonical skill definition: that is the abstract `parameter-dimension`, whereas `[0, 20]` on a mapping objective is an `objective parameter bound` (`parameter-scope`).
 - **Kind**: property
 - **Status**: approved
-- **Warrant**: `learning-research/curriculum/schema/mapping.schema.json`; `compare.py matrix` (2026-12-01)
-- **History**: 2026-12-02 added and approved (stage 2c curriculum-architecture term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+- **Warrant**: `learning-research/curriculum/schema/mapping.schema.json`; `compare.py matrix` (2026-12-01); relabelled from `parameter scope` after stage 2c T9 fresh-reader name test
+- **History**: 2026-12-02 added as `parameter scope`, relabelled to `objective parameter bound` after both non-Claude fresh readers read `parameter scope` as configuration scope (T9), retested 2/2 pass, and approved (stage 2c; subject to Jonathan veto).
 
 ### everyday meaning clash (`everyday-conflict`)
 
