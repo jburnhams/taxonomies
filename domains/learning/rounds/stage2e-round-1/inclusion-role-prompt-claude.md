@@ -9,7 +9,7 @@ Allowed values:
 - `optional-track`: Optional track is an inclusion role for a curriculum node belonging to an opt-in, learner- or family-specific curriculum pathway enabled only when selected. Includes denominational religious education pathways (such as Catholic RE), specific heritage or second-language tracks (such as Irish L2 for English-L1 learners), and other elective specialist modules toggled per learner. Excludes general enrichment offered across all learners (`breadth-enrichment`, `depth-enrichment`) and England statutory objectives (`statutory-core`). Example: Stage 1–2 Irish (`Gaeilge`, T2) oral and early-reading skills from Ireland's Primary Language Curriculum enabled as an opt-in pathway for English-L1 learners. Near miss: General primary financial awareness (needs vs wants) added for all KS1 learners: not tied to an opt-in family/cultural pathway, so `breadth-enrichment`.
 - `official-guidance`: Official guidance is an inclusion role for a curriculum node drawn from advisory England frameworks published by DfE or NCETM. Includes Ready-to-Progress criteria, Development Matters, Birth to 5 Matters, the Reading and Writing Frameworks, and NCETM progression materials. Excludes statutory law (`statutory-core`) and international enrichment (`depth-enrichment`). Example: Ready-to-Progress criterion `1NPV-1` from `england-maths-guidance-ks1-ks2`. Near miss: A statutory Year 1 programme statement: legally required, so `statutory-core`.
 
-Output ONLY CSV lines in the exact format `id,label` sorted by `id` (`e01` to `e30`), with no header and no extra commentary.
+Output ONLY CSV lines starting with the header `id,inclusion-role`, followed by the 30 rows sorted by `id` (`e01` to `e30`), with no extra commentary.
 
 Items:
 e14: Use non-standard partitioning (e.g. 54 = 40 + 14) alongside standard tens-and-ones to deepen England Year 2 place value.
@@ -18,8 +18,8 @@ e09: Teach systematic handwriting posture and pencil grip progression recommende
 e22: Count backwards across a decade boundary (e.g. 21, 20, 19) as an explicit enabling step before KS1 bridging-back subtraction across 10.
 e23: Follow simple left-right and forward-backward body-turn commands before programming a floor robot with quarter-turn instructions in KS1 Computing.
 e25: Distinguish 'before' and 'after' in a three-picture personal routine sequence before placing historical events on a KS1 chronological timeline.
-e13: Analyse how two contrasting eyewitness paintings depict the Great Fire of London differently, added from historical-enquiry scholarship to deepen England KS1 study of the event.
-e02: Create and debug simple programs on digital devices (England NC KS1 Computing statutory programme of study).
+e13: Compare two conflicting historical accounts of Mary Seacole's and Florence Nightingale's hospital work, added from historical-enquiry scholarship to deepen England KS1 study of significant individuals.
+e02: Recognise common uses of information technology beyond school (England NC KS1 Computing statutory programme of study).
 e04: Explore and use simple mechanisms such as levers, sliders, wheels and axles in their products (England NC KS1 Design and Technology statutory programme of study).
 e07: Use oral rehearsal ('hold a sentence') before writing each sentence in Reception and Year 1 (DfE Writing Framework, non-statutory advisory guidance).
 e12: Contrast living, once-alive and never-alive borderline specimens (e.g. a fallen leaf, a wooden spoon, a dormant seed) added from science education research to deepen England Year 2 living-things classification.
@@ -34,9 +34,9 @@ e08: Use Birth to 5 Matters non-statutory EYFS guidance to support young childre
 e06: DfE Ready-to-Progress criterion 2AS-3: Add and subtract across 10 using make-ten strategies (DfE Mathematics guidance KS1–KS2, non-statutory).
 e19: Practise co-constructing fair-play rules and evaluating movement effectiveness in outdoor settings for all KS1 learners (added from Australia v9 HPE Years 1–2).
 e03: Sing well-known nursery rhymes and songs and try to move in time with music (England EYFS 2026 statutory ELG: Being Imaginative and Expressive).
-e18: Solve visual elimination logic grids and truth-teller puzzles during KS1 for all learners (added from Beast Academy Level 1–2 to widen general reasoning coverage).
+e18: Explore how plants and animals are grown for food, clothing and shelter during KS1 for all learners (added from Australia v9 Design and Technologies Years 1–2 ahead of England KS1 statutory D&T).
 e28: Study Mandarin Chinese tones, greetings and starter characters in Year 1–2 as a family-selected elective language track alongside English L1.
-e01: Name and locate the world's seven continents and five oceans (England NC KS1 Geography statutory programme of study).
+e01: Identify seasonal and daily weather patterns in the United Kingdom and the location of hot and cold areas of the world (England NC KS1 Geography statutory programme of study).
 e11: Compare multiple mental strategies for 38 + 27 (partitioning, compensating 38 + 30 - 3, bridging) added from Shanghai mastery to deepen England Year 2 addition.
 e26: Learn oral Welsh greetings, songs and everyday vocabulary in KS1 as a selectable heritage-language module enabled only for families who opt in.
 e20: Explore basic properties of magnets and electrical appliances for all Year 2 learners (added from Curriculum for Wales Progression Step 2 ahead of England Year 3–4).

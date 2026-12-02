@@ -55,7 +55,7 @@ def main():
             "Allowed values:",
             *[defs[v] for v in v_order],
             "",
-            "Output ONLY CSV lines in the exact format `id,label` sorted by `id` (`e01` to `e30`), with no header and no extra commentary.",
+            "Output ONLY CSV lines starting with the header `id,inclusion-role`, followed by the 30 rows sorted by `id` (`e01` to `e30`), with no extra commentary.",
             "",
             "Items:",
             *[f"{row['id']}: {row['item']}" for row in i_order],

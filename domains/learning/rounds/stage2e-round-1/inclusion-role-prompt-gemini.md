@@ -9,7 +9,7 @@ Allowed values:
 - `statutory-core`: Statutory core is an inclusion role for a curriculum node required by England's statutory National Curriculum or EYFS framework. Includes every concept or skill that directly satisfies a statutory requirement in England's EYFS or National Curriculum programmes of study. Excludes advisory guidance (`official-guidance`) and international additions (`depth-enrichment`, `breadth-enrichment`). Example: KS1 number bonds to 20 from `england-nc-maths`. Near miss: A DfE Ready-to-Progress criterion: official DfE publication, but advisory rather than law, so `official-guidance`.
 - `prerequisite-bridge`: Prerequisite bridge is an inclusion role for a curriculum node added to make an implicit foundational step explicit between statutory objectives. Includes atomic developmental milestones identified by learning-trajectory research (such as cardinality via give-N or perceptual subitising to 4) that statutory curricula assume without naming separately. Excludes optional enrichment (`depth-enrichment`, `breadth-enrichment`) and opt-in tracks (`optional-track`). Example: Give-N cardinality as an explicit node between one-to-one counting and addition (`curriculum-early-number.md`). Near miss: An optional bar-model representation for addition: helpful depth rather than a missing prerequisite step, so `depth-enrichment`.
 
-Output ONLY CSV lines in the exact format `id,label` sorted by `id` (`e01` to `e30`), with no header and no extra commentary.
+Output ONLY CSV lines starting with the header `id,inclusion-role`, followed by the 30 rows sorted by `id` (`e01` to `e30`), with no extra commentary.
 
 Items:
 e15: Use controlled acoustic comparisons of high/low and loud/quiet timbre on the same instrument to deepen England KS1 musical dimensions.
@@ -17,15 +17,15 @@ e30: Take an opt-in Scottish Gaelic (Gàidhlig) songs, phrases and early phonics
 e28: Study Mandarin Chinese tones, greetings and starter characters in Year 1–2 as a family-selected elective language track alongside English L1.
 e19: Practise co-constructing fair-play rules and evaluating movement effectiveness in outdoor settings for all KS1 learners (added from Australia v9 HPE Years 1–2).
 e20: Explore basic properties of magnets and electrical appliances for all Year 2 learners (added from Curriculum for Wales Progression Step 2 ahead of England Year 3–4).
-e02: Create and debug simple programs on digital devices (England NC KS1 Computing statutory programme of study).
+e02: Recognise common uses of information technology beyond school (England NC KS1 Computing statutory programme of study).
 e27: Follow an opt-in Jewish Cheder / Hebrew-reading and Torah-stories pathway enabled only for learners whose families select it.
-e01: Name and locate the world's seven continents and five oceans (England NC KS1 Geography statutory programme of study).
+e01: Identify seasonal and daily weather patterns in the United Kingdom and the location of hot and cold areas of the world (England NC KS1 Geography statutory programme of study).
 e16: Introduce simple branching (if/then decisions) and repetition in unplugged KS1 algorithms for all learners (added from Australia v9 Digital Technologies Years 1–2 ahead of England KS2).
 e09: Teach systematic handwriting posture and pencil grip progression recommended in the DfE non-statutory Reading Framework.
 e11: Compare multiple mental strategies for 38 + 27 (partitioning, compensating 38 + 30 - 3, bridging) added from Shanghai mastery to deepen England Year 2 addition.
 e22: Count backwards across a decade boundary (e.g. 21, 20, 19) as an explicit enabling step before KS1 bridging-back subtraction across 10.
 e21: Discriminate pure environmental and instrumental sounds before oral phoneme segmentation (implicit auditory-discrimination step between listening and EYFS phonics).
-e13: Analyse how two contrasting eyewitness paintings depict the Great Fire of London differently, added from historical-enquiry scholarship to deepen England KS1 study of the event.
+e13: Compare two conflicting historical accounts of Mary Seacole's and Florence Nightingale's hospital work, added from historical-enquiry scholarship to deepen England KS1 study of significant individuals.
 e14: Use non-standard partitioning (e.g. 54 = 40 + 14) alongside standard tens-and-ones to deepen England Year 2 place value.
 e24: Recognise that the quantity of a set stays unchanged when objects are spread out or bunched up (conservation of number step between counting objects and comparing sets).
 e05: Distinguish between an object and the material from which it is made (England NC Year 1 Science statutory programme of study).
@@ -33,7 +33,7 @@ e17: Explore how the Sun appears to move across the sky and how shadows change l
 e29: Follow an opt-in Islamic Studies module covering Qur'anic stories, daily prayers and Ramadan traditions enabled only when chosen by the family.
 e07: Use oral rehearsal ('hold a sentence') before writing each sentence in Reception and Year 1 (DfE Writing Framework, non-statutory advisory guidance).
 e12: Contrast living, once-alive and never-alive borderline specimens (e.g. a fallen leaf, a wooden spoon, a dormant seed) added from science education research to deepen England Year 2 living-things classification.
-e18: Solve visual elimination logic grids and truth-teller puzzles during KS1 for all learners (added from Beast Academy Level 1–2 to widen general reasoning coverage).
+e18: Explore how plants and animals are grown for food, clothing and shelter during KS1 for all learners (added from Australia v9 Design and Technologies Years 1–2 ahead of England KS1 statutory D&T).
 e06: DfE Ready-to-Progress criterion 2AS-3: Add and subtract across 10 using make-ten strategies (DfE Mathematics guidance KS1–KS2, non-statutory).
 e10: Apply Development Matters non-statutory checkpoints to observe whether a 4-year-old can talk about changes in materials during cooking play.
 e26: Learn oral Welsh greetings, songs and everyday vocabulary in KS1 as a selectable heritage-language module enabled only for families who opt in.
