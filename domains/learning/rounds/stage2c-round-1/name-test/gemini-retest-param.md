@@ -1,0 +1,1 @@
+- **`objective parameter bound`**: The minimum and maximum limits on the configurable values (such as number range or difficulty settings) allowed when generating or selecting activities for a specific learning objective.

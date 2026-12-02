@@ -1,0 +1,1 @@
+- **`objective parameter bound`**: A limit on the values a learning objective allows, such as the largest number a pupil is expected to work with.

@@ -40,7 +40,7 @@ the same concept.
   Answered 2026-11-28 ([#20](https://github.com/jburnhams/taxonomies/issues/20)).
 - `speaker-identification` relatedMatch `visual:recognition`: the `visual` task covers
   verification, identification against a gallery and clustering for faces; the voice
-  terms split it (`speaker-verifier`, `speaker-identification`, `diarization`) and are
+  terms split it (`speaker-verifier`, `speaker-identification`, `diarisation`) and are
   about voices. A shared umbrella ("speaker recognition") was not added: the voice docs use
   it 4 times. Added 2026-12-01 ([#59](https://github.com/jburnhams/taxonomies/issues/59)).
 - `enrolment` relatedMatch `visual:embedding`: the `visual` entry names a "recognition

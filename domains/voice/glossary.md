@@ -13,7 +13,7 @@ until stage 1 passes its rounds (spec G3).
 chosen 2026-11-28; `llm-judge`, `automatic-metric`, `real-data` and `synthetic-data` also serve as values), and 25 `candidate` stage 2 and 3 terms (`speaker-verifier` added 2026-11-29 from a request). 58 are `approved` (`style` after round 2; `llm-judge` went back to `candidate` in the stage-2 revision pass). The kernel's other `candidate` entries:
 `demonstration` "coaching demo" and `whole-voice` failed or changed in round 2 (`coaching` was merged into `style-instruction` on 2026-11-29), and
 `assisted-message`, `preference-data`, `reward` and `style-instruction` ("delivery direction") were added on 2026-11-28
-from the research update at voice-research `5af9937`, and `parallel-set` and `intensity-ladder` on 2026-11-29 from requests; all wait for the next round. Four who-is-speaking terms (`diarization`, `speaker-identification`, `enrolment`, `active-speaker-detection`) were added as `candidate` on 2026-12-01 from requests. Field rules:
+from the research update at voice-research `5af9937`, and `parallel-set` and `intensity-ladder` on 2026-11-29 from requests; all wait for the next round. Four who-is-speaking terms (`diarisation`, `speaker-identification`, `enrolment`, `active-speaker-detection`) were added as `candidate` on 2026-12-01 from requests. Field rules:
 [`design/spec.md` §4](../../design/spec.md#4-glossarymd). Counts:
 [`harvest.md`](./harvest.md). Examples link to voice-research (private) at `d02cddc`, or `5af9937` for entries added 2026-11-28.
 Links to `prompts` terms are in [`map.md`](./map.md).
@@ -53,10 +53,11 @@ Links to `prompts` terms are in [`map.md`](./map.md).
 11. **`coaching`** was merged into `style-instruction`, relabelled "delivery direction",
    on 2026-11-29 (Jonathan): readers took "coaching" as feedback on a take, and the only
    difference from a style instruction was who receives it, which `area` already sorts.
-12. **"diarization"** with a z and **"enrolment"** with one l (2026-12-01): each is the
-   spelling voice-research uses (diariz- 280 against diaris- 7; enrolment 47, enrollment 0).
-   The field writes "diarization" in every paper and tool; British "enrolment" matches the
-   glossary's other spellings (memorisation). The other spellings are aliases.
+12. **British spellings** (Jonathan, 2026-12-02): **"diarisation"** and **"enrolment"**,
+   like the glossary's other spellings (memorisation). "diarization", the field's and
+   voice-research's spelling so far (diariz- 280 against diaris- 7), and "enrollment" are
+   aliases, so lookup on them finds the term; product names (DiariZen, Nemotron 3
+   Diarization) and the strata-models role `diarize` keep their spelling.
 
 ## Area values (`area`)
 
@@ -671,15 +672,15 @@ Set A of [`facets.md`](./facets.md#stage-3-generation-area). `real-data` and `sy
 ### speaker verifier (`speaker-verifier`)
 
 - **Definition**: A speaker verifier is a model that scores whether two clips are of the same speaker.
-- **Scope**: Includes WavLM-TDNN, ECAPA-TDNN, CAM++, w2v-BERT 2.0 and the other verification models behind SIM, SIM-o, SECS and SS, with their checkpoint and score normalisation, and the same model wherever it is used: filtering takes or generated clips in QA, giving the identity embeddings a diarizer clusters, and scoring a speaker against each enrolment in speaker identification (strata-models `speaker-embedding`). It is one term in every use; the item that uses it is sorted by that use, so a diarization item is not `evaluation` because a verifier is in it. Excludes the score it gives (`speaker-similarity`), the encoder inside a TTS model that conditions it (`speaker-encoder`), and an authorship check on writing (LUAR-based), which is a separate concept with no entry yet.
+- **Scope**: Includes WavLM-TDNN, ECAPA-TDNN, CAM++, w2v-BERT 2.0 and the other verification models behind SIM, SIM-o, SECS and SS, with their checkpoint and score normalisation, and the same model wherever it is used: filtering takes or generated clips in QA, giving the identity embeddings a diariser clusters, and scoring a speaker against each enrolment in speaker identification (strata-models `speaker-embedding`). It is one term in every use; the item that uses it is sorted by that use, so a diarisation item is not `evaluation` because a verifier is in it. Excludes the score it gives (`speaker-similarity`), the encoder inside a TTS model that conditions it (`speaker-encoder`), and an authorship check on writing (LUAR-based), which is a separate concept with no entry yet.
 - **Aliases**: speaker verification model, SV model, speaker check, calibrated verifier
 - **Example**: [voice-design/spoken.md](https://github.com/jburnhams/voice-research/blob/055c607/voice-design/spoken.md), §10.2: "name the verifier with every similarity number; never compare across verifiers".
 - **Near miss**: Speaker similarity: the number; the verifier is the model that produces it, so two papers' SIM figures differ when their verifiers do. A reward: the same verifier is a reward only when its score trains a model or chooses among outputs.
 - **Kind**: thing
-- **Related**: `speaker-similarity`, `identity-embedding`, `calibration`, `reward`, `diarization`, `speaker-identification`
+- **Related**: `speaker-similarity`, `identity-embedding`, `calibration`, `reward`, `diarisation`, `speaker-identification`
 - **Status**: candidate
 - **Warrant**: verifier 74 hits (both senses); speaker-check sense in spoken-dataset-qa, spoken-teachers, spoken-synthetic-augmentation, voice-design/spoken.md, data-collection.md (`verifier` field); request [#37](https://github.com/jburnhams/taxonomies/issues/37)
-- **History**: 2026-11-29 added (candidate) from request `issue-37`. 2026-12-01 redefined (clarified, widened): its use in diarization and speaker identification named in scope, request `issue-62`.
+- **History**: 2026-11-29 added (candidate) from request `issue-37`. 2026-12-01 redefined (clarified, widened): its use in diarisation and speaker identification named in scope, request `issue-62`.
 
 ## Generation terms (stage 3, `candidate`)
 
@@ -834,28 +835,28 @@ Added 2026-12-01 from the voice-research pass on who is speaking in home and act
 see the area's Unsorted list in [`facets.md`](./facets.md). Face words follow the `visual`
 glossary ([`map.md`](./map.md)).
 
-### diarization (`diarization`)
+### diarisation (`diarisation`)
 
-- **Definition**: Diarization is a task that splits a recording into stretches by who is speaking, labelling each speaker anonymously.
-- **Scope**: Includes marking overlap, counting speakers, the clustering of identity embeddings most pipelines use, end-to-end diarizers (DiariZen, Sortformer, Nemotron 3 Diarization, pyannote), speech LLMs that write who, when and what, and its score, DER. Excludes saying who a speaker is (`speaker-identification`) and tying a voice to a face (`active-speaker-detection`).
-- **Aliases**: speaker diarization, diarisation, speaker diarisation, who spoke when, `diarize`
+- **Definition**: Diarisation is a task that splits a recording into stretches by who is speaking, labelling each speaker anonymously.
+- **Scope**: Includes marking overlap, counting speakers, the clustering of identity embeddings most pipelines use, end-to-end diarisers (DiariZen, Sortformer, Nemotron 3 Diarization, pyannote), speech LLMs that write who, when and what, and its score, DER. Excludes saying who a speaker is (`speaker-identification`) and tying a voice to a face (`active-speaker-detection`).
+- **Aliases**: diarization, speaker diarisation, speaker diarization, who spoke when, `diarize`
 - **Example**: [spoken-speaker-recognition.md](https://github.com/jburnhams/voice-research/blob/6cb774a/spoken-speaker-recognition.md), Diarization (who spoke when, anonymous).
-- **Near miss**: Speaker identification: names the enrolled person speaking; diarization says only that speaker 1 and speaker 2 differ. Voice activity detection: marks where anyone speaks, not who.
+- **Near miss**: Speaker identification: names the enrolled person speaking; diarisation says only that speaker 1 and speaker 2 differ. Voice activity detection: marks where anyone speaks, not who.
 - **Kind**: happening
 - **Related**: `identity-embedding`, `speaker-verifier`, `speaker-identification`
 - **Status**: candidate
 - **Warrant**: diariz- 280 / 30 (voice-research `*.md` at `6cb774a`, stored READMEs included); request [#58](https://github.com/jburnhams/taxonomies/issues/58)
-- **History**: 2026-12-01 added (candidate) from request `issue-58`.
+- **History**: 2026-12-01 added (candidate) from request `issue-58`. 2026-12-02 relabelled "diarisation" (British spelling, Jonathan) before reaching `main`.
 
 ### speaker identification (`speaker-identification`)
 
 - **Definition**: Speaker identification is a task that decides which of a set of enrolled people is speaking in a stretch of audio, or that none of them is.
-- **Scope**: Includes scoring an identity embedding against each enrolment with a speaker verifier, thresholds and the "none of them" answer, enrolment by name in speech LLMs (SpeakerLM), and matches kept as suggestions a person confirms. Excludes anonymous splitting by speaker (`diarization`) and checking one claimed speaker, which is a speaker verifier's two-clip score (`speaker-verifier`).
+- **Scope**: Includes scoring an identity embedding against each enrolment with a speaker verifier, thresholds and the "none of them" answer, enrolment by name in speech LLMs (SpeakerLM), and matches kept as suggestions a person confirms. Excludes anonymous splitting by speaker (`diarisation`) and checking one claimed speaker, which is a speaker verifier's two-clip score (`speaker-verifier`).
 - **Aliases**: speaker ID, voice identification, `speaker-id`
 - **Example**: [spoken-speaker-recognition.md](https://github.com/jburnhams/voice-research/blob/6cb774a/spoken-speaker-recognition.md), Speaker identification (which known person).
-- **Near miss**: A style identification test: listeners pick a style from a list, not a person. Diarization: finds that the speakers differ without naming them.
+- **Near miss**: A style identification test: listeners pick a style from a list, not a person. Diarisation: finds that the speakers differ without naming them.
 - **Kind**: happening
-- **Related**: `enrolment`, `speaker-verifier`, `diarization`, `identity`
+- **Related**: `enrolment`, `speaker-verifier`, `diarisation`, `identity`
 - **Status**: candidate
 - **Warrant**: speaker identification 10 / 5, speaker ID or `speaker-id` 11 (voice-research `*.md` at `6cb774a`); request [#59](https://github.com/jburnhams/taxonomies/issues/59)
 - **History**: 2026-12-01 added (candidate) from request `issue-59`.
@@ -881,7 +882,7 @@ glossary ([`map.md`](./map.md)).
 - **Example**: [spoken-speaker-recognition.md](https://github.com/jburnhams/voice-research/blob/6cb774a/spoken-speaker-recognition.md), Faces and voices together.
 - **Near miss**: Voice activity detection: marks when anyone in the audio is speaking, with no face involved.
 - **Kind**: happening
-- **Related**: `diarization`, `speaker-identification`
+- **Related**: `diarisation`, `speaker-identification`
 - **Status**: candidate
 - **Warrant**: active speaker detection 26 / 11, ASD 77 (voice-research `*.md` at `6cb774a`); request [#61](https://github.com/jburnhams/taxonomies/issues/61)
 - **History**: 2026-12-01 added (candidate) from request `issue-61`.

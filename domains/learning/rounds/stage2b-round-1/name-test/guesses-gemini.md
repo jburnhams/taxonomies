@@ -1,0 +1,24 @@
+- **analyse**: A cognitive level where students break information into parts to identify patterns, relationships, or underlying structures.
+- **app content**: Learning materials, activities, or lessons authored within an educational app rather than taken directly from an external curriculum document.
+- **apply**: A cognitive level where students use learned knowledge or procedures to solve problems in a new or practical situation.
+- **assessment framework**: An official specification defining how student learning is tested, graded, or measured against curriculum standards.
+- **broader alignment**: A mapping relation indicating that a linked learning objective or standard covers a wider scope than the source node.
+- **create**: A cognitive level where students combine ideas or skills to produce an original work, solution, or design.
+- **cross-curricular numeracy**: Mathematical and quantitative reasoning skills applied across non-maths subjects such as science, geography, or history.
+- **digital AI literacy**: The knowledge and skills needed to understand, critically evaluate, and responsibly use digital technologies and artificial intelligence.
+- **enrichment source**: Supplementary educational material or a non-mandatory reference used to deepen or extend learning beyond the core curriculum.
+- **evaluate**: A cognitive level where students make justified judgements about the value, validity, or effectiveness of ideas, evidence, or methods.
+- **exact match**: A mapping relation indicating that two curriculum standards or learning nodes represent the same concept and scope.
+- **financial literacy**: The knowledge and skills needed to understand and manage personal finances, budgeting, saving, and economic decisions.
+- **guidance framework**: Non-statutory recommendations or advisory documentation that supports teachers in planning and delivering a curriculum.
+- **independent learning**: Skills and habits that enable students to plan, monitor, and direct their own study without constant teacher supervision.
+- **media literacy**: The ability to access, critically analyse, and evaluate information and messages across news, advertising, and digital media.
+- **narrower alignment**: A mapping relation indicating that a linked learning objective or standard covers a more specific subset of the source node.
+- **national curriculum**: The official, government-mandated set of subjects and learning standards taught across schools in a country.
+- **oracy**: The ability to express ideas clearly, listen actively, and communicate effectively through spoken language.
+- **out of scope**: Topics, skills, or standards explicitly excluded from the learning graph or curriculum coverage.
+- **partial match**: A mapping relation indicating that two curriculum standards or learning nodes overlap in content but do not fully correspond.
+- **remember**: A foundational cognitive level where students recall or recognise previously learned facts, terms, or basic concepts.
+- **schooling year**: A formal grade or year group representing a student's stage of progression through school.
+- **sub-skill**: A granular component ability that contributes to mastering a broader skill or learning objective in the graph.
+- **understand**: A cognitive level where students grasp the meaning of concepts well enough to explain, interpret, or summarise them in their own words.

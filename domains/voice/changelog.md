@@ -4,17 +4,25 @@ Every change as a named operation (spec G4), newest day first. The approving age
 named on each line (G1); Jonathan can reverse any of them.
 
 
+## 2026-12-02
+
+- **rename** `diarization` → `diarisation` (label and ID, before the term reached `main`;
+  "diarization" kept as an alias), at Jonathan's ask for British spellings. Breaking:
+  write "diarisation" for "diarization" in voice-research's own prose (product names such
+  as DiariZen and Nemotron 3 Diarization, quotes, and the strata-models role `diarize`
+  keep theirs). Decided by: Jonathan.
+
 ## 2026-12-01
 
-- **add** `diarization`, `speaker-identification`, `enrolment` and `active-speaker-detection`
+- **add** `diarisation`, `speaker-identification`, `enrolment` and `active-speaker-detection`
   (new "who-is-speaking" group, `candidate`), answering requests `issue-58` to `issue-61`
-  from voice-research's who-is-speaking pass (`6cb774a`). Spellings "diarization" and
-  "enrolment" added to the J8 label choices (item 12) for veto. Its two docs go on the
+  from voice-research's who-is-speaking pass (`6cb774a`). British spellings "diarisation" and
+  "enrolment" (J8 item 12, Jonathan 2026-12-02); "diarization" and "enrollment" are aliases. Its two docs go on the
   `area` facet's Unsorted list: no value fits, pending Jonathan's call on scope and a round.
   `map.md` links to `visual:recognition`, `visual:embedding` and `visual:identity-record`.
   Proposed by: Claude, weekly intake.
 - **redefine** (clarified, widened, non-breaking) `speaker-verifier`: scope names its use in
-  diarization and speaker identification; the item is sorted by its use, not the term.
+  diarisation and speaker identification; the item is sorted by its use, not the term.
   Answers `issue-62`. Proposed by: Claude, weekly intake.
 
 ## 2026-11-30

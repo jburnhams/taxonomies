@@ -1,0 +1,1 @@
+- **`everyday meaning clash`**: A misconception where a child's familiar everyday understanding of a word conflicts with its specific academic or subject-matter meaning.

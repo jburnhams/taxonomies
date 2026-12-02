@@ -1,0 +1,33 @@
+- **adult mediated**: An adult guides the learner through an activity.
+- **applied capability**: The learner can use what they know to carry out a task or solve a problem.
+- **big idea**: An overarching idea helps learners see how several topics fit together.
+- **breadth enrichment**: Learners explore related topics beyond the main curriculum.
+- **composition link**: This link shows how smaller ideas or skills fit together to make a larger one.
+- **conceptual**: Learners understand how ideas relate and why something works.
+- **confounder link**: This link flags another factor that could explain a learner’s success or difficulty on a task.
+- **cross-link**: This link connects related items in different branches of the learning graph.
+- **curriculum leaf**: This is an item at the end of a curriculum branch, with no smaller items beneath it.
+- **curriculum mapping**: Teachers identify where learning goals are taught, practised and assessed across the curriculum.
+- **depth enrichment**: Learners investigate a familiar topic in greater detail or tackle more complex questions about it.
+- **digital interactive**: Learners use a digital activity that responds to their choices or actions.
+- **disciplinary**: Learners use a subject’s characteristic ways of asking questions, weighing evidence and drawing conclusions.
+- **extended creation**: Learners develop and revise an original piece of work over several sessions.
+- **facilitation link**: This link shows that learning one thing makes another easier to learn.
+- **factual**: Learners know specific details such as names, dates or properties.
+- **hands-on practical**: Learners handle materials or equipment to carry out a task and observe what happens.
+- **metacognitive**: Learners plan, monitor and adjust how they learn.
+- **misconception link**: This link connects a learning goal to a mistaken idea learners commonly bring to it.
+- **official guidance**: A curriculum authority recommends what schools should teach or how they should teach it.
+- **parameter dimension**: This is one feature of a task that can vary, such as the size of the numbers in a calculation.
+- **prerequisite bridge**: An intermediate learning step closes the gap between what a learner knows and what a later task requires.
+- **procedural**: Learners know how to carry out a method or sequence of steps.
+- **progression level**: This marks a stage in the development of a learner’s knowledge or skill.
+- **representation**: This is a way to express an idea, such as showing a fraction on a number line.
+- **spiral link**: This link shows where learners revisit an earlier idea at a more advanced level.
+- **statutory core**: This is the curriculum content schools are legally required to teach.
+- **strand**: This is a major thread of learning that runs through a subject across year groups.
+- **strong prerequisite**: Learners need a firm grasp of this knowledge or skill before they can tackle a later goal.
+- **sub-strand**: This is a narrower thread of learning within a strand.
+- **sub-subject**: This is a distinct field within a broader school subject, such as chemistry within science.
+- **topic**: This is a focused area of study that groups related learning goals.
+- **transfer form**: This describes how learners apply something they have learned to a new task or setting.

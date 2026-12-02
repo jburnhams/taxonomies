@@ -54,10 +54,13 @@ whole repo; the curriculum and adaptive-learning areas get finer ones in stages 
 ### Subject (`subject`)
 
 - **Question**: Which subject is it about?
-- **Values**: `maths`, `literacy`, `oral-language`, `science`, `cross-subject`
+- **Values**: `maths`, `literacy`, `oral-language`, `science`, `computing`, `geography`, `history`, `music`, `art`, `design-technology`, `physical-education`, `cross-subject`
 - **Value notes**: `literacy` covers reading, phonics, spelling and writing; `oral-language` covers talk and
-  vocabulary; `cross-subject` is for items that hold for any subject (a spacing result, a privacy rule). It is
-  not a catch-all: it is used only when the item names no subject or several.
+  vocabulary; `computing`, `geography`, `history`, `music`, `art`, `design-technology` and `physical-education`
+  cover England's seven compulsory KS1 foundation subjects (added in Stage 2d, revalidated in
+  [`rounds/stage2d-round-1/results.md`](./rounds/stage2d-round-1/results.md)); `cross-subject` is for items
+  that hold for any subject (a spacing result, a privacy rule). It is not a catch-all: it is used only when
+  the item names no subject or several.
 - **Build sample**: cross-subject 35, maths 11, literacy 8, oral-language 4, science 2.
 
 ### Authority (`authority`)
@@ -109,3 +112,144 @@ As set A, but `authority` is replaced by `design` (`law-or-guidance`, `randomise
 Set A. Each facet answers a competency question (1: area, 2: authority, 3: population; subject sorts every
 curriculum question), every value occurred in the build sample, and none needs more than nine values. Set B's
 split is kept for stage 2 and 3 facets, and set C's `design` is a natural stage 3 facet.
+
+---
+
+## Stage 2: Curriculum facets (in use, 2026-12-01)
+
+Four facets for items inside our structured curriculum (`area = content`), adopted ahead of the curriculum JSON
+schemas so every schema enum maps 1:1 to an `approved` controlled vocabulary term in [`glossary.md`](./glossary.md).
+Stage 2 round 1 passed J23 on all four facets (Fleiss' κ 0.82–1.00; OpenAI–Gemini Cohen's κ 0.85–1.00; 0 Unsorted;
+T9 94%; see [`rounds/stage2-round-1/results.md`](./rounds/stage2-round-1/results.md)).
+
+### Inclusion role (`inclusion-role`)
+
+- **Question**: Why is this node in our curriculum?
+- **Principle**: the provenance role of a concept or skill relative to England's statutory curriculum (competency question 15). Extended to 6 values in Stage 2e (`optional-track` added to separate opt-in learner/family tracks from general `breadth-enrichment`; revalidated in [`rounds/stage2e-round-1/results.md`](./rounds/stage2e-round-1/results.md)).
+- **Values**: `statutory-core`, `official-guidance`, `depth-enrichment`, `breadth-enrichment`, `prerequisite-bridge`, `optional-track`
+- **Value notes**:
+  - `statutory-core`: required by England's statutory National Curriculum or EYFS framework.
+  - `official-guidance`: recommended by official England guidance (DfE Ready-to-Progress, Development Matters, Reading/Writing Frameworks, NCETM).
+  - `depth-enrichment`: added from mastery, disciplinary or international sources to deepen understanding at a level.
+  - `breadth-enrichment`: added from outside England's statutory programme at that level to widen general subject coverage for all learners.
+  - `prerequisite-bridge`: added to make an implicit conceptual step explicit between statutory objectives.
+  - `optional-track`: belongs to an opt-in, learner- or family-specific curriculum track (such as a specific heritage/additional language or denominational RE programme) enabled only when selected.
+
+### Knowledge form (`knowledge-form`)
+
+- **Question**: What form of knowledge does this node represent?
+- **Principle**: the epistemological nature of what is learned, grounded in England NC 2026 draft (substantive vs disciplinary, learning how to learn) and Anderson & Krathwohl (competency question 16).
+- **Values**: `factual`, `conceptual`, `procedural`, `disciplinary`, `metacognitive`
+- **Value notes**:
+  - `factual`: discrete facts, terminology, symbols and conventions recalled directly.
+  - `conceptual`: relationships, structures, classifications, models and explanatory principles.
+  - `procedural`: methods, algorithms, routines and techniques for carrying out a task.
+  - `disciplinary`: subject-specific ways of establishing claims, investigating, reasoning or creating.
+  - `metacognitive`: knowledge and regulation of how one learns, remembers, plans and monitors.
+
+### Relation (`relation`)
+
+- **Question**: How does one curriculum node connect to another?
+- **Principle**: the directed semantic relationship carried by a graph edge, grounded in `spec-v0.1.md` §3, 1EdTech CASE 1.1, Harlen's Big Ideas and Oak threads (competency question 17).
+- **Values**: `prerequisite-strong`, `facilitates`, `part-of`, `spirals-into`, `cross-link`, `confounded-by`, `misconception-of`
+- **Value notes**:
+  - `prerequisite-strong`: normally necessary before the target node; must be acyclic.
+  - `facilitates`: helpful preparation that supports but does not block the target node.
+  - `part-of`: taxonomic composition inside a parent grouping; makes no prerequisite claim.
+  - `spirals-into`: longitudinal deepening of the same big idea at a higher progression level.
+  - `cross-link`: meaningful lateral connection across strands or subjects.
+  - `confounded-by`: another skill or modality that can mask or distort evidence of this node.
+  - `misconception-of`: links a named misconception to the concept or skill it distorts.
+
+### Teachability (`teachability`)
+
+- **Question**: How can this node be taught and observed?
+- **Principle**: the primary medium required to teach and gather valid evidence for a curriculum node, separating interactive software tasks from practical enquiry and adult dialogue (competency question 18).
+- **Values**: `digital-interactive`, `hands-on-practical`, `adult-mediated`, `extended-creation`
+- **Value notes**:
+  - `digital-interactive`: can be practised and observed through self-contained interactive software tasks.
+  - `hands-on-practical`: requires physical manipulatives, apparatus, fieldwork, making or first-hand enquiry.
+  - `adult-mediated`: requires spoken dialogue, explanation, debate or judgement with a grown-up or peer.
+  - `extended-creation`: requires sustained open-ended writing, design, performance or multi-stage project work.
+
+---
+
+## Stage 2b: Extended curriculum & mapping facets (in use, 2026-12-01)
+
+Four facets promoted from `learning-research/curriculum/schema/` pending enums so every schema enum is governed by `taxonomies` with zero homonym collisions against Stage 1. Stage 2b round 1 passed J23 with 100% unanimous agreement (Fleiss' κ = 1.00 on all four facets; T9 92% / 22 of 24; [`rounds/stage2b-round-1/results.md`](./rounds/stage2b-round-1/results.md)).
+
+### Cognitive demand (`cognitive-demand`)
+
+- **Question**: What level of cognitive processing does this node demand?
+- **Principle**: Anderson & Krathwohl's (2001) revised cognitive process dimension.
+- **Values**: `remember`, `understand`, `apply`, `analyse`, `evaluate`, `create`
+- **Value notes**:
+  - `remember`: retrieve facts, symbols or conventions from memory.
+  - `understand`: construct meaning, classify, compare, summarise or explain.
+  - `apply`: execute a procedure, method or model in a situation.
+  - `analyse`: break into parts, distinguish structure, infer or relate evidence.
+  - `evaluate`: judge reliability, suitability or validity against criteria.
+  - `create`: plan, design or compose an original product, text or investigation.
+
+### Alignment (`alignment`)
+
+- **Question**: How closely does an external curriculum objective match the mapped canonical nodes?
+- **Principle**: degree and direction of semantic alignment in `curriculum-mapping` files (Schema.org `AlignmentObject` / 1EdTech CASE 1.1).
+- **Values**: `exact-match`, `partial-match`, `broader-than`, `narrower-than`, `enrichment-source`, `out-of-scope`
+- **Value notes**:
+  - `exact-match`: the external objective matches the mapped canonical node(s) in scope and demand.
+  - `partial-match`: the external objective overlaps the mapped canonical node(s) while also adding requirements outside them (neither a strict subset nor a strict superset).
+  - `broader-than`: the external objective is a strict superset that covers all of the mapped canonical node(s) and extends beyond them.
+  - `narrower-than`: the external objective is a strict subset that covers only part of the mapped canonical node(s) with nothing outside them.
+  - `enrichment-source`: cited as depth or breadth enrichment from another jurisdiction or mastery source.
+  - `out-of-scope`: recorded for completeness but deliberately not mapped to canonical nodes.
+
+### Applied theme (`applied-theme`)
+
+- **Question**: Which cross-cutting applied capability theme does this node develop?
+- **Principle**: England NC 2026 draft framework cross-curricular themes (pp. 13–20, Tables 1–2).
+- **Values**: `digital-ai-literacy`, `financial-literacy`, `media-literacy`, `learning-how-to-learn`, `oracy`, `numeracy-across-curriculum`
+
+### Framework role (`framework-role`)
+
+- **Question**: What role does this mapped external framework play?
+- **Principle**: separates statutory national curricula from non-binding official/intergovernmental guidance, independent pedagogical/published curricula, test specifications and app content packs (avoiding homonyms with Stage 1 `guidance` and `assessment`). Revalidated with 5 values in [`rounds/stage2c-round-1/results.md`](./rounds/stage2c-round-1/results.md) (Fleiss' κ = 1.00 across 30 items).
+- **Values**: `national-curriculum`, `guidance-framework`, `independent-curriculum`, `assessment-framework`, `app-content`
+- **Value notes**:
+  - `national-curriculum`: statutory national or state programme of study (England NC, EYFS, Singapore Primary, Australia v9, Japan Course of Study).
+  - `guidance-framework`: non-binding official, professional or intergovernmental standards and progression benchmarks (DfE Ready-to-Progress, Development Matters, Scotland CfE Benchmarks, US Common Core, US NGSS, UNESCO GPF).
+  - `independent-curriculum`: complete non-national pedagogical or published curriculum with its own scope and sequence (Montessori Foundation, Waldorf/Steiner, IB PYP, Beast Academy).
+  - `assessment-framework`: national or international test, screening check or sampling blueprint (Phonics Screening Check, MTC, SATs, TIMSS, PIRLS).
+  - `app-content`: interactive learning product's pack or lesson catalogue (Flashtap TOML packs, Oak National Academy sequences).
+
+---
+
+## Stage 3: Exercise & task-design facets (2026-12-02)
+
+Two facets governing the exercise layer (`exercises/` in `learning-research`), cleanly separating curriculum content (`curriculum/`), implementation-agnostic task blueprints (`exercise` / `exercise-variant`), and concrete software or physical builds (`exercise-implementation`). Validated in [`rounds/stage3-round-1/results.md`](./rounds/stage3-round-1/results.md).
+
+### Pedagogical purpose (`pedagogical-purpose`)
+
+- **Question**: Why is the learner doing this exercise?
+- **Principle**: the primary instructional role an exercise plays in the learning cycle, distinguishing discovery, scaffolded acquisition, automaticity, transfer, misconception diagnosis and open-ended creation.
+- **Values**: `exploration`, `guided-practice`, `fluency-retrieval`, `transfer-application`, `diagnostic-probe`, `creative-expression`
+- **Value notes**:
+  - `exploration`: open-ended discovery, manipulation or inquiry to build intuition before formal instruction.
+  - `guided-practice`: scaffolded practice with hints, models or step-by-step support while acquiring a new skill.
+  - `fluency-retrieval`: rapid recall, spaced retrieval or speeded practice to consolidate automaticity on an acquired skill.
+  - `transfer-application`: applying learned skills in novel, mixed, contextual or real-world problem situations.
+  - `diagnostic-probe`: targeted check designed to surface a specific misconception or boundary error.
+  - `creative-expression`: open-ended making, composing, performing or authoring where the learner creates an original work.
+
+### Scoring mode (`scoring-mode`)
+
+- **Question**: How is evidence of the learner's performance judged?
+- **Principle**: the evaluation mechanism that turns a learner's interaction into evidence (or deliberately records no right/wrong score).
+- **Values**: `exact-auto`, `tolerance-auto`, `ai-rubric`, `adult-observed`, `self-assessed`, `unscored-exploratory`
+- **Value notes**:
+  - `exact-auto`: software checks the response deterministically against an exact target answer or finite set of valid answers.
+  - `tolerance-auto`: software scores a continuous, spatial, acoustic or motor response within a defined numeric, spatial or timing tolerance.
+  - `ai-rubric`: an AI model evaluates an open-ended spoken, written, drawn or conversational response against explicit rubric criteria.
+  - `adult-observed`: a parent, teacher or practitioner observes and judges performance directly in person or via playback.
+  - `self-assessed`: the learner checks or reflects on their own work against a model, checklist or criteria.
+  - `unscored-exploratory`: no right/wrong score is recorded; engagement, creation or open discovery is the goal.

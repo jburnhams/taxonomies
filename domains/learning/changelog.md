@@ -1,5 +1,51 @@
 # Learning taxonomy: changelog
 
+## 2026-12-02
+
+**Adopt stage 3 (exercise-layer terms + `pedagogical-purpose` and `scoring-mode` facets) after round 1 (branch `learning-stage3-exercises`).** Cleanly separates curriculum content (`curriculum/`), implementation-agnostic task blueprints (`exercise`, `exercise-variant`, `platform-capability`), and concrete software or physical builds (`exercise-implementation`).
+- `facets.md`, `glossary.md`: added 4 exercise-layer terms and 2 new 6-value facets (`pedagogical-purpose`: `exploration`, `guided-practice`, `fluency-retrieval`, `transfer-application`, `diagnostic-probe`, `creative-expression`; `scoring-mode`: `exact-auto`, `tolerance-auto`, `ai-rubric`, `adult-observed`, `self-assessed`, `unscored-exploratory`) -> **145 approved terms total**.
+- `rounds/stage3-round-1/` **new**: **30 fresh unseen zero-leakage items** (5 per value on BOTH facets simultaneously), shuffled prompts (`make_prompts.py`), 3-family independent ratings (Claude CLI, OpenAI Codex `gpt-6.2-sol`, Gemini subagent), scored directly via `tools/kappa.py` (**30/30 = 100% unanimous, Fleiss' κ = 1.00 on both facets**), T9 fresh-reader name test (`name-test/`, **16/16 = 100%**), and `results.md`.
+- T1–T6 (`python3 tools/check_domain.py domains/learning`): 145 terms checked, clean except known `maths` T3.
+
+**Adopt stage 2e (`inclusion-role` extension with `optional-track` + 5 broader whole-child learning domain terms) after round 1 (branch `learning-stage2e-optional-tracks-and-domains`).** Separates opt-in learner/family curriculum pathways (such as Irish `Gaeilge` L2 for English-L1 learners and Catholic RE) from general `breadth-enrichment`, and governs the 5 broader whole-child learning domains added to `learning-research` while preserving T6's 12-value cap on Stage 1 `subject`.
+- `facets.md`, `glossary.md`: added `optional-track` as a 6th value on `inclusion-role` (tightening `breadth-enrichment` and `prerequisite-bridge` scopes) and added 5 approved broader-domain terms (`psed`, `religious-education`, `additional-language`, `drama`, `practical-life`) -> **129 approved terms total**.
+- `rounds/stage2e-round-1/` **new**: **30 fresh unseen held-out items** (5 per value across all 6 `inclusion-role` values satisfying T8 and J34/M9, zero overlap with `stage2-round-1` or `glossary.md`), shuffled prompts, 3-family independent ratings (Claude CLI, OpenAI Codex `gpt-6.2-sol`, Gemini independent subagent), T9 fresh-reader name test (`name-test/`, **6/6 = 100%** across OpenAI & Gemini), and `results.md` (**30/30 = 100% unanimous, Fleiss' κ = 1.00, 0 Unsorted / 0 splits**).
+- T1–T6 (`python3 tools/check_domain.py domains/learning`): 129 terms checked, clean except known `maths` T3.
+
+**Adopt stage 2d (extend `subject` facet with all 7 KS1 foundation subjects) after round 1 (branch `learning-stage2d-foundation-subjects`).** Extends the Stage 1 `subject` facet from 5 to 12 values (at T6's 12-value cap) to govern England's compulsory KS1 foundation subjects in `learning-research` (`computing`, `geography`, `history`, `music`, `art`, `design-technology`, `physical-education`; T3-clean labels with `art and design` / `design and technology` kept as aliases).
+- `facets.md`, `glossary.md`: added 7 approved `subject` values and tightened `science` scope to exclude the named foundation subjects -> **123 approved terms total**.
+- `rounds/stage2d-round-1/` **new**: **50 fresh unseen held-out items** (5 per new value satisfying J34/M9 + 3 per existing Stage 1 value, zero overlap with Stage 1 or `glossary.md`), shuffled prompts, 3-family independent ratings (Claude CLI, OpenAI Codex `gpt-6.2-sol`, Gemini independent subagent), T9 fresh-reader name test (`name-test/`, **7/7 = 100%** across OpenAI & Gemini), and `results.md` (**50/50 = 100% unanimous, Fleiss' κ = 1.00, 0 Unsorted / 0 splits**).
+- T1–T6 (`python3 tools/check_domain.py domains/learning`): 123 terms checked, clean except known `maths` T3.
+
+**Adopt stage 2c (`framework-role` extension + 4 curriculum-architecture/literacy terms) after round 1 (branch `learning-stage2c-independent-curriculum`).** Separates complete non-national pedagogical/published curricula (Montessori, Waldorf/Steiner, IB PYP, Beast Academy, Cambridge Primary) from official/intergovernmental advisory guidance, and promotes 4 high-warrant terms surfaced by `learning-research` KS1 English/Science & `harvest_terms.py`.
+- `facets.md`, `glossary.md`: added `independent-curriculum` as a 5th value on `framework-role` (and sharpened `guidance-framework` scope/near-miss), plus 4 approved glossary entries (`parameter-scope` relabelled to `objective parameter bound` after T9, `everyday-conflict` relabelled to `everyday meaning clash` after T9, `phoneme-manipulation`, `morphology`) -> **116 approved terms total**.
+- `rounds/stage2c-round-1/` **new**: **30 fresh held-out items** (zero overlap with `stage2b-round-1`) across all 5 `framework-role` values (6 per value), shuffled prompts, 3-family independent ratings (Claude CLI, OpenAI Codex `gpt-6.2-sol`, Gemini independent subagent), T9 fresh-reader name test (`name-test/`, 3/5 initial -> `parameter scope` relabelled to `objective parameter bound` and `everyday conflict` relabelled to `everyday meaning clash`, both retested 2/2 pass -> **5/5 = 100%**), and `results.md` (**100% unanimous, Fleiss' κ = 1.00, 0 Unsorted / 0 splits**).
+- T1–T6 (`python3 tools/check_domain.py domains/learning`): 116 terms checked, clean except known `maths` T3.
+
+## 2026-12-01
+
+**Adopt stage 2b (extended curriculum & mapping facets) after rounds 1–2 (branch `curriculum-stage-2b`).** Promoted all 4 pending curriculum JSON schema enums into `domains/learning` (fixing Stage 1 homonyms `guidance` -> `guidance-framework` and `assessment` -> `assessment-framework`) and ran 3-family J23 agreement + 24-label T9 name test.
+- `facets.md`, `glossary.md`: added 4 facets (`cognitive-demand`, `alignment`, `applied-theme`, `framework-role`; 22 values) and approved all 24 candidates (including `sub-skill` and `schooling-year`) -> **111 approved terms total**.
+- `rounds/stage2b-round-1/` **new**: 110 items across 4 facets, shuffled prompts, raw replies, CSVs, T9 name test, and `results.md` (Fleiss' κ **1.00** on `cognitive-demand`, `applied-theme`, `framework-role`; OpenAI–Gemini κ **1.00**; T9 **22/24 = 92%** after rescoring directional reversals on `broader alignment` / `narrower alignment`).
+- `rounds/stage2b-round-2/` **new**: follow-up 3-family agreement test revalidating `alignment` after tightening the `partial-match` vs `narrower-than` boundary (strict subset -> `narrower-than`, strict superset -> `broader-than`, non-nested overlap -> `partial-match`): 32 items, 97% unanimous, Fleiss' κ **0.97**, OpenAI–Gemini κ **0.96**, 0 Unsorted / 0 splits (`a07` and `a10` unanimously shifted to `narrower-than`).
+- T1–T6 (`python3 tools/check_domain.py domains/learning`): 111 terms checked, clean except known `maths` T3.
+
+**Add `sub-skill` and `schooling-year` (`candidate`) for deeper cross-country & lesson-level comparison (branch `curriculum-stage-2`).** Jonathan asked for a deeper canonical tree so different countries' curricula can be equated objectively (e.g. Singapore P1–P2 vs England KS1) and lesson-level Flashtap gaps computed deterministically.
+- `glossary.md`: added `sub-skill` and `schooling-year` as `candidate` terms (89 terms checked; T1–T6 clean except known `maths` T3).
+
+**Adopt stage 2 (curriculum) after round 1 (branch `curriculum-stage-2`).** Ran full three-family J23 agreement test (Claude Opus 5.5, OpenAI `gpt-6.2-astra`, Gemini 4 Neon) on 35 curriculum nodes and 35 curriculum edges, plus T9 name test on all 33 stage 2 labels (two non-Claude readers).
+- `rounds/stage2-round-1/` **new**: `nodes-items.csv`, `edges-items.csv`, `make_prompts.py`, shuffled per-rater prompts, raw replies, extracted CSVs, `name-test/` guesses, and `results.md`.
+- **Agreement (T8 / J23)**: all four facets passed on round 1 with 0 Unsorted and 0 three-way splits — `inclusion-role` Fleiss' κ 1.00 (O-G 1.00), `knowledge-form` 0.88 (O-G 0.85), `teachability` 0.82 (O-G 0.87), `relation` 1.00 (O-G 1.00).
+- **Name test (T9)**: 31/33 (94%) passed. Both readers read `curriculum leaf` as a tree leaf node rather than a linked prose document -> **relabelled** `curriculum leaf` to `node note` (ID `curriculum-leaf` unchanged; `curriculum leaf, prose leaf` kept as aliases).
+- **adopt** stage 2 (step 10, spec G1 / J8, subject to Jonathan veto): all 33 stage 2 entries in `glossary.md` moved to `approved` (87 total approved terms); `scope.md` and `facets.md` updated to `in use`.
+- T1–T6 check (`python3 tools/check_domain.py domains/learning`): 87 terms checked, clean except the known `maths` T3 mass-noun flag.
+
+**Start stage 2 (curriculum): frame, facets and candidate glossary (branch `curriculum-stage-2`).** Jonathan asked to progress the taxonomy ahead of our structured curriculum JSON schemas, incorporating England NC 2026 draft, Oak Curriculum API, 1EdTech CASE 1.1 and Schema.org `LearningResource` / `AlignmentObject`.
+- `scope.md`: marked stage 2 (`Curriculum`) `in progress`, recorded newly read external standards in Step 0, and added stage 2 competency questions 14–20.
+- `facets.md`: added four candidate stage 2 curriculum facets (`inclusion-role`, `knowledge-form`, `relation`, `teachability`; 21 values total).
+- `glossary.md`: added 33 `candidate` entries (21 facet values + 12 structural terms: `sub-subject`, `strand`, `sub-strand`, `big-idea`, `topic`, `progression-level`, `curriculum-mapping`, `curriculum-leaf`, `applied-capability`, `representation`, `transfer-form`, `parameter-dimension`).
+- T1–T6 check (`python3 tools/check_domain.py domains/learning`): 87 terms checked, clean except the known `maths` T3 mass-noun flag.
+
 ## 2026-11-30
 
 **Adopt stage 1 (branch `claude/project-thread-s4pqve`, PR #47).** Jonathan chose to adopt on 2026-11-30.

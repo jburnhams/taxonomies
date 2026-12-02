@@ -183,7 +183,7 @@ learning-research (private) at `d6e1959`.
 ### science (`science`)
 
 - **Definition**: Science is a subject that covers the natural world and how it is studied.
-- **Scope**: Includes KS1 science, understanding the world in the EYFS and later subjects not yet named. Excludes maths and literacy.
+- **Scope**: Includes KS1–KS2 biology, chemistry, physics and working scientifically, and understanding the natural world in the EYFS. Excludes maths, literacy and the foundation subjects (`computing`, `geography`, `history`, `music`, `art`, `design-technology`, `physical-education`).
 - **Aliases**: understanding the world
 - **Example**: [curriculum-beyond-core.md](https://github.com/jburnhams/learning-research/blob/d6e1959/curriculum-beyond-core.md).
 - **Near miss**: Sorting animals by kind in a game: `science` content practised through a sort mechanic.
@@ -192,6 +192,97 @@ learning-research (private) at `d6e1959`.
 - **Status**: approved
 - **Warrant**: science 90+; agenda C10
 - **History**: 2026-11-29 added (facet set A chosen by Jonathan). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
+
+### computing (`computing`)
+
+- **Definition**: Computing is a subject value for items about computer science, algorithms, programming, information technology and digital literacy.
+- **Scope**: Covers algorithms, creating and debugging programs, logical prediction of program behaviour, creating and organising digital content, recognising everyday uses of IT and online safety. Excludes cross-curricular digital literacy inside another subject (`digital-ai-literacy` applied theme) and physical making (`design-technology`).
+- **Aliases**: ICT
+- **Example**: England NC KS1 Computing: understanding algorithms as precise instructions and debugging simple programs (`PRIMARY_national_curriculum.txt`, p. 178).
+- **Near miss**: Using an adaptive maths tablet app to practise number bonds: the subject being learned is `maths`, not `computing`.
+- **Kind**: thing
+- **Facet**: `subject`
+- **Status**: approved
+- **Warrant**: England NC 2013 Primary Computing (p. 178); `learning-research/curriculum/subjects/computing/`
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 50 unseen items with 5 per new value and T9 2/2; subject to Jonathan veto).
+
+### geography (`geography`)
+
+- **Definition**: Geography is a subject value for items about places, locations, physical and human environments, maps and fieldwork.
+- **Scope**: Covers locational knowledge (continents, oceans, countries, capitals), place comparisons, weather and climate zones, physical and human landscape vocabulary, compass directions, maps, keys and geographical fieldwork. Excludes causal Earth-and-Sun physics (`science`) and past-time chronology (`history`).
+- **Aliases**: geographical studies
+- **Example**: England NC KS1 Geography: naming the seven continents and five oceans and using simple compass directions (`PRIMARY_national_curriculum.txt`, pp. 184–185).
+- **Near miss**: Investigating why day length changes across the four seasons: a natural-science phenomenon (`science`), whereas comparing hot and cold regions near the Equator and Poles is `geography`.
+- **Kind**: thing
+- **Facet**: `subject`
+- **Status**: approved
+- **Warrant**: England NC 2013 Primary Geography (pp. 184–185); `learning-research/curriculum/subjects/geography/`
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 50 unseen items with 5 per new value and T9 2/2; subject to Jonathan veto).
+
+### history (`history`)
+
+- **Definition**: History is a subject value for items about the past, chronology, historical enquiry, continuity and change, and significant people or events.
+- **Scope**: Covers chronological awareness, changes within and beyond living memory, significant national and global events, significant historical individuals, local heritage and using stories and sources to understand how the past is represented. Excludes spatial place studies (`geography`) and fictional storytelling (`literacy`).
+- **Aliases**: school history
+- **Example**: England NC KS1 History: studying events beyond living memory such as the Great Fire of London (`PRIMARY_national_curriculum.txt`, pp. 188–189).
+- **Near miss**: Reading a fictional story set in a castle to practise inference: that is reading comprehension (`literacy`), not `history`.
+- **Kind**: thing
+- **Facet**: `subject`
+- **Status**: approved
+- **Warrant**: England NC 2013 Primary History (pp. 188–189); `learning-research/curriculum/subjects/history/`
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 50 unseen items with 5 per new value and T9 2/2; subject to Jonathan veto).
+
+### music (`music`)
+
+- **Definition**: Music is a subject value for items about singing, playing instruments, listening, composing and musical elements.
+- **Scope**: Covers expressive singing, playing tuned and untuned instruments, listening with concentration to live and recorded music, and experimenting with pitch, duration, dynamics, tempo, timbre, texture and structure. Excludes the physics of sound waves (`science`) and dance movement (`physical-education`).
+- **Aliases**: musical education
+- **Example**: England NC KS1 Music: using voices expressively and experimenting with sounds using the inter-related dimensions of music (`PRIMARY_national_curriculum.txt`, p. 196).
+- **Near miss**: Investigating how vibrating strings produce sound waves: that is `science`, not `music`.
+- **Kind**: thing
+- **Facet**: `subject`
+- **Status**: approved
+- **Warrant**: England NC 2013 Primary Music (p. 196)
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 50 unseen items with 5 per new value and T9 2/2; subject to Jonathan veto).
+
+### art (`art`)
+
+- **Definition**: Art is a subject value for items about visual drawing, painting, sculpture, craft and studying artists and designers.
+- **Scope**: Covers using materials creatively to design and make visual works, developing techniques in colour, pattern, texture, line, shape, form and space, and learning about the work of artists, craft makers and designers. Excludes functional engineered products and mechanisms (`design-technology`).
+- **Aliases**: art and design, visual art
+- **Example**: England NC KS1 Art and design: developing drawing, painting and sculpture techniques in colour, pattern and texture (`PRIMARY_national_curriculum.txt`, p. 176).
+- **Near miss**: Designing and building a wheeled vehicle with an axle to carry a load: functional engineering belongs to `design-technology`, not `art`.
+- **Kind**: thing
+- **Facet**: `subject`
+- **Status**: approved
+- **Warrant**: England NC 2013 Primary Art and design (p. 176)
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 50 unseen items with 5 per new value and T9 2/2; subject to Jonathan veto).
+
+### design technology (`design-technology`)
+
+- **Definition**: Design technology is a subject value for items about designing, making and evaluating purposeful functional products, structures, mechanisms and food preparation.
+- **Scope**: Covers iterative design criteria, selecting tools and materials to make functional prototypes, evaluating against criteria, building stronger/stiffer structures, exploring mechanisms (levers, sliders, wheels, axles) and cooking and nutrition. Excludes expressive visual artwork (`art`) and software programming (`computing`).
+- **Aliases**: design and technology, D&T
+- **Example**: England NC KS1 Design and technology: exploring levers, sliders, wheels and axles and preparing simple healthy dishes (`PRIMARY_national_curriculum.txt`, pp. 180–183).
+- **Near miss**: Painting a still-life bowl of fruit to study colour and texture: visual expression belongs to `art`, not `design-technology`.
+- **Kind**: thing
+- **Facet**: `subject`
+- **Status**: approved
+- **Warrant**: England NC 2013 Primary Design and technology (pp. 180–183)
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 50 unseen items with 5 per new value and T9 2/2; subject to Jonathan veto).
+
+### physical education (`physical-education`)
+
+- **Definition**: Physical education is a subject value for items about physical movement skills, games, gymnastics, dance, athletics and physical fitness.
+- **Scope**: Covers mastering fundamental movement skills (running, jumping, throwing, catching, balance, agility, coordination), participating in team games with simple tactics and performing dances using simple movement patterns. Excludes biological study of human organs or hygiene (`science`).
+- **Aliases**: PE
+- **Example**: England NC KS1 Physical education: developing balance, agility and coordination and participating in simple team games (`PRIMARY_national_curriculum.txt`, p. 198).
+- **Near miss**: Naming parts of the human body and explaining why exercise keeps the heart healthy: biological knowledge belongs to `science`, not `physical-education`.
+- **Kind**: thing
+- **Facet**: `subject`
+- **Status**: approved
+- **Warrant**: England NC 2013 Primary Physical education (p. 198)
+- **History**: 2026-12-02 added and approved (stage 2d round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 50 unseen items with 5 per new value and T9 2/2; subject to Jonathan veto).
 
 ### cross-subject (`cross-subject`)
 
@@ -698,3 +789,1094 @@ learning-research (private) at `d6e1959`.
 - **Status**: approved
 - **Warrant**: frustrat- 9 / 7, bored 10 / 4 (thin: harvest); agenda L8; competency question 11
 - **History**: 2026-11-29 added for T10 (competency question 11). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
+
+---
+
+## Stage 2: Inclusion role values (`inclusion-role`)
+
+### statutory core (`statutory-core`)
+
+- **Definition**: Statutory core is an inclusion role for a curriculum node required by England's statutory National Curriculum or EYFS framework.
+- **Scope**: Includes every concept or skill that directly satisfies a statutory requirement in England's EYFS or National Curriculum programmes of study. Excludes advisory guidance (`official-guidance`) and international additions (`depth-enrichment`, `breadth-enrichment`).
+- **Aliases**: statutory requirement, nc statutory
+- **Example**: KS1 number bonds to 20 from `england-nc-maths`.
+- **Near miss**: A DfE Ready-to-Progress criterion: official DfE publication, but advisory rather than law, so `official-guidance`.
+- **Kind**: role
+- **Facet**: `inclusion-role`
+- **Status**: approved
+- **Warrant**: England NC 2013 & 2026 draft framework (statutory content); learning-research C1
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### official guidance (`official-guidance`)
+
+- **Definition**: Official guidance is an inclusion role for a curriculum node drawn from advisory England frameworks published by DfE or NCETM.
+- **Scope**: Includes Ready-to-Progress criteria, Development Matters, Birth to 5 Matters, the Reading and Writing Frameworks, and NCETM progression materials. Excludes statutory law (`statutory-core`) and international enrichment (`depth-enrichment`).
+- **Aliases**: advisory curriculum guidance, dfe guidance
+- **Example**: Ready-to-Progress criterion `1NPV-1` from `england-maths-guidance-ks1-ks2`.
+- **Near miss**: A statutory Year 1 programme statement: legally required, so `statutory-core`.
+- **Kind**: role
+- **Facet**: `inclusion-role`
+- **Status**: approved
+- **Warrant**: England NC 2026 draft p. 9 (non-statutory guidance); `england-maths-guidance-ks1-ks2`; NCETM
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### depth enrichment (`depth-enrichment`)
+
+- **Definition**: Depth enrichment is an inclusion role for a curriculum node added from mastery, disciplinary or international sources to deepen understanding of a topic already at that level.
+- **Scope**: Includes representations, heuristics, structural variation and disciplinary reasoning (such as Singapore bar models, relational equals sign, or Harlen's explanatory models) that deepen an existing England topic. Excludes wholly new topics absent at that level (`breadth-enrichment`).
+- **Aliases**: enrichment depth, mastery depth
+- **Example**: Using the Singapore bar model to represent missing-part word problems at KS1.
+- **Near miss**: Introducing early forces (push and pull) before England Year 3: adds a new topic at that level rather than deepening an existing one, so `breadth-enrichment`.
+- **Kind**: role
+- **Facet**: `inclusion-role`
+- **Status**: approved
+- **Warrant**: Singapore primary maths 2021; NCETM five big ideas; Harlen 2010
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### breadth enrichment (`breadth-enrichment`)
+
+- **Definition**: Breadth enrichment is an inclusion role for a curriculum node added from outside England's statutory programme at that level to widen general subject coverage for all learners.
+- **Scope**: Includes topics introduced earlier in other jurisdictions (such as push and pull in Scotland Early level or US NGSS kindergarten) and cross-cutting themes (such as early financial or AI literacy) offered across general learners. Excludes deeper treatments of a topic already present (`depth-enrichment`), implicit prerequisite steps (`prerequisite-bridge`), and opt-in learner- or family-specific tracks (`optional-track`).
+- **Aliases**: enrichment breadth
+- **Example**: Grouping pushes and pulls at L1 (from Scotland Early level and US NGSS K, ahead of England Year 3).
+- **Near miss**: A selectable Catholic RE or heritage-language track enabled only for learners who opt in: that is `optional-track`, not `breadth-enrichment`.
+- **Kind**: role
+- **Facet**: `inclusion-role`
+- **Status**: approved
+- **Warrant**: learning-research C3, C11 (`curriculum-science.md`); England NC 2026 Table 2; Stage 2e boundary refinement
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto). 2026-12-02 scope refined in stage 2e to distinguish from `optional-track`.
+
+### prerequisite bridge (`prerequisite-bridge`)
+
+- **Definition**: Prerequisite bridge is an inclusion role for a curriculum node added to make an implicit foundational step explicit between statutory objectives.
+- **Scope**: Includes atomic developmental milestones identified by learning-trajectory research (such as cardinality via give-N or perceptual subitising to 4) that statutory curricula assume without naming separately. Excludes optional enrichment (`depth-enrichment`, `breadth-enrichment`) and opt-in tracks (`optional-track`).
+- **Aliases**: bridge skill, enabling step
+- **Example**: Give-N cardinality as an explicit node between one-to-one counting and addition (`curriculum-early-number.md`).
+- **Near miss**: An optional bar-model representation for addition: helpful depth rather than a missing prerequisite step, so `depth-enrichment`.
+- **Kind**: role
+- **Facet**: `inclusion-role`
+- **Status**: approved
+- **Warrant**: learning-research C4 (`curriculum-early-number.md`); Flashtap `spec-v0.1.md` §4
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### optional track (`optional-track`)
+
+- **Definition**: Optional track is an inclusion role for a curriculum node belonging to an opt-in, learner- or family-specific curriculum pathway enabled only when selected.
+- **Scope**: Includes denominational religious education pathways (such as Catholic RE), specific heritage or second-language tracks (such as Irish L2 for English-L1 learners), and other elective specialist modules toggled per learner. Excludes general enrichment offered across all learners (`breadth-enrichment`, `depth-enrichment`) and England statutory objectives (`statutory-core`).
+- **Aliases**: elective track, custom track
+- **Example**: Stage 1–2 Irish (`Gaeilge`, T2) oral and early-reading skills from Ireland's Primary Language Curriculum enabled as an opt-in pathway for English-L1 learners.
+- **Near miss**: General primary financial awareness (needs vs wants) added for all KS1 learners: not tied to an opt-in family/cultural pathway, so `breadth-enrichment`.
+- **Kind**: role
+- **Facet**: `inclusion-role`
+- **Status**: approved
+- **Warrant**: `learning-research/curriculum/subjects/languages/irish-l2/`, `learning-research/curriculum/subjects/religious-education/catholic/`
+- **History**: 2026-12-02 added and approved (stage 2e round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 2/2; subject to Jonathan veto).
+
+## Stage 2: Knowledge form values (`knowledge-form`)
+
+### factual (`factual`)
+
+- **Definition**: Factual is a knowledge form for discrete facts, terminology, symbols and conventions recalled directly.
+- **Scope**: Includes number bonds, grapheme-phoneme correspondences, vocabulary definitions, unit conversions and named classifications. Excludes explanatory models (`conceptual`) and multi-step routines (`procedural`).
+- **Aliases**: declarative fact
+- **Example**: Knowing that there are 60 minutes in an hour and 24 hours in a day.
+- **Near miss**: Knowing why living things need habitats: an explanatory relationship, so `conceptual`.
+- **Kind**: property
+- **Facet**: `knowledge-form`
+- **Status**: approved
+- **Warrant**: Anderson & Krathwohl 2001 (factual knowledge); England NC 2026 draft
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### conceptual (`conceptual`)
+
+- **Definition**: Conceptual is a knowledge form for relationships, structures, classifications, models and explanatory principles.
+- **Scope**: Includes cardinality, place-value structure, equivalence, animal classification principles, states of matter and food webs. Excludes isolated facts (`factual`) and step-by-step execution routines (`procedural`).
+- **Aliases**: substantive concept
+- **Example**: Understanding that the last number word reached when counting names the total quantity of the set.
+- **Near miss**: Executing column subtraction step by step: a method rather than a model, so `procedural`.
+- **Kind**: property
+- **Facet**: `knowledge-form`
+- **Status**: approved
+- **Warrant**: Anderson & Krathwohl 2001 (conceptual knowledge); England NC 2026 draft p. 8 (substantive knowledge)
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### procedural (`procedural`)
+
+- **Definition**: Procedural is a knowledge form for methods, algorithms, routines and techniques used to carry out a task.
+- **Scope**: Includes blending phonemes to decode a word, counting objects with one-to-one correspondence, column arithmetic, measuring with a ruler and reading a clock face. Excludes disciplinary argument or enquiry (`disciplinary`).
+- **Aliases**: procedural skill
+- **Example**: Blending adjacent phonemes sequentially to decode a CVC word.
+- **Near miss**: Designing a fair test to compare materials: subject-specific enquiry, so `disciplinary`.
+- **Kind**: property
+- **Facet**: `knowledge-form`
+- **Status**: approved
+- **Warrant**: Anderson & Krathwohl 2001 (procedural knowledge); OECD Learning Compass 2030
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### disciplinary (`disciplinary`)
+
+- **Definition**: Disciplinary is a knowledge form for subject-specific ways of establishing claims, investigating, reasoning or creating.
+- **Scope**: Includes working scientifically (fair testing, controlling variables, interpreting secondary data), mathematical proof and justification, historical source evaluation and geographical fieldwork. Excludes routine execution (`procedural`) and domain models (`conceptual`).
+- **Aliases**: disciplinary knowledge
+- **Example**: Evaluating whether a scientific conclusion is supported by observed evidence (`england-nc-science`).
+- **Near miss**: Sorting pictures of animals into mammals and birds: tests substantive classification (`conceptual`), not scientific enquiry (Ofsted science review).
+- **Kind**: property
+- **Facet**: `knowledge-form`
+- **Status**: approved
+- **Warrant**: England NC 2026 draft pp. 8–9, 20; Ofsted research reviews (science, history, geography)
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### metacognitive (`metacognitive`)
+
+- **Definition**: Metacognitive is a knowledge form for understanding and regulating how one learns, remembers, plans and monitors progress.
+- **Scope**: Includes England NC 2026 Table 1 (*learning how to learn*): understanding spaced recall, working memory limits, habit formation, strategy selection and evaluating one's own thinking. Excludes subject-specific reasoning (`disciplinary`).
+- **Aliases**: learning how to learn, self-regulation knowledge
+- **Example**: Knowing that regular recall strengthens long-term memory even after a skill feels mastered (England NC 2026 draft Table 1).
+- **Near miss**: Checking an arithmetic answer by inverse operation: subject-specific mathematical checking (`procedural` or `disciplinary`).
+- **Kind**: property
+- **Facet**: `knowledge-form`
+- **Status**: approved
+- **Warrant**: England NC 2026 draft pp. 16–17 (Table 1); Anderson & Krathwohl 2001; EEF metacognition
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+## Stage 2: Relation values (`relation`)
+
+### strong prerequisite (`prerequisite-strong`)
+
+- **Definition**: Strong prerequisite is a relation indicating that mastery of the source node is normally necessary before learning the target node.
+- **Scope**: Directed edge (`from` prerequisite `to` dependent node) backed by empirical progression or conceptual necessity; the subgraph of strong prerequisite edges must be acyclic. Excludes curriculum year order (`curriculum-mapping`) and optional preparation (`facilitates`).
+- **Aliases**: hard prerequisite, required prerequisite
+- **Example**: `maths.counting.one_to_one` -> `maths.counting.objects`.
+- **Near miss**: Year 1 taught before Year 2 in England NC: placement order is not evidence of a strong prerequisite (`curriculum-international.md`).
+- **Kind**: property
+- **Facet**: `relation`
+- **Status**: approved
+- **Warrant**: `spec-v0.1.md` §3 (`prerequisite_strong`); Flashtap packs; 1EdTech CASE 1.1 (`precedes`)
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### facilitation link (`facilitates`)
+
+- **Definition**: Facilitation link is a relation indicating that the source node supports or accelerates learning the target node without being strictly required.
+- **Scope**: Directed edge for helpful prior experience, complementary skills or soft dependencies where learners can still succeed via another route. Excludes blocking dependencies (`prerequisite-strong`).
+- **Aliases**: soft prerequisite, enabling link
+- **Example**: `maths.verbal_count.steps` facilitates `maths.composition.doubles`.
+- **Near miss**: One-to-one tagging before counting a set: normally required, so `prerequisite-strong`.
+- **Kind**: property
+- **Facet**: `relation`
+- **Status**: approved
+- **Warrant**: `spec-v0.1.md` §3 (`facilitates`); Flashtap `maths-number.toml`
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### composition link (`part-of`)
+
+- **Definition**: Composition link is a relation indicating that the source node is a taxonomic component of the target grouping node.
+- **Scope**: Directed structural edge from a child node to its parent (`skill` -> `topic`, `topic` -> `strand`, `sub-strand` -> `strand`, `sub-subject` -> `subject`). Makes no claim about teaching or prerequisite order.
+- **Aliases**: taxonomic part, is child of
+- **Example**: `maths.number.cardinality.give_n` is part of `maths.number.cardinality`.
+- **Near miss**: A lower-level concept that reappears in deeper form at a higher key stage: that is `spirals-into`.
+- **Kind**: property
+- **Facet**: `relation`
+- **Status**: approved
+- **Warrant**: `spec-v0.1.md` §3 (`part_of`); 1EdTech CASE 1.1 (`isChildOf`)
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### spiral link (`spirals-into`)
+
+- **Definition**: Spiral link is a relation indicating that the source node deepens into a more abstract or sophisticated version of the same big idea at a higher progression level.
+- **Scope**: Directed longitudinal edge connecting topics or concepts across key stages along a single conceptual thread (such as KS1 animal grouping -> KS2 classification keys -> KS3 taxonomy, or KS1 materials -> KS3 particle model). Excludes immediate prerequisites within one topic (`prerequisite-strong`).
+- **Aliases**: deepens into, longitudinal thread link
+- **Example**: `sci.materials.everyday_properties` spirals into `sci.materials.particle_model`.
+- **Near miss**: Counting to 10 before counting to 20 within the same skill: a parameter step (`parameter-dimension`), not a spiral link.
+- **Kind**: property
+- **Facet**: `relation`
+- **Status**: approved
+- **Warrant**: Harlen 2010 Big Ideas; `curriculum-science.md`; Oak National Academy `thread`
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### cross-link (`cross-link`)
+
+- **Definition**: Cross-link is a relation indicating a meaningful lateral connection between nodes in different strands or subjects.
+- **Scope**: Connects ideas that reinforce or apply each other across boundaries, such as maths graphs and science data analysis, or England NC 2026 applied capabilities spanning computing, maths and citizenship. Excludes causal prerequisites (`prerequisite-strong`) and parent-child hierarchy (`part-of`).
+- **Aliases**: lateral link, related to
+- **Example**: `maths.measurement.money` cross-links with `citizenship.financial.decision_making`.
+- **Near miss**: A skill that distorts evidence of another skill during testing: that is `confounded-by`.
+- **Kind**: property
+- **Facet**: `relation`
+- **Status**: approved
+- **Warrant**: `spec-v0.1.md` §3 (`related_to`); England NC 2026 Table 2; 1EdTech CASE 1.1 (`isRelatedTo`)
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### confounder link (`confounded-by`)
+
+- **Definition**: Confounder link is a relation indicating that difficulty in the target skill or modality can mask or distort observed evidence of the source node.
+- **Scope**: Directed diagnostic edge recording when an error on a task for node A may actually be caused by node B (such as fine-motor drag control or reading load confounding a maths item). Excludes conceptual prerequisites (`prerequisite-strong`).
+- **Aliases**: diagnostic confounder
+- **Example**: A written maths word problem is confounded by `english.reading.decoding`.
+- **Near miss**: A specific wrong mental rule about the concept itself: that is `misconception-of`.
+- **Kind**: property
+- **Facet**: `relation`
+- **Status**: approved
+- **Warrant**: `spec-v0.1.md` §3 (`confounded_by`); `learning-assessment-design.md`
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### misconception link (`misconception-of`)
+
+- **Definition**: Misconception link is a relation connecting a named misconception node to the curriculum concept or skill it distorts.
+- **Scope**: Directed edge from a `misconception` node to one or more `skill` or `topic` nodes, enabling diagnostic distractors and targeted teaching checks. Excludes measurement confounders (`confounded-by`).
+- **Aliases**: error link
+- **Example**: `misc.sci.heavy_sinks_light_floats` is a misconception of `sci.materials.floating_sinking`.
+- **Near miss**: Misreading a word in a question: a modality confounder (`confounded-by`), not a misconception of the science concept.
+- **Kind**: property
+- **Facet**: `relation`
+- **Status**: approved
+- **Warrant**: `spec-v0.1.md` §3 (`misconception_of`); `curriculum-science.md`; Oak lesson misconceptions
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+## Stage 2: Teachability values (`teachability`)
+
+### digital interactive (`digital-interactive`)
+
+- **Definition**: Digital interactive is a teachability property indicating that a node can be practised and reliably observed through self-contained interactive software tasks.
+- **Scope**: Includes tap, sort, match, sequence, construct, audio-response and misconception-probe items suitable for apps such as Flashtap. Excludes physical apparatus enquiry (`hands-on-practical`) and open-ended conversation (`adult-mediated`).
+- **Aliases**: app playable, software assessable
+- **Example**: Subitising dot arrangements to 5 or sorting animals into vertebrate groups.
+- **Near miss**: Conducting a fair test with water and objects to investigate floating: requires physical enquiry (`hands-on-practical`).
+- **Kind**: property
+- **Facet**: `teachability`
+- **Status**: approved
+- **Warrant**: `curriculum-science.md`; `curriculum-beyond-core.md`; Flashtap `spec-v0.1.md` §7
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### hands-on practical (`hands-on-practical`)
+
+- **Definition**: Hands-on practical is a teachability property indicating that a node requires physical manipulatives, apparatus, fieldwork, making or first-hand enquiry.
+- **Scope**: Includes physical counting with real objects, measuring with balances and rulers, science experiments, cooking, D&T making and geographical fieldwork. Excludes purely screen-based drills (`digital-interactive`).
+- **Aliases**: practical enquiry, concrete manipulative
+- **Example**: Testing which everyday materials are waterproof using real fabric, plastic and water (`england-nc-science`).
+- **Near miss**: Predicting which material is waterproof on screen using pictures: checks ideas (`digital-interactive`), not practical enquiry (`curriculum-science.md`).
+- **Kind**: property
+- **Facet**: `teachability`
+- **Status**: approved
+- **Warrant**: `curriculum-science.md` (Harlen Principle 7); England NC 2026 draft p. 4
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### adult mediated (`adult-mediated`)
+
+- **Definition**: Adult mediated is a teachability property indicating that a node requires spoken dialogue, explanation, debate or live judgement with a grown-up or peer.
+- **Scope**: Includes oral storytelling, reasoning aloud, reading prosody, philosophical or historical discussion, and predict-then-look shared science talk. Excludes solitary screen practice (`digital-interactive`).
+- **Aliases**: teacher mediated, dialogic
+- **Example**: Explaining why a tree is a plant during a shared predict-then-look discussion.
+- **Near miss**: Tapping a spoken word on hearing audio: self-contained software interaction (`digital-interactive`).
+- **Kind**: property
+- **Facet**: `teachability`
+- **Status**: approved
+- **Warrant**: `curriculum-oral-language.md`; `curriculum-science.md` (For Flashtap #6); England NC 2026 draft (oracy)
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### extended creation (`extended-creation`)
+
+- **Definition**: Extended creation is a teachability property indicating that a node requires sustained open-ended writing, design, performance or multi-stage project work.
+- **Scope**: Includes composing multi-paragraph narratives, iterative design-make-evaluate cycles, musical composition and multi-step research projects. Excludes short-form interactive items (`digital-interactive`).
+- **Aliases**: project creation, open-ended production
+- **Example**: Planning, drafting and revising a short story for a chosen audience (`england-nc-english`).
+- **Near miss**: Ordering three graphemes to spell a single spoken word: short-form interactive construction (`digital-interactive`).
+- **Kind**: property
+- **Facet**: `teachability`
+- **Status**: approved
+- **Warrant**: England NC 2026 draft pp. 4, 14; Webb DOK Level 4 (extended thinking)
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+## Stage 2: Curriculum structural terms
+
+### sub-subject (`sub-subject`)
+
+- **Definition**: A sub-subject is a distinct discipline grouped inside a broader national curriculum subject.
+- **Scope**: Matches England NC 2026 draft's formal sub-subjects: biology, chemistry and physics within sciences; drama within English; food and nutrition within design and technology. Excludes thematic groupings inside a single discipline (`strand`).
+- **Aliases**: sub-discipline
+- **Example**: Physics as a sub-subject of sciences (`england-nc-2026-consultation` p. 8).
+- **Near miss**: Number and place value within mathematics: a thematic `strand`, not a separate discipline.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: England NC 2026 draft framework p. 8 fn 4
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### strand (`strand`)
+
+- **Definition**: A strand is a major thematic division within a subject or sub-subject that groups related topics across levels.
+- **Scope**: Organises a subject's canonical graph (such as `maths.number`, `maths.geometry`, `sci.materials`, `english.word_reading`) and aligns with England NC programmes of study and Flashtap's `[[strands]]`. Excludes a single teachable cluster at one level (`topic`).
+- **Aliases**: domain strand, content strand
+- **Example**: `maths.cardinality` in Flashtap `maths-number.toml`; `Number and place value` in `england-nc-maths`.
+- **Near miss**: Biology within sciences: a whole discipline (`sub-subject`), not a strand.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: England NC 2026 draft p. 8; Flashtap `spec-v0.1.md` §3; `maths-number.toml`
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### sub-strand (`sub-strand`)
+
+- **Definition**: A sub-strand is a finer thematic division inside a strand that shows how a cluster of content progresses across levels.
+- **Scope**: Optional intermediate layer between `strand` and `topic` when a strand is broad (such as `number` -> `place-value` vs `fractions`, or `materials` -> `properties` vs `changes`). Excludes atomic skills (`skill`).
+- **Aliases**: substrand
+- **Example**: `Properties and changes of materials` divided into everyday properties and particle changes (`england-nc-2026-consultation` p. 8).
+- **Near miss**: An overarching explanatory principle running across multiple strands: that is a `big-idea`.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: England NC 2026 draft framework p. 8
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### big idea (`big-idea`)
+
+- **Definition**: A big idea is an overarching explanatory principle or longitudinal thread that connects topics across progression levels.
+- **Scope**: Named cross-level spines (such as Harlen's 10 big ideas of science, NCETM's five big ideas, or Oak's curriculum threads) that nodes link to via metadata and `spirals-into` edges. Excludes an administrative subject division (`strand`).
+- **Aliases**: curriculum thread, core idea
+- **Example**: "All matter in the Universe is made of very small particles" (`papers/harlen-2010-big-ideas`).
+- **Near miss**: A single Year 1 topic on naming everyday materials: one concrete node (`topic`) on the big idea's path.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: Harlen 2010 Big Ideas; Oak National Academy `thread`; NCETM five big ideas
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### topic (`topic`)
+
+- **Definition**: A topic is a coherent cluster of related concepts and skills taught together within a strand at one or more progression levels.
+- **Scope**: Sits between `strand` (or `sub-strand`) and atomic `skill` nodes; provides the natural unit for human browsing, planning and prose leaves. Excludes a single atomic observable capability (`skill`).
+- **Aliases**: capability family, curriculum unit
+- **Example**: `maths.number.cardinality` grouping last-number principle, give-N and invariance under rearrangement.
+- **Near miss**: Give-N production of a set of 4 objects: a single atomic `skill` inside the topic.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: `spec-v0.1.md` §3 (`CapabilityFamily`); Oak `unit`; England NC 2026 draft p. 8
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### progression level (`progression-level`)
+
+- **Definition**: A progression level is a band on our curriculum's ability-based ladder, anchored to national curriculum stages as context rather than age gates.
+- **Scope**: Our canonical level scale (`L0` Early Years through `L6` Upper Secondary) used to locate topics and skills by developmental sophistication while keeping Flashtap's rule that learners progress by evidence of ability, never age. Excludes a statutory school stage (`key-stage`).
+- **Aliases**: curriculum level, ability band
+- **Example**: `L1` (anchored to England KS1 / Year 1–2, Scotland First level early, Singapore P1–P2).
+- **Near miss**: England `Key Stage 1`: a statutory legal stage (`key-stage`) belonging to DfE, mapped onto `L1`.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: `learning-research/CLAUDE.md` (ability never age); `curriculum-international.md` (H1)
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### curriculum mapping (`curriculum-mapping`)
+
+- **Definition**: A curriculum mapping is a versioned alignment linking our canonical curriculum nodes to an external framework's codes, wording and edition.
+- **Scope**: Stored separately from the canonical graph (as JSON files mirroring Schema.org `AlignmentObject` and 1EdTech CASE 1.1) so multiple frameworks and future editions (such as England NC 2013 vs 2026 draft) map cleanly without altering canonical IDs. Excludes the canonical graph itself.
+- **Aliases**: framework alignment, standard mapping
+- **Example**: Mapping `england-nc-2013` objective `uk_ks1.y1.addition.bonds` to `maths.number.composition.bonds_20`.
+- **Near miss**: A prerequisite edge between two canonical skills: that is a graph `relation`, not an external mapping.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: `curriculum-international.md` (H1); Schema.org `AlignmentObject`; 1EdTech CASE 1.1; Flashtap `curriculum-uk-ks1.toml`
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### node note (`curriculum-leaf`)
+
+- **Definition**: A node note is a linked prose and reference document attached to a canonical curriculum node.
+- **Scope**: Markdown document referenced by path from a JSON node, holding plain-English explanations, teaching notes, representations, misconception probes, hands-on activities and citations into `learning-research` and external sources. Excludes structured machine-readable graph metadata.
+- **Aliases**: curriculum leaf, prose leaf
+- **Example**: `leaves/maths/number/maths.number.cardinality.md` linked from the `maths.number.cardinality` node.
+- **Near miss**: A source folder `README.md` in `learning-research/curricula/`: summarises one external document, whereas a node note synthesises guidance for one node in our curriculum.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: User curriculum architecture design (2026-12-01); relabelled from `curriculum leaf` after stage 2 round 1 T9 name test
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 relabelled to `node note` (T9) and approved (stage 2 adopted: round 1 passed J23, T9 94%).
+
+### applied capability (`applied-capability`)
+
+- **Definition**: An applied capability is a cross-cutting capability developed through multiple subjects rather than taught as a standalone subject.
+- **Scope**: Covers England NC 2026 Table 2 (digital and AI literacy, financial literacy, media literacy) and cross-curricular numeracy and oracy, linked to subject nodes via `cross-link` edges. Excludes a compulsory subject (`strand` parent) or standalone metacognitive rule (`metacognitive`).
+- **Aliases**: cross-curricular capability
+- **Example**: Financial literacy developed across mathematics (money and calculation), citizenship (decision-making) and RSHE (online financial harm).
+- **Near miss**: Computing as a compulsory NC subject: a full subject rather than a cross-cutting applied capability.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: England NC 2026 draft framework pp. 18–20 (Table 2)
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### representation (`representation`)
+
+- **Definition**: A representation is a concrete, pictorial or symbolic form used to show a mathematical, scientific or linguistic concept.
+- **Scope**: Includes manipulatives, visual models and notations (ten-frame, rekenrek, part-whole diagram, bar model, number line, particle diagram, IPA transcription) tracked as metadata on curriculum nodes so instruction and assessment vary form deliberately. Excludes an interactive game controller (`mechanic`).
+- **Aliases**: visual model, manipulative form
+- **Example**: Ten-frame and part-whole cherry diagram for number bonds within 10 (`curriculum-maths-mastery.md`).
+- **Near miss**: A drag-and-drop sorting screen: an interaction `mechanic`, not the conceptual representation shown on it.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: `curriculum-maths-mastery.md`; NCETM five big ideas; `design/flashtap-changes.md` P6
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### transfer form (`transfer-form`)
+
+- **Definition**: A transfer form is a deliberate variation in context, arrangement or surface feature used to test whether understanding generalises beyond trained examples.
+- **Scope**: Named variations stored on curriculum nodes (such as rotated non-prototypical shapes, unfamiliar object sets, novel contexts or delayed rechecks) grounded in Scotland's "new and unfamiliar situations" and Northern Ireland's shape orientation rules. Excludes the underlying capability itself (`skill`).
+- **Aliases**: generalisation check, variation form
+- **Example**: Presenting an upside-down scalene triangle to check triangle recognition (`curriculum-international.md`).
+- **Near miss**: Increasing a number range from 5 to 10: a difficulty `parameter-dimension` rather than a surface transfer variation.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: `curriculum-international.md`; `curriculum-science.md`; `learning-assessment-design.md`
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### parameter dimension (`parameter-dimension`)
+
+- **Definition**: A parameter dimension is a variable attribute of a skill that controls complexity or range without multiplying separate skill nodes.
+- **Scope**: Covers continuous or discrete axes such as number range (`[1, 10]`, `[1, 100]`), spatial arrangement (`line`, `array`, `scattered`), word structure (`CVC`, `CCVC`), or exposure duration, preventing Cartesian explosion in the skill graph (`spec-v0.1.md` §3). Excludes distinct conceptual skills (`skill`).
+- **Aliases**: difficulty dimension, skill parameter
+- **Example**: `number_range: [1, 20]` and `arrangement: ["line", "scattered"]` on `maths.counting.objects`.
+- **Near miss**: A discrete `difficulty-step` inside one Flashtap game template: a concrete point chosen along one or more parameter dimensions.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: `spec-v0.1.md` §§3, 6 (`ParameterDimension`); Flashtap `maths-number.toml`
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+
+### sub-skill (`sub-skill`)
+
+- **Definition**: A sub-skill is a concrete, lesson-sized learning unit inside a broader skill that fixes specific parameter values so curricula and apps can be compared objectively.
+- **Scope**: Sits below `skill` at the bottom of the canonical hierarchy (`subject` -> `sub-subject` -> `strand` -> `sub-strand` -> `topic` -> `skill` -> `sub-skill`), such as recalling the 2, 5 and 10 multiplication tables versus the 3, 4 and 8 tables. Excludes the overarching reusable capability (`skill`).
+- **Aliases**: learning step, atomic outcome
+- **Example**: `maths.number.multiplication.tables.2_5_10` as a sub-skill of `maths.number.multiplication.tables`.
+- **Near miss**: Increasing a display arrangement from a line to scattered dots within one task: a `parameter-dimension`, not a separate curriculum sub-skill.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: Cross-country curriculum diffing (England KS1 vs Singapore P1–P2) and lesson-level Flashtap gap analysis (2026-12-01)
+- **History**: 2026-12-01 added (stage 2 deepening). 2026-12-01 approved (stage 2b round 1 T9 92%; subject to Jonathan veto).
+
+### schooling year (`schooling-year`)
+
+- **Definition**: A schooling year is a normalised integer index on an external curriculum mapping that aligns year groups across jurisdictions for objective comparison.
+- **Scope**: Used strictly inside `curriculum-mapping` files (`0` for Reception, Kindergarten or Foundation; `1` for Year 1, Primary 1 or Grade 1; up to `11` for Year 11) so queries can compare what two countries teach at the same stage without placing ages on canonical curriculum nodes. Excludes our ability-based `progression-level`.
+- **Aliases**: normalised year, grade index
+- **Example**: `schooling_years: [1, 2]` aligning England KS1 (Y1–Y2), Singapore Primary 1–2, and US Grades 1–2.
+- **Near miss**: `L1` on our canonical graph: an ability-based `progression-level`, never a school year or age.
+- **Kind**: property
+- **Status**: approved
+- **Warrant**: Cross-country curriculum comparison (`curriculum-international.md` C3; 2026-12-01)
+- **History**: 2026-12-01 added (stage 2 deepening). 2026-12-01 approved (stage 2b round 1 T9 92%; subject to Jonathan veto).
+
+---
+
+## Stage 2b: Cognitive demand values (`cognitive-demand`)
+
+### remember (`remember`)
+
+- **Definition**: Remember is a cognitive demand for retrieving discrete facts, symbols, definitions or conventions directly from long-term memory.
+- **Scope**: Covers recall of number bonds, multiplication tables, GPCs, unit conversions and named classifications. Excludes explaining why (`understand`) or executing a multi-step method (`apply`).
+- **Aliases**: recall demand
+- **Example**: Recalling that there are 60 minutes in an hour or recalling 7 x 8 = 56.
+- **Near miss**: Explaining why 2/4 equals 1/2: constructs conceptual meaning, so `understand`.
+- **Kind**: property
+- **Facet**: `cognitive-demand`
+- **Status**: approved
+- **Warrant**: Anderson & Krathwohl 2001; `curriculum/schema/taxonomy-defs.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### understand (`understand`)
+
+- **Definition**: Understand is a cognitive demand for constructing meaning by classifying, comparing, interpreting, summarising or explaining relationships.
+- **Scope**: Covers grouping animals or materials by properties, explaining place value, interpreting part-whole diagrams and answering literal or sequence questions about a story. Excludes direct rote recall (`remember`) and executing procedures (`apply`).
+- **Aliases**: comprehend
+- **Example**: Explaining why a tree is classified as a plant or recognising equivalence of 2/4 and 1/2.
+- **Near miss**: Executing column subtraction on a three-digit problem: carrying out a procedure, so `apply`.
+- **Kind**: property
+- **Facet**: `cognitive-demand`
+- **Status**: approved
+- **Warrant**: Anderson & Krathwohl 2001; `curriculum/schema/taxonomy-defs.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### apply (`apply`)
+
+- **Definition**: Apply is a cognitive demand for carrying out a learned procedure, algorithm, method or representation to solve a task.
+- **Scope**: Covers blending phonemes to decode words, measuring with rulers, setting clock hands, calculating sums and differences, and constructing simple food chains or pictograms. Excludes decomposing structure or inferring unstated causes (`analyse`).
+- **Aliases**: execute procedure
+- **Example**: Using formal columnar addition to compute 348 + 275 or blending graphemes to decode an unfamiliar word.
+- **Near miss**: Judging which material is most suitable for an umbrella based on competing properties: requires criterion-based judgement, so `evaluate`.
+- **Kind**: property
+- **Facet**: `cognitive-demand`
+- **Status**: approved
+- **Warrant**: Anderson & Krathwohl 2001; `curriculum/schema/taxonomy-defs.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### analyse (`analyse`)
+
+- **Definition**: Analyse is a cognitive demand for breaking material into parts, comparing underlying structures, inferring unstated causes or relating evidence.
+- **Scope**: Covers making inferences from story dialogue, comparing fractions with different denominators, using branching classification keys, interpreting data tables and examining food-web interdependence. Excludes judging against explicit criteria (`evaluate`).
+- **Aliases**: analyze
+- **Example**: Inferring a character's motive from clues in dialogue or predicting the impact of removing a predator from a food web.
+- **Near miss**: Sorting pictures into mammals and birds by a taught rule: basic classification, so `understand`.
+- **Kind**: property
+- **Facet**: `cognitive-demand`
+- **Status**: approved
+- **Warrant**: Anderson & Krathwohl 2001; `curriculum/schema/taxonomy-defs.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### evaluate (`evaluate`)
+
+- **Definition**: Evaluate is a cognitive demand for making justified judgements about suitability, reliability, bias or validity against explicit criteria.
+- **Scope**: Covers judging whether a material is suitable for a use, evaluating source bias and misinformation in texts, and appraising whether experimental evidence supports a conclusion. Excludes producing an original design or composition (`create`).
+- **Aliases**: appraise
+- **Example**: Evaluating whether a news article contains bias or misinformation (England NC 2026 Table 2).
+- **Near miss**: Identifying the parts of an argument without judging its reliability: that is `analyse`.
+- **Kind**: property
+- **Facet**: `cognitive-demand`
+- **Status**: approved
+- **Warrant**: Anderson & Krathwohl 2001; `curriculum/schema/taxonomy-defs.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### create (`create`)
+
+- **Definition**: Create is a cognitive demand for planning, designing or composing an original text, investigation, solution or artefact.
+- **Scope**: Covers writing original narratives, designing a fair scientific test from a question, and producing a digital or physical design. Excludes executing a fixed procedure (`apply`).
+- **Aliases**: synthesise
+- **Example**: Planning and writing an original multi-paragraph story or designing a fair test controlling variables.
+- **Near miss**: Copying or tracing letter shapes accurately: routine execution, so `apply`.
+- **Kind**: property
+- **Facet**: `cognitive-demand`
+- **Status**: approved
+- **Warrant**: Anderson & Krathwohl 2001; `curriculum/schema/taxonomy-defs.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+## Stage 2b: Alignment values (`alignment`)
+
+### exact match (`exact-match`)
+
+- **Definition**: Exact match is an alignment indicating that an external curriculum objective matches the mapped canonical nodes in scope and demand.
+- **Scope**: Used in `curriculum-mapping` files when the external statement neither omits key parts of the canonical node(s) nor extends beyond them. Excludes strict subsets (`narrower-than`), strict supersets (`broader-than`) and partial overlaps (`partial-match`).
+- **Aliases**: exact alignment
+- **Example**: Mapping England Year 2 "2, 5 and 10 multiplication tables" to `maths.number.multiplication.tables.2_5_10`.
+- **Near miss**: Mapping Australia Year 2 "twos only" to `tables.2_5_10`: strict subset with nothing outside the node, so `narrower-than`.
+- **Kind**: property
+- **Facet**: `alignment`
+- **Status**: approved
+- **Warrant**: 1EdTech CASE 1.1 (`exactMatchOf`); `curriculum/schema/mapping.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (revalidated in stage 2b round 2 after boundary tightening: J23 Fleiss κ=0.97, T9 92%; subject to Jonathan veto).
+
+### partial match (`partial-match`)
+
+- **Definition**: Partial match is an alignment indicating that an external curriculum objective overlaps the mapped canonical nodes while also adding requirements outside them.
+- **Scope**: Used only when an external objective is neither a strict subset (`narrower-than`) nor a strict superset (`broader-than`) of the mapped canonical node(s), such as covering part of a node's range while extending into another range (for example, Australia Year 4 1x1–10x10 mapped to `tables.6_7_9_11_12`, which omits 11x/12x while including 1x–5x/8x). Excludes strict subsets (`narrower-than`) and full equivalence (`exact-match`).
+- **Aliases**: partial alignment
+- **Example**: Mapping Australia `AC9M4A02` (1x1 to 10x10) to `maths.number.multiplication.tables.6_7_9_11_12` or US Grade 1 (0 to 120) to `maths.number.place_value.to_100`.
+- **Near miss**: An external objective covering 2s only inside a 2/5/10 node with nothing outside it: strict subset, so `narrower-than`.
+- **Kind**: property
+- **Facet**: `alignment`
+- **Status**: approved
+- **Warrant**: `curriculum/schema/mapping.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (boundary with `narrower-than` tightened after Codex review and revalidated in stage 2b round 2: J23 Fleiss κ=0.97, T9 92%; subject to Jonathan veto).
+
+### broader alignment (`broader-than`)
+
+- **Definition**: Broader alignment is an alignment indicating that an external curriculum objective is a strict superset encompassing all of the mapped canonical nodes and more.
+- **Scope**: Used when a coarser external statement covers everything in the mapped canonical node(s) plus additional content outside them. Excludes strict subsets (`narrower-than`) and non-nested overlaps (`partial-match`).
+- **Aliases**: broader match
+- **Example**: Mapping England NC 2026 framework's whole-science disciplinary statement to `science.working_scientifically.fair_test`.
+- **Near miss**: An objective covering 2s only inside a 2/5/10 node: strict subset, so `narrower-than`.
+- **Kind**: property
+- **Facet**: `alignment`
+- **Status**: approved
+- **Warrant**: SKOS `broadMatch`; `curriculum/schema/mapping.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (revalidated in stage 2b round 2 after boundary tightening: J23 Fleiss κ=0.97, T9 92%; subject to Jonathan veto).
+
+### narrower alignment (`narrower-than`)
+
+- **Definition**: Narrower alignment is an alignment indicating that an external curriculum objective is a strict subset covering only part of a canonical node with nothing outside it.
+- **Scope**: Used whenever every requirement of the external standard falls inside the mapped canonical node(s) without covering the whole node (such as "quarters of circles" mapped to `quarter_shape`, or "twos table only" mapped to `tables.2_5_10`). Excludes strict supersets (`broader-than`) and overlaps that also add outside requirements (`partial-match`).
+- **Aliases**: narrower match
+- **Example**: Mapping Australia Year 2 "twos table only" to `maths.number.multiplication.tables.2_5_10`, or "quarters of circles" to `maths.number.fractions.quarter_shape`.
+- **Near miss**: An objective that covers part of a node while also adding requirements outside that node (such as 1x1–10x10 vs 6/7/9/11/12): that is `partial-match`.
+- **Kind**: property
+- **Facet**: `alignment`
+- **Status**: approved
+- **Warrant**: SKOS `narrowMatch`; `curriculum/schema/mapping.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (boundary with `partial-match` tightened after Codex review and revalidated in stage 2b round 2: J23 Fleiss κ=0.97, T9 92%; subject to Jonathan veto).
+
+### enrichment source (`enrichment-source`)
+
+- **Definition**: Enrichment source is an alignment indicating that an external objective is cited as the origin of a depth or breadth enrichment node in our curriculum.
+- **Scope**: Used in enrichment mapping files to trace why a non-England-statutory node (such as early pushes and pulls from Scotland/NGSS) was added at a given level. Excludes direct statutory alignment (`exact-match`).
+- **Aliases**: enrichment alignment
+- **Example**: Mapping Scotland `SCN 0-07a` to `science.forces.early_push_pull` as the source of L1 breadth enrichment.
+- **Near miss**: Mapping England Year 1 statutory materials to `science.materials.everyday_properties`: core statutory alignment, so `exact-match`.
+- **Kind**: property
+- **Facet**: `alignment`
+- **Status**: approved
+- **Warrant**: `curriculum/mappings/international-enrichment.json`; `mapping.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (revalidated in stage 2b round 2 after boundary tightening: J23 Fleiss κ=0.97, T9 92%; subject to Jonathan veto).
+
+### out of scope (`out-of-scope`)
+
+- **Definition**: Out of scope is an alignment indicating that an external curriculum objective is recorded for completeness but deliberately not mapped to canonical nodes.
+- **Scope**: Used to document statutory statements intentionally excluded from our curriculum or app scope (such as collective worship or non-digital physical performance) with a rationale note. Excludes partial coverage (`partial-match`).
+- **Aliases**: unmapped exclusion
+- **Example**: Recording an external physical education swimming requirement with `nodes: []` and an exclusion note.
+- **Near miss**: A science fair-test objective mapped to a canonical node with `hands-on-practical` teachability: in our curriculum graph even if not in Flashtap, so `exact-match`.
+- **Kind**: property
+- **Facet**: `alignment`
+- **Status**: approved
+- **Warrant**: `curriculum/schema/mapping.schema.json`; Flashtap `curriculum-uk-ks1.toml`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (revalidated in stage 2b round 2 after boundary tightening: J23 Fleiss κ=0.97, T9 92%; subject to Jonathan veto).
+
+## Stage 2b: Applied theme values (`applied-theme`)
+
+### digital AI literacy (`digital-ai-literacy`)
+
+- **Definition**: Digital AI literacy is an applied theme covering confident, creative and critical use of digital technology and artificial intelligence across subjects.
+- **Scope**: Matches England NC 2026 Table 2 (*Digital and AI Literacy*): computing solutions, GIS digital mapping, scientific modelling, digital creation and evaluating AI-generated content. Excludes financial calculation (`financial-literacy`).
+- **Aliases**: digital literacy, ai literacy
+- **Example**: Evaluating whether an AI-generated image or article is trustworthy (England NC 2026 Table 2).
+- **Near miss**: Identifying persuasive rhetoric in a printed newspaper editorial with no digital/AI element: that is `media-literacy`.
+- **Kind**: thing
+- **Facet**: `applied-theme`
+- **Status**: approved
+- **Warrant**: England NC 2026 draft framework p. 19 (Table 2)
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### financial literacy (`financial-literacy`)
+
+- **Definition**: Financial literacy is an applied theme covering money calculation, financial decision-making and resilience against financial scams across subjects.
+- **Scope**: Matches England NC 2026 Table 2 (*Financial Literacy*): maths money and change, citizenship economic decisions, and RSHE protection from financial exploitation. Excludes general arithmetic unrelated to money (`numeracy-across-curriculum`).
+- **Aliases**: money literacy
+- **Example**: Combining £ and p coins, giving change and spotting online financial scams.
+- **Near miss**: Adding two-digit numbers in an abstract sum without money context: pure maths, not `financial-literacy`.
+- **Kind**: thing
+- **Facet**: `applied-theme`
+- **Status**: approved
+- **Warrant**: England NC 2026 draft framework p. 19 (Table 2)
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### media literacy (`media-literacy`)
+
+- **Definition**: Media literacy is an applied theme covering analysis, verification and responsible creation of media content in the presence of bias and misinformation.
+- **Scope**: Matches England NC 2026 Table 2 (*Media Literacy*): English bias/persuasion analysis, history source interpretation, citizenship media rights and computing manipulation. Excludes general digital tool use (`digital-ai-literacy`).
+- **Aliases**: information literacy
+- **Example**: Analysing how language is used to influence readers and identifying bias or disinformation in texts.
+- **Near miss**: Using GIS software to plot rainfall on a digital map: digital tool use, so `digital-ai-literacy`.
+- **Kind**: thing
+- **Facet**: `applied-theme`
+- **Status**: approved
+- **Warrant**: England NC 2026 draft framework p. 19 (Table 2)
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### independent learning (`learning-how-to-learn`)
+
+- **Definition**: Independent learning is an applied theme covering metacognitive understanding of memory, practice, habits, emotions and self-regulation across subjects.
+- **Scope**: Matches England NC 2026 Table 1 (*Setting children up for the future: learning how to learn*): understanding spaced recall, working-memory limits, habit formation and questioning unhelpful thoughts. Excludes spoken discussion (`oracy`).
+- **Aliases**: study self-regulation
+- **Example**: Learning that regular recall strengthens long-term memory even after a skill feels mastered (England NC 2026 Table 1).
+- **Near miss**: Explaining a science prediction aloud to a partner: spoken communication, so `oracy`.
+- **Kind**: thing
+- **Facet**: `applied-theme`
+- **Status**: approved
+- **Warrant**: England NC 2026 draft framework pp. 16–17 (Table 1)
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### oracy (`oracy`)
+
+- **Definition**: Oracy is an applied theme covering articulating ideas, listening attentively and engaging in structured spoken discussion across every subject.
+- **Scope**: Matches England NC 2026 framework pp. 14–15 (*Oracy — speaking, listening and communicating*): expressing ideas, listening, debating, performing and subject-specific spoken vocabulary. Excludes silent reading comprehension.
+- **Aliases**: spoken communication
+- **Example**: Participating in a structured class debate weighing evidence for a scientific or historical claim.
+- **Near miss**: Decoding printed words aloud from a phonics list: word reading, not `oracy`.
+- **Kind**: thing
+- **Facet**: `applied-theme`
+- **Status**: approved
+- **Warrant**: England NC 2026 draft framework pp. 14–15; `reviews/oracy-commission-2024`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### cross-curricular numeracy (`numeracy-across-curriculum`)
+
+- **Definition**: Cross-curricular numeracy is an applied theme covering the application of mathematical fluency, measurement, data and reasoning inside other subjects.
+- **Scope**: Matches England NC 2026 framework p. 13 (*Numeracy and mathematics*): using graphs, measurements, scales, timelines and probability in science, geography, history and D&T. Excludes money-specific decisions (`financial-literacy`).
+- **Aliases**: applied numeracy
+- **Example**: Plotting experimental temperature measurements on a line graph in science.
+- **Near miss**: Calculating change from £5 in a shop problem: money-specific, so `financial-literacy`.
+- **Kind**: thing
+- **Facet**: `applied-theme`
+- **Status**: approved
+- **Warrant**: England NC 2026 draft framework p. 13
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+## Stage 2b: Framework role values (`framework-role`)
+
+### national curriculum (`national-curriculum`)
+
+- **Definition**: National curriculum is a framework role for a statutory national or state programme of study mapped onto our canonical graph.
+- **Scope**: Covers England NC 2013/2026, EYFS statutory framework, Singapore Primary syllabuses, Australia v9, Scotland CfE outcomes and Japan Course of Study. Excludes advisory progression guides (`guidance-framework`) and test specifications (`assessment-framework`).
+- **Aliases**: statutory syllabus
+- **Example**: `england-nc-2013-ks1.json` or `singapore-maths-2021.json`.
+- **Near miss**: DfE Ready-to-Progress mathematics guidance: advisory rather than statutory law, so `guidance-framework`.
+- **Kind**: role
+- **Facet**: `framework-role`
+- **Status**: approved
+- **Warrant**: `curriculum/schema/mapping.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### guidance framework (`guidance-framework`)
+
+- **Definition**: Guidance framework is a framework role for a non-binding official, professional or intergovernmental progression document mapped onto our canonical graph.
+- **Scope**: Covers DfE Ready-to-Progress criteria, Development Matters, Scotland CfE Benchmarks, US Common Core, US NGSS, UNESCO Global Proficiency Framework, NCETM spines and Harlen's Big Ideas. Excludes statutory curricula (`national-curriculum`), independent pedagogical or published curricula (`independent-curriculum`) and test blueprints (`assessment-framework`).
+- **Aliases**: advisory framework
+- **Example**: `scotland-cfe-numeracy.json` (Benchmarks), `us-ngss-science.json` or `unesco-gpf-2026.json`.
+- **Near miss**: The Montessori Foundation Scope & Sequence: a complete independent pedagogical curriculum rather than official or intergovernmental guidance, so `independent-curriculum`.
+- **Kind**: role
+- **Facet**: `framework-role`
+- **Status**: approved
+- **Warrant**: `curriculum/schema/mapping.schema.json`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto). 2026-12-02 scope sharpened to exclude `independent-curriculum` (stage 2c).
+
+### independent curriculum (`independent-curriculum`)
+
+- **Definition**: Independent curriculum is a framework role for a complete non-national pedagogical or published curriculum mapped onto our canonical graph.
+- **Scope**: Covers alternative pedagogical traditions and published multi-year programmes with their own scope and sequence — such as Montessori Foundation, Waldorf/Steiner, IB Primary Years Programme (PYP), Cambridge Primary and Beast Academy (AoPS). Excludes statutory national curricula (`national-curriculum`), official/intergovernmental advisory guidance (`guidance-framework`) and interactive software content packs (`app-content`).
+- **Aliases**: alternative curriculum, non-national curriculum
+- **Example**: `montessori-foundation.json`, `beast-academy-maths.json`, `ib-pyp-maths.json` or `waldorf-steiner.json`.
+- **Near miss**: UNESCO Global Proficiency Framework (GPF): an intergovernmental reference benchmark rather than a teaching curriculum, so `guidance-framework`.
+- **Kind**: role
+- **Facet**: `framework-role`
+- **Status**: approved
+- **Warrant**: `learning-research/curriculum/mappings/` (7 alternative frameworks added 2026-12-01)
+- **History**: 2026-12-02 added and approved (stage 2c round 1 passed T8/J23 Fleiss κ=1.00 across 30 held-out items and T9 fresh-reader name test; subject to Jonathan veto).
+
+### assessment framework (`assessment-framework`)
+
+- **Definition**: Assessment framework is a framework role for a national test, screening check or sampling specification mapped onto our canonical graph.
+- **Scope**: Covers England Phonics Screening Check, Multiplication Tables Check (MTC), KS1/KS2 SATs test frameworks, TIMSS and PIRLS. Excludes teaching programmes (`national-curriculum`) and app content packs (`app-content`).
+- **Aliases**: exam blueprint, assessment specification
+- **Example**: Mapping the Year 4 Multiplication Tables Check framework onto multiplication table sub-skills.
+- **Near miss**: A statutory Year 4 programme of study: sets what must be taught rather than a test blueprint, so `national-curriculum`.
+- **Kind**: role
+- **Facet**: `framework-role`
+- **Status**: approved
+- **Warrant**: `curriculum/schema/mapping.schema.json`; `curriculum-assessments.md`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+### app content (`app-content`)
+
+- **Definition**: App content is a framework role for an interactive learning product's pack or lesson catalogue mapped onto our canonical graph.
+- **Scope**: Covers Flashtap TOML packs, Oak National Academy lesson sequences or future adaptive apps mapped for coverage and gap analysis. Excludes official national curricula (`national-curriculum`).
+- **Aliases**: content catalogue
+- **Example**: Mapping Flashtap's 13 packs onto canonical skills for `compare.py flashtap-gaps`.
+- **Near miss**: A DfE teaching framework PDF: official guidance, so `guidance-framework`.
+- **Kind**: role
+- **Facet**: `framework-role`
+- **Status**: approved
+- **Warrant**: `curriculum/schema/mapping.schema.json`; `curriculum/tools/check_flashtap.py`
+- **History**: 2026-12-01 added (stage 2b curriculum enum promotion). 2026-12-01 approved (stage 2b round 1 passed J23 Fleiss κ=1.00, T9 92%; subject to Jonathan veto).
+
+---
+
+## Stage 2c: Curriculum architecture and domain terms (2026-12-02)
+
+### objective parameter bound (`parameter-scope`)
+
+- **Definition**: An objective parameter bound is a concrete limit on one or more parameter dimensions recorded on a curriculum mapping objective to capture what range or subset an external framework expects at a given stage.
+- **Scope**: Stored on `curriculum-mapping` objectives (`parameter_scope`, for example `number_range: [0, 20]` or `max_denominator: 4`) and displayed by `compare.py matrix` so cross-jurisdiction comparison distinguishes range differences without splitting canonical skill nodes. Excludes the abstract axis defined on the canonical skill (`parameter-dimension`).
+- **Aliases**: parameter scope, scope bound, parameter bound
+- **Example**: `parameter_scope: {"number_range": [0, 20]}` on England Year 1 addition mapped onto `maths.number.add_sub.add_within_20`.
+- **Near miss**: `number_range` declared on a canonical skill definition: that is the abstract `parameter-dimension`, whereas `[0, 20]` on a mapping objective is an `objective parameter bound` (`parameter-scope`).
+- **Kind**: property
+- **Status**: approved
+- **Warrant**: `learning-research/curriculum/schema/mapping.schema.json`; `compare.py matrix` (2026-12-01); relabelled from `parameter scope` after stage 2c T9 fresh-reader name test
+- **History**: 2026-12-02 added as `parameter scope`, relabelled to `objective parameter bound` after both non-Claude fresh readers read `parameter scope` as configuration scope (T9), retested 2/2 pass, and approved (stage 2c; subject to Jonathan veto).
+
+### everyday meaning clash (`everyday-conflict`)
+
+- **Definition**: An everyday meaning clash is a semantic clash in which a domain vocabulary term has a common non-technical meaning that differs from its disciplinary meaning and predictably causes learner misconceptions.
+- **Scope**: Tracked as a boolean flag (`everyday_conflict: true`) on curriculum node vocabulary items so teaching notes and assessment distractors explicitly contrast everyday usage with subject usage. Excludes unfamiliar technical jargon that has no everyday homonym.
+- **Aliases**: everyday conflict, everyday-technical clash, colloquial conflict
+- **Example**: `material` in KS1 Science (everyday meaning "fabric" vs scientific meaning "the substance an object is made from") or `equals` in Maths ("makes" vs "has the same value as").
+- **Near miss**: `photosynthesis` or `grapheme`: unfamiliar technical terms with no misleading everyday meaning, so not an `everyday-conflict`.
+- **Kind**: property
+- **Status**: approved
+- **Warrant**: `learning-research/curriculum/schema/node.schema.json` (`vocabulary[].everyday_conflict`); `harvest_terms.py` (4 flagged terms across Maths and Science); relabelled from `everyday conflict` after stage 2c T9 fresh-reader name test
+- **History**: 2026-12-02 added as `everyday conflict`, relabelled to `everyday meaning clash` after both non-Claude fresh readers read `everyday conflict` as interpersonal child disagreements (T9), retested 2/2 pass, and approved (stage 2c; subject to Jonathan veto).
+
+### phoneme manipulation (`phoneme-manipulation`)
+
+- **Definition**: Phoneme manipulation is a phonemic awareness activity of orally adding, deleting or substituting an individual phoneme in a spoken word to produce a new word.
+- **Scope**: Spoken-only manipulation of single-syllable words (for example changing `/r/` to `/f/` in *run* to make *fun*, or deleting `/s/` from *stop* to make *top*), required explicitly in Australian Curriculum v9 (`AC9EFLY10`, `AC9E1LY10`: adding, deleting, substituting) and partially in US Common Core (`RF.K.2e`: adding and substituting). Excludes combining spoken phonemes (`blending`) or splitting a word into phonemes (`segmenting`).
+- **Aliases**: phoneme substitution, phoneme deletion
+- **Example**: Asking a learner to say *cat*, then change the `/c/` sound to `/m/` to say *mat*.
+- **Near miss**: Orally splitting *ship* into `/sh/-/i/-/p/`: that is `segmenting`, not `phoneme-manipulation`.
+- **Kind**: happening
+- **Status**: approved
+- **Warrant**: `australia-v9-english` (`AC9EFLY10`, `AC9E1LY10`); `us-common-core-ela` (`RF.K.2e`); `english.word_reading.phoneme_manipulation`
+- **History**: 2026-12-02 added and approved (stage 2c literacy domain term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+
+### morphology (`morphology`)
+
+- **Definition**: Morphology is a system of word structure formed from meaningful units — root words, prefixes, suffixes and inflections — and the rules governing how those units combine in spelling, reading and meaning.
+- **Scope**: Covers KS1–KS2 inflectional and derivational word building (plurals `-s`/`-es`, prefix `un-`, suffixes `-ing`/`-ed`/`-er`/`-est`/`-ment`/`-ness`/`-ful`/`-less`/`-ly`, root-word doubling and `y`->`i` changes) across England NC, Australia v9 (`AC9E1LY15`, `AC9E2LY12`) and US Common Core (`RF.2.3d`). Excludes sound-letter correspondences (`phonics`).
+- **Aliases**: word morphology, morphemic knowledge
+- **Example**: Knowing that *unhappy* combines prefix `un-` with root *happy*, or that *jumped* keeps `-ed` even though it sounds like `/t/`.
+- **Near miss**: Decoding *ship* from grapheme-phoneme correspondences `/sh/-/i/-/p/`: that is `phonics`, not `morphology`.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: `england-nc-2013` Appendix 1 (Spelling); `australia-v9-english` (`AC9E1LY15`, `AC9E2LY12`); `english.transcription.ks1_spelling_morphology`
+- **History**: 2026-12-02 added and approved (stage 2c literacy domain term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+
+### personal social development (`psed`)
+
+- **Definition**: Personal social development is a whole-child learning domain covering emotional self-regulation, managing self, respectful relationships, personal boundaries and safety, citizenship and everyday wellbeing.
+- **Scope**: Covers England's EYFS PSED Prime Area (`Self-Regulation`, `Managing Self`, `Building Relationships`) and KS1 personal, social, health, citizenship and financial education (aligned with Australia v9 HPE Health, Scotland CfE Health & Wellbeing, and Northern Ireland PDMU). Kept as a domain term outside the 12-value Stage 1 `subject` facet to preserve T6.
+- **Aliases**: PSHE
+- **Example**: EYFS Managing Self ELG and KS1 personal boundaries, consent and needs-vs-wants financial awareness (`learning-research/curriculum/subjects/psed/`).
+- **Near miss**: Physical movement skills such as running, jumping and team games: that is `physical-education`, not `psed`.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: England EYFS 2026 Prime Area (p. 12); Australia v9 HPE (`AC9HPFP01`–`06`, `AC9HP2P01`–`06`); Scotland CfE HWB; `learning-research/curriculum/subjects/psed/`
+- **History**: 2026-12-02 added and approved (stage 2e broader-domain term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+
+### religious education (`religious-education`)
+
+- **Definition**: Religious education is a learning domain covering stories, beliefs, festivals, symbols, sacred places, practices, values and big questions across religious and non-religious worldviews.
+- **Scope**: Covers both multi-faith / worldviews programmes (England maintained-school locally agreed syllabuses, Scotland CfE RME) and opt-in denominational tracks (such as Catholic RE from the Irish Episcopal Conference 2015 and Education Scotland RERC). Kept as a domain term outside the 12-value Stage 1 `subject` facet to preserve T6.
+- **Aliases**: RME, RERC
+- **Example**: Exploring major festivals, sacred stories and beliefs across world religions (`scotland-eo-rme`, `RME 1-01a`–`1-09b`) or an opt-in Catholic RE track (`ireland-catholic-re-2015`).
+- **Near miss**: Studying historical timelines of past national events: that is `history`, not `religious-education`.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: Education Scotland CfE RME & RERC; Irish Episcopal Conference 2015 Catholic RE Curriculum; `learning-research/curriculum/subjects/religious-education/`
+- **History**: 2026-12-02 added and approved (stage 2e broader-domain term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+
+### additional language (`additional-language`)
+
+- **Definition**: Additional language is a learning domain covering listening, speaking, phonology, early literacy and intercultural awareness in a language beyond the learner's primary language of instruction.
+- **Scope**: Covers general early-language foundations (Scotland CfE Modern Languages `MLAN 1-*`, Ireland Aistear multilingual awareness, England KS2 Languages bridge) as well as opt-in target-language tracks such as Irish (`Gaeilge`, T2) for English-L1 learners (`ireland-primary-language`). Excludes first-language reading and writing (`literacy`) and first-language talk (`oral-language`).
+- **Aliases**: MFL
+- **Example**: Stage 1–2 Irish (`Gaeilge`, T2) oral immersion and early reading for English-L1 learners (`ireland-primary-language`, pp. 24–29).
+- **Near miss**: Blending English CVC words in Year 1 phonics: that is `literacy`, not `additional-language`.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: Education Scotland CfE Modern Languages (`MLAN 1-*`); NCCA Ireland Primary Language Curriculum (2019, English L1 / Irish L2); `learning-research/curriculum/subjects/languages/`
+- **History**: 2026-12-02 added and approved (stage 2e broader-domain term; T9 fresh-reader name test 2/2 pass; singularised from `additional languages` to satisfy T3; subject to Jonathan veto).
+
+### drama (`drama`)
+
+- **Definition**: Drama is a performing-arts learning domain covering imaginative role-play, voice and movement characterisation, devising and enacting stories, and attentive audience reflection.
+- **Scope**: Covers EYFS socio-dramatic play and KS1 characterisation, improvisation and performance (statutory in Northern Ireland The Arts, Scotland CfE Expressive Arts `EXA 0-14a`/`1-14a`/`1-15a`, and Australia v9 The Arts; embedded in England NC English Spoken Language). Excludes rhythmic dance choreography (`physical-education`) and singing or instrumental performance (`music`).
+- **Aliases**: performing arts
+- **Example**: Improvising and enacting a story in small groups using voice, posture and facial expression (`scotland-eo-expressive-arts`, `EXA 1-14a`).
+- **Near miss**: Performing a rhythmic sequence of travel, turn and jump to music: that is dance (`physical-education`), not `drama`.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: Education Scotland CfE Expressive Arts (`EXA 0-14a`, `EXA 1-14a`, `EXA 1-15a`); Northern Ireland Primary The Arts; `learning-research/curriculum/subjects/drama/`
+- **History**: 2026-12-02 added and approved (stage 2e broader-domain term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+
+### practical life (`practical-life`)
+
+- **Definition**: Practical life is a whole-child learning domain covering everyday self-care and care-of-environment routines, outdoor nature exploration and stewardship, and open-ended logic and inquiry reasoning.
+- **Scope**: Covers Montessori Practical Life (pouring, dressing, tidying, multi-step chores), outdoor nature play and gardening/stewardship (Waldorf, Forest School, Ireland Aistear, Scotland CfE `SOC 1-08a`), and visual/deductive logic puzzles and reasoned inquiry dialogue (Beast Academy, Northern Ireland Thinking Skills). Kept as a domain term outside the 12-value Stage 1 `subject` facet to preserve T6.
+- **Aliases**: life skills
+- **Example**: Pouring, fastening clothes and caring for shared spaces in Montessori Practical Life, or solving deductive logic grids in KS1 (`learning-research/curriculum/subjects/practical-life/`).
+- **Near miss**: Designing and making a wheeled toy vehicle to meet design criteria: that is `design-technology`, not `practical-life`.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: Montessori Foundation Scope & Sequence (2012); Northern Ireland Thinking Skills & Personal Capabilities (pp. 8–9); Ireland Aistear (2024); `learning-research/curriculum/subjects/practical-life/`
+- **History**: 2026-12-02 added and approved (stage 2e broader-domain term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+
+### exercise (`exercise`)
+
+- **Definition**: Exercise is a pedagogical task blueprint that specifies how a learner practises, explores or demonstrates one or more curriculum skills, independent of any specific software or physical build.
+- **Scope**: Sits between curriculum nodes (`curriculum/`) and concrete software or physical builds (`exercise-implementation`). Declares pedagogical purpose, scoring mode, required platform capabilities, difficulty levers, a prose design note and one or more parameterised variants (`exercise-variant`). Excludes a single scored question (`item`) and a concrete app build (`exercise-implementation`).
+- **Aliases**: learning task blueprint
+- **Example**: A Give-N counting exercise blueprint with variants from scattered sets to 5 up to ten-frames to 10, realisable in a 2D tap app, a camera-watched block tray or a VR orchard.
+- **Near miss**: Flashtap's Python `counting.py` module: that is one concrete `exercise-implementation` of the exercise, not the blueprint itself.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/` architecture; Mislevy ECD task model separation
+- **History**: 2026-12-02 added and approved (stage 3 exercise-layer term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+
+### exercise variant (`exercise-variant`)
+
+- **Definition**: Exercise variant is a parameterised configuration of an exercise that binds concrete parameter values or ranges to specific curriculum nodes and targeted misconceptions.
+- **Scope**: Specialises a parent `exercise` by fixing parameter ranges, representations, scaffolding or capability overrides so the variant maps cleanly onto one or more `skill` or `sub-skill` nodes. Excludes the parent `exercise` blueprint and an individual generated `item`.
+- **Aliases**: task variant
+- **Example**: The `to_10_ten_frame` variant of a Give-N counting exercise, fixing `number_range: [1, 10]` and `representation: ten-frame` to map onto `maths.number.cardinality.give_n`.
+- **Near miss**: A single generated prompt asking for 7 apples: that is one `item` produced from the variant.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 exercise-layer term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+
+### platform capability (`platform-capability`)
+
+- **Definition**: Platform capability is a hardware, input, rendering or intelligence feature required by a delivery environment to run an exercise variant.
+- **Scope**: Covers input modalities (touch tap, stylus ink, speech recognition, camera vision, pose tracking, VR hand tracking), output modalities (2D canvas, audio TTS, spatial 3D, haptics, printable physical) and scoring/AI engines (deterministic scorer, pronunciation scorer, LLM dialogue). Distinct from `applied-capability` (cross-curricular curriculum themes such as financial literacy or oracy).
+- **Aliases**: runtime capability, delivery capability
+- **Example**: Requiring `speech-recognition` and `llm-dialogue` to run a conversational Irish L2 role-play exercise.
+- **Near miss**: `financial-literacy` or `oracy` tagged on a curriculum node: those are `applied-capability` themes, not `platform-capability` features.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/capabilities.json`
+- **History**: 2026-12-02 added and approved (stage 3 exercise-layer term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+
+### exercise implementation (`exercise-implementation`)
+
+- **Definition**: Exercise implementation is a concrete software game, app module, simulation or physical kit that realises one or more exercise variants.
+- **Scope**: Includes both first-party builds (such as a Flashtap `kind` module) and catalogued external-reference games, e-learning apps, simulations or physical kits (such as ScratchJr, DragonBox or Montessori apparatus) mapped to exercise variants for landscape comparison. Excludes the implementation-agnostic `exercise` blueprint.
+- **Aliases**: playable build
+- **Example**: `flashtap.kinds.counting.give_n` implementing the `to_5_scattered` and `to_10_ten_frame` variants of `exercise.give_n_collection`.
+- **Near miss**: A prose specification of how a Give-N activity should work across tablets and VR: that is the `exercise`, not an `exercise-implementation`.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/implementation.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 exercise-layer term; T9 fresh-reader name test 2/2 pass; subject to Jonathan veto).
+
+### exploration (`exploration`)
+
+- **Definition**: Exploration is a pedagogical purpose for an exercise that invites open-ended discovery, manipulation or inquiry to build intuition before formal instruction.
+- **Scope**: Includes sandboxes, virtual manipulatives, nature walks, sensory play and "notice and wonder" investigations where learners experiment freely. Excludes scaffolded skill acquisition (`guided-practice`) and original authoring (`creative-expression`).
+- **Aliases**: discovery learning
+- **Example**: Letting a Reception learner freely drag balance-scale weights to notice what makes the beam tip.
+- **Near miss**: Completing ten timed number-bond flashcards: that is `fluency-retrieval`, not `exploration`.
+- **Kind**: role
+- **Facet**: `pedagogical-purpose`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### guided practice (`guided-practice`)
+
+- **Definition**: Guided practice is a pedagogical purpose for an exercise that provides scaffolded practice with hints, worked examples or step-by-step support while acquiring a new skill.
+- **Scope**: Includes stepped modelling, faded scaffolds, audio/visual cues and immediate explanatory hints during initial skill acquisition. Excludes unguided open discovery (`exploration`) and speeded automaticity drills (`fluency-retrieval`).
+- **Aliases**: scaffolded practice
+- **Example**: Tracing a new letter with animated stroke arrows and voice guidance while learning formation.
+- **Near miss**: Rapid-fire recall of mastered 2, 5 and 10 multiplication facts: that is `fluency-retrieval`, not `guided-practice`.
+- **Kind**: role
+- **Facet**: `pedagogical-purpose`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### fluency retrieval (`fluency-retrieval`)
+
+- **Definition**: Fluency retrieval is a pedagogical purpose for an exercise that builds rapid, accurate automaticity through spaced recall or brisk practice on an already acquired skill.
+- **Scope**: Includes spaced flashcards, retrieval sprints, automatic bond recall and quick grapheme-phoneme recognition. Excludes initial scaffolded acquisition (`guided-practice`) and novel real-world problem solving (`transfer-application`).
+- **Aliases**: fluency drill, automaticity practice
+- **Example**: Spaced quick-tap recall of number bonds to 5 without counting aids.
+- **Near miss**: Applying number bonds to solve an unfamiliar two-step shopping story problem: that is `transfer-application`, not `fluency-retrieval`.
+- **Kind**: role
+- **Facet**: `pedagogical-purpose`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### transfer application (`transfer-application`)
+
+- **Definition**: Transfer application is a pedagogical purpose for an exercise that asks learners to apply learned skills in novel, mixed, contextual or real-world problem situations.
+- **Scope**: Includes multi-step word problems, cross-topic challenges, real-world role-play conversations and applying a concept in an unfamiliar representation. Excludes isolated fact recall (`fluency-retrieval`) and open-ended artistic authoring (`creative-expression`).
+- **Aliases**: applied transfer
+- **Example**: Using learned Irish greetings and polite phrases in a simulated shopkeeper conversation.
+- **Near miss**: Repeating isolated Irish vocabulary flashcards: that is `fluency-retrieval`, not `transfer-application`.
+- **Kind**: role
+- **Facet**: `pedagogical-purpose`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### diagnostic probe (`diagnostic-probe`)
+
+- **Definition**: Diagnostic probe is a pedagogical purpose for an exercise specifically designed to surface a known misconception, boundary error or readiness gap.
+- **Scope**: Includes targeted hinge questions, misconception traps (such as testing `8 = 3 + 5` to detect an operator-only view of equals) and baseline placement checks. Excludes routine acquisition practice (`guided-practice`) and fluency drills (`fluency-retrieval`).
+- **Aliases**: error probe, readiness probe
+- **Example**: Presenting `7 = 4 + ___` alongside `4 + 3 = ___` specifically to test whether a learner treats `=` as "makes" rather than balance.
+- **Near miss**: Practising twenty mixed addition facts for speed: that is `fluency-retrieval`, not `diagnostic-probe`.
+- **Kind**: role
+- **Facet**: `pedagogical-purpose`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### creative expression (`creative-expression`)
+
+- **Definition**: Creative expression is a pedagogical purpose for an exercise where the learner authors, composes, builds or performs an original work.
+- **Scope**: Includes drawing, painting, sculpture, composing melodies, devising drama scenes, writing original stories and designing custom models. Excludes constrained discovery sandboxes (`exploration`) and convergent problem solving (`transfer-application`).
+- **Aliases**: original creation
+- **Example**: Composing and recording an original 8-beat rhythm loop to express a storm mood.
+- **Near miss**: Copying a model sentence to practise finger spaces: that is `guided-practice`, not `creative-expression`.
+- **Kind**: role
+- **Facet**: `pedagogical-purpose`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### exact auto scoring (`exact-auto`)
+
+- **Definition**: Exact auto scoring is a scoring mode in which software judges a response deterministically against an exact target answer or finite set of valid answers.
+- **Scope**: Includes multiple-choice taps, exact integer entry, ordered sequence matching, exact sorting into buckets and exact spelling match. Excludes continuous margin-of-error scoring (`tolerance-auto`) and AI rubric judgement (`ai-rubric`).
+- **Aliases**: deterministic scoring
+- **Example**: Checking whether the learner tapped the picture matching the spoken phoneme `/sh/`.
+- **Near miss**: Accepting a dragged clock hand within 5 degrees of quarter past three: that is `tolerance-auto`, not `exact-auto`.
+- **Kind**: role
+- **Facet**: `scoring-mode`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### tolerance auto scoring (`tolerance-auto`)
+
+- **Definition**: Tolerance auto scoring is a scoring mode in which software judges a continuous, spatial, acoustic or motor response within a defined threshold or margin of error.
+- **Scope**: Includes number-line placement within a percentage window, handwriting stroke-path similarity, pitch/rhythm timing accuracy and ASR pronunciation confidence thresholds. Excludes exact discrete matching (`exact-auto`) and open-ended AI rubric evaluation (`ai-rubric`).
+- **Aliases**: threshold scoring
+- **Example**: Scoring a learner's tap on a 0–100 unmarked number line as correct if within ±5 units of 47.
+- **Near miss**: Marking a typed integer `47` right or wrong: that is `exact-auto`, not `tolerance-auto`.
+- **Kind**: role
+- **Facet**: `scoring-mode`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### ai rubric scoring (`ai-rubric`)
+
+- **Definition**: Ai rubric scoring is a scoring mode in which an AI model evaluates an open-ended spoken, written, drawn or conversational response against stated rubric criteria.
+- **Scope**: Includes LLM evaluation of a learner's oral story retelling, conversational role-play in an additional language, reasoned explanation of a science prediction or multimodal vision judgement of a freehand model. Excludes deterministic thresholds (`tolerance-auto`) and human-only judgement (`adult-observed`).
+- **Aliases**: llm rubric scoring
+- **Example**: An LLM tutor scoring whether a learner's spoken explanation of why a raincoat needs waterproof fabric cites a valid material property.
+- **Near miss**: Checking whether a learner's voice amplitude matches a steady clap tempo: that is `tolerance-auto`, not `ai-rubric`.
+- **Kind**: role
+- **Facet**: `scoring-mode`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### adult observed scoring (`adult-observed`)
+
+- **Definition**: Adult observed scoring is a scoring mode in which a parent, teacher or practitioner observes and records judgement of performance directly in person or via playback.
+- **Scope**: Includes live check-offs for PE balance/teamwork, drama characterisation, practical-life chores, PSED turn-taking and parent-guided read-alouds. Excludes automated software scoring (`exact-auto`, `tolerance-auto`, `ai-rubric`) and learner self-checks (`self-assessed`).
+- **Aliases**: practitioner observed scoring
+- **Example**: A parent tapping "secure" after watching a child tie shoelaces and pour water without spilling.
+- **Near miss**: An AI model scoring a recorded audio retelling against a rubric: that is `ai-rubric`, not `adult-observed`.
+- **Kind**: role
+- **Facet**: `scoring-mode`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### self assessed scoring (`self-assessed`)
+
+- **Definition**: Self assessed scoring is a scoring mode in which the learner checks or reflects on their own work against a model, checklist or criteria.
+- **Scope**: Includes comparing one's own handwriting against an exemplar, ticking a simple picture checklist after a D&T build or reflecting on a rehearsal recording. Excludes adult judgement (`adult-observed`) and unscored free play (`unscored-exploratory`).
+- **Aliases**: learner self check
+- **Example**: A Year 2 learner checking their own story draft against a three-icon checklist (capital letters, full stops, finger spaces).
+- **Near miss**: A teacher marking the same story draft: that is `adult-observed`, not `self-assessed`.
+- **Kind**: role
+- **Facet**: `scoring-mode`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).
+
+### unscored exploratory (`unscored-exploratory`)
+
+- **Definition**: Unscored exploratory is a scoring mode in which no right or wrong score is recorded because open engagement, curiosity or creative making is the goal.
+- **Scope**: Includes VR world walks, free music/art canvases, sensory outdoor nature trails and Montessori free-choice explorations where logging participation without judgement protects intrinsic motivation. Excludes learner self-checklists (`self-assessed`) and scored practice (`exact-auto`, `tolerance-auto`, `ai-rubric`, `adult-observed`).
+- **Aliases**: ungraded exploratory
+- **Example**: Exploring a 3D VR rainforest habitat to listen to animal calls and observe canopy layers with no quiz attached.
+- **Near miss**: Taking a 3D rainforest quiz where each animal habitat match is marked right or wrong: that is `exact-auto`, not `unscored-exploratory`.
+- **Kind**: role
+- **Facet**: `scoring-mode`
+- **Status**: approved
+- **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
+- **History**: 2026-12-02 added and approved (stage 3 round 1 passed T7/T8/J23/J34 Fleiss κ=1.00 across 30 unseen zero-leakage items with 5 per value and T9 16/16; subject to Jonathan veto).

@@ -1,0 +1,1 @@
+- **`everyday meaning clash`**: A child misunderstands a lesson because a familiar word means something different in that subject.

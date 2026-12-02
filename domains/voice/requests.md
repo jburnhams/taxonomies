@@ -58,7 +58,7 @@ closes it. Rules: [`design/growth.md`](../../design/growth.md). Nothing here is 
 - **Warrant**: "speaker verifier" 6 in 5 *.md files; identity-embedding models used in diarization 175 mentions, 2026-11-30
 - **Asked**: voice-research, who-is-speaking research pass, branch claude/project-thread-8xtijk
 - **From**: [#62](https://github.com/jburnhams/taxonomies/issues/62)
-- **Outcome**: clarified, `speaker-verifier`: the same model in every use, so its scope now names giving the embeddings a diarizer clusters and scoring a speaker against each enrolment (CAM++ and w2v-BERT 2.0 added to the examples). A widening that keeps every earlier case, so non-breaking (R4). On area: a term is not sorted by area; the item that uses it is, by that use, so a diarization item is not `evaluation` because a verifier is in it. The entry stays under the stage-2 heading where it entered.
+- **Outcome**: clarified, `speaker-verifier`: the same model in every use, so its scope now names giving the embeddings a diariser clusters and scoring a speaker against each enrolment (CAM++ and w2v-BERT 2.0 added to the examples). A widening that keeps every earlier case, so non-breaking (R4). On area: a term is not sorted by area; the item that uses it is, by that use, so a diarisation item is not `evaluation` because a verifier is in it. The entry stays under the stage-2 heading where it entered.
 - **Answered**: 2026-12-01, Claude, weekly intake
 
 ### active speaker detection (`issue-61`)
@@ -106,5 +106,5 @@ closes it. Rules: [`design/growth.md`](../../design/growth.md). Nothing here is 
 - **Warrant**: "diarization" 175 in 25 *.md files of voice-research (incl. stored READMEs), 2026-11-30
 - **Asked**: voice-research, who-is-speaking research pass, branch claude/project-thread-8xtijk
 - **From**: [#58](https://github.com/jburnhams/taxonomies/issues/58)
-- **Outcome**: candidate, `diarization` (aliases diarisation, speaker diarization, who spoke when, `diarize`; spelling on the J8 list for veto), near misses `speaker-identification` and voice activity detection.
+- **Outcome**: candidate, `diarisation` (British spelling, Jonathan 2026-12-02; aliases diarization, speaker diarisation, speaker diarization, who spoke when, `diarize`), near misses `speaker-identification` and voice activity detection.
 - **Answered**: 2026-12-01, Claude, weekly intake

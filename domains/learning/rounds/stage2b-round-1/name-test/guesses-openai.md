@@ -1,0 +1,24 @@
+- **analyse**: Break an idea or problem into parts and work out how they relate.
+- **app content**: Learning materials and activities that pupils can access in an app.
+- **apply**: Use something you have learned to carry out a task or solve a problem.
+- **assessment framework**: A set of criteria for deciding what pupils should be assessed on and how to judge their work.
+- **broader alignment**: A learning objective maps to a target that covers everything in the objective and more.
+- **create**: Draw on what you have learned to produce something original.
+- **cross-curricular numeracy**: The use of mathematical skills across subjects, such as interpreting a graph in geography.
+- **digital AI literacy**: The ability to use digital tools and AI systems and judge how far to trust their outputs.
+- **enrichment source**: A resource that helps pupils explore a topic beyond the core curriculum.
+- **evaluate**: Use evidence and criteria to judge how good a piece of work, idea or solution is.
+- **exact match**: Two objectives describe the same learning at the same level of detail.
+- **financial literacy**: The ability to understand money and make informed decisions about spending, saving and borrowing.
+- **guidance framework**: A set of recommendations that helps schools decide what to teach and how to teach it.
+- **independent learning**: Learning in which pupils plan, carry out and check their own work with limited guidance.
+- **media literacy**: The ability to interpret media messages and judge their purpose and credibility.
+- **narrower alignment**: A learning objective maps to a target that covers only one part of that objective.
+- **national curriculum**: The subjects and learning expectations a country sets for its schools.
+- **oracy**: The ability to speak clearly, listen closely and build on others’ ideas in discussion.
+- **out of scope**: A topic or skill falls outside the boundaries of the curriculum being mapped.
+- **partial match**: Two objectives share some learning, and each also covers something the other leaves out.
+- **remember**: Recall a fact, term or procedure you have learned.
+- **schooling year**: A pupil’s stage in school, usually identified by a year or grade number.
+- **sub-skill**: A specific ability that forms part of a larger skill.
+- **understand**: Make sense of an idea well enough to explain it in your own words.

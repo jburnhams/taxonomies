@@ -1,0 +1,33 @@
+- **adult mediated**: A learning activity or instruction that requires direct guidance, scaffolding, or facilitation by a teacher, parent, or other adult rather than independent student work.
+- **applied capability**: The ability to use learned knowledge and skills effectively to solve real-world or practical problems in context.
+- **big idea**: An overarching, enduring concept or principle that connects multiple topics and anchors deeper understanding across a subject.
+- **breadth enrichment**: Optional learning content that expands a student's exposure to related or adjacent topics beyond the standard curriculum scope.
+- **composition link**: A graph relationship indicating that one learning node is made up of, or combines, several smaller component skills or concepts.
+- **conceptual**: Knowledge focused on understanding underlying principles, relationships, models, and the "why" behind a topic rather than isolated facts or steps.
+- **confounder link**: A connection between two concepts or skills that students frequently confuse with one another due to surface similarities.
+- **cross-link**: A connection linking related concepts or skills across different strands, topics, or subjects within the learning graph.
+- **curriculum leaf**: The smallest, most granular individual learning objective or skill node at the bottom of a curriculum hierarchy.
+- **curriculum mapping**: The alignment between nodes in the learning graph and external standards, frameworks, or official school syllabi.
+- **depth enrichment**: Optional extension material that explores a core topic with greater rigor, complexity, or abstraction rather than moving to new topics.
+- **digital interactive**: A computer- or device-based learning activity where students actively manipulate simulations, widgets, or responsive exercises.
+- **disciplinary**: Knowledge or practices specific to how a particular academic field investigates, reasons, and validates claims (such as scientific inquiry or historical analysis).
+- **extended creation**: A sustained, open-ended project in which students synthesize their learning to design, build, or produce a substantial original artifact.
+- **facilitation link**: A supportive dependency where knowing one concept makes learning another easier or faster, even though it is not strictly required beforehand.
+- **factual**: Discrete, foundational information such as terminology, dates, definitions, and basic truths that students need to recall.
+- **hands-on practical**: A physical, tactile learning activity involving real-world materials, tools, experiments, or crafts.
+- **metacognitive**: Knowledge and skills related to a student's awareness, monitoring, and regulation of their own thinking and learning strategies.
+- **misconception link**: A graph connection tying a target concept to a common faulty belief or systematic error that students hold about it.
+- **official guidance**: Non-binding recommendations, examples, or pedagogical notes published by an education authority to clarify how to teach the curriculum.
+- **parameter dimension**: A configurable axis (such as number range, text complexity, or scaffolding level) along which the difficulty or variation of a skill can be scaled.
+- **prerequisite bridge**: A transitional skill or lesson specifically designed to connect prior knowledge to a more advanced target concept.
+- **procedural**: Knowledge of how to execute a sequence of steps, algorithms, or techniques to accomplish a task.
+- **progression level**: A defined stage or tier representing increasing mastery, complexity, or maturity along a learning pathway.
+- **representation**: A specific way of expressing or modeling a concept—such as visually, symbolically, verbally, or concretely—to support understanding.
+- **spiral link**: A connection linking an earlier introduction of a concept to a later, more sophisticated revisiting of the same idea at a higher grade or level.
+- **statutory core**: The legally mandated, non-negotiable body of curriculum content that all schools are required to teach.
+- **strand**: A major thematic division running vertically through a subject across multiple grade levels (e.g., Geometry within Mathematics).
+- **strong prerequisite**: A strict dependency where a student must master a prior concept or skill before they can meaningfully learn the next one.
+- **sub-strand**: A narrower grouping within a strand that organizes related topics under a more specific focus area.
+- **sub-subject**: A distinct branch or specialized discipline housed within a broader school subject (e.g., Physics within Science).
+- **topic**: A coherent unit of study within a sub-strand grouping closely related lessons and learning objectives.
+- **transfer form**: A type or mode of applying a learned skill to a new context, format, or domain different from the one in which it was originally taught.

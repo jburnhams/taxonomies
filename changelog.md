@@ -2,6 +2,18 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-02
+
+**British spelling for the who-is-speaking terms (branch `claude/term-intake-2026-12-01`).** Jonathan asked for British spellings when reviewing the intake PR: `diarization` becomes `diarisation` (label and ID; it was never on `main`). See `domains/voice/changelog.md`.
+
+**Learning stage 3 adopted after round 1 (branch `learning-stage3-exercises`).** Added the exercise-layer vocabulary (`exercise`, `exercise-variant`, `platform-capability`, `exercise-implementation`) plus two 6-value facets (`pedagogical-purpose` and `scoring-mode`); validated across 30 unseen zero-leakage items in `rounds/stage3-round-1` (5 per value on both facets, scored via `tools/kappa.py`: **100% unanimous, Fleiss' κ = 1.00** on both facets across Claude, OpenAI `gpt-6.2-sol`, and Gemini; T9 **16/16 = 100%**) -> 145 approved terms total. See `domains/learning/changelog.md`.
+
+**Learning stage 2e adopted after round 1 (branch `learning-stage2e-optional-tracks-and-domains`).** Added `optional-track` as a 6th value on `inclusion-role` (revalidated across 30 unseen zero-leakage held-out items in `rounds/stage2e-round-1`, 5 per value per J34/M9: **100% unanimous, Fleiss' κ = 1.00** across Claude, OpenAI `gpt-6.2-sol`, and Gemini) plus 5 broader whole-child learning domain terms (`psed`, `religious-education`, `additional-language`, `drama`, `practical-life`; T9 **6/6 = 100%**) -> 129 approved terms total. See `domains/learning/changelog.md`.
+
+**Learning stage 2d adopted after round 1 (branch `learning-stage2d-foundation-subjects`).** Extended the `subject` facet from 5 to 12 values with England's 7 KS1 foundation subjects (`computing`, `geography`, `history`, `music`, `art`, `design-technology`, `physical-education`); revalidated across 50 unseen held-out items in `rounds/stage2d-round-1` (5 per new value per J34/M9: **100% unanimous, Fleiss' κ = 1.00** across Claude, OpenAI `gpt-6.2-sol`, and Gemini; T9 **7/7 = 100%**) -> 123 approved terms total. See `domains/learning/changelog.md`.
+
+**Learning stage 2c adopted after round 1 (branch `learning-stage2c-independent-curriculum`).** Added `independent-curriculum` as a 5th value on `framework-role` (revalidated across 30 fresh held-out items in `rounds/stage2c-round-1`: 100% unanimous, Fleiss' κ = 1.00 across Claude, OpenAI `gpt-6.2-sol`, and Gemini) plus 4 approved curriculum/literacy terms (`parameter-scope` relabelled to `objective parameter bound`, `everyday-conflict` relabelled to `everyday meaning clash`, `phoneme-manipulation`, `morphology`; T9 5/5 after retests) -> 116 approved terms total. See `domains/learning/changelog.md`.
+
 ## 2026-12-01
 
 **Weekly term intake (branch `claude/term-intake-2026-12-01`).** The scheduled Tuesday intake. Five open requests, all `voice`, from voice-research's who-is-speaking pass; no unfiled "Term requests" lists in the newest prompts or ux-research changelog entries. Nothing breaking.
@@ -10,6 +22,12 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 - `domains/voice/map.md`: links to `visual:recognition`, `visual:embedding`, `visual:identity-record`.
 - `domains/voice/requests.md`, `domains/voice/changelog.md`: outcomes and operations.
 - Promotion (J28): `speaker-verifier`, `intensity-ladder` (voice) and `content-bound-approval`, `model-prompt`, `retrieval` (prompts) pass T1-T6 and are used in two or more docs; ready for a name test on omarchy, not approved here. `parallel-set` is in one doc under its label.
+
+**Learning stage 2b adopted after rounds 1–2 (branch `curriculum-stage-2b`).** Promoted 4 curriculum & mapping facets (`cognitive-demand`, `alignment`, `applied-theme`, `framework-role`; 22 values) + `sub-skill` and `schooling-year` to `approved` (111 approved terms total; Fleiss' κ 1.00 on `cognitive-demand`/`applied-theme`/`framework-role` in round 1, Fleiss' κ 0.97 on revised `alignment` in round 2, T9 92% / 22 of 24). See `domains/learning/changelog.md`.
+
+**Learning stage 2: add `sub-skill` and `schooling-year` (`candidate`, branch `curriculum-stage-2-subskill`).** Deepens the curriculum hierarchy to support objective cross-country diffing and lesson-level Flashtap gap analysis. See `domains/learning/changelog.md`.
+
+**Learning stage 2 (curriculum) adopted after round 1 (branch `curriculum-stage-2`).** Added 4 curriculum facets (`inclusion-role`, `knowledge-form`, `relation`, `teachability`) and 33 terms (87 approved total), ran 3-family J23 agreement (Fleiss' κ 0.82–1.00, 0 Unsorted) and T9 name test (94%, `curriculum leaf` relabelled to `node note`). See `domains/learning/changelog.md`.
 
 ## 2026-11-30
 
