@@ -2,6 +2,11 @@
 
 ## 2026-12-02
 
+**Adopt stage 3c (`interaction-mechanic` 12-value facet) after round 1 (branch `learning-stage3c-interaction-mechanic`).** Replaces bespoke free-text `mechanic` strings in `learning-research/exercises/` with a controlled 12-value facet (`select-match`, `sort-classify`, `sequence-order`, `construct-manipulate`, `adjust-instrument`, `trace-draw`, `encode-compose`, `speak-recite`, `dialogue-roleplay`, `embodied-movement`, `spatial-explore`, `real-world-task`) so exercises can be queried and balanced across modalities.
+- `facets.md`, `glossary.md`: added `interaction-mechanic` (12 approved T3-clean terms) -> **171 approved terms total**.
+- `rounds/stage3c-round-1/` **new**: **36 unseen zero-leakage items** (3 per value), independent ratings (Claude `sonnet`, Gemini subagent; OpenAI CLI rate-limited until 22:25), scored via `tools/kappa.py` (**36/36 = 100%, Cohen's κ = 1.00**), T9 fresh-reader name test (`name-test/`, **24/24 = 100%** across Claude & Gemini), and `results.md`.
+- T1–T6 (`python3 tools/check_domain.py domains/learning`): 171 terms checked, clean except known `maths` T3.
+
 **Adopt stage 3b (exercise delivery & interaction facets: `feedback-style`, `social-mode`, `learning-setting`) after round 1 (branch `learning-stage3b-exercise-facets`).** Completes taxonomy governance of all pedagogical enums in `learning-research/exercises/schema/exercise.schema.json` before the full exercise landscape sweep.
 - `facets.md`, `glossary.md`: added 3 new facets (14 approved terms: `feedback-style` [5], `social-mode` [4], `learning-setting` [5]) -> **159 approved terms total**.
 - `rounds/stage3b-round-1/` **new**: **30 unseen zero-leakage items** (`items-delivery.csv`), independent 3-family ratings (Claude CLI, OpenAI Codex `gpt-6.2-sol`, Gemini subagent), scored directly via `tools/kappa.py` (**30/30 = 100% unanimous, Fleiss' κ = 1.00 on all 3 facets**), T9 fresh-reader name test (`name-test/`, **28/28 = 100%**), and `results.md`.
