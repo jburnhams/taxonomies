@@ -294,3 +294,28 @@ Three facets governing how an `exercise` delivers feedback, who participates wit
   - `indoor-movement`: whole-body physical movement, dancing, balance, drama or active games in an indoor open floor space.
   - `outdoor-nature`: outdoor exploration, fieldwork, gardening, nature observation or outdoor physical play.
   - `vr-space`: immersive virtual reality or spatial augmented reality inside a headset.
+
+---
+
+## Stage 3c: Interaction mechanic facet (2026-12-02)
+
+A controlled 12-value facet classifying *what the learner physically or digitally does* in an `exercise`, replacing bespoke free-text mechanic strings so exercises can be queried and balanced across subjects and modalities. Validated in [`rounds/stage3c-round-1/results.md`](./rounds/stage3c-round-1/results.md).
+
+### Interaction mechanic (`interaction-mechanic`)
+
+- **Question**: What primary action does the learner perform to interact with this exercise?
+- **Principle**: the core observable learner interaction archetype (digital, physical, vocal, embodied or spatial), at T6's 12-value cap.
+- **Values**: `select-match`, `sort-classify`, `sequence-order`, `construct-manipulate`, `adjust-instrument`, `trace-draw`, `encode-compose`, `speak-recite`, `dialogue-roleplay`, `embodied-movement`, `spatial-explore`, `real-world-task`
+- **Value notes**:
+  - `select-match`: pick, tap or pair from discrete options (multiple-choice, twins, memory pairs, toggling fixed regions).
+  - `sort-classify`: assign items into two or more labelled categories, buckets, hoops or Venn sets.
+  - `sequence-order`: place items, numbers, events, timeline cards or steps into an ordered sequence.
+  - `construct-manipulate`: assemble, combine, partition or rearrange discrete virtual or physical pieces (blocks, counters, arrays, tangrams, circuits, word magnets) to form a target quantity, model or structure.
+  - `adjust-instrument`: continuously dial, slide or position a measurement or control instrument (clock hands, number-line slider, balance scale, ruler, turn dial).
+  - `trace-draw`: produce guided or freehand 2D strokes via stylus, finger, pencil or brush (letter/numeral formation, sketching, painting, dot-grid copying).
+  - `encode-compose`: author or type structured symbolic or media output (spelling/writing text, composing music loops, snapping code blocks, building a plan).
+  - `speak-recite`: produce single-turn or rhythmic spoken or sung output (reading aloud, chanting, pronouncing phonemes, singing) without multi-turn conversation.
+  - `dialogue-roleplay`: engage in multi-turn back-and-forth spoken or text conversation, character role-play or Socratic inquiry with a person or AI.
+  - `embodied-movement`: perform whole-body physical movement, dance, balance, clapping/rhythm gestures, sport actions or drama staging.
+  - `spatial-explore`: navigate and investigate a 3D, VR, AR or real-world outdoor environment (steering, walking, spotting landmarks or habitats, compass navigation).
+  - `real-world-task`: carry out an everyday practical-life, crafting, cooking, gardening or tabletop board/card game routine in the physical world.
