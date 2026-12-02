@@ -3,6 +3,16 @@
 Every change as a named operation (spec G4), newest day first. The approving agent is
 named on each line (G1); Jonathan can reverse any of them.
 
+
+## 2026-12-02
+
+- **add** `attendance` and `harness-richness` (kernel) and `elicitation-responder` (control),
+  all `candidate`, answering requests `issue-81`, `issue-82` and `issue-85` from
+  agent-design's glossary-links pass. Labels on J8 item 11 for Jonathan's veto; the
+  asker's "responder" is an alias (J35). Proposed by: Claude.
+- **backlog** idempotent tool (`issue-86`), task handle (`issue-84`) and MCP elicitation
+  (`issue-83`): tool use is not built; three open rows in `backlog.md`. Proposed by: Claude.
+
 ## 2026-11-30
 
 - **add** `content-bound-approval` (issue #49), `candidate`, control area (target

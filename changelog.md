@@ -4,6 +4,11 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-02
 
+**Term intake for agent-design's requests (branch `claude/term-intake-2026-12-02`).** Jonathan pointed at six new `prompts` requests (#81-#86) from agent-design, the new public home of the Keel design. Nothing breaking.
+- `domains/prompts/glossary.md`: **new** `candidate` entries `attendance` (#81), `harness-richness` (#82) and `elicitation-responder` (#85, the asker's "responder" an alias); J8 item 11 for veto.
+- `domains/prompts/backlog.md`: three open tool-use rows: idempotent tool (#86), task handle (#84), MCP elicitation (#83).
+- `domains/prompts/requests.md`, `domains/prompts/changelog.md`: outcomes and operations.
+
 **Learning stage 3b & 3c Codex hardening (branch `learning-stage3bc-codex-hardening`).** Addressed all Codex P2 findings from `#77` and `#78`: expanded Stage 3b to 32 independently shuffled items (`>=5` per value, 3-family Fleiss' κ = 1.00), sharpened `encode-compose` vs `construct-manipulate` symbolic-tile precedence, and expanded Stage 3c to 60 independently shuffled items (5 per value, 3-family Fleiss' κ = 1.00, T9 36/36 = 100%). See `domains/learning/changelog.md`.
 
 **British spelling for the who-is-speaking terms (branch `claude/term-intake-2026-12-01`).** Jonathan asked for British spellings when reviewing the intake PR: `diarization` becomes `diarisation` (label and ID; it was never on `main`). See `domains/voice/changelog.md`.

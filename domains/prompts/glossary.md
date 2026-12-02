@@ -46,6 +46,12 @@ Counts: [`harvest.md`](./harvest.md). Examples link to prompts at commit `a53147
    approval" rather than the asker's "pin": Jonathan's choice the same day, because it is
    the established term for approving a specific hash or version, while "pin" has
    meaning only in context (the repo also pins images and models). "pin" is an alias.
+11. **Request labels of 2026-12-02** (#81, #82, #85): **`attendance`** for whether a person
+   watches a run (the noun of "attended/unattended", the established automation pair;
+   "human in the loop" is already an alias of `person`); **`harness-richness`** (the
+   asker's word; "scaffold" is an alias of `harness`, so "scaffold richness" is only an
+   alias); **`elicitation-responder`**, not the asker's bare "responder", which also names
+   incident responders and HTTP handlers (J35). Each asker's word is an alias.
 
 ## Area values (`area`)
 
@@ -772,6 +778,32 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Status**: approved
 - **Warrant**: reviewer 445; code-review-approaches.md
 - **History**: 2026-11-26 added.
+
+### attendance (`attendance`)
+
+- **Definition**: Attendance is a property of a run that says whether a person is watching it while it runs: interactive, mixed or unattended.
+- **Scope**: Includes the attendance a harness is built for (agent-design records it per harness: Claude Code interactive, SWE-agent and mini-SWE-agent unattended; Keel aims at unattended), a run started by a `trigger` with nobody present, and a mixed run that a person may join mid-way. Excludes which actions need an approval (`permission-mode`) and who answers when one is asked (`approval`, `escalation`): an unattended run can still ask, but its question waits or goes elsewhere.
+- **Aliases**: unattended, attended, interactive run, headless run, hands-off
+- **Example**: [site/src/components/Quadrant.tsx](https://github.com/jburnhams/agent-design/blob/876f469/site/src/components/Quadrant.tsx), harnesses placed by attendance and harness richness; [schemas/harness.schema.json](https://github.com/jburnhams/agent-design/blob/876f469/schemas/harness.schema.json) (`interactive`, `mixed`, `unattended`).
+- **Near miss**: A `permission-mode` such as auto mode: it decides which actions need asking, not whether anyone is there to ask. A background sub-agent: unattended only if no person watches the run that started it.
+- **Kind**: thing
+- **Related**: `run`, `permission-mode`, `approval`, `trigger`
+- **Status**: candidate
+- **Warrant**: attendance or unattended 70 in 31 files of agent-design (`876f469`, one field per harness record); request [#81](https://github.com/jburnhams/taxonomies/issues/81)
+- **History**: 2026-12-02 added (candidate) from request `issue-81`; label on J8 item 11 for veto.
+
+### harness richness (`harness-richness`)
+
+- **Definition**: Harness richness is a property of a harness that says how much it does around the model: minimal, moderate or maximal.
+- **Scope**: Includes what the harness adds beyond a model loop with a shell: its tools, checks, memory, recovery and coordination, as agent-design grades each harness. Excludes what a run is allowed to do (`authority`) and which built-in context it loads (`built-in-scope`).
+- **Aliases**: richness, scaffold richness, thin harness, thick harness, minimal scaffold
+- **Example**: [site/src/components/Quadrant.tsx](https://github.com/jburnhams/agent-design/blob/876f469/site/src/components/Quadrant.tsx), Keel's aim is unattended and maximal; [schemas/harness.schema.json](https://github.com/jburnhams/agent-design/blob/876f469/schemas/harness.schema.json) (`minimal`, `moderate`, `maximal`).
+- **Near miss**: A `tool-surface`: the tools a model is offered is one part of richness, not the whole. The "minimalist scaffold" archetype of the papers: a harness whose richness is minimal, not a separate concept.
+- **Kind**: thing
+- **Related**: `harness`, `tool-surface`
+- **Status**: candidate
+- **Warrant**: richness 47 in 26 files of agent-design (`876f469`, one field per harness record); request [#82](https://github.com/jburnhams/taxonomies/issues/82)
+- **History**: 2026-12-02 added (candidate) from request `issue-82`; label on J8 item 11 for veto.
 
 ## Stage 2: context area, facet values (proposed)
 
@@ -1531,3 +1563,17 @@ Drafted 2026-11-27 from [`backlog.md`](./backlog.md) and [`stage-3/harvest.md`](
 - **Status**: candidate
 - **Warrant**: content-bound or per-version approval 14 in 11 files; pin(s|ned|ning) 221 in 69 files, not all in this sense (prompts `be0fd92`, from the request). Four systems: Keel, SEP-2640, OpenCode, Codex.
 - **History**: 2026-11-30 added from request [#49](https://github.com/jburnhams/taxonomies/issues/49) (`issue-49`); label named for Jonathan's veto (J8 item 10). 2026-11-30 relabelled from "pin" by Jonathan ("a well known term for approving a specific hash or version"; "pin" has meaning only in context); ID changed with it before merge, since the term had not been published.
+
+
+### elicitation responder (`elicitation-responder`)
+
+- **Definition**: An elicitation responder is a fixed rule in a deployment that answers an MCP server's request for input when no person is there to answer it.
+- **Scope**: Includes Keel's per-server responder, which answers from configuration or the run's own parameters, is set by the deployment only (never by a repository, template or sub-agent), and without which the request is cancelled at once; and its rule for when a server asks again. Excludes routing the request to a person (`approval`, `escalation`) and a model choosing the answer.
+- **Aliases**: responder, deployment responder, auto-responder
+- **Example**: [data/decisions/DEC-KEEL-ELICITATION.yaml](https://github.com/jburnhams/agent-design/blob/876f469/data/decisions/DEC-KEEL-ELICITATION.yaml), "cancelled at once unless a deployment responder answers it".
+- **Near miss**: An `allow-list` entry: approves an action without asking; a responder supplies the answer to a question that was asked. A `content-bound-approval`: approves fixed content once, at publish.
+- **Kind**: thing
+- **Related**: `approval`, `escalation`, `attendance`, `mcp`
+- **Status**: candidate
+- **Warrant**: responder 16 in 7 files of agent-design (`876f469`); request [#85](https://github.com/jburnhams/taxonomies/issues/85)
+- **History**: 2026-12-02 added (candidate, control) from request `issue-85`, labelled "elicitation responder" rather than the asker's "responder" (J35: "responder" alone has other senses); label on J8 item 11 for veto.

@@ -161,3 +161,75 @@ answers back to the asker. Nothing here is deleted.
 - **From**: [#20](https://github.com/jburnhams/taxonomies/issues/20)
 - **Outcome**: changed, new candidate `model-prompt` (labelled "prompt") split from `context-window`. `context-window` keeps the limit; the text sent on one request is the prompt, and the alias "prompt" moved with it. Breaking (corrected 2026-11-28; first logged as not breaking): write "prompt" for the text sent on one request and "context window" only for its limit; uses such as "loaded into the context window" still read right. Voice-research keeps writing "model prompt" (an alias here), since "prompt" alone is ambiguous there; mapped in `domains/voice/map.md`. Split named in the PR for Jonathan's veto (R5).
 - **Answered**: 2026-11-28, Claude (by-hand intake in the Taxonomies project, asked by Jonathan)
+
+### idempotent tool (`issue-86`)
+
+- **Ask**: new
+- **Concept**: An idempotent tool is a tool whose second identical call changes nothing more than the first, so a harness may safely call it again.
+- **Looked at**: Lookup returned `tool` and `tool-action`; neither says whether a repeat is safe. Matters for `retry`, `replay` and `resume`, which re-run calls.
+- **Example**: https://github.com/jburnhams/agent-design/blob/main/data/decisions/DEC-KEEL-RESPONDER-REISSUE.yaml
+- **Warrant**: 4 in agent-design, 2026-12-02
+- **Asked**: agent-design, the glossary-links pass (merged to main 2026-12-02)
+- **From**: [#86](https://github.com/jburnhams/taxonomies/issues/86)
+- **Outcome**: backlog: tool use, which no stage has built. Open row in [`backlog.md`](./backlog.md). Until then write "idempotent tool"; `replay` covers a framework running a step again (with its idempotency keys), not the tool's property.
+- **Answered**: 2026-12-02, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### responder (`issue-85`)
+
+- **Ask**: new
+- **Concept**: A responder is a fixed rule in a deployment that answers an MCP server's request for input on behalf of a person who is not there.
+- **Looked at**: Lookup returned `approval` and `escalation`; both route a decision to a person or stricter check, where a responder answers by configuration. Near miss: `content-bound-approval`.
+- **Example**: https://github.com/jburnhams/agent-design/blob/main/data/decisions/DEC-KEEL-ELICITATION.yaml
+- **Warrant**: 14 in agent-design, 2026-12-02
+- **Asked**: agent-design, the glossary-links pass (merged to main 2026-12-02)
+- **From**: [#85](https://github.com/jburnhams/taxonomies/issues/85)
+- **Outcome**: candidate, `elicitation-responder` (control), labelled "elicitation responder": bare "responder" also names incident responders and HTTP handlers (J35), so it is an alias. On J8 item 11 for Jonathan's veto. Near misses `allow-list`, `content-bound-approval`.
+- **Answered**: 2026-12-02, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### task handle (`issue-84`)
+
+- **Ask**: new
+- **Concept**: A task handle is a token that an MCP server returns instead of a result for a long-running tool call, which the client polls until the work finishes.
+- **Looked at**: Lookup returned `tool-call`, `tool` and `tool-result`; none covers a deferred result. Near miss: `suspension`, a run waiting, where a task handle is work running elsewhere.
+- **Example**: https://github.com/jburnhams/agent-design/blob/main/data/decisions/DEC-KEEL-TASK-HANDLES.yaml
+- **Warrant**: 5 in agent-design, 2026-12-02
+- **Asked**: agent-design, the glossary-links pass (merged to main 2026-12-02)
+- **From**: [#84](https://github.com/jburnhams/taxonomies/issues/84)
+- **Outcome**: backlog: tool use (MCP Tasks), which no stage has built. Open row in [`backlog.md`](./backlog.md); write "task handle" until then. `suspension` stays the run waiting.
+- **Answered**: 2026-12-02, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### elicitation (`issue-83`)
+
+- **Ask**: new
+- **Concept**: An elicitation is an MCP request in which a server asks the client for input during a tool call (in the 2026-07-28 revision, an input-required result answered by calling again).
+- **Looked at**: Lookup returned `mcp-server`, `mcp` and `tool-call`; `mcp` includes extensions but none defines this request. Near miss: `approval`, which is the harness asking a person, not a server asking the harness.
+- **Example**: https://github.com/jburnhams/agent-design/blob/main/site/src/pages/Protocol.tsx
+- **Warrant**: 15 in agent-design, 2026-12-02
+- **Asked**: agent-design, the glossary-links pass (merged to main 2026-12-02)
+- **From**: [#83](https://github.com/jburnhams/taxonomies/issues/83)
+- **Outcome**: backlog: tool use (an MCP protocol request), which no stage has built. Open row in [`backlog.md`](./backlog.md), with a note to label it "MCP elicitation" because the `voice` domain's area value `elicitation` means what Jonathan is asked to record. Write "MCP elicitation" until then.
+- **Answered**: 2026-12-02, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### harness richness (`issue-82`)
+
+- **Ask**: new
+- **Concept**: A harness richness is a property of a harness that says how much it does around the model (minimal, moderate or maximal): tools, checks, memory, recovery.
+- **Looked at**: `harness` lists 'scaffold' as an alias, so that word cannot name this axis; no term names the degree. Lookup returned harness and working model only.
+- **Example**: https://github.com/jburnhams/agent-design/blob/main/site/src/pages/Landscape.tsx
+- **Warrant**: 42 in agent-design, 2026-12-02
+- **Asked**: agent-design, the glossary-links pass (merged to main 2026-12-02)
+- **From**: [#82](https://github.com/jburnhams/taxonomies/issues/82)
+- **Outcome**: candidate, `harness-richness` (kernel), the asker's label; "richness", "scaffold richness", thin and thick harness are aliases. On J8 item 11 for veto.
+- **Answered**: 2026-12-02, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### attendance (`issue-81`)
+
+- **Ask**: new
+- **Concept**: An attendance is a property of a run that says whether a person is watching while it runs (interactive, mixed or unattended).
+- **Looked at**: Lookup returned `permission-mode` (which actions need an approval) and `approval`; neither says whether anyone is present. The glossary has no term for unattended or hands-off.
+- **Example**: https://github.com/jburnhams/agent-design/blob/main/site/src/components/Quadrant.tsx
+- **Warrant**: 41 in agent-design, 2026-12-02
+- **Asked**: agent-design, the glossary-links pass (merged to main 2026-12-02)
+- **From**: [#81](https://github.com/jburnhams/taxonomies/issues/81)
+- **Outcome**: candidate, `attendance` (kernel), values interactive, mixed and unattended in its scope; "unattended", "attended", "headless run" are aliases. Near miss `permission-mode`. On J8 item 11 for veto.
+- **Answered**: 2026-12-02, Claude (intake in the Taxonomies project, asked by Jonathan)
