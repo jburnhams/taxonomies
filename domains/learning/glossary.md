@@ -2076,7 +2076,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `interaction-mechanic`
 - **Status**: approved
 - **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
-- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9/J23/J34 3-family Fleiss κ=1.00 across 36 unseen zero-leakage items and T9 36/36; subject to Jonathan veto).
 
 ### group classification (`sort-classify`)
 
@@ -2089,7 +2089,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `interaction-mechanic`
 - **Status**: approved
 - **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
-- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9/J23/J34 3-family Fleiss κ=1.00 across 36 unseen zero-leakage items and T9 36/36; subject to Jonathan veto).
 
 ### ordered sequencing (`sequence-order`)
 
@@ -2102,7 +2102,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `interaction-mechanic`
 - **Status**: approved
 - **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
-- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9/J23/J34 3-family Fleiss κ=1.00 across 36 unseen zero-leakage items and T9 36/36; subject to Jonathan veto).
 
 ### piece manipulation (`construct-manipulate`)
 
@@ -2115,7 +2115,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `interaction-mechanic`
 - **Status**: approved
 - **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
-- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9/J23/J34 3-family Fleiss κ=1.00 across 36 unseen zero-leakage items and T9 36/36; subject to Jonathan veto).
 
 ### instrument adjustment (`adjust-instrument`)
 
@@ -2128,7 +2128,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `interaction-mechanic`
 - **Status**: approved
 - **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
-- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9/J23/J34 3-family Fleiss κ=1.00 across 36 unseen zero-leakage items and T9 36/36; subject to Jonathan veto).
 
 ### freehand drawing (`trace-draw`)
 
@@ -2141,7 +2141,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `interaction-mechanic`
 - **Status**: approved
 - **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
-- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9/J23/J34 3-family Fleiss κ=1.00 across 36 unseen zero-leakage items and T9 36/36; subject to Jonathan veto).
 
 ### symbolic composition (`encode-compose`)
 
@@ -2154,7 +2154,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `interaction-mechanic`
 - **Status**: approved
 - **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
-- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9/J23/J34 3-family Fleiss κ=1.00 across 36 unseen zero-leakage items and T9 36/36; subject to Jonathan veto).
 
 ### vocal recitation (`speak-recite`)
 
@@ -2167,7 +2167,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `interaction-mechanic`
 - **Status**: approved
 - **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
-- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9/J23/J34 3-family Fleiss κ=1.00 across 36 unseen zero-leakage items and T9 36/36; subject to Jonathan veto).
 
 ### conversational roleplay (`dialogue-roleplay`)
 
@@ -2180,7 +2180,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `interaction-mechanic`
 - **Status**: approved
 - **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
-- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9/J23/J34 3-family Fleiss κ=1.00 across 36 unseen zero-leakage items and T9 36/36; subject to Jonathan veto).
 
 ### embodied movement (`embodied-movement`)
 
@@ -2193,7 +2193,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `interaction-mechanic`
 - **Status**: approved
 - **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
-- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9/J23/J34 3-family Fleiss κ=1.00 across 36 unseen zero-leakage items and T9 36/36; subject to Jonathan veto).
 
 ### spatial exploration (`spatial-explore`)
 
@@ -2206,7 +2206,7 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `interaction-mechanic`
 - **Status**: approved
 - **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
-- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9/J23/J34 3-family Fleiss κ=1.00 across 36 unseen zero-leakage items and T9 36/36; subject to Jonathan veto).
 
 ### real-world task (`real-world-task`)
 
@@ -2219,4 +2219,4 @@ learning-research (private) at `d6e1959`.
 - **Facet**: `interaction-mechanic`
 - **Status**: approved
 - **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
-- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9 Cohen κ=1.00 across 36 unseen zero-leakage items and T9 24/24; subject to Jonathan veto).
+- **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9/J23/J34 3-family Fleiss κ=1.00 across 36 unseen zero-leakage items and T9 36/36; subject to Jonathan veto).
