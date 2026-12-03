@@ -1,8 +1,8 @@
 # Learning taxonomy stage 3d, round 1 (`progression-band`, `pacing-gate`; `progression-level` revised): results
 
-**In one line**: the two new terms and the revised `progression-level` were checked in two ways. A 5-way classification check with definitions in view found the boundaries workable: **three model families** each matched the intended term on all 25 items. A name test with no definitions in view found a **real naming problem**: no reader placed a `progression band` inside a `progression level`, and when the two labels were shown together **both** readers (Claude and OpenAI) put them the wrong way round. `pacing gate` and `progression level` read clearly. The checks in this file are mechanical (`python3 tools/check_round.py domains/learning/rounds/stage3d-round-1`) and read the manifest `round.json`.
+**In one line**: the two new terms and the revised `progression-level` were checked in two ways. A 5-way classification check with definitions in view found the boundaries workable: **three model families** each matched the intended term on all 25 items. A name test with no definitions in view found a **real naming problem**: no reader placed a `progression band` inside a `progression level`, and when the two labels were shown together **both** readers (Claude and OpenAI) put them the wrong way round. `pacing gate` and `progression level` read clearly. The evidence in this file is validated mechanically (`python3 tools/check_round.py domains/learning/rounds/stage3d-round-1` reads the manifest `round.json`): run records, prompt and answer hashes, subagent transcripts, counts. The name-test scores themselves are the drafting agent's judgements, which the tool records but cannot check; the guesses are stored so they can be re-scored.
 
-**T9 clear: 5/7**
+**T9 clear: 4/6**
 
 ## Decision for Jonathan
 
@@ -20,10 +20,10 @@ Every run below has a record in `runs/` (CLI and version, model, effort, date, i
 | Claude: 25-item check, 3 labels, contrastive | `2.1.334 (Claude Code)` through `tools/run_rater.py` | `claude-sonnet-5-5` | unset (CLI default; the CLI does not report it) | 2026-12-03 01:37 | new empty directory, tools off, no session saved, user settings and memory not loaded, no MCP servers, slash commands off |
 | OpenAI: 25-item check, 3 labels, contrastive | `codex-cli 0.172.0` through `tools/run_rater.py` | `gpt-6.2-sol` | none (reported by the CLI) | 2026-12-03 09:45 | new empty directory, read-only sandbox, no session saved, user config and project docs ignored, web search off. **Deviations**: no tools-off switch exists; the user's `~/.codex/AGENTS.md` is still loaded (its content is about repo workflow) |
 | Gemini: 25-item check (run 1, on the rewritten items) | antigravity subagent (research type) | Model `flash` was requested; the exact id is not in the transcript | not exposed | 2026-12-03 00:33 | not isolated: read-only file and search tools and the workspace were available; told not to use them. The saved transcript shows 0 tool calls other than its reply |
-| Gemini: `progression level` reader (run 0) | as above | as above | not exposed | 2026-12-03 00:29 | as above; prompt text reconstructed from the invoking message (not saved as a file then) |
-| Gemini: paired reader, `progression band` and `pacing gate` together (run 0) | as above | as above | not exposed | 2026-12-03 00:21 | as above, and **supplementary**: it saw two labels in one session, which breaks the one-label-per-session rule, so its two readings are kept as evidence but not counted |
+| Gemini: `progression level` reader (run 0) | as above | as above | not exposed | 2026-12-03 00:29 | as above; prompt text reconstructed from the invoking message (not saved as a file then). **Supplementary**: its guess had been read before the key idea was written, so it is not counted |
+| Gemini: paired reader, `progression band` and `pacing gate` together (run 0) | as above | as above | not exposed | 2026-12-03 00:21 | as above, and **supplementary**: it saw two labels in one session, which breaks the one-label-per-session rule, and its guesses had been read before the key idea was written, so its two readings are kept as evidence but not counted |
 
-Not run: **fresh Gemini readers** (the subagent quota is exhausted for about five days; not worked around), so Gemini has no counted reading of `progression band` or `pacing gate`; each is covered by two other families.
+Not run: **fresh Gemini readers** (the subagent quota is exhausted for about five days; not worked around), so Gemini has no counted reading of any label; each label is covered by Claude and OpenAI.
 
 A first, unrecorded Claude run of the 25 items was made from a non-empty directory with the user's settings loaded (`answers/claude-run0-unrecorded.csv`). The isolated run above gives **identical answers on all 25 items**, so that deviation did not change the result.
 
@@ -39,12 +39,12 @@ The word-overlap check finds copying; it cannot show that an item does not cue i
 
 ## Name test (T9), no definitions shown
 
-Each counted reading is one label to one fresh reader. `key_idea` was written down before the guesses were read; the drafting agent scored them (the Gemini guesses had been read earlier, so for them the rubric is not blind: `round.json` `t9_meta`).
+Each counted reading is one label to one fresh reader, scored by the drafting agent against a `key_idea` written down before the guess was read. The Gemini guesses had been read earlier, so they are shown for reference and not counted (`round.json`, `rubric_blind`).
 
 | Label | Key idea the name should carry | Claude | OpenAI | Gemini |
 |---|---|---|---|---|
 | progression band | a finer subdivision inside a progression level | partial: "a defined range or level grouping along a learning pathway" | missed: "a range of nearby skill levels grouped into one stage" (the band holds levels) | not counted (paired reader: partial, "a tier, level, or range along a curriculum or skill continuum") |
-| progression level | a stage of a learner's overall progression | clear | clear | clear |
+| progression level | a stage of a learner's overall progression | clear | clear | not counted (clear: "a ranked stage or tier along a learning pathway") |
 | pacing gate | a checkpoint that holds a learner back until a condition is met | clear | clear | not counted (paired reader: clear) |
 
 ## Contrastive name test

@@ -73,7 +73,7 @@ class Fixture:
                 "min_per_value": 5, "definitions": "defs.json",
                 "raters": [{"run": f"runs/{f}.json", "prompt": "prompt.md", "answers": f"answers/{f}.csv"} for f in ("claude", "gemini")],
             }],
-            "t9_meta": {"scored_by": "test", "rubric_fixed_before_reading_guesses": True},
+            "t9_meta": {"scored_by": "test"},
             "t9": [{"label": "alpha thing", "term": "alpha", "key_idea": "sorting of apples",
                     "readers": [self.reader(f) for f in ("claude", "gemini")]}],
         }
@@ -82,7 +82,7 @@ class Fixture:
 
     def reader(self, fam: str) -> dict:
         return {"run": f"runs/t9-{fam}.json", "prompt": "t9prompt.md", "answers": f"t9-{fam}.txt", "guess": "apples",
-                "score": "clear", "why": "says apples"}
+                "score": "clear", "why": "says apples", "rubric_blind": True}
 
     def write(self) -> None:
         (self.rd / "round.json").write_text(json.dumps(self.manifest), encoding="utf-8")
@@ -324,11 +324,32 @@ class RoundTests(unittest.TestCase):
         self.edit_run("runs/gemini.json", transcript_sha256=sha(tr))
         self.assertTrue(self.has("records 0 other tool calls, its transcript shows 1"))
 
-    def test_blind_rubric_false_needs_a_note(self) -> None:
-        self.fx.manifest["t9_meta"]["rubric_fixed_before_reading_guesses"] = False
-        self.assertTrue(self.has("rubric_note"))
-        self.fx.manifest["t9_meta"]["rubric_note"] = "guesses were read first"
-        self.assertEqual(self.errors(), [])
+    def test_a_reading_scored_without_a_prewritten_rubric_cannot_count(self) -> None:
+        r = self.fx.manifest["t9"][0]["readers"][1]
+        r["rubric_blind"] = False
+        self.assertTrue(self.has("can only be `supplementary`"))
+        r.update(supplementary=True, supplementary_reason="read first")
+        self.fx.manifest["t9"][0]["readers"].append(self.fx.reader("claude"))  # keep two counted families
+        self.fx.manifest["t9"][0]["readers"][-1]["run"] = "runs/t9-claude.json"
+        self.assertTrue(self.has("needs two"))  # only one counted family left
+
+    def test_rubric_blind_must_be_stated(self) -> None:
+        del self.fx.manifest["t9"][0]["readers"][0]["rubric_blind"]
+        self.assertTrue(self.has("needs `rubric_blind`"))
+
+    def test_an_item_swapped_with_another_is_caught(self) -> None:
+        with (self.fx.rd / "items.csv").open(encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+        rows[0]["text"], rows[1]["text"] = rows[1]["text"], rows[0]["text"]
+        with (self.fx.rd / "items.csv").open("w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=["id", "text", "intended"])
+            w.writeheader()
+            w.writerows(rows)
+        self.assertTrue(self.has("with their ids and text"))
+
+    def test_swapped_definitions_are_caught(self) -> None:
+        (self.fx.rd / "defs.json").write_text(json.dumps({"alpha": "Beta is a sorting of bananas.", "beta": "Alpha is a sorting of apples."}), encoding="utf-8")
+        self.assertTrue(self.has("under its label"))
 
     def test_contrastive_with_one_family_is_a_warning_only_when_pending(self) -> None:
         entry = {"labels": ["alpha thing", "beta thing"], "key_idea": "a pair",

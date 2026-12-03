@@ -249,7 +249,8 @@ three ways that matter:
      saved prompt and answer (the guess must come from that answer), and `results.md` states
      `T9 clear: N/M` computed from those scores. A reading that broke the one-label rule is
      kept as `supplementary` with its reason: it counts neither toward the score nor toward
-     the two families. A label with any reader short of clear
+     the two families. So is a reading whose guess was read before its `key_idea` was
+     written (`rubric_blind: false`): only readings scored against a rubric fixed first count. A label with any reader short of clear
      needs a recorded `disposition` (kept with a note, rename recommended, renamed, retest
      pending). Where two labels are siblings, a **contrastive** reading shows both with no
      definitions and asks how they relate; a hierarchy read the wrong way round is `missed`.

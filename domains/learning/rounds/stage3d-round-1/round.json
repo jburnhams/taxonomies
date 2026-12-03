@@ -48,8 +48,7 @@
   ],
   "t9_meta": {
     "scored_by": "the drafting agent (Claude), against each entry's key_idea",
-    "rubric_fixed_before_reading_guesses": false,
-    "rubric_note": "The Claude and OpenAI readers ran after the key_ideas were written. The Gemini readers had run earlier and the drafting agent had already read their guesses, so for them the rubric is not blind; Jonathan can re-score from the stored guesses."
+    "note": "Counted readings (Claude, OpenAI) ran after the key_ideas were written. The Gemini readings had been read before, so they are supplementary and uncounted; Jonathan can re-score everything from the stored guesses."
   },
   "t9": [
     {
@@ -63,7 +62,8 @@
           "answers": "name-test/claude-progression-band.md",
           "guess": "A \"progression band\" most likely refers to a defined range or level grouping along a learning pathway (e.g., a set of skill levels or grades like \"beginner–intermediate\") that a learner moves through. It marks a stage of proficiency or difficulty that learners progress within before advancing to the next band.",
           "score": "partial",
-          "why": "a range or level grouping along a pathway; says nothing of sitting inside a larger level"
+          "why": "a range or level grouping along a pathway; says nothing of sitting inside a larger level",
+          "rubric_blind": true
         },
         {
           "run": "runs/t9-openai-progression-band.json",
@@ -71,7 +71,8 @@
           "answers": "name-test/openai-progression-band.md",
           "guess": "A range of nearby skill levels grouped into one stage of a learning pathway.",
           "score": "missed",
-          "why": "a range of nearby skill levels grouped into one stage: the band holds levels, the reverse of the key idea"
+          "why": "a range of nearby skill levels grouped into one stage: the band holds levels, the reverse of the key idea",
+          "rubric_blind": true
         },
         {
           "run": "runs/t9-gemini-pair.json",
@@ -81,7 +82,8 @@
           "score": "partial",
           "why": "a tier, level or range of similar competencies; no sign it is nested inside a level",
           "supplementary": true,
-          "supplementary_reason": "this reader saw two labels (progression band and pacing gate) in one session, which breaks the one-label-per-session rule"
+          "supplementary_reason": "this reader saw two labels (progression band and pacing gate) in one session, which breaks the one-label-per-session rule; its guess had been read by the drafting agent before the key_idea was written",
+          "rubric_blind": false
         }
       ],
       "disposition": "rename-recommended",
@@ -98,7 +100,8 @@
           "answers": "name-test/claude-progression-level.md",
           "guess": "A \"progression level\" is a defined step or stage in a learner's advancement through a skill, subject, or curriculum, such as beginner, intermediate, or advanced, or level 3 of a sequence. It marks how far a learner has progressed and typically determines what content or difficulty they are given next.",
           "score": "clear",
-          "why": "a defined step or stage in a learner's advancement"
+          "why": "a defined step or stage in a learner's advancement",
+          "rubric_blind": true
         },
         {
           "run": "runs/t9-openai-progression-level.json",
@@ -106,7 +109,8 @@
           "answers": "name-test/openai-progression-level.md",
           "guess": "A stage in a learning sequence that indicates how far a learner has advanced in a skill or curriculum.",
           "score": "clear",
-          "why": "a stage in a learning sequence showing how far a learner has advanced"
+          "why": "a stage in a learning sequence showing how far a learner has advanced",
+          "rubric_blind": true
         },
         {
           "run": "runs/t9-gemini-level.json",
@@ -114,7 +118,10 @@
           "answers": "name-test/gemini-level.md",
           "guess": "A ranked stage or tier along a sequential learning pathway indicating increasing complexity, mastery, or advancement through a skill or curriculum. It represents where a learner or instructional item sits relative to earlier foundational stages and subsequent more advanced stages.",
           "score": "clear",
-          "why": "a ranked stage or tier along a learning pathway"
+          "why": "a ranked stage or tier along a learning pathway",
+          "rubric_blind": false,
+          "supplementary": true,
+          "supplementary_reason": "its guess had been read by the drafting agent before the key_idea was written"
         }
       ]
     },
@@ -129,7 +136,8 @@
           "answers": "name-test/claude-pacing-gate.md",
           "guess": "A pacing gate is a checkpoint in a course or learning app that holds a learner back from advancing to the next unit or content until some condition is met, such as demonstrating mastery on a quiz, completing prerequisites, or waiting a set amount of time. It keeps learners from moving too fast (or skipping ahead) and spreads out the material at an intended pace.",
           "score": "clear",
-          "why": "a checkpoint that holds a learner back until a condition such as mastery is met"
+          "why": "a checkpoint that holds a learner back until a condition such as mastery is met",
+          "rubric_blind": true
         },
         {
           "run": "runs/t9-openai-pacing-gate.json",
@@ -137,7 +145,8 @@
           "answers": "name-test/openai-pacing-gate.md",
           "guess": "A checkpoint that controls when a learner can move on to the next lesson or skill, based on their progress or the curriculum’s schedule.",
           "score": "clear",
-          "why": "a checkpoint that controls when a learner can move on"
+          "why": "a checkpoint that controls when a learner can move on",
+          "rubric_blind": true
         },
         {
           "run": "runs/t9-gemini-pair.json",
@@ -147,7 +156,8 @@
           "score": "clear",
           "why": "a checkpoint or threshold rule that regulates when a learner may advance",
           "supplementary": true,
-          "supplementary_reason": "this reader saw two labels (progression band and pacing gate) in one session, which breaks the one-label-per-session rule"
+          "supplementary_reason": "this reader saw two labels (progression band and pacing gate) in one session, which breaks the one-label-per-session rule; its guess had been read by the drafting agent before the key_idea was written",
+          "rubric_blind": false
         }
       ]
     }
@@ -166,7 +176,8 @@
           "answers": "name-test/claude-contrastive.md",
           "guess": "1. **progression level**: A single discrete step in a learner's advancement path (e.g., \"Level 3\"), marking how far they have advanced in a curriculum or skill.\n\n2. **progression band**: A grouped range of progression positions (e.g., \"Levels 3–5\" or \"beginner band\") treated as one coarse tier of advancement.\n\n3. **pacing gate**: A checkpoint or condition (such as a mastery score or time requirement) that controls whether and when a learner can move on to the next content.\n\n**Relation:** I'd guess they are nested rather than interchangeable: a progression band is the coarser grouping that contains several finer-grained progression levels.",
           "score": "missed",
-          "why": "nested, but the wrong way round: a band is the coarser grouping that contains several finer levels"
+          "why": "nested, but the wrong way round: a band is the coarser grouping that contains several finer levels",
+          "rubric_blind": true
         },
         {
           "run": "runs/t9-openai-contrastive.json",
@@ -174,7 +185,8 @@
           "answers": "name-test/openai-contrastive.md",
           "guess": "1. **Progression level** is a specific stage of skill or understanding in a learning sequence.\n2. **Progression band** is a range of adjacent stages that together describe a broader phase of learning.\n3. **Pacing gate** is a checkpoint that determines when a learner can move on.\n4. I’d expect progression levels to be finer-grained, with several levels grouped into one progression band.",
           "score": "missed",
-          "why": "expects levels to be finer-grained, with several levels grouped into one band: the wrong way round"
+          "why": "expects levels to be finer-grained, with several levels grouped into one band: the wrong way round",
+          "rubric_blind": true
         }
       ],
       "disposition": "rename-recommended",

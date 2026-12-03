@@ -1158,7 +1158,7 @@ learning-research (private) at `d6e1959`.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: `learning-research/CLAUDE.md` (ability never age); `curriculum-international.md` (H1)
-- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto). 2026-12-03 disambiguated from `progression-band` (removed colliding alias `ability band`, re-tested under T9/M8, stage 3d). 2026-12-03 correction after review (#89): re-scored name test, 3 of 3 readers clear across three families (`rounds/stage3d-round-1/`).
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto). 2026-12-03 disambiguated from `progression-band` (removed colliding alias `ability band`, re-tested under T9/M8, stage 3d). 2026-12-03 correction after review (#89): re-scored name test, 2 of 2 counted readers clear (Claude, OpenAI; a Gemini reader also clear but not counted) (`rounds/stage3d-round-1/`).
 
 ### curriculum mapping (`curriculum-mapping`)
 

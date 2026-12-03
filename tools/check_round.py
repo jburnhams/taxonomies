@@ -78,6 +78,16 @@ def norm(text: str) -> str:
     return " ".join(text.split())
 
 
+def beside(shown: str, key: str, text: str, window: int) -> bool:
+    """True if `text` occurs in `shown` with `key` just before it (a label or id and its own text, in any order of items)."""
+    i = shown.find(norm(text))
+    while i != -1:
+        if key in shown[max(0, i - window):i]:
+            return True
+        i = shown.find(norm(text), i + 1)
+    return False
+
+
 def longest_shared_run(a: list[str], b: list[str]) -> int:
     """Length of the longest run of words that appears in both lists, in the same order."""
     best = 0
@@ -214,13 +224,13 @@ def check_agreement(rd: Path, chk: dict, res: Result, runs: list[dict], claims_t
         pf = rd / rt["prompt"]
         if pf.exists():  # the files measured above are the files this reader was shown
             shown = norm(pf.read_text(encoding="utf-8"))
-            lost = [r["id"] for r in items if norm(r["text"]) not in shown]
+            lost = [r["id"] for r in items if not beside(shown, r["id"], r["text"], 24)]
             if lost:
-                res.err(f"{what}: {rt['prompt']} does not contain the text of items {', '.join(lost[:4])}: "
+                res.err(f"{what}: {rt['prompt']} does not show items {', '.join(lost[:4])} with their ids and text: "
                         f"{chk['items']} is not what this reader saw")
-            gone = [k for k, v in defs.items() if norm(str(v)) not in shown]
+            gone = [k for k, v in defs.items() if not beside(shown, k, str(v), 60)]
             if gone:
-                res.err(f"{what}: {rt['prompt']} does not contain the frozen definition of {', '.join(gone)}: "
+                res.err(f"{what}: {rt['prompt']} does not show the frozen definition of {', '.join(gone)} under its label: "
                         f"{chk['definitions']} is not what this reader saw")
         ans = read_answers(rd / rt["answers"], res, what)
         if set(ans) != set(ids):
@@ -267,6 +277,10 @@ def check_reader(rd: Path, r: dict, res: Result, runs: list[dict], what: str) ->
             res.err(f"{what}: {ap} has changed since {r['run']} recorded it")
         if r.get("guess") and norm(r["guess"]) not in norm((rd / ap).read_text(encoding="utf-8")):
             res.err(f"{what}: the guess recorded for {r['run']} is not in {ap}")
+    if not isinstance(r.get("rubric_blind"), bool):
+        res.err(f"{what}: reader {r.get('run')} needs `rubric_blind` (was the key_idea written before this guess was read?)")
+    elif r["rubric_blind"] is False and not r.get("supplementary"):
+        res.err(f"{what}: reader {r.get('run')} was scored without a pre-written key_idea, so it can only be `supplementary`")
     if r.get("supplementary") and not r.get("supplementary_reason"):
         res.err(f"{what}: a supplementary reading needs a `supplementary_reason`")
     return run
@@ -282,12 +296,8 @@ def check_t9(rd: Path, manifest: dict, res: Result, runs: list[dict]) -> tuple[i
     if not t9:
         res.err("t9: the manifest has no `t9` section")
         return 0, 0
-    meta = manifest.get("t9_meta", {})
-    blind = meta.get("rubric_fixed_before_reading_guesses")
-    if not meta.get("scored_by") or not isinstance(blind, bool):
-        res.err("t9_meta: needs `scored_by` and `rubric_fixed_before_reading_guesses` (true or false)")
-    elif blind is False and not meta.get("rubric_note"):
-        res.err("t9_meta: the rubric was not fixed before the guesses were read; say how in `rubric_note`")
+    if not manifest.get("t9_meta", {}).get("scored_by"):
+        res.err("t9_meta: needs `scored_by` (who scored the guesses; a score is a judgement, which the tool records but cannot check)")
     wanted = set(manifest.get("terms", [])) | set(manifest.get("revised_terms", []))
     got = {e.get("term") for e in t9}
     if wanted - got:
@@ -454,6 +464,9 @@ def stamp(rd: Path, restamp: bool = False) -> int:
         print(f"ERROR: the definitions raters saw no longer match the glossary for {', '.join(sorted(set(stale)))}; "
               "retest before stamping")
         return 1
+    # The frozen definitions do not carry Aliases (raters are not shown them), so a first stamp cannot confirm
+    # that the aliases are the ones tested; it records what the glossary says now. A later alias change is caught
+    # by the refusal below, not silently absorbed.
     changed = [t for t in terms if t in m.get("term_versions", {}) and m["term_versions"][t] != term_version(now[t])]
     if changed and not restamp:
         print(f"ERROR: {', '.join(changed)} changed since this round stamped it; retest it, then run "
