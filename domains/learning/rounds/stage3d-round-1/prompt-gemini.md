@@ -37,11 +37,11 @@ Do NOT use any tools or external knowledge. Output ONLY a CSV with header `id,co
 - `p20`: The four-rung ladder of `(choices, top)` settings defined on Flashtap's `BONDS_10` template that the adaptive stair moves up or down.
 - `p04`: Comparing how coarse tier `L3` (Consolidating Primary) aligns with Scotland Second Level and Singapore Primary 5–6.
 - `p12`: NCETM's additive reasoning spine laying out the step-by-step sequence of arithmetic skills within the calculation strand.
-- `p09`: A developmental range modelled on Birth to 5 Matters Ranges 1–6 that clusters comparable early-years skills across communication, number and understanding the world inside `L0`.
+- `p09`: A developmental slice clustering early colour words, counting three objects, turn-taking and recognising common pets across multiple curriculum areas.
 - `p02`: The top-level ability tier `L4` (Lower Secondary Foundations) used to anchor whole subjects to Key Stage 3 expectations without gating by age.
 - `p03`: Tagging the entire topic of algebraic manipulation as belonging to coarse ability tier `L5` on the canonical `L0`–`L6` ladder.
 - `p23`: Holding back `L0.4` arithmetic rounds for a child who aced all `L0.3` Maths skills but has not yet shown half of `L0.3`'s active Phonics skills.
-- `p08`: Assigning Phase 4 blending, subtraction within 20 and naming animal groups to the same cross-subject sub-tier inside `L1`, checking that no prerequisite runs backwards across tiers.
+- `p08`: Placing consonant-blend decoding, two-digit subtraction and classifying vertebrate groups into the same cross-disciplinary checkpoint slice inside a broader stage.
 - `p11`: The ordered list of fraction skills inside the Number strand moving from equal halves to quarters, thirds, equivalent fractions and adding unlike denominators.
 - `p15`: An authored strand-level ordering of historical chronology skills from personal timelines to local history to ancient civilisations.
 - `p16`: Raising a counting round's `top` parameter from 5 to 10 and increasing the number of on-screen choices from 3 to 6 inside the same template.
@@ -50,10 +50,10 @@ Do NOT use any tools or external knowledge. Output ONLY a CSV with header `id,co
 - `p10`: Exporting four ordered sub-tiers inside `L0` so any learning app knows which Maths, Phonics and Science skills sit side-by-side at the same developmental point.
 - `p24`: A runtime breadth check evaluated at the start of every session to prevent a learner from racing two tiers ahead in Maths while leaving Literacy untouched.
 - `p17`: Shortening the flash duration on a subitising round from 2.0 seconds to 0.8 seconds and disallowing a second peek within the same item template.
-- `p07`: Subdividing `L1` into three ordered cross-subject slices (`L1.1`, `L1.2`, `L1.3`) so early reading, early arithmetic, habitats and basic maps advance together.
+- `p07`: Grouping early sentence writing, place value to 100, seasonal weather and basic map symbols into the middle slice of a key-stage tier so all subjects move forward together.
 - `p25`: A configurable unlock policy in the recommendation engine that opens band `k+1` only once the learner crosses the cross-subject mastery floor in band `k`.
 - `p18`: Switching the arrangement parameter of an object-counting template from a neat horizontal line to a scattered cluster to make items harder.
 - `p21`: A scheduler rule that refuses to serve any `L1.2` rounds until the learner has demonstrated at least 67% of active `L1.1` skills and at least 50% in each active core subject.
-- `p22`: An adaptive-engine threshold check that evaluates only the learner's enrolled tracks and implemented modes to decide whether the next cross-subject tier opens, without changing mastery estimates.
+- `p22`: A software scheduler check that inspects only the activities a child has opted into and has available in the app to decide whether the next cross-disciplinary tier becomes playable.
 - `p05`: Defining seven macro ability tiers from early childhood (`L0`) through upper secondary (`L6`) as the backbone of the curriculum ladder.
 - `p19`: Stepping a clock-reading template from 2 answer choices to 4 choices and widening its distractor closeness without changing the underlying skill.

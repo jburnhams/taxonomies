@@ -23,8 +23,8 @@ CODES = [
 
 
 def main() -> None:
-    defs: dict[str, str] = json.loads(SNAPSHOT.read_text())
-    with ITEMS_CSV.open() as f:
+    defs: dict[str, str] = json.loads(SNAPSHOT.read_text(encoding="utf-8"))
+    with ITEMS_CSV.open(encoding="utf-8") as f:
         items = list(csv.DictReader(f))
 
     for name, seed in [("claude", 901), ("gemini", 902)]:
@@ -51,7 +51,7 @@ def main() -> None:
         out.append("")
         for row in shuffled_items:
             out.append(f"- `{row['id']}`: {row['text']}")
-        (ROUND_DIR / f"prompt-{name}.md").write_text("\n".join(out) + "\n")
+        (ROUND_DIR / f"prompt-{name}.md").write_text("\n".join(out) + "\n", encoding="utf-8")
     print("Wrote prompt-claude.md and prompt-gemini.md from frozen definitions-snapshot.json")
 
 
