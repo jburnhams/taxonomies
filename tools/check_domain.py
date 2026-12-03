@@ -5,7 +5,10 @@ T1 integrity, T2 labels, T3 name form, T4 definition form, T5 kinds, T6 facets.
 Prints one line per problem and exits 1 if any. Heuristic where the spec asks for
 judgement (T3's evaluative-word list, plural endings): it flags, a person decides.
 
-Usage: python3 tools/check_domain.py domains/ux
+Usage: python3 tools/check_domain.py domains/ux [--ci]
+
+With --ci, the heuristic flags (those ending "(check)", where a person decides, such as T3's
+possible plural) are printed as warnings and do not fail; every other problem still does.
 """
 import re, sys
 from pathlib import Path
@@ -32,7 +35,7 @@ def ids_in(v):
     return re.findall(r"`([\w-]+)`", v or "")
 
 
-def main(domain):
+def main(domain, ci=False):
     d = Path(domain)
     G = parse_glossary((d / "glossary.md").read_text())
     F = (d / "facets.md").read_text()
@@ -111,10 +114,11 @@ def main(domain):
         for v in vals:
             if v not in G: err.append(f"T6 facet {fid}: value `{v}` has no glossary entry")
             elif fid not in ids_in(G[v].get("Facet")): err.append(f"T6 `{v}`: Facet field does not name `{fid}`")
-    for e in err: print(e)
-    print(f"{len(G)} terms checked; {len(err)} problem(s)")
-    return 1 if err else 0
+    hard = [e for e in err if not e.endswith("(check)")] if ci else err
+    for e in err: print(("WARN " if ci and e not in hard else "") + e)
+    print(f"{len(G)} terms checked; {len(err)} problem(s)" + (f", {len(hard)} hard" if ci else ""))
+    return 1 if hard else 0
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1]))
+    sys.exit(main(sys.argv[1], ci="--ci" in sys.argv[2:]))

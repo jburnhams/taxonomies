@@ -4,6 +4,8 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-03
 
+**Taxonomy process: check a round's report against its evidence (branch `learning-stage3d-evidence-and-process`).** Proposed as M10 (◆ J36, awaiting Jonathan) after reviews of #77, #78, #88 and #89 found reports saying more than their files showed. New: `tools/run_rater.py` (M6 isolation and a run record per rater), `tools/check_round.py` (a round's `round.json` checked for run records, claims against counts, copied wording, scored name tests with a disposition, and revised terms), `tools/test_tools.py`, and a `Checks` workflow that runs the domain checks, the tool tests and every manifest on each pull request. The learning stage 3d round is the first with a manifest, and its name test is corrected from 6/6 to 4/6. See `design/method-v1.1.md` M10 and `domains/learning/changelog.md`.
+
 **Learning stage 3d adopted after round 1 (branch `learning-stage3d-progression-bands`).** Added `progression-band` (cross-subject subdivision inside a `progression-level`) and `pacing-gate` (runtime cross-subject unlock rule), and disambiguated `progression-level` (removed colliding `ability band` alias); passed T9 (**6/6 = 100%** across Gemini & Claude including revised `progression level` per M8) and supplementary 25-item 2-family 5-way disambiguation check in `rounds/stage3d-round-1` via `tools/kappa.py` (**25/25 = 100%, Cohen's κ = 1.00**) -> 173 approved terms total. See `domains/learning/changelog.md`.
 
 ## 2026-12-02

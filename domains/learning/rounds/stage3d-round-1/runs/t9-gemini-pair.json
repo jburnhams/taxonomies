@@ -1,0 +1,30 @@
+{
+  "family": "gemini",
+  "route": "subagent",
+  "tool": "antigravity subagent (research type)",
+  "tool_version": "not exposed",
+  "model": "Antigravity subagent with Model='flash' requested; exact model id not exposed",
+  "effort": "not exposed",
+  "date_utc": "2026-12-03T09:45Z",
+  "isolation": {
+    "empty_cwd": false,
+    "tools_off": false,
+    "read_only": true,
+    "tool_calls_other_than_reply": 0,
+    "tool_names_other_than_reply": []
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [
+    "empty_cwd, tools_off: the subagent had read-only file and search tools and the workspace available; it was told not to use them, and its transcript shows 0 tool call(s) other than the reply",
+    "prompt text reconstructed from the invoking message; it was not saved as a file when the reader ran (run 0, 2026-12-03 00:21-00:29Z)",
+    "this reader was shown two labels (progression band and pacing gate) in one session, which breaks the one-label-per-session rule; its readings are supplementary"
+  ],
+  "transcript_file": "t9-gemini-pair.transcript.json",
+  "transcript_sha256": "5fbaf4bdfc817c5629b0f68501dfa239b3c8c12767faa48f3c554c075b2c2218",
+  "conversation_id": "603e5c9d-49e7-4a63-8c13-68a56a5df188",
+  "prompt_file": "name-test/run0-prompt-gemini-pair.md",
+  "prompt_sha256": "d90617eb280f265a0e05634f8d93799901f70be438d58bec812ddfe8a375b3ce",
+  "answer_file": "name-test/gemini-pair.md",
+  "answer_sha256": "051f09e0f8d15345c3d6c9f2539b9147cabb8d39b7368b68b4b6fa57e622af68",
+  "raw_file": "t9-gemini-pair.raw.txt"
+}

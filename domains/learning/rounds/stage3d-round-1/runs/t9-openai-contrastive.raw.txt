@@ -1,0 +1,37 @@
+1. **Progression level** is a specific stage of skill or understanding in a learning sequence.
+2. **Progression band** is a range of adjacent stages that together describe a broader phase of learning.
+3. **Pacing gate** is a checkpoint that determines when a learner can move on.
+4. I’d expect progression levels to be finer-grained, with several levels grouped into one progression band.
+OpenAI Codex v0.172.0
+--------
+workdir: /tmp/rater-o6f1zpoz
+model: gpt-6.2-sol
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a23b4b-a7d8-7a43-a691-790f6b7e447e
+--------
+user
+You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools.
+
+Here are three labels from the same taxonomy, with no definitions:
+
+1. progression level
+2. progression band
+3. pacing gate
+
+In one sentence each, say what you think each term means. Then, in one more sentence, say how "progression level" and "progression band" relate: is one finer-grained than or nested inside the other, are they interchangeable, or something else?
+
+Reply with the three guesses and then the one sentence on the relation.
+
+codex
+1. **Progression level** is a specific stage of skill or understanding in a learning sequence.
+2. **Progression band** is a range of adjacent stages that together describe a broader phase of learning.
+3. **Pacing gate** is a checkpoint that determines when a learner can move on.
+4. I’d expect progression levels to be finer-grained, with several levels grouped into one progression band.
+tokens used
+406
+
+[effort none]

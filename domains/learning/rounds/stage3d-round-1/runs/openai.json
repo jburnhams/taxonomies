@@ -1,0 +1,25 @@
+{
+  "family": "openai",
+  "route": "cli",
+  "tool": "codex",
+  "tool_version": "codex-cli 0.172.0",
+  "model": "gpt-6.2-sol",
+  "effort": "none (reported by the CLI)",
+  "date_utc": "2026-12-03T09:45Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": false,
+    "read_only": true,
+    "user_settings_and_memory": "user config ignored (--ignore-user-config, --ignore-rules, project_doc_max_bytes=0); ~/.codex/AGENTS.md is still loaded"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [
+    "tools_off: codex exec has no tools-off switch; a read-only sandbox in an empty directory instead",
+    "user_settings_and_memory: no supported switch removes the user's ~/.codex/AGENTS.md (a probe on 2026-12-03 showed the reader answering from it); its content is about repo workflow"
+  ],
+  "prompt_file": "prompt-openai.md",
+  "prompt_sha256": "903f2a0dd60023e9e6bf7fd80723f75a3589f8118fd4c9d1880716d3e143c495",
+  "answer_file": "answers/openai.csv",
+  "answer_sha256": "0a6a3dc61570658ef6334528b7dc1b32c8399ba522f156a49378dff49d0cfb13",
+  "raw_file": "openai.raw.txt"
+}
