@@ -119,6 +119,41 @@ class WordTests(unittest.TestCase):
         self.assertEqual(t["beta"]["Definition"], "e")
 
 
+class StampTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self._tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self._tmp.cleanup)
+        self.rd = Path(self._tmp.name)
+        frozen = "- **Definition**: Alpha is a sorting of apples.\n- **Scope**: Apples only."
+        (self.rd / "defs.json").write_text(json.dumps({"alpha": frozen}), encoding="utf-8")
+        (self.rd / "round.json").write_text(json.dumps({"domain": "x", "terms": ["alpha"], "checks": [{"definitions": "defs.json"}]}), encoding="utf-8")
+        self.now = {"alpha": {"Definition": "Alpha is a sorting of apples.", "Scope": "Apples only.", "Aliases": "a"}}
+        self._orig = cr.glossary_terms
+        cr.glossary_terms = lambda domain: self.now
+        self.addCleanup(lambda: setattr(cr, "glossary_terms", self._orig))
+
+    def versions(self) -> dict:
+        return json.loads((self.rd / "round.json").read_text(encoding="utf-8")).get("term_versions", {})
+
+    def test_stamp_records_the_version(self) -> None:
+        self.assertEqual(cr.stamp(self.rd), 0)
+        self.assertEqual(self.versions()["alpha"], cr.term_version(self.now["alpha"]))
+
+    def test_alias_only_change_cannot_be_restamped_without_a_retest(self) -> None:
+        cr.stamp(self.rd)
+        old = self.versions()["alpha"]
+        self.now["alpha"] = {**self.now["alpha"], "Aliases": "a, alpha thing"}
+        self.assertEqual(cr.stamp(self.rd), 1)
+        self.assertEqual(self.versions()["alpha"], old)
+        self.assertEqual(cr.stamp(self.rd, restamp=True), 0)
+        self.assertNotEqual(self.versions()["alpha"], old)
+
+    def test_changed_definition_is_refused_even_before_stamping(self) -> None:
+        self.now["alpha"] = {**self.now["alpha"], "Definition": "Alpha is something else."}
+        self.assertEqual(cr.stamp(self.rd), 1)
+        self.assertEqual(self.versions(), {})
+
+
 class RoundTests(unittest.TestCase):
     def setUp(self) -> None:
         self._tmp = tempfile.TemporaryDirectory()

@@ -15,12 +15,13 @@ A round opts in by having `round.json`; rounds without one are legacy and skippe
 Usage:
   python3 tools/check_round.py domains/learning/rounds/stage3d-round-1 [--base origin/main]
   python3 tools/check_round.py --all [--base origin/main]
-  python3 tools/check_round.py --stamp domains/learning/rounds/stage3d-round-1
+  python3 tools/check_round.py --stamp domains/learning/rounds/stage3d-round-1 [--restamp]
 
 `--stamp` records, in the manifest, the version of each tested term (a hash of its
 Definition, Scope and Aliases in the glossary) after checking that the definitions the
 raters saw still match the glossary. Coverage for the glossary-diff warning counts only
-while a term still has the stamped version, so a later revision is not hidden by an old round.
+while a term still has the stamped version, so a later revision is not hidden by an old round;
+stamping a term whose version has changed is refused unless `--restamp` says it was retested.
 
 Exit 1 if any manifest fails or the base ref does not exist. Warnings (a glossary term
 changed or added with no round covering it) do not fail the check: they say what a
@@ -426,8 +427,13 @@ def covered_terms() -> set[tuple[str, str]]:
     return out
 
 
-def stamp(rd: Path) -> int:
-    """Record each tested term's version, after checking the raters saw today's definitions."""
+def stamp(rd: Path, restamp: bool = False) -> int:
+    """Record each tested term's version, after checking the raters saw today's definitions.
+
+    A term that already has a stamped version which differs from today's has changed since it was
+    tested (an alias change, say, which the frozen definitions do not show). Stamping again would
+    make the old round cover a change no reader tested, so it is refused unless `restamp` says the
+    evidence was renewed."""
     mf = rd / "round.json"
     m = json.loads(mf.read_text(encoding="utf-8"))
     domain = m["domain"]
@@ -448,6 +454,11 @@ def stamp(rd: Path) -> int:
         print(f"ERROR: the definitions raters saw no longer match the glossary for {', '.join(sorted(set(stale)))}; "
               "retest before stamping")
         return 1
+    changed = [t for t in terms if t in m.get("term_versions", {}) and m["term_versions"][t] != term_version(now[t])]
+    if changed and not restamp:
+        print(f"ERROR: {', '.join(changed)} changed since this round stamped it; retest it, then run "
+              "`--stamp --restamp` once the round's evidence has been renewed")
+        return 1
     m["term_versions"] = {t: term_version(now[t]) for t in terms}
     mf.write_text(json.dumps(m, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"stamped {len(terms)} term version(s) in {mf}")
@@ -459,10 +470,11 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("rounds", nargs="*")
     p.add_argument("--all", action="store_true")
     p.add_argument("--stamp", action="store_true", help="record term versions in the named rounds' manifests")
+    p.add_argument("--restamp", action="store_true", help="with --stamp: accept terms changed since they were stamped (after a retest)")
     p.add_argument("--base", help="git ref to compare glossaries against, e.g. origin/main")
     args = p.parse_args(argv)
     if args.stamp:
-        return max((stamp(Path(r)) for r in args.rounds), default=0)
+        return max((stamp(Path(r), args.restamp) for r in args.rounds), default=0)
     dirs = [Path(r) for r in args.rounds]
     if args.all:
         dirs += sorted(m.parent for m in ROOT.glob("domains/*/rounds/*/round.json"))
