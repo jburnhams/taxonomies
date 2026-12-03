@@ -1150,15 +1150,15 @@ learning-research (private) at `d6e1959`.
 
 ### progression level (`progression-level`)
 
-- **Definition**: A progression level is a band on our curriculum's ability-based ladder, anchored to national curriculum stages as context rather than age gates.
-- **Scope**: Our canonical level scale (`L0` Early Years through `L6` Upper Secondary) used to locate topics and skills by developmental sophistication while keeping Flashtap's rule that learners progress by evidence of ability, never age. Excludes a statutory school stage (`key-stage`).
-- **Aliases**: curriculum level, ability band
+- **Definition**: A progression level is a coarse multi-year stage on our curriculum's ability-based ladder, anchored to national curriculum stages as context rather than age gates.
+- **Scope**: Our canonical coarse level scale (`L0` Early Foundations through `L6` Upper Secondary) used to locate topics and skills by broad developmental sophistication while keeping Flashtap's rule that learners progress by evidence of ability, never age. Excludes a statutory school stage (`key-stage`), a finer cross-subject tier nested inside a level (`progression-band`) and a single-strand sequence (`progression`).
+- **Aliases**: curriculum level
 - **Example**: `L1` (anchored to England KS1 / Year 1–2, Scotland First level early, Singapore P1–P2).
-- **Near miss**: England `Key Stage 1`: a statutory legal stage (`key-stage`) belonging to DfE, mapped onto `L1`.
+- **Near miss**: `L1.2` (*Mid Core Foundations*): a finer cross-subject subdivision inside `L1`, which is a `progression-band`, not a `progression-level`; England `Key Stage 1` is a statutory legal stage (`key-stage`) belonging to DfE, mapped onto `L1`.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: `learning-research/CLAUDE.md` (ability never age); `curriculum-international.md` (H1)
-- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto). 2026-12-03 disambiguated from `progression-band` (removed colliding alias `ability band`, re-tested under T9/M8, stage 3d).
 
 ### curriculum mapping (`curriculum-mapping`)
 
@@ -2220,3 +2220,29 @@ learning-research (private) at `d6e1959`.
 - **Status**: approved
 - **Warrant**: `learning-research/exercises/schema/exercise.schema.json`
 - **History**: 2026-12-02 added and approved (stage 3c round 1 passed T1-T9/J23/J34 3-family Fleiss κ=1.00 across 60 independently shuffled unseen zero-leakage items with 5 per value and T9 36/36; subject to Jonathan veto).
+
+## Stage 3d: Cross-subject progression and pacing terms (2026-12-03)
+
+### progression band (`progression-band`)
+
+- **Definition**: Progression band is an ordered cross-subject subdivision of a progression level that groups canonical skills of comparable developmental demand across subjects so learners advance broadly rather than in one subject alone.
+- **Scope**: Includes canonical cross-subject sub-tiers nested inside a `progression-level` (such as `L0.1`–`L0.4` within `L0` or `L1.1`–`L1.3` within `L1`, analogous to Development Matters' bands, Birth to 5 Matters' Ranges and CEFR sub-levels), constrained so no `prerequisite` edge runs backwards across bands. Excludes a coarse multi-year stage (`progression-level`), a single-strand ordered skill list (`progression`), a per-template parameter ladder (`difficulty-step`) and the runtime unlock rule (`pacing-gate`).
+- **Aliases**: progression sub-level, developmental band
+- **Example**: `L0.3` (*Letters, sounds and number to 10*), grouping Phase 2 GPCs, number bonds to 5 and everyday materials inside `L0`.
+- **Near miss**: `L0` (*Early Foundations*) as a whole: that is a coarse `progression-level`, not a `progression-band`.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: `learning-research/curriculum-england-eyfs-ks1.md` (Development Matters 3 bands, Birth to 5 Matters 6 Ranges); Curriculum for Wales Progression Steps; Australian Curriculum bands; CEFR sub-levels; `domains/learning/harvest.md` (`band` 60 / 23); `flashtap/src/flashtap/engine/pathway.py`
+- **History**: 2026-12-03 added and approved (stage 3d round 1 passed T9 6/6 across 2 families and supplementary 25-item 2-family 5-way disambiguation check with Cohen's κ=1.00; subject to Jonathan veto).
+
+### pacing gate (`pacing-gate`)
+
+- **Definition**: Pacing gate is a runtime sequencing rule that keeps a later progression band closed until a learner has shown sufficient mastery across active core subjects in the preceding band.
+- **Scope**: Includes adaptive-engine band-unlock thresholds (such as requiring two-thirds of active implemented skills overall and a per-subject floor before opening the next `progression-band`), evaluated only over the learner's active tracks and implemented exercises without modifying skill mastery estimates. Excludes a curriculum graph dependency (`prerequisite`), a static cross-subject grouping (`progression-band`) and an age-based school promotion rule (`key-stage`).
+- **Aliases**: band gate, breadth gate
+- **Example**: Flashtap's `pathway.reached()` holding `L1.1` closed until a learner has shown at least two-thirds of `L0.4`'s active skills and at least half in each active core subject.
+- **Near miss**: Requiring counting before addition via a curriculum graph edge: that is a `prerequisite`, not a `pacing-gate`.
+- **Kind**: thing
+- **Status**: approved
+- **Warrant**: `flashtap/src/flashtap/engine/pathway.py`; mastery-learning and adaptive curriculum sequencing literature
+- **History**: 2026-12-03 added and approved (stage 3d round 1 passed T9 6/6 across 2 families and supplementary 25-item 2-family 5-way disambiguation check with Cohen's κ=1.00; subject to Jonathan veto).
