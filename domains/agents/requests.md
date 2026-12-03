@@ -1,4 +1,4 @@
-# Prompts taxonomy: requests
+# Agents taxonomy: requests
 
 **In one line**: every request for a term, a clarification or a change that reached this
 domain, with its outcome, so the asker can look the answer up.

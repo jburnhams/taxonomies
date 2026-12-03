@@ -35,6 +35,7 @@ Each row gives the recommendation, the stored source it rests on (paths are in
 | J31 | When intake runs (R7) | **At each review, at the start of any thread on a domain, and a weekly scheduled task on Tuesday mornings** | same | R7; the scheduled task in the Taxonomies project |
 | J35 | Does warrant (how often docs use a word) decide a label when the word is ambiguous? | **No.** "The taxonomy process shouldn't overweight bad terms just because docs already say it" (2026-11-30, on request #49, where "pin" was proposed over "content-bound approval" while admitting its other senses) | the frequent word, with its other senses in a near miss | spec N2; growth R3; `domains/prompts/glossary.md` J8 item 10 |
 | J32 | The client `CLAUDE.md` lines | **Keep as merged** (look up, request on a miss, clarify or change, catch up each pass), with the request now an issue | same | prompts and ux-research `CLAUDE.md` |
+| J36 | The prompts domain's name, once the design left `jburnhams/prompts` | **Rename it `agents`** (2026-12-03): "prompts should now be called agents"; it covers the research in `jburnhams/prompts` and the design in `jburnhams/agent-design` | not asked; raised by Jonathan | `domains/prompts/` moved to `domains/agents/`; `tools/term.py` maps the old name to the new one; links in other domains' scope and map files; the domain changelog logs the rename as breaking for clients |
 
 ## Proposed 2026-11-26 (prompts domain, method v1.1)
 

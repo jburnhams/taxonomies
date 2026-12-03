@@ -15,7 +15,7 @@ research, the design and the agents that write Flashtap's selection code say the
 
 Built with the method in [`design/process.md`](../../design/process.md) (version 1) and
 [`design/spec.md`](../../design/spec.md), with the large-domain changes of
-[`design/method-v1.1.md`](../../design/method-v1.1.md) (M1-M9, proposed), as `voice`, `prompts` and
+[`design/method-v1.1.md`](../../design/method-v1.1.md) (M1-M9, proposed), as `voice`, `agents` and
 `learning` are.
 
 - **Context**: [`jburnhams/recommending-research`](https://github.com/jburnhams/recommending-research)
@@ -47,7 +47,7 @@ Built with the method in [`design/process.md`](../../design/process.md) (version
   - Event standards: xAPI (actor, verb, object, result, context), Caliper (Event, Entity, Action, profiles),
     1EdTech CASE (CFItem, CFAssociation), Schema.org `LearningResource`. These keep their own names (see Out
     of scope); the glossary maps to them.
-  - The `learning` glossary for learners, skills, attempts and assessment; `prompts` for language models,
+  - The `learning` glossary for learners, skills, attempts and assessment; `agents` for language models,
     evals and judges; `voice` for `reward` and `preference data` (both `candidate` there).
 
 ## Stages (proposal M1)
@@ -74,14 +74,14 @@ Answered from `facets.md` and `glossary.md` alone (T10).
 10. What is the difference between ranking, a slate, selecting one activity and planning a sequence?
 11. What is the difference between exploration, novelty and serendipity?
 12. What is the difference between a propensity, a confidence and an uncertainty?
-13. Which words here mean the same as a `learning`, `voice` or `prompts` term, and which only look the same?
+13. Which words here mean the same as a `learning`, `voice` or `agents` term, and which only look the same?
 
 ## Out of scope
 
 - **Standards' own names**: xAPI, Caliper, CASE and Schema.org terms keep their spelling; an entry maps them.
 - **Learner and curriculum words**: skill, mastery, attempt, curriculum objective, learner model belong to
   `learning`; this domain links them (map.md) and does not redefine them.
-- **Model and agent words** (language model, eval, benchmark, judge): `prompts`.
+- **Model and agent words** (language model, eval, benchmark, judge): `agents`.
 - **Code identifiers** in Flashtap's engine keep their names; an entry may list one as a hidden label.
 - **Stored copies and quotes** keep their authors' words.
 
@@ -90,7 +90,7 @@ Answered from `facets.md` and `glossary.md` alone (T10).
 - **learning**: the curriculum service supplies desirability for elearning; shared or clashing words: item,
   evidence, engagement, sequencing, subject, feedback, assessment.
 - **voice**: `reward`, `preference data`.
-- **prompts**: model, eval, benchmark, LLM judge (LLM enrichment and LLM-written profiles).
+- **agents**: model, eval, benchmark, LLM judge (LLM enrichment and LLM-written profiles).
 - **ux**: surfaces, rows, cards and explanations shown to people.
 
 ## Ending conditions (each stage)

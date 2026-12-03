@@ -57,14 +57,14 @@ The finished taxonomy must answer these from `facets.md` and `glossary.md` alone
 - strata-react's component and prop names (`Button`, `variant="quiet"`): they are code
   identifiers, governed by the library. Concepts they share with this context are
   mapped, not copied.
-- Agent and prompt design vocabulary ("agent", "skill", "harness"): the prompts context.
+- Agent and prompt design vocabulary ("agent", "skill", "harness"): the agents context.
   "Skill" here means only the `ux-design` skill as a named thing.
 - General colour science terms (OKLCH, APCA, ΔE): defined by their standards; listed
   only where ux-research gives them a local meaning.
 
 ## Neighbours
 
-- **prompts** (`jburnhams/prompts`), not built yet. Known overlap: "surface" ("tool
+- **agents** (`jburnhams/prompts` and `jburnhams/agent-design`; named `prompts` until 2026-12-03). Known overlap: "surface" ("tool
   surface" there), "skill", "agent". `map.md` is written when that context exists
   (spec C3, `closeMatch` by default).
 

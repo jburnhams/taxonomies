@@ -15,7 +15,7 @@ Flashtap packs and the agents that write them say the same thing the same way.
 
 Built with the method in [`design/process.md`](../../design/process.md) (version 1) and
 [`design/spec.md`](../../design/spec.md), with the large-domain changes of
-[`design/method-v1.1.md`](../../design/method-v1.1.md) (M1-M9, proposed), as the `voice` and `prompts`
+[`design/method-v1.1.md`](../../design/method-v1.1.md) (M1-M9, proposed), as the `voice` and `agents`
 domains are.
 
 - **Context**: [`jburnhams/learning-research`](https://github.com/jburnhams/learning-research) (private): the
@@ -87,7 +87,7 @@ Answered from `facets.md` and `glossary.md` alone (T10).
 10. What is the difference between a learner model, a knowledge-tracing model and a psychometric model (IRT)?
 11. What is the difference between engagement, motivation, enjoyment and frustration, and which can software observe?
 12. Which findings concern children's privacy, safety or screen time?
-13. Which words here mean the same as a `prompts` or `voice` term, and which only look the same?
+13. Which words here mean the same as an `agents` or `voice` term, and which only look the same?
 
 ## Out of scope
 
@@ -98,12 +98,12 @@ Answered from `facets.md` and `glossary.md` alone (T10).
   (`src/flashtap/packs/`), checked by `flashtap content check`. This domain names the kinds of thing (skill,
   edge, misconception), not the instances (`maths.counting.objects`).
 - **Stored copies and quotes** keep their authors' words.
-- **Interface design** of Flashtap's screens: the `ux` context. **Agent design**: `prompts`.
+- **Interface design** of Flashtap's screens: the `ux` context. **Agent design**: `agents`.
 
 ## Neighbours
 
 - **ux** (`domains/ux/`): Flashtap's screens follow it; possible shared words: feedback, progress.
-- **prompts**: language model, eval, benchmark (when research uses models to write content or judge it).
+- **agents**: language model, eval, benchmark (when research uses models to write content or judge it).
 - **voice**: Flashtap's spoken lines are made by the same voice service; possible shared words: recording,
   clip.
 

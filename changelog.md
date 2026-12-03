@@ -4,6 +4,12 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-03
 
+**The prompts domain is now `agents` (branch `claude/project-thread-vtwsas`).** Jonathan: "prompts should now be called agents" (J36), after the design (Keel, Forge, Lens) moved from `jburnhams/prompts` to `jburnhams/agent-design`; the domain covers both repos.
+
+- `domains/prompts/` → `domains/agents/` (git move; titles, scope context and the glossary's opening lines updated; term IDs, labels and definitions unchanged). Domain changelog: the rename, marked breaking for clients that read the old path.
+- `tools/term.py`: the old name `prompts` still works for `lookup`, `changes` and issue intake, and says the new name; **new** `audit DOMAIN PATH...` lists aliases and deprecated labels used in a repo's prose (code, links, blockquotes skipped), with the heading word to write. Run on agent-design: fixes in its own PR.
+- `README.md`, `design/spec.md`, `design/growth.md`, `design/decisions.md` (J36), the issue form's domain list (adds `visual`, which was missing), `domains/taxonomies/glossary.md` example links, and the scope and map files of `voice`, `visual`, `recommending`, `learning` and `ux` (`prompts:` IDs are now `agents:`). History (old changelog lines, round files, filed requests) keeps the old name.
+
 **Learning stage 3d adopted after round 1 (branch `learning-stage3d-progression-bands`).** Added `progression-band` (cross-subject subdivision inside a `progression-level`) and `pacing-gate` (runtime cross-subject unlock rule), and disambiguated `progression-level` (removed colliding `ability band` alias); passed T9 (**6/6 = 100%** across Gemini & Claude including revised `progression level` per M8) and supplementary 25-item 2-family 5-way disambiguation check in `rounds/stage3d-round-1` via `tools/kappa.py` (**25/25 = 100%, Cohen's κ = 1.00**) -> 173 approved terms total. See `domains/learning/changelog.md`.
 
 ## 2026-12-02

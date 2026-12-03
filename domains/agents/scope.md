@@ -1,6 +1,6 @@
-# Prompts taxonomy: scope
+# Agents taxonomy: scope
 
-**In one line**: the vocabulary for `jburnhams/prompts` (agents, harnesses, models, tools
+**In one line**: the vocabulary for agent design and research, `jburnhams/prompts` and `jburnhams/agent-design` (agents, harnesses, models, tools
 and MCP, context, control, evals), built in stages because the domain is too large for
 one pass: first the core words and one question that splits the repo into areas, then
 one area at a time.
@@ -17,9 +17,12 @@ Built with the method in [`design/process.md`](../../design/process.md) (version
 [`design/spec.md`](../../design/spec.md), with the large-domain changes proposed in
 [`design/method-v1.1.md`](../../design/method-v1.1.md) (M1-M8, not yet adopted; M8, the term backlog and revision pass, from stage 3).
 
-- **Context**: [`jburnhams/prompts`](https://github.com/jburnhams/prompts): the research
-  docs at the root, the per-source folders' READMEs, and the designs in `agent-design/`
-  (Keel, Forge, Lens). Short context name: `prompts`.
+- **Context**: [`jburnhams/prompts`](https://github.com/jburnhams/prompts) (the research
+  docs at the root and the per-source folders' READMEs) and
+  [`jburnhams/agent-design`](https://github.com/jburnhams/agent-design) (the designs, Keel,
+  Forge and Lens, in `spec/`, and the site built from them; moved out of `prompts/agent-design/`
+  on 2026-12-03). Short context name: `agents` (named `prompts` until 2026-12-03, J36; the old
+  name still works in `tools/term.py`).
 - **Purpose**: to name the concepts of agent design once, and sort every mechanism the
   repo describes by the questions a research pass or a design doc asks of it: which
   part of an agent system it belongs to, who makes the call, and when it acts.

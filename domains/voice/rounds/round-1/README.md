@@ -28,7 +28,7 @@ of the largest facet (`area`, 7 values: 35).
 
 ## Running the raters (on omarchy, through each vendor's CLI)
 
-As `prompts` stage 3 ([`../../../prompts/stage-3/rounds/round-1/README.md`](../../../prompts/stage-3/rounds/round-1/README.md),
+As `prompts` stage 3 ([`../../../agents/stage-3/rounds/round-1/README.md`](../../../agents/stage-3/rounds/round-1/README.md),
 method v1.1 M6): a new empty directory per rater holding only its prompt, read-only, tools
 and web off where the CLI allows, the whole prompt as the only input, the strongest model
 at high effort (`claude -p --model opus`; `codex exec --sandbox read-only` with

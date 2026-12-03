@@ -12,13 +12,13 @@ a held-out take and a citation), and several words for one thing (take, recordin
 utterance, clip). This folder fixes one word per idea, and a few questions that sort every
 source and finding, so research passes, designs and the agents that write them say the same
 thing the same way. Where a concept is also an agent-design concept (a language model, an
-eval, a model that judges another's output), it uses the `prompts` word or maps to it
+eval, a model that judges another's output), it uses the `agents` word or maps to it
 ([`map.md`](./map.md)).
 
 Built with the method in [`design/process.md`](../../design/process.md) (version 1) and
 [`design/spec.md`](../../design/spec.md), with the large-domain changes of
 [`design/method-v1.1.md`](../../design/method-v1.1.md) (M1-M8, proposed), as the
-`prompts` domain is.
+`agents` domain is.
 
 - **Context**: [`jburnhams/voice-research`](https://github.com/jburnhams/voice-research)
   (private): the topic docs at the root (`spoken-*.md`, `written-*.md`), the two
@@ -71,7 +71,7 @@ Answered from `facets.md` and `glossary.md` alone (T10).
 10. What is a held-out set, and what counts as leakage into it?
 11. What is the difference between zero-shot cloning, fine-tuning and an adapter?
 12. What is the difference between retrieval, few-shot examples and a style profile for the written voice?
-13. Which words here mean the same as a `prompts` term, and which only look the same?
+13. Which words here mean the same as an `agents` term, and which only look the same?
 
 ## Competency questions (stage 2, evaluation)
 
@@ -99,14 +99,14 @@ Answered from `facets.md` and `glossary.md` alone (T10).
   `express-as`, `category`), metric acronyms (WER, MOS, EER) and model names
   (Qwen3-TTS, tiny-voca) are governed by their owners; an entry links to them, it does
   not rename them. The repo's CLAUDE.md already says to use the W3C words for markup.
-- **Agent design**: how an agent harness, its tools and its context work is the `prompts`
+- **Agent design**: how an agent harness, its tools and its context work is the `agents`
   context. Where voice-research uses one of those concepts (a language model, an eval, a
-  model that judges output), it maps to the `prompts` term ([`map.md`](./map.md)).
+  model that judges output), it maps to the `agents` term ([`map.md`](./map.md)).
 - **Interface design** of the recording studio: the `ux` context.
 
 ## Neighbours
 
-- **prompts** (`domains/prompts/`, stages 1-3 in use): shared concepts `language-model`,
+- **agents** (`domains/agents/`, stages 1-3 in use): shared concepts `language-model`,
   `eval`, `benchmark`, `second-model` (the LLM judge here is narrower); words that look
   the same but name different things here: `session`, `transcript`, `prompt`. Links
   are in [`map.md`](./map.md), `closeMatch` by default (spec C3).
@@ -114,7 +114,7 @@ Answered from `facets.md` and `glossary.md` alone (T10).
 
 ## Ending conditions (each stage)
 
-As `prompts` (J23 and method v1.1), on the same round:
+As `agents` (J23 and method v1.1), on the same round:
 
 - T1-T6 clean.
 - T7: every item in a fresh sample of 40 gets a value in every facet, or goes to

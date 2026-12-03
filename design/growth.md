@@ -59,8 +59,8 @@ them from GitHub:
 
 ```bash
 T=https://raw.githubusercontent.com/jburnhams/taxonomies/main/tools/term.py
-curl -fsSL $T | python3 - lookup prompts "approval timeout"
-curl -fsSL $T | python3 - changes prompts --since 2026-11-26
+curl -fsSL $T | python3 - lookup agents "approval timeout"
+curl -fsSL $T | python3 - changes agents --since 2026-11-26
 ```
 
 `lookup` folds case and hyphens, so an alias or old label finds its term and says to
@@ -160,7 +160,7 @@ For `clarify` or `change`, add a `### Term` section with the term's ID.
   facet has, it also goes on the facet's **Unsorted** list (S6) and waits for the next
   round, because a new value changes what the facet's kappa measured. In a staged
   domain (method v1.1 M1), a request in an area not yet built goes into that stage's
-  harvest instead: where the domain keeps a term backlog (`domains/prompts/backlog.md`,
+  harvest instead: where the domain keeps a term backlog (`domains/agents/backlog.md`,
   M8, proposed as J33), it becomes an open backlog row whose **Opened by** names the
   issue, so a stage has one list to start from, and the outcome is `backlog`. The asker
   keeps using its own word meanwhile (loop step 2). When a stage takes the row, it adds

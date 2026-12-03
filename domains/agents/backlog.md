@@ -1,4 +1,4 @@
-# Prompts taxonomy: term backlog
+# Agents taxonomy: term backlog
 
 **In one line**: concepts that a settled term opens but no stage has defined yet, so each
 stage starts from a list instead of from memory (method v1.1 M8, proposed as J33).

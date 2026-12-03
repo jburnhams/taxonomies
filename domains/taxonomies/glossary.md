@@ -359,7 +359,7 @@ case-insensitive matches (plurals included) over `design/*.md` and `domains/ux/`
 - **Definition**: A term backlog is a list of concepts that settled terms have opened and that no stage has defined yet.
 - **Scope**: One row per concept, with the term that opened it, its warrant and the stage expected to take it (method v1.1 M8). Kept in `domains/<name>/backlog.md`.
 - **Aliases**: backlog
-- **Example**: [prompts backlog](../prompts/backlog.md)
+- **Example**: [agents backlog](../agents/backlog.md)
 - **Near miss**: Candidate terms: already drafted entries; a backlog row has no entry yet.
 - **Kind**: thing
 - **Related**: `harvest`
@@ -372,7 +372,7 @@ case-insensitive matches (plurals included) over `design/*.md` and `domains/ux/`
 - **Definition**: A revision pass is a happening in which a stage re-reads the earlier entries its harvest touches and records each change as an operation.
 - **Scope**: Clarifications are redefinitions or new near misses; breaking changes are splits, merges, moves or deprecations (G4, G5). Changed entries go back to `candidate` and are retested in that stage (method v1.1 M8).
 - **Aliases**: revision, review of earlier terms
-- **Example**: [prompts stage 3 revision pass](../prompts/stage-3/revision.md)
+- **Example**: [agents stage 3 revision pass](../agents/stage-3/revision.md)
 - **Near miss**: A round's fixes: they change the entries that round tested, not earlier stages' entries.
 - **Kind**: happening
 - **Related**: `operation`, `term-backlog`
@@ -543,7 +543,7 @@ case-insensitive matches (plurals included) over `design/*.md` and `domains/ux/`
 - **Definition**: A breaking operation is an operation after which a domain repo's existing uses of a label or a term no longer match the glossary.
 - **Scope**: A rename, split, merge, move or deprecate that touches a term, or a redefine that moves a term's boundary. Excludes an add, and a redefine that only clarifies (every item already sorted under the term still fits).
 - **Aliases**: breaking change
-- **Example**: [prompts changelog, rename of `rule` to "fixed logic"](../prompts/changelog.md)
+- **Example**: [agents changelog, rename of `rule` to "fixed logic"](../agents/changelog.md)
 - **Near miss**: Alias drift: the domain repo's lag after a breaking operation, not the operation itself.
 - **Kind**: happening
 - **Broader**: `operation`

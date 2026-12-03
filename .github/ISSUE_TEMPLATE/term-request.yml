@@ -14,7 +14,7 @@ body:
     id: domain
     attributes:
       label: Domain
-      options: [prompts, ux, taxonomies, voice, learning, recommending]
+      options: [agents, ux, taxonomies, voice, learning, recommending, visual]
     validations: { required: true }
   - type: dropdown
     id: ask
