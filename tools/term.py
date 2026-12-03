@@ -256,34 +256,52 @@ def cmd_changes(a):
 # ---------- audit ----------
 
 def prose_lines(text):
-    """(line number, prose) for a markdown text: fenced code, inline code, link targets, HTML
-    comments and blockquotes (quoted sources keep their authors' words) are blanked."""
-    out, fence = [], False
+    """(line number, prose) for a markdown text: fenced code (closed only by a fence of the same
+    character at least as long), inline code of any backtick run, link targets, HTML comments
+    (also across lines) and blockquotes (quoted sources keep their authors' words) are blanked."""
+    out, fence, comment = [], None, False
     for n, line in enumerate(text.split("\n"), 1):
-        if re.match(r"^\s*(```|~~~)", line):
-            fence = not fence
+        fm = re.match(r"^\s*(`{3,}|~{3,})", line)
+        if fence:
+            if fm and fm.group(1)[0] == fence[0] and len(fm.group(1)) >= len(fence) and not line.strip()[len(fm.group(1)):].strip():
+                fence = None
             continue
-        if fence or line.lstrip().startswith(">"):
+        if fm:
+            fence = fm.group(1)
             continue
-        line = re.sub(r"`[^`]*`", " ", line)
+        if comment:
+            if "-->" not in line:
+                continue
+            line, comment = line.split("-->", 1)[1], False
+        line = re.sub(r"<!--.*?-->", " ", line)
+        if "<!--" in line:
+            line, comment = line.split("<!--", 1)[0], True
+        if line.lstrip().startswith(">"):
+            continue
+        line = re.sub(r"(`+)(?!`).*?(?<!`)\1(?!`)", " ", line)
         line = re.sub(r"\]\([^)]*\)", "] ", line)
-        line = re.sub(r"<!--.*?-->|https?://\S+", " ", line)
+        line = re.sub(r"https?://\S+", " ", line)
         out.append((n, line))
     return out
 
 
 def audit_rules(terms):
-    """(pattern, old word, term, why) for every alias and every deprecated label."""
+    """(pattern, old word, term, why) for every alias and every deprecated label. An alias of a
+    deprecated term points at the term that replaced it, not at the retired label."""
+    def replacement(t):
+        rep = [terms[i]["label"] for i in ids_in(t.get("Replaced by")) if i in terms]
+        return ", ".join(rep) or t.get("Replaced by", "?")
     rules = []
     for t in terms.values():
-        st = (t.get("Status") or "").split()[0] if t.get("Status") else ""
-        if st == "deprecated":
-            rep = [terms[i]["label"] for i in ids_in(t.get("Replaced by")) if i in terms]
-            rules.append((t["label"], t, "deprecated; use " + (", ".join(rep) or t.get("Replaced by", "?"))))
+        deprecated = (t.get("Status") or "").split()[:1] == ["deprecated"]
+        if deprecated:
+            rules.append((t["label"], t, "deprecated; use " + replacement(t)))
         for al in (t.get("Aliases") or "").split(","):
-            al = al.strip().strip('"').strip()
+            al = re.sub(r"[`*_\"\u201c\u201d]", "", al).strip()
             if al and al.lower() not in ("none", "-") and fold(al) != fold(t["label"]):
-                rules.append((al, t, f"alias of {t['label']} (`{t['id']}`)"))
+                why = (f"alias of deprecated {t['label']}; use " + replacement(t)) if deprecated \
+                    else f"alias of {t['label']} (`{t['id']}`)"
+                rules.append((al, t, why))
     out = []
     for word, t, why in rules:
         pat = r"(?<![\w-])" + r"[-\s]+".join(map(re.escape, word.split())) + r"(?:s|es)?(?![\w-])"
