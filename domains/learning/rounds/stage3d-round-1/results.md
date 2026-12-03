@@ -1,55 +1,62 @@
 # Learning taxonomy stage 3d, round 1 (`progression-band`, `pacing-gate`; `progression-level` revised): results
 
-**In one line**: the two new terms and the revised `progression-level` were checked in two ways. A 5-way classification check with definitions in view found the boundaries workable (25 of 25 items matched the intended term for both readers). A name test with no definitions in view found a **real naming problem**: no reader placed a `progression band` inside a `progression level`, and when the two labels were shown together the reader put them the wrong way round. `pacing gate` and `progression level` read clearly. The checks in this file are mechanical (`python3 tools/check_round.py domains/learning/rounds/stage3d-round-1`) and read the manifest `round.json`.
+**In one line**: the two new terms and the revised `progression-level` were checked in two ways. A 5-way classification check with definitions in view found the boundaries workable: **three model families** each matched the intended term on all 25 items. A name test with no definitions in view found a **real naming problem**: no reader placed a `progression band` inside a `progression level`, and when the two labels were shown together **both** readers (Claude and OpenAI) put them the wrong way round. `pacing gate` and `progression level` read clearly. The checks in this file are mechanical (`python3 tools/check_round.py domains/learning/rounds/stage3d-round-1`) and read the manifest `round.json`.
 
-**T9 clear: 4/6**
+**T9 clear: 5/7**
 
 ## Decision for Jonathan
 
-`progression band` stays approved and in use (option A, 2026-12-03), with its disposition recorded in `round.json` as `rename-recommended`. Two ways to close it, both needing a retest by two families:
+`progression band` stays approved and in use (option A, 2026-12-03), with its disposition recorded in `round.json` as `rename-recommended`. With two families now agreeing it is inverted, the case for acting is stronger. Two ways to close it, both needing a retest by two families:
 
 - **Relabel to `progression sub-level`** (it is already an alias, and CEFR sub-levels are the precedent): the nesting is then in the name. Ripple: the label in the glossary and docs; the field names `band` and `bandId` in `learning-research` and `bands` in `strata-python` can stay as code words or follow (G6).
 - **Keep the label and add a near miss** that says a band is the *smaller* piece ("a range of several levels, such as levels 3 to 5, is the reverse nesting") and retest.
 
 ## Run settings (M6)
 
-Every run below has a record in `runs/` (CLI and version, model, effort, date, isolation, prompt hash). The CLI's own system prompt cannot be removed; the Claude CLI also loads the user's settings and memory by default (a probe on 2026-12-03 showed it answering from them), so every Claude run here passed `--setting-sources ''`.
+Every run below has a record in `runs/` (CLI and version, model, effort, date, isolation, prompt hash, and for subagents a saved transcript of their tool calls). Each CLI's own system prompt could not be removed. The Claude CLI loads the user's settings and memory by default (a probe on 2026-12-03 showed it answering from them), so every Claude run passed `--setting-sources ''`. The Codex CLI also loads the user's `~/.codex/AGENTS.md` by default, and a probe showed it still does after `--ignore-user-config --ignore-rules -c project_doc_max_bytes=0`; no supported switch removes it, so that is a recorded deviation, not a fix. Web search was disabled for Codex.
 
 | Reader | Tool and version | Model | Effort | Date (UTC) | Isolation |
 |---|---|---|---|---|---|
-| Claude, 25-item check and 4 name-test readers | `2.1.334 (Claude Code)` through `tools/run_rater.py` | `claude-sonnet-5-5` | unset (CLI default; the CLI does not report it) | 2026-12-03 01:37 | new empty directory, tools off, no session saved, user settings and memory not loaded, no MCP servers, slash commands off |
-| Gemini, 25-item check (run 1, on the rewritten items) | antigravity subagent (research type) | Model `flash` was requested; the exact id is not in the transcript | not exposed | 2026-12-03 00:33 | not isolated: the subagent had read-only file and search tools and the workspace; told not to use them. Its transcript shows 0 tool calls other than its reply |
-| Gemini, 2 name-test readers (run 0) | antigravity subagent (research type) | as above | not exposed | 2026-12-03 00:21 to 00:29 | as above; prompt text reconstructed from the invoking message (not saved as a file then) |
+| Claude: 25-item check, 3 labels, contrastive | `2.1.334 (Claude Code)` through `tools/run_rater.py` | `claude-sonnet-5-5` | unset (CLI default; the CLI does not report it) | 2026-12-03 01:37 | new empty directory, tools off, no session saved, user settings and memory not loaded, no MCP servers, slash commands off |
+| OpenAI: 25-item check, 3 labels, contrastive | `codex-cli 0.172.0` through `tools/run_rater.py` | `gpt-6.2-sol` | none (reported by the CLI) | 2026-12-03 09:45 | new empty directory, read-only sandbox, no session saved, user config and project docs ignored, web search off. **Deviations**: no tools-off switch exists; the user's `~/.codex/AGENTS.md` is still loaded (its content is about repo workflow) |
+| Gemini: 25-item check (run 1, on the rewritten items) | antigravity subagent (research type) | Model `flash` was requested; the exact id is not in the transcript | not exposed | 2026-12-03 00:33 | not isolated: read-only file and search tools and the workspace were available; told not to use them. The saved transcript shows 0 tool calls other than its reply |
+| Gemini: `progression level` reader (run 0) | as above | as above | not exposed | 2026-12-03 00:29 | as above; prompt text reconstructed from the invoking message (not saved as a file then) |
+| Gemini: paired reader, `progression band` and `pacing gate` together (run 0) | as above | as above | not exposed | 2026-12-03 00:21 | as above, and **supplementary**: it saw two labels in one session, which breaks the one-label-per-session rule, so its two readings are kept as evidence but not counted |
 
-Not run: **OpenAI** (the Codex CLI is at its usage limit until about 03:26 UTC) and **fresh Gemini readers** (the subagent quota is exhausted for about five days). Neither limit was worked around.
+Not run: **fresh Gemini readers** (the subagent quota is exhausted for about five days; not worked around), so Gemini has no counted reading of `progression band` or `pacing gate`; each is covered by two other families.
 
 A first, unrecorded Claude run of the 25 items was made from a non-empty directory with the user's settings loaded (`answers/claude-run0-unrecorded.csv`). The isolated run above gives **identical answers on all 25 items**, so that deviation did not change the result.
 
-## Supplementary 2-family boundary check
+## Supplementary boundary check
 
-Not a T8 round: it has two model families, not three, and the terms are not a facet. Its job is to show the five progression terms can be told apart once their definitions are in view.
+Three model families, but not a T8 round: the five terms are not one facet and the sample is 25 items, under the 30 a formal test needs. Its job is to show the five progression terms can be told apart once their definitions are in view.
 
-| Sample | Unanimous | Cohen's κ (Claude, Gemini) | Matching the intended term | Longest run of words copied from the definitions |
+| Sample | Unanimous | Fleiss' κ (3 families) | Matching the intended term | Longest run of words copied from the definitions |
 |---|---|---|---|---|
-| 25 items (`p01` to `p25`, 5 per term, order shuffled per reader) | 25/25 | 1.00 | Claude 25/25, Gemini 25/25 | 3 words |
+| 25 items (`p01` to `p25`, 5 per term, order shuffled per reader) | 25/25 | 1.00 | Claude 25/25, Gemini 25/25, OpenAI 25/25 | 3 words |
 
 The word-overlap check finds copying; it cannot show that an item does not cue its term in other words. CodeRabbit's review of the merged round found paraphrased wording of that kind in four items, which were rewritten before the final runs; the items are not claimed to be free of cueing.
 
 ## Name test (T9), no definitions shown
 
-Each label went to a fresh reader on its own. `key_idea` was written down before the guesses were read; the drafting agent scored them (the Gemini guesses had been read earlier, so for them the rubric is not blind: `round.json` `t9_meta`).
+Each counted reading is one label to one fresh reader. `key_idea` was written down before the guesses were read; the drafting agent scored them (the Gemini guesses had been read earlier, so for them the rubric is not blind: `round.json` `t9_meta`).
 
-| Label | Key idea the name should carry | Claude | Gemini |
-|---|---|---|---|
-| progression band | a finer subdivision inside a progression level | partial: "a defined range or level grouping along a learning pathway" | partial: "a tier, level, or range along a curriculum or skill continuum" |
-| progression level | a stage of a learner's overall progression | clear | clear |
-| pacing gate | a checkpoint that holds a learner back until a condition is met | clear | clear |
+| Label | Key idea the name should carry | Claude | OpenAI | Gemini |
+|---|---|---|---|---|
+| progression band | a finer subdivision inside a progression level | partial: "a defined range or level grouping along a learning pathway" | missed: "a range of nearby skill levels grouped into one stage" (the band holds levels) | not counted (paired reader: partial, "a tier, level, or range along a curriculum or skill continuum") |
+| progression level | a stage of a learner's overall progression | clear | clear | clear |
+| pacing gate | a checkpoint that holds a learner back until a condition is met | clear | clear | not counted (paired reader: clear) |
 
 ## Contrastive name test
 
-Shown `progression level`, `progression band` and `pacing gate` together with no definitions, and asked how the first two relate, the Claude reader answered: *"a progression band is the coarser grouping that contains several finer-grained progression levels."* That is the reverse of the glossary, and it is scored `missed`. One family only: the second reader is pending (see above).
+Shown `progression level`, `progression band` and `pacing gate` together with no definitions, and asked how the first two relate:
+
+- Claude: *"a progression band is the coarser grouping that contains several finer-grained progression levels."*
+- OpenAI: *"I'd expect progression levels to be finer-grained, with several levels grouped into one progression band."*
+
+Both are the reverse of the glossary, and both are scored `missed`. Two families, so the finding does not depend on one model's habits. (Gemini could not read this one: quota.)
 
 ## Outcome
 
 - `progression-band`, `pacing-gate` and the revised `progression-level` stay `approved` as merged in #88; `progression-band` carries the disposition above until Jonathan decides.
-- Process changes proposed as M10 in `design/method-v1.1.md` came from this round's review findings; this file is the first to be checked by `tools/check_round.py`.
+- Process changes proposed as M10 in `design/method-v1.1.md` came from this round's review findings; this file is checked by `tools/check_round.py`.

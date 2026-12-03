@@ -7,7 +7,9 @@ loaded where the CLI allows. The run is recorded in a JSON file (CLI and version
 effort, date, isolation, prompt and answer hashes) that `tools/check_round.py` reads, so a
 report cannot name a model the run did not use, or leave out how it was isolated.
 
-The CLI's own built-in system prompt cannot be removed: the record says so (M6).
+What a CLI cannot switch off is recorded as a deviation, not hidden. The CLI's own
+built-in system prompt cannot be removed (M6). The Codex CLI still loads the user's
+~/.codex/AGENTS.md after `--ignore-user-config`; no supported switch removes it.
 
 Usage:
   python3 tools/run_rater.py cli claude PROMPT --run-json RUN.json [--out ANSWER] [--extract csv]
@@ -18,11 +20,14 @@ Usage:
                              --run-json RUN.json [--out ANSWER] [--extract csv] [--model-note TEXT]
                              [--deviation TEXT ...]
 
-`cli` writes the answer text (or, with --extract csv, only its `id,...` rows) to --out and the
-raw output next to RUN.json. `subagent` reads a finished Antigravity subagent's transcript,
-takes the message it sent back as the answer, and records how many tool calls other than
-that reply it made (zero is the isolation evidence; the model id is not in the transcript,
-so say what is known with --model-note).
+`cli` writes the raw output next to RUN.json as soon as the rater returns (before any
+extraction, so a paid answer is never lost), then the answer text (or, with --extract csv,
+only its `id,...` rows) to --out. `subagent` reads a finished Antigravity subagent's
+transcript, takes the message it sent back as the answer, and saves a redacted copy of its
+tool-call history (`RUN.transcript.json`: step, tool name and the reply, no other
+arguments) so the recorded count of tool calls other than that reply can be checked by
+anyone. The model id is not in the transcript, so say what is known with --model-note.
+Paths in the record are as given on the command line: run from the round's directory.
 """
 from __future__ import annotations
 
@@ -83,7 +88,11 @@ def run_claude(prompt: str, cwd: Path, model: str | None, effort: str | None) ->
 
 def run_codex(prompt: str, cwd: Path, model: str | None, effort: str | None) -> tuple[str, str, str]:
     out_file = cwd / "answer.txt"
-    cmd = ["codex", "exec", "--sandbox", "read-only", "--skip-git-repo-check", "-C", str(cwd), "-o", str(out_file)]
+    cmd = [
+        "codex", "exec", "--sandbox", "read-only", "--skip-git-repo-check", "--ephemeral",
+        "--ignore-user-config", "--ignore-rules", "-c", "project_doc_max_bytes=0", "-c", 'web_search="disabled"',
+        "-C", str(cwd), "-o", str(out_file),
+    ]
     if model:
         cmd += ["-m", model]
     if effort:
@@ -100,20 +109,26 @@ def run_codex(prompt: str, cwd: Path, model: str | None, effort: str | None) -> 
     return out_file.read_text(encoding="utf-8"), m.group(1), raw + (f"\n[effort {e.group(1)}]" if e else "")
 
 
-def finish(args: argparse.Namespace, record: dict, answer: str, raw: str) -> None:
-    run_json = Path(args.run_json)
+def save_raw(run_json: Path, raw: str) -> None:
     run_json.parent.mkdir(parents=True, exist_ok=True)
+    run_json.with_suffix(".raw.txt").write_text(raw, encoding="utf-8")
+
+
+def finish(args: argparse.Namespace, record: dict, answer: str) -> None:
+    """Write the answer and the record. The raw output is already on disk, so a failure here loses nothing."""
+    run_json = Path(args.run_json)
     if args.extract == "csv":
-        answer = extract_csv(answer)
+        try:
+            answer = extract_csv(answer)
+        except ValueError as e:
+            raise ValueError(f"{e}; the raw output is kept at {run_json.with_suffix('.raw.txt')}") from e
     if args.out:
         out = Path(args.out)
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(answer if answer.endswith("\n") else answer + "\n", encoding="utf-8")
-        record["answer_file"] = out.name
+        record["answer_file"] = args.out
         record["answer_sha256"] = sha256(out.read_text(encoding="utf-8"))
-    raw_path = run_json.with_suffix(".raw.txt")
-    raw_path.write_text(raw, encoding="utf-8")
-    record["raw_file"] = raw_path.name
+    record["raw_file"] = run_json.with_suffix(".raw.txt").name
     run_json.write_text(json.dumps(record, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"recorded {run_json} ({record['family']}, {record['model']})")
 
@@ -121,33 +136,41 @@ def finish(args: argparse.Namespace, record: dict, answer: str, raw: str) -> Non
 def cmd_cli(args: argparse.Namespace) -> int:
     prompt = Path(args.prompt).read_text(encoding="utf-8")
     runner = {"claude": run_claude, "codex": run_codex}[args.tool]
+    version = tool_version(args.tool)  # before the paid call, so a metadata failure cannot lose an answer
     with tempfile.TemporaryDirectory(prefix="rater-") as tmp:
         cwd = Path(tmp)
         assert not any(cwd.iterdir()), "the working directory must start empty"
         answer, model, raw = runner(prompt, cwd, args.model, args.effort)
+    save_raw(Path(args.run_json), raw)
+    claude = args.tool == "claude"
+    reported = re.search(r"^reasoning effort:\s*(\S+)", raw, re.M)  # codex prints it; claude does not
     record = {
-        "family": {"claude": "claude", "codex": "openai"}[args.tool],
+        "family": "claude" if claude else "openai",
         "route": "cli",
         "tool": args.tool,
-        "tool_version": tool_version(args.tool),
+        "tool_version": version,
         "model": model,
-        "effort": args.effort or "unset (CLI default)",
+        "effort": args.effort or (f"{reported.group(1)} (reported by the CLI)" if reported else "unset (CLI default)"),
         "date_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
         "isolation": {
             "empty_cwd": True,
-            "tools_off": args.tool == "claude",
+            "tools_off": claude,
             "read_only": True,
-            "user_settings_and_memory": "not loaded (--setting-sources '')" if args.tool == "claude" else "not controlled",
+            "user_settings_and_memory": "not loaded (--setting-sources '')" if claude else (
+                "user config ignored (--ignore-user-config, --ignore-rules, project_doc_max_bytes=0); "
+                "~/.codex/AGENTS.md is still loaded"
+            ),
         },
         "system_prompt_caveat": SYSTEM_PROMPT_CAVEAT,
-        "deviations": [],
-        "prompt_file": Path(args.prompt).name,
+        "deviations": [] if claude else [
+            "tools_off: codex exec has no tools-off switch; a read-only sandbox in an empty directory instead",
+            "user_settings_and_memory: no supported switch removes the user's ~/.codex/AGENTS.md "
+            "(a probe on 2026-12-03 showed the reader answering from it); its content is about repo workflow",
+        ],
+        "prompt_file": args.prompt,
         "prompt_sha256": sha256(prompt),
     }
-    if args.tool == "codex":
-        record["isolation"]["tools_off"] = False
-        record["deviations"].append("codex exec has no tools-off switch; read-only sandbox in an empty directory instead")
-    finish(args, record, answer, raw)
+    finish(args, record, answer)
     return 0
 
 
@@ -156,16 +179,28 @@ def cmd_subagent(args: argparse.Namespace) -> int:
     path = logs / "transcript_full.jsonl"
     if not path.exists():
         path = logs / "transcript.jsonl"
-    reply, other = None, []
+    reply, steps = None, []
     for line in path.read_text(encoding="utf-8").splitlines():
         step = json.loads(line)
+        calls = []
         for call in step.get("tool_calls") or []:
-            if call.get("name") == "send_message":
+            name = call.get("name")
+            if name == "send_message":
                 reply = (call.get("args") or {}).get("Message")
+                calls.append({"name": name, "message": reply})
             else:
-                other.append(call.get("name"))
+                calls.append({"name": name, "arguments": sorted(call.get("args") or {})})
+        if calls:
+            steps.append({"step_index": step.get("step_index"), "tool_calls": calls})
     if reply is None:
-        raise RuntimeError(f"no send_message reply found in {path}")
+        raise RuntimeError(f"no send_message reply found in {path.name}")
+    other = [c["name"] for s in steps for c in s["tool_calls"] if c["name"] != "send_message"]
+    run_json = Path(args.run_json)
+    save_raw(run_json, json.dumps({"reply": reply}, ensure_ascii=False))
+    tr_text = json.dumps({"conversation_id": args.conversation_id, "source": path.name, "steps": steps},
+                         indent=2, ensure_ascii=False) + "\n"
+    tr_path = run_json.with_suffix(".transcript.json")
+    tr_path.write_text(tr_text, encoding="utf-8")
     prompt = Path(args.prompt).read_text(encoding="utf-8")
     record = {
         "family": args.family,
@@ -180,19 +215,21 @@ def cmd_subagent(args: argparse.Namespace) -> int:
             "tools_off": False,
             "read_only": True,
             "tool_calls_other_than_reply": len(other),
-            "tool_names_other_than_reply": sorted(set(n for n in other if n)),
+            "tool_names_other_than_reply": sorted(set(other)),
         },
         "system_prompt_caveat": SYSTEM_PROMPT_CAVEAT,
         "deviations": [
-            "the subagent had read-only file and search tools and the workspace available; it was told not to use them, "
-            f"and its transcript shows {len(other)} tool call(s) other than the reply",
+            "empty_cwd, tools_off: the subagent had read-only file and search tools and the workspace available; it was "
+            f"told not to use them, and its transcript shows {len(other)} tool call(s) other than the reply",
             *args.deviation,
         ],
+        "transcript_file": tr_path.name,
+        "transcript_sha256": sha256(tr_text),
         "conversation_id": args.conversation_id,
-        "prompt_file": Path(args.prompt).name,
+        "prompt_file": args.prompt,
         "prompt_sha256": sha256(prompt),
     }
-    finish(args, record, reply, json.dumps({"transcript": str(path).replace(str(Path.home()), "~"), "reply": reply}, ensure_ascii=False))
+    finish(args, record, reply)
     return 1 if other else 0
 
 

@@ -12,7 +12,7 @@ little about any one of them. So we split the work into stages, test on bigger s
 and use three raters instead of two, one of them not from the family that wrote the
 definitions.
 
-**Status**: proposed 2026-11-26, not adopted (◆ J20-J22, J24-J26, J33-J35 in
+**Status**: proposed 2026-11-26, not adopted (◆ J20-J22, J24-J26, J33, J34, J36 in
 [`decisions.md`](./decisions.md)). The prompts domain (`domains/prompts/`) follows these
 proposals while they are open, as v1 did with its open recommendations; each one says
 what it changes. When Jonathan adopts them, they are folded into
@@ -220,7 +220,7 @@ three ways that matter:
 - **Changes**: process step 8 (a probe round after the test rounds when a value is
   thin); spec T8 (probe rounds are indicative and listed apart).
 
-## M10. A round's report is checked against its evidence by a tool (◆ J35)
+## M10. A round's report is checked against its evidence by a tool (◆ J36)
 
 - **Change**: a round that opts in keeps a `round.json` manifest beside `results.md`, and
   `python3 tools/check_round.py <round>` must pass before the stage is adopted. Raters are
@@ -228,27 +228,37 @@ three ways that matter:
   per rater. The tool checks:
   1. **Run records (M6)**: each rater has CLI and version, model, effort, date, isolation
      (empty directory, read-only, tools off, user settings and memory not loaded) and a list
-     of deviations, and `results.md` names the model and CLI version. A subagent run, which
-     cannot be isolated, must say so and show no tool calls other than its reply. A prompt
-     file whose hash differs from the run's is an error: prompts are not regenerated from a
-     glossary that has changed since the run.
+     of deviations, and `results.md` names the model and CLI version. Every isolation field a
+     run did not meet must be named in its `deviations` (the Codex CLI cannot turn tools off
+     and still loads the user's `~/.codex/AGENTS.md`; a subagent cannot be put in an empty
+     directory), and the report lists them. A subagent run must also keep a redacted
+     transcript of its tool calls in the repo, which the tool recounts: zero other than its
+     reply. A prompt file whose hash differs from the run's is an error: prompts are not
+     regenerated from a glossary that has changed since the run, and the items and
+     definitions the checks measure must appear verbatim in the prompt each reader saw.
   2. **Claims against counts**: a facet agreement test needs three families, 30 items and
-     five per value (M3, M4); anything smaller is labelled `supplementary` and `results.md`
-     may not report T8 or J23 as passed. Items carry their intended value, so the report
+     five per value (M3, M4), and a manifest cannot lower that floor; anything smaller is
+     labelled `supplementary` and `results.md` may not report T8 or J23 as passed. Items carry their intended value, so the report
      says how many each reader got as intended, not only that readers agreed.
   3. **Leakage**: the longest run of words an item shares with the definitions raters saw
      is measured and reported; four or more is an error. `results.md` may not claim zero
      leakage, because overlap shows copying and not its absence.
   4. **Name tests (T9)**: each new or revised term is read by two families, one label per
      fresh session. Each label has a `key_idea` written before the guesses are read, each
-     guess is scored `clear`, `partial` or `missed` with a reason, and `results.md` states
-     `T9 clear: N/M` computed from those scores. A label with any reader short of clear
+     guess is scored `clear`, `partial` or `missed` with a reason, each reading keeps its
+     saved prompt and answer (the guess must come from that answer), and `results.md` states
+     `T9 clear: N/M` computed from those scores. A reading that broke the one-label rule is
+     kept as `supplementary` with its reason: it counts neither toward the score nor toward
+     the two families. A label with any reader short of clear
      needs a recorded `disposition` (kept with a note, rename recommended, renamed, retest
      pending). Where two labels are siblings, a **contrastive** reading shows both with no
      definitions and asks how they relate; a hierarchy read the wrong way round is `missed`.
-  5. **Revised terms (M8)**: with `--base <ref>`, a glossary term added, or an approved
-     term whose definition, scope or aliases changed, with no manifest covering it, is a
-     warning; a revised term in a manifest must have a name test.
+  5. **Revised terms (M8)**: `check_round.py --stamp` records each tested term's version (a
+     hash of its definition, scope and aliases) after checking that the raters saw today's
+     definitions. With `--base <ref>`, a glossary term added, or an approved term whose
+     meaning changed, that no manifest has tested *at its current version* in that domain is
+     a warning, so a later revision is not hidden by an old round; a base ref that does not
+     exist is an error, and a glossary absent at the base counts as empty (a new domain).
 - **Why** (reasoning from this stage's reviews, not a stored finding): five review rounds
   on the learning domain's stages 3 to 3d (taxonomies #77, #78, #88, #89) found one fault
   five ways: the report said more than the files showed. Samples under five per value,
@@ -265,7 +275,9 @@ three ways that matter:
 - **Limits**: the leakage check finds copied words, not paraphrase that cues a value; the
   `key_idea` score is a judgement by the drafting agent, so Jonathan can re-score from the
   stored guesses; the tool cannot tell whether a subagent was truly blind, only what its
-  transcript shows.
+  transcript shows. Whether a run with disclosed isolation deviations may count toward a
+  T8 test's independence is Jonathan's to decide: the tool requires the disclosure and the
+  report prints it, but does not forbid the run.
 - **Changes**: process steps 8 and 9 (the manifest, the run records, `T9 clear: N/M`, the
   contrastive reading); spec T9 (a score against a stated key idea); `tools/run_rater.py`,
   `tools/check_round.py`, `tools/test_tools.py` and the `Checks` workflow. The learning

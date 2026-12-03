@@ -16,7 +16,7 @@
   "deviations": [],
   "prompt_file": "prompt-claude.md",
   "prompt_sha256": "1ab54c30ec8af29a272a0c4eb8404c647e4bcd2865d5ccb1e8f646b0548a0952",
-  "answer_file": "claude.csv",
+  "answer_file": "answers/claude.csv",
   "answer_sha256": "8c576376a06d63ac2fd200ff41207d2b5537c69fcc40f55ac5bc02f7dc28d4c6",
   "raw_file": "claude.raw.txt"
 }

@@ -15,10 +15,16 @@ A round opts in by having `round.json`; rounds without one are legacy and skippe
 Usage:
   python3 tools/check_round.py domains/learning/rounds/stage3d-round-1 [--base origin/main]
   python3 tools/check_round.py --all [--base origin/main]
+  python3 tools/check_round.py --stamp domains/learning/rounds/stage3d-round-1
 
-Exit 1 if any manifest fails. Warnings (a glossary term changed or added with no round
-covering it) do not fail the check: they say what a reviewer should ask.
-Manifest format: design/method-v1.1.md M10.
+`--stamp` records, in the manifest, the version of each tested term (a hash of its
+Definition, Scope and Aliases in the glossary) after checking that the definitions the
+raters saw still match the glossary. Coverage for the glossary-diff warning counts only
+while a term still has the stamped version, so a later revision is not hidden by an old round.
+
+Exit 1 if any manifest fails or the base ref does not exist. Warnings (a glossary term
+changed or added with no round covering it) do not fail the check: they say what a
+reviewer should ask. Manifest format: design/method-v1.1.md M10.
 """
 from __future__ import annotations
 
@@ -55,12 +61,20 @@ class Result:
         self.errors.append(msg)
 
 
+def sha256_text(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
 def sha256_file(path: Path) -> str:
-    return hashlib.sha256(path.read_text(encoding="utf-8").encode("utf-8")).hexdigest()
+    return sha256_text(path.read_text(encoding="utf-8"))
 
 
 def words(text: str) -> list[str]:
     return re.findall(r"[a-z0-9]+", text.lower())
+
+
+def norm(text: str) -> str:
+    return " ".join(text.split())
 
 
 def longest_shared_run(a: list[str], b: list[str]) -> int:
@@ -86,7 +100,7 @@ def load_json(path: Path, res: Result, what: str) -> dict | None:
 
 
 def check_run(rd: Path, run_rel: str, prompt_rel: str | None, res: Result, what: str) -> dict | None:
-    """Validate one run record and that its prompt is still the prompt the run was given."""
+    """Validate one run record: its isolation (every unmet field disclosed), its prompt, and its transcript."""
     run = load_json(rd / run_rel, res, what)
     if run is None:
         return None
@@ -94,19 +108,29 @@ def check_run(rd: Path, run_rel: str, prompt_rel: str | None, res: Result, what:
     if missing:
         res.err(f"{what}: run record {run_rel} lacks {', '.join(missing)}")
         return run
-    iso = run["isolation"]
+    iso, devs = run["isolation"], run["deviations"]
     if run["route"] == "cli":
         if not (iso.get("empty_cwd") and iso.get("read_only")):
             res.err(f"{what}: {run_rel} is a CLI run but was not in an empty, read-only directory (M6)")
+        unmet = [k for k, ok in (
+            ("tools_off", iso.get("tools_off")),
+            ("user_settings_and_memory", str(iso.get("user_settings_and_memory", "")).startswith("not loaded")),
+        ) if not ok]
     elif run["route"] == "subagent":
+        unmet = ["empty_cwd", "tools_off"]
         if iso.get("tool_calls_other_than_reply") != 0:
             res.err(f"{what}: {run_rel} subagent made tool calls other than its reply: "
                     f"{iso.get('tool_names_other_than_reply')}")
-        if not run["deviations"]:
-            res.err(f"{what}: {run_rel} is a subagent run, which cannot be isolated as M6 asks; record that in `deviations`")
+        check_transcript(rd, run_rel, run, res, what)
     else:
         res.err(f"{what}: {run_rel} has unknown route {run['route']!r}")
-    if prompt_rel:
+        unmet = []
+    for k in unmet:
+        if not any(k in d for d in devs):
+            res.err(f"{what}: {run_rel} did not meet isolation field `{k}` and does not name it in `deviations`")
+    if prompt_rel is None:
+        res.err(f"{what}: no saved prompt is named for {run_rel}, so its hash cannot be checked")
+    else:
         pf = rd / prompt_rel
         if not pf.exists():
             res.err(f"{what}: prompt {prompt_rel} is missing")
@@ -116,9 +140,32 @@ def check_run(rd: Path, run_rel: str, prompt_rel: str | None, res: Result, what:
     return run
 
 
-def read_answers(path: Path) -> dict[str, str]:
+def check_transcript(rd: Path, run_rel: str, run: dict, res: Result, what: str) -> None:
+    """A subagent's tool-call count must be checkable from a transcript kept in the repo."""
+    name = run.get("transcript_file")
+    tp = (rd / run_rel).parent / name if name else None
+    if tp is None or not tp.exists():
+        res.err(f"{what}: {run_rel} is a subagent run with no saved transcript; its tool-call count cannot be checked")
+        return
+    if sha256_file(tp) != run.get("transcript_sha256"):
+        res.err(f"{what}: transcript {name} has changed since {run_rel} recorded it")
+    steps = json.loads(tp.read_text(encoding="utf-8")).get("steps", [])
+    others = sum(1 for s in steps for c in s.get("tool_calls", []) if c.get("name") != "send_message")
+    if others != run["isolation"].get("tool_calls_other_than_reply"):
+        res.err(f"{what}: {run_rel} records {run['isolation'].get('tool_calls_other_than_reply')} other tool calls, "
+                f"its transcript shows {others}")
+
+
+def read_answers(path: Path, res: Result, what: str) -> dict[str, str]:
     rows = list(csv.reader(path.read_text(encoding="utf-8").splitlines()))
-    return {r[0]: r[1] for r in rows[1:] if len(r) >= 2}
+    out: dict[str, str] = {}
+    for r in rows[1:]:
+        if len(r) < 2:
+            continue
+        if r[0] in out:
+            res.err(f"{what}: {path.name} answers item {r[0]} twice")
+        out[r[0]] = r[1]
+    return out
 
 
 def check_agreement(rd: Path, chk: dict, res: Result, runs: list[dict], claims_t8: bool) -> float:
@@ -135,13 +182,16 @@ def check_agreement(rd: Path, chk: dict, res: Result, runs: list[dict], claims_t
         res.err(f"{what}: repeated item ids")
     gold = {r["id"]: r[chk["gold_column"]] for r in items}
     values = chk["values"]
+    floor = chk.get("min_per_value", MIN_PER_VALUE)
+    if kind == "facet-agreement":
+        floor = max(floor, MIN_PER_VALUE)  # a manifest cannot lower the method's floor for a formal test (M3)
     counts = {v: sum(1 for g in gold.values() if g == v) for v in values}
     stray = sorted({g for g in gold.values() if g not in values})
     if stray:
         res.err(f"{what}: intended values not in `values`: {', '.join(stray)}")
-    thin = [v for v, n in counts.items() if n < chk.get("min_per_value", MIN_PER_VALUE)]
+    thin = [v for v, n in counts.items() if n < floor]
     if thin:
-        res.err(f"{what}: values with fewer than {chk.get('min_per_value', MIN_PER_VALUE)} items: {', '.join(thin)}")
+        res.err(f"{what}: values with fewer than {floor} items: {', '.join(thin)}")
     defs = load_json(rd / chk["definitions"], res, what) or {}
     src = words(" ".join(str(v) for v in defs.values()))
     worst, worst_id = 0, ""
@@ -160,7 +210,18 @@ def check_agreement(rd: Path, chk: dict, res: Result, runs: list[dict], claims_t
             continue
         runs.append(run)
         families.append(run["family"])
-        ans = read_answers(rd / rt["answers"])
+        pf = rd / rt["prompt"]
+        if pf.exists():  # the files measured above are the files this reader was shown
+            shown = norm(pf.read_text(encoding="utf-8"))
+            lost = [r["id"] for r in items if norm(r["text"]) not in shown]
+            if lost:
+                res.err(f"{what}: {rt['prompt']} does not contain the text of items {', '.join(lost[:4])}: "
+                        f"{chk['items']} is not what this reader saw")
+            gone = [k for k, v in defs.items() if norm(str(v)) not in shown]
+            if gone:
+                res.err(f"{what}: {rt['prompt']} does not contain the frozen definition of {', '.join(gone)}: "
+                        f"{chk['definitions']} is not what this reader saw")
+        ans = read_answers(rd / rt["answers"], res, what)
         if set(ans) != set(ids):
             res.err(f"{what}: {rt['answers']} does not answer exactly the items (missing {sorted(set(ids) - set(ans))[:3]}, extra {sorted(set(ans) - set(ids))[:3]})")
         bad = sorted({a for a in ans.values() if a not in values})
@@ -189,8 +250,33 @@ def check_agreement(rd: Path, chk: dict, res: Result, runs: list[dict], claims_t
     return worst
 
 
+def check_reader(rd: Path, r: dict, res: Result, runs: list[dict], what: str) -> dict | None:
+    """One name-test reading: a recorded run, a saved prompt and answer, and a guess taken from that answer."""
+    run = check_run(rd, r.get("run", ""), r.get("prompt"), res, what)
+    if run is None:
+        return None
+    runs.append(run)
+    if r.get("score") not in SCORES or not r.get("why") or not r.get("guess"):
+        res.err(f"{what}: each reader needs `guess`, `score` ({'/'.join(sorted(SCORES))}) and `why`")
+    ap = r.get("answers")
+    if not ap or not (rd / ap).exists():
+        res.err(f"{what}: reader {r.get('run')} has no saved answer file (`answers`)")
+    else:
+        if run.get("answer_sha256") and run["answer_sha256"] != sha256_file(rd / ap):
+            res.err(f"{what}: {ap} has changed since {r['run']} recorded it")
+        if r.get("guess") and norm(r["guess"]) not in norm((rd / ap).read_text(encoding="utf-8")):
+            res.err(f"{what}: the guess recorded for {r['run']} is not in {ap}")
+    if r.get("supplementary") and not r.get("supplementary_reason"):
+        res.err(f"{what}: a supplementary reading needs a `supplementary_reason`")
+    return run
+
+
 def check_t9(rd: Path, manifest: dict, res: Result, runs: list[dict]) -> tuple[int, int]:
-    """Every label gets readers from two families, a rubric set beforehand, and an honest disposition."""
+    """Every label gets readers from two families, a rubric set beforehand, and an honest disposition.
+
+    A reading marked `supplementary` (one that broke the one-label-per-session rule, say) is kept as
+    evidence but counts neither toward the score nor toward the two families.
+    """
     t9 = manifest.get("t9")
     if not t9:
         res.err("t9: the manifest has no `t9` section")
@@ -211,19 +297,16 @@ def check_t9(rd: Path, manifest: dict, res: Result, runs: list[dict]) -> tuple[i
         what = f"t9 `{label}`" if single else f"contrastive `{label}`"
         if not entry.get("key_idea"):
             res.err(f"{what}: no key_idea; the rubric is written before the guesses are read")
-        fams = set()
-        scores = []
+        fams: set[str] = set()
+        scores: list[str] = []
         for r in entry.get("readers", []):
-            run = check_run(rd, r["run"], r.get("prompt"), res, what)
-            if run is None:
+            run = check_reader(rd, r, res, runs, what)
+            if run is None or r.get("supplementary"):
                 continue
-            runs.append(run)
             fams.add(run["family"])
-            if r.get("score") not in SCORES or not r.get("why") or not r.get("guess"):
-                res.err(f"{what}: each reader needs `guess`, `score` ({'/'.join(sorted(SCORES))}) and `why`")
-            scores.append(r.get("score"))
+            scores.append(r.get("score", ""))
         if len(fams) < 2:
-            msg = f"{what}: readers come from {len(fams)} model famil{'y' if len(fams) == 1 else 'ies'}; needs two"
+            msg = f"{what}: counted readers come from {len(fams)} model famil{'y' if len(fams) == 1 else 'ies'}; needs two"
             if not single and entry.get("pending"):
                 res.warnings.append(f"{msg} (pending: {entry['pending']})")
             else:
@@ -255,7 +338,11 @@ def check_round(rd: Path) -> Result:
     if claims_t8 and not formal:
         res.err("claims.t8 is true but no check is a facet-agreement test")
     clear, total = check_t9(rd, manifest, res, runs)
-    res.report.append(f"t9: clear {clear}/{total} single-label readings")
+    res.report.append(f"t9: clear {clear}/{total} counted single-label readings")
+    versions = manifest.get("term_versions", {})
+    for t in sorted(set(manifest.get("terms", [])) | set(manifest.get("revised_terms", []))):
+        if t not in versions:
+            res.err(f"term_versions: `{t}` has no stamped version (run `check_round.py --stamp`)")
     results = rd / "results.md"
     if not results.exists():
         res.err("results.md is missing")
@@ -290,44 +377,97 @@ def parse_terms(text: str) -> dict[str, dict[str, str]]:
     return out
 
 
-def glossary_changes(base: str) -> tuple[set[str], set[str]]:
-    """Terms added, and approved terms whose meaning changed, since `base`."""
-    added: set[str] = set()
-    revised: set[str] = set()
+def term_version(fields: dict[str, str]) -> str:
+    """What a term means, for retest purposes: its definition, scope and aliases."""
+    return sha256_text("\n".join(fields.get(k, "") for k in ("Definition", "Scope", "Aliases")))[:16]
+
+
+def glossary_terms(domain: str) -> dict[str, dict[str, str]]:
+    g = ROOT / "domains" / domain / "glossary.md"
+    return parse_terms(g.read_text(encoding="utf-8")) if g.exists() else {}
+
+
+def base_exists(base: str) -> bool:
+    return subprocess.run(["git", "rev-parse", "--verify", "--quiet", f"{base}^{{commit}}"], cwd=ROOT,
+                          capture_output=True).returncode == 0
+
+
+def glossary_changes(base: str) -> tuple[set[tuple[str, str]], set[tuple[str, str]]]:
+    """(domain, term) pairs added, and approved terms whose meaning changed, since `base`.
+    A glossary absent at `base` is a new domain: all its terms are added."""
+    added: set[tuple[str, str]] = set()
+    revised: set[tuple[str, str]] = set()
     for g in sorted((ROOT / "domains").glob("*/glossary.md")):
+        domain = g.parent.name
         rel = g.relative_to(ROOT).as_posix()
         old = subprocess.run(["git", "show", f"{base}:{rel}"], cwd=ROOT, capture_output=True, text=True)
-        if old.returncode != 0:
-            continue
-        before, after = parse_terms(old.stdout), parse_terms(g.read_text(encoding="utf-8"))
-        for tid, f in after.items():
+        before = parse_terms(old.stdout) if old.returncode == 0 else {}
+        for tid, f in parse_terms(g.read_text(encoding="utf-8")).items():
             if tid not in before:
-                added.add(tid)
-            elif before[tid].get("Status") == "approved" and any(
-                before[tid].get(k) != f.get(k) for k in ("Definition", "Scope", "Aliases")
-            ):
-                revised.add(tid)
+                added.add((domain, tid))
+            elif before[tid].get("Status") == "approved" and term_version(before[tid]) != term_version(f):
+                revised.add((domain, tid))
     return added, revised
+
+
+def covered_terms() -> set[tuple[str, str]]:
+    """(domain, term) pairs a manifest has tested at the version the glossary still has."""
+    out: set[tuple[str, str]] = set()
+    for mf in ROOT.glob("domains/*/rounds/*/round.json"):
+        try:
+            m = json.loads(mf.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            continue
+        domain = m.get("domain", mf.parts[-4])
+        now = glossary_terms(domain)
+        for t, v in m.get("term_versions", {}).items():
+            if t in now and term_version(now[t]) == v:
+                out.add((domain, t))
+    return out
+
+
+def stamp(rd: Path) -> int:
+    """Record each tested term's version, after checking the raters saw today's definitions."""
+    mf = rd / "round.json"
+    m = json.loads(mf.read_text(encoding="utf-8"))
+    domain = m["domain"]
+    now = glossary_terms(domain)
+    terms = sorted(set(m.get("terms", [])) | set(m.get("revised_terms", [])))
+    bad = [t for t in terms if t not in now]
+    if bad:
+        print(f"ERROR: not in domains/{domain}/glossary.md: {', '.join(bad)}")
+        return 1
+    stale = []
+    for chk in m.get("checks", []):
+        for tid, frozen in (json.loads((rd / chk["definitions"]).read_text(encoding="utf-8"))).items():
+            if tid in terms:
+                seen = dict(re.findall(r"^- \*\*([^*]+)\*\*: (.*)$", frozen, re.M))
+                if any(seen.get(k) != now[tid].get(k) for k in ("Definition", "Scope")):
+                    stale.append(tid)
+    if stale:
+        print(f"ERROR: the definitions raters saw no longer match the glossary for {', '.join(sorted(set(stale)))}; "
+              "retest before stamping")
+        return 1
+    m["term_versions"] = {t: term_version(now[t]) for t in terms}
+    mf.write_text(json.dumps(m, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"stamped {len(terms)} term version(s) in {mf}")
+    return 0
 
 
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("rounds", nargs="*")
     p.add_argument("--all", action="store_true")
+    p.add_argument("--stamp", action="store_true", help="record term versions in the named rounds' manifests")
     p.add_argument("--base", help="git ref to compare glossaries against, e.g. origin/main")
     args = p.parse_args(argv)
+    if args.stamp:
+        return max((stamp(Path(r)) for r in args.rounds), default=0)
     dirs = [Path(r) for r in args.rounds]
     if args.all:
         dirs += sorted(m.parent for m in ROOT.glob("domains/*/rounds/*/round.json"))
     legacy = len(list(ROOT.glob("domains/*/rounds/*"))) - len(list(ROOT.glob("domains/*/rounds/*/round.json")))
     failed = 0
-    covered: set[str] = set()  # terms any round in the repo covers, whichever rounds were named on the command line
-    for mf in ROOT.glob("domains/*/rounds/*/round.json"):
-        try:
-            m = json.loads(mf.read_text(encoding="utf-8"))
-        except json.JSONDecodeError:
-            continue
-        covered |= set(m.get("terms", [])) | set(m.get("revised_terms", []))
     for rd in dirs:
         res = check_round(rd)
         print(f"== {rd}")
@@ -341,11 +481,16 @@ def main(argv: list[str] | None = None) -> int:
         if not res.errors:
             print("   OK")
     if args.base:
-        added, revised = glossary_changes(args.base)
-        for t in sorted((added | revised) - covered):
-            kind = "revised" if t in revised else "added"
-            print(f"WARN: glossary term `{t}` was {kind} since {args.base} and no round with a manifest covers it "
-                  "(a revised approved term is retested, M8; a new one is name-tested)")
+        if not base_exists(args.base):
+            print(f"ERROR: base ref {args.base!r} does not exist, so glossary changes cannot be compared")
+            failed += 1
+        else:
+            added, revised = glossary_changes(args.base)
+            covered = covered_terms()
+            for domain, t in sorted((added | revised) - covered):
+                kind = "revised" if (domain, t) in revised else "added"
+                print(f"WARN: {domain} glossary term `{t}` was {kind} since {args.base} and no round with a manifest "
+                      "has tested it at this version (a revised approved term is retested, M8; a new one is name-tested)")
     if args.all:
         print(f"{len(dirs)} round(s) with a manifest checked; {legacy} legacy round(s) have none and were skipped")
     return 1 if failed else 0

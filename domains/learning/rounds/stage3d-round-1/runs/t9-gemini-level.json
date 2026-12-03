@@ -5,7 +5,7 @@
   "tool_version": "not exposed",
   "model": "Antigravity subagent with Model='flash' requested; exact model id not exposed",
   "effort": "not exposed",
-  "date_utc": "2026-12-03T01:38Z",
+  "date_utc": "2026-12-03T09:45Z",
   "isolation": {
     "empty_cwd": false,
     "tools_off": false,
@@ -15,13 +15,15 @@
   },
   "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
   "deviations": [
-    "the subagent had read-only file and search tools and the workspace available; it was told not to use them, and its transcript shows 0 tool call(s) other than the reply",
+    "empty_cwd, tools_off: the subagent had read-only file and search tools and the workspace available; it was told not to use them, and its transcript shows 0 tool call(s) other than the reply",
     "prompt text reconstructed from the invoking message; it was not saved as a file when the reader ran (run 0, 2026-12-03 00:21-00:29Z)"
   ],
+  "transcript_file": "t9-gemini-level.transcript.json",
+  "transcript_sha256": "fc0bd27ed2f64960b8595ac3966193b830afa90b8f83ef75a468df36ed801c57",
   "conversation_id": "8e188071-5925-4f90-a83c-940ac2a6f6d1",
-  "prompt_file": "run0-prompt-gemini-level.md",
+  "prompt_file": "name-test/run0-prompt-gemini-level.md",
   "prompt_sha256": "5881aa97d4c664fb383ab1c44861cc7396efa4b30dbf17fb6fc3ac5c4d13e08b",
-  "answer_file": "gemini-level.md",
+  "answer_file": "name-test/gemini-level.md",
   "answer_sha256": "4f688cb43a6b0dd514634cccbf4c0850e8a30a2cbbc65a6eb3f7c0f1174ceb3e",
   "raw_file": "t9-gemini-level.raw.txt"
 }

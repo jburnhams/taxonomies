@@ -1158,7 +1158,7 @@ learning-research (private) at `d6e1959`.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: `learning-research/CLAUDE.md` (ability never age); `curriculum-international.md` (H1)
-- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto). 2026-12-03 disambiguated from `progression-band` (removed colliding alias `ability band`, re-tested under T9/M8, stage 3d). 2026-12-03 correction after review (#89): re-scored name test, 2 of 2 readers clear (`rounds/stage3d-round-1/`).
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto). 2026-12-03 disambiguated from `progression-band` (removed colliding alias `ability band`, re-tested under T9/M8, stage 3d). 2026-12-03 correction after review (#89): re-scored name test, 3 of 3 readers clear across three families (`rounds/stage3d-round-1/`).
 
 ### curriculum mapping (`curriculum-mapping`)
 
@@ -2233,7 +2233,7 @@ learning-research (private) at `d6e1959`.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: `learning-research/curriculum-england-eyfs-ks1.md` (Development Matters 3 bands, Birth to 5 Matters 6 Ranges); Curriculum for Wales Progression Steps; Australian Curriculum bands; CEFR sub-levels; `domains/learning/harvest.md` (`band` 60 / 23); `flashtap/src/flashtap/engine/pathway.py`
-- **History**: 2026-12-03 added and approved (stage 3d round 1 passed T9 6/6 across 2 families and supplementary 25-item 2-family 5-way disambiguation check with Cohen's κ=1.00; subject to Jonathan veto). 2026-12-03 correction after review (#89): the T9 6/6 above overstated the name test. Scored against a key idea written first, 0 of 2 readers were clear (a generic range or tier), and a contrastive reader put band above level, the reverse of this entry. Disposition `rename-recommended`; label kept pending Jonathan (option A) (`rounds/stage3d-round-1/`, `round.json`).
+- **History**: 2026-12-03 added and approved (stage 3d round 1 passed T9 6/6 across 2 families and supplementary 25-item 2-family 5-way disambiguation check with Cohen's κ=1.00; subject to Jonathan veto). 2026-12-03 correction after review (#89): the T9 6/6 above overstated the name test. Scored against a key idea written first, 0 of 2 counted readers (Claude, OpenAI) were clear (a range of levels, not a piece of one), and in the contrastive reading both put band above level, the reverse of this entry. Disposition `rename-recommended`; label kept pending Jonathan (option A) (`rounds/stage3d-round-1/`, `round.json`).
 
 ### pacing gate (`pacing-gate`)
 
@@ -2245,4 +2245,4 @@ learning-research (private) at `d6e1959`.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: `flashtap/src/flashtap/engine/pathway.py`; mastery-learning and adaptive curriculum sequencing literature
-- **History**: 2026-12-03 added and approved (stage 3d round 1 passed T9 6/6 across 2 families and supplementary 25-item 2-family 5-way disambiguation check with Cohen's κ=1.00; subject to Jonathan veto). 2026-12-03 correction after review (#89): the T9 6/6 above counted all labels together; re-scored for this label, 2 of 2 readers clear (`rounds/stage3d-round-1/`).
+- **History**: 2026-12-03 added and approved (stage 3d round 1 passed T9 6/6 across 2 families and supplementary 25-item 2-family 5-way disambiguation check with Cohen's κ=1.00; subject to Jonathan veto). 2026-12-03 correction after review (#89): the T9 6/6 above counted all labels together; re-scored for this label, 2 of 2 counted readers clear (`rounds/stage3d-round-1/`).
