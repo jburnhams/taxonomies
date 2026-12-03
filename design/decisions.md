@@ -52,6 +52,7 @@ while it is open. J14 was decided the same day (table above).
 | J26 | An item is a heading plus its opening text; raters sort the mechanism | Yes (M7) | Denton §2.3 step 4; the prompts bare-facet test | process steps 2, 5 |
 | J33 | Each stage keeps a term backlog, revises earlier entries by G4 operations, and retests what it changed | Yes (M8), asked for by Jonathan 2026-11-27 | Z39.19 §11.3.1, §11.3.1.1, §11.3.1.3; Denton §2.3 step 7 | process steps 3, 10; spec §1 |
 | J34 | A facet value with fewer than five test items gets probe items: quoted first, then written (half near misses), refined and shortlisted by three LLM judges blind to the facets (two of three must pass a draft), rated as an indicative probe round | **Adopted 2026-11-29** by Jonathan: "should be standard", then on the interview card "Add Claude as a third judge" | spec T8 ("every value used"); M3; reasoning | process step 8; spec T8 |
+| J35 | A round opts in to a `round.json` manifest that `tools/check_round.py` checks (run records, claims against counts, word-overlap leakage, name tests scored against a stated key idea with a disposition, revised terms), and raters run through `tools/run_rater.py` | **Proposed 2026-12-03, awaiting Jonathan** (option A on #89: keep the label, harden the process) | reasoning from reviews of taxonomies #77, #78, #88, #89; Wan et al. §5.2.2, §5.3.2 | process steps 8, 9; spec T9; M6 |
 
 ## Can wait until it comes up
 

@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "round": "stage3d-round-1",
+  "domain": "learning",
+  "terms": [
+    "progression-band",
+    "pacing-gate"
+  ],
+  "revised_terms": [
+    "progression-level"
+  ],
+  "claims": {
+    "t8": false
+  },
+  "checks": [
+    {
+      "id": "progression-disambiguation",
+      "kind": "supplementary",
+      "items": "items-progression.csv",
+      "gold_column": "intended",
+      "values": [
+        "progression-level",
+        "progression-band",
+        "progression",
+        "difficulty-step",
+        "pacing-gate"
+      ],
+      "min_per_value": 5,
+      "definitions": "definitions-snapshot.json",
+      "raters": [
+        {
+          "run": "runs/claude.json",
+          "prompt": "prompt-claude.md",
+          "answers": "answers/claude.csv"
+        },
+        {
+          "run": "runs/gemini.json",
+          "prompt": "prompt-gemini.md",
+          "answers": "answers/gemini.csv"
+        }
+      ]
+    }
+  ],
+  "t9_meta": {
+    "scored_by": "the drafting agent (Claude), against each entry's key_idea",
+    "rubric_fixed_before_reading_guesses": false,
+    "rubric_note": "The Claude readers ran after the key_ideas were written. The Gemini readers had run earlier and the drafting agent had already read their guesses, so for them the rubric is not blind; Jonathan can re-score from the stored guesses."
+  },
+  "t9": [
+    {
+      "label": "progression band",
+      "term": "progression-band",
+      "key_idea": "a finer subdivision inside a progression level (a slice of a stage, smaller than a level)",
+      "readers": [
+        {
+          "run": "runs/t9-claude-progression-band.json",
+          "prompt": "name-test/prompt-progression-band.md",
+          "guess": "A \"progression band\" most likely refers to a defined range or level grouping along a learning pathway (e.g., a set of skill levels or grades like \"beginner–intermediate\") that a learner moves through. It marks a stage of proficiency or difficulty that learners progress within before advancing to the next band.",
+          "score": "partial",
+          "why": "reads it as a range or level grouping along a pathway; says nothing of sitting inside a larger level"
+        },
+        {
+          "run": "runs/t9-gemini-pair.json",
+          "prompt": "name-test/run0-prompt-gemini-pair.md",
+          "guess": "A defined tier, level, or range along a curriculum or skill continuum that groups competencies at a similar stage of difficulty or learner development. It indicates where a learner is situated within an ordered sequence of learning growth from foundational to advanced levels.",
+          "score": "partial",
+          "why": "a tier, level or range of similar competencies; no sign it is nested inside a level"
+        }
+      ],
+      "disposition": "rename-recommended",
+      "disposition_note": "No reader in isolation placed the band inside a level, and the contrastive reader put it the wrong way round (band coarser than level). Kept in this round as Jonathan chose (option A). Recommended next: relabel to `progression sub-level` (CEFR sub-levels are the precedent) or add a near miss that states the nesting, then retest once OpenAI (limit lifts about 03:26 UTC) and Gemini (quota lifts in about five days) can read again."
+    },
+    {
+      "label": "progression level",
+      "term": "progression-level",
+      "key_idea": "a stage of a learner's overall progression through a curriculum",
+      "readers": [
+        {
+          "run": "runs/t9-claude-progression-level.json",
+          "prompt": "name-test/prompt-progression-level.md",
+          "guess": "A \"progression level\" is a defined step or stage in a learner's advancement through a skill, subject, or curriculum, such as beginner, intermediate, or advanced, or level 3 of a sequence. It marks how far a learner has progressed and typically determines what content or difficulty they are given next.",
+          "score": "clear",
+          "why": "a defined step or stage in a learner's advancement"
+        },
+        {
+          "run": "runs/t9-gemini-level.json",
+          "prompt": "name-test/run0-prompt-gemini-level.md",
+          "guess": "A ranked stage or tier along a sequential learning pathway indicating increasing complexity, mastery, or advancement through a skill or curriculum. It represents where a learner or instructional item sits relative to earlier foundational stages and subsequent more advanced stages.",
+          "score": "clear",
+          "why": "a ranked stage or tier along a learning pathway"
+        }
+      ]
+    },
+    {
+      "label": "pacing gate",
+      "term": "pacing-gate",
+      "key_idea": "a rule or checkpoint that holds a learner back from the next material until a condition is met",
+      "readers": [
+        {
+          "run": "runs/t9-claude-pacing-gate.json",
+          "prompt": "name-test/prompt-pacing-gate.md",
+          "guess": "A pacing gate is a checkpoint in a course or learning app that holds a learner back from advancing to the next unit or content until some condition is met, such as demonstrating mastery on a quiz, completing prerequisites, or waiting a set amount of time. It keeps learners from moving too fast (or skipping ahead) and spreads out the material at an intended pace.",
+          "score": "clear",
+          "why": "a checkpoint that holds a learner back until a condition such as mastery is met"
+        },
+        {
+          "run": "runs/t9-gemini-pair.json",
+          "prompt": "name-test/run0-prompt-gemini-pair.md",
+          "guess": "A checkpoint or threshold rule that regulates when a learner is allowed to advance to subsequent material based on mastery, readiness, or time/schedule criteria. It controls the speed of progression through a learning sequence so students meet prerequisite expectations before moving on.",
+          "score": "clear",
+          "why": "a checkpoint or threshold rule that regulates when a learner may advance"
+        }
+      ]
+    }
+  ],
+  "contrastive": [
+    {
+      "labels": [
+        "progression level",
+        "progression band"
+      ],
+      "key_idea": "a progression band is a finer subdivision inside a progression level: a level contains several bands",
+      "readers": [
+        {
+          "run": "runs/t9-claude-contrastive.json",
+          "prompt": "name-test/prompt-contrastive.md",
+          "guess": "1. **progression level**: A single discrete step in a learner's advancement path (e.g., \"Level 3\"), marking how far they have advanced in a curriculum or skill.\n\n2. **progression band**: A grouped range of progression positions (e.g., \"Levels 3–5\" or \"beginner band\") treated as one coarse tier of advancement.\n\n3. **pacing gate**: A checkpoint or condition (such as a mastery score or time requirement) that controls whether and when a learner can move on to the next content.\n\n**Relation:** I'd guess they are nested rather than interchangeable: a progression band is the coarser grouping that contains several finer-grained progression levels.",
+          "score": "missed",
+          "why": "says they are nested, but the wrong way round: a band is the coarser grouping that contains several finer levels"
+        }
+      ],
+      "pending": "a second family: the Gemini readers hit a quota limit (resets in about five days) and the OpenAI CLI is limited until about 03:26 UTC",
+      "disposition": "rename-recommended",
+      "disposition_note": "The hierarchy is inverted for a fresh reader; see the `progression band` entry."
+    }
+  ]
+}

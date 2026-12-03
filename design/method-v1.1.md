@@ -1,9 +1,9 @@
 # Method version 1.1: changes for large domains (proposed)
 
-**In one line**: nine changes to process v1 and spec v1 that the prompts domain needs
+**In one line**: ten changes to process v1 and spec v1 that the prompts domain needs
 because it is about thirty times the size of ux: build in stages, draw samples by a
-written rule, test on more items, rate with three model families, and say how a rater run
-through an agent CLI is kept clean.
+written rule, test on more items, rate with three model families, say how a rater run
+through an agent CLI is kept clean, and check a round's report against its evidence.
 
 **In plain words**: the ux taxonomy was built from about 100 short catalogue rows; one
 pass and two raters were enough. The prompts repo has about 1,000 sections over 815,000
@@ -12,7 +12,7 @@ little about any one of them. So we split the work into stages, test on bigger s
 and use three raters instead of two, one of them not from the family that wrote the
 definitions.
 
-**Status**: proposed 2026-11-26, not adopted (◆ J20-J22, J24-J26, J33, J34 in
+**Status**: proposed 2026-11-26, not adopted (◆ J20-J22, J24-J26, J33-J35 in
 [`decisions.md`](./decisions.md)). The prompts domain (`domains/prompts/`) follows these
 proposals while they are open, as v1 did with its open recommendations; each one says
 what it changes. When Jonathan adopts them, they are folded into
@@ -219,6 +219,58 @@ three ways that matter:
   missing, you can use multiple llm judges to refine and shortlist them".
 - **Changes**: process step 8 (a probe round after the test rounds when a value is
   thin); spec T8 (probe rounds are indicative and listed apart).
+
+## M10. A round's report is checked against its evidence by a tool (◆ J35)
+
+- **Change**: a round that opts in keeps a `round.json` manifest beside `results.md`, and
+  `python3 tools/check_round.py <round>` must pass before the stage is adopted. Raters are
+  run through `tools/run_rater.py`, which does M6 mechanically and writes a **run record**
+  per rater. The tool checks:
+  1. **Run records (M6)**: each rater has CLI and version, model, effort, date, isolation
+     (empty directory, read-only, tools off, user settings and memory not loaded) and a list
+     of deviations, and `results.md` names the model and CLI version. A subagent run, which
+     cannot be isolated, must say so and show no tool calls other than its reply. A prompt
+     file whose hash differs from the run's is an error: prompts are not regenerated from a
+     glossary that has changed since the run.
+  2. **Claims against counts**: a facet agreement test needs three families, 30 items and
+     five per value (M3, M4); anything smaller is labelled `supplementary` and `results.md`
+     may not report T8 or J23 as passed. Items carry their intended value, so the report
+     says how many each reader got as intended, not only that readers agreed.
+  3. **Leakage**: the longest run of words an item shares with the definitions raters saw
+     is measured and reported; four or more is an error. `results.md` may not claim zero
+     leakage, because overlap shows copying and not its absence.
+  4. **Name tests (T9)**: each new or revised term is read by two families, one label per
+     fresh session. Each label has a `key_idea` written before the guesses are read, each
+     guess is scored `clear`, `partial` or `missed` with a reason, and `results.md` states
+     `T9 clear: N/M` computed from those scores. A label with any reader short of clear
+     needs a recorded `disposition` (kept with a note, rename recommended, renamed, retest
+     pending). Where two labels are siblings, a **contrastive** reading shows both with no
+     definitions and asks how they relate; a hierarchy read the wrong way round is `missed`.
+  5. **Revised terms (M8)**: with `--base <ref>`, a glossary term added, or an approved
+     term whose definition, scope or aliases changed, with no manifest covering it, is a
+     warning; a revised term in a manifest must have a name test.
+- **Why** (reasoning from this stage's reviews, not a stored finding): five review rounds
+  on the learning domain's stages 3 to 3d (taxonomies #77, #78, #88, #89) found one fault
+  five ways: the report said more than the files showed. Samples under five per value,
+  two families reported as a T8 pass, a zero-leakage claim over items that echoed the
+  definitions, a name test reported 6/6 where no reader had understood that a band sits
+  inside a level, a revised term left untested, runs with no model recorded, and a rater run
+  from a directory where the CLI loaded the user's own memory. Each was caught by a reviewer
+  after the PR was opened. A check that fails before the PR costs a reviewer nothing, and a
+  disposition field means a failed name test is written down rather than rounded up. The
+  contrastive reading came from the stage 3d finding itself: read alone, `progression band`
+  looked like a generic range; read beside `progression level`, it was inverted. TnT-LLM
+  records its rater setup and agreement per taxonomy ([Wan et al. §5.2.2, §5.3.2][wan]); a
+  machine-checked manifest is this repo's version of the same record.
+- **Limits**: the leakage check finds copied words, not paraphrase that cues a value; the
+  `key_idea` score is a judgement by the drafting agent, so Jonathan can re-score from the
+  stored guesses; the tool cannot tell whether a subagent was truly blind, only what its
+  transcript shows.
+- **Changes**: process steps 8 and 9 (the manifest, the run records, `T9 clear: N/M`, the
+  contrastive reading); spec T9 (a score against a stated key idea); `tools/run_rater.py`,
+  `tools/check_round.py`, `tools/test_tools.py` and the `Checks` workflow. The learning
+  domain's stage 3d round is the first with a manifest; earlier rounds are legacy and are
+  skipped by the tool.
 
 ## Not changed
 

@@ -218,6 +218,9 @@ back to step 7.
   ⚠ Cohen 1960 and the conventional bands (Landis and Koch 1977) are not stored.
 - Raters (J6, decided): models from two different families; one value per facet; values
   shuffled ([Wan et al. §§5.2.2, 5.3.2][wan]).
+- Proposed (M10, ◆ J35): run each rater with `tools/run_rater.py` (it does M6 and writes a
+  run record), keep a `round.json` beside `results.md`, and pass `tools/check_round.py`
+  before adopting. It checks that the report's claims match the files.
 
 ## Step 9. Name tests
 
@@ -227,6 +230,11 @@ back to step 7.
 - **Look it up** in WordNet: many plain-English senses is a homonym risk
   ([Miller p. 39][wn]).
 - Run T3 (name form) and T4 (definition form).
+- Proposed (M10, ◆ J35): write each label's key idea first, give each label to its own fresh
+  reader, score every guess `clear`, `partial` or `missed` with a reason, and record what
+  is done with a label that was not clear. For two sibling labels (a level and a band, say),
+  also show both with no definitions and ask how they relate: read alone, each can look fine
+  while the pair is read the wrong way round (stage 3d, 2026-12-03).
 
 ## Step 10. Adopt
 

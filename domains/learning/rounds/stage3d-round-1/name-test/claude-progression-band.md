@@ -1,0 +1,1 @@
+A "progression band" most likely refers to a defined range or level grouping along a learning pathway (e.g., a set of skill levels or grades like "beginner–intermediate") that a learner moves through. It marks a stage of proficiency or difficulty that learners progress within before advancing to the next band.

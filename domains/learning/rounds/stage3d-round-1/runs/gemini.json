@@ -1,0 +1,27 @@
+{
+  "family": "gemini",
+  "route": "subagent",
+  "tool": "antigravity subagent (research type)",
+  "tool_version": "not exposed",
+  "model": "Antigravity subagent with Model='flash' requested; exact model id not exposed",
+  "effort": "not exposed",
+  "date_utc": "2026-12-03T01:38Z",
+  "isolation": {
+    "empty_cwd": false,
+    "tools_off": false,
+    "read_only": true,
+    "tool_calls_other_than_reply": 0,
+    "tool_names_other_than_reply": []
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [
+    "the subagent had read-only file and search tools and the workspace available; it was told not to use them, and its transcript shows 0 tool call(s) other than the reply",
+    "the items were rewritten after review (p07/p08/p09/p22) and this is the re-run on the rewritten items (run 1, 2026-12-03 00:33Z)"
+  ],
+  "conversation_id": "a6d3b74d-67b9-4634-9346-fab804465821",
+  "prompt_file": "prompt-gemini.md",
+  "prompt_sha256": "65384a4c525971a44d3115a7fc733a3488d93781ab786b760e6d34f2111c98b9",
+  "answer_file": "gemini.csv",
+  "answer_sha256": "402d11af8feeeab3b712551589b29a75399b06cea4f4047e32ed8aa1ff699741",
+  "raw_file": "gemini.raw.txt"
+}

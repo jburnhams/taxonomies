@@ -1,0 +1,42 @@
+# The mechanical checks, on every pull request: the tool tests, the citation check, the domain
+# checks T1 to T6 (heuristic flags are warnings, as the spec says a person decides them), and
+# every round that has a round.json manifest (tools/check_round.py, method v1.1 M10).
+# Glossary terms added or revised with no manifest covering them are printed as warnings.
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0   # the round check compares glossaries with the base branch
+      - name: Tool tests
+        run: python3 -m unittest tools.test_tools
+      - name: Citations
+        run: python3 tools/check_citations.py
+      - name: Domain checks (T1 to T6)
+        run: |
+          fail=0
+          for d in domains/*/; do
+            if [ -f "$d/glossary.md" ] && [ -f "$d/facets.md" ]; then
+              echo "== $d"
+              python3 tools/check_domain.py "$d" --ci || fail=1
+            fi
+          done
+          exit $fail
+      - name: Round manifests
+        run: python3 tools/check_round.py --all --base "origin/${{ github.base_ref || 'main' }}"

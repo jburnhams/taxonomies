@@ -1,0 +1,1 @@
+A pacing gate is a checkpoint in a course or learning app that holds a learner back from advancing to the next unit or content until some condition is met, such as demonstrating mastery on a quiz, completing prerequisites, or waiting a set amount of time. It keeps learners from moving too fast (or skipping ahead) and spreads out the material at an intended pace.
