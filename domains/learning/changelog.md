@@ -1,5 +1,12 @@
 # Learning taxonomy: changelog
 
+## 2026-12-03
+
+**Adopt stage 3d (`progression-band` and `pacing-gate`) after round 1 (branch `learning-stage3d-progression-bands`).** Separates fine-grained cross-subject developmental subdivisions inside a `progression-level` (`progression-band`, grounded in Development Matters' 3 bands, Birth to 5 Matters' 6 Ranges, Wales Progression Steps, Australian Curriculum bands and CEFR sub-levels) from the runtime cross-subject unlock rule (`pacing-gate`) that prevents runaway progress in a single subject, and removes the colliding `ability band` alias from `progression-level`.
+- `glossary.md`: added `progression-band` and `pacing-gate` (approved) and disambiguated `progression-level` -> **173 approved terms total**.
+- `rounds/stage3d-round-1/` **new**: **25 fresh unseen zero-leakage items** (`items-progression.csv`, 5 per concept across all 5 progression concepts: `progression-level`, `progression-band`, `progression`, `difficulty-step`, `pacing-gate`), independently shuffled prompts (`make_prompts.py`, seeds 901/902), independent ratings (Claude CLI & Gemini subagent; OpenAI Codex CLI rate-limited until 03:26 UTC), scored via `tools/kappa.py` (**25/25 = 100%, Cohen's κ = 1.00**), T9 fresh-reader name test (`name-test/`, **4/4 = 100%** across Gemini & Claude), and `results.md`.
+- T1–T6 (`python3 tools/check_domain.py domains/learning`): 173 terms checked, clean except known `maths` T3.
+
 ## 2026-12-02
 
 **Harden Stage 3b & Stage 3c validation per Codex P2 reviews (branch `learning-stage3bc-codex-hardening`).** Addresses all five Codex P2 findings from `#77` and `#78`:

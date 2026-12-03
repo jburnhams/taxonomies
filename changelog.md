@@ -2,6 +2,10 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-03
+
+**Learning stage 3d adopted after round 1 (branch `learning-stage3d-progression-bands`).** Added `progression-band` (cross-subject subdivision inside a `progression-level`) and `pacing-gate` (runtime cross-subject unlock rule), and disambiguated `progression-level` (removed colliding `ability band` alias); validated via 25-item 5-way disambiguation test in `rounds/stage3d-round-1` via `tools/kappa.py` (**25/25 = 100%, Cohen's κ = 1.00** across Claude & Gemini; T9 **4/4 = 100%**) -> 173 approved terms total. See `domains/learning/changelog.md`.
+
 ## 2026-12-02
 
 **Learning stage 3b & 3c Codex hardening (branch `learning-stage3bc-codex-hardening`).** Addressed all Codex P2 findings from `#77` and `#78`: expanded Stage 3b to 32 independently shuffled items (`>=5` per value, 3-family Fleiss' κ = 1.00), sharpened `encode-compose` vs `construct-manipulate` symbolic-tile precedence, and expanded Stage 3c to 60 independently shuffled items (5 per value, 3-family Fleiss' κ = 1.00, T9 36/36 = 100%). See `domains/learning/changelog.md`.
