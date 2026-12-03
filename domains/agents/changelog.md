@@ -1,8 +1,22 @@
-# Prompts taxonomy: changelog
+# Agents taxonomy: changelog
 
 Every change as a named operation (spec G4), newest day first. The approving agent is
 named on each line (G1); Jonathan can reverse any of them.
 
+
+## 2026-12-03
+
+- **record** the domain is renamed `prompts` → `agents` (J37, Jonathan): the design moved from
+  `jburnhams/prompts` to `jburnhams/agent-design`, and the domain covers both. Folder
+  `domains/agents/`; term IDs, labels and definitions unchanged. `tools/term.py lookup prompts ...`
+  and `changes prompts ...` still work and say the new name. Breaking: clients that read
+  `domains/prompts/...` directly (agent-design's `tools/sync-glossary.mjs`) or name the domain in
+  issues and docs switch to `agents`. Approved by: Jonathan.
+- **review** agent-design (`spec/`, `content/`, `README.md`, `AGENTS.md`) with the new
+  `term.py audit`: the rename list prompts approved on 2026-11-27 (allow list, handoff, steer)
+  applied to text that missed it, and "LLM judge" → "second model" (the common slip in the
+  client `CLAUDE.md`); other alias hits are quotes, product names, API roles or different
+  senses, left as written. Proposed by: Claude.
 
 ## 2026-12-02
 

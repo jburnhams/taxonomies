@@ -1,4 +1,4 @@
-# Prompts taxonomy: facets
+# Agents taxonomy: facets
 
 **In one line**: three proposed sorting questions for every mechanism the prompts repo
 describes (which part of an agent system, who makes the call, when it acts), plus two

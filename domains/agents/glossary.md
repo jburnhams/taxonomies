@@ -1,9 +1,9 @@
-# Prompts taxonomy: glossary
+# Agents taxonomy: glossary
 
-**In one line**: one entry per concept in the prompts repo, with the word to use, the other
+**In one line**: one entry per concept in the agents domain (`jburnhams/prompts` research and `jburnhams/agent-design`), with the word to use, the other
 words people use for it, a definition, an example and a near miss.
 
-**In plain words**: when you write in the prompts repo, use the heading word of the entry.
+**In plain words**: when you write in either repo, use the heading word of the entry.
 If you reach for one of its aliases, it points you here. Everything here is `candidate`
 until stage 1 passes its rounds (spec G3).
 

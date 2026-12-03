@@ -29,7 +29,7 @@ spec says what goes in that notebook, how it is written, and how to check it.
 ## 1. Files and where they live
 
 Each domain is one **bounded context** and keeps its files centrally, in this repo, in
-`domains/<name>/` (for example `domains/prompts/`, `domains/ux/`), decided by Jonathan
+`domains/<name>/` (for example `domains/agents/`, `domains/ux/`), decided by Jonathan
 2026-11-25 (J2). Each domain repo links to its folder from its `CLAUDE.md` / `AGENTS.md`
 so its agents load the glossary (process step 11). A bounded context is the boundary
 inside which one model, and so one meaning per word, applies ([Evans p. 2][ev];

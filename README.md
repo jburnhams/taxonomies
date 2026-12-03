@@ -58,12 +58,12 @@ Changes for large domains are proposed in
 ## Domains
 
 - [`domains/ux/`](./domains/ux/scope.md): `jburnhams/ux-research`, in use since 2026-11-26.
-- [`domains/prompts/`](./domains/prompts/scope.md): `jburnhams/prompts`, stage 1 (kernel
-  and areas) started 2026-11-26.
+- [`domains/agents/`](./domains/agents/scope.md): `jburnhams/prompts` and `jburnhams/agent-design`
+  (agent research and design; named `prompts` until 2026-12-03), stage 1 (kernel and areas) started 2026-11-26.
 - [`domains/taxonomies/`](./domains/taxonomies/scope.md): this repo's own method, in use
   since 2026-11-26.
 - [`domains/voice/`](./domains/voice/scope.md): `jburnhams/voice-research` (spoken and
-  written voice cloning), stage 1 (kernel and areas) in use since 2026-11-27, aligned with `prompts`.
+  written voice cloning), stage 1 (kernel and areas) in use since 2026-11-27, aligned with `agents`.
 - [`domains/learning/`](./domains/learning/scope.md): `jburnhams/learning-research` (early years to KS1
   curriculum, learning science and adaptive learning, for Flashtap), stage 1 (kernel and areas) in use since 2026-11-30:
   facet set A (area, subject, authority, population), 54 approved terms.
@@ -76,14 +76,14 @@ Changes for large domains are proposed in
 ## Domains and the explorer site
 
 Each domain's taxonomy lives in `domains/<name>/` (spec §1):
-[`ux`](./domains/ux/scope.md) (in use), `prompts` (in progress) and
+[`ux`](./domains/ux/scope.md) (in use), [`agents`](./domains/agents/scope.md) (in use) and
 [`taxonomies`](./domains/taxonomies/scope.md) (the method's own words, in use).
 **[`site/`](./site/README.md)** builds a browsable site from them on every push to `main`:
 an overview, then each domain's facets, terms, items and rounds, down to each rater's
 answers. Published at <https://jburnhams.github.io/taxonomies/>.
 
 **Asking for a term.** From any repo, with no checkout:
-`curl -fsSL https://raw.githubusercontent.com/jburnhams/taxonomies/main/tools/term.py | python3 - lookup prompts "approval mode"`
+`curl -fsSL https://raw.githubusercontent.com/jburnhams/taxonomies/main/tools/term.py | python3 - lookup agents "approval mode"`
 gives the term to use, or the closest ones; `changes <domain> --since <date>` lists what
 changed, breaking changes marked. When nothing fits, file a
 [term request](https://github.com/jburnhams/taxonomies/issues/new?template=term-request.yml)

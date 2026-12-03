@@ -85,7 +85,7 @@ Answered from `facets.md` and `glossary.md` alone (T10).
 10. What is the difference between a face, an observation, a person and an identity?
 11. What is the difference between a capture, a scan, a print and a derivative?
 12. Which methods need a 3D face model, and which work in 2D?
-13. Which words here mean the same as a `voice`, `prompts` or `recommending` term, and which only look the same?
+13. Which words here mean the same as a `voice`, `agents` or `recommending` term, and which only look the same?
 
 ## Out of scope
 
@@ -94,7 +94,7 @@ Answered from `facets.md` and `glossary.md` alone (T10).
 - **Standards' identifiers** (C2PA, EXIF, XMP fields) keep their spelling; an entry maps them.
 - **strata-models' code identifiers** (table and column names) keep their names; an entry may list one as a
   hidden label.
-- **Model and agent words** (language model, eval, benchmark, LLM judge): `prompts`.
+- **Model and agent words** (language model, eval, benchmark, LLM judge): `agents`.
 - **Interface design** of review screens: `ux`.
 - **Stored copies and quotes** keep their authors' words.
 
@@ -102,7 +102,7 @@ Answered from `facets.md` and `glossary.md` alone (T10).
 
 - **voice**: reference clip, teacher, student, real and synthetic data, held-out set, listening test; likely
   shared words: reference, real data, synthetic data, held-out set, consent.
-- **prompts**: language model, eval, benchmark, LLM judge (VLMs that date or describe photos).
+- **agents**: language model, eval, benchmark, LLM judge (VLMs that date or describe photos).
 - **recommending**: evidence, confidence, calibration (relatedMatch candidates).
 - **ux**: review screens for identity and date decisions.
 

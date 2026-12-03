@@ -1,7 +1,7 @@
 # Recommending taxonomy: map to other contexts
 
 **In one line**: which recommending terms are the same as, or only look like, terms of the `learning`,
-`voice`, `prompts` and `ux` contexts (spec C1, C3); first mappings 2026-11-30, from the stage 1 `candidate` glossary.
+`voice`, `agents` and `ux` contexts (spec C1, C3); first mappings 2026-11-30, from the stage 1 `candidate` glossary.
 
 ## Candidates seen in the harvest
 
@@ -20,7 +20,7 @@
   the metric that judges it") is close to a bandit's reward; closeMatch candidate.
 - `preference data`: `voice:preference data` (his A/B choices or edits, kept to train a model) is a kind of
   explicit feedback here.
-- `model`, `eval`, `benchmark`, `LLM judge`: follow `prompts` where LLM enrichment or LLM-written profiles appear.
+- `model`, `eval`, `benchmark`, `LLM judge`: follow `agents` where LLM enrichment or LLM-written profiles appear.
 
 ## Mappings (stage 1 candidates, 2026-11-30)
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Look up the term to use, see what changed, and gather term requests (design/growth.md).
 
-A domain repo (prompts, ux-research, ...) uses this to ask "which word do I use for this
+A domain repo (agents: jburnhams/prompts and jburnhams/agent-design; ux-research, ...) uses this to ask "which word do I use for this
 concept?" before it writes one, and to see what changed in its glossary since its last
 pass. Requests are issues in jburnhams/taxonomies (form: .github/ISSUE_TEMPLATE/term-request.yml);
 the taxonomies repo uses `intake` to log them. Issues are read from the public API (set
@@ -9,13 +9,16 @@ $GITHUB_TOKEN to raise the rate limit).
 Standard library only, one file, so it runs without a checkout of this repo:
 
   curl -fsSL https://raw.githubusercontent.com/jburnhams/taxonomies/main/tools/term.py \\
-    | python3 - lookup prompts "approval timeout"
+    | python3 - lookup agents "approval timeout"
 
 Commands:
   lookup DOMAIN WORDS...       the term for these words: an exact label match, else the
                                closest terms, plus any request already made for them
   changes DOMAIN --since DATE  operations logged on or after DATE (YYYY-MM-DD), breaking ones
                                marked, and requests answered since then
+  audit DOMAIN PATH...         aliases and deprecated labels used in the prose of these files
+                               or folders (*.md; code, links and quotes skipped), each with
+                               the heading word to write instead. Exit 1 if any are found
   intake [--write]             (taxonomies repo) open term-request issues not yet logged,
                                each with its lookup; --write adds them to
                                domains/<name>/requests.md as `open` (ID issue-<number>)
@@ -23,6 +26,7 @@ Commands:
 Where the files come from: --root DIR, else $TAXONOMIES_ROOT, else this script's own repo
 when it sits in a checkout, else raw.githubusercontent.com (main branch).
 Exit codes for lookup: 0 an exact label matched, 1 only near terms, 2 nothing found.
+A renamed domain's old name still works and says so (RENAMED below): `prompts` is now `agents`.
 """
 import argparse, json, os, re, sys, urllib.request
 from pathlib import Path
@@ -31,10 +35,19 @@ RAW = "https://raw.githubusercontent.com/jburnhams/taxonomies/main/"
 BREAKING = {"rename", "split", "merge", "move", "deprecate"}
 OPS = BREAKING | {"add", "redefine", "alias", "adopt", "record", "review", "score", "decide"}
 OUTCOMES = {"open", "use", "alias", "candidate", "clarified", "changed", "backlog", "declined"}  # growth R1
+RENAMED = {"prompts": "agents"}  # old domain name -> new (agents: J36, 2026-12-03)
 STOP = set("a an the of to for in on and or is it its by with as at be that this from".split())
 
 
 # ---------- reading the files ----------
+
+def domain_name(d, note=True):
+    """The current name of a domain, following a rename; says so on stderr."""
+    new = RENAMED.get(d)
+    if new and note:
+        print(f"term.py: domain '{d}' is now '{new}'; using '{new}'", file=sys.stderr)
+    return new or d
+
 
 def find_root(arg):
     for r in (arg, os.environ.get("TAXONOMIES_ROOT")):
@@ -99,6 +112,7 @@ def labels(t):
 # ---------- lookup ----------
 
 def lookup(root, domain, query, with_issues=False):
+    domain = domain_name(domain, note=False)
     terms = {t["id"]: t for t in records(read(root, f"domains/{domain}/glossary.md"))}
     if not terms:
         sys.exit(f"term.py: no glossary for domain '{domain}' (domains/{domain}/glossary.md)")
@@ -164,6 +178,7 @@ def show_term(terms, t, why):
 
 def cmd_lookup(a):
     root = find_root(a.root)
+    a.domain = domain_name(a.domain)
     query = " ".join(a.words)
     terms, exact, near, asked = lookup(root, a.domain, query, with_issues=True)
     if a.json:
@@ -215,6 +230,7 @@ def changelog_ops(md):
 
 def cmd_changes(a):
     root = find_root(a.root)
+    a.domain = domain_name(a.domain)
     rows = [r for r in changelog_ops(read(root, f"domains/{a.domain}/changelog.md")) if r[0] >= a.since]
     tids = {t["id"] for t in records(read(root, f"domains/{a.domain}/glossary.md"))}
     # breaking: a rename, split, merge, move or deprecate that names a term, or a line marked "Breaking:"
@@ -235,6 +251,91 @@ def cmd_changes(a):
         print("Breaking changes: switch old labels to the new ones in docs you touch "
               "(`lookup` on an old label names its replacement).")
     return 0
+
+
+# ---------- audit ----------
+
+def prose_lines(text):
+    """(line number, prose) for a markdown text: fenced code (closed only by a fence of the same
+    character at least as long), inline code of any backtick run, link targets, HTML comments
+    (also across lines) and blockquotes (quoted sources keep their authors' words) are blanked."""
+    out, fence, comment = [], None, False
+    for n, line in enumerate(text.split("\n"), 1):
+        fm = re.match(r"^\s*(`{3,}|~{3,})", line)
+        if fence:
+            if fm and fm.group(1)[0] == fence[0] and len(fm.group(1)) >= len(fence) and not line.strip()[len(fm.group(1)):].strip():
+                fence = None
+            continue
+        if fm:
+            fence = fm.group(1)
+            continue
+        if comment:
+            if "-->" not in line:
+                continue
+            line, comment = line.split("-->", 1)[1], False
+        line = re.sub(r"<!--.*?-->", " ", line)
+        if "<!--" in line:
+            line, comment = line.split("<!--", 1)[0], True
+        if line.lstrip().startswith(">"):
+            continue
+        line = re.sub(r"(`+)(?!`).*?(?<!`)\1(?!`)", " ", line)
+        line = re.sub(r"\]\([^)]*\)", "] ", line)
+        line = re.sub(r"https?://\S+", " ", line)
+        out.append((n, line))
+    return out
+
+
+def audit_rules(terms):
+    """(pattern, old word, term, why) for every alias and every deprecated label. An alias of a
+    deprecated term points at the term that replaced it, not at the retired label."""
+    def replacement(t):
+        rep = [terms[i]["label"] for i in ids_in(t.get("Replaced by")) if i in terms]
+        return ", ".join(rep) or t.get("Replaced by", "?")
+    rules = []
+    for t in terms.values():
+        deprecated = (t.get("Status") or "").split()[:1] == ["deprecated"]
+        if deprecated:
+            rules.append((t["label"], t, "deprecated; use " + replacement(t)))
+        for al in (t.get("Aliases") or "").split(","):
+            al = re.sub(r"[`*_\"\u201c\u201d]", "", al).strip()
+            if al and al.lower() not in ("none", "-") and fold(al) != fold(t["label"]):
+                why = (f"alias of deprecated {t['label']}; use " + replacement(t)) if deprecated \
+                    else f"alias of {t['label']} (`{t['id']}`)"
+                rules.append((al, t, why))
+    out = []
+    for word, t, why in rules:
+        pat = r"(?<![\w-])" + r"[-\s]+".join(map(re.escape, word.split())) + r"(?:s|es)?(?![\w-])"
+        out.append((re.compile(pat, re.I), word, t, why))
+    return out
+
+
+def cmd_audit(a):
+    root = find_root(a.root)
+    a.domain = domain_name(a.domain)
+    terms = {t["id"]: t for t in records(read(root, f"domains/{a.domain}/glossary.md"))}
+    if not terms:
+        sys.exit(f"term.py: no glossary for domain '{a.domain}'")
+    rules = audit_rules(terms)
+    files = []
+    for p in map(Path, a.paths):
+        files += sorted(p.rglob("*.md")) if p.is_dir() else [p]
+    hits = {}
+    for f in files:
+        for n, line in prose_lines(f.read_text(errors="replace")):
+            for pat, word, t, why in rules:
+                for m in pat.finditer(line):
+                    hits.setdefault((word, why), []).append(f"{f}:{n}: {m.group(0)}")
+    print(f"{a.domain}: {len(files)} file(s); {sum(map(len, hits.values()))} use(s) of {len(hits)} alias(es) or old label(s)")
+    for (word, why), where in sorted(hits.items(), key=lambda kv: -len(kv[1])):
+        print(f"\n\"{word}\" x{len(where)}: {why}")
+        for w in where[: a.limit]:
+            print(f"  {w}")
+        if len(where) > a.limit:
+            print(f"  ... {len(where) - a.limit} more")
+    if hits:
+        print("\nAn alias in a quoted source, a product name or a different sense is fine; "
+              "otherwise write the heading word (CLAUDE.md, 'Vocabulary').")
+    return 1 if hits else 0
 
 
 # ---------- intake (run in the taxonomies repo) ----------
@@ -282,7 +383,7 @@ def issue_domain(i):
     if not d:
         m = re.match(r"\[term\]\s*([\w-]+)\s*:", i["title"], re.I)
         d = m.group(1).lower() if m else ""
-    return d
+    return domain_name(d, note=False)
 
 
 def issue_word(i):
@@ -357,6 +458,9 @@ def main(argv=None):
     s.add_argument("--json", action="store_true"); s.set_defaults(f=cmd_lookup)
     s = sub.add_parser("changes"); s.add_argument("domain"); s.add_argument("--since", required=True)
     s.set_defaults(f=cmd_changes)
+    s = sub.add_parser("audit"); s.add_argument("domain"); s.add_argument("paths", nargs="+")
+    s.add_argument("--limit", type=int, default=20, help="locations shown per word (default 20)")
+    s.set_defaults(f=cmd_audit)
     s = sub.add_parser("intake")
     s.add_argument("--write", action="store_true"); s.set_defaults(f=cmd_intake)
     a = p.parse_args(argv)
