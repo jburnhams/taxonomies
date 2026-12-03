@@ -1236,13 +1236,12 @@ learning-research (private) at `d6e1959`.
 
 - **Definition**: A parameter scale is an ordered list of the values that one parameter dimension, or several that move together, takes for a skill, each tied to the progression band where it first applies.
 - **Scope**: Includes a number-range scale for counting things (up to 10 at `L0.2`, up to 20 at `L0.3`) and a joint scale over number range, arrangement and exposure. It is product-neutral, with each step marked as mapped from curriculum objectives, read from a live app or our judgement, so an app maps its own difficulty steps onto it. Excludes the axis itself (`parameter-dimension`), one framework's limit on one objective (`parameter-scope`) and a single item template's setting (`difficulty-step`).
-- **Aliases**: none (the word "ladder" is not used: it is loose for a `difficulty-step` series and for `progression-level`)
 - **Example**: `scale.number_range.count_things` in `learning-research/curriculum/taxonomy/scales.json`: 10 at `L0.2`, 20 at `L0.3`, with the objectives that name each.
 - **Near miss**: Counting to 20 in a game's third difficulty step: that is a `difficulty-step`, one app's setting, which a parameter scale step is mapped onto.
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-03 (taxonomies#93): 6 draft scales over 42 mapped objectives; `learning-research/curriculum/taxonomy/scales.json`; `flashtap/src/flashtap/packs/core.toml` dimensions
-- **History**: 2026-12-03 added as candidate (issue-93).
+- **History**: 2026-12-03 added as candidate (issue-93). "Ladder" deliberately not an alias: it is loose for a `difficulty-step` series and for `progression-level` (T2).
 
 ### sub-skill (`sub-skill`)
 
