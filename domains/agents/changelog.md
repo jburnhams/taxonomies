@@ -6,7 +6,7 @@ named on each line (G1); Jonathan can reverse any of them.
 
 ## 2026-12-03
 
-- **record** the domain is renamed `prompts` → `agents` (J36, Jonathan): the design moved from
+- **record** the domain is renamed `prompts` → `agents` (J37, Jonathan): the design moved from
   `jburnhams/prompts` to `jburnhams/agent-design`, and the domain covers both. Folder
   `domains/agents/`; term IDs, labels and definitions unchanged. `tools/term.py lookup prompts ...`
   and `changes prompts ...` still work and say the new name. Breaking: clients that read

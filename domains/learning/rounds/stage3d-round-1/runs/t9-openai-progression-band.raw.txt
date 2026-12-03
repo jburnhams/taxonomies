@@ -1,0 +1,25 @@
+A range of nearby skill levels grouped into one stage of a learning pathway.
+OpenAI Codex v0.172.0
+--------
+workdir: /tmp/rater-8lwd62eq
+model: gpt-6.2-sol
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a23b4b-6ed5-7b11-bd1a-10869799322e
+--------
+user
+You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.
+
+Label: progression band
+
+Reply with only your guess.
+
+codex
+A range of nearby skill levels grouped into one stage of a learning pathway.
+tokens used
+7,951
+
+[effort none]

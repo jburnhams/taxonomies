@@ -1,0 +1,25 @@
+A checkpoint that controls when a learner can move on to the next lesson or skill, based on their progress or the curriculum’s schedule.
+OpenAI Codex v0.172.0
+--------
+workdir: /tmp/rater-gy7ivvgp
+model: gpt-6.2-sol
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a23b4b-9470-70c1-8281-7b8af3253c5a
+--------
+user
+You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.
+
+Label: pacing gate
+
+Reply with only your guess.
+
+codex
+A checkpoint that controls when a learner can move on to the next lesson or skill, based on their progress or the curriculum’s schedule.
+tokens used
+1,307
+
+[effort none]

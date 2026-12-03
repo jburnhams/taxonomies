@@ -21,7 +21,7 @@ Built with the method in [`design/process.md`](../../design/process.md) (version
   docs at the root and the per-source folders' READMEs) and
   [`jburnhams/agent-design`](https://github.com/jburnhams/agent-design) (the designs, Keel,
   Forge and Lens, in `spec/`, and the site built from them; moved out of `prompts/agent-design/`
-  on 2026-12-03). Short context name: `agents` (named `prompts` until 2026-12-03, J36; the old
+  on 2026-12-03). Short context name: `agents` (named `prompts` until 2026-12-03, J37; the old
   name still works in `tools/term.py`).
 - **Purpose**: to name the concepts of agent design once, and sort every mechanism the
   repo describes by the questions a research pass or a design doc asks of it: which

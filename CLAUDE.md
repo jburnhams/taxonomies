@@ -32,3 +32,8 @@ domain. Layout and reading order are in [`README.md`](./README.md).
   `domains/<name>/requests.md` by the rules in [`design/growth.md`](./design/growth.md)
   (adopted, J27-J32): an outcome, the date, any operation in the domain changelog (with
   `Breaking: ...` on breaking ones), then a comment on the issue with the outcome, and close it.
+- **Rounds** (proposed, method v1.1 M10): run each rater with [`tools/run_rater.py`](./tools/run_rater.py)
+  (it keeps the CLI to the prompt and writes a run record), keep a `round.json` beside
+  `results.md`, and pass [`tools/check_round.py`](./tools/check_round.py), which checks that the
+  report's claims match its files. The `Checks` workflow runs it, the domain checks and the tool
+  tests on every pull request.

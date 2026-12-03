@@ -1,0 +1,1 @@
+A "progression level" is a defined step or stage in a learner's advancement through a skill, subject, or curriculum, such as beginner, intermediate, or advanced, or level 3 of a sequence. It marks how far a learner has progressed and typically determines what content or difficulty they are given next.

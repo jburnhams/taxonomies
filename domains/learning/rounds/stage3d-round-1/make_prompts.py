@@ -27,7 +27,7 @@ def main() -> None:
     with ITEMS_CSV.open(encoding="utf-8") as f:
         items = list(csv.DictReader(f))
 
-    for name, seed in [("claude", 901), ("gemini", 902)]:
+    for name, seed in [("claude", 901), ("gemini", 902), ("openai", 903)]:
         rng = random.Random(seed)
         codes = list(CODES)
         rng.shuffle(codes)
@@ -52,7 +52,7 @@ def main() -> None:
         for row in shuffled_items:
             out.append(f"- `{row['id']}`: {row['text']}")
         (ROUND_DIR / f"prompt-{name}.md").write_text("\n".join(out) + "\n", encoding="utf-8")
-    print("Wrote prompt-claude.md and prompt-gemini.md from frozen definitions-snapshot.json")
+    print("Wrote prompt-claude.md, prompt-gemini.md and prompt-openai.md from frozen definitions-snapshot.json")
 
 
 if __name__ == "__main__":

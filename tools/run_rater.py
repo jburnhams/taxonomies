@@ -1,0 +1,263 @@
+#!/usr/bin/env python3
+"""Run one rater the M6 way and record how it was run (method v1.1 M6, proposed M10).
+
+A rater called through a vendor's agent CLI is run in a new empty directory, read-only,
+with tools off, the prompt as the only input, and no user-level settings or memory
+loaded where the CLI allows. The run is recorded in a JSON file (CLI and version, model,
+effort, date, isolation, prompt and answer hashes) that `tools/check_round.py` reads, so a
+report cannot name a model the run did not use, or leave out how it was isolated.
+
+What a CLI cannot switch off is recorded as a deviation, not hidden. The CLI's own
+built-in system prompt cannot be removed (M6). The Codex CLI still loads the user's
+~/.codex/AGENTS.md after `--ignore-user-config`; no supported switch removes it.
+
+Usage:
+  python3 tools/run_rater.py cli claude PROMPT --run-json RUN.json [--out ANSWER] [--extract csv]
+                             [--model M] [--effort E]
+  python3 tools/run_rater.py cli codex  PROMPT --run-json RUN.json [--out ANSWER] [--extract csv]
+                             [--model M] [--effort E]
+  python3 tools/run_rater.py subagent CONVERSATION_ID --family gemini --prompt PROMPT
+                             --run-json RUN.json [--out ANSWER] [--extract csv] [--model-note TEXT]
+                             [--deviation TEXT ...]
+
+`cli` writes the raw output next to RUN.json as soon as the rater returns (before any
+extraction, so a paid answer is never lost), then the answer text (or, with --extract csv,
+only its `id,...` rows) to --out. `subagent` reads a finished Antigravity subagent's
+transcript, takes the message it sent back as the answer, and saves a redacted copy of its
+tool-call history (`RUN.transcript.json`: step, tool name and the reply, no other
+arguments) so the recorded count of tool calls other than that reply can be checked by
+anyone. The model id is not in the transcript, so say what is known with --model-note.
+Paths in the record are as given on the command line: run from the round's directory.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import re
+import subprocess
+import sys
+import tempfile
+from datetime import datetime, timezone
+from pathlib import Path
+
+CSV_ROW = re.compile(r"^(id|[A-Za-z][\w.\-]*),[^\s,][^\n]*$")
+SYSTEM_PROMPT_CAVEAT = "The CLI's built-in system prompt cannot be removed (M6)."
+TIMEOUT_S = 600
+
+
+def sha256(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def extract_csv(text: str) -> str:
+    """Keep only CSV rows (`id,...` header and `<id>,<value>` rows); drop fences and commentary."""
+    rows = [ln.strip() for ln in text.splitlines() if CSV_ROW.match(ln.strip())]
+    if not rows:
+        raise ValueError("no CSV rows found in the rater's answer")
+    return "\n".join(rows) + "\n"
+
+
+def tool_version(tool: str) -> str:
+    out = subprocess.run([tool, "--version"], capture_output=True, text=True, timeout=60)
+    lines = (out.stdout or out.stderr).strip().splitlines()
+    return lines[-1].strip() if lines else "unknown"
+
+
+def run_claude(prompt: str, cwd: Path, model: str | None, effort: str | None) -> tuple[str, str, str]:
+    cmd = [
+        "claude", "-p", "--tools", "", "--no-session-persistence", "--disable-slash-commands",
+        "--strict-mcp-config", "--setting-sources", "", "--output-format", "json",
+    ]
+    if model:
+        cmd += ["--model", model]
+    if effort:
+        cmd += ["--effort", effort]
+    res = subprocess.run(cmd, input=prompt, cwd=cwd, capture_output=True, text=True, timeout=TIMEOUT_S)
+    try:
+        data = json.loads(res.stdout)
+    except json.JSONDecodeError as e:
+        raise RuntimeError(f"claude gave no JSON (exit {res.returncode}): {res.stderr[:300]}") from e
+    if data.get("is_error"):
+        raise RuntimeError(f"claude failed: {data.get('result') or data.get('api_error')}")
+    models = sorted(data.get("modelUsage", {}))
+    if not models:
+        raise RuntimeError("claude reported no model in modelUsage; the run cannot be recorded")
+    return data["result"], ", ".join(models), res.stdout
+
+
+def run_codex(prompt: str, cwd: Path, model: str | None, effort: str | None) -> tuple[str, str, str]:
+    out_file = cwd / "answer.txt"
+    cmd = [
+        "codex", "exec", "--sandbox", "read-only", "--skip-git-repo-check", "--ephemeral",
+        "--ignore-user-config", "--ignore-rules", "-c", "project_doc_max_bytes=0", "-c", 'web_search="disabled"',
+        "-C", str(cwd), "-o", str(out_file),
+    ]
+    if model:
+        cmd += ["-m", model]
+    if effort:
+        cmd += ["-c", f"model_reasoning_effort={effort}"]
+    cmd.append("-")
+    res = subprocess.run(cmd, input=prompt, cwd=cwd, capture_output=True, text=True, timeout=TIMEOUT_S)
+    raw = res.stdout + res.stderr
+    if res.returncode != 0 or not out_file.exists():
+        raise RuntimeError(f"codex failed (exit {res.returncode}): {raw.strip().splitlines()[-1][:300] if raw.strip() else ''}")
+    m = re.search(r"^model:\s*(\S+)", raw, re.M)
+    e = re.search(r"^reasoning effort:\s*(\S+)", raw, re.M)
+    if not m:
+        raise RuntimeError("codex printed no model line; the run cannot be recorded")
+    return out_file.read_text(encoding="utf-8"), m.group(1), raw + (f"\n[effort {e.group(1)}]" if e else "")
+
+
+def save_raw(run_json: Path, raw: str) -> None:
+    run_json.parent.mkdir(parents=True, exist_ok=True)
+    run_json.with_suffix(".raw.txt").write_text(raw, encoding="utf-8")
+
+
+def finish(args: argparse.Namespace, record: dict, answer: str) -> None:
+    """Write the answer and the record. The raw output is already on disk, so a failure here loses nothing."""
+    run_json = Path(args.run_json)
+    if args.extract == "csv":
+        try:
+            answer = extract_csv(answer)
+        except ValueError as e:
+            raise ValueError(f"{e}; the raw output is kept at {run_json.with_suffix('.raw.txt')}") from e
+    if args.out:
+        out = Path(args.out)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(answer if answer.endswith("\n") else answer + "\n", encoding="utf-8")
+        record["answer_file"] = args.out
+        record["answer_sha256"] = sha256(out.read_text(encoding="utf-8"))
+    record["raw_file"] = run_json.with_suffix(".raw.txt").name
+    run_json.write_text(json.dumps(record, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"recorded {run_json} ({record['family']}, {record['model']})")
+
+
+def cmd_cli(args: argparse.Namespace) -> int:
+    prompt = Path(args.prompt).read_text(encoding="utf-8")
+    runner = {"claude": run_claude, "codex": run_codex}[args.tool]
+    version = tool_version(args.tool)  # before the paid call, so a metadata failure cannot lose an answer
+    with tempfile.TemporaryDirectory(prefix="rater-") as tmp:
+        cwd = Path(tmp)
+        assert not any(cwd.iterdir()), "the working directory must start empty"
+        answer, model, raw = runner(prompt, cwd, args.model, args.effort)
+    save_raw(Path(args.run_json), raw)
+    claude = args.tool == "claude"
+    reported = re.search(r"^reasoning effort:\s*(\S+)", raw, re.M)  # codex prints it; claude does not
+    record = {
+        "family": "claude" if claude else "openai",
+        "route": "cli",
+        "tool": args.tool,
+        "tool_version": version,
+        "model": model,
+        "effort": args.effort or (f"{reported.group(1)} (reported by the CLI)" if reported else "unset (CLI default)"),
+        "date_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+        "isolation": {
+            "empty_cwd": True,
+            "tools_off": claude,
+            "read_only": True,
+            "user_settings_and_memory": "not loaded (--setting-sources '')" if claude else (
+                "user config ignored (--ignore-user-config, --ignore-rules, project_doc_max_bytes=0); "
+                "~/.codex/AGENTS.md is still loaded"
+            ),
+        },
+        "system_prompt_caveat": SYSTEM_PROMPT_CAVEAT,
+        "deviations": [] if claude else [
+            "tools_off: codex exec has no tools-off switch; a read-only sandbox in an empty directory instead",
+            "user_settings_and_memory: no supported switch removes the user's ~/.codex/AGENTS.md "
+            "(a probe on 2026-12-03 showed the reader answering from it); its content is about repo workflow",
+        ],
+        "prompt_file": args.prompt,
+        "prompt_sha256": sha256(prompt),
+    }
+    finish(args, record, answer)
+    return 0
+
+
+def cmd_subagent(args: argparse.Namespace) -> int:
+    logs = Path.home() / ".gemini/antigravity/brain" / args.conversation_id / ".system_generated/logs"
+    path = logs / "transcript_full.jsonl"
+    if not path.exists():
+        path = logs / "transcript.jsonl"
+    reply, steps = None, []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        step = json.loads(line)
+        calls = []
+        for call in step.get("tool_calls") or []:
+            name = call.get("name")
+            if name == "send_message":
+                reply = (call.get("args") or {}).get("Message")
+                calls.append({"name": name, "message": reply})
+            else:
+                calls.append({"name": name, "arguments": sorted(call.get("args") or {})})
+        if calls:
+            steps.append({"step_index": step.get("step_index"), "tool_calls": calls})
+    if reply is None:
+        raise RuntimeError(f"no send_message reply found in {path.name}")
+    other = [c["name"] for s in steps for c in s["tool_calls"] if c["name"] != "send_message"]
+    run_json = Path(args.run_json)
+    save_raw(run_json, json.dumps({"reply": reply}, ensure_ascii=False))
+    tr_text = json.dumps({"conversation_id": args.conversation_id, "source": path.name, "steps": steps},
+                         indent=2, ensure_ascii=False) + "\n"
+    tr_path = run_json.with_suffix(".transcript.json")
+    tr_path.write_text(tr_text, encoding="utf-8")
+    prompt = Path(args.prompt).read_text(encoding="utf-8")
+    record = {
+        "family": args.family,
+        "route": "subagent",
+        "tool": "antigravity subagent (research type)",
+        "tool_version": "not exposed",
+        "model": args.model_note or "not exposed in the transcript",
+        "effort": "not exposed",
+        "date_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+        "isolation": {
+            "empty_cwd": False,
+            "tools_off": False,
+            "read_only": True,
+            "tool_calls_other_than_reply": len(other),
+            "tool_names_other_than_reply": sorted(set(other)),
+        },
+        "system_prompt_caveat": SYSTEM_PROMPT_CAVEAT,
+        "deviations": [
+            "empty_cwd, tools_off: the subagent had read-only file and search tools and the workspace available; it was "
+            f"told not to use them, and its transcript shows {len(other)} tool call(s) other than the reply",
+            *args.deviation,
+        ],
+        "transcript_file": tr_path.name,
+        "transcript_sha256": sha256(tr_text),
+        "conversation_id": args.conversation_id,
+        "prompt_file": args.prompt,
+        "prompt_sha256": sha256(prompt),
+    }
+    finish(args, record, reply)
+    return 1 if other else 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = p.add_subparsers(dest="mode", required=True)
+    c = sub.add_parser("cli")
+    c.add_argument("tool", choices=["claude", "codex"])
+    c.add_argument("prompt")
+    c.add_argument("--model")
+    c.add_argument("--effort")
+    s = sub.add_parser("subagent")
+    s.add_argument("conversation_id")
+    s.add_argument("--family", required=True, choices=["gemini", "claude", "openai"])
+    s.add_argument("--prompt", required=True)
+    s.add_argument("--model-note")
+    s.add_argument("--deviation", action="append", default=[], help="an extra deviation to record (repeatable)")
+    for x in (c, s):
+        x.add_argument("--run-json", required=True)
+        x.add_argument("--out")
+        x.add_argument("--extract", choices=["csv"])
+    args = p.parse_args(argv)
+    try:
+        return cmd_cli(args) if args.mode == "cli" else cmd_subagent(args)
+    except (RuntimeError, ValueError, subprocess.TimeoutExpired, OSError) as e:
+        print(f"run_rater: {e}", file=sys.stderr)
+        return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,25 @@
+A stage in a learning sequence that indicates how far a learner has advanced in a skill or curriculum.
+OpenAI Codex v0.172.0
+--------
+workdir: /tmp/rater-po1nw3d4
+model: gpt-6.2-sol
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a23b4b-834a-7730-81fe-35df160a743d
+--------
+user
+You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.
+
+Label: progression level
+
+Reply with only your guess.
+
+codex
+A stage in a learning sequence that indicates how far a learner has advanced in a skill or curriculum.
+tokens used
+7,956
+
+[effort none]
