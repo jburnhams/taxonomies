@@ -1232,6 +1232,17 @@ learning-research (private) at `d6e1959`.
 - **Warrant**: `spec-v0.1.md` §§3, 6 (`ParameterDimension`); Flashtap `maths-number.toml`
 - **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
 
+### parameter scale (`parameter-scale`)
+
+- **Definition**: A parameter scale is an ordered list of the values that one parameter dimension, or several that move together, takes for a skill, each tied to the progression band where it first applies.
+- **Scope**: Includes a number-range scale for counting things (up to 10 at `L0.2`, up to 20 at `L0.3`) and a joint scale over number range, arrangement and exposure. It is product-neutral, with each step marked as mapped from curriculum objectives, read from a live app or our judgement, so an app maps its own difficulty steps onto it. Excludes the axis itself (`parameter-dimension`), one framework's limit on one objective (`parameter-scope`) and a single item template's setting (`difficulty-step`).
+- **Example**: `scale.number_range.count_things` in `learning-research/curriculum/taxonomy/scales.json`: 10 at `L0.2`, 20 at `L0.3`, with the objectives that name each.
+- **Near miss**: Counting to 20 in a game's third difficulty step: that is a `difficulty-step`, one app's setting, which a parameter scale step is mapped onto.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-03 (taxonomies#93): 6 draft scales over 42 mapped objectives; `learning-research/curriculum/taxonomy/scales.json`; `flashtap/src/flashtap/packs/core.toml` dimensions
+- **History**: 2026-12-03 added as candidate (issue-93). "Ladder" deliberately not an alias: it is loose for a `difficulty-step` series and for `progression-level` (T2).
+
 ### sub-skill (`sub-skill`)
 
 - **Definition**: A sub-skill is a concrete, lesson-sized learning unit inside a broader skill that fixes specific parameter values so curricula and apps can be compared objectively.
@@ -2226,14 +2237,14 @@ learning-research (private) at `d6e1959`.
 ### progression band (`progression-band`)
 
 - **Definition**: Progression band is an ordered cross-subject subdivision of a progression level that groups canonical skills of comparable developmental demand across subjects so learners advance broadly rather than in one subject alone.
-- **Scope**: Includes canonical cross-subject sub-tiers nested inside a `progression-level` (such as `L0.1`–`L0.4` within `L0` or `L1.1`–`L1.3` within `L1`, analogous to Development Matters' bands, Birth to 5 Matters' Ranges and CEFR sub-levels), constrained so no `prerequisite` edge runs backwards across bands. Excludes a coarse multi-year stage (`progression-level`), a single-strand ordered skill list (`progression`), a per-template parameter ladder (`difficulty-step`) and the runtime unlock rule (`pacing-gate`).
+- **Scope**: Includes canonical cross-subject sub-tiers nested inside a `progression-level` (such as `L0.1`–`L0.4` within `L0` or `L1.1`–`L1.3` within `L1`, analogous to Development Matters' bands, Birth to 5 Matters' Ranges and CEFR sub-levels), constrained so no `prerequisite` edge runs backwards across bands. Excludes a coarse multi-year stage (`progression-level`), a single-strand ordered skill list (`progression`), a single item template's setting (`difficulty-step`), the values a skill takes in each band (`parameter-scale`) and the runtime unlock rule (`pacing-gate`).
 - **Aliases**: progression sub-level, developmental band
 - **Example**: `L0.3` (*Letters, sounds and number to 10*), grouping Phase 2 GPCs, number bonds to 5 and everyday materials inside `L0`.
 - **Near miss**: `L0` (*Early Foundations*) as a whole: that is a coarse `progression-level`, not a `progression-band`.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: `learning-research/curriculum-england-eyfs-ks1.md` (Development Matters 3 bands, Birth to 5 Matters 6 Ranges); Curriculum for Wales Progression Steps; Australian Curriculum bands; CEFR sub-levels; `domains/learning/harvest.md` (`band` 60 / 23); `flashtap/src/flashtap/engine/pathway.py`
-- **History**: 2026-12-03 added and approved (stage 3d round 1 passed T9 6/6 across 2 families and supplementary 25-item 2-family 5-way disambiguation check with Cohen's κ=1.00; subject to Jonathan veto). 2026-12-03 correction after review (#89): the T9 6/6 above overstated the name test. Scored against a key idea written first, 0 of 2 counted readers (Claude, OpenAI) were clear (a range of levels, not a piece of one), and in the contrastive reading both put band above level, the reverse of this entry. Disposition `rename-recommended`; label kept pending Jonathan (option A) (`rounds/stage3d-round-1/`, `round.json`).
+- **History**: 2026-12-03 added and approved (stage 3d round 1 passed T9 6/6 across 2 families and supplementary 25-item 2-family 5-way disambiguation check with Cohen's κ=1.00; subject to Jonathan veto). 2026-12-03 correction after review (#89): the T9 6/6 above overstated the name test. Scored against a key idea written first, 0 of 2 counted readers (Claude, OpenAI) were clear (a range of levels, not a piece of one), and in the contrastive reading both put band above level, the reverse of this entry. Disposition `rename-recommended`; label kept pending Jonathan (option A) (`rounds/stage3d-round-1/`, `round.json`). 2026-12-03 clarified (issue-94): the exclusion no longer says "per-template parameter ladder", a word the glossary does not use, and names `difficulty-step` and `parameter-scale` directly; no boundary moved.
 
 ### pacing gate (`pacing-gate`)
 
