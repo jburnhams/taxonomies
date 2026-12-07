@@ -3,7 +3,7 @@
 **In one line**: one entry per concept in recommending-research, with the word to use, the other words people
 use for it, a definition, an example and a near miss.
 
-**Status**: stage 1 in use since 2026-11-30, when Jonathan chose to adopt it. All 61 stage 1 entries are `approved`. Stage 2 (elearning, 25 entries) was approved on 2026-12-07 (rounds [stage 2-1](./rounds/stage2-round-1/results.md) and [2-2](./rounds/stage2-round-2/results.md); subject to Jonathan's veto). 12 labels were relabelled after the name tests (rounds [1](./rounds/round-1/name-test/results.md) and [2](./rounds/round-2/name-test/results.md); 15 relabelled, 3 reverted; IDs kept). "value", "model", "state" and "domain" alone get no entry (homonyms 1-3, 7): use the labelled sense. Field rules: [`design/spec.md` §4](../../design/spec.md#4-glossarymd). Counts: `grep -ioE` over recommending-research's `*.md` at `b153f23` (uses / files). Examples link to recommending-research (private) at `1b3f3bd`.
+**Status**: stage 1 in use since 2026-11-30, when Jonathan chose to adopt it. All 61 stage 1 entries are `approved`. Stage 2 (elearning, 25 entries) was approved on 2026-12-07 (rounds [stage 2-2](./rounds/stage2-round-2/results.md) and [2-3](./rounds/stage2-round-3/results.md); subject to Jonathan's veto). 12 labels were relabelled after the name tests (rounds [1](./rounds/round-1/name-test/results.md) and [2](./rounds/round-2/name-test/results.md); 15 relabelled, 3 reverted; IDs kept). "value", "model", "state" and "domain" alone get no entry (homonyms 1-3, 7): use the labelled sense. Field rules: [`design/spec.md` §4](../../design/spec.md#4-glossarymd). Counts: `grep -ioE` over recommending-research's `*.md` at `b153f23` (uses / files). Examples link to recommending-research (private) at `1b3f3bd`.
 
 ## Label choices for Jonathan's veto (J8)
 
@@ -794,7 +794,7 @@ use for it, a definition, an example and a near miss.
 - **Facet**: `owner`
 - **Status**: approved
 - **Warrant**: curriculum service 70 / 40
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 relabelled from "curriculum call" after the round 1 name test: Gemini read "curriculum call" as a request sent to the curriculum service. 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 relabelled from "curriculum call" after the round 1 name test: Gemini read "curriculum call" as a request sent to the curriculum service. 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### recommender's call (`recommender-call`)
 
@@ -807,7 +807,7 @@ use for it, a definition, an example and a near miss.
 - **Facet**: `owner`
 - **Status**: approved
 - **Warrant**: recommender 266 / 72
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 relabelled from "recommender call" after the round 1 name test: Gemini read "recommender call" as a request to the engine. 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 relabelled from "recommender call" after the round 1 name test: Gemini read "recommender call" as a request to the engine. 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### learner's call (`learner-call`)
 
@@ -820,7 +820,7 @@ use for it, a definition, an example and a near miss.
 - **Facet**: `owner`
 - **Status**: approved
 - **Warrant**: learner 157 / 45; child 310 / 90
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 relabelled from "learner call" after the round 1 name test: kept in line with the other values of `owner`. 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 relabelled from "learner call" after the round 1 name test: kept in line with the other values of `owner`. 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### grown-up's call (`grown-up-call`)
 
@@ -833,7 +833,7 @@ use for it, a definition, an example and a near miss.
 - **Facet**: `owner`
 - **Status**: approved
 - **Warrant**: grown-up 4 / 4; setting 67 / 41
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 relabelled from "grown-up call" after the round 1 name test: kept in line with the other values of `owner`. 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 relabelled from "grown-up call" after the round 1 name test: kept in line with the other values of `owner`. 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### fixed safeguard (`fixed-safeguard`)
 
@@ -846,7 +846,7 @@ use for it, a definition, an example and a near miss.
 - **Facet**: `owner`
 - **Status**: approved
 - **Warrant**: safeguard 20 / 6
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ## Stage 2 (elearning): when it changes (`cadence`)
 
@@ -861,7 +861,7 @@ use for it, a definition, an example and a near miss.
 - **Facet**: `cadence`
 - **Status**: approved
 - **Warrant**: per event 6 / 5; per answer 5 / 4
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### each session (`per-session`)
 
@@ -874,7 +874,7 @@ use for it, a definition, an example and a near miss.
 - **Facet**: `cadence`
 - **Status**: approved
 - **Warrant**: per session 11 / 10
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### overnight (`overnight`)
 
@@ -887,7 +887,7 @@ use for it, a definition, an example and a near miss.
 - **Facet**: `cadence`
 - **Status**: approved
 - **Warrant**: overnight 20 / 5; nightly 3 / 2
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### design change (`on-review`)
 
@@ -900,7 +900,7 @@ use for it, a definition, an example and a near miss.
 - **Facet**: `cadence`
 - **Status**: approved
 - **Warrant**: review 318 / 40 (all senses)
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 relabelled from "on review" after the round 1 name test: Gemini read "on review" as revisiting a skill for spaced review. 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 relabelled from "on review" after the round 1 name test: Gemini read "on review" as revisiting a skill for spaced review. 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ## Stage 2 (elearning) terms
 
@@ -914,7 +914,7 @@ use for it, a definition, an example and a near miss.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: curriculum service 70 / 40
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### activity generator (`activity-generator`)
 
@@ -926,7 +926,7 @@ use for it, a definition, an example and a near miss.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: generator 24 / 13
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### skill zone (`learning-zone`)
 
@@ -938,7 +938,7 @@ use for it, a definition, an example and a near miss.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: zone 19 / 5
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 relabelled from "learning zone" after the round 1 name test: both readers took "learning zone" for a band of difficulty, not a set of skills. 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 relabelled from "learning zone" after the round 1 name test: both readers took "learning zone" for a band of difficulty, not a set of skills. 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### open skill (`open-skill`)
 
@@ -950,7 +950,7 @@ use for it, a definition, an example and a near miss.
 - **Kind**: role
 - **Status**: approved
 - **Warrant**: open skill 6 / 2
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### move rule (`move-rule`)
 
@@ -962,7 +962,7 @@ use for it, a definition, an example and a near miss.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: step up 2 / 1; step back 3 / 1
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### willingness (`willingness`)
 
@@ -974,7 +974,7 @@ use for it, a definition, an example and a near miss.
 - **Kind**: property
 - **Status**: approved
 - **Warrant**: willingness 29 / 12
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### first-try success (`first-try-success`)
 
@@ -986,7 +986,7 @@ use for it, a definition, an example and a near miss.
 - **Kind**: property
 - **Status**: approved
 - **Warrant**: first-try 38 / 24
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### refusal (`refusal`)
 
@@ -998,7 +998,7 @@ use for it, a definition, an example and a near miss.
 - **Kind**: happening
 - **Status**: approved
 - **Warrant**: refus 18 / 8
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### readiness potential (`readiness-potential`)
 
@@ -1010,7 +1010,7 @@ use for it, a definition, an example and a near miss.
 - **Kind**: property
 - **Status**: approved
 - **Warrant**: readiness 15 / 9; potential 45 / 13
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### recovery activity (`recovery-activity`)
 
@@ -1022,7 +1022,7 @@ use for it, a definition, an example and a near miss.
 - **Kind**: role
 - **Status**: approved
 - **Warrant**: recovery 34 / 10; easy familiar 9 / 5
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### choice screen (`choice-screen`)
 
@@ -1034,7 +1034,7 @@ use for it, a definition, an example and a near miss.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: choice screen 5 / 3
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### fixed-order fallback (`fixed-order-fallback`)
 
@@ -1046,7 +1046,7 @@ use for it, a definition, an example and a near miss.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: fallback 10 / 5; fixed order 4 / 3
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### learning progress (`learning-progress`)
 
@@ -1058,7 +1058,7 @@ use for it, a definition, an example and a near miss.
 - **Kind**: property
 - **Status**: approved
 - **Warrant**: learning progress 10 / 4
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### next-session check (`next-session-check`)
 
@@ -1070,7 +1070,7 @@ use for it, a definition, an example and a near miss.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: next-session 37 / 19
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### model snapshot (`model-snapshot`)
 
@@ -1082,7 +1082,7 @@ use for it, a definition, an example and a near miss.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: snapshot 23 / 7
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
 
 ### session state (`session-state`)
 
@@ -1094,4 +1094,4 @@ use for it, a definition, an example and a near miss.
 - **Kind**: property
 - **Status**: approved
 - **Warrant**: session state 4 / 3
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 1-2 passed J23, T9 92%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).

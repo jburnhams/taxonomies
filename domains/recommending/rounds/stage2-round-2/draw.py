@@ -1,3 +1,8 @@
+# Usage, from this folder: python3 draw.py CANDIDATES.csv  (writes items.csv and key.csv here).
+# CANDIDATES.csv has no header: number,sentence,repo/path. The numbers are the keys below. It was made by splitting into
+# sentences recommending-research 682ac3f (design/engine.md, design/flashtap-next-activity.md, rec-elearning.md,
+# rec-children-safeguards.md), learning-research design/flashtap-changes.md and Flashtap's docs, keeping those of 8 to 45
+# words with a decision keyword, shuffled with seed 3307. items.csv holds the verbatim result.
 import csv, random, re, sys
 from pathlib import Path
 cur, rec, lea, gro, fix = "curriculum-call","recommender-call","learner-call","grown-up-call","fixed-safeguard"

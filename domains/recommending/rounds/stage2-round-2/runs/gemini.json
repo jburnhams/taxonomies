@@ -1,21 +1,24 @@
 {
   "family": "gemini",
-  "route": "api",
-  "tool": "strata-models POST /api/run/text (job 436213)",
-  "model": "gemini-3.8-flash (gemini-3.8-flash-api), thinking high",
+  "route": "cli",
+  "tool": "agy -p",
+  "tool_version": "1.5.25",
+  "model": "gemini-4-neon-high",
   "effort": "high",
-  "date_utc": "2026-12-07T08:55Z",
+  "date_utc": "2026-12-07T19:21Z",
   "isolation": {
     "empty_cwd": true,
-    "tools_off": true,
-    "read_only": true,
-    "user_settings_and_memory": "none"
+    "tools_off": false,
+    "read_only": false,
+    "user_settings_and_memory": "not disabled: agy has no switch for it"
   },
-  "cost_usd": 0.191024,
-  "finish": "STOP",
+  "deviations": [
+    "tools_off, read_only: agy -p has no switch; run in a new empty folder",
+    "user_settings_and_memory: not disabled"
+  ],
   "prompt_file": "prompt-gemini.md",
   "prompt_sha256": "dfdcab133f629aefdb58b6d030242506536bb065a385a064621917e76b339de4",
   "answer_file": "answers/gemini.csv",
-  "answer_sha256": "ed692c6844a1a63c663dd5c1f21a562b312b2718cc6be2a84cc7a980da57f944",
-  "raw_file": "gemini.raw.txt"
+  "answer_sha256": "1ae3be02e064a39410ab450fcbcc7e92f65aecad2f0eb6eabfbb5f8f8b3be1c4",
+  "raw_file": "gemini-pro.raw.txt"
 }

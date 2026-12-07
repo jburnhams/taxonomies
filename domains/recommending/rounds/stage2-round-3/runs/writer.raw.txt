@@ -1,0 +1,136 @@
+id,item
+w01,"During a matching round, the child drags a mitten onto its twin."
+w02,"During a sound round, the child taps the picture of the animal they heard."
+w03,"While the pictures are on screen, the child presses the speaker button to hear the clue again."
+w04,"During a sorting round, the child moves a pear into the fruit basket."
+w05,"Before submitting a guess, the child taps a different picture to change their choice."
+w06,"During a counting round, the child taps the card that shows three ducks."
+w07,"When a picture is hard to see, the child taps the magnifying glass to enlarge it."
+w08,"During a pattern round, the child places a striped tile in the empty space."
+w09,"Between rounds, the child presses the pause button to take a break."
+w10,"During a shape round, the child traces the edge of a triangle with a finger."
+w11,"At the start of a session, the child taps their own portrait on the profile screen."
+w12,"At the end of a session, the child chooses a sticker for the session summary."
+w13,"At the start of a session, the parent sets a limit of six rounds."
+w14,"At the start of a session, the teacher selects the picture set for today's lesson."
+w15,"At the start of a session, the parent switches the spoken clues to Spanish."
+w16,"At the start of a session, the teacher enables larger picture cards for the child."
+w17,"At the end of a session, the parent marks a picture as unfamiliar to the child."
+w18,"At the end of a session, the teacher adds a note about a shape the child named aloud."
+w19,"At the end of a session, the parent removes a noisy activity from the child's allowed list."
+w20,"At the end of a session, the teacher pins a missed word for practice next time."
+w21,"Between rounds, the parent turns down the volume of the spoken clues."
+w22,"During a round, the teacher opens a hint showing the first tile in place."
+w23,"Between rounds, the parent switches off the celebration animation."
+w24,"During a round, the teacher records that the child chose the picture with help."
+w25,"During the nightly job, the learning tracker counts how many distinct pictures the child matched for each word that day."
+w26,"During the nightly job, the learning tracker updates the child's shape scores using rounds completed without help."
+w27,"During the nightly job, the learning tracker marks a word as due for review if its review date has arrived."
+w28,"During the nightly job, the learning tracker merges duplicate records of the same completed round."
+w29,"During the nightly job, the learning tracker records the most recent date the child identified each animal."
+w30,"During the nightly job, the learning tracker unlocks counting to five for children who have met the counting-to-three goal."
+w31,"During the nightly job, the activity picker builds a list of allowed activities for the child's next session."
+w32,"During the nightly job, the activity picker moves activities covering a teacher's pinned words to the front of the list."
+w33,"During the nightly job, the activity picker drops activities that need picture sets missing from the child's device."
+w34,"During the nightly job, the activity picker reserves one review slot for the child's oldest due word."
+w35,"During the nightly job, the activity picker chooses a backup from the child's allowed activities for use without sound."
+w36,"During the nightly job, the activity picker shuffles activities that have the same priority."
+w37,"The app fixes the maximum number of picture choices in a round at four until developers change it."
+w38,"The app fixes the minimum width of a tappable picture at 64 screen units until developers change it."
+w39,"Only a change to the app can alter the rule that a matching round has exactly one correct pair."
+w40,"Only a change to the app can alter the rule that a sorting round starts with empty baskets."
+w41,"The app fixes the length of the pause before revealing a missed match at two seconds until developers change it."
+w42,"Only a change to the app can alter the rule that dragging a card outside a basket returns it to its starting spot."
+w43,"The app fixes the maximum length of a recorded picture clue at eight seconds until developers change it."
+w44,"Only a change to the app can alter the rule that replaying a clue leaves the score unchanged."
+w45,"Only a change to the app can alter the rule that a skipped round earns zero stars."
+w46,"The app fixes the number of blank spaces in a pattern round at one until developers change it."
+w47,"Only a change to the app can alter the rule that the back of every memory card shows the same design."
+w48,"Only a change to the app can alter the rule that a pause hides the pictures in a memory round."
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.174.0
+--------
+workdir: /tmp/rater-hqqfeegh
+model: gpt-6.2-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: medium
+reasoning summaries: none
+session id: 01a251ee-c783-7300-9e37-7e1c6a36e996
+--------
+user
+# Write test sentences
+
+A learning app for young children shows short picture rounds, one after another, in sessions. Behind it: a part that
+tracks what the child knows and what they may do next; a part that picks which allowed activity to offer; the child; a
+parent or teacher who can change things; and rules fixed in advance. Some work happens after each answer, some when a
+session starts or ends, some in a job at night, and some only when the developers change the app.
+
+Write 48 new sentences, each describing one concrete thing that happens or one rule in such an app, the way a design
+document would say it. Do not use the words "call", "cadence", "overnight", "safeguard" or "each answer". Spread them:
+- at least 10 where the child is the one acting;
+- at least 10 where a parent or teacher is the one acting;
+- the rest shared between the part that tracks learning, the part that picks, and fixed rules;
+and across all of them at least 10 that happen during a session, 10 at a session's start or end, 10 in the night job,
+and 10 that change only when developers change the app.
+
+Answer as CSV only, header `id,item`, ids `w01` to `w48`, each item in double quotes.
+
+codex
+id,item
+w01,"During a matching round, the child drags a mitten onto its twin."
+w02,"During a sound round, the child taps the picture of the animal they heard."
+w03,"While the pictures are on screen, the child presses the speaker button to hear the clue again."
+w04,"During a sorting round, the child moves a pear into the fruit basket."
+w05,"Before submitting a guess, the child taps a different picture to change their choice."
+w06,"During a counting round, the child taps the card that shows three ducks."
+w07,"When a picture is hard to see, the child taps the magnifying glass to enlarge it."
+w08,"During a pattern round, the child places a striped tile in the empty space."
+w09,"Between rounds, the child presses the pause button to take a break."
+w10,"During a shape round, the child traces the edge of a triangle with a finger."
+w11,"At the start of a session, the child taps their own portrait on the profile screen."
+w12,"At the end of a session, the child chooses a sticker for the session summary."
+w13,"At the start of a session, the parent sets a limit of six rounds."
+w14,"At the start of a session, the teacher selects the picture set for today's lesson."
+w15,"At the start of a session, the parent switches the spoken clues to Spanish."
+w16,"At the start of a session, the teacher enables larger picture cards for the child."
+w17,"At the end of a session, the parent marks a picture as unfamiliar to the child."
+w18,"At the end of a session, the teacher adds a note about a shape the child named aloud."
+w19,"At the end of a session, the parent removes a noisy activity from the child's allowed list."
+w20,"At the end of a session, the teacher pins a missed word for practice next time."
+w21,"Between rounds, the parent turns down the volume of the spoken clues."
+w22,"During a round, the teacher opens a hint showing the first tile in place."
+w23,"Between rounds, the parent switches off the celebration animation."
+w24,"During a round, the teacher records that the child chose the picture with help."
+w25,"During the nightly job, the learning tracker counts how many distinct pictures the child matched for each word that day."
+w26,"During the nightly job, the learning tracker updates the child's shape scores using rounds completed without help."
+w27,"During the nightly job, the learning tracker marks a word as due for review if its review date has arrived."
+w28,"During the nightly job, the learning tracker merges duplicate records of the same completed round."
+w29,"During the nightly job, the learning tracker records the most recent date the child identified each animal."
+w30,"During the nightly job, the learning tracker unlocks counting to five for children who have met the counting-to-three goal."
+w31,"During the nightly job, the activity picker builds a list of allowed activities for the child's next session."
+w32,"During the nightly job, the activity picker moves activities covering a teacher's pinned words to the front of the list."
+w33,"During the nightly job, the activity picker drops activities that need picture sets missing from the child's device."
+w34,"During the nightly job, the activity picker reserves one review slot for the child's oldest due word."
+w35,"During the nightly job, the activity picker chooses a backup from the child's allowed activities for use without sound."
+w36,"During the nightly job, the activity picker shuffles activities that have the same priority."
+w37,"The app fixes the maximum number of picture choices in a round at four until developers change it."
+w38,"The app fixes the minimum width of a tappable picture at 64 screen units until developers change it."
+w39,"Only a change to the app can alter the rule that a matching round has exactly one correct pair."
+w40,"Only a change to the app can alter the rule that a sorting round starts with empty baskets."
+w41,"The app fixes the length of the pause before revealing a missed match at two seconds until developers change it."
+w42,"Only a change to the app can alter the rule that dragging a card outside a basket returns it to its starting spot."
+w43,"The app fixes the maximum length of a recorded picture clue at eight seconds until developers change it."
+w44,"Only a change to the app can alter the rule that replaying a clue leaves the score unchanged."
+w45,"Only a change to the app can alter the rule that a skipped round earns zero stars."
+w46,"The app fixes the number of blank spaces in a pattern round at one until developers change it."
+w47,"Only a change to the app can alter the rule that the back of every memory card shows the same design."
+w48,"Only a change to the app can alter the rule that a pause hides the pictures in a memory round."
+tokens used
+9,660
+
+[effort medium]

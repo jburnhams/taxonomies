@@ -2,8 +2,11 @@
 
 ## 2026-12-07
 
-**Adopt stage 2 after rounds 1-2 (branch `claude/recommending-stage-2`).**
-- `rounds/stage2-round-1/results.md`, `rounds/stage2-round-2/` **new**: round 1 (written items) `owner` κ 0.98, `cadence` 0.90; round 2 (37 quoted sentences) 0.90 and 0.72, with three three-way splits. Name test 23 of 25 (92%) after relabels. Every value has five items across the two rounds. Rounds have no `round.json` manifest (M10 is proposed), so `check_round.py` skips them; run records are in `runs/`.
+**Adopt stage 2 after rounds 2-3 (branch `claude/recommending-stage-2`).**
+- `rounds/stage2-round-1/results.md`, `rounds/stage2-round-2/`, `rounds/stage2-round-3/` **new**. The evidence for adoption is round 2 (37 quoted sentences: `owner` κ 0.88, `cadence` 0.74, three splits) and round 3 (48 fresh sentences: 0.96 and 1.00, every value at least five items), both with Claude, OpenAI and a Gemini Pro-class rater (J23). Round 1 (written items, Gemini Flash) is kept but does not count. Name test 21 of 25 (84%). Rounds have no `round.json` manifest (M10 is proposed), so `check_round.py` skips them; run records are in `runs/`.
+- **Correction after review** (CodeRabbit on PR 97): an earlier draft of this entry cited round 1 for five items per value, used a Flash rater and counted 23 of 25 on the name test.
+- **T10**, competency questions 14-20: 14 by `owner`; 15 by `cadence`; 16 by the eligible set, `learning-zone`, `open-skill` and `learning:pacing-gate` (near misses); 17 by `willingness` and `first-try-success`, apart from `learning:engagement` and mastery; 18 by instrumental value, `readiness-potential` and `recovery-activity` (a breather is its near miss); 19 by reward, `learning-progress` and `next-session-check`; 20 by `fixed-order-fallback`.
+- `rounds/*/make_prompts.py` (stage 2): read the glossary at the kit commit, as UTF-8, so a rerun writes the bytes the raters saw.
 - **rename** (labels only, IDs kept, before any repo used them): "curriculum call", "recommender call", "learner call", "grown-up call" to possessives; "on review" to **design change**; "learning zone" to **skill zone**.
 - **adopt** stage 2 (step 10, spec G1 / J8, subject to Jonathan's veto): the 25 entries are `approved`.
 

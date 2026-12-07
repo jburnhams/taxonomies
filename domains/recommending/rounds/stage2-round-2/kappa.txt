@@ -2,17 +2,17 @@ raters: claude, openai, gemini; items compared: 37
 
 | Facet | Unanimous | Fleiss' kappa | claude-openai | claude-gemini | openai-gemini |
 |---|---|---|---|---|---|
-| owner | 89% | 0.90 | 0.89 | 0.93 | 0.89 |
-| cadence | 76% | 0.72 | 0.77 | 0.75 | 0.65 |
+| owner | 86% | 0.88 | 0.89 | 0.93 | 0.82 |
+| cadence | 78% | 0.74 | 0.77 | 0.79 | 0.68 |
 
 Not unanimous (claude / openai / gemini); majority value, or SPLIT when none (M5):
 - `q07` owner: recommender-call / fixed-safeguard / recommender-call -> recommender-call
 - `q18` owner: recommender-call / recommender-call / curriculum-call -> recommender-call
-- `q28` owner: recommender-call / fixed-safeguard / fixed-safeguard -> fixed-safeguard
+- `q28` owner: recommender-call / fixed-safeguard / recommender-call -> recommender-call
 - `q36` owner: fixed-safeguard / recommender-call / fixed-safeguard -> fixed-safeguard
+- `q37` owner: curriculum-call / curriculum-call / recommender-call -> curriculum-call
 - `q01` cadence: overnight / per-answer / on-review -> SPLIT
 - `q02` cadence: on-review / per-answer / on-review -> on-review
-- `q08` cadence: on-review / on-review / overnight -> on-review
 - `q12` cadence: on-review / per-answer / on-review -> on-review
 - `q17` cadence: per-answer / per-answer / per-session -> per-answer
 - `q24` cadence: per-session / overnight / on-review -> SPLIT
@@ -23,16 +23,17 @@ raters: openai, gemini; items compared: 37
 
 | Facet | Agreement | Cohen's kappa |
 |---|---|---|
-| owner | 92% | 0.89 |
-| cadence | 76% | 0.65 |
+| owner | 86% | 0.82 |
+| cadence | 78% | 0.68 |
 
 Disagreements (openai / gemini):
 - `q07` owner: fixed-safeguard / recommender-call
 - `q18` owner: recommender-call / curriculum-call
+- `q28` owner: fixed-safeguard / recommender-call
 - `q36` owner: recommender-call / fixed-safeguard
+- `q37` owner: curriculum-call / recommender-call
 - `q01` cadence: per-answer / on-review
 - `q02` cadence: per-answer / on-review
-- `q08` cadence: on-review / overnight
 - `q12` cadence: per-answer / on-review
 - `q17` cadence: per-answer / per-session
 - `q24` cadence: overnight / on-review

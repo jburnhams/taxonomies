@@ -4,7 +4,7 @@
 One prompt per rater, values and definitions in a different seeded order (spec T8). Raters see only
 each value's definition, scope, aliases and near miss. Usage, from this folder: python3 make_prompts.py
 """
-import re, random
+import re, random, subprocess
 from pathlib import Path
 
 HERE = Path(__file__).parent
@@ -12,10 +12,19 @@ DOMAIN = HERE.parent.parent
 RATERS = {"claude": 231, "openai": 232, "gemini": 233}
 FACETS = [("owner", "Whose call is it?"), ("cadence", "When does it change?")]
 
-gl = (DOMAIN / "glossary.md").read_text()
+# Read the glossary and facets as they were when the kit was made, so a rerun writes the bytes the raters saw.
+KIT = "de6c4dc"
+
+
+def at_kit(name):
+    return subprocess.check_output(["git", "show", f"{KIT}:domains/recommending/{name}"], cwd=HERE, text=True,
+                                   encoding="utf-8")
+
+
+gl = at_kit("glossary.md")
 entries = {m.group(2): m.group(0).strip() for m in
            re.finditer(r"^### (.+?) \(`([\w-]+)`\)\n.*?(?=^##|\Z)", gl, re.M | re.S)}
-fa = (DOMAIN / "facets.md").read_text()
+fa = at_kit("facets.md")
 values = {}
 for fid, _ in FACETS:
     m = re.search(rf"^### [\w ']+ \(`{fid}`\)\n.*?^- \*\*Values\*\*: (.*?)$", fa, re.M | re.S)
@@ -32,7 +41,7 @@ RULES = """Rules:
 - owner: who or what makes the call the item describes. What a parent or teacher sets or overrides is `grown-up-call`, even when a rule then applies it. What the child does at that moment is `learner-call`. A rule written in advance that neither a model nor a person changes while the app runs is `fixed-safeguard`. Among activities already allowed, which one to offer, how to predict, explore, order or log is `recommender-call`. What is allowed at all, how well the learner knows a skill, difficulty and how much an activity is worth are `curriculum-call`.
 - cadence: when what the item describes next changes. A rule is classified by when the rule itself changes, not by each time it fires. A model is classified by when it is refitted only if the item is about refitting it; a prediction, pick or record made at each decision is `per-answer`."""
 
-items = (HERE / "items.csv").read_text().strip()
+items = (HERE / "items.csv").read_text(encoding="utf-8").strip()
 n = items.count("\n")
 for name, seed in RATERS.items():
     rnd = random.Random(seed)
@@ -66,5 +75,5 @@ id,owner,cadence,note
 ## Definitions of the values
 
 """ + "\n\n".join(clean(entries[v]) for v in defs) + "\n\n## Items\n\n```csv\n" + items + "\n```\n"
-    (HERE / f"prompt-{name}.md").write_text(body)
+    (HERE / f"prompt-{name}.md").write_text(body, encoding="utf-8")
     print(name, len(body.split()))

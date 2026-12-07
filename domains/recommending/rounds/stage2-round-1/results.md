@@ -7,7 +7,8 @@ items, but the items were written by the drafter and echo the definitions, so re
 ## Agreement (T8 / J23)
 
 Raters: Claude Opus 5.5 (`claude -p`), GPT-6.2-Astra (`codex exec`), Gemini 3.8 Flash (thinking high, through
-strata-models; the paid key, $0.15). Run records are in [`runs/`](./runs/), the full output in [`kappa.txt`](./kappa.txt).
+strata-models; the paid key, $0.15). **A Flash model does not meet J23 (M4), and these items are not a held-out
+sample, so this round is not part of the adoption evidence.** Run records are in [`runs/`](./runs/), the full output in [`kappa.txt`](./kappa.txt).
 
 | Facet | Unanimous | Fleiss' κ | openai-gemini κ | Splits |
 |---|---|---|---|---|
@@ -32,4 +33,8 @@ Readers: GPT-6.2-Astra and Gemini 3.8 Flash, 25 labels, key ideas written before
   (was "on review"), skill zone (was "learning zone").
 - **Retest** ([`name-test/retest/`](./name-test/retest/)): five of the six pass with both. `skill zone` still misses with
   Codex ("activities that fit what the learner is ready to practise") and is kept as the better of the two.
-- **Result**: 23 of 25 (92%, target 80%). `learning progress` keeps the paper's own term.
+- **Rescored after review** (CodeRabbit on PR 97): `next-session check` is a miss (Gemini read a check made before the
+  next session, not a measure of performance in it) and so is `first-try success` (both readers read an observed
+  result; the entry means a predicted chance). The key text is unchanged.
+- **Result**: 21 of 25 (84%, target 80%). Misses: `skill zone`, `learning progress`, `next-session check`,
+  `first-try success`. The last two are relabel candidates for the next pass.

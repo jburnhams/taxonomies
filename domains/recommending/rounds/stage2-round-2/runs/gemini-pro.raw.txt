@@ -1,0 +1,40 @@
+```csv
+id,owner,cadence,note
+q01,curriculum-call,on-review,
+q02,recommender-call,on-review,
+q03,fixed-safeguard,on-review,
+q04,fixed-safeguard,on-review,
+q05,fixed-safeguard,on-review,unsure doc task not runtime decision
+q06,grown-up-call,per-session,
+q07,recommender-call,on-review,
+q08,recommender-call,on-review,
+q09,fixed-safeguard,on-review,
+q10,fixed-safeguard,on-review,
+q11,grown-up-call,per-session,
+q12,recommender-call,on-review,
+q13,learner-call,per-answer,
+q14,recommender-call,per-answer,
+q15,fixed-safeguard,on-review,
+q16,recommender-call,per-session,
+q17,grown-up-call,per-session,unsure sync cadence unstated
+q18,curriculum-call,per-answer,unsure UI score display not a decision
+q19,curriculum-call,overnight,
+q20,recommender-call,on-review,
+q21,curriculum-call,per-answer,
+q22,fixed-safeguard,on-review,
+q23,recommender-call,overnight,
+q24,curriculum-call,on-review,unsure rule vs nightly or session review list
+q25,curriculum-call,overnight,
+q26,recommender-call,overnight,unsure snapshot spans curriculum and recommender
+q27,fixed-safeguard,on-review,
+q28,recommender-call,on-review,unsure design difference between modes
+q29,curriculum-call,on-review,
+q30,recommender-call,per-answer,
+q31,learner-call,per-answer,
+q32,fixed-safeguard,on-review,
+q33,curriculum-call,per-answer,
+q34,recommender-call,per-answer,
+q35,fixed-safeguard,on-review,
+q36,fixed-safeguard,on-review,
+q37,recommender-call,on-review,
+```
