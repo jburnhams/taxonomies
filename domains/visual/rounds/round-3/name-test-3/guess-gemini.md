@@ -1,0 +1,1 @@
+A single instance of a detected face within a specific photo, capturing its location, visual features, or attributes. It represents an individual visual data point before or alongside identity classification.

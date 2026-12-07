@@ -11,8 +11,8 @@ came from this photo, from the person's other photos, or from a model's prior. S
 across the whole visual domain, so the values are chosen to hold for photo restoration and video generation too,
 not only faces. Those areas get finer facets later (method v1.1 M1).
 
-**Status**: set A chosen by Jonathan, 2026-11-30 (process step 4). Its 18 values have `candidate` entries in
-[`glossary.md`](./glossary.md); they are tested in round 1.
+**Status**: set A chosen by Jonathan, 2026-11-30 (process step 4), and in use since 2026-12-07. Its 18 values have
+`approved` entries in [`glossary.md`](./glossary.md).
 
 ## How these were found
 
@@ -126,6 +126,12 @@ and corrections are `proposal` unless they quote a measured result. Unsorted: `r
 Passes on the held-out items: Fleiss' κ `task` 0.87, `grounding` 0.77, `evidence` 0.91
 ([results](./rounds/round-2/results.md)). Two scope notes: a generator conditioned on a photo of the person is
 `same-subject`; a ground truth is not an input, so a metric is not `same-capture`.
+
+### Probe rounds 3 and 4 (2026-12-07)
+
+Five values had fewer than five test items after rounds 1 and 2 (`detection`, `same-capture`, `population-only`,
+`real-photos`, `theory`). Probe items filled all five (M9; [round 3](./rounds/round-3/results.md),
+[round 4](./rounds/round-4/results.md)); no value or rule changed.
 
 ### Checks
 

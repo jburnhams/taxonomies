@@ -1,0 +1,57 @@
+# Name test (T9), visual stage 1, round 3: labels shown to a fresh reader
+
+The repo is research on visual AI for one person's projects, first on faces across a family photo archive: recognising who is in a photo, estimating ages and dates, restoring damaged or small faces, making portraits of a person at another age, and keeping track of which details are supported by evidence. These labels name things in that repo: tasks, what a method's evidence about the subject is, kinds of support for a claim, and the repo's images, people, ages and output details. For each label below, say in one sentence what you think it means in that repo. Do not look anything up and do not read any files. Answer as a markdown list in the same order: `- <label>: <your guess>`.
+
+- 3D face model
+- 3D fit
+- apparent age
+- benchmark
+- biological age
+- capture
+- capture date
+- chronological age
+- composite portrait
+- degradation
+- derivative
+- detection
+- embedding
+- estimation
+- evaluation
+- face
+- faithfulness
+- false detail
+- film negative
+- generation
+- generative prior
+- geometry
+- ground-truth image
+- hard negative
+- identity fidelity
+- identity record
+- inferred detail
+- mathematical proof
+- no subject evidence
+- observed detail
+- our proposal
+- person
+- personal adapter
+- pixel fidelity
+- population only
+- print
+- prior distribution
+- re-ageing
+- real degraded photos
+- recognition
+- reference photo
+- restoration
+- same capture
+- same subject
+- scan
+- scan date
+- single image
+- storage
+- super-resolution
+- synthesised detail
+- trait
+- transferred detail
+- unmeasured claim

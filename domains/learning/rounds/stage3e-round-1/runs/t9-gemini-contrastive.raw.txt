@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "1. **Progression level**: A major stage or milestone of overall competence and curriculum difficulty that a learner reaches along an adaptive educational pathway.\n2. **Progression sub-level**: A granular, intermediate step within a larger stage used to track incremental skill acquisition and partial mastery.\n3. **Pacing gate**: A rule-based checkpoint or prerequisite condition that temporarily prevents a learner from moving forward until they demonstrate sufficient mastery or meet specific completion criteria.\n\n**Relationship**: A progression sub-level is nested inside a progression level, functioning as a finer-grained division that breaks a major milestone down into smaller, sequential steps.",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 148,
+    "candidatesTokenCount": 127,
+    "totalTokenCount": 822,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 148
+      }
+    ],
+    "thoughtsTokenCount": 547,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "kG0Ra4G4ArvnvdIPrILFkAk"
+}

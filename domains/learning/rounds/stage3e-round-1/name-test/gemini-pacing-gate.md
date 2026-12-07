@@ -1,0 +1,1 @@
+A pacing gate is a checkpoint or restriction in a learning system that prevents a student from advancing to the next piece of content until a specific condition is met, such as demonstrating mastery or waiting for a scheduled release date. It ensures learners do not move through the curriculum too quickly.

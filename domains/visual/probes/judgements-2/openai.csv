@@ -1,0 +1,11 @@
+id,faithful,plain,ambiguous,rewrite,note
+w03,yes,yes,2,"[NIST identification / Results] Across developers, the median identification error is 0.261 for border photos taken at least ten years apart and 0.022 for visa–border pairs.",The rewrite makes clear which errors NIST took the median across.
+w06,yes,yes,1,[When was this photo taken / Bias] On AgeDB the age estimates are off by 2.6 more years with 64 px face crops than with 256 px crops.,The rewrite makes the increase in error easier to read.
+w07,yes,yes,3,,"The scores match, but the passage leaves the reader to infer what AgeDB tests and what the scores measure."
+w10,yes,yes,2,,The limits on using the entries are clear. The heading supplies the age-estimation context.
+w04,yes,yes,1,,“Ranks the right person first” explains what the two rank-1 scores measure.
+w05,yes,yes,2,,The WebPhoto scores and the gap in identity testing are explicit. Interpreting the scores takes familiarity with FID.
+w02,yes,yes,1,,The draft describes face size in terms a reader can picture and keeps the numerical example specific to one algorithm.
+w08,no,yes,2,"[Burst super-resolution / Results] On synthetic bursts, average pooling scored 35.45, below the score for a single image.",The passage names average pooling. It gives neither the unit nor enough detail to say the frames themselves were averaged.
+w01,yes,yes,1,,Each value rounds correctly and stays paired with its dataset.
+w09,yes,yes,2,"[NIST age evaluation / For us] For our verified faces, measure the distance between the eyes in each original scan and report the mean absolute age error for each distance range as NIST did.",The original scan supplies each face’s measurement. “Bins taken from the original scans” could also refer to how the cutoffs were chosen.

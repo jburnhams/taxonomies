@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "A pacing gate is a checkpoint or restriction in a learning system that prevents a student from advancing to the next piece of content until a specific condition is met, such as demonstrating mastery or waiting for a scheduled release date. It ensures learners do not move through the curriculum too quickly.",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 75,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 540,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 75
+      }
+    ],
+    "thoughtsTokenCount": 410,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "TvsWa4bjL6qvvdIP-ZjZsAE"
+}

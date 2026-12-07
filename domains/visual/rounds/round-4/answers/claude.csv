@@ -1,0 +1,11 @@
+id,task,grounding,evidence,note
+v01,recognition,same-subject,real-photos,"unsure: real surveillance video, but from a public dataset"
+v02,restoration,single-image,real-photos,
+v03,estimation,single-image,account,
+v04,restoration,same-capture,benchmark,
+v05,estimation,single-image,benchmark,
+v06,recognition,same-subject,benchmark,
+v07,estimation,single-image,real-photos,
+v08,evaluation,single-image,proposal,
+v09,estimation,single-image,real-photos,
+v10,recognition,same-subject,real-photos,

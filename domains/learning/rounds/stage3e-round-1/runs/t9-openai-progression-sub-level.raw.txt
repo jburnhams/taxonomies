@@ -1,0 +1,25 @@
+A smaller stage within a learning level that marks a learner’s progress toward the next level.
+OpenAI Codex v0.172.0
+--------
+workdir: /tmp/rater-17aetl72
+model: gpt-6.2-sol
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a23c13-b411-7092-8731-4d53699860f6
+--------
+user
+You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.
+
+Label: progression sub-level
+
+Reply with only your guess.
+
+codex
+A smaller stage within a learning level that marks a learner’s progress toward the next level.
+tokens used
+7,953
+
+[effort none]

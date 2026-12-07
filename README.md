@@ -71,7 +71,7 @@ Changes for large domains are proposed in
   desirability-guided recommender for video, audiobooks and elearning), stage 1 (kernel and areas) in use since 2026-11-30:
   facet set A (area, use, evidence), 61 approved terms.
 - [`domains/visual/`](./domains/visual/scope.md): `jburnhams/visual-research` (visual AI: longitudinal faces
-  first, then photo restoration and video generation), started 2026-11-30: facet set A (task, grounding, evidence), 53 candidate terms.
+  first, then photo restoration and video generation), stage 1 (kernel) in use since 2026-12-07: facet set A (task, grounding, evidence), 54 approved terms.
 
 ## Domains and the explorer site
 

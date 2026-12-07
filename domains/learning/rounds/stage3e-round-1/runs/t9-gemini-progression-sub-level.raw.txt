@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "A granular step or tier within a broader stage of a learning pathway, used to track incremental progress and skill mastery. It provides a more fine-grained measurement of a learner's advancement through a curriculum.",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 77,
+    "candidatesTokenCount": 41,
+    "totalTokenCount": 504,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 77
+      }
+    ],
+    "thoughtsTokenCount": 386,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "iW0Ra5LbNKSYkdUPt-yRmAo"
+}

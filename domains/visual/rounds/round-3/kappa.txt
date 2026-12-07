@@ -1,0 +1,40 @@
+raters: claude, openai, gemini; items compared: 60
+
+| Facet | Unanimous | Fleiss' kappa | claude-openai | claude-gemini | openai-gemini |
+|---|---|---|---|---|---|
+| task | 78% | 0.82 | 0.77 | 0.79 | 0.89 |
+| grounding | 87% | 0.86 | 0.85 | 0.90 | 0.85 |
+| evidence | 83% | 0.85 | 0.85 | 0.91 | 0.78 |
+
+Not unanimous (claude / openai / gemini); majority value, or SPLIT when none (M5):
+- `p03` task: restoration / evaluation / restoration -> restoration
+- `p05` task: recognition / evaluation / evaluation -> evaluation
+- `p13` task: detection / detection / recognition -> detection
+- `p19` task: detection / evaluation / detection -> detection
+- `p22` task: estimation / evaluation / evaluation -> evaluation
+- `p28` task: restoration / evaluation / evaluation -> evaluation
+- `p31` task: recognition / recognition / estimation -> recognition
+- `p32` task: recognition / records / records -> records
+- `p35` task: records / recognition / recognition -> recognition
+- `p45` task: recognition / evaluation / evaluation -> evaluation
+- `p48` task: estimation / evaluation / evaluation -> evaluation
+- `p50` task: recognition / evaluation / recognition -> recognition
+- `p56` task: recognition / evaluation / evaluation -> evaluation
+- `p04` grounding: same-capture / same-capture / same-subject -> same-capture
+- `p09` grounding: single-image / same-subject / same-subject -> same-subject
+- `p13` grounding: single-image / single-image / same-subject -> single-image
+- `p32` grounding: single-image / none / single-image -> single-image
+- `p35` grounding: single-image / same-subject / same-subject -> same-subject
+- `p38` grounding: population-only / single-image / population-only -> population-only
+- `p54` grounding: single-image / none / single-image -> single-image
+- `p57` grounding: population-only / single-image / population-only -> population-only
+- `p03` evidence: proposal / account / proposal -> proposal
+- `p04` evidence: proposal / account / proposal -> proposal
+- `p10` evidence: proposal / account / proposal -> proposal
+- `p17` evidence: theory / theory / account -> theory
+- `p23` evidence: proposal / account / proposal -> proposal
+- `p25` evidence: real-photos / real-photos / benchmark -> real-photos
+- `p39` evidence: account / benchmark / proposal -> SPLIT
+- `p42` evidence: account / proposal / account -> account
+- `p44` evidence: account / account / proposal -> account
+- `p53` evidence: proposal / account / proposal -> proposal
