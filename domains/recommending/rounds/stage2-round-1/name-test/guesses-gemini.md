@@ -1,0 +1,25 @@
+- next-session check: A routine that evaluates the child's retention, readiness, or eligibility before launching their next learning session.
+- open skill: A learning objective that has met its prerequisites and is currently unlocked for the child to practice.
+- fixed-order fallback: A predetermined, non-personalized sequence of activities used whenever the recommendation engine fails or lacks sufficient data.
+- choice screen: An interface presented to the child offering a small selection of recommended activities so they can choose what to do next.
+- activity generator: A component that dynamically constructs or parameterizes a specific exercise or task based on recommendation parameters.
+- curriculum service: The backend service responsible for managing educational standards, skill graphs, prerequisites, and learning objectives.
+- learning zone: A categorized state of challenge matching the child's current capability, analogous to the zone of proximal development.
+- model snapshot: A saved, versioned state of the recommendation model or student knowledge graph captured at a specific point in time.
+- learning progress: A metric or tracking record representing the child's cumulative mastery and movement through the curriculum over time.
+- recommender call: An invocation of the recommendation engine to request the next suggested learning activity or options for the learner.
+- recovery activity: An easier or confidence-building task served immediately after a child struggles, fails, or shows frustration.
+- on review: A state or flag indicating that an activity or skill is being revisited for spaced repetition rather than taught as new content.
+- first-try success: A performance metric recording whether the child answered an exercise correctly on their very first attempt without hints or retries.
+- each answer: A granular event trigger that logs and evaluates the child's input after every individual question or prompt.
+- curriculum call: A request sent to the curriculum service to retrieve valid eligible skills, prerequisites, or pedagogical constraints.
+- fixed safeguard: A hardcoded rule that overrides the recommender to prevent negative experiences, such as excessive task repetition or difficulty spikes.
+- refusal: An event logged when a child or parent explicitly declines, skips, or rejects a recommended activity.
+- move rule: A deterministic logic condition that governs when a learner advances to a new level, stays put, or regresses based on performance.
+- grown-up call: An explicit choice, constraint, or override set by a parent or teacher regarding what the child should be offered.
+- overnight: A scheduled batch update process that recalculates learner models, memory decay, and recommendations between days of use.
+- readiness potential: A predicted score estimating the child's probability of successfully engaging with and learning an unattempted skill.
+- session state: The transient, in-memory context tracking the child's recent performance, fatigue, streaks, and completed activities within a single app sitting.
+- willingness: A prediction or measurement of the child's motivation, enthusiasm, or likelihood to willingly engage with a particular type of activity.
+- each session: A processing cadence or trigger where recommendations, summaries, and model states are updated once per distinct app visit.
+- learner call: An autonomous selection or direct request made by the child indicating which activity or topic they want to play.
