@@ -1502,15 +1502,15 @@ Drafted 2026-11-27 from [`backlog.md`](./backlog.md) and [`stage-3/harvest.md`](
 ### completion gate (`completion-gate`)
 
 - **Definition**: A completion gate is a check that refuses to let a run end until its work passes.
-- **Scope**: Includes deterministic checks (tests, build) and computed or provenance halves added to them.
-- **Aliases**: exit gate
+- **Scope**: Includes deterministic checks (tests, build) and computed or provenance halves added to them. Excludes a wait for a person's answer, which is `ask-person`; Keel's schema identifier `gate` names that wait, and prose still says "completion gate" for the check.
+- **Aliases**: exit gate, completion check
 - **Example**: [agent-self-verification.md §2](https://github.com/jburnhams/prompts/blob/e7d4fb2/agent-self-verification.md), deterministic completion gates.
 - **Near miss**: A merge gate on a finished change: decides whether it merges, not whether the run may end.
 - **Kind**: thing
 - **Related**: `self-verification`, `halt`
 - **Status**: approved
 - **Warrant**: completion gate 43 in all
-- **History**: 2026-11-27 added (stage 3). 2026-11-27 approved (stage 3 adopted).
+- **History**: 2026-11-27 added (stage 3). 2026-11-27 approved (stage 3 adopted). 2026-12-07 redefine (request #101, non-breaking): alias "completion check" added (agent-design's prose word since 2026-10-23, 22 uses in 12 files; Keel renamed because its `gate` identifier is a human wait) and the scope says a gate in this sense is never a wait for a person; label unchanged.
 
 ### prompt injection (`prompt-injection`)
 

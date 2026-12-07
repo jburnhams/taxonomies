@@ -233,3 +233,40 @@ answers back to the asker. Nothing here is deleted.
 - **From**: [#81](https://github.com/jburnhams/taxonomies/issues/81)
 - **Outcome**: candidate, `attendance` (kernel), values interactive, mixed and unattended in its scope; "unattended", "attended", "headless run" are aliases. Near miss `permission-mode`. On J8 item 11 for veto.
 - **Answered**: 2026-12-02, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### grader validation (`issue-103`)
+
+- **Ask**: new
+- **Concept**: A grader validation is a happening in which a second model that grades is checked against people's labels before its verdicts count (agreement recorded, a second run for self-agreement, blind to arm, pairwise comparisons in both orders).
+- **Looked at**: `second-model` (the decider itself; its scope includes graders and judges but not the check on them), `self-verification` (the agent checking its own work), `verification` (the area: it includes evals and their graders, but not this happening). Lookup of "calibration of a judge", "pairwise verdict" and "judge pairwise verdict" finds only `second-model`. Evidence is thin: the rule is one measurement rule in agent-design's eval.md (rule 3) and one section (§4h) added today; "calibration" is not used as the word because agent-design also uses it for risk-tier calibration, a different thing.
+- **Example**: https://github.com/jburnhams/agent-design/blob/main/spec/eval.md (Measurement rules, rule 3)
+- **Warrant**: "grader validation" or close forms 3 in 2 files (agent-design *.md), 3 in 2 files (prompts), 1 in 1 file (strata-agent), 2026-12-07
+- **Asked**: jburnhams/strata-agent thread on redrawing a colour still with a judge, 2026-12-07, strata-agent PR #40 and agent-design PR #26
+- **From**: [#103](https://github.com/jburnhams/taxonomies/issues/103)
+- **Outcome**: backlog (R3). Same area as #102, so an open row in [`backlog.md`](./backlog.md), opened by `second-model`; its scope includes graders but not the check on them. Keep writing "grader validation" meanwhile. Warrant is thin (3 in 2 files), so the stage should recount, and should keep "calibration" out of the label: agent-design uses it for risk-tier calibration.
+- **Answered**: 2026-12-07, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### acceptance criteria (`issue-102`)
+
+- **Ask**: new
+- **Concept**: The acceptance criteria are a list of conditions fixed when work is planned that the finished work is accounted for against, one by one, before the run may end.
+- **Looked at**: `completion-gate` (the check that applies the list, not the list), `self-verification` (the agent checking its work, not what it checks against), `second-model` (a decider that can be given the list as its rubric, not the list). Lookup of "acceptance criteria" and "acceptance criteria rubric" finds no term; "rubric" has no entry either and may be an alias when a second model is given the list.
+- **Example**: https://github.com/jburnhams/agent-design/blob/main/spec/formats.md (§3c, frozen acceptance_criteria)
+- **Warrant**: "acceptance criteria" 28 in 14 files (agent-design *.md), 22 in 16 files (prompts), 5 in 4 files (strata-agent), 2026-12-07
+- **Asked**: jburnhams/strata-agent thread on redrawing a colour still with a judge, 2026-12-07, strata-agent PR #40 and agent-design PR #26
+- **From**: [#102](https://github.com/jburnhams/taxonomies/issues/102)
+- **Outcome**: backlog (R3). The verification and ending areas have no stage beyond the terms stage 3 took, so this is an open row in [`backlog.md`](./backlog.md), opened by `completion-gate`. Keep writing "acceptance criteria" meanwhile (growth loop step 2). For the stage: decide whether "rubric" (the same list handed to a second model) is an alias or its own term, and whether the list that is frozen at plan time differs from one a grader derives when there is no plan (agent-design formats.md §3c names both).
+- **Answered**: 2026-12-07, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### completion check (`issue-101`)
+
+- **Ask**: clarify
+- **Term**: completion-gate
+- **Concept**: agent-design renamed completion gates to "completion checks" on 2026-10-23 because in Keel "gate" means a human wait (a held decision a person answers), while this glossary's `completion-gate` is a check that refuses to let a run end. The two repos now use different words for one concept (agent-design: 22 uses of "completion check" in 12 files; the glossary and the other repos: "completion gate" 31 in 14 files in agent-design, 25 in 13 in prompts, 15 in 7 in strata-agent). Please clarify the term so a writer knows which to use: proposal is to keep the label `completion gate`, add `completion check` as an alias so lookup finds it, and add a scope sentence that a gate in this sense is a code check, never a wait for a person (that is `ask-person`), because the glossary's own `gate` is a control response that settles the case itself. Keel's schema identifier `gate`, which is a human wait, keeps its identifier wording (taxonomy.md is authoritative for identifiers; the glossary governs prose).
+- **Looked at**: `completion-gate` (the term itself; lookup of "completion check" finds it as a near term, not by label), `gate` (a control response that settles the case, not a human wait), `ask-person` (the control passes the decision to a person and waits), `self-verification`.
+- **Example**: https://github.com/jburnhams/agent-design/blob/main/spec/keel/decisions.md (Vocabulary row, 2026-10-23)
+- **Warrant**: "completion check" 22 in 12 files, "completion gate" 31 in 14 files (agent-design *.md); 25 in 13 files (prompts); 15 in 7 files (strata-agent); 2026-12-07
+- **Asked**: jburnhams/strata-agent thread on redrawing a colour still with a judge, 2026-12-07, strata-agent PR #40 and agent-design PR #26
+- **From**: [#101](https://github.com/jburnhams/taxonomies/issues/101)
+- **Outcome**: clarified, `completion-gate`. Non-breaking (R4): the label stays "completion gate" and "completion check" becomes an alias, so `lookup` on agent-design's word finds the term; the scope now says a gate here is a code check, never a wait for a person (that is `ask-person`; Keel's schema identifier `gate` names the wait, and the glossary's own `gate` is a control response that settles the case itself, so the two are not the same word in prose). Prose in agent-design and strata-agent uses "completion gate". agent-design's 2026-10-23 decision row ("completion checks") is a design record and is Jonathan's to reword; this does not edit it.
+- **Answered**: 2026-12-07, Claude (intake in the Taxonomies project, asked by Jonathan)

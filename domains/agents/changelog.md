@@ -4,6 +4,11 @@ Every change as a named operation (spec G4), newest day first. The approving age
 named on each line (G1); Jonathan can reverse any of them.
 
 
+## 2026-12-07
+
+- **redefine** `completion-gate` (request #101): alias "completion check" added and the scope says a gate in this sense is a code check, never a wait for a person (`ask-person`; Keel's schema identifier `gate` is that wait). Label and boundary unchanged, so non-breaking. Proposed by: Claude (agent-design's prose word for it since 2026-10-23). Approved by: Claude (R4).
+- **record** requests #102 (acceptance criteria) and #103 (grader validation) as `backlog` rows for the verification area. Proposed by: Claude. Approved by: Claude (R3).
+
 ## 2026-12-03
 
 - **record** the domain is renamed `prompts` → `agents` (J37, Jonathan): the design moved from
