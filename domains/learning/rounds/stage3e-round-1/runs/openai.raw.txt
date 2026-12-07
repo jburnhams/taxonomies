@@ -24,16 +24,20 @@ p07,progression-band
 p24,pacing-gate
 p13,progression
 p11,progression
-OpenAI Codex v0.172.0
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.174.0
 --------
-workdir: /tmp/rater-vp_pd1zb
+workdir: /tmp/rater-dynthoio
 model: gpt-6.2-sol
 provider: openai
-approval: never
+approval: on-request
 sandbox: read-only
 reasoning effort: none
 reasoning summaries: none
-session id: 01a23c13-4a7f-7511-a792-5c67f397059a
+session id: 01a24f68-2374-7cc3-90c2-76518f733a8d
 --------
 user
 # Stage 3e Round 1: Progression & Pacing Concept Disambiguation
@@ -55,7 +59,7 @@ Do NOT use any tools or external knowledge. Output ONLY a CSV with header `id,co
 
 ### `progression-band`
 - **Definition**: Progression sub-level is an ordered cross-subject subdivision of a progression level, finer than the level it sits in, that groups canonical skills of comparable developmental demand across subjects so learners advance broadly rather than in one subject alone.
-- **Scope**: Includes canonical cross-subject sub-tiers nested inside a `progression-level` (such as `L0.1`–`L0.4` within `L0` or `L1.1`–`L1.3` within `L1`, analogous to Development Matters' bands, Birth to 5 Matters' Ranges and CEFR sub-levels), constrained so no `prerequisite` edge runs backwards across sub-levels. Excludes a coarse multi-year stage (`progression-level`), a range of several levels grouped together (the reverse nesting), a single-strand ordered skill list (`progression`), a per-template parameter ladder (`difficulty-step`) and the runtime unlock rule (`pacing-gate`).
+- **Scope**: Includes canonical cross-subject sub-tiers nested inside a `progression-level` (such as `L0.1`–`L0.4` within `L0` or `L1.1`–`L1.3` within `L1`, analogous to Development Matters' bands, Birth to 5 Matters' Ranges and CEFR sub-levels), constrained so no `prerequisite` edge runs backwards across sub-levels. Excludes a coarse multi-year stage (`progression-level`), a range of several levels grouped together (the reverse nesting), a single-strand ordered skill list (`progression`), a single item template's setting (`difficulty-step`), the values a skill takes in each sub-level (`parameter-scale`) and the runtime unlock rule (`pacing-gate`).
 - **Near miss**: `L0` (*Early Foundations*) as a whole: that is a coarse `progression-level`, not a `progression-band`. A range of several levels, such as "levels 3 to 5" or a "beginner band": the reverse nesting, which is larger than a level, not a sub-level.
 
 ### `pacing-gate`
@@ -124,6 +128,6 @@ p24,pacing-gate
 p13,progression
 p11,progression
 tokens used
-9,829
+21,600
 
 [effort none]
