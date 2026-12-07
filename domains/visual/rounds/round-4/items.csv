@@ -1,0 +1,11 @@
+id,item,from
+v01,"[AdaFace / Results] On low-quality surveillance video, matched against a single still, AdaFace trained on MS1MV2 ranks the right person first 65.26% of the time against ArcFace's 57.35%.",papers/adaface/
+v02,"[RestoreFormer / Results] On the real web-photo set RestoreFormer scores an FID of 77.33 against GFPGAN's 87.35, and no identity measure is given for real data.",papers/restoreformer/
+v03,"[NIST age evaluation / Limits] The entries are mostly commercial black boxes, with no method details and no weights we could use.",specs/nist-fate-age/
+v04,"[Burst super-resolution / Results] Averaging the frames scores 35.45 dB on synthetic bursts, below using a single image.",papers/deep-burst-sr/
+v05,[When was this photo taken / Bias] Shrinking face crops to 64 px costs 2.6 years of age error on AgeDB against 256 px.,faces-photo-dating.md
+v06,"[AdaFace / Results] On AgeDB, AdaFace trained on MS1MV2 scores 98.05 against ArcFace's 98.28.",papers/adaface/
+v07,[NIST age evaluation / Results] Most age algorithms err less on larger faces: one goes from 2.8 years at 15 to 79 px between the eyes to 2.1 at 500 to 955 px.,specs/nist-fate-age/
+v08,"[NIST age evaluation / For us] Copy NIST's error-by-eye-distance table on our verified faces, with bins taken from the original scans.",specs/nist-fate-age/
+v09,"[NIST age evaluation / Results] On sequestered government photos the best average age errors are 2.38 years for visa, 2.43 for application, 2.75 for border and 2.23 for mugshot pictures.",specs/nist-fate-age/
+v10,"[NIST identification / Results] On border photos ten or more years apart the median developer's error is 0.261, against 0.022 for visa and border pairs.",specs/nist-frte-1n/

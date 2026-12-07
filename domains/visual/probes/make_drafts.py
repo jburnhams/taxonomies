@@ -95,23 +95,38 @@ D = [
 ]
 
 
+# Round 4: the real-photos targets the judges rejected, with passages that hold every claim, and near misses.
+REVISED = [
+("target","real-photos",S("nist-fate-age"),"NIST age evaluation / Results","On sequestered government photos the best average age errors are 2.38 years for visa, 2.43 for application, 2.75 for border and 2.23 for mugshot pictures.",["independent leaderboard of 61 age-estimation submissions on sequestered government photos (visa, application, border, mugshot).","Best by dataset**: visa roc-003 2.379; application roc-003 2.434; border innovatrics-000 2.748; mugshot roc-003 2.228."]),
+("target","real-photos",S("nist-fate-age"),"NIST age evaluation / Results","Most age algorithms err less on larger faces: one goes from 2.8 years at 15 to 79 px between the eyes to 2.1 at 500 to 955 px.",["most algorithms have lower MAE at larger IOD; for example incode-000 goes from 2.8 (15–79 px) to 2.1 (500–955 px)."]),
+("target","real-photos",S("nist-frte-1n"),"NIST identification / Results","On border photos ten or more years apart the median developer's error is 0.261, against 0.022 for visa and border pairs.",["Medians across developers: mugshot 1.6M 0.007; webcam 0.038; profile 0.61; visa/border 0.022; kiosk 0.139; **border ΔT ≥ 10 y 0.261"]),
+("target","real-photos",P("adaface"),"AdaFace / Results","On low-quality surveillance video, matched against a single still, AdaFace trained on MS1MV2 ranks the right person first 65.26% of the time against ArcFace's 57.35%.",["Low quality, MS1MV2 (Table 3b): IJB-S Surveillance-to-Single rank-1 65.26 vs ArcFace 57.35"]),
+("target","real-photos",P("restoreformer"),"RestoreFormer / Results","On the real web-photo set RestoreFormer scores an FID of 77.33 against GFPGAN's 87.35, and no identity measure is given for real data.",["**Real sets** (Table 2, FID only): LFW 47.75, CelebChild 101.22, WebPhoto 77.33, best on all three (GFP-GAN 49.96 / 111.78 / 87.35). No identity metric on real data."]),
+("near","real-photos",PD,f"{DATE} / Bias","Shrinking face crops to 64 px costs 2.6 years of age error on AgeDB against 256 px.",["64 px crops cost 2.6 years on AgeDB against 256 px"]),
+("near","real-photos",P("adaface"),"AdaFace / Results","On AgeDB, AdaFace trained on MS1MV2 scores 98.05 against ArcFace's 98.28.",["MS1MV2: AdaFace AgeDB 98.05","ArcFace 98.28"]),
+("near","real-photos",P("deep-burst-sr"),"Burst super-resolution / Results","Averaging the frames scores 35.45 dB on synthetic bursts, below using a single image.",["Fusion** (Table 3, synthetic)","average-pool 35.45, below the single image"]),
+("near","real-photos",S("nist-fate-age"),"NIST age evaluation / For us","Copy NIST's error-by-eye-distance table on our verified faces, with bins taken from the original scans.",["copy NIST's IOD-binned MAE on our verified subset. Bin faces by interocular distance in the original scan"]),
+("near","real-photos",S("nist-fate-age"),"NIST age evaluation / Limits","The entries are mostly commercial black boxes, with no method details and no weights we could use.",["Mostly commercial black boxes; no method details, and no weights for us to use."]),
+]
+
+
 def plain(s):
     s = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", s)
     return re.sub(r"\s+", " ", s.replace("**", "").replace("`", "")).strip()
 
 
-def main(repo):
-    root, rows, bad = Path(repo), [], []
-    for i, (kind, target, doc, head, text, passages) in enumerate(D, 1):
+def write(root, items, prefix, name):
+    rows, bad = [], []
+    for i, (kind, target, doc, head, text, passages) in enumerate(items, 1):
         for p in passages:
             if plain(p) not in plain((root / doc).read_text()):
-                bad.append(f"d{i:02d} {doc}: {p[:80]}")
+                bad.append(f"{prefix}{i:02d} {doc}: {p[:80]}")
         cites = doc[: -len("README.md")] if doc.endswith("README.md") else doc
-        rows.append([f"d{i:02d}", kind, target, f"[{head}] {text}", cites, cites,
+        rows.append([f"{prefix}{i:02d}", kind, target, f"[{head}] {text}", cites, cites,
                      " ... ".join(plain(p) for p in passages)])
     if bad:
         raise SystemExit("not verbatim:\n" + "\n".join(bad))
-    with open(Path(__file__).parent / "drafts.csv", "w", newline="") as f:
+    with open(Path(__file__).parent / name, "w", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(["id", "kind", "target", "draft", "from", "cites", "source_passage"])
         w.writerows(rows)
@@ -119,4 +134,5 @@ def main(repo):
     print(f"{len(rows)} drafts: {t} targets, {len(rows) - t} near misses")
 
 
-main(sys.argv[1])
+write(Path(sys.argv[1]), D, "d", "drafts.csv")
+write(Path(sys.argv[1]), REVISED, "w", "revised.csv")
