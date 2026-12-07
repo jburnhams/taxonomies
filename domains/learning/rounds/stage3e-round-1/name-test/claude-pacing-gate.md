@@ -1,0 +1,1 @@
+A pacing gate is most likely a checkpoint in a curriculum or adaptive learning app that controls when a learner can move on to the next unit, based on a condition such as elapsed time, a release date, or demonstrated progress. It keeps learners from racing ahead of (or beyond) the intended schedule.

@@ -120,9 +120,9 @@ def check_run(rd: Path, run_rel: str, prompt_rel: str | None, res: Result, what:
         res.err(f"{what}: run record {run_rel} lacks {', '.join(missing)}")
         return run
     iso, devs = run["isolation"], run["deviations"]
-    if run["route"] == "cli":
+    if run["route"] in ("cli", "api"):
         if not (iso.get("empty_cwd") and iso.get("read_only")):
-            res.err(f"{what}: {run_rel} is a CLI run but was not in an empty, read-only directory (M6)")
+            res.err(f"{what}: {run_rel} is a {run['route'].upper()} run but was not in an empty, read-only directory (M6)")
         unmet = [k for k, ok in (
             ("tools_off", iso.get("tools_off")),
             ("user_settings_and_memory", str(iso.get("user_settings_and_memory", "")).startswith("not loaded")),
@@ -371,9 +371,9 @@ def check_round(rd: Path) -> Result:
         res.err("results.md reports T8/J23 as passed but the manifest does not claim T8")
     unique = {(r["route"], r["family"], r["model"], r["tool"], r["tool_version"]): r for r in runs}
     for run in unique.values():
-        key = run["model"] if run["route"] == "cli" else run["tool"]
+        key = run["model"] if run["route"] in ("cli", "api") else run["tool"]
         if key not in text:
-            res.err(f"results.md does not state the {run['family']} run's {'model' if run['route'] == 'cli' else 'tool'}: {key!r}")
+            res.err(f"results.md does not state the {run['family']} run's {'model' if run['route'] in ('cli', 'api') else 'tool'}: {key!r}")
         if run["route"] == "cli" and run["tool_version"] not in text:
             res.err(f"results.md does not state the CLI version {run['tool_version']!r}")
     if unique and "system prompt" not in text.lower():

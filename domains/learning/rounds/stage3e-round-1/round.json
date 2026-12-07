@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "round": "stage3e-round-1",
+  "domain": "learning",
+  "terms": [
+    "progression-band"
+  ],
+  "revised_terms": [
+    "pacing-gate"
+  ],
+  "claims": {
+    "t8": false
+  },
+  "checks": [
+    {
+      "id": "progression-disambiguation",
+      "kind": "supplementary",
+      "items": "items-progression.csv",
+      "gold_column": "intended",
+      "values": [
+        "progression-level",
+        "progression-band",
+        "progression",
+        "difficulty-step",
+        "pacing-gate"
+      ],
+      "min_per_value": 5,
+      "definitions": "definitions-snapshot.json",
+      "raters": [
+        {
+          "run": "runs/claude.json",
+          "prompt": "prompt-claude.md",
+          "answers": "answers/claude.csv"
+        },
+        {
+          "run": "runs/gemini.json",
+          "prompt": "prompt-gemini.md",
+          "answers": "answers/gemini.csv"
+        },
+        {
+          "run": "runs/openai.json",
+          "prompt": "prompt-openai.md",
+          "answers": "answers/openai.csv"
+        }
+      ]
+    }
+  ],
+  "t9_meta": {
+    "scored_by": "the drafting agent (Claude), against the key ideas in preregistration.md, written before any reader saw the label",
+    "note": "Every reading here is one label (or the one contrastive set) to a fresh reader; all three families are counted. The guesses are stored so Jonathan can re-score them."
+  },
+  "t9": [
+    {
+      "label": "progression sub-level",
+      "term": "progression-band",
+      "key_idea": "a finer subdivision inside a progression level (a slice of a stage, smaller than a level)",
+      "readers": [
+        {
+          "run": "runs/t9-claude-progression-sub-level.json",
+          "prompt": "name-test/prompt-progression-sub-level.md",
+          "answers": "name-test/claude-progression-sub-level.md",
+          "guess": "A smaller step or tier within a larger progression level, used to break a stage of a learning path (e.g., \"Level 3\") into finer-grained increments, such as 3.1, 3.2, 3.3. Learners move through these sub-levels to show incremental advancement before reaching the next main level.",
+          "score": "clear",
+          "why": "a smaller step or tier within a larger progression level",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-progression-sub-level.json",
+          "prompt": "name-test/prompt-progression-sub-level.md",
+          "answers": "name-test/openai-progression-sub-level.md",
+          "guess": "A smaller stage within a learning level that marks a learner’s progress toward the next level.",
+          "score": "clear",
+          "why": "a smaller stage within a learning level",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-gemini-progression-sub-level.json",
+          "prompt": "name-test/prompt-progression-sub-level.md",
+          "answers": "name-test/gemini-progression-sub-level.md",
+          "guess": "A granular step or tier within a broader stage of a learning pathway, used to track incremental progress and skill mastery. It provides a more fine-grained measurement of a learner's advancement through a curriculum.",
+          "score": "clear",
+          "why": "a granular step or tier within a broader stage",
+          "rubric_blind": true
+        }
+      ]
+    },
+    {
+      "label": "pacing gate",
+      "term": "pacing-gate",
+      "key_idea": "a checkpoint that holds a learner back until a condition is met",
+      "readers": [
+        {
+          "run": "runs/t9-claude-pacing-gate.json",
+          "prompt": "name-test/prompt-pacing-gate.md",
+          "answers": "name-test/claude-pacing-gate.md",
+          "guess": "A pacing gate is most likely a checkpoint in a curriculum or adaptive learning app that controls when a learner can move on to the next unit, based on a condition such as elapsed time, a release date, or demonstrated progress. It keeps learners from racing ahead of (or beyond) the intended schedule.",
+          "score": "clear",
+          "why": "a checkpoint that controls when a learner can move on, on a condition",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-pacing-gate.json",
+          "prompt": "name-test/prompt-pacing-gate.md",
+          "answers": "name-test/openai-pacing-gate.md",
+          "guess": "A checkpoint that controls when a learner can move on to the next lesson or unit, based on timing or demonstrated readiness.",
+          "score": "clear",
+          "why": "a checkpoint that controls when a learner can move on",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-gemini-pacing-gate.json",
+          "prompt": "name-test/prompt-pacing-gate.md",
+          "answers": "name-test/gemini-pacing-gate.md",
+          "guess": "A pacing gate is a checkpoint or restriction in a learning system that prevents a student from advancing to the next piece of content until a specific condition is met, such as demonstrating mastery or waiting for a scheduled release date. It ensures learners do not move through the curriculum too quickly.",
+          "score": "clear",
+          "why": "a checkpoint that prevents advancing until a condition is met",
+          "rubric_blind": true
+        }
+      ]
+    }
+  ],
+  "contrastive": [
+    {
+      "labels": [
+        "progression level",
+        "progression sub-level",
+        "pacing gate"
+      ],
+      "key_idea": "a progression sub-level is a finer subdivision inside a progression level: a level contains several sub-levels",
+      "readers": [
+        {
+          "run": "runs/t9-claude-contrastive.json",
+          "prompt": "name-test/prompt-contrastive.md",
+          "answers": "name-test/claude-contrastive.md",
+          "guess": "1. **Progression level**: A major stage or tier in a learner's path through a curriculum or app (e.g., \"Level 3\" or \"Intermediate\"), marking overall advancement.\n\n2. **Progression sub-level**: A finer-grained step within a progression level (e.g., \"Level 3, part 2\"), used to break a stage into smaller increments of advancement.\n\n3. **Pacing gate**: A checkpoint or rule that controls how fast a learner moves forward, such as requiring a mastery score, a minimum time, or a waiting period before the next content unlocks.\n\n**Relation**: I read them as nested, with a sub-level being a finer-grained unit inside a progression level, so one level contains several sub-levels rather than the two being interchangeable.",
+          "score": "clear",
+          "why": "nested: a sub-level is a finer-grained unit inside a level, one level containing several",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-contrastive.json",
+          "prompt": "name-test/prompt-contrastive.md",
+          "answers": "name-test/openai-contrastive.md",
+          "guess": "1. **Progression level** — I’d read this as a stage in a learning sequence that reflects how far a learner has advanced.\n2. **Progression sub-level** — I’d read this as a smaller step within a stage that marks a more specific degree of progress.\n3. **Pacing gate** — I’d read this as a checkpoint that controls when a learner can move on, such as by requiring them to demonstrate mastery.\n\nI’d expect progression sub-levels to be finer-grained steps nested within a progression level.",
+          "score": "clear",
+          "why": "sub-levels are finer-grained steps nested within a level",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-gemini-contrastive.json",
+          "prompt": "name-test/prompt-contrastive.md",
+          "answers": "name-test/gemini-contrastive.md",
+          "guess": "1. **Progression level**: A major stage or milestone of overall competence and curriculum difficulty that a learner reaches along an adaptive educational pathway.\n2. **Progression sub-level**: A granular, intermediate step within a larger stage used to track incremental skill acquisition and partial mastery.\n3. **Pacing gate**: A rule-based checkpoint or prerequisite condition that temporarily prevents a learner from moving forward until they demonstrate sufficient mastery or meet specific completion criteria.\n\n**Relationship**: A progression sub-level is nested inside a progression level, functioning as a finer-grained division that breaks a major milestone down into smaller, sequential steps.",
+          "score": "clear",
+          "why": "a sub-level is nested inside a level, a finer-grained division",
+          "rubric_blind": true
+        }
+      ]
+    }
+  ],
+  "term_versions": {
+    "pacing-gate": "537eb165ff3fc71e",
+    "progression-band": "44177534432deabd"
+  }
+}

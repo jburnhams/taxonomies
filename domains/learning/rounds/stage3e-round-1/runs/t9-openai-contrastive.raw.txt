@@ -1,0 +1,39 @@
+1. **Progression level** — I’d read this as a stage in a learning sequence that reflects how far a learner has advanced.
+2. **Progression sub-level** — I’d read this as a smaller step within a stage that marks a more specific degree of progress.
+3. **Pacing gate** — I’d read this as a checkpoint that controls when a learner can move on, such as by requiring them to demonstrate mastery.
+
+I’d expect progression sub-levels to be finer-grained steps nested within a progression level.
+OpenAI Codex v0.172.0
+--------
+workdir: /tmp/rater-sqcscfz3
+model: gpt-6.2-sol
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a23c13-c9ca-7c63-91b2-aed49ce6164d
+--------
+user
+You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools.
+
+Here are three labels from the same taxonomy, with no definitions:
+
+1. progression level
+2. progression sub-level
+3. pacing gate
+
+In one sentence each, say what you think each term means. Then, in one more sentence, say how "progression level" and "progression sub-level" relate: is one finer-grained than or nested inside the other, are they interchangeable, or something else?
+
+Reply with the three guesses and then the one sentence on the relation.
+
+codex
+1. **Progression level** — I’d read this as a stage in a learning sequence that reflects how far a learner has advanced.
+2. **Progression sub-level** — I’d read this as a smaller step within a stage that marks a more specific degree of progress.
+3. **Pacing gate** — I’d read this as a checkpoint that controls when a learner can move on, such as by requiring them to demonstrate mastery.
+
+I’d expect progression sub-levels to be finer-grained steps nested within a progression level.
+tokens used
+8,112
+
+[effort none]

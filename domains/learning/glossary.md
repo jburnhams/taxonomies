@@ -1234,7 +1234,7 @@ learning-research (private) at `d6e1959`.
 
 ### parameter scale (`parameter-scale`)
 
-- **Definition**: A parameter scale is an ordered list of the values that one parameter dimension, or several that move together, takes for a skill, each tied to the progression band where it first applies.
+- **Definition**: A parameter scale is an ordered list of the values that one parameter dimension, or several that move together, takes for a skill, each tied to the progression sub-level where it first applies.
 - **Scope**: Includes a number-range scale for counting things (up to 10 at `L0.2`, up to 20 at `L0.3`) and a joint scale over number range, arrangement and exposure. It is product-neutral, with each step marked as mapped from curriculum objectives, read from a live app or our judgement, so an app maps its own difficulty steps onto it. Excludes the axis itself (`parameter-dimension`), one framework's limit on one objective (`parameter-scope`) and a single item template's setting (`difficulty-step`).
 - **Example**: `scale.number_range.count_things` in `learning-research/curriculum/taxonomy/scales.json`: 10 at `L0.2`, 20 at `L0.3`, with the objectives that name each.
 - **Near miss**: Counting to 20 in a game's third difficulty step: that is a `difficulty-step`, one app's setting, which a parameter scale step is mapped onto.
@@ -2234,26 +2234,26 @@ learning-research (private) at `d6e1959`.
 
 ## Stage 3d: Cross-subject progression and pacing terms (2026-12-03)
 
-### progression band (`progression-band`)
+### progression sub-level (`progression-band`)
 
-- **Definition**: Progression band is an ordered cross-subject subdivision of a progression level that groups canonical skills of comparable developmental demand across subjects so learners advance broadly rather than in one subject alone.
-- **Scope**: Includes canonical cross-subject sub-tiers nested inside a `progression-level` (such as `L0.1`–`L0.4` within `L0` or `L1.1`–`L1.3` within `L1`, analogous to Development Matters' bands, Birth to 5 Matters' Ranges and CEFR sub-levels), constrained so no `prerequisite` edge runs backwards across bands. Excludes a coarse multi-year stage (`progression-level`), a single-strand ordered skill list (`progression`), a single item template's setting (`difficulty-step`), the values a skill takes in each band (`parameter-scale`) and the runtime unlock rule (`pacing-gate`).
-- **Aliases**: progression sub-level, developmental band
+- **Definition**: Progression sub-level is an ordered cross-subject subdivision of a progression level, finer than the level it sits in, that groups canonical skills of comparable developmental demand across subjects so learners advance broadly rather than in one subject alone.
+- **Scope**: Includes canonical cross-subject sub-tiers nested inside a `progression-level` (such as `L0.1`–`L0.4` within `L0` or `L1.1`–`L1.3` within `L1`, analogous to Development Matters' bands, Birth to 5 Matters' Ranges and CEFR sub-levels), constrained so no `prerequisite` edge runs backwards across sub-levels. Excludes a coarse multi-year stage (`progression-level`), a range of several levels grouped together (the reverse nesting), a single-strand ordered skill list (`progression`), a single item template's setting (`difficulty-step`), the values a skill takes in each sub-level (`parameter-scale`) and the runtime unlock rule (`pacing-gate`).
+- **Aliases**: progression band, developmental band
 - **Example**: `L0.3` (*Letters, sounds and number to 10*), grouping Phase 2 GPCs, number bonds to 5 and everyday materials inside `L0`.
-- **Near miss**: `L0` (*Early Foundations*) as a whole: that is a coarse `progression-level`, not a `progression-band`.
+- **Near miss**: `L0` (*Early Foundations*) as a whole: that is a coarse `progression-level`, not a `progression-band`. A range of several levels, such as "levels 3 to 5" or a "beginner band": the reverse nesting, which is larger than a level, not a sub-level.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: `learning-research/curriculum-england-eyfs-ks1.md` (Development Matters 3 bands, Birth to 5 Matters 6 Ranges); Curriculum for Wales Progression Steps; Australian Curriculum bands; CEFR sub-levels; `domains/learning/harvest.md` (`band` 60 / 23); `flashtap/src/flashtap/engine/pathway.py`
-- **History**: 2026-12-03 added and approved (stage 3d round 1 passed T9 6/6 across 2 families and supplementary 25-item 2-family 5-way disambiguation check with Cohen's κ=1.00; subject to Jonathan veto). 2026-12-03 correction after review (#89): the T9 6/6 above overstated the name test. Scored against a key idea written first, 0 of 2 counted readers (Claude, OpenAI) were clear (a range of levels, not a piece of one), and in the contrastive reading both put band above level, the reverse of this entry. Disposition `rename-recommended`; label kept pending Jonathan (option A) (`rounds/stage3d-round-1/`, `round.json`). 2026-12-03 clarified (issue-94): the exclusion no longer says "per-template parameter ladder", a word the glossary does not use, and names `difficulty-step` and `parameter-scale` directly; no boundary moved.
+- **History**: 2026-12-03 added and approved (stage 3d round 1 passed T9 6/6 across 2 families and supplementary 25-item 2-family 5-way disambiguation check with Cohen's κ=1.00; subject to Jonathan veto). 2026-12-03 correction after review (#89): the T9 6/6 above overstated the name test. Scored against a key idea written first, 0 of 2 counted readers (Claude, OpenAI) were clear (a range of levels, not a piece of one), and in the contrastive reading both put band above level, the reverse of this entry. Disposition `rename-recommended`; label kept pending Jonathan (option A) (`rounds/stage3d-round-1/`, `round.json`). 2026-12-03 clarified (issue-94): the exclusion no longer says "per-template parameter ladder", a word the glossary does not use, and names `difficulty-step` and `parameter-scale` directly; no boundary moved. 2026-12-07 relabelled `progression sub-level` from `progression band` (Jonathan's preference, on reader evidence from stage 3d; stage 3e round 1: 3 of 3 readers clear alone and in contrast, 25-item check 25/25 for all three; ID kept, old label an alias; `rounds/stage3e-round-1/`).
 
 ### pacing gate (`pacing-gate`)
 
-- **Definition**: Pacing gate is a runtime sequencing rule that keeps a later progression band closed until a learner has shown sufficient mastery across active core subjects in the preceding band.
-- **Scope**: Includes adaptive-engine band-unlock thresholds (such as requiring two-thirds of active implemented skills overall and a per-subject floor before opening the next `progression-band`), evaluated only over the learner's active tracks and implemented exercises without modifying skill mastery estimates. Excludes a curriculum graph dependency (`prerequisite`), a static cross-subject grouping (`progression-band`) and an age-based school promotion rule (`key-stage`).
-- **Aliases**: band gate, breadth gate
+- **Definition**: Pacing gate is a runtime sequencing rule that keeps a later progression sub-level closed until a learner has shown sufficient mastery across active core subjects in the preceding sub-level.
+- **Scope**: Includes adaptive-engine sub-level-unlock thresholds (such as requiring two-thirds of active implemented skills overall and a per-subject floor before opening the next `progression-band`), evaluated only over the learner's active tracks and implemented exercises without modifying skill mastery estimates. Excludes a curriculum graph dependency (`prerequisite`), a static cross-subject grouping (`progression-band`) and an age-based school promotion rule (`key-stage`).
+- **Aliases**: sub-level gate, band gate, breadth gate
 - **Example**: Flashtap's `pathway.reached()` holding `L1.1` closed until a learner has shown at least two-thirds of `L0.4`'s active skills and at least half in each active core subject.
 - **Near miss**: Requiring counting before addition via a curriculum graph edge: that is a `prerequisite`, not a `pacing-gate`.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: `flashtap/src/flashtap/engine/pathway.py`; mastery-learning and adaptive curriculum sequencing literature
-- **History**: 2026-12-03 added and approved (stage 3d round 1 passed T9 6/6 across 2 families and supplementary 25-item 2-family 5-way disambiguation check with Cohen's κ=1.00; subject to Jonathan veto). 2026-12-03 correction after review (#89): the T9 6/6 above counted all labels together; re-scored for this label, 2 of 2 counted readers clear (`rounds/stage3d-round-1/`).
+- **History**: 2026-12-03 added and approved (stage 3d round 1 passed T9 6/6 across 2 families and supplementary 25-item 2-family 5-way disambiguation check with Cohen's κ=1.00; subject to Jonathan veto). 2026-12-03 correction after review (#89): the T9 6/6 above counted all labels together; re-scored for this label, 2 of 2 counted readers clear (`rounds/stage3d-round-1/`). 2026-12-07 wording follows the `progression-band` relabel ("sub-level" for "band"; alias `sub-level gate`); no boundary moved (stage 3e).

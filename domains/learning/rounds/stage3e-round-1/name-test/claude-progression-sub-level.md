@@ -1,0 +1,1 @@
+A smaller step or tier within a larger progression level, used to break a stage of a learning path (e.g., "Level 3") into finer-grained increments, such as 3.1, 3.2, 3.3. Learners move through these sub-levels to show incremental advancement before reaching the next main level.

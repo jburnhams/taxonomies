@@ -1,0 +1,29 @@
+A checkpoint that controls when a learner can move on to the next lesson or unit, based on timing or demonstrated readiness.
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.174.0
+--------
+workdir: /tmp/rater-q2kz09dt
+model: gpt-6.2-sol
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a251c5-998e-7ab3-9d22-e9f3ce31875c
+--------
+user
+You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.
+
+Label: pacing gate
+
+Reply with only your guess.
+
+codex
+A checkpoint that controls when a learner can move on to the next lesson or unit, based on timing or demonstrated readiness.
+tokens used
+8,582
+
+[effort none]

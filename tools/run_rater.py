@@ -16,6 +16,8 @@ Usage:
                              [--model M] [--effort E]
   python3 tools/run_rater.py cli codex  PROMPT --run-json RUN.json [--out ANSWER] [--extract csv]
                              [--model M] [--effort E]
+  python3 tools/run_rater.py api gemini PROMPT --run-json RUN.json [--out ANSWER] [--extract csv]
+                             [--model M] [--paid]
   python3 tools/run_rater.py subagent CONVERSATION_ID --family gemini --prompt PROMPT
                              --run-json RUN.json [--out ANSWER] [--extract csv] [--model-note TEXT]
                              [--deviation TEXT ...]
@@ -28,16 +30,28 @@ tool-call history (`RUN.transcript.json`: step, tool name and the reply, no othe
 arguments) so the recorded count of tool calls other than that reply can be checked by
 anyone. The model id is not in the transcript, so say what is known with --model-note.
 Paths in the record are as given on the command line: run from the round's directory.
+
+`api gemini` calls Google AI Studio's generateContent with only the prompt: no system
+instruction, no tools, no files, no memory, default sampling. That is cleaner isolation than any
+CLI gives. By default it uses the free-tier key (GEMINI_FREE_API_KEY, from the environment or from
+~/.config/strata-models/secrets.env, where strata-models documents it). `--paid` uses the paid
+GEMINI_API_KEY instead, only when the owner has said so: its spend is tracked in strata-models'
+ledger, which does not see a direct call, so keep such runs few and say how many were made.
+The key is read, used in a request header and never printed or stored.
 """
 from __future__ import annotations
 
 import argparse
 import hashlib
 import json
+import os
 import re
 import subprocess
 import sys
 import tempfile
+import time
+import urllib.error
+import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -109,6 +123,52 @@ def run_codex(prompt: str, cwd: Path, model: str | None, effort: str | None) -> 
     return out_file.read_text(encoding="utf-8"), m.group(1), raw + (f"\n[effort {e.group(1)}]" if e else "")
 
 
+SECRETS_ENV = Path.home() / ".config/strata-models/secrets.env"
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+GEMINI_DEFAULT_MODEL = "gemini-3.8-flash"
+
+
+def read_key(name: str, env_file: Path = SECRETS_ENV) -> str:
+    """The key's value from the environment, else from strata-models' secrets file; never printed."""
+    if os.environ.get(name):
+        return os.environ[name]
+    if env_file.exists():
+        for line in env_file.read_text(encoding="utf-8").splitlines():
+            k, _, v = line.partition("=")
+            if k.strip() == name and v.strip():
+                return v.strip().strip("'\"")
+    raise RuntimeError(f"{name} is in neither the environment nor {env_file}")
+
+
+def run_gemini_api(prompt: str, model: str, key: str, attempts: int = 6) -> tuple[str, str, str]:
+    """One generateContent call with only the prompt. The free tier answers 429/503 now and then: retry."""
+    body = json.dumps({"contents": [{"parts": [{"text": prompt}]}]}).encode("utf-8")
+    last = ""
+    for n in range(1, attempts + 1):
+        req = urllib.request.Request(GEMINI_URL.format(model=model), data=body, method="POST",
+                                     headers={"Content-Type": "application/json", "x-goog-api-key": key})
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT_S) as resp:
+                raw = resp.read().decode("utf-8")
+            break
+        except urllib.error.HTTPError as e:
+            last = f"HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:200]}"
+            if e.code not in (429, 500, 503) or n == attempts:
+                raise RuntimeError(f"gemini api failed: {last}") from e
+        except urllib.error.URLError as e:
+            last = f"network: {e.reason}"
+            if n == attempts:
+                raise RuntimeError(f"gemini api failed: {last}") from e
+        time.sleep(10 * n)
+    data = json.loads(raw)
+    cands = data.get("candidates") or []
+    parts = (cands[0].get("content", {}).get("parts") if cands else None) or []
+    text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
+    if not text.strip():
+        raise RuntimeError(f"gemini api returned no text (finish: {cands[0].get('finishReason') if cands else 'no candidates'})")
+    return text, data.get("modelVersion") or model, raw
+
+
 def save_raw(run_json: Path, raw: str) -> None:
     run_json.parent.mkdir(parents=True, exist_ok=True)
     run_json.with_suffix(".raw.txt").write_text(raw, encoding="utf-8")
@@ -167,6 +227,37 @@ def cmd_cli(args: argparse.Namespace) -> int:
             "user_settings_and_memory: no supported switch removes the user's ~/.codex/AGENTS.md "
             "(a probe on 2026-12-03 showed the reader answering from it); its content is about repo workflow",
         ],
+        "prompt_file": args.prompt,
+        "prompt_sha256": sha256(prompt),
+    }
+    finish(args, record, answer)
+    return 0
+
+
+def cmd_api(args: argparse.Namespace) -> int:
+    prompt = Path(args.prompt).read_text(encoding="utf-8")
+    key_name = "GEMINI_API_KEY" if args.paid else "GEMINI_FREE_API_KEY"
+    key = read_key(key_name)
+    answer, model, raw = run_gemini_api(prompt, args.model or GEMINI_DEFAULT_MODEL, key)
+    save_raw(Path(args.run_json), raw)  # the response carries no credential
+    record = {
+        "family": "gemini",
+        "route": "api",
+        "tool": "Google AI Studio generateContent (v1beta)",
+        "tool_version": "v1beta",
+        "model": model,
+        "effort": "default (no thinking or sampling settings sent)",
+        "date_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+        "isolation": {
+            "empty_cwd": True,
+            "tools_off": True,
+            "read_only": True,
+            "user_settings_and_memory": "not loaded (an API call carries only the prompt)",
+        },
+        "system_prompt_caveat": "No system instruction was sent; the model's own training is the only thing behind the prompt.",
+        "deviations": [],
+        "credential": ("GEMINI_API_KEY (paid; used with the owner's permission; a direct call, so not in "
+                       "strata-models' spend ledger)" if args.paid else "GEMINI_FREE_API_KEY (free tier; the paid key was not used)"),
         "prompt_file": args.prompt,
         "prompt_sha256": sha256(prompt),
     }
@@ -241,19 +332,24 @@ def main(argv: list[str] | None = None) -> int:
     c.add_argument("prompt")
     c.add_argument("--model")
     c.add_argument("--effort")
+    a = sub.add_parser("api")
+    a.add_argument("provider", choices=["gemini"])
+    a.add_argument("prompt")
+    a.add_argument("--model")
+    a.add_argument("--paid", action="store_true", help="use the paid GEMINI_API_KEY (only with the owner's say-so)")
     s = sub.add_parser("subagent")
     s.add_argument("conversation_id")
     s.add_argument("--family", required=True, choices=["gemini", "claude", "openai"])
     s.add_argument("--prompt", required=True)
     s.add_argument("--model-note")
     s.add_argument("--deviation", action="append", default=[], help="an extra deviation to record (repeatable)")
-    for x in (c, s):
+    for x in (c, a, s):
         x.add_argument("--run-json", required=True)
         x.add_argument("--out")
         x.add_argument("--extract", choices=["csv"])
     args = p.parse_args(argv)
     try:
-        return cmd_cli(args) if args.mode == "cli" else cmd_subagent(args)
+        return {"cli": cmd_cli, "api": cmd_api, "subagent": cmd_subagent}[args.mode](args)
     except (RuntimeError, ValueError, subprocess.TimeoutExpired, OSError) as e:
         print(f"run_rater: {e}", file=sys.stderr)
         return 2

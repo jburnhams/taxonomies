@@ -1,5 +1,12 @@
 # Learning taxonomy: changelog
 
+## 2026-12-07
+
+**Relabel `progression band` to `progression sub-level` (stage 3e, branch `claude/learning-stage3e-sub-level`).** Closes the `rename-recommended` disposition of stage 3d; Jonathan preferred this label (2026-12-03).
+- `glossary.md`: `progression-band` heading, definition, scope, aliases and near miss (ID kept, `progression band` now an alias; the scope also excludes the reverse nesting, a range of several levels). `pacing-gate` and `parameter-scale` wording says "sub-level"; `pacing-gate` gains the alias `sub-level gate`.
+- `rounds/stage3e-round-1/` **new**: pre-registered pass rule, name tests of both labels and contrastive test (3 of 3 families), `pacing gate` name test (3 of 3), 25-item check (25/25 each, κ 1.00), `round.json`. The first classification run, made before #95 reworded the scope, is kept in `superseded-run-1203/`.
+- `tools/run_rater.py`: new `api gemini` route (AI Studio with only the prompt; free key by default, `--paid` only with the owner's say-so); `tools/check_round.py` accepts it.
+
 ## 2026-12-03
 
 **Answer two requests from learning-research: add `parameter-scale` (candidate) and clarify `progression-band` (branch `claude/project-thread-cq1vce`).** Intake for #93 and #94, raised while drafting parameter scales (learning-research#39).
