@@ -111,7 +111,7 @@ elearning use's decisions.
 - **Principle**: who or what makes the call the item describes, at the moment it is made.
 - **Values**: `curriculum-call`, `recommender-call`, `learner-call`, `grown-up-call`, `fixed-safeguard`
 - **Value notes** (drafting count in [round 1](./rounds/stage2-round-1/) brackets):
-  - `curriculum-call` (8): what is allowed, mastery, difficulty, worth, the learning zone.
+  - `curriculum-call` (8): what is allowed, mastery, difficulty, worth, the skill zone.
   - `recommender-call` (9): which allowed activity, predictions, exploration, the random share, logging.
   - `learner-call` (6): what the child does at the moment: pick, refuse, stop, rate.
   - `grown-up-call` (7): a parent's or teacher's setting or override.

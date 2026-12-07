@@ -783,57 +783,57 @@ use for it, a definition, an example and a near miss.
 
 ## Stage 2 (elearning): whose call (`owner`)
 
-### curriculum call (`curriculum-call`)
+### curriculum's call (`curriculum-call`)
 
-- **Definition**: Curriculum call is a value of whose call for an elearning decision made by the curriculum service from the learner model and the skill graph.
-- **Scope**: Includes what is eligible, mastery, desirability, the learning zone, reviews due and steps of difficulty. Excludes which eligible activity is offered (`recommender-call`).
-- **Aliases**: curriculum, curriculum side
+- **Definition**: Curriculum's call is a value of whose call for an elearning decision made by the curriculum service from the learner model and the skill graph.
+- **Scope**: Includes what is eligible, mastery, desirability, the skill zone, reviews due and steps of difficulty. Excludes which eligible activity is offered (`recommender-call`).
+- **Aliases**: curriculum call, curriculum, curriculum side
 - **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), who owns what: the curriculum service row.
 - **Near miss**: A target success band: set by the curriculum, though the recommender reads it, so `curriculum-call`.
 - **Kind**: role
 - **Facet**: `owner`
 - **Status**: candidate
 - **Warrant**: curriculum service 70 / 40
-- **History**: 2026-12-07 added (stage 2 started).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 relabelled from "curriculum call" after the round 1 name test: Gemini read "curriculum call" as a request sent to the curriculum service.
 
-### recommender call (`recommender-call`)
+### recommender's call (`recommender-call`)
 
-- **Definition**: Recommender call is a value of whose call for an elearning decision made by the recommender's models and policy among activities already eligible.
+- **Definition**: Recommender's call is a value of whose call for an elearning decision made by the recommender's models and policy among activities already eligible.
 - **Scope**: Includes predicting willingness and first-try success, the pick, the choice screen's options and order, exploration, the random share and logging. Excludes what may be offered at all (`curriculum-call`).
-- **Aliases**: recommender, engine side
+- **Aliases**: recommender call, recommender, engine side
 - **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), who owns what: the recommender row.
 - **Near miss**: A frustration break after three misses whatever the scores say: written in advance, so `fixed-safeguard`.
 - **Kind**: role
 - **Facet**: `owner`
 - **Status**: candidate
 - **Warrant**: recommender 266 / 72
-- **History**: 2026-12-07 added (stage 2 started).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 relabelled from "recommender call" after the round 1 name test: Gemini read "recommender call" as a request to the engine.
 
-### learner call (`learner-call`)
+### learner's call (`learner-call`)
 
-- **Definition**: Learner call is a value of whose call for an elearning decision the child makes at the moment.
+- **Definition**: Learner's call is a value of whose call for an elearning decision the child makes at the moment.
 - **Scope**: Includes picking from a choice screen, refusing an offered activity, stopping, taking an offered break and rating a round.
-- **Aliases**: child's call, learner's choice
+- **Aliases**: learner call, child's call, learner's choice
 - **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), the choice screen and the none option.
 - **Near miss**: A grown-up choosing for the child: `grown-up-call`.
 - **Kind**: role
 - **Facet**: `owner`
 - **Status**: candidate
 - **Warrant**: learner 157 / 45; child 310 / 90
-- **History**: 2026-12-07 added (stage 2 started).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 relabelled from "learner call" after the round 1 name test: kept in line with the other values of `owner`.
 
-### grown-up call (`grown-up-call`)
+### grown-up's call (`grown-up-call`)
 
-- **Definition**: Grown-up call is a value of whose call for an elearning decision a parent or teacher makes, through a setting or an override.
+- **Definition**: Grown-up's call is a value of whose call for an elearning decision a parent or teacher makes, through a setting or an override.
 - **Scope**: Includes session length, how often a choice is offered, switching adaptive choice off, saying a child can already do a skill, and overriding a chosen round.
-- **Aliases**: parent's setting, teacher's override
+- **Aliases**: grown-up call, parent's setting, teacher's override
 - **Example**: [learning-research design/flashtap-changes.md](https://github.com/jburnhams/learning-research/blob/main/design/flashtap-changes.md), S3 and S4.
 - **Near miss**: A limit no one can change at run time: `fixed-safeguard`.
 - **Kind**: role
 - **Facet**: `owner`
 - **Status**: candidate
 - **Warrant**: grown-up 4 / 4; setting 67 / 41
-- **History**: 2026-12-07 added (stage 2 started).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 relabelled from "grown-up call" after the round 1 name test: kept in line with the other values of `owner`.
 
 ### fixed safeguard (`fixed-safeguard`)
 
@@ -879,7 +879,7 @@ use for it, a definition, an example and a near miss.
 ### overnight (`overnight`)
 
 - **Definition**: Overnight is a value of when it changes for something changed by the nightly job and held through the next day.
-- **Scope**: Includes refitting the outcome models and the preference vector, the Thompson posterior, and replanning the learning zone and desirability.
+- **Scope**: Includes refitting the outcome models and the preference vector, the Thompson posterior, and replanning the skill zone and desirability.
 - **Aliases**: nightly, refit, daily
 - **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/engine.md), D24: parameters change overnight.
 - **Near miss**: A refit after each session: `per-session`.
@@ -889,25 +889,25 @@ use for it, a definition, an example and a near miss.
 - **Warrant**: overnight 20 / 5; nightly 3 / 2
 - **History**: 2026-12-07 added (stage 2 started).
 
-### on review (`on-review`)
+### design change (`on-review`)
 
-- **Definition**: On review is a value of when it changes for something changed only when a person reviews and changes the design, the code or a rubric.
+- **Definition**: Design change is a value of when it changes for something changed only when a person reviews and changes the design, the code or a rubric.
 - **Scope**: Includes safeguards, the desirability weight, the random share's size and evidence-counting rules. A rule is classified by when the rule changes, not by each time it fires.
-- **Aliases**: by design, reviewed change
+- **Aliases**: on review, by design, reviewed change
 - **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/engine.md), D16: a change to lambda is a reviewed decision.
 - **Near miss**: Thresholds of the in-session move rules, replanned each night: `overnight`.
 - **Kind**: property
 - **Facet**: `cadence`
 - **Status**: candidate
 - **Warrant**: review 318 / 40 (all senses)
-- **History**: 2026-12-07 added (stage 2 started).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 relabelled from "on review" after the round 1 name test: Gemini read "on review" as revisiting a skill for spaced review.
 
 ## Stage 2 (elearning) terms
 
 ### curriculum service (`curriculum-service`)
 
 - **Definition**: Curriculum service is a part of an elearning system that decides what a learner may do next and how much it is worth, from the learner model and the skill graph.
-- **Scope**: Includes eligibility, mastery, desirability and the learning zone. Its words (skill, mastery, learner model) belong to `learning`.
+- **Scope**: Includes eligibility, mastery, desirability and the skill zone. Its words (skill, mastery, learner model) belong to `learning`.
 - **Aliases**: curriculum engine, learner side
 - **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), who owns what.
 - **Near miss**: Desirability provider: any source of desirability, for media too; the curriculum service is the elearning one.
@@ -928,21 +928,21 @@ use for it, a definition, an example and a near miss.
 - **Warrant**: generator 24 / 13
 - **History**: 2026-12-07 added (stage 2 started).
 
-### learning zone (`learning-zone`)
+### skill zone (`learning-zone`)
 
-- **Definition**: Learning zone is a part of the skill graph the night's plan opens for a learner: the open skills, their step-up and step-back targets with the rules that open them, and the reviews due.
+- **Definition**: Skill zone is a part of the skill graph the night's plan opens for a learner: the open skills, their step-up and step-back targets with the rules that open them, and the reviews due.
 - **Scope**: Includes ZPDES's zone of proximal development as an expert graph. Its shape changes overnight; moves inside it happen per answer.
-- **Aliases**: zone, night's plan, ZPD
+- **Aliases**: learning zone, zone, night's plan, ZPD
 - **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), F9.
 - **Near miss**: Eligible set: the candidates allowed at one decision, drawn from inside the zone.
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: zone 19 / 5
-- **History**: 2026-12-07 added (stage 2 started).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 relabelled from "learning zone" after the round 1 name test: both readers took "learning zone" for a band of difficulty, not a set of skills.
 
 ### open skill (`open-skill`)
 
-- **Definition**: Open skill is a skill in a learner's learning zone that is being worked on and not yet independent.
+- **Definition**: Open skill is a skill in a learner's skill zone that is being worked on and not yet independent.
 - **Scope**: Includes the one or two per strand the night's plan opens, up to a cap.
 - **Aliases**: skill in play, active skill
 - **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), F9; learning-research E3.
@@ -1075,7 +1075,7 @@ use for it, a definition, an example and a near miss.
 ### model snapshot (`model-snapshot`)
 
 - **Definition**: Model snapshot is a versioned set of model parameters and plans written by the nightly job and read at decision time.
-- **Scope**: Includes the outcome models, preference vectors, Thompson posterior and the learning zone. Every decision logs its version.
+- **Scope**: Includes the outcome models, preference vectors, Thompson posterior and the skill zone. Every decision logs its version.
 - **Aliases**: snapshot, nightly snapshot
 - **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/engine.md), D24.
 - **Near miss**: A session's settings snapshot (Flashtap `Config`): taken at a session's start, not by the nightly job.

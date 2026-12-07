@@ -1,0 +1,6 @@
+- skill zone: I’d guess this is the range of activities that fit what the learner is ready to practise next.
+- learner's call: I’d guess this is a choice the learner makes, such as picking which activity to try next.
+- design change: I’d guess this is a change the app’s designers make to how it recommends activities across sessions.
+- curriculum's call: I’d guess this is a choice the curriculum settles, such as which skill comes next in a learning sequence.
+- grown-up's call: I’d guess this is a choice a parent or teacher makes, such as which skill the child should practise.
+- recommender's call: I’d guess this is the engine’s choice of which eligible activity to offer the learner next.

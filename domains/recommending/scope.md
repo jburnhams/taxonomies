@@ -80,7 +80,7 @@ Answered from `facets.md` and `glossary.md` alone (T10).
 
 14. Which elearning decisions belong to the curriculum service, the recommender, the child or a grown-up, and which are fixed safeguards?
 15. Which change after each answer, which once a session, which overnight, and which only by review?
-16. What is the difference between the eligible set, the learning zone, an open skill and `learning`'s pacing gate?
+16. What is the difference between the eligible set, the skill zone, an open skill and `learning`'s pacing gate?
 17. What is the difference between willingness, first-try success, `learning`'s engagement and mastery?
 18. What is the difference between instrumental value, readiness potential, a recovery activity and Flashtap's breather?
 19. What is the difference between reward, learning progress and the next-session check?
