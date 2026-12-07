@@ -32,9 +32,10 @@ Built with the method in [`design/process.md`](../../design/process.md) (version
   visual-research and strata-models. Where they conflict, Jonathan's reading wins.
 - **Owner**: Jonathan. Agents approve changes that pass T1-T6 with a logged reason; Jonathan reviews
   [`changelog.md`](./changelog.md) and can veto (J8, spec G1).
-- **Status**: started 2026-11-30: steps 0 to 9 done ([samples](./samples.md), [harvest](./harvest.md),
-  [facets](./facets.md), set A chosen by Jonathan, [glossary](./glossary.md), rounds [1](./rounds/round-1/results.md)
-  and [2](./rounds/round-2/results.md) both passing J23 and T9). Terms stay `candidate` until adoption (step 10).
+- **Status**: `in use`, 2026-12-07 (stage 1 adopted). Steps 0 to 11 done ([samples](./samples.md),
+  [harvest](./harvest.md), [facets](./facets.md), set A chosen by Jonathan, [glossary](./glossary.md), rounds
+  [1](./rounds/round-1/results.md) and [2](./rounds/round-2/results.md) passing J23 and T9, probe rounds
+  [3](./rounds/round-3/results.md) and [4](./rounds/round-4/results.md)). Stages 2 to 4 not started.
 
 ## Step 0: start, and reuse
 
@@ -62,7 +63,7 @@ Built with the method in [`design/process.md`](../../design/process.md) (version
 
 | Stage | Covers | Status |
 |---|---|---|
-| 1. Kernel | the words every visual area uses (image, capture, observation, face, person, identity, reference, restoration, super-resolution, generation, prior, fidelity, hallucination, evidence level, ...) and the split into areas | started 2026-11-30 |
+| 1. Kernel | the words every visual area uses (image, capture, observation, face, person, identity, reference, restoration, super-resolution, generation, prior, fidelity, hallucination, evidence level, ...) and the split into areas | in use 2026-12-07 |
 | 2. Longitudinal faces | identity, age and date inference, evidence bundles, composites, ageing | not started |
 | 3. Photo restoration | damage, degradation models, colourisation, scans and prints, whole-image restoration | not started (no area in the repo yet) |
 | 4. Video generation | not yet researched | not started |

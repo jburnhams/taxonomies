@@ -1,0 +1,185 @@
+- 3D face model: A digital representation of a face’s shape in three dimensions.
+- 3D fit: An estimate of the shape, pose and expression that make a 3D face model line up with a photographed face.
+- apparent age: How old someone looks in a particular photo.
+- benchmark: A standard set of cases and scoring rules used to compare methods on the same task.
+- biological age: How far a person’s body has aged physiologically.
+- capture: The original act of taking a photograph, from which later prints, scans or edits can descend.
+- capture date: The date the original photograph was taken.
+- chronological age: The time from a person’s birth to the date in question, usually the capture date.
+- composite portrait: A portrait assembled by combining visual information from multiple images.
+- degradation: A loss of image quality through effects such as blur, fading, scratches or compression.
+- derivative: An image made from an existing image by a process such as cropping, editing or restoration.
+- detection: The task of finding each face in a photo and marking its location.
+- embedding: A list of numbers that represents a face in a way that lets a method compare it with other faces.
+- estimation: The task of using available evidence to assign a likely value or range to an unknown quantity such as age or capture date.
+- evaluation: The process of checking how well a method performs against defined criteria.
+- face: One visible instance of someone’s face in an image, which can be linked to a person in the archive.
+- faithfulness: How well an output preserves what the available evidence supports about the subject and the original image.
+- false detail: A feature in an output that reliable evidence shows is wrong, such as a mole on the wrong cheek.
+- film negative: A physical piece of exposed and developed film that records the photograph with tones or colours reversed.
+- generation: The task of creating a new image, such as a portrait of someone at an age for which the archive has no photo.
+- generative prior: A model’s learned expectations about what faces typically look like, which guide how it fills gaps in an image.
+- geometry: The shapes, proportions and relative positions of facial features.
+- ground-truth image: An image accepted as showing the correct target for a task, such as the sharp original used to judge a restoration.
+- hard negative: A pair of faces known to belong to different people but similar enough to be mistaken for a match.
+- identity fidelity: How well an output preserves the features that make the depicted person recognisable as themselves.
+- identity record: The archive entry that links a person’s name or identifier to their face appearances and the evidence for those links.
+- inferred detail: A feature deduced from clues in the available evidence, such as the likely path of an eyebrow across a scratch.
+- mathematical proof: A logical demonstration that a claim follows from stated assumptions.
+- no subject evidence: The method has no information specific to the person to guide its result.
+- observed detail: A feature directly visible in the source image, such as a clearly resolved freckle.
+- our proposal: An idea or method the repo’s author puts forward for investigation.
+- person: The individual in the archive to whom face appearances across different photos and ages can be linked.
+- personal adapter: A small model component trained on one person’s photos to help a larger model reproduce that person’s likeness.
+- pixel fidelity: How closely an output matches the reference image’s colour and brightness at corresponding pixels.
+- population only: The method draws its expectations from patterns learned across many people, with no examples specific to the subject.
+- print: A physical photograph on paper.
+- prior distribution: A probability distribution expressing how likely different values are before the evidence from the current case is considered.
+- re-ageing: Changing a portrait to depict the same person at a younger or older age.
+- real degraded photos: Photographs whose blur, fading, damage or other quality loss arose during capture, handling, storage or digitisation.
+- recognition: The task of identifying who a face belongs to or deciding whether two faces show the same person.
+- reference photo: A known photo used as evidence of a person’s appearance when making or assessing an output.
+- restoration: The task of repairing damage or recovering obscured content while preserving the photographed scene and likeness.
+- same capture: Two images trace back to the same original exposure, as a scan of a negative and a scan of its print might.
+- same subject: Two images depict the same individual, even if taken years apart.
+- scan: A digital image made by reading a physical item such as a print or film negative.
+- scan date: The date a physical photograph or negative was digitised.
+- single image: The method has just one image of the subject to draw on for the task.
+- storage: Where and how the archive keeps its images and associated records.
+- super-resolution: The task of producing a higher-resolution image of the same scene from a lower-resolution input.
+- synthesised detail: A feature the model creates to make an output plausible, such as adding skin texture where the source resolves none.
+- trait: An attribute of a person’s appearance, such as eye colour or the shape of their nose.
+- transferred detail: A feature brought into the output from another image, such as a mole placed using a clearer portrait of the same person.
+- unmeasured claim: An assertion about a method or result for which no measurement is given.
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.174.0
+--------
+workdir: /tmp/rater-dmgpq02z
+model: gpt-6.2-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a251ce-3775-76e1-a3cd-8d7376236526
+--------
+user
+# Name test (T9), visual stage 1, round 3: labels shown to a fresh reader
+
+The repo is research on visual AI for one person's projects, first on faces across a family photo archive: recognising who is in a photo, estimating ages and dates, restoring damaged or small faces, making portraits of a person at another age, and keeping track of which details are supported by evidence. These labels name things in that repo: tasks, what a method's evidence about the subject is, kinds of support for a claim, and the repo's images, people, ages and output details. For each label below, say in one sentence what you think it means in that repo. Do not look anything up and do not read any files. Answer as a markdown list in the same order: `- <label>: <your guess>`.
+
+- 3D face model
+- 3D fit
+- apparent age
+- benchmark
+- biological age
+- capture
+- capture date
+- chronological age
+- composite portrait
+- degradation
+- derivative
+- detection
+- embedding
+- estimation
+- evaluation
+- face
+- faithfulness
+- false detail
+- film negative
+- generation
+- generative prior
+- geometry
+- ground-truth image
+- hard negative
+- identity fidelity
+- identity record
+- inferred detail
+- mathematical proof
+- no subject evidence
+- observed detail
+- our proposal
+- person
+- personal adapter
+- pixel fidelity
+- population only
+- print
+- prior distribution
+- re-ageing
+- real degraded photos
+- recognition
+- reference photo
+- restoration
+- same capture
+- same subject
+- scan
+- scan date
+- single image
+- storage
+- super-resolution
+- synthesised detail
+- trait
+- transferred detail
+- unmeasured claim
+
+codex
+- 3D face model: A digital representation of a face’s shape in three dimensions.
+- 3D fit: An estimate of the shape, pose and expression that make a 3D face model line up with a photographed face.
+- apparent age: How old someone looks in a particular photo.
+- benchmark: A standard set of cases and scoring rules used to compare methods on the same task.
+- biological age: How far a person’s body has aged physiologically.
+- capture: The original act of taking a photograph, from which later prints, scans or edits can descend.
+- capture date: The date the original photograph was taken.
+- chronological age: The time from a person’s birth to the date in question, usually the capture date.
+- composite portrait: A portrait assembled by combining visual information from multiple images.
+- degradation: A loss of image quality through effects such as blur, fading, scratches or compression.
+- derivative: An image made from an existing image by a process such as cropping, editing or restoration.
+- detection: The task of finding each face in a photo and marking its location.
+- embedding: A list of numbers that represents a face in a way that lets a method compare it with other faces.
+- estimation: The task of using available evidence to assign a likely value or range to an unknown quantity such as age or capture date.
+- evaluation: The process of checking how well a method performs against defined criteria.
+- face: One visible instance of someone’s face in an image, which can be linked to a person in the archive.
+- faithfulness: How well an output preserves what the available evidence supports about the subject and the original image.
+- false detail: A feature in an output that reliable evidence shows is wrong, such as a mole on the wrong cheek.
+- film negative: A physical piece of exposed and developed film that records the photograph with tones or colours reversed.
+- generation: The task of creating a new image, such as a portrait of someone at an age for which the archive has no photo.
+- generative prior: A model’s learned expectations about what faces typically look like, which guide how it fills gaps in an image.
+- geometry: The shapes, proportions and relative positions of facial features.
+- ground-truth image: An image accepted as showing the correct target for a task, such as the sharp original used to judge a restoration.
+- hard negative: A pair of faces known to belong to different people but similar enough to be mistaken for a match.
+- identity fidelity: How well an output preserves the features that make the depicted person recognisable as themselves.
+- identity record: The archive entry that links a person’s name or identifier to their face appearances and the evidence for those links.
+- inferred detail: A feature deduced from clues in the available evidence, such as the likely path of an eyebrow across a scratch.
+- mathematical proof: A logical demonstration that a claim follows from stated assumptions.
+- no subject evidence: The method has no information specific to the person to guide its result.
+- observed detail: A feature directly visible in the source image, such as a clearly resolved freckle.
+- our proposal: An idea or method the repo’s author puts forward for investigation.
+- person: The individual in the archive to whom face appearances across different photos and ages can be linked.
+- personal adapter: A small model component trained on one person’s photos to help a larger model reproduce that person’s likeness.
+- pixel fidelity: How closely an output matches the reference image’s colour and brightness at corresponding pixels.
+- population only: The method draws its expectations from patterns learned across many people, with no examples specific to the subject.
+- print: A physical photograph on paper.
+- prior distribution: A probability distribution expressing how likely different values are before the evidence from the current case is considered.
+- re-ageing: Changing a portrait to depict the same person at a younger or older age.
+- real degraded photos: Photographs whose blur, fading, damage or other quality loss arose during capture, handling, storage or digitisation.
+- recognition: The task of identifying who a face belongs to or deciding whether two faces show the same person.
+- reference photo: A known photo used as evidence of a person’s appearance when making or assessing an output.
+- restoration: The task of repairing damage or recovering obscured content while preserving the photographed scene and likeness.
+- same capture: Two images trace back to the same original exposure, as a scan of a negative and a scan of its print might.
+- same subject: Two images depict the same individual, even if taken years apart.
+- scan: A digital image made by reading a physical item such as a print or film negative.
+- scan date: The date a physical photograph or negative was digitised.
+- single image: The method has just one image of the subject to draw on for the task.
+- storage: Where and how the archive keeps its images and associated records.
+- super-resolution: The task of producing a higher-resolution image of the same scene from a lower-resolution input.
+- synthesised detail: A feature the model creates to make an output plausible, such as adding skin texture where the source resolves none.
+- trait: An attribute of a person’s appearance, such as eye colour or the shape of their nose.
+- transferred detail: A feature brought into the output from another image, such as a mole placed using a clearer portrait of the same person.
+- unmeasured claim: An assertion about a method or result for which no measurement is given.
+tokens used
+9,809
+
+[effort high]

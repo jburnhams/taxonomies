@@ -1,0 +1,61 @@
+id,task,grounding,evidence,note
+p01,restoration,same-subject,benchmark,
+p02,estimation,single-image,account,
+p03,restoration,single-image,proposal,"unsure: hallucination score used inside sampling, could be evaluation; For us read as proposal"
+p04,restoration,same-capture,proposal,unsure: conclusion concerns same-subject portraits but rules them out
+p05,recognition,same-subject,benchmark,
+p06,estimation,single-image,benchmark,
+p07,restoration,same-capture,proposal,
+p08,geometry,population-only,account,
+p09,recognition,single-image,real-photos,"unsure: impostor pairs are twins not the subject; NIST image type not stated"
+p10,recognition,same-subject,proposal,
+p11,restoration,same-capture,proposal,
+p12,restoration,same-capture,real-photos,unsure: real bursts implied by lighting not stated
+p13,detection,single-image,benchmark,
+p14,evaluation,single-image,proposal,
+p15,estimation,population-only,account,
+p16,restoration,same-subject,proposal,
+p17,restoration,single-image,theory,
+p18,estimation,single-image,proposal,
+p19,detection,single-image,proposal,
+p20,detection,single-image,proposal,
+p21,estimation,single-image,account,unsure: gain stated without a number
+p22,estimation,single-image,account,
+p23,evaluation,single-image,proposal,unsure: Limits heading but recommends tests
+p24,estimation,single-image,real-photos,
+p25,recognition,same-subject,real-photos,unsure: IJB-S is public but real surveillance footage
+p26,evaluation,single-image,proposal,
+p27,evaluation,none,theory,
+p28,restoration,none,theory,unsure: could be evaluation
+p29,restoration,single-image,real-photos,
+p30,geometry,same-subject,proposal,
+p31,recognition,same-subject,real-photos,
+p32,recognition,single-image,account,unsure: could be records
+p33,estimation,single-image,benchmark,
+p34,restoration,single-image,theory,
+p35,records,single-image,proposal,
+p36,estimation,same-subject,proposal,
+p37,estimation,single-image,real-photos,
+p38,estimation,population-only,account,
+p39,detection,single-image,account,
+p40,evaluation,same-capture,proposal,
+p41,estimation,single-image,account,
+p42,restoration,single-image,account,
+p43,restoration,single-image,account,
+p44,estimation,population-only,account,
+p45,recognition,single-image,proposal,"unsure: detector score, could be detection"
+p46,detection,single-image,benchmark,
+p47,recognition,same-subject,benchmark,
+p48,estimation,single-image,account,
+p49,estimation,same-subject,account,unsure: closed form stated without proof
+p50,recognition,same-subject,proposal,
+p51,recognition,same-subject,real-photos,
+p52,estimation,population-only,account,unsure: flat prior from birth year
+p53,evaluation,single-image,proposal,
+p54,estimation,single-image,theory,
+p55,restoration,single-image,real-photos,
+p56,recognition,none,theory,unsure: generic theorem with no stated task
+p57,estimation,population-only,proposal,
+p58,estimation,single-image,account,
+p59,estimation,population-only,account,
+p60,estimation,single-image,benchmark,

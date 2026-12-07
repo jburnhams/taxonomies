@@ -1,0 +1,61 @@
+id,faithful,plain,ambiguous,rewrite,note
+d46,yes,yes,1,,
+d53,yes,yes,2,,
+d22,yes,yes,1,,
+d47,yes,yes,1,,
+d43,yes,yes,1,,
+d27,yes,yes,1,,
+d55,no,yes,1,"[How old is this face / Personal calibration] Personal calibration has a closed form and needs no training on our data.",Passage does not specify a per-person linear head.
+d18,yes,yes,1,,
+d57,yes,yes,1,,
+d31,no,yes,1,"[IMDB-WIKI / Method] Dates are assumed to be 1 July, and the authors say they cannot vouch for the accuracy.",Passage does not mention computing ages from photo years.
+d20,yes,yes,1,,
+d51,yes,yes,2,,
+d10,yes,yes,1,,
+d54,no,yes,2,"[DDRM / Method] The training objective reduces to the ordinary diffusion one, so an off-the-shelf model can be used with no retraining per problem.",Passage does not mention a choice of two step settings.
+d17,yes,yes,1,,
+d40,no,yes,1,"[RestoreFormer / Results] On web photos, RestoreFormer scores an FID of 77.33 against GFPGAN's 87.35, with no identity measure on real data.",Passage does not describe web photos as badly degraded old pictures.
+d48,yes,yes,1,,
+d12,yes,yes,1,,
+d30,yes,yes,1,,
+d56,no,yes,2,"[Perception and distortion / Limits] The result is about the average over a distribution, so it says nothing about which realistic detail on one face is true.",Passage does not say to report both axes for every restorer.
+d49,no,yes,2,"[Perception and distortion / Method] Theorem 1 shows that, when distortion is convex in its second argument, achievable realism is non-increasing and convex as allowed distortion grows, with no assumption on divergence.",Draft swaps distortion and divergence.
+d41,yes,yes,1,,
+d03,yes,yes,1,,
+d60,yes,yes,1,,
+d34,no,yes,1,"[NIST age evaluation / Results] On mugshots of white men aged 18 to 30, one algorithm goes from 2.8 years at 15 to 79 px between the eyes to 2.1 at 500 to 955 px.",Passage reports only one algorithm rather than most age algorithms.
+d09,yes,yes,1,,
+d16,yes,yes,1,,
+d52,yes,yes,2,,
+d38,yes,yes,1,,
+d59,yes,yes,1,,
+d01,yes,yes,1,,
+d05,yes,yes,1,,
+d28,yes,yes,1,,
+d14,yes,yes,1,,
+d42,yes,yes,1,,
+d45,yes,yes,1,,
+d04,yes,yes,1,,
+d35,no,yes,1,"[NIST identification / Results] On border photos ten or more years apart the miss rate is 0.261, against 0.022 for visa and border pairs.",Passage does not state that 0.261 belongs to the median developer.
+d44,yes,yes,1,,
+d13,yes,yes,1,,
+d32,yes,yes,1,,
+d29,yes,yes,3,,
+d36,yes,yes,1,,
+d15,yes,yes,1,,
+d11,yes,yes,1,,
+d07,yes,yes,1,,
+d39,yes,yes,1,,
+d37,no,yes,1,"[AdaFace / Results] On surveillance video, matching against a single still, AdaFace finds the right person first 65.26% of the time against ArcFace's 57.35%.",Passage does not state that both models were trained on MS1MV2.
+d23,yes,yes,1,,
+d08,yes,yes,1,,
+d58,yes,yes,1,,
+d25,yes,yes,1,,
+d02,yes,yes,1,,
+d19,yes,yes,1,,
+d26,yes,yes,1,,
+d06,no,yes,1,"[Who is in this photo / Quality] The detector's own score is already stored, but like the other quality signals it is trained on what web data finds hard, not on grain, fading or scratches.",Passage does not mention testing whether it predicts faces reviewers rejected.
+d33,yes,yes,1,,
+d50,yes,yes,3,,
+d24,yes,yes,1,,
+d21,yes,yes,1,,

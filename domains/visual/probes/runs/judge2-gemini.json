@@ -1,0 +1,23 @@
+{
+  "family": "gemini",
+  "route": "api",
+  "tool": "Google AI Studio generateContent (v1beta)",
+  "tool_version": "v1beta",
+  "model": "gemini-3.8-flash",
+  "effort": "default (no thinking or sampling settings sent)",
+  "date_utc": "2026-12-07T18:41Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (an API call carries only the prompt)"
+  },
+  "system_prompt_caveat": "No system instruction was sent; the model's own training is the only thing behind the prompt.",
+  "deviations": [],
+  "credential": "GEMINI_API_KEY (paid; used with the owner's permission; a direct call, so not in strata-models' spend ledger)",
+  "prompt_file": "judge-prompt-2.md",
+  "prompt_sha256": "16c3d70a58bacf7bb4ef1b8c224d12e5666cbd572dd1c812fbefe0b0701dbd30",
+  "answer_file": "judgements-2/gemini.csv",
+  "answer_sha256": "b6765dd2dcebbd2904a2c878f62bfb549c80e6de85795e5885805b6c13a493ff",
+  "raw_file": "judge2-gemini.raw.txt"
+}

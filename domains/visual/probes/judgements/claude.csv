@@ -1,0 +1,61 @@
+id,faithful,plain,ambiguous,rewrite,note
+d46,yes,yes,1,,
+d53,yes,yes,2,"[Diffusion posterior sampling / Method] The error left by the sampling approximation is bounded, and the bound shrinks as the noise grows, which the authors offer as the reason the method suits noisy problems.","""gap"" is vague; minor wording"
+d22,yes,yes,2,[Dating photos from faces / Method] The uniform prior puts equal weight on each of the 100 years after a person's birth.,"""each person's years"" is awkward"
+d47,yes,yes,1,,
+d43,yes,yes,1,,
+d27,yes,yes,2,,omits the coverage check; acceptable
+d55,no,yes,2,[How old is this face / Personal calibration] The personal calibration has a closed form and needs no training on our data.,"""per-person linear head"" not in passage"
+d18,yes,yes,1,,
+d57,yes,yes,2,"[Conformal prediction / For us] Decades act like drift, so weighting calibration photos by how near their decade is is the honest tool when most of them are recent digital ones.","passage says ""is"", not ""would be"""
+d31,no,yes,2,,"passage gives only ""1 July"" with no context; the age-from-photo-year mechanism is added. Restore a fuller quote before rewriting"
+d20,yes,yes,2,,
+d51,yes,yes,2,,
+d10,yes,yes,1,,
+d54,no,yes,2,"[DDRM / Method] The method's training objective reduces to the ordinary diffusion one, so an off-the-shelf diffusion model can be used with no retraining per problem.","""for one choice of its two step settings"" not in passage"
+d17,yes,yes,1,,
+d40,no,yes,2,"[RestoreFormer / Results] On the WebPhoto set RestoreFormer scores 77.33 against GFP-GAN's 87.35, and no identity measure is reported on real photos.","""badly degraded old pictures"" and ""FID"" not in passage"
+d48,yes,yes,1,"[NIST age evaluation / Limits] The headline tables cover only adults of 18 to 30 and teenagers of 13 to 16, with no elderly people, infants, or scanned or historic photos.",omissions only; rewrite restores ages
+d12,yes,yes,1,,omits the per-pixel robustness mask
+d30,yes,yes,2,,
+d56,no,yes,2,"[Perception and distortion / Limits] The result is about the average over a distribution, not about one face, so it says nothing about which realistic detail on a face is true.","""report both axes for every restorer"" added"
+d49,no,yes,3,"[Perception and distortion / Method] When the divergence is convex in its second argument, the lowest achievable divergence from real images never rises and is convex as the allowed distortion grows, whatever the distortion measure.","reverses direction: non-increasing divergence means realism can only improve; ""Theorem 1"" not in passage"
+d41,yes,yes,2,,
+d03,yes,yes,1,,
+d60,yes,yes,2,,
+d34,no,yes,1,"[NIST age evaluation / Results] On mugshots of white men aged 18 to 30, one algorithm's average age error goes from 2.8 years at 15 to 79 px between the eyes to 2.1 at 500 to 955 px.","""most age algorithms"" not in passage"
+d09,no,yes,2,"[Restoring a face / Experiments] Align eight frames by a similarity transform from the detector's landmarks or by dense flow, to test whether landmark alignment is precise enough.","""burst"", ""five"" and ""fuse them"" not in passage"
+d16,yes,yes,1,,
+d52,yes,yes,2,,
+d38,yes,yes,1,,
+d59,yes,yes,2,,
+d01,yes,yes,1,,
+d05,yes,yes,1,,
+d28,no,yes,3,"[How old is this face / What we conclude] Start personal calibration with Bayesian linear regression, because it shrinks to the population model and needs no training.","turns ""with no training"" into ""when there is no personal data""; hides the method"
+d14,yes,yes,1,,
+d42,no,yes,1,"[Dating photos from faces / Results] On movie stills labelled with release years, the full model's error is about 4.2 with one face and 2.1 with nine.","""known"" added"
+d45,yes,yes,1,,
+d04,yes,yes,1,,
+d35,no,yes,1,"[NIST identification / Results] On border photos taken ten or more years apart the miss rate is 0.261, against 0.022 for visa and border pairs.","""median developer"" not in passage"
+d44,yes,yes,1,,
+d13,yes,yes,1,,
+d32,yes,yes,1,"[When was this photo taken / Bias] An age model that under-estimates older faces dates their photos too early: on faces aged 60 to 79 one model under-estimates by 7.55 years on average and another by 20.96.","""off by"" reads as error, not signed bias"
+d29,yes,yes,3,,unclear what the prior weight multiplies
+d36,yes,yes,1,,
+d15,yes,yes,1,,
+d11,yes,yes,2,[Who is in this photo / What we conclude] Store a recognisability score beside the detector's score and use it to rank reference faces.,"""which to take"" could read as taking new photos"
+d07,yes,yes,1,,
+d39,yes,yes,2,,
+d37,no,yes,1,"[AdaFace / Results] On surveillance video matched against a single still, AdaFace finds the right person first 65.26% of the time against ArcFace's 57.35%.","""trained on MS1MV2"" not in passage"
+d23,yes,yes,2,,
+d08,yes,yes,1,,
+d58,yes,yes,2,"[Faithful or plausible / Set models] A set network picks the odd one out of 16 celebrity faces in 75% of sets, against 6.3% by chance.","""built this way"" depends on context"
+d25,yes,yes,2,,
+d02,no,yes,1,"[Who is in this photo / Alignment] RetinaFace's better landmarks alone gained 1.1 points on CFP-FP and 0.45 on AgeDB-30 with no change to the recogniser, and profile and rotated faces in prints are where it should show.","""ArcFace"" not in passage"
+d19,yes,yes,1,,
+d26,yes,yes,2,,
+d06,no,yes,1,"[Who is in this photo / Quality] The detector's own score is already stored, but like the other quality signals it is trained on what web data finds hard, not on grain, fading or scratches.",the test against reviewer rejections is added
+d33,no,yes,1,"[NIST age evaluation / Results] Average age errors are 2.38 years for visa, 2.43 for application, 2.75 for border and 2.23 for mugshot photos.","""best"" and ""sequestered government"" not in passage"
+d50,yes,yes,3,,reads close to a theorem statement; task unclear
+d24,yes,yes,2,,
+d21,no,yes,2,"[When was this photo taken / What we conclude] Unless timestamps are typed at ingest, the archive's count of photos per decade will lean towards the years the scanning was done.","passage types timestamps, not scans"
