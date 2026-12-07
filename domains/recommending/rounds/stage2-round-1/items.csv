@@ -1,0 +1,38 @@
+id,item,from
+e01,"Struggling in one area slows the difficulty ramps in other areas, through a prior on overall ability.",learning-research design/flashtap-changes.md
+e02,A parent gets a short summary of what was practised once a session ends.,learning-research design/flashtap-changes.md
+e03,"One or two skills per strand are opened, up to the cap, so there are parallel tracks to switch between when one stalls.",design/flashtap-next-activity.md
+e04,"A refit of each person's vector after every session is the next step, taken only if the simulator shows the nightly refit losing.",design/engine.md
+e05,A prompt reminds the parent how long the child has played in this sitting.,learning-research design/flashtap-changes.md
+e06,"The two prediction models, each child's preference vector and the Thompson posterior are refitted together as one versioned set.",design/flashtap-next-activity.md
+e07,"For every eligible candidate, the chance the child will start it and the chance their first answer is right are predicted.",design/flashtap-next-activity.md
+e08,"The child can decline the round put in front of them, and a second refusal in a row ends the session.",Flashtap docs/choosers.md
+e09,Repeated right answers on one template and step count for less as evidence of knowing the skill.,learning-research design/flashtap-changes.md
+e10,On a fixed share of decisions the pick is uniform among a safe shortlist and flagged in the log; the share is kept apart from the explorer.,design/flashtap-next-activity.md
+e11,The learned scheduler's weights are fitted from the previous day's play and served only if an offline check and a play-off on simulated learners pass.,Flashtap
+e12,"After three first answers missed in a row, a break is offered whatever the scores say.",Flashtap
+e13,"Every eligible pair or triple of games is scored with a 'none' option, and the best pair is shown in a randomised tile order.",design/flashtap-next-activity.md
+e14,No child data goes to a language model or into adult media profiles.,design/engine.md
+e15,"A parent sets how many rounds and minutes a session may last, and the setting is copied into the session when it starts.",Flashtap
+e16,"Difficulty ramps a step on every right answer until the first miss at a level, then holds at about 75-80% success.",learning-research design/flashtap-changes.md
+e17,No term in the reward counts minutes played.,design/engine.md
+e18,After a round the child may tap a face to say how it was; this is kept apart from what they know.,Flashtap
+e19,"Each template's worth to the curriculum is supplied on a fixed scale, refreshed with the night's plan; the recommender never changes it.",design/flashtap-next-activity.md
+e20,The child can end the session from the rest screen instead of playing another round.,rec-children-safeguards.md
+e21,"A parent can switch adaptive choice off, and sessions then follow the curriculum's fixed order.",learning-research design/flashtap-changes.md
+e22,"Each offered configuration is marked eligible or not: prerequisites met, under the cap on open skills, inside the target success band.",design/flashtap-next-activity.md
+e23,"A parent can say the child can already do a skill, and the learner model takes that as evidence straight away.",Flashtap
+e24,"No autoplay of the next activity, and no data-driven prompt to keep playing.",design/flashtap-next-activity.md
+e25,"Stopping is always among the options for a child, offered neutrally.",design/flashtap-next-activity.md
+e26,"When a break is offered, the child takes it or carries on with another round.",Flashtap
+e27,"Each decision's record holds the eligible set, the scores, the sampled propensities, the order shown, the versions and the outcome.",design/flashtap-next-activity.md
+e28,"The engine never changes mastery or eligibility, and the curriculum never reads the engine's predictions of play as evidence of learning.",design/flashtap-next-activity.md
+e29,"After each answer the learner's mastery of the skill is updated, so the very next decision already uses it.",design/flashtap-next-activity.md
+e30,"The learning path is replanned: which skills are open, the review schedule, and how much each template is worth now.",design/flashtap-next-activity.md
+e31,A teacher's override of the round the engine chose is logged with the rule it broke.,design/engine.md
+e32,"Linear Thompson sampling draws the shared parameters afresh for each decision, takes the best scoring candidate, and estimates its propensity by repeated draws.",design/flashtap-next-activity.md
+e33,A parent sets how often a choice of two is offered and how often the child is asked to rate a round.,Flashtap
+e34,The weight on desirability is set by the application; changing it means passing a fixed review set of rated rows.,design/engine.md
+e35,"No affect, demographic, location or pointer-trace features enter any model for a child profile.",design/engine.md
+e36,In free play the child chooses which game to open from the home screen.,learning-research design/flashtap-changes.md
+e37,"On a choice of two, the child picks the round; that pick, not the engine's draw, decides what is played.",Flashtap

@@ -1,0 +1,19 @@
+{
+  "family": "gemini",
+  "route": "api",
+  "tool": "strata-models POST /api/run/text (job 436206)",
+  "model": "gemini-3.8-flash (gemini-3.8-flash-api), thinking high",
+  "effort": "high",
+  "date_utc": "2026-12-07T08:21Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "none"
+  },
+  "cost_usd": 0.010439,
+  "prompt_file": "name-test/prompt.md",
+  "prompt_sha256": "37290880ff95feef83436aeb6e71b0c0da1fbc96e4ce40529cae600246472494",
+  "answer_file": "name-test/guesses-gemini.md",
+  "raw_file": "t9-gemini.raw.txt"
+}

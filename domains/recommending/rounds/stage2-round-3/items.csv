@@ -1,0 +1,49 @@
+id,item,from
+f01,Only a change to the app can alter the rule that a skipped round earns zero stars.,written for this round
+f02,"Before submitting a guess, the child taps a different picture to change their choice.",written for this round
+f03,"During a round, the teacher records that the child chose the picture with help.",written for this round
+f04,"During the nightly job, the learning tracker unlocks counting to five for children who have met the counting-to-three goal.",written for this round
+f05,"During a shape round, the child traces the edge of a triangle with a finger.",written for this round
+f06,"When a picture is hard to see, the child taps the magnifying glass to enlarge it.",written for this round
+f07,Only a change to the app can alter the rule that the back of every memory card shows the same design.,written for this round
+f08,"At the end of a session, the teacher pins a missed word for practice next time.",written for this round
+f09,"Between rounds, the child presses the pause button to take a break.",written for this round
+f10,"During the nightly job, the activity picker reserves one review slot for the child's oldest due word.",written for this round
+f11,"At the start of a session, the parent sets a limit of six rounds.",written for this round
+f12,"During a sorting round, the child moves a pear into the fruit basket.",written for this round
+f13,"During the nightly job, the activity picker shuffles activities that have the same priority.",written for this round
+f14,"At the start of a session, the child taps their own portrait on the profile screen.",written for this round
+f15,"During a matching round, the child drags a mitten onto its twin.",written for this round
+f16,Only a change to the app can alter the rule that a sorting round starts with empty baskets.,written for this round
+f17,"During a counting round, the child taps the card that shows three ducks.",written for this round
+f18,"During the nightly job, the learning tracker counts how many distinct pictures the child matched for each word that day.",written for this round
+f19,"Between rounds, the parent turns down the volume of the spoken clues.",written for this round
+f20,"During the nightly job, the activity picker drops activities that need picture sets missing from the child's device.",written for this round
+f21,"During the nightly job, the activity picker builds a list of allowed activities for the child's next session.",written for this round
+f22,"During a sound round, the child taps the picture of the animal they heard.",written for this round
+f23,The app fixes the length of the pause before revealing a missed match at two seconds until developers change it.,written for this round
+f24,"At the start of a session, the parent switches the spoken clues to Spanish.",written for this round
+f25,"At the end of a session, the child chooses a sticker for the session summary.",written for this round
+f26,"At the start of a session, the teacher selects the picture set for today's lesson.",written for this round
+f27,Only a change to the app can alter the rule that a pause hides the pictures in a memory round.,written for this round
+f28,"Between rounds, the parent switches off the celebration animation.",written for this round
+f29,"During the nightly job, the learning tracker updates the child's shape scores using rounds completed without help.",written for this round
+f30,Only a change to the app can alter the rule that dragging a card outside a basket returns it to its starting spot.,written for this round
+f31,"During the nightly job, the activity picker chooses a backup from the child's allowed activities for use without sound.",written for this round
+f32,"During the nightly job, the learning tracker merges duplicate records of the same completed round.",written for this round
+f33,Only a change to the app can alter the rule that replaying a clue leaves the score unchanged.,written for this round
+f34,The app fixes the minimum width of a tappable picture at 64 screen units until developers change it.,written for this round
+f35,"While the pictures are on screen, the child presses the speaker button to hear the clue again.",written for this round
+f36,"During the nightly job, the learning tracker records the most recent date the child identified each animal.",written for this round
+f37,"At the start of a session, the teacher enables larger picture cards for the child.",written for this round
+f38,"During a round, the teacher opens a hint showing the first tile in place.",written for this round
+f39,The app fixes the maximum number of picture choices in a round at four until developers change it.,written for this round
+f40,"At the end of a session, the parent marks a picture as unfamiliar to the child.",written for this round
+f41,"During the nightly job, the activity picker moves activities covering a teacher's pinned words to the front of the list.",written for this round
+f42,"At the end of a session, the parent removes a noisy activity from the child's allowed list.",written for this round
+f43,The app fixes the number of blank spaces in a pattern round at one until developers change it.,written for this round
+f44,"At the end of a session, the teacher adds a note about a shape the child named aloud.",written for this round
+f45,The app fixes the maximum length of a recorded picture clue at eight seconds until developers change it.,written for this round
+f46,"During a pattern round, the child places a striped tile in the empty space.",written for this round
+f47,Only a change to the app can alter the rule that a matching round has exactly one correct pair.,written for this round
+f48,"During the nightly job, the learning tracker marks a word as due for review if its review date has arrived.",written for this round

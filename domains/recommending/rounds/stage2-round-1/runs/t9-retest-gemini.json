@@ -1,0 +1,23 @@
+{
+  "family": "gemini",
+  "route": "api",
+  "tool": "strata-models job 436209",
+  "model": "gemini-3.8-flash (gemini-3.8-flash-api), thinking high",
+  "effort": "high",
+  "date_utc": "2026-12-07T08:42Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "none"
+  },
+  "deviations": [
+    "earlier calls with the same prompt timed out at the gateway or failed on the free key; this is the first job that finished"
+  ],
+  "cost_usd": 0.00465,
+  "prompt_file": "name-test/retest/prompt.md",
+  "prompt_sha256": "66258ee6ebfb8aa7869a0b8fdb85c2cb45bb89463d194bb712ec72911503facf",
+  "answer_file": "name-test/retest/guesses-gemini.md",
+  "answer_sha256": "10d33ae5aa29c8954c97d079974c8dc7c01674d08463c3ade2f4c5653fbc1676",
+  "raw_file": "t9-retest-gemini.raw.txt"
+}

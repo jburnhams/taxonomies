@@ -97,6 +97,43 @@ One sorter classified `t01`-`t12` with the facet names and value notes only. All
   items include all three uses and five of the evidence values.
 - **Counts**: no facet has more than ten values, so test T6 is met.
 
+## Stage 2 (elearning): owner and cadence
+
+Two sorting questions for elearning decisions, rules and behaviours, where the engine meets the `learning` domain
+(scope CQ14 and CQ15). Status: in use since 2026-12-07 (subject to Jonathan's veto); `cadence` is the weaker (κ 0.74 on quoted items). They come from recommending-research's ownership table
+(`design/flashtap-next-activity.md`, who owns what) and the two-speed design (`design/engine.md` D24, Jonathan's
+overnight and query-time split, 2026-11-30). Set A still sorts every source and finding; these sort only the
+elearning use's decisions.
+
+### Whose call (`owner`)
+
+- **Question**: whose call is it?
+- **Principle**: who or what makes the call the item describes, at the moment it is made.
+- **Values**: `curriculum-call`, `recommender-call`, `learner-call`, `grown-up-call`, `fixed-safeguard`
+- **Value notes** (drafting count in [round 1](./rounds/stage2-round-1/) brackets):
+  - `curriculum-call` (8): what is allowed, mastery, difficulty, worth, the skill zone.
+  - `recommender-call` (9): which allowed activity, predictions, exploration, the random share, logging.
+  - `learner-call` (6): what the child does at the moment: pick, refuse, stop, rate.
+  - `grown-up-call` (7): a parent's or teacher's setting or override.
+  - `fixed-safeguard` (7): a rule written in advance that no model or person changes while the app runs.
+
+### When it changes (`cadence`)
+
+- **Question**: when does it change?
+- **Principle**: when what the item describes next changes. A rule by when the rule changes, not each time it fires.
+- **Values**: `per-answer`, `per-session`, `overnight`, `on-review`
+- **Value notes**:
+  - `per-answer` (16): worked out again during a session.
+  - `per-session` (6): set at a session's start or end and held through it.
+  - `overnight` (5): changed by the nightly job.
+  - `on-review` (10): changed only by a reviewed design change.
+
+### Checks
+
+- **Independence**: `owner` and `cadence` are correlated, but they are not the same question. A fixed safeguard
+  is always `on-review`, but the curriculum's and the recommender's calls each take three or four cadences.
+- **Counts**: five and four values, so T6 is met.
+
 ## Set B: set A plus `stance`
 
 Set B adds a fourth facet, `stance` (`finding`, `decision`, `experiment`, `correction`, `open`), to say what an

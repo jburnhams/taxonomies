@@ -1,0 +1,29 @@
+{
+  "family": "gemini",
+  "route": "api",
+  "tool": "strata-models POST /api/run/text (job 436204)",
+  "tool_version": "strata-models on omarchy",
+  "model": "gemini-3.8-flash (gemini-3.8-flash-api), thinking high",
+  "effort": "high",
+  "date_utc": "2026-12-07T08:15Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "none: a single generateContent call with the prompt as the only user turn"
+  },
+  "system_prompt_caveat": "No system prompt was sent.",
+  "deviations": [
+    "the free AI Studio key fell through to the paid key ($0.15; the paid key is the last resort, Jonathan 2026-11-30)"
+  ],
+  "tokens": {
+    "in": 2933,
+    "out": 40344
+  },
+  "finish": "STOP",
+  "prompt_file": "prompt-gemini.md",
+  "prompt_sha256": "710ca9de769a2a22e419c9801caae63df36b150cb1b5167dc357cfb769e6fa67",
+  "answer_file": "answers/gemini.csv",
+  "answer_sha256": "067a0551c73f7724531b04cf2639fc48b6a16a1dde083bad0fb4f3c709a58b5c",
+  "raw_file": "gemini.raw.txt"
+}

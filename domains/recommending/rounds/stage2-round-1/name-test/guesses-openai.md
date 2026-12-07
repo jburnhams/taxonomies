@@ -1,0 +1,25 @@
+- next-session check: The app checks at the start of the next session whether the child can still do what they learned last time.
+- open skill: A skill the curriculum currently allows the child to practise.
+- fixed-order fallback: If the recommender cannot choose an activity, the app takes the next one from a preset sequence.
+- choice screen: The screen where the child picks from the activities on offer.
+- activity generator: The part of the app that creates a playable activity for a chosen skill and difficulty.
+- curriculum service: The part of the system that tracks the teaching sequence and tells the recommender which skills can come next.
+- learning zone: The range of difficulty where an activity challenges the child while staying within reach.
+- model snapshot: A saved version of the model as it stood when the app made a recommendation.
+- learning progress: The change over time in what the child can do.
+- recommender call: A decision the recommendation engine makes about which activity to offer next.
+- recovery activity: An activity offered after the child struggles, to help them regain their footing.
+- on review: A change happens when someone reviews the evidence and decides an update is needed.
+- first-try success: The child answers correctly on their first attempt at an item.
+- each answer: The app updates its assessment after every answer the child gives.
+- curriculum call: A decision the curriculum makes about which skills the child should work on and in what order.
+- fixed safeguard: A preset limit that every recommendation must respect.
+- refusal: A recorded instance of the child declining an activity the app offered.
+- move rule: The criterion for moving the child to a different skill or difficulty level.
+- grown-up call: A decision that a parent, carer or teacher makes about what the app offers the child.
+- overnight: The system updates between days so the result is ready for the next day’s play.
+- readiness potential: An estimate of how close the child is to being ready for a particular skill or activity.
+- session state: The app’s running record of what has happened so far in the current session.
+- willingness: An estimate of how likely the child is to accept an offered activity.
+- each session: The app updates something once per learning session.
+- learner call: A decision the child gets to make about what to do next.

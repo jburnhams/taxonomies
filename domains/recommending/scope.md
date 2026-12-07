@@ -30,7 +30,7 @@ Built with the method in [`design/process.md`](../../design/process.md) (version
   recommending-research and Flashtap. Where they conflict, Jonathan's reading wins.
 - **Owner**: Jonathan. Agents approve changes that pass T1-T6 with a logged reason; Jonathan reviews
   [`changelog.md`](./changelog.md) and can veto (J8, spec G1).
-- **Status**: `in use`, 2026-11-30 (stage 1 adopted by Jonathan). Steps 0 to 11 done: facet set A ([`facets.md`](./facets.md)), 61 approved entries ([`glossary.md`](./glossary.md)), rounds 1-4 ([`rounds/`](./rounds/)). Stages 2 (elearning) and 3 (media) not started.
+- **Status**: `in use`, 2026-11-30 (stage 1 adopted by Jonathan). Steps 0 to 11 done: facet set A ([`facets.md`](./facets.md)), 61 approved entries ([`glossary.md`](./glossary.md)), rounds 1-4 ([`rounds/`](./rounds/)). Stage 2 (elearning) in use since 2026-12-07, subject to veto; stage 3 (media) not started.
 
 ## Step 0: start, and reuse
 
@@ -55,7 +55,7 @@ Built with the method in [`design/process.md`](../../design/process.md) (version
 | Stage | Covers | Status |
 |---|---|---|
 | 1. Kernel | the words every part uses (activity, item, person, observation, exposure, evidence, outcome, desirability, utility, policy, slate, exploration, propensity, ...) and the sorting questions | in use since 2026-11-30 |
-| 2. Elearning | where the engine meets the `learning` domain: activity kinds, the curriculum service's desirability, instrumental value, recovery and rest, assigned versus chosen | not started |
+| 2. Elearning | where the engine meets the `learning` domain: activity kinds, the curriculum service's desirability, instrumental value, recovery and rest, assigned versus chosen | in use since 2026-12-07: facets `owner` and `cadence`, 25 entries (Jonathan can veto) |
 | 3. Media | video and audiobook words: work, edition, recording, surface, row, autoplay, resumption | not started |
 
 ## Competency questions (stage 1)
@@ -75,6 +75,16 @@ Answered from `facets.md` and `glossary.md` alone (T10).
 11. What is the difference between exploration, novelty and serendipity?
 12. What is the difference between a propensity, a confidence and an uncertainty?
 13. Which words here mean the same as a `learning`, `voice` or `agents` term, and which only look the same?
+
+## Competency questions (stage 2: elearning)
+
+14. Which elearning decisions belong to the curriculum service, the recommender, the child or a grown-up, and which are fixed safeguards?
+15. Which change after each answer, which once a session, which overnight, and which only by review?
+16. What is the difference between the eligible set, the skill zone, an open skill and `learning`'s pacing gate?
+17. What is the difference between willingness, first-try success, `learning`'s engagement and mastery?
+18. What is the difference between instrumental value, readiness potential, a recovery activity and Flashtap's breather?
+19. What is the difference between reward, learning progress and the next-session check?
+20. What runs when adaptive choice is switched off?
 
 ## Out of scope
 

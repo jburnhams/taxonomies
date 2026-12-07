@@ -1,5 +1,21 @@
 # Recommending taxonomy: changelog
 
+## 2026-12-07
+
+**Adopt stage 2 after rounds 2-3 (branch `claude/recommending-stage-2`).**
+- `rounds/stage2-round-1/results.md`, `rounds/stage2-round-2/`, `rounds/stage2-round-3/` **new**. The evidence for adoption is round 2 (37 quoted sentences: `owner` κ 0.88, `cadence` 0.74, three splits) and round 3 (48 fresh sentences: 0.96 and 1.00, every value at least five items), both with Claude, OpenAI and a Gemini Pro-class rater (J23). Round 1 (written items, Gemini Flash) is kept but does not count. Name test 21 of 25 (84%). Rounds have no `round.json` manifest (M10 is proposed), so `check_round.py` skips them; run records are in `runs/`.
+- **Correction after review** (CodeRabbit on PR 97): an earlier draft of this entry cited round 1 for five items per value, used a Flash rater and counted 23 of 25 on the name test.
+- **T10**, competency questions 14-20: 14 by `owner`; 15 by `cadence`; 16 by the eligible set, `learning-zone`, `open-skill` and `learning:pacing-gate` (near misses); 17 by `willingness` and `first-try-success`, apart from `learning:engagement` and mastery; 18 by instrumental value, `readiness-potential` and `recovery-activity` (a breather is its near miss); 19 by reward, `learning-progress` and `next-session-check`; 20 by `fixed-order-fallback`.
+- `rounds/*/make_prompts.py` (stage 2): read the glossary at the kit commit, as UTF-8, so a rerun writes the bytes the raters saw.
+- **rename** (labels only, IDs kept, before any repo used them): "curriculum call", "recommender call", "learner call", "grown-up call" to possessives; "on review" to **design change**; "learning zone" to **skill zone**.
+- **adopt** stage 2 (step 10, spec G1 / J8, subject to Jonathan's veto): the 25 entries are `approved`.
+
+**Start stage 2 (elearning): frame, facets, candidate glossary and round 1 kit (branch `claude/recommending-stage-2`).** Jonathan asked for taxonomy stage 2 before the central engine is built.
+- `scope.md`: stage 2 in progress; competency questions 14-20.
+- `facets.md`: two candidate facets for elearning decisions, `owner` (whose call: curriculum, recommender, learner, grown-up, fixed safeguard) and `cadence` (when it changes: each answer, each session, overnight, on review), from recommending-research's ownership table and the two-speed design (D24).
+- `glossary.md`: 25 `candidate` entries: 9 facet values and 16 terms (`curriculum-service`, `activity-generator`, `learning-zone`, `open-skill`, `move-rule`, `willingness`, `first-try-success`, `refusal`, `readiness-potential`, `recovery-activity`, `choice-screen`, `fixed-order-fallback`, `learning-progress`, `next-session-check`, `model-snapshot`, `session-state`). Examples link recommending-research at `682ac3f`; counts over its `*.md` at that commit. `check_domain.py`: 86 terms, only the three known T3 plurals.
+- `rounds/stage2-round-1/` **new**: 37 items written from recommending-research's designs, learning-research's Flashtap changes and Flashtap's docs (shuffled, seed 2207), the drafting key `key.csv`, `make_prompts.py` (seeds 221-223) and three rater prompts.
+
 ## 2026-11-30
 
 **Adopt stage 1 (branch `claude/project-thread-118554`).** Jonathan chose to adopt on 2026-11-30.

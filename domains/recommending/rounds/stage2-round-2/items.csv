@@ -1,0 +1,38 @@
+id,item,from
+q01,"Still failing at the lowest step (`skip_wrong` of the last `skip_window` answers there, 3 of 4): skip it, and move on.",flashtap/docs/player.md
+q02,"Thompson sampling explores only among eligible, in-band candidates.",recommending-research/design/flashtap-next-activity.md
+q03,The stop or rest activity is always eligible and offered neutrally; no reward term counts minutes; no notification or re-engagement prompt driven by inactivity; no autoplay of the next activity for a child.,recommending-research/rec-children-safeguards.md
+q04,"Context limited to what play shows (recent misses, response time, position in session); no affect detection, demographics, location, raw pointer traces or cross-device identity (§5.2, §12.4).",recommending-research/rec-children-safeguards.md
+q05,"Write a short data protection note (DPIA-style) in `docs/` saying the engine's profiling is intrinsic, what is stored (nickname, attempts), and offering a grown-up's ""fixed order"" setting.",learning-research/learning-safety-privacy.md
+q06,"Done: session settings for the grown-up (rounds and minutes in a session, break every, their choice every, ask how it was every",flashtap/docs/implementation-plan.md
+q07,A run of the same activity in a session counts as one decision for evaluation.,recommending-research/design/flashtap-next-activity.md
+q08,Models of choice are trained within the slate that was shown.,recommending-research/design/engine.md
+q09,"Engagement sits beside learning as acceptance and a guardrail, never as the reward.",recommending-research/rec-elearning.md
+q10,"LLM-written profiles are for adults only, every sentence citing raw event IDs, and are never trained on engagement.",recommending-research/design/engine.md
+q11,"With adaptive choice switched off, the engine falls back to the curriculum's fixed order (learning-research S3's grown-up setting) and still produces a valid session.",recommending-research/design/flashtap-next-activity.md
+q12,The recommender still chooses only among what the zone makes eligible.,recommending-research/design/flashtap-next-activity.md
+q13,"Choice of two activities, a 3-point face rating, hesitation and retry patterns shown as hypotheses (§11), parent session limits; and (from a spec review) a grown-up's overrides of a skill's state with source-labelled evidence (§13, §15).",flashtap/docs/implementation-plan.md
+q14,"Every decision is logged from the first release: time, eligible pool, every shown item with slot and inclusion propensity, a random-or-deterministic flag, overrides and their rule, policy and model versions, presentation (chosen, assigned, autoplay), visibility, and the outcome, including ""none chosen"".",recommending-research/design/engine.md
+q15,Stopping is always one tap and keeps progress; nothing pulls a child back.,learning-research/learning-motivation.md
+q16,"Planned by the engine. `plan` runs the engine's own scoring (`policy.decide`) once over the learner's whole log, both players' answers and the grown-ups' overrides included, for a session starting now.",flashtap/docs/player.md
+q17,A grown-up can clear it on Flashtap and the next sync resets it.,flashtap/docs/player.md
+q18,"Play and Break show it as two big pills, adding each answer the moment it is kept, offline too, and taking off any the server refuses (`web/src/score.tsx`).",flashtap/docs/implementation-plan.md
+q19,The rule's numbers (`rule_for`) follow the engine's confidence.,flashtap/docs/player.md
+q20,"A uniform random slice of 5-10% of decisions, drawn among a small safe shortlist (3-6 already eligible items), from phase 2 onwards.",recommending-research/design/engine.md
+q21,"Closed-form state updates stay per event, because they are cheap and deterministic: the curriculum's mastery update (BKT or Elo), ""already shown"", and a rule that prunes a mechanic refused several times today.",recommending-research/design/engine.md
+q22,Cheers name what was right; no reward for a tap that is not an answer.,learning-research/learning-motivation.md
+q23,"Ratings and picks become a per-kind preference (shrunk towards nothing, `engagement.preferences`) that nudges the enjoyment term (weight 0.3), never the estimates: engagement is kept apart from mastery.",flashtap/docs/implementation-plan.md
+q24,"Reviews are up to 3 known skills the engine would bring back or keep going, each at its own step.",flashtap/docs/player.md
+q25,"Overnight: the curriculum service replans the learning path (which skills are open, the review schedule, D and Φ for each template) and the recommender refits P(accept), P(first-try correct), the per-child preference vector and the Thompson posterior, as one versioned snapshot.",recommending-research/design/flashtap-next-activity.md
+q26,"A nightly job that writes the snapshot of F8, and the snapshot version in every decision record.",recommending-research/design/flashtap-next-activity.md
+q27,Engagement is never a reason to lengthen a session.,recommending-research/rec-children-safeguards.md
+q28,"The round source has no `pick`: a choice of two kinds is Flashtap's engine session, which the player's journeys do not have.",flashtap/docs/player.md
+q29,"A new learner's journey holds only the four first steps (Same animal, colour, shape and number), because the engine opens every other kind only once the learner has shown the skills it stands on.",flashtap/docs/player.md
+q30,"Every few rounds the engine offers two activities (`choice`: its best candidate and the best of another mechanic, else another kind, both logged with their rationale); the learner picks one (`POST /api/v1/sessions/{id}/decisions/{seq}/pick`, once, and only while it is the latest decision).",flashtap/docs/implementation-plan.md
+q31,"Every few rounds Play shows three faces after the answer (`POST /api/attempts/{event_id}/rating`, once, skippable).",flashtap/docs/implementation-plan.md
+q32,"Child records stay out of adult media profiles: no transfer of a child's data into the video or audiobook models, and a child profile in those libraries gets the same defaults.",recommending-research/rec-children-safeguards.md
+q33,"During a session the curriculum service applies those rules per answer, so a child can move up, step back or switch track without a refit; only the shape of the zone (which skills are in it, the thresholds, D) changes overnight.",recommending-research/design/flashtap-next-activity.md
+q34,"At query time the policy reads that snapshot, builds request-time features from current state (D5: this session's answers, recent misses and refusals, time in session, what is already shown), applies the eligible set, scores, draws, and logs the snapshot version with each decision (D1).",recommending-research/design/engine.md
+q35,"In-session accuracy, hints, response time and choosing to continue are a progressive trace, never the reward.",recommending-research/design/flashtap-next-activity.md
+q36,"Rest is a real option with its own predicted value, offered neutrally; no autoplay of the next activity; no data-driven prompt to keep playing.",recommending-research/design/flashtap-next-activity.md
+q37,"Topics are the kinds the engine would place, introduce, practise or check in a new form, best first: up to 8, no two of one area running where another area has one, and at most 2 new skills.",flashtap/docs/player.md

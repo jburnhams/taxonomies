@@ -1,0 +1,44 @@
+- skill zone: I’d guess this is the range of activities that fit what the learner is ready to practise next.
+- learner's call: I’d guess this is a choice the learner makes, such as picking which activity to try next.
+- design change: I’d guess this is a change the app’s designers make to how it recommends activities across sessions.
+- curriculum's call: I’d guess this is a choice the curriculum settles, such as which skill comes next in a learning sequence.
+- grown-up's call: I’d guess this is a choice a parent or teacher makes, such as which skill the child should practise.
+- recommender's call: I’d guess this is the engine’s choice of which eligible activity to offer the learner next.
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.174.0
+--------
+workdir: /tmp/rater-2r960l3y
+model: gpt-6.2-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a24f98-ee26-7f72-9639-9dae6c8cc49b
+--------
+user
+# Name test (T9) retest, recommending stage 2
+
+The repo is research for one recommendation engine that chooses what to offer a person. These labels name things in its elearning use, choosing which activity a children's learning app shows next: who decides what, how often things change, and the parts around the choice. For each label below, say in one sentence what you think it means in that repo. Do not look anything up and do not read any files. Answer as a markdown list in the same order: `- <label>: <your guess>`.
+
+- skill zone
+- learner's call
+- design change
+- curriculum's call
+- grown-up's call
+- recommender's call
+
+codex
+- skill zone: I’d guess this is the range of activities that fit what the learner is ready to practise next.
+- learner's call: I’d guess this is a choice the learner makes, such as picking which activity to try next.
+- design change: I’d guess this is a change the app’s designers make to how it recommends activities across sessions.
+- curriculum's call: I’d guess this is a choice the curriculum settles, such as which skill comes next in a learning sequence.
+- grown-up's call: I’d guess this is a choice a parent or teacher makes, such as which skill the child should practise.
+- recommender's call: I’d guess this is the engine’s choice of which eligible activity to offer the learner next.
+tokens used
+15,136
+
+[effort high]

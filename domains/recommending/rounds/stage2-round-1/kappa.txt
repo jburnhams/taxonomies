@@ -1,0 +1,26 @@
+raters: claude, openai, gemini; items compared: 37
+
+| Facet | Unanimous | Fleiss' kappa | claude-openai | claude-gemini | openai-gemini |
+|---|---|---|---|---|---|
+| owner | 97% | 0.98 | 0.97 | 1.00 | 0.97 |
+| cadence | 89% | 0.90 | 0.96 | 0.88 | 0.84 |
+
+Not unanimous (claude / openai / gemini); majority value, or SPLIT when none (M5):
+- `e02` owner: curriculum-call / fixed-safeguard / curriculum-call -> curriculum-call
+- `e01` cadence: per-answer / per-answer / on-review -> per-answer
+- `e03` cadence: overnight / overnight / on-review -> overnight
+- `e10` cadence: on-review / per-answer / on-review -> on-review
+- `e16` cadence: per-answer / per-answer / on-review -> per-answer
+raters: openai, gemini; items compared: 37
+
+| Facet | Agreement | Cohen's kappa |
+|---|---|---|
+| owner | 97% | 0.97 |
+| cadence | 89% | 0.84 |
+
+Disagreements (openai / gemini):
+- `e02` owner: fixed-safeguard / curriculum-call
+- `e01` cadence: per-answer / on-review
+- `e03` cadence: overnight / on-review
+- `e10` cadence: per-answer / on-review
+- `e16` cadence: per-answer / on-review
