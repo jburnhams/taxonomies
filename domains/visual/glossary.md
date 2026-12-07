@@ -32,8 +32,8 @@ at `809bbd5`.
 9. **`storage`** (was `records`) and **`unmeasured claim`** (was `account`, then `description only`): readers took
    "records" as documents such as birth certificates, "account" as testimony and "description only" as a verbal
    description of the person. IDs are kept.
-10. **`proof`** (was `theory`): one reader took "theory" as a framework in both rounds. `unmeasured claim` and
-   `proof` are not yet retested.
+10. **`mathematical proof`** (was `theory`, then `proof`): one reader took "theory" as a framework in both rounds,
+   and both round 3 readers took "proof" as any evidence that settles a claim. `unmeasured claim` passed round 3.
 
 ## Task values (`task`)
 
@@ -124,7 +124,7 @@ at `809bbd5`.
 - **Near miss**: A calibrated age distribution: producing it is `estimation`; checking its coverage is `evaluation`.
 - **Kind**: happening
 - **Facet**: `task`
-- **Matches**: `prompts:eval` is the same activity for language models: related, not the same scheme.
+- **Matches**: `agents:eval` is the same activity for language models: related, not the same scheme.
 - **Status**: candidate
 - **Warrant**: metric / eval / benchmark 249 / 187 / 185; agenda E01-E07
 - **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 scope note (round 1: one rater took 7 method results as `evaluation`).
@@ -234,23 +234,23 @@ at `809bbd5`.
 - **Near miss**: A NIST evaluation on sequestered operational photos: `real-photos`, because the images are real and unseen.
 - **Kind**: property
 - **Facet**: `evidence`
-- **Matches**: `prompts:benchmark` names a test set for language models; here the label is the support behind a claim.
+- **Matches**: `agents:benchmark` names a test set for language models; here the label is the support behind a claim.
 - **Status**: candidate
 - **Warrant**: benchmark 185; synthetic degrad- 22 / 16
 - **History**: 2026-11-30 added (facet set A chosen by Jonathan).
 
-### proof (`theory`)
+### mathematical proof (`theory`)
 
-- **Definition**: Proof is a kind of support that derives the claim mathematically: a theorem or a derivation.
+- **Definition**: Mathematical proof is a kind of support that derives the claim mathematically: a theorem or a derivation.
 - **Scope**: Includes theorems (Deep Sets, the perception-distortion trade-off) and closed-form results. Excludes a description with no proof (`account`). Only when the item itself gives or reports the proof.
-- **Aliases**: theory
+- **Aliases**: proof, theory
 - **Example**: [README.md](https://github.com/jburnhams/visual-research/blob/809bbd5/papers/deep-sets/README.md).
 - **Near miss**: DDNM's exact range-space consistency: it is derived, but the item reports timings too, so `benchmark` if it states them.
 - **Kind**: property
 - **Facet**: `evidence`
 - **Status**: candidate
 - **Warrant**: Step 5: 2 of 60 build items
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 scope note (round 1: `r07`, `r45`). 2026-11-30 relabelled after round 2's name test (one reader read it as a framework in both rounds; not yet retested).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 scope note (round 1: `r07`, `r45`). 2026-11-30 relabelled after round 2's name test (one reader read it as a framework in both rounds; not yet retested). 2026-12-07 relabelled from "proof" after round 3's name test (both readers read it as any evidence that settles a claim).
 
 ### unmeasured claim (`account`)
 
@@ -263,7 +263,7 @@ at `809bbd5`.
 - **Facet**: `evidence`
 - **Status**: candidate
 - **Warrant**: Step 5: 13 of 60 build items
-- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 "item as written" rule (step 5, `t02`). 2026-11-30 relabelled after round 1's name test (both readers read it as testimony or a provenance record). 2026-11-30 scope note (round 1: `r14`, `r22`, `r25`). 2026-11-30 relabelled after round 2's name test (both readers read "description only" as a verbal description of the person; not yet retested).
+- **History**: 2026-11-30 added (facet set A chosen by Jonathan). 2026-11-30 "item as written" rule (step 5, `t02`). 2026-11-30 relabelled after round 1's name test (both readers read it as testimony or a provenance record). 2026-11-30 scope note (round 1: `r14`, `r22`, `r25`). 2026-11-30 relabelled after round 2's name test (both readers read "description only" as a verbal description of the person; not yet retested). 2026-12-07 retested in round 3's name test: both readers right.
 
 ### our proposal (`proposal`)
 

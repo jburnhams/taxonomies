@@ -1,0 +1,61 @@
+id,item,from
+p01,"[Restoring a face / References] A photo of the same person taken on another occasion adds only about 0.2 to 0.6 dB, mostly texture; a reference adds real pixels only when it is nearly the same picture.",faces-restoration.md
+p02,"[When was this photo taken / Scene dating] A scene model trained on year-balanced data carries a near-flat prior, so the archive's own spread of years can be multiplied in openly.",faces-photo-dating.md
+p03,"[Hallucination score / For us] Scoring hallucination while sampling, and choosing agreement with the input over realism, is the same stance as our evidence-first mode.",papers/hallucination-metric-diffusion/
+p04,"[Burst super-resolution / For us] Averaging frames without alignment is worse than one frame, so portraits taken decades apart should never be averaged.",papers/deep-burst-sr/
+p05,"[Faithful or plausible / Set models] A network built this way picks the odd one out of 16 celebrity faces in 75% of sets, against 6.3% by chance.",faces-fidelity-and-evaluation.md
+p06,"[Dating photos from faces / Results] On movie stills labelled with release years, the full model's error is about 4.2 years with one known face and 2.1 with nine.",papers/photo-dating-facial-age/
+p07,"[Restoring a face / What we conclude] Fusing frames is worth building only for copies of one picture, such as scans, bursts and video, with a map of how many frames were merged and a fall back to the base frame.",faces-restoration.md
+p08,"[One face coordinate frame / Gaps] Growth norms for how children's skulls and faces develop have not been fetched, and are known only from prior knowledge.",faces-3d-and-correspondence.md
+p09,"[NIST twins / Results] Same-sex fraternal twins are falsely matched 70 to 80 per cent of the time, at a threshold set so strangers match once in 10,000.",specs/nist-frte-twins/
+p10,"[RetinaFace / For us] Weighting the images in a person's template by detection score is another way to weight by quality when matching faces, beside MagFace magnitude.",papers/retinaface/
+p11,"[Restoring a face / Experiments] Align eight burst frames by a similarity transform from the detector's five landmarks or by dense flow, fuse them, and see whether landmark alignment is precise enough.",faces-restoration.md
+p12,"[Handheld multi-frame super-resolution / Results] In good light about 8 frames come close to the 15-frame result, and sharpness peaks around 7 frames and then slowly gets worse.",papers/handheld-mfsr/
+p13,"[Who is in this photo / Alignment] Better landmarks alone lifted ArcFace on CFP-FP by 1.1 points and on AgeDB-30 by 0.45 with no change to the recogniser, and profile and rotated faces in prints are where it should show.",faces-identity.md
+p14,"[NIST age evaluation / For us] Bin faces by the distance between the eyes in the original scan and report each age model's error and bias per bin, which sets how wide the age estimate should be for each face size.",specs/nist-fate-age/
+p15,"[Dating photos from faces / Method] The decade-level prior puts weight on each decade in proportion to how many images it holds, a count that can be obtained from outside.",papers/photo-dating-facial-age/
+p16,"[Restoring a face / What we conclude] Moving texture over from a reference needs matching held to landmarks or the face's texture map, because free patch matching can carry the wrong thing across.",faces-restoration.md
+p17,"[DDRM / Method] For one choice of its two step settings the training objective reduces to the ordinary diffusion one, so an off-the-shelf model can be used with no retraining per problem.",papers/ddrm/
+p18,"[When was this photo taken / Where A01 departs] Divide the age model's output by the histogram of its training labels, or calibrate it on verified faces, before using it as a likelihood.",faces-photo-dating.md
+p19,"[Who is in this photo / Experiments] On 200 scanned group photos and album pages with hand-counted faces, count recall and false hits per image by native face width at 640, 1280 and tiled 640.",faces-identity.md
+p20,"[Design / Decisions] Keep SCRFD, and record native face width and the distance between the eyes on every face, with native-resolution crops and the alignment transform.",design/faces/system.md
+p21,[Dating photos from faces / Results] Even a prior weight of 0.1 gives a large gain over using none.,papers/photo-dating-facial-age/
+p22,"[Age estimation benchmark / Limits] The test sets are web or mugshot photos, and none holds scanned prints.",papers/age-estimation-benchmark/
+p23,"[Restoring a face / Limits] Agreement with the measurement is needed but not enough, because the unmeasured part is a population face and planted-hallucination tests are needed to check it.",faces-restoration.md
+p24,"[NIST age evaluation / Results] Most age algorithms err less on larger faces: one goes from 2.8 years at 15 to 79 px between the eyes to 2.1 at 500 to 955 px, on mugshots of white men aged 18 to 30.",specs/nist-fate-age/
+p25,"[AdaFace / Results] On surveillance video, matching against a single still, AdaFace finds the right person first 65.26% of the time against ArcFace's 57.35% when both are trained on MS1MV2.",papers/adaface/
+p26,"[Conformal prediction / For us] Decades act like drift, so weighting calibration photos by how near their decade is would be the honest tool when most of them are recent digital ones.",papers/conformal-prediction-intro/
+p27,"[Conformal prediction / Method] If calibration and test pairs are exchangeable, the prediction set holds the true value with probability at least one minus alpha.",papers/conformal-prediction-intro/
+p28,"[Perception and distortion / Method] Theorem 1 shows that, when the divergence is convex in its second argument, the best achievable realism can only fall and bends one way as the allowed distortion grows, whatever the distortion measure.",papers/perception-distortion/
+p29,"[GFPGAN / Results] On 180 low-quality celebrity child faces, many of them old black-and-white photos, GFPGAN's FID is 111.78, worse than PULSE at 102.74 and PSFRGAN at 107.40.",papers/gfpgan/
+p30,"[One face coordinate frame / What we conclude] An age-conditioned shape path over face-model coefficients, pulled towards the population for each person, has to be built and tested, because the face model has no age axis.",faces-3d-and-correspondence.md
+p31,"[When was this photo taken / What the prior does] On our own archive the face recogniser agrees with Immich's clusters 99% of the time for adults, so starting with the top verified name is fair.",faces-photo-dating.md
+p32,"[Who is in this photo / What already runs] The face store keeps faces below the score and size floors but never searches, clusters or reviews them.",faces-identity.md
+p33,[When was this photo taken / Bias] Shrinking faces to 64 px costs 2.6 years of age error on AgeDB compared with 256 px.,faces-photo-dating.md
+p34,"[Diffusion posterior sampling / Method] The gap left by the sampling approximation is bounded, and the bound shrinks as the noise grows, which the authors give as the reason the method suits noisy problems.",papers/dps/
+p35,[Who is in this photo / What we conclude] Store a recognisability score beside the detector's score and use it to rank which reference photos to take.,faces-identity.md
+p36,"[How old is this face / What we conclude] Personalise age in steps, starting with the one that falls back to the population model when there is nothing of the person's to train on.",faces-age-estimation.md
+p37,"[NIST age evaluation / Results] On sequestered government photos the best average age errors are 2.38 years for visa, 2.43 for application, 2.75 for border and 2.23 for mugshot pictures.",specs/nist-fate-age/
+p38,[Dating photos from faces / Method] The prior for several people in one photo is the product of each person's own prior over years.,papers/photo-dating-facial-age/
+p39,"[Who is in this photo / Detection] At a 640 px test scale most WIDER faces are under 32 px, so a larger or tiled detection size on scans is the first thing to try, before any new model.",faces-identity.md
+p40,"[Restoring a face / What we conclude] Build the first benchmark from several shifted low-resolution scans of one print, with one separate high-dpi scan as the truth.",faces-restoration.md
+p41,"[DEX / Results] Old photographs are listed among the failure cases, with dark images and glasses.",papers/dex/
+p42,"[Restoring a face / Gaps] No stored source gives a damage model for film grain, halftone screens, fading and scanner blur fitted to real scans.",faces-restoration.md
+p43,[GFPGAN / Limits] The authors say severe real damage gives twisted details and blame the gap between their synthetic damage and the real world.,papers/gfpgan/
+p44,"[When was this photo taken / What the prior does] Our prior over years is a person's lifespan, birth to death, multiplied by how many archive photos fall in each decade.",faces-photo-dating.md
+p45,"[Who is in this photo / Quality] The detector's own score is already stored, but like the other quality signals it is trained on what web data finds hard, not on grain, fading or scratches, so test whether it predicts the faces reviewers rejected.",faces-identity.md
+p46,"[RetinaFace / Results] On AFLW the landmark error falls from 2.72% with MTCNN to 2.21%, and the failure rate on WIDER FACE validation falls from 26.31% to 9.37%.",papers/retinaface/
+p47,"[ArcFace / Results] On IJB-C, ArcFace accepts 97.27% of true pairs at one false accept in 10,000.",papers/arcface/
+p48,"[NIST age evaluation / Limits] The headline tables cover adults of 18 to 30 and teenagers only, with no scanned or historic photos.",specs/nist-fate-age/
+p49,[How old is this face / Personal calibration] The per-person linear head has a closed form and needs no training on our data.,faces-age-estimation.md
+p50,"[NIST identification / For us] Run each verified face in our store against a gallery of one picture per known person, half the probes from strangers, to set the threshold for suggestions.",specs/nist-frte-1n/
+p51,"[NIST identification / Results] On border photos ten or more years apart the median developer misses the person 0.261 of the time, against 0.022 for visa and border pairs.",specs/nist-frte-1n/
+p52,[Dating photos from faces / Method] The uniform prior spreads each person's years evenly over the 100 after their birth.,papers/photo-dating-facial-age/
+p53,"[Perception and distortion / Limits] The result is about the average over a distribution, so it says nothing about which realistic detail on one face is true; we should report both axes for every restorer.",papers/perception-distortion/
+p54,"[CORAL / Method] Minimising the weighted binary cross-entropy gives biases in non-increasing order, so the probabilities of being older than each age never cross.",papers/coral/
+p55,"[RestoreFormer / Results] On web photos, some of them badly degraded old pictures, RestoreFormer scores an FID of 77.33 against GFPGAN's 87.35, with no identity measure.",papers/restoreformer/
+p56,[Deep Sets / Method] A function of a set from a countable universe ignores order exactly when it can be written as a sum of per-item terms passed through one more function.,papers/deep-sets/
+p57,"[When was this photo taken / What we conclude] Unless scans are typed at ingest, the archive's count of photos per decade will lean towards the years the scanning was done.",faces-photo-dating.md
+p58,"[IMDB-WIKI / Method] Ages are computed from the year a photo was taken by assuming 1 July, and the authors say they cannot vouch for the accuracy.",specs/imdb-wiki/
+p59,[Dating photos from faces / Method] The two oracle priors count movies per year and images per year in the test set itself.,papers/photo-dating-facial-age/
+p60,[When was this photo taken / Bias] An age model that under-estimates older faces dates their photos too early: on faces aged 60 to 79 one model is off by 7.55 years and another by 20.96.,faces-photo-dating.md

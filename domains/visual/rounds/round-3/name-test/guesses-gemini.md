@@ -1,0 +1,53 @@
+- 3D face model: A parametric 3D mesh representation of facial geometry, pose, and appearance used to model the structure of a subject's head.
+- 3D fit: The computed alignment and parameter optimization of a 3D face model to match a 2D photograph.
+- apparent age: The perceived age a person appears to be in an image, irrespective of their actual calendar age.
+- benchmark: A standardized dataset and evaluation suite used to quantitatively measure and compare the performance of different visual AI models.
+- biological age: The physiological maturity or aging state of a person's body and face, as opposed to pure calendar time.
+- capture: The physical event of taking a photograph, producing a camera exposure.
+- capture date: The calendar date on which a photograph was originally taken.
+- chronological age: The exact time elapsed between a person's birth and the capture date of a photo.
+- composite portrait: A synthesized face image created by combining visual features, ages, or viewpoints from multiple photos.
+- degradation: Image quality loss caused by physical damage, chemical decay, optical blur, noise, compression, or low resolution.
+- derivative: A secondary image or artifact produced by processing, cropping, enhancing, or transforming a primary source photograph.
+- detection: The computational task of finding and localizing face regions within an image.
+- embedding: A compact vector representation of a face encoding identity or facial features for comparison and recognition.
+- estimation: The algorithmic prediction of an unknown attribute, such as age, pose, or date, from visual evidence.
+- evaluation: The structured measurement of how well a method performs against targets, metrics, or ground truth.
+- face: An isolated or cropped image region containing a subject's facial features.
+- faithfulness: The degree to which an output image truthfully reflects confirmed historical or visual facts without inventing contradictory features.
+- false detail: Hallucinated or inaccurate visual information introduced by a generative model that contradicts the subject's true appearance.
+- film negative: A physical, inverted analogue film strip serving as the original photographic source prior to printing or scanning.
+- generation: The synthesis of new pixel content or whole portraits using deep generative models.
+- generative prior: The implicit statistical knowledge about natural human faces learned by a generative model from large datasets.
+- geometry: The spatial shape, landmark coordinates, and 3D surface contours of a face.
+- ground-truth image: A trusted, verified reference image used as an authoritative target to measure model accuracy.
+- hard negative: A photo of a different person that closely resembles the target subject, posing a challenging test for identity verification.
+- identity fidelity: How accurately a processed, restored, or re-aged face preserves the recognizable likeness of the specific person.
+- identity record: A database entry tracking a person's profile, known biographical dates, and linked reference images across the archive.
+- inferred detail: Visual elements reconstructed through contextual deduction or learned priors rather than direct observation in the source photo.
+- no subject evidence: A condition where an algorithm reconstructs or generates facial features without any supporting historical photos of that specific person.
+- observed detail: Visual information that is directly visible and measurable in the source photograph.
+- our proposal: The specific algorithm, pipeline, or methodology introduced by the author in this repository.
+- person: A unique real-world individual tracked across photos throughout their life.
+- personal adapter: A personalized, fine-tuned model module or weight set (such as a LoRA) specialized in rendering a specific subject's unique identity.
+- pixel fidelity: The degree to which the low-level pixel values of an output match the corresponding pixels in a target image.
+- population only: A modeling condition relying entirely on generic population-level statistics and priors without subject-specific reference data.
+- print: A physical photograph on paper, often bearing unique surface wear, fading, or chemical degradation.
+- prior distribution: The probability distribution over face shapes, appearances, or ages learned from a general training population before seeing specific evidence.
+- proof: Verifiable documentation, metadata, or visual evidence that establishes a claim about identity, date, or appearance.
+- re-ageing: The synthetic modification of a portrait to render the person as they appeared or would appear at a different age.
+- real degraded photos: Authentic historical images from the archive that exhibit natural wear and capture flaws rather than synthetic noise.
+- recognition: Identifying or verifying whether an unknown face in a photo corresponds to a known identity in the archive.
+- reference photo: A clear, reliable photograph used as an authoritative visual baseline for a person's identity and facial details.
+- restoration: The process of cleaning, repairing, and enhancing a damaged or low-quality photo to recover its underlying scene.
+- same capture: The condition where two images or crops originate from the exact same photographic exposure.
+- same subject: The condition asserting that two distinct face instances depict the exact same individual.
+- scan: A digital raster image produced by digitizing an analogue photographic print or negative.
+- scan date: The calendar date on which a physical photograph was digitized, distinct from when it was originally taken.
+- single image: An operational setting where a model must perform its task using only one input photograph without extra reference shots.
+- storage: The file or database system used to store photos, metadata, intermediate representations, and generated outputs.
+- super-resolution: The technique of upscaling a low-resolution face crop while recovering plausible high-frequency textural details.
+- synthesised detail: Novel visual details hallucinated by a generative model to make an image look plausible and sharp.
+- trait: An enduring physical facial attribute or landmark characteristic specific to an individual, such as bone structure or eye shape.
+- transferred detail: Visual features or textures transplanted directly from one photo of a subject into another image of that same subject.
+- unmeasured claim: An assertion or model output that lacks empirical validation, objective metric evaluation, or supporting evidence.
