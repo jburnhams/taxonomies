@@ -2,6 +2,13 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-07
+
+**Term intake for agent-design's judge design (branch `claude/project-thread-e0zn1l`).** Jonathan asked to run the taxonomy process on the additions in agent-design #26 (second models that judge) and in particular on completion gate. Three requests were filed (#101-#103) and answered.
+- `domains/agents/glossary.md`: `completion-gate` gains the alias "completion check" and a scope sentence (a gate here is a code check, never a wait for a person); non-breaking, label unchanged.
+- `domains/agents/backlog.md`: two open verification rows, acceptance criteria (#102) and grader validation (#103).
+- `domains/agents/requests.md`, `domains/agents/changelog.md`: outcomes and operations. For Jonathan: agent-design's 2026-10-23 "completion checks" decision row now disagrees with the glossary's prose word; its wording is yours to settle.
+
 ## 2026-12-03
 
 **The prompts domain is now `agents` (branch `claude/project-thread-vtwsas`).** Jonathan: "prompts should now be called agents" (J37), after the design (Keel, Forge, Lens) moved from `jburnhams/prompts` to `jburnhams/agent-design`; the domain covers both repos.
