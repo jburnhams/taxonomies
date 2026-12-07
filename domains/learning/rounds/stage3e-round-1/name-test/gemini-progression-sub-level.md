@@ -1,0 +1,1 @@
+A granular step or tier within a broader stage of a learning pathway, used to track incremental progress and skill mastery. It provides a more fine-grained measurement of a learner's advancement through a curriculum.
