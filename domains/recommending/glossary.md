@@ -780,3 +780,318 @@ use for it, a definition, an example and a near miss.
 - **Status**: approved
 - **Warrant**: rest 59 / 28
 - **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
+
+## Stage 2 (elearning): whose call (`owner`)
+
+### curriculum call (`curriculum-call`)
+
+- **Definition**: Curriculum call is a value of whose call for an elearning decision made by the curriculum service from the learner model and the skill graph.
+- **Scope**: Includes what is eligible, mastery, desirability, the learning zone, reviews due and steps of difficulty. Excludes which eligible activity is offered (`recommender-call`).
+- **Aliases**: curriculum, curriculum side
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), who owns what: the curriculum service row.
+- **Near miss**: A target success band: set by the curriculum, though the recommender reads it, so `curriculum-call`.
+- **Kind**: role
+- **Facet**: `owner`
+- **Status**: candidate
+- **Warrant**: curriculum service 70 / 40
+- **History**: 2026-12-07 added (stage 2 started).
+
+### recommender call (`recommender-call`)
+
+- **Definition**: Recommender call is a value of whose call for an elearning decision made by the recommender's models and policy among activities already eligible.
+- **Scope**: Includes predicting willingness and first-try success, the pick, the choice screen's options and order, exploration, the random share and logging. Excludes what may be offered at all (`curriculum-call`).
+- **Aliases**: recommender, engine side
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), who owns what: the recommender row.
+- **Near miss**: A frustration break after three misses whatever the scores say: written in advance, so `fixed-safeguard`.
+- **Kind**: role
+- **Facet**: `owner`
+- **Status**: candidate
+- **Warrant**: recommender 266 / 72
+- **History**: 2026-12-07 added (stage 2 started).
+
+### learner call (`learner-call`)
+
+- **Definition**: Learner call is a value of whose call for an elearning decision the child makes at the moment.
+- **Scope**: Includes picking from a choice screen, refusing an offered activity, stopping, taking an offered break and rating a round.
+- **Aliases**: child's call, learner's choice
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), the choice screen and the none option.
+- **Near miss**: A grown-up choosing for the child: `grown-up-call`.
+- **Kind**: role
+- **Facet**: `owner`
+- **Status**: candidate
+- **Warrant**: learner 157 / 45; child 310 / 90
+- **History**: 2026-12-07 added (stage 2 started).
+
+### grown-up call (`grown-up-call`)
+
+- **Definition**: Grown-up call is a value of whose call for an elearning decision a parent or teacher makes, through a setting or an override.
+- **Scope**: Includes session length, how often a choice is offered, switching adaptive choice off, saying a child can already do a skill, and overriding a chosen round.
+- **Aliases**: parent's setting, teacher's override
+- **Example**: [learning-research design/flashtap-changes.md](https://github.com/jburnhams/learning-research/blob/main/design/flashtap-changes.md), S3 and S4.
+- **Near miss**: A limit no one can change at run time: `fixed-safeguard`.
+- **Kind**: role
+- **Facet**: `owner`
+- **Status**: candidate
+- **Warrant**: grown-up 4 / 4; setting 67 / 41
+- **History**: 2026-12-07 added (stage 2 started).
+
+### fixed safeguard (`fixed-safeguard`)
+
+- **Definition**: Fixed safeguard is a value of whose call for an elearning rule written in advance that no model and no person changes while the engine runs.
+- **Scope**: Includes rest always eligible, no autoplay, no reward counting minutes, features never used for a child, and the break after repeated misses. Changed only by a reviewed design change.
+- **Aliases**: safeguard, hard rule
+- **Example**: [rec-children-safeguards.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/rec-children-safeguards.md), the children's rules.
+- **Near miss**: A grown-up's session cap: a setting someone changes, so `grown-up-call`.
+- **Kind**: role
+- **Facet**: `owner`
+- **Status**: candidate
+- **Warrant**: safeguard 20 / 6
+- **History**: 2026-12-07 added (stage 2 started).
+
+## Stage 2 (elearning): when it changes (`cadence`)
+
+### each answer (`per-answer`)
+
+- **Definition**: Each answer is a value of when it changes for something worked out again during a session, after an answer or before each decision.
+- **Scope**: Includes mastery estimates, session state, the eligible set, the pick, a child's refusal and an override.
+- **Aliases**: per event, per decision, in session
+- **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/engine.md), D24: state changes per event.
+- **Near miss**: A model's weights used at each decision but refitted only at night: `overnight`.
+- **Kind**: property
+- **Facet**: `cadence`
+- **Status**: candidate
+- **Warrant**: per event 6 / 5; per answer 5 / 4
+- **History**: 2026-12-07 added (stage 2 started).
+
+### each session (`per-session`)
+
+- **Definition**: Each session is a value of when it changes for something set when a session starts or ends and held through that session.
+- **Scope**: Includes a grown-up's settings snapshotted at the start, a summary after a session and a refit run at a session's end.
+- **Aliases**: per session, session start
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), F6.
+- **Near miss**: Settings changed overnight by the nightly job: `overnight`.
+- **Kind**: property
+- **Facet**: `cadence`
+- **Status**: candidate
+- **Warrant**: per session 11 / 10
+- **History**: 2026-12-07 added (stage 2 started).
+
+### overnight (`overnight`)
+
+- **Definition**: Overnight is a value of when it changes for something changed by the nightly job and held through the next day.
+- **Scope**: Includes refitting the outcome models and the preference vector, the Thompson posterior, and replanning the learning zone and desirability.
+- **Aliases**: nightly, refit, daily
+- **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/engine.md), D24: parameters change overnight.
+- **Near miss**: A refit after each session: `per-session`.
+- **Kind**: property
+- **Facet**: `cadence`
+- **Status**: candidate
+- **Warrant**: overnight 20 / 5; nightly 3 / 2
+- **History**: 2026-12-07 added (stage 2 started).
+
+### on review (`on-review`)
+
+- **Definition**: On review is a value of when it changes for something changed only when a person reviews and changes the design, the code or a rubric.
+- **Scope**: Includes safeguards, the desirability weight, the random share's size and evidence-counting rules. A rule is classified by when the rule changes, not by each time it fires.
+- **Aliases**: by design, reviewed change
+- **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/engine.md), D16: a change to lambda is a reviewed decision.
+- **Near miss**: Thresholds of the in-session move rules, replanned each night: `overnight`.
+- **Kind**: property
+- **Facet**: `cadence`
+- **Status**: candidate
+- **Warrant**: review 318 / 40 (all senses)
+- **History**: 2026-12-07 added (stage 2 started).
+
+## Stage 2 (elearning) terms
+
+### curriculum service (`curriculum-service`)
+
+- **Definition**: Curriculum service is a part of an elearning system that decides what a learner may do next and how much it is worth, from the learner model and the skill graph.
+- **Scope**: Includes eligibility, mastery, desirability and the learning zone. Its words (skill, mastery, learner model) belong to `learning`.
+- **Aliases**: curriculum engine, learner side
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), who owns what.
+- **Near miss**: Desirability provider: any source of desirability, for media too; the curriculum service is the elearning one.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: curriculum service 70 / 40
+- **History**: 2026-12-07 added (stage 2 started).
+
+### activity generator (`activity-generator`)
+
+- **Definition**: Activity generator is a part of an elearning system that turns templates into concrete, playable activities for one decision.
+- **Scope**: Includes setting parameters, steps and seeds; Flashtap's round templates. Excludes deciding which are eligible.
+- **Aliases**: generator, round maker
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), who owns what: Flashtap row.
+- **Near miss**: `learning:item-template`: the template itself, not what makes activities from it.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: generator 24 / 13
+- **History**: 2026-12-07 added (stage 2 started).
+
+### learning zone (`learning-zone`)
+
+- **Definition**: Learning zone is a part of the skill graph the night's plan opens for a learner: the open skills, their step-up and step-back targets with the rules that open them, and the reviews due.
+- **Scope**: Includes ZPDES's zone of proximal development as an expert graph. Its shape changes overnight; moves inside it happen per answer.
+- **Aliases**: zone, night's plan, ZPD
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), F9.
+- **Near miss**: Eligible set: the candidates allowed at one decision, drawn from inside the zone.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: zone 19 / 5
+- **History**: 2026-12-07 added (stage 2 started).
+
+### open skill (`open-skill`)
+
+- **Definition**: Open skill is a skill in a learner's learning zone that is being worked on and not yet independent.
+- **Scope**: Includes the one or two per strand the night's plan opens, up to a cap.
+- **Aliases**: skill in play, active skill
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), F9; learning-research E3.
+- **Near miss**: `learning:pacing-gate`: keeps a later band closed; it does not choose which skills are open.
+- **Kind**: role
+- **Status**: candidate
+- **Warrant**: open skill 6 / 2
+- **History**: 2026-12-07 added (stage 2 started).
+
+### move rule (`move-rule`)
+
+- **Definition**: Move rule is a rule fixed in the night's plan that moves a learner up, back or across tracks within a session after their answers.
+- **Scope**: Includes "three first-try successes in a row at the top step: step up" and "two misses after the easy step: step back".
+- **Aliases**: step-up rule, step-back rule, in-session rule
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), F9.
+- **Near miss**: `learning:difficulty-step`: a setting of a template, which a move rule may change.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: step up 2 / 1; step back 3 / 1
+- **History**: 2026-12-07 added (stage 2 started).
+
+### willingness (`willingness`)
+
+- **Definition**: Willingness is a property of an offer: the predicted chance that a learner accepts and starts an offered activity now.
+- **Scope**: Includes P(accept) for a child. A prediction from behaviour, never a claim about the learner's feelings.
+- **Aliases**: P(accept), acceptance chance
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), the loop step 2.
+- **Near miss**: `learning:engagement`: what a learner does and feels while learning, not a chance of starting.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: willingness 29 / 12
+- **History**: 2026-12-07 added (stage 2 started).
+
+### first-try success (`first-try-success`)
+
+- **Definition**: First-try success is a property of an offer: the predicted chance that a learner's first answer to an offered activity is right.
+- **Scope**: Includes P(first-try correct), a separate model from mastery and from willingness.
+- **Aliases**: P(first-try correct), success chance
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), F2.
+- **Near miss**: `learning:mastery-threshold`: the knowledge level at which a skill counts as known, not a chance on one activity.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: first-try 38 / 24
+- **History**: 2026-12-07 added (stage 2 started).
+
+### refusal (`refusal`)
+
+- **Definition**: Refusal is a learner's declining of an activity that was offered to them.
+- **Scope**: Includes saying no to an assigned round and choosing none on a choice screen. Counts as an outcome of the offer.
+- **Aliases**: decline, no, none chosen
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), D1 record with "none".
+- **Near miss**: Examination: whether the activity was looked at; a refusal follows an examination.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: refus 18 / 8
+- **History**: 2026-12-07 added (stage 2 started).
+
+### readiness potential (`readiness-potential`)
+
+- **Definition**: Readiness potential is a score the curriculum builds by hand for a learner's state, used to credit an activity for what it does to the next state.
+- **Scope**: Includes Φ in the term γE[Φ(s′)] − Φ(s). Built by the domain, not learned.
+- **Aliases**: Φ, readiness
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), the loop step 3.
+- **Near miss**: State value: the same kind of quantity, but learned from data.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: readiness 15 / 9; potential 45 / 13
+- **History**: 2026-12-07 added (stage 2 started).
+
+### recovery activity (`recovery-activity`)
+
+- **Definition**: Recovery activity is an easy, familiar activity offered after misses so that the next target activity is more likely to be played and passed.
+- **Scope**: Includes "an easy familiar game after two misses". Credited only through readiness potential, never with its own bonus.
+- **Aliases**: recovery round, easy win
+- **Example**: [rec-instrumental-value.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/rec-instrumental-value.md).
+- **Near miss**: A breather (Flashtap): a round a step easier mixed into any run on a schedule, not after misses.
+- **Kind**: role
+- **Status**: candidate
+- **Warrant**: recovery 34 / 10; easy familiar 9 / 5
+- **History**: 2026-12-07 added (stage 2 started).
+
+### choice screen (`choice-screen`)
+
+- **Definition**: Choice screen is a screen offering a child two or three activities to pick from.
+- **Scope**: Includes Flashtap's choice of two. Options differ by mechanic or theme, never by difficulty.
+- **Aliases**: choice of two, game choice
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), slate mode.
+- **Near miss**: Slate: any set shown together; a choice screen is the elearning one a child picks from.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: choice screen 5 / 3
+- **History**: 2026-12-07 added (stage 2 started).
+
+### fixed-order fallback (`fixed-order-fallback`)
+
+- **Definition**: Fixed-order fallback is a policy that serves the curriculum's fixed order when adaptive choice is switched off, and still makes a valid session.
+- **Scope**: Includes learning-research S3's grown-up setting. Uses no profile of the learner.
+- **Aliases**: non-profiling fallback, fixed order
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), F5.
+- **Near miss**: Behaviour policy: whatever policy logged the data, adaptive or not.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: fallback 10 / 5; fixed order 4 / 3
+- **History**: 2026-12-07 added (stage 2 started).
+
+### learning progress (`learning-progress`)
+
+- **Definition**: Learning progress is a measure: the change in a learner's success rate on an activity between their earlier and latest attempts.
+- **Scope**: Includes ZPDES's reward over a window of d attempts. Zero for an activity mastered or impossible.
+- **Aliases**: progress reward, LP
+- **Example**: [rec-elearning.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/rec-elearning.md), ZPDES.
+- **Near miss**: Learning gain: a difference between tests, not between recent attempts.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning progress 10 / 4
+- **History**: 2026-12-07 added (stage 2 started).
+
+### next-session check (`next-session-check`)
+
+- **Definition**: Next-session check is a measure of an elearning policy by the learner's first-try accuracy, in the next session, on forms they did not practise.
+- **Scope**: Includes learning-research's E8 headline metric. The policy never computes it.
+- **Aliases**: next-session first-try accuracy, E8 metric
+- **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), F1.
+- **Near miss**: Reward: what a policy is trained to raise; this judges it from outside.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: next-session 37 / 19
+- **History**: 2026-12-07 added (stage 2 started).
+
+### model snapshot (`model-snapshot`)
+
+- **Definition**: Model snapshot is a versioned set of model parameters and plans written by the nightly job and read at decision time.
+- **Scope**: Includes the outcome models, preference vectors, Thompson posterior and the learning zone. Every decision logs its version.
+- **Aliases**: snapshot, nightly snapshot
+- **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/engine.md), D24.
+- **Near miss**: A session's settings snapshot (Flashtap `Config`): taken at a session's start, not by the nightly job.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: snapshot 23 / 7
+- **History**: 2026-12-07 added (stage 2 started).
+
+### session state (`session-state`)
+
+- **Definition**: Session state is a record of what has happened so far in the current session, read when each decision is made.
+- **Scope**: Includes answers, recent misses and refusals, time in session and what has been shown.
+- **Aliases**: in-session state, request-time state
+- **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/engine.md), D24.
+- **Near miss**: `learning:learner-state`: what the learner knows, kept across sessions.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: session state 4 / 3
+- **History**: 2026-12-07 added (stage 2 started).

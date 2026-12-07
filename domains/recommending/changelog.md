@@ -1,5 +1,13 @@
 # Recommending taxonomy: changelog
 
+## 2026-12-07
+
+**Start stage 2 (elearning): frame, facets, candidate glossary and round 1 kit (branch `claude/recommending-stage-2`).** Jonathan asked for taxonomy stage 2 before the central engine is built.
+- `scope.md`: stage 2 in progress; competency questions 14-20.
+- `facets.md`: two candidate facets for elearning decisions, `owner` (whose call: curriculum, recommender, learner, grown-up, fixed safeguard) and `cadence` (when it changes: each answer, each session, overnight, on review), from recommending-research's ownership table and the two-speed design (D24).
+- `glossary.md`: 25 `candidate` entries: 9 facet values and 16 terms (`curriculum-service`, `activity-generator`, `learning-zone`, `open-skill`, `move-rule`, `willingness`, `first-try-success`, `refusal`, `readiness-potential`, `recovery-activity`, `choice-screen`, `fixed-order-fallback`, `learning-progress`, `next-session-check`, `model-snapshot`, `session-state`). Examples link recommending-research at `682ac3f`; counts over its `*.md` at that commit. `check_domain.py`: 86 terms, only the three known T3 plurals.
+- `rounds/stage2-round-1/` **new**: 37 items written from recommending-research's designs, learning-research's Flashtap changes and Flashtap's docs (shuffled, seed 2207), the drafting key `key.csv`, `make_prompts.py` (seeds 221-223) and three rater prompts.
+
 ## 2026-11-30
 
 **Adopt stage 1 (branch `claude/project-thread-118554`).** Jonathan chose to adopt on 2026-11-30.
