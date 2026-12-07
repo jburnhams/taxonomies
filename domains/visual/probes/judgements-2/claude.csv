@@ -1,0 +1,11 @@
+id,faithful,plain,ambiguous,rewrite,note
+w03,yes,yes,2,"[NIST identification / Results] Across developers, the median error is 0.261 on border photos taken ten or more years apart, against 0.022 for visa/border photos.","Numbers match; ""median developer's error"" reads slightly as one developer rather than the median across developers; the passage never names the error metric, so the task takes a moment to place."
+w06,yes,yes,1,,Matches the passage; the age-dating task and the crop-size dependence are clear.
+w07,yes,yes,1,,"Matches; AdaFace is the lower score here, which the draft reports correctly."
+w10,yes,yes,1,,Near-verbatim restatement of the limit.
+w04,yes,yes,1,,"""Ranks the right person first"" fairly renders rank-1 identification; surveillance-to-single setting is described correctly."
+w05,yes,yes,1,,"FID values and the missing identity metric on real data are correct; omits ""best on all three"" but that is not required for the point."
+w02,yes,yes,1,,"Eye distance correctly stands in for IOD, and years for MAE; example values match."
+w08,no,yes,2,"[Burst super-resolution / Results] Fusing the burst by average pooling scores 35.45 on synthetic bursts, below using a single image.","""Averaging the frames"" turns average-pool fusion into raw frame averaging, and the dB unit is not in the passage."
+w01,yes,yes,1,,"Rounded values (2.379, 2.434, 2.748, 2.228) are faithful; it reads a little like a list, but acceptably so."
+w09,yes,yes,2,"[NIST age evaluation / For us] Repeat NIST's age error by eye distance on our verified faces, measuring the distance between the eyes in the original scan.","""Bins taken from the original scans"" could be read as bin edges coming from the scans; the passage means the eye distance is measured on the original scan rather than on a crop."

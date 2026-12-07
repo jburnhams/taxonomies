@@ -1,0 +1,9 @@
+raters: claude, openai, gemini; items compared: 10
+
+| Facet | Unanimous | Fleiss' kappa | claude-openai | claude-gemini | openai-gemini |
+|---|---|---|---|---|---|
+| task | 100% | 1.00 | 1.00 | 1.00 | 1.00 |
+| grounding | 100% | 1.00 | 1.00 | 1.00 | 1.00 |
+| evidence | 100% | 1.00 | 1.00 | 1.00 | 1.00 |
+
+Not unanimous (claude / openai / gemini); majority value, or SPLIT when none (M5):

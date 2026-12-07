@@ -1,5 +1,44 @@
 # Visual taxonomy: changelog
 
+## 2026-12-07
+
+**Stage 1 adopted: probe rounds, two last label fixes, all 54 entries `approved` (branch
+`claude/visual-stage1-adopt`).** Jonathan asked to continue and agreed the probe round and paid Gemini calls.
+- `probes/`, `rounds/round-3/`, `rounds/round-4/` **new**: probe items fill `detection`, `same-capture`,
+  `population-only`, `real-photos` and `theory` to at least five each; name tests.
+- `glossary.md`: relabel `theory` "proof" → "mathematical proof" (ID kept); **new** `face-observation`
+  (competency question 10); `Matches` lines for words shared with `voice`, `agents` and `recommending`, and the
+  `prompts:` references renamed to `agents:`; `benchmark` scope says why synthetic degradations are not split off.
+  Every entry `approved` (G1; Jonathan can veto).
+- `facets.md`, `scope.md`: status `in use`.
+
+**Ending conditions**
+- **T1-T6**: clean but for one T3 flag, the plural in "real degraded photos", kept on purpose (label choice 8).
+- **T7, T8**: round 2 (Fleiss' κ 0.87 / 0.77 / 0.91; no item without a majority). The two scope notes written after
+  round 2 (`same-subject` for identity-conditioned generators, `same-capture` for ground truths) have not had a
+  held-out agreement round of their own.
+- **T9**: round 2 50 of 53; the three that failed were relabelled or tightened and retested in round 3.
+- **T10**, competency questions:
+  1. `task`: `recognition`, `estimation`, `restoration`, `generation`.
+  2. `grounding`: `single-image` keeps to the input, `same-subject` uses other photos; content no photo shows is a
+     `synthesised-detail`.
+  3. `evidence`: `real-photos`, `benchmark`, `account` (claimed). **Partly answered**: synthetic degradations and
+     celebrity or web benchmarks are both `benchmark`, because papers usually report them in one table.
+  4. `restoration` (alias enhancement), `super-resolution` (narrower); "reconstruction" is split into `restoration`,
+     `3d-fit` and `composite-portrait`.
+  5. `observed-detail`, `transferred-detail`, `inferred-detail`, `synthesised-detail`.
+  6. `reference-photo`, `ground-truth-image`; `voice:reference-clip` and `voice:hidden-reference` by `Matches`.
+  7. `chronological-age`, `apparent-age`, `biological-age`.
+  8. `identity-fidelity` (AdaFace), `pixel-fidelity` (PSNR, SSIM, LPIPS, DISTS), `faithfulness` (masks and trait audit).
+  9. `hallucination` is an alias of "false detail" and "unsupported detail" of "synthesised detail".
+  10. `face`, `face-observation`, `person`, `identity-record`.
+  11. `capture`, `scan`, `print`, `derivative`.
+  12. `3d-face-model`: methods that use one are `geometry` or work in its frame.
+  13. The `Matches` lines: related on `evaluation`, `benchmark`, `proposal`, `reference-photo`, `ground-truth-image`
+      and `real-photos`; only the word on `generation`, `person` (`agents`) and `capture`.
+- **T11**: the raters' "unsure" notes weigh two listed values against each other and none asks for a missing one; no
+  facet was added, split or merged.
+
 ## 2026-11-30
 
 **Round 2 results (branch `claude/project-thread-8papnr`).** Same three raters on the 50 held-out items. J23 passes:

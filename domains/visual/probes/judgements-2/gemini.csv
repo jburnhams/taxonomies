@@ -1,0 +1,11 @@
+id,faithful,plain,ambiguous,rewrite,note
+w03,yes,yes,1,,
+w06,yes,yes,1,,
+w07,yes,yes,2,,Scores do not explicitly state whether the metric is age prediction error or cross-age face verification accuracy.
+w10,yes,yes,1,,
+w04,yes,yes,1,,
+w05,yes,yes,1,,
+w02,yes,yes,1,,
+w08,yes,yes,1,,
+w01,yes,yes,1,,
+w09,yes,yes,1,,

@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "A single instance of a detected face within a specific photo, capturing its location, visual features, or attributes. It represents an individual visual data point before or alongside identity classification.",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 82,
+    "candidatesTokenCount": 35,
+    "totalTokenCount": 531,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 82
+      }
+    ],
+    "thoughtsTokenCount": 414,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "Zf8Wa8GCLrejvdIP-ZickA0"
+}
