@@ -3,12 +3,12 @@
 **In one line**: the new label passes every rule fixed in [`preregistration.md`](./preregistration.md) before any
 reader saw it. Alone, all three families read `progression sub-level` as a finer step inside a level, and shown with
 `progression level` all three put the sub-level inside the level; in stage 3d both counted readers had put
-`progression band` above it. With the renamed definitions in view, GEMINI_LINE. The label changes; the ID
+`progression band` above it. With the renamed definitions in view, all three families again matched the intended term on all 25 items. The label changes; the ID
 `progression-band` stays (G4) and `progression band` becomes an alias. The evidence is checked by
 `python3 tools/check_round.py domains/learning/rounds/stage3e-round-1`; the name-test scores are the drafting agent's
 judgements against key ideas written first, and the guesses are stored so they can be re-scored.
 
-**T9 clear: 3/3** single-label readings, and **3/3** contrastive readings.
+**T9 clear: 6/6** single-label readings (`progression sub-level` 3/3, `pacing gate` 3/3), and **3/3** contrastive readings.
 
 ## How it was run, and what was rerun
 
@@ -31,9 +31,10 @@ instruction. The Claude CLI ran with `--setting-sources ''`. The Codex CLI still
 | Claude: name tests | `2.1.335 (Claude Code)` through `tools/run_rater.py` | `claude-sonnet-5-5` | unset (CLI default) | 2026-12-03 13:24 |
 | OpenAI: name tests | `codex-cli 0.172.0` through `tools/run_rater.py` | `gpt-6.2-sol` | none (reported by the CLI) | 2026-12-03 13:24 |
 | Gemini: name tests | Google AI Studio generateContent `v1beta` through `tools/run_rater.py` | `gemini-3.8-flash` | default | 2026-12-03 13:24, paid key (Jonathan's permission, 2026-12-03) |
+| All three: `pacing gate` name test | as for the 25-item check | as for the 25-item check | as above | 2026-12-07 18:30 (Gemini on the paid key) |
 | Claude: 25-item check | `2.1.337 (Claude Code)` | `claude-sonnet-5-5` | unset (CLI default) | 2026-12-07 07:29 |
 | OpenAI: 25-item check | `codex-cli 0.174.0` | `gpt-6.2-sol` | none (reported by the CLI) | 2026-12-07 07:29 |
-| Gemini: 25-item check | Google AI Studio generateContent `v1beta` | `gemini-3.8-flash` | default | GEMINI_RUN |
+| Gemini: 25-item check | Google AI Studio generateContent `v1beta` | `gemini-3.8-flash` | default | 2026-12-07 18:30, paid key (Jonathan's permission, 2026-12-07; the free key timed out at 07:29) |
 
 ## Name test (T9), no definitions shown
 
@@ -47,6 +48,10 @@ progression level*.
 | Gemini | "A granular step or tier within a broader stage of a learning pathway, used to track incremental progress and skill mastery." | clear |
 
 Stage 3d, for `progression band`: Claude partial, OpenAI missed.
+
+`pacing gate` keeps its label but its definition's wording changed, so it was name-tested again (M8) on 2026-12-07,
+against *a checkpoint that holds a learner back until a condition is met*: Claude, OpenAI and Gemini all clear. This
+reading was added after the pre-registration, which only used `pacing gate` in the contrastive set.
 
 ## Contrastive name test
 
@@ -67,7 +72,7 @@ order shuffled per reader (seeds 911 to 913). Not a T8 round: the five terms are
 
 | Sample | Unanimous | Fleiss' κ (3 families) | Matching the intended term |
 |---|---|---|---|
-| 25 items | KAPPA_ROW |
+| 25 items | 25/25 | 1.00 | Claude 25/25, OpenAI 25/25, Gemini 25/25 |
 
 The word-overlap check finds copying; it cannot show that an item does not cue its term in other words.
 
@@ -75,7 +80,7 @@ The word-overlap check finds copying; it cannot show that an item does not cue i
 
 1. Single-label name test: 3/3 clear. **Pass.**
 2. Contrastive: 3/3 place the sub-level inside the level. **Pass.**
-3. Classification retest: CLASSIFY_LINE
+3. Classification retest: 25/25 for every reader, unanimous 25/25, κ 1.00. **Pass.**
 4. Word overlap and `tools/check_round.py`: pass.
 
 So `progression-band` is relabelled `progression sub-level` (approved, as before). `pacing-gate`'s definition now says

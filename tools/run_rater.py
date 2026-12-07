@@ -256,7 +256,7 @@ def cmd_api(args: argparse.Namespace) -> int:
         },
         "system_prompt_caveat": "No system instruction was sent; the model's own training is the only thing behind the prompt.",
         "deviations": [],
-        "credential": ("GEMINI_API_KEY (paid; used with the owner's permission, 2026-12-03; a direct call, so not in "
+        "credential": ("GEMINI_API_KEY (paid; used with the owner's permission; a direct call, so not in "
                        "strata-models' spend ledger)" if args.paid else "GEMINI_FREE_API_KEY (free tier; the paid key was not used)"),
         "prompt_file": args.prompt,
         "prompt_sha256": sha256(prompt),

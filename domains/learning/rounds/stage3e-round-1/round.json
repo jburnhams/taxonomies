@@ -82,9 +82,41 @@
           "why": "a granular step or tier within a broader stage",
           "rubric_blind": true
         }
-      ],
-      "disposition": "relabel",
-      "disposition_note": "Pass rule 1 (preregistration.md): all three families clear, so the label changes from `progression band` to `progression sub-level`; the ID `progression-band` stays (G4) and the old label is an alias."
+      ]
+    },
+    {
+      "label": "pacing gate",
+      "term": "pacing-gate",
+      "key_idea": "a checkpoint that holds a learner back until a condition is met",
+      "readers": [
+        {
+          "run": "runs/t9-claude-pacing-gate.json",
+          "prompt": "name-test/prompt-pacing-gate.md",
+          "answers": "name-test/claude-pacing-gate.md",
+          "guess": "A pacing gate is most likely a checkpoint in a curriculum or adaptive learning app that controls when a learner can move on to the next unit, based on a condition such as elapsed time, a release date, or demonstrated progress. It keeps learners from racing ahead of (or beyond) the intended schedule.",
+          "score": "clear",
+          "why": "a checkpoint that controls when a learner can move on, on a condition",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-pacing-gate.json",
+          "prompt": "name-test/prompt-pacing-gate.md",
+          "answers": "name-test/openai-pacing-gate.md",
+          "guess": "A checkpoint that controls when a learner can move on to the next lesson or unit, based on timing or demonstrated readiness.",
+          "score": "clear",
+          "why": "a checkpoint that controls when a learner can move on",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-gemini-pacing-gate.json",
+          "prompt": "name-test/prompt-pacing-gate.md",
+          "answers": "name-test/gemini-pacing-gate.md",
+          "guess": "A pacing gate is a checkpoint or restriction in a learning system that prevents a student from advancing to the next piece of content until a specific condition is met, such as demonstrating mastery or waiting for a scheduled release date. It ensures learners do not move through the curriculum too quickly.",
+          "score": "clear",
+          "why": "a checkpoint that prevents advancing until a condition is met",
+          "rubric_blind": true
+        }
+      ]
     }
   ],
   "contrastive": [
@@ -123,9 +155,11 @@
           "why": "a sub-level is nested inside a level, a finer-grained division",
           "rubric_blind": true
         }
-      ],
-      "disposition": "pass",
-      "disposition_note": "Pass rule 2: every family places the sub-level inside the level; in stage 3d both counted readers put `progression band` above the level."
+      ]
     }
-  ]
+  ],
+  "term_versions": {
+    "pacing-gate": "537eb165ff3fc71e",
+    "progression-band": "44177534432deabd"
+  }
 }
