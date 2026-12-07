@@ -100,7 +100,7 @@ One sorter classified `t01`-`t12` with the facet names and value notes only. All
 ## Stage 2 (elearning): owner and cadence
 
 Two sorting questions for elearning decisions, rules and behaviours, where the engine meets the `learning` domain
-(scope CQ14 and CQ15). Status: `candidate`, 2026-12-07. They come from recommending-research's ownership table
+(scope CQ14 and CQ15). Status: in use since 2026-12-07 (subject to Jonathan's veto); `cadence` is the weaker (κ 0.72 on quoted items). They come from recommending-research's ownership table
 (`design/flashtap-next-activity.md`, who owns what) and the two-speed design (`design/engine.md` D24, Jonathan's
 overnight and query-time split, 2026-11-30). Set A still sorts every source and finding; these sort only the
 elearning use's decisions.

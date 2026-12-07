@@ -30,7 +30,7 @@ Built with the method in [`design/process.md`](../../design/process.md) (version
   recommending-research and Flashtap. Where they conflict, Jonathan's reading wins.
 - **Owner**: Jonathan. Agents approve changes that pass T1-T6 with a logged reason; Jonathan reviews
   [`changelog.md`](./changelog.md) and can veto (J8, spec G1).
-- **Status**: `in use`, 2026-11-30 (stage 1 adopted by Jonathan). Steps 0 to 11 done: facet set A ([`facets.md`](./facets.md)), 61 approved entries ([`glossary.md`](./glossary.md)), rounds 1-4 ([`rounds/`](./rounds/)). Stage 2 (elearning) in progress since 2026-12-07; stage 3 (media) not started.
+- **Status**: `in use`, 2026-11-30 (stage 1 adopted by Jonathan). Steps 0 to 11 done: facet set A ([`facets.md`](./facets.md)), 61 approved entries ([`glossary.md`](./glossary.md)), rounds 1-4 ([`rounds/`](./rounds/)). Stage 2 (elearning) in use since 2026-12-07, subject to veto; stage 3 (media) not started.
 
 ## Step 0: start, and reuse
 
@@ -55,7 +55,7 @@ Built with the method in [`design/process.md`](../../design/process.md) (version
 | Stage | Covers | Status |
 |---|---|---|
 | 1. Kernel | the words every part uses (activity, item, person, observation, exposure, evidence, outcome, desirability, utility, policy, slate, exploration, propensity, ...) and the sorting questions | in use since 2026-11-30 |
-| 2. Elearning | where the engine meets the `learning` domain: activity kinds, the curriculum service's desirability, instrumental value, recovery and rest, assigned versus chosen | in progress since 2026-12-07: facets `owner` and `cadence`, 25 candidate entries, round 1 |
+| 2. Elearning | where the engine meets the `learning` domain: activity kinds, the curriculum service's desirability, instrumental value, recovery and rest, assigned versus chosen | in use since 2026-12-07: facets `owner` and `cadence`, 25 entries (Jonathan can veto) |
 | 3. Media | video and audiobook words: work, edition, recording, surface, row, autoplay, resumption | not started |
 
 ## Competency questions (stage 1)

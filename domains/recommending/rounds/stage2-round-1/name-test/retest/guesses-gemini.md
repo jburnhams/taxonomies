@@ -1,0 +1,6 @@
+- skill zone: The specific developmental range or subject area of competencies currently targeted for activity selection, akin to a zone of proximal development.
+- learner's call: A decision where the child directly chooses which activity to engage with next.
+- design change: An alteration to the system's pedagogical framing, interface, or recommendation mechanics made by the platform creators.
+- curriculum's call: A decision where a predetermined educational sequence or syllabus rule dictates the required next activity.
+- grown-up's call: A decision where an adult, such as a parent or teacher, manually specifies or overrides what the child does next.
+- recommender's call: A decision where the algorithmic recommendation engine autonomously determines the next activity based on learner data.

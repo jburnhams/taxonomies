@@ -2,6 +2,11 @@
 
 ## 2026-12-07
 
+**Adopt stage 2 after rounds 1-2 (branch `claude/recommending-stage-2`).**
+- `rounds/stage2-round-1/results.md`, `rounds/stage2-round-2/` **new**: round 1 (written items) `owner` κ 0.98, `cadence` 0.90; round 2 (37 quoted sentences) 0.90 and 0.72, with three three-way splits. Name test 23 of 25 (92%) after relabels. Every value has five items across the two rounds. Rounds have no `round.json` manifest (M10 is proposed), so `check_round.py` skips them; run records are in `runs/`.
+- **rename** (labels only, IDs kept, before any repo used them): "curriculum call", "recommender call", "learner call", "grown-up call" to possessives; "on review" to **design change**; "learning zone" to **skill zone**.
+- **adopt** stage 2 (step 10, spec G1 / J8, subject to Jonathan's veto): the 25 entries are `approved`.
+
 **Start stage 2 (elearning): frame, facets, candidate glossary and round 1 kit (branch `claude/recommending-stage-2`).** Jonathan asked for taxonomy stage 2 before the central engine is built.
 - `scope.md`: stage 2 in progress; competency questions 14-20.
 - `facets.md`: two candidate facets for elearning decisions, `owner` (whose call: curriculum, recommender, learner, grown-up, fixed safeguard) and `cadence` (when it changes: each answer, each session, overnight, on review), from recommending-research's ownership table and the two-speed design (D24).

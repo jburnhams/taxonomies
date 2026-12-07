@@ -1,0 +1,38 @@
+id,owner,cadence,note
+q01,curriculum-call,per-answer,The recent answers determine whether to skip the lowest step
+q02,recommender-call,per-answer,
+q03,fixed-safeguard,on-review,
+q04,fixed-safeguard,on-review,
+q05,fixed-safeguard,on-review,unsure the first action is writing a privacy note
+q06,grown-up-call,per-session,
+q07,fixed-safeguard,on-review,The rule defines what counts as one decision
+q08,recommender-call,on-review,The training rule limits comparisons to the options shown
+q09,fixed-safeguard,on-review,
+q10,fixed-safeguard,on-review,
+q11,grown-up-call,per-session,
+q12,recommender-call,per-answer,
+q13,learner-call,per-answer,The child chooses between two activities
+q14,recommender-call,per-answer,
+q15,fixed-safeguard,on-review,
+q16,recommender-call,per-session,The engine scores once when planning the session
+q17,grown-up-call,per-answer,unsure the reset follows the next sync
+q18,recommender-call,per-answer,unsure the item describes displaying a running score
+q19,curriculum-call,overnight,The numbers are the move rule thresholds
+q20,recommender-call,on-review,The item specifies the size of the random share
+q21,curriculum-call,per-answer,
+q22,fixed-safeguard,on-review,
+q23,recommender-call,overnight,The per-kind preference is refitted overnight
+q24,curriculum-call,overnight,The review schedule determines which known skills return
+q25,curriculum-call,overnight,
+q26,recommender-call,overnight,unsure the snapshot combines curriculum and recommender outputs
+q27,fixed-safeguard,on-review,
+q28,fixed-safeguard,on-review,unsure the missing pick is a player design constraint
+q29,curriculum-call,overnight,The open skills define the learner's zone
+q30,recommender-call,per-answer,The engine chooses the two options first
+q31,learner-call,per-answer,The child can rate the answer or skip
+q32,fixed-safeguard,on-review,
+q33,curriculum-call,per-answer,
+q34,recommender-call,per-answer,
+q35,fixed-safeguard,on-review,
+q36,recommender-call,per-answer,The recommender predicts the value of rest
+q37,curriculum-call,per-session,unsure the topic list appears to be assembled for a journey
