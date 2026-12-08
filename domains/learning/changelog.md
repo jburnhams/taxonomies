@@ -2,6 +2,10 @@
 
 ## 2026-12-08
 
+**Weekly intake, fourth batch: ten more terms of art (branch `claude/term-intake-2026-12-08c`).** Issues #151-#160 from learning-research (science, geography, art, maths, computing). Five named two or three concepts under one word; each concept became its own term. Nothing breaking.
+- `glossary.md`: **new** candidates `carnivore`, `herbivore`, `omnivore`, `vertebrate`, `deciduous`, `evergreen`, `equator`, `continent`, `ocean`, `primary-colour`, `secondary-colour`, `line-of-symmetry`, `shape-edge` (labelled "edge of a shape", since "edge" is an alias of `prerequisite`), `vertex`, `face`, `capacity`, `programmable-toy`. J8 item 10 for veto.
+- `requests.md`: `issue-151` to `issue-160` outcome `candidate`.
+
 **Weekly intake, third batch: rime and three music elements (branch `claude/term-intake-2026-12-08c`).** Issues #146-#149 from learning-research, filed without the `term-request` label or `[term]` title, so intake did not see them; both were added to the issues. Nothing breaking.
 - `glossary.md`: **new** candidates `rime`, `pulse`, `pitch`, `dynamics`; `rhyme`'s scope names `rime` (no boundary moved). J8 item 9 for veto: `pitch` and `pulse` keep the music words despite their PE and science senses.
 - `requests.md`: `issue-146` to `issue-149` outcome `candidate`.

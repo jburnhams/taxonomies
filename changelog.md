@@ -4,6 +4,12 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-08
 
+**Intake finds requests that skip the form's label and title; ten more learning requests answered (branch `claude/term-intake-2026-12-08c`).** Jonathan asked to update the tool to catch requests like #146-#149, and the new ones (#151-#160, titled "Term request: <word> (learning)" with no label).
+- `tools/term.py`: an issue now counts as a request with the `term-request` label, a title `[term] <domain>: <word>`, `Term request: <word> (<domain>)`, `Term request: <domain>: <word>` or `Term request: <word>`, or a body with the form's Domain and Word sections; domain and word are read from any of those titles. Intake prints a note for each request not in the form's shape. Help text updated.
+- `tools/test_tools.py`: **new** `IntakeTests` (title forms; a request found by its sections alone; a non-request left out).
+- `design/growth.md`: loop step 4 says what counts as a request.
+- `domains/learning/glossary.md`, `requests.md`, `changelog.md`: #151-#160 answered, 17 new candidates (bundled words split into one term per concept).
+
 **Weekly term intake, third batch (branch `claude/term-intake-2026-12-08c`).** Jonathan pointed at four more learning requests (#146-#149: rime, pulse, pitch, dynamics). They had no label and no `[term]` title, so intake missed them until both were added. All `candidate`; nothing breaking.
 - `domains/learning/glossary.md`, `requests.md`, `changelog.md`: four new candidates, `rhyme`'s scope names `rime`, J8 item 9.
 

@@ -24,6 +24,7 @@ learning-research (private) at `d6e1959`.
 7. **`print concepts`** and **`phonics`** are flagged by T3 as possible plurals; both are mass nouns, as `maths` is.
 8. **Subject terms of art** (2026-12-08): "sound" is not an alias of `phoneme` (science's sound) and "beat" not one of `syllable` (music's beat). `sorting` (the skill) and `sort-classify` (the screen mechanic, labelled "group classification") are kept apart by near misses; so are `array` (multiplication) and the `array` arrangement value of a counting task.
 9. **`pitch`** and **`pulse`** (2026-12-08, issues 148 and 147) keep the music field's words, though PE has a football pitch and science and PE a heart's pulse: no clearer established term exists, so each scope names the other sense. `dynamics` is a mass noun (T3 plural flag).
+10. **Bundled requests split** (2026-12-08): #151, #153, #155, #156 and #158 each asked for two or three concepts under one word (carnivore-herbivore-omnivore, ...); each concept is its own term. **`edge of a shape`** (`shape-edge`), not "edge", because "edge" is already an alias of `prerequisite` (T2); `vertex` keeps the maths word, its graph sense named in the scope.
 
 ## Area values (`area`)
 
@@ -2781,3 +2782,195 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#149): a term of art in its new music skills (`curriculum/subjects/music/foundations/`)
 - **History**: 2026-12-08 added as candidate (issue-149).
+
+### carnivore (`carnivore`)
+
+- **Definition**: A carnivore is an animal that eats only or mainly other animals.
+- **Scope**: Includes sorting animals by what they eat in KS1 science. Excludes animals that eat plants (`herbivore`) or both (`omnivore`).
+- **Example**: A fox; a lion.
+- **Near miss**: A bear, which eats berries as well as fish: an `omnivore`.
+- **Kind**: role
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#151): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-151).
+
+### herbivore (`herbivore`)
+
+- **Definition**: A herbivore is an animal that eats only plants.
+- **Scope**: Includes sorting animals by diet in KS1 science. Excludes animals that eat other animals (`carnivore`) or both (`omnivore`).
+- **Example**: A rabbit; a cow.
+- **Near miss**: A hedgehog, which eats mostly insects: a `carnivore` in KS1 sorting, not a herbivore.
+- **Kind**: role
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#151): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-151).
+
+### omnivore (`omnivore`)
+
+- **Definition**: An omnivore is an animal that eats both plants and other animals.
+- **Scope**: Includes sorting animals by diet in KS1 science, and people as omnivores. Excludes animals that eat only animals (`carnivore`) or only plants (`herbivore`).
+- **Example**: A bear; a human.
+- **Near miss**: A cow: plants only, so a `herbivore`.
+- **Kind**: role
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#151): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-151).
+
+### vertebrate (`vertebrate`)
+
+- **Definition**: A vertebrate is an animal that has a backbone.
+- **Scope**: Includes the five groups named in KS1 (fish, amphibians, reptiles, birds, mammals). Excludes animals with no backbone (invertebrates, such as insects and worms).
+- **Example**: A frog; a robin.
+- **Near miss**: A snail: no backbone, so an invertebrate.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#152): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-152).
+
+### deciduous (`deciduous`)
+
+- **Definition**: Deciduous is a property of a tree or shrub that loses all its leaves for part of the year.
+- **Scope**: Includes identifying common deciduous trees in KS1 science. Excludes trees that keep leaves all year (`evergreen`).
+- **Example**: An oak in winter, bare.
+- **Near miss**: A holly, green all winter: `evergreen`.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#153): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-153).
+
+### evergreen (`evergreen`)
+
+- **Definition**: Evergreen is a property of a tree or shrub that keeps green leaves all year.
+- **Scope**: Includes identifying common evergreen trees in KS1 science. Excludes trees that lose all their leaves (`deciduous`).
+- **Example**: A pine; a holly.
+- **Near miss**: A beech, bare in winter: `deciduous`.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#153): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-153).
+
+### equator (`equator`)
+
+- **Definition**: The equator is an imaginary line round the middle of the Earth, the same distance from the North and South Poles.
+- **Scope**: Includes locating hot areas of the world in relation to the equator and the poles (KS1 geography). Excludes the poles themselves and lines of longitude.
+- **Example**: Countries near the equator, such as Kenya, are hot all year.
+- **Near miss**: The Arctic Circle: a line near the North Pole, not the equator.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#154): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-154).
+
+### continent (`continent`)
+
+- **Definition**: A continent is a large land mass of the Earth, one of the seven that geography names.
+- **Scope**: Includes naming and locating the seven continents (KS1 geography). Excludes the large bodies of water between them (`ocean`) and countries.
+- **Example**: Africa; Antarctica.
+- **Near miss**: France: a country in the continent of Europe.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#155): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-155).
+
+### ocean (`ocean`)
+
+- **Definition**: An ocean is a body of salt water, one of the five largest on the Earth.
+- **Scope**: Includes naming and locating the five oceans (KS1 geography). Excludes land masses (`continent`) and smaller seas (the North Sea).
+- **Example**: The Pacific Ocean; the Southern Ocean.
+- **Near miss**: The Mediterranean: a sea, not one of the five oceans.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#155): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-155).
+
+### primary colour (`primary-colour`)
+
+- **Definition**: A primary colour is a colour that cannot be made by mixing other paint colours and that mixes to make others.
+- **Scope**: Includes red, yellow and blue in primary art (paint mixing). Excludes colours made by mixing two primaries (`secondary-colour`) and the red, green and blue of light.
+- **Aliases**: primary color
+- **Example**: Red, yellow, blue.
+- **Near miss**: Green: made from blue and yellow, so a `secondary-colour`.
+- **Kind**: role
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#156): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-156).
+
+### secondary colour (`secondary-colour`)
+
+- **Definition**: A secondary colour is a colour made by mixing two primary colours.
+- **Scope**: Includes orange, green and purple in primary art. Excludes the colours they are mixed from (`primary-colour`).
+- **Aliases**: secondary color
+- **Example**: Blue and yellow make green.
+- **Near miss**: Red: cannot be mixed, so a `primary-colour`.
+- **Kind**: role
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#156): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-156).
+
+### line of symmetry (`line-of-symmetry`)
+
+- **Definition**: A line of symmetry is a line that divides a shape into two halves that are mirror images.
+- **Scope**: Includes finding lines of symmetry by folding or with a mirror and completing a symmetrical picture (KS1-KS2). Excludes turning a shape (rotational symmetry).
+- **Aliases**: mirror line
+- **Example**: The vertical line down the middle of a heart shape.
+- **Near miss**: A square turned a quarter turn onto itself: rotational symmetry, not a line.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#157): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-157).
+
+### edge of a shape (`shape-edge`)
+
+- **Definition**: An edge of a shape is a line where two faces of a 3-D shape meet, or a side of a 2-D shape.
+- **Scope**: Includes counting edges of 3-D shapes in KS1-KS2. Excludes a link in the skill graph (`prerequisite`, whose alias is "edge"), corners (`vertex`) and surfaces (`face`).
+- **Example**: A cube has 12 edges.
+- **Near miss**: A cube's corner: a `vertex`.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#158): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-158).
+
+### vertex (`vertex`)
+
+- **Definition**: A vertex is a point of a shape where edges meet.
+- **Scope**: Includes counting vertices of 2-D and 3-D shapes; plural vertices. Excludes the lines between them (`shape-edge`) and a node of the skill graph.
+- **Aliases**: corner
+- **Example**: A cube has 8 vertices.
+- **Near miss**: A cube's flat side: a `face`.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#158): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-158).
+
+### face (`face`)
+
+- **Definition**: A face is a flat or curved surface of a 3-D shape.
+- **Scope**: Includes counting faces and naming their 2-D shapes (a cube's faces are squares). Excludes the lines where faces meet (`shape-edge`).
+- **Example**: A cube has 6 square faces.
+- **Near miss**: The line along the top of a cube: an `edge of a shape`.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#158): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-158).
+
+### capacity (`capacity`)
+
+- **Definition**: Capacity is a measure of how much a container can hold.
+- **Scope**: Includes comparing and measuring capacity in non-standard units and in litres and millilitres (KS1-KS2), and full, half full and empty. Excludes how much is in it now (volume of liquid) and how heavy it is (mass).
+- **Example**: A jug that holds 1 litre.
+- **Near miss**: A jug half full of water: 500 ml is the volume of water in it; its capacity is still 1 litre.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#159): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-159).
+
+### programmable toy (`programmable-toy`)
+
+- **Definition**: A programmable toy is a toy or on-screen character that carries out a short sequence of commands that a learner enters.
+- **Scope**: Includes floor robots and on-screen turtles used to teach algorithms and sequencing in KS1 computing. Excludes general-purpose programming on a computer.
+- **Aliases**: floor robot
+- **Example**: Entering forward 2, turn right, forward 1 to move a floor robot to a square.
+- **Near miss**: A remote-control car: it obeys each press at once, with no stored sequence.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#160): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-160).

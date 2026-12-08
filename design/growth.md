@@ -50,7 +50,7 @@ adds a `candidate` entry rather than inventing one, and that new words in use ar
 | 1 | domain repo | looks up the concept before writing a new word | `term.py lookup <domain> <words>` |
 | 2 | domain repo | uses the term found; if none fits, uses its own word at once (a usable `candidate`, G3) | |
 | 3 | domain repo | files a request issue for each miss, unclear term or wrong term | an issue in `jburnhams/taxonomies` (form, or the same sections from an agent) |
-| 4 | this repo | logs new request issues in the domain's log | `term.py intake --write` |
+| 4 | this repo | logs new request issues in the domain's log (an issue counts by its label, by a title such as `[term] <domain>: <word>` or `Term request: <word> (<domain>)`, or by the form's Domain and Word sections alone, since agents have filed without the label; 2026-12-08) | `term.py intake --write` |
 | 5 | this repo | answers each with an outcome (R1) and the operations it needs; comments the outcome on the issue and closes it | `domains/<name>/requests.md`, glossary, changelog |
 | 6 | domain repo | on its next pass, reads what changed since its last pass and switches words | `term.py changes <domain> --since <date>` |
 
