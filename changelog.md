@@ -4,6 +4,10 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-08
 
+**Weekly term intake, second batch (branch `claude/term-intake-2026-12-08b`).** After #107 merged, learning-research filed 37 more requests (#108-#144), the terms of art its skill graph uses; Jonathan asked for them to be taken on. All answered `candidate`; nothing breaking.
+- `domains/learning/glossary.md`: **new** "Subject terms of art" section, 39 candidates (the 37 plus `phonics` and `grapheme-phoneme-correspondence`, already named by approved entries with no entry). `antonym` over "opposite"; J8 items 6-8 for veto.
+- `domains/learning/requests.md`, `domains/learning/changelog.md`: outcomes and operations.
+
 **Weekly term intake (branch `claude/term-intake-2026-12-08`).** The scheduled run at 08:43 found nothing open; Jonathan asked to look again after learning-research's graph audit filed #105 and #106 at 13:30. No requests were listed for filing in the newest prompts (2026-12-07) or ux-research (2026-12-03) changelog entries. Nothing newly meets J28 for promotion here; the agents candidates of 2026-12-02 are used in `jburnhams/agent-design`, which this session cannot read.
 - `domains/learning/glossary.md`: **new** candidate `skill-graph` (#105). `parameter-dimension` redefined with a rule of thumb for splitting a skill (#106); a narrowing, so **breaking**, for Jonathan's veto.
 - `domains/learning/requests.md`, `domains/learning/changelog.md`: outcomes and operations.

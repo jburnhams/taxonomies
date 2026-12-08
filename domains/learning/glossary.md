@@ -20,6 +20,9 @@ learning-research (private) at `d6e1959`.
    or no learners.
 4. **`population`** values use the curricula's stage labels, never ages, because Flashtap never sorts a learner by age.
 5. **`skill graph`** (2026-12-08, issue-105), the asker's word, over "curriculum graph", which is as clear but less used in learning-research; the nodes are skills and the groups above them. "Canonical graph", the glossary's own working word, is an alias.
+6. **`antonym`** (2026-12-08, issue-116) over the asker's "opposite", which is an alias: "opposite" has other senses in maths and geography (opposite sides, opposite directions), so under N2 the established term wins.
+7. **`print concepts`** and **`phonics`** are flagged by T3 as possible plurals; both are mass nouns, as `maths` is.
+8. **Subject terms of art** (2026-12-08): "sound" is not an alias of `phoneme` (science's sound) and "beat" not one of `syllable` (music's beat). `sorting` (the skill) and `sort-classify` (the screen mechanic, labelled "group classification") are kept apart by near misses; so are `array` (multiplication) and the `array` arrangement value of a counting task.
 
 ## Area values (`area`)
 
@@ -2270,3 +2273,463 @@ learning-research (private) at `d6e1959`.
 - **Status**: approved
 - **Warrant**: `flashtap/src/flashtap/engine/pathway.py`; mastery-learning and adaptive curriculum sequencing literature
 - **History**: 2026-12-03 added and approved (stage 3d round 1 passed T9 6/6 across 2 families and supplementary 25-item 2-family 5-way disambiguation check with Cohen's κ=1.00; subject to Jonathan veto). 2026-12-03 correction after review (#89): the T9 6/6 above counted all labels together; re-scored for this label, 2 of 2 counted readers clear (`rounds/stage3d-round-1/`). 2026-12-07 wording follows the `progression-band` relabel ("sub-level" for "band"; alias `sub-level gate`); no boundary moved (stage 3e).
+
+
+## Subject terms of art (2026-12-08)
+
+Words that skill titles and descriptions in learning-research's skill graph use, added at Jonathan's ask that every term of art be in the glossary (graph audit pass 2, learning-research PR 57). All `candidate`; none is a facet value.
+
+### phoneme (`phoneme`)
+
+- **Definition**: A phoneme is a unit of sound in a spoken language that tells one word from another, which a grapheme writes down.
+- **Scope**: Includes the 44 or so phonemes of English that phonics programmes teach, written between slashes (/k/, /sh/). Excludes the letters that write it (`grapheme`) and a beat of a word (`syllable`).
+- **Aliases**: speech sound
+- **Example**: /k/ in *cat*, written c; /sh/ in *ship*, written sh.
+- **Near miss**: The letter c: it is a `grapheme`, which can write /k/ or /s/.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#108): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-108).
+
+### grapheme (`grapheme`)
+
+- **Definition**: A grapheme is a written unit of one or more letters that writes one phoneme.
+- **Scope**: Includes single letters (s), digraphs (ch), trigraphs (igh) and split digraphs (a-e); the unit a phonics skill teaches a learner to read and spell. Excludes the sound (`phoneme`) and a letter's name (`letter-name`).
+- **Example**: igh in *night* writes /ie/; a-e in *cake* writes /ai/.
+- **Near miss**: The letter name "aitch": it names the letter h, it is not a grapheme's sound or the grapheme itself (`letter-name`).
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#109): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-109).
+
+### digraph (`digraph`)
+
+- **Definition**: A digraph is a grapheme of two letters that writes one phoneme.
+- **Scope**: Includes consonant digraphs (ch, sh, th, ng), vowel digraphs (ai, oa, ee) and split digraphs whose letters are apart in the word (a-e in *cake*). A trigraph (igh, ear) is its three-letter form and is covered here too. Excludes two letters that write two phonemes (an adjacent consonant blend such as st).
+- **Aliases**: split digraph, trigraph
+- **Example**: ch in *chip*; oa in *boat*; i-e in *bike*.
+- **Near miss**: st in *stop*: two letters for two phonemes (/s/ /t/), so not a digraph.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#110): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-110).
+
+### syllable (`syllable`)
+
+- **Definition**: A syllable is a unit of a spoken word built round one vowel sound.
+- **Scope**: Includes hearing, clapping and counting syllables before splitting a word into phonemes, and splitting a longer written word into syllables to read or spell it. Excludes a single sound (`phoneme`).
+- **Example**: *rab-bit* has two syllables; *el-e-phant* has three.
+- **Near miss**: Splitting *cat* into c-a-t: three phonemes, one syllable (`segmenting`).
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#111): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-111).
+
+### letter name (`letter-name`)
+
+- **Definition**: A letter name is a name that a letter is called by when the alphabet is said.
+- **Scope**: Includes saying and matching the 26 letter names, in lower and upper case. Excludes the sound a letter writes in a word (`phoneme`, through `grapheme`).
+- **Example**: "bee" for b; "em" for m.
+- **Near miss**: Saying /b/ for b: a letter's sound, the phonics use, not its name.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#112): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-112).
+
+### alphabetical order (`alphabetical-order`)
+
+- **Definition**: Alphabetical order is a fixed order of the letters of the alphabet, used to find a letter or sort words.
+- **Scope**: Includes saying the alphabet in order, finding the letter before or after another, and sorting words by first and then later letters, as in a dictionary. Excludes the order phonics teaches letters in (`phonics-phase`).
+- **Aliases**: ABC order
+- **Example**: *apple*, *bat*, *cat*; *bat* before *bed* by its second letter.
+- **Near miss**: Letters and Sounds' Phase 2 order (s, a, t, p): a teaching order, not alphabetical order.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#113): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-113).
+
+### print concepts (`print-concepts`)
+
+- **Definition**: Print concepts is a body of knowledge of how print works that a learner needs before reading words.
+- **Scope**: Includes reading left to right and top to bottom, turning pages, that spoken words are written as letters, that spaces separate words, and the difference between a letter and a word. Excludes reading the words themselves (`decoding`).
+- **Aliases**: concepts about print, concepts of print
+- **Example**: Pointing to each word in turn while an adult reads a line of a book.
+- **Near miss**: Sounding out *dog* from its letters: `decoding`, which print concepts come before.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#114): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-114).
+
+### compound word (`compound-word`)
+
+- **Definition**: A compound word is a word made by joining two whole words.
+- **Scope**: Includes reading and spelling a compound word by its two parts, and making new ones. Excludes a root word with a prefix or suffix (`affix`) and two words shortened with an apostrophe (`contraction`).
+- **Example**: *football*, *playground*, *sunflower*.
+- **Near miss**: *unhappy*: a root word with a prefix (`affix`), not two whole words.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#115): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-115).
+
+### antonym (`antonym`)
+
+- **Definition**: An antonym is a word whose meaning is the reverse of another word's.
+- **Scope**: Includes pairs taught in early vocabulary and spelling (hot and cold, up and down), including those made with a prefix (*happy*, *unhappy*). Excludes words that sound alike (`homophone`).
+- **Aliases**: opposite
+- **Example**: *hot* and *cold*; *full* and *empty*.
+- **Near miss**: *there* and *their*: alike in sound, not reverse in meaning (`homophone`).
+- **Kind**: role
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#116): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-116).
+
+### exception word (`exception-word`)
+
+- **Definition**: An exception word is a word whose spelling the usual grapheme-phoneme correspondences taught so far do not predict.
+- **Scope**: Includes the National Curriculum's common exception words and the tricky words of phonics programmes, learned by noting the unusual part. A word can stop being one when its grapheme is taught. Excludes a word that is only common (`high-frequency-word`).
+- **Aliases**: common exception word, tricky word
+- **Example**: *the*, *said*, *was*: in *said*, ai writes /e/.
+- **Near miss**: *and*: very common but fully decodable, so a `high-frequency-word`, not an exception word.
+- **Kind**: role
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#117): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-117).
+
+### blending (`blending`)
+
+- **Definition**: Blending is a phonics process that joins separate phonemes into a word from left to right.
+- **Scope**: Includes oral blending (spoken sounds alone, c-a-t to *cat*) and blending sounds read from taught graphemes. Excludes splitting a word into its sounds (`segmenting`) and changing a sound in it (`phoneme-manipulation`).
+- **Aliases**: oral blending, sound blending
+- **Example**: Hearing /sh/ /i/ /p/ and saying *ship*.
+- **Near miss**: Saying c-a-t on hearing *cat*: the reverse process, `segmenting`.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#118): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-118).
+
+### segmenting (`segmenting`)
+
+- **Definition**: Segmenting is a phonics process that splits a spoken word into its separate phonemes, in order.
+- **Scope**: Includes oral segmenting and segmenting to spell, writing a grapheme for each phoneme. Excludes joining sounds into a word (`blending`), changing a sound (`phoneme-manipulation`) and splitting a word into syllables (`syllable`).
+- **Aliases**: oral segmenting
+- **Example**: *cat* into /c/ /a/ /t/, then writing c, a, t.
+- **Near miss**: Clapping *rab-bit*: splitting into syllables, not phonemes.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#119): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-119).
+
+### sound position (`sound-position`)
+
+- **Definition**: A sound position is a place in a spoken word where a phoneme falls: initial, medial or final.
+- **Scope**: Includes hearing and picking out the first, middle and last sound of a word. Excludes splitting a whole word into its sounds (`segmenting`).
+- **Aliases**: initial sound, medial sound, final sound
+- **Example**: /d/ is initial in *dog*; /o/ is medial; /g/ is final.
+- **Near miss**: Saying all three sounds of *dog*: `segmenting`, not one position.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#120): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-120).
+
+### alternative spelling (`alternative-spelling`)
+
+- **Definition**: An alternative spelling is a grapheme that writes a phoneme which other graphemes also write.
+- **Scope**: Includes the Phase 5 sets of Letters and Sounds and the same teaching in validated programmes (ai, ay, a-e for /ai/). Excludes one grapheme with several sounds (`alternative-pronunciation`).
+- **Example**: ai in *rain*, ay in *day* and a-e in *cake* all write /ai/.
+- **Near miss**: ow in *cow* and *blow*: one grapheme, two sounds (`alternative-pronunciation`).
+- **Kind**: role
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#121): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-121).
+
+### alternative pronunciation (`alternative-pronunciation`)
+
+- **Definition**: An alternative pronunciation is a phoneme that a grapheme writes in some words, where the same grapheme writes a different phoneme in others.
+- **Scope**: Includes the Phase 5 teaching of graphemes with more than one sound (i, ow, ea, c, g). Excludes one sound with several graphemes (`alternative-spelling`).
+- **Example**: i in *fin* and *find*; ow in *cow* and *blow*.
+- **Near miss**: ai, ay and a-e for /ai/: one sound, several graphemes (`alternative-spelling`).
+- **Kind**: role
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#122): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-122).
+
+### rhyme (`rhyme`)
+
+- **Definition**: A rhyme is a pair of words whose ends sound the same from the last vowel sound on.
+- **Scope**: Includes hearing whether two words rhyme, then picking out and making rhymes, as phonological awareness before phonics. Excludes words that begin alike (`alliteration`).
+- **Aliases**: rhyming words
+- **Example**: *cat* and *hat*; *light* and *kite*.
+- **Near miss**: *big* and *ball*: alike at the start, so `alliteration`.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#123): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-123).
+
+### alliteration (`alliteration`)
+
+- **Definition**: Alliteration is a run of words that begin with the same phoneme.
+- **Scope**: Includes hearing and picking out words that start alike and making alliterative strings, as phonological awareness. Excludes words that end alike (`rhyme`) and naming the first sound of one word (`sound-position`).
+- **Example**: *big blue ball*.
+- **Near miss**: *cat*, *hat*: alike at the end, so `rhyme`.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#124): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-124).
+
+### repeating pattern (`repeating-pattern`)
+
+- **Definition**: A repeating pattern is a sequence of objects, colours, shapes, sounds or actions in which a unit repeats.
+- **Scope**: Includes copying, continuing, completing and making a pattern, and naming its unit (AB, ABB, ABC). The unit's structure is a `parameter-dimension`; the material (objects, drawn shapes, sounds) makes separate skills. Excludes ordering by size (`seriation`) and a pattern that grows (1, 3, 5).
+- **Example**: red, blue, red, blue (AB); clap, clap, stamp (AAB).
+- **Near miss**: Sticks put shortest to longest: ordered by size, so `seriation`.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#125): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-125).
+
+### sorting (`sorting`)
+
+- **Definition**: Sorting is a classifying process that puts objects or words into groups by one attribute.
+- **Scope**: Includes sorting by colour, size, shape or kind, saying what each group has in common, and sorting again by another attribute. Excludes ordering things along one dimension (`seriation`) and the screen behaviour that drags items into sets (`sort-classify`).
+- **Aliases**: classifying
+- **Example**: Buttons sorted into red and not red, then into big and small.
+- **Near miss**: Dragging pictures into hoops on screen: the interaction mechanic `sort-classify`, which can test sorting or other skills.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#126): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-126).
+
+### seriation (`seriation`)
+
+- **Definition**: Seriation is an ordering process that puts three or more things in order along one dimension.
+- **Scope**: Includes ordering by length, height, size, weight or capacity, and fitting a new thing into an ordered row. Excludes grouping by attribute (`sorting`) and the screen behaviour that arranges items in a line (`sequence-order`).
+- **Aliases**: ordering by size
+- **Example**: Five sticks put from shortest to longest.
+- **Near miss**: Putting the days of the week in order: an order of time, not of a measured dimension.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#127): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-127).
+
+### hundred square (`hundred-square`)
+
+- **Definition**: A hundred square is a representation that sets out the numbers 1 to 100 in ten rows of ten.
+- **Scope**: Includes counting on and back, finding 10 more or 10 less, and seeing patterns in number on it. Excludes a single row of numbers (number line).
+- **Aliases**: 100 square, hundred chart, hundreds chart
+- **Example**: Moving down one row from 34 to 44 to find 10 more.
+- **Near miss**: A number line to 100: one row, so the tens are not stacked.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#128): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-128).
+
+### pictogram (`pictogram`)
+
+- **Definition**: A pictogram is a chart that shows how many there are in each category by a row of pictures.
+- **Scope**: Includes pictograms where one picture stands for one thing and where it stands for 2, 5 or 10, read and made by learners. Excludes a count kept by marks (`tally`) and a bar chart.
+- **Aliases**: pictograph
+- **Example**: Favourite fruit: four apple pictures, two banana pictures.
+- **Near miss**: Tally marks for each fruit: a record of a count (`tally`), not a chart of pictures.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#129): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-129).
+
+### tally (`tally`)
+
+- **Definition**: A tally is a count kept by marks, one mark per thing, with every fifth mark crossing the four before it.
+- **Scope**: Includes tally marks and a tally chart (a table of tallies by category), made while counting and read by counting in fives. Excludes a chart of pictures (`pictogram`).
+- **Aliases**: tally mark, tally chart
+- **Example**: Four strokes crossed by a fifth, then two more, for seven cars passing.
+- **Near miss**: A pictogram of the same cars: pictures in rows, not marks.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#130): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-130).
+
+### array (`array`)
+
+- **Definition**: An array is a representation that sets objects out in equal rows and equal columns.
+- **Scope**: Includes arrays used to show multiplication as repeated groups and that the order of two factors does not change the total (3 rows of 4, 4 rows of 3). Excludes the screen arrangement value `array` of a counting task's `parameter-dimension`, where the grid only places objects to count.
+- **Example**: 3 rows of 4 counters showing 3 x 4 = 12 = 4 x 3.
+- **Near miss**: Twelve dots in a grid to be counted one by one: an arrangement on a counting task, not a multiplication array.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#131): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-131).
+
+### subitising (`subitising`)
+
+- **Definition**: Subitising is a perceiving process that sees how many are in a small set at once, without counting.
+- **Scope**: Includes perceptual subitising (up to about 4 or 5, seen as a whole) and conceptual subitising (a larger set seen as smaller groups, as 6 as 3 and 3). Excludes counting one by one (`cardinality`).
+- **Aliases**: subitizing
+- **Example**: Seeing the five on a die face without counting the dots.
+- **Near miss**: Pointing to and counting seven scattered counters: counting, not subitising.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#132): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-132).
+
+### cardinality (`cardinality`)
+
+- **Definition**: Cardinality is a counting principle that the last number said in a count tells how many there are altogether.
+- **Scope**: Includes answering "how many?" with the last number counted and knowing that moving the things does not change it. Excludes position in an order (`ordinal-number`) and knowing how many without counting (`subitising`).
+- **Aliases**: cardinal principle
+- **Example**: After counting five bricks, saying "five" when asked how many.
+- **Near miss**: "The third brick": position, so `ordinal-number`.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#133): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-133).
+
+### ordinal number (`ordinal-number`)
+
+- **Definition**: An ordinal number is a number word that says position in an order rather than how many.
+- **Scope**: Includes first, second, third and their written forms (1st, 2nd) up to the positions children use. Excludes how many there are (`cardinality`).
+- **Aliases**: ordinal
+- **Example**: Third in the queue.
+- **Near miss**: Three in the queue: how many, so `cardinality`.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#134): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-134).
+
+### place value (`place-value`)
+
+- **Definition**: Place value is a number principle that a digit's worth depends on its place in a number.
+- **Scope**: Includes tens and ones, then hundreds, and using them to read, write, compare and calculate with numbers beyond ten. Excludes knowing number facts within ten (`number-bond`).
+- **Example**: The 3 in 34 is worth thirty; 34 is 3 tens and 4 ones.
+- **Near miss**: Knowing 3 and 4 make 7: a `number-bond`, with no tens.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#135): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-135).
+
+### number bond (`number-bond`)
+
+- **Definition**: A number bond is a number fact that two parts make a whole.
+- **Scope**: Includes bonds within 5, 10 and 20 and bonds to 100 in tens, recalled and used to add and subtract. Excludes the drawing that shows parts under a whole (`bar-model`, part-whole diagram, both a `representation`).
+- **Aliases**: number pair, part-whole fact
+- **Example**: 3 and 2 make 5; 7 + 3 = 10.
+- **Near miss**: A bar split into 3 and 2 under a bar of 5: a `bar-model` showing the bond, not the bond.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#136): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-136).
+
+### bar model (`bar-model`)
+
+- **Definition**: A bar model is a representation that draws a number problem as a bar for the whole over bars for its parts.
+- **Scope**: Includes part-whole and comparison bar models used to find a missing part or a difference, from concrete strips to drawn bars. Excludes the number fact it shows (`number-bond`).
+- **Aliases**: Singapore bar model, strip diagram
+- **Example**: A bar of 10 over bars of 6 and ?, to find 4.
+- **Near miss**: A number line with jumps: a different `representation`.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#137): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-137).
+
+### pre-writing (`pre-writing`)
+
+- **Definition**: Pre-writing is a hand skill area that covers the control that comes before forming letters.
+- **Scope**: Includes lines, curves, loops and patterns made with a pencil or finger, and holding a pencil well. Excludes forming the letters themselves (`letter-formation`).
+- **Aliases**: pre-writing shapes
+- **Example**: Drawing a row of zigzags and a circle between two lines.
+- **Near miss**: Writing a c from the right starting point: `letter-formation`.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#138): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-138).
+
+### letter formation (`letter-formation`)
+
+- **Definition**: Letter formation is a handwriting skill area that covers writing each letter with the right strokes, starting point and direction.
+- **Scope**: Includes lower-case and capital letters and the letter families that share a movement (c, a, d, g). Excludes the hand control before letters (`pre-writing`) and joining letters.
+- **Example**: Starting a at the top right and going round anticlockwise.
+- **Near miss**: Drawing loops and zigzags: `pre-writing`.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#139): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-139).
+
+### homophone (`homophone`)
+
+- **Definition**: A homophone is a word that sounds like another word but is spelled differently and means something else.
+- **Scope**: Includes the pairs the curriculum names for spelling (there, their, they're; to, too, two). Excludes words of reverse meaning (`antonym`).
+- **Example**: *there* and *their*; *see* and *sea*.
+- **Near miss**: *hot* and *cold*: reverse in meaning, not alike in sound (`antonym`).
+- **Kind**: role
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#140): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-140).
+
+### contraction (`contraction`)
+
+- **Definition**: A contraction is a shortened form of a word or words with an apostrophe where letters are left out.
+- **Scope**: Includes the KS1 contractions (don't, can't, it's, I'll). Excludes the apostrophe for possession and two whole words joined (`compound-word`).
+- **Example**: *don't* for *do not*; *it's* for *it is*.
+- **Near miss**: *the dog's bone*: an apostrophe for possession, not missing letters.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#141): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-141).
+
+### affix (`affix`)
+
+- **Definition**: An affix is a word part that is added to a root word to change its meaning or use.
+- **Scope**: Includes prefixes (un-) and suffixes (-ing, -ed, -ly, -ful) at KS1 and KS2, read and spelled as units. The wider system of word parts is `morphology`. Excludes a whole word joined to another (`compound-word`).
+- **Aliases**: prefix, suffix
+- **Example**: *un-* in *unkind*; *-ful* in *helpful*.
+- **Near miss**: *foot* in *football*: a whole word, so `compound-word`.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#142): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-142).
+
+### high-frequency word (`high-frequency-word`)
+
+- **Definition**: A high-frequency word is a word that makes up a large share of what children read and write.
+- **Scope**: Includes the common words that phonics programmes list (the, and, was, said), some decodable and some `exception-word`. Excludes a word marked only for its unusual spelling (`exception-word`).
+- **Aliases**: common word
+- **Example**: *and*, *the*, *it*, *was*.
+- **Near miss**: *island*: an unusual spelling, rare in early reading, so an `exception-word` and not high-frequency.
+- **Kind**: role
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#143): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-143).
+
+### decoding (`decoding`)
+
+- **Definition**: Decoding is a reading process that turns an unfamiliar written word's graphemes into phonemes and blends them into the word.
+- **Scope**: Includes reading words made of taught graphemes without guessing from pictures or context. Excludes the joining step alone, which can be done with spoken sounds (`blending`), and recognising a word on sight.
+- **Aliases**: word decoding, sounding out
+- **Example**: Reading *shop* as /sh/ /o/ /p/, *shop*.
+- **Near miss**: Joining /sh/ /o/ /p/ heard aloud: oral `blending`, with no print.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#144): a term of art in skill titles and descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-144).
+
+### phonics (`phonics`)
+
+- **Definition**: Phonics is a teaching method for reading and spelling that teaches the grapheme-phoneme correspondences of a language and how to blend and segment with them.
+- **Scope**: Includes systematic synthetic phonics programmes (Letters and Sounds and validated programmes) and their `phonics-phase` blocks. Excludes word parts that carry meaning (`morphology`) and spoken-only sound work (`phoneme-manipulation`).
+- **Aliases**: systematic synthetic phonics, SSP
+- **Example**: Teaching s, a, t, p and blending them to read *sat*.
+- **Near miss**: Learning *un-* means not: `morphology`.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: found by the 2026-12-08 intake: already named as an ID by approved entries (`morphology`; `phoneme-manipulation`'s near terms) or used in their text, with no entry; learning-research skill IDs `gpc_*`
+- **History**: 2026-12-08 added as candidate by the weekly intake, with no request, because approved entries already name or use it.
+
+### grapheme-phoneme correspondence (`grapheme-phoneme-correspondence`)
+
+- **Definition**: A grapheme-phoneme correspondence is a match between a grapheme and the phoneme it writes.
+- **Scope**: Includes the correspondences a phonics programme teaches in order, which learning-research's skills name `gpc_*`. Excludes the phoneme or grapheme alone (`phoneme`, `grapheme`).
+- **Aliases**: GPC
+- **Example**: sh writes /sh/; igh writes /ie/.
+- **Near miss**: The letter name "aitch": a name, not a correspondence (`letter-name`).
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: found by the 2026-12-08 intake: already named as an ID by approved entries (`morphology`; `phoneme-manipulation`'s near terms) or used in their text, with no entry; learning-research skill IDs `gpc_*`
+- **History**: 2026-12-08 added as candidate by the weekly intake, with no request, because approved entries already name or use it.
