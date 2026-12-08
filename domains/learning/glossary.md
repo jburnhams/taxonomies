@@ -23,6 +23,7 @@ learning-research (private) at `d6e1959`.
 6. **`antonym`** (2026-12-08, issue-116) over the asker's "opposite", which is an alias: "opposite" has other senses in maths and geography (opposite sides, opposite directions), so under N2 the established term wins.
 7. **`print concepts`** and **`phonics`** are flagged by T3 as possible plurals; both are mass nouns, as `maths` is.
 8. **Subject terms of art** (2026-12-08): "sound" is not an alias of `phoneme` (science's sound) and "beat" not one of `syllable` (music's beat). `sorting` (the skill) and `sort-classify` (the screen mechanic, labelled "group classification") are kept apart by near misses; so are `array` (multiplication) and the `array` arrangement value of a counting task.
+9. **`pitch`** and **`pulse`** (2026-12-08, issues 148 and 147) keep the music field's words, though PE has a football pitch and science and PE a heart's pulse: no clearer established term exists, so each scope names the other sense. `dynamics` is a mass noun (T3 plural flag).
 
 ## Area values (`area`)
 
@@ -2456,14 +2457,14 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 ### rhyme (`rhyme`)
 
 - **Definition**: A rhyme is a pair of words whose ends sound the same from the last vowel sound on.
-- **Scope**: Includes hearing whether two words rhyme, then picking out and making rhymes, as phonological awareness before phonics. Excludes words that begin alike (`alliteration`).
+- **Scope**: Includes hearing whether two words rhyme, then picking out and making rhymes, as phonological awareness before phonics. Words that rhyme share a `rime`. Excludes words that begin alike (`alliteration`).
 - **Aliases**: rhyming words
 - **Example**: *cat* and *hat*; *light* and *kite*.
 - **Near miss**: *big* and *ball*: alike at the start, so `alliteration`.
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#123): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-123).
+- **History**: 2026-12-08 added as candidate (issue-123). 2026-12-08 scope names `rime` (issue-146); no boundary moved.
 
 ### alliteration (`alliteration`)
 
@@ -2733,3 +2734,50 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Status**: candidate
 - **Warrant**: found by the 2026-12-08 intake: already named as an ID by approved entries (`morphology`; `phoneme-manipulation`'s near terms) or used in their text, with no entry; learning-research skill IDs `gpc_*`
 - **History**: 2026-12-08 added as candidate by the weekly intake, with no request, because approved entries already name or use it.
+
+### rime (`rime`)
+
+- **Definition**: A rime is a part of a syllable that runs from its vowel sound to its end.
+- **Scope**: Includes the shared ending that makes words rhyme and word families built on one rime (-at: cat, hat, flat), used in rhyme and early reading skills. Excludes the consonant sounds before the vowel (the onset, *c* in *cat*) and the pair of rhyming words itself (`rhyme`).
+- **Aliases**: word family ending
+- **Example**: -at in *cat*, *hat* and *flat*; -ight in *light* and *night*.
+- **Near miss**: *cat* and *hat*: two words that share a rime, which is a `rhyme`; the rime is only their -at.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#146): a term of art in its rhyme skills' descriptions
+- **History**: 2026-12-08 added as candidate (issue-146).
+
+### pulse (`pulse`)
+
+- **Definition**: A pulse is a musical element that is the steady beat underneath music, which listeners tap, clap or step along to.
+- **Scope**: Includes finding and keeping a steady beat while listening, moving, singing or playing. Excludes the pattern of long and short sounds over it (rhythm) and how fast it goes (tempo). Not the heartbeat felt at the wrist in science and PE.
+- **Aliases**: steady beat, beat
+- **Example**: Marching in time to a march, one step per beat.
+- **Near miss**: Clapping the words "Twin-kle twin-kle": the rhythm of the words, not the pulse under them.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#147): a term of art in its new music skills (`curriculum/subjects/music/foundations/`)
+- **History**: 2026-12-08 added as candidate (issue-147).
+
+### pitch (`pitch`)
+
+- **Definition**: Pitch is a musical element that is how high or low a sound is.
+- **Scope**: Includes hearing and showing high and low sounds, and higher and lower, by voice, movement or tuned instruments. Excludes how loud a sound is (`dynamics`). Not a playing area in PE (a football pitch).
+- **Example**: A swanee whistle sliding up from low to high.
+- **Near miss**: A drum played louder: that is `dynamics`, not a change of pitch.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#148): a term of art in its new music skills (`curriculum/subjects/music/foundations/`)
+- **History**: 2026-12-08 added as candidate (issue-148).
+
+### dynamics (`dynamics`)
+
+- **Definition**: Dynamics is a musical element that is how loud or quiet music is, and how that changes.
+- **Scope**: Includes loud and quiet, getting louder and quieter (crescendo, diminuendo), and their marks (f, p). Excludes how high or low a sound is (`pitch`) and how fast music goes (tempo).
+- **Aliases**: volume, loud and quiet
+- **Example**: Singing a verse quietly, then the chorus loudly.
+- **Near miss**: A tune moving from low notes to high: that is `pitch`.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#149): a term of art in its new music skills (`curriculum/subjects/music/foundations/`)
+- **History**: 2026-12-08 added as candidate (issue-149).

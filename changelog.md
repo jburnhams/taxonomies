@@ -4,6 +4,9 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-08
 
+**Weekly term intake, third batch (branch `claude/term-intake-2026-12-08c`).** Jonathan pointed at four more learning requests (#146-#149: rime, pulse, pitch, dynamics). They had no label and no `[term]` title, so intake missed them until both were added. All `candidate`; nothing breaking.
+- `domains/learning/glossary.md`, `requests.md`, `changelog.md`: four new candidates, `rhyme`'s scope names `rime`, J8 item 9.
+
 **Weekly term intake, second batch (branch `claude/term-intake-2026-12-08b`).** After #107 merged, learning-research filed 37 more requests (#108-#144), the terms of art its skill graph uses; Jonathan asked for them to be taken on. All answered `candidate`; nothing breaking.
 - `domains/learning/glossary.md`: **new** "Subject terms of art" section, 39 candidates (the 37 plus `phonics` and `grapheme-phoneme-correspondence`, already named by approved entries with no entry). `antonym` over "opposite"; J8 items 6-8 for veto.
 - `domains/learning/requests.md`, `domains/learning/changelog.md`: outcomes and operations.

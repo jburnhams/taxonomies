@@ -501,3 +501,51 @@ outcome, so the asker can look the answer up.
 - **From**: [#108](https://github.com/jburnhams/taxonomies/issues/108)
 - **Outcome**: candidate, `phoneme`, labelled "phoneme" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
 - **Answered**: 2026-12-08, Claude, weekly intake
+
+### dynamics (`issue-149`)
+
+- **Ask**: new
+- **Concept**: How loud or quiet music is, and how that changes.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/music/foundations/nodes.json
+- **Warrant**: A term of art in new music skills in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: 2026-12-08
+- **From**: [#149](https://github.com/jburnhams/taxonomies/issues/149)
+- **Outcome**: candidate, `dynamics`, labelled "dynamics" (R3), in "Subject terms of art". Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### pitch (`issue-148`)
+
+- **Ask**: new
+- **Concept**: How high or low a musical sound is.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/music/foundations/nodes.json
+- **Warrant**: A term of art in new music skills in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: 2026-12-08
+- **From**: [#148](https://github.com/jburnhams/taxonomies/issues/148)
+- **Outcome**: candidate, `pitch`, labelled "pitch" (R3), in "Subject terms of art". On J8 item 9 for veto (other senses in PE and science, named in the scope). Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### pulse (`issue-147`)
+
+- **Ask**: new
+- **Concept**: The steady beat underneath music that listeners tap or step along to.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/music/foundations/nodes.json
+- **Warrant**: A term of art in new music skills in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: 2026-12-08
+- **From**: [#147](https://github.com/jburnhams/taxonomies/issues/147)
+- **Outcome**: candidate, `pulse`, labelled "pulse" (R3), in "Subject terms of art". On J8 item 9 for veto (other senses in PE and science, named in the scope). Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### rime (`issue-146`)
+
+- **Ask**: new
+- **Concept**: The part of a syllable from its vowel to its end (the "at" in cat, hat and flat); words that share a rime rhyme.
+- **Looked at**: Lookup of "rime" finds no term; `rhyme` and `syllable` are candidates but neither names the vowel-plus-ending part.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/english/word-reading/nodes.json (skill rhyme and rhyme_produce descriptions use the word)
+- **Warrant**: A term of art in the descriptions of the rhyme skills in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: 2026-12-08
+- **From**: [#146](https://github.com/jburnhams/taxonomies/issues/146)
+- **Outcome**: candidate, `rime`, labelled "rime" (R3), in "Subject terms of art". Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
