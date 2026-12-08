@@ -2,6 +2,10 @@
 
 ## 2026-12-08
 
+**Weekly intake, second batch: 37 subject terms of art from learning-research (branch `claude/term-intake-2026-12-08b`).** Issues #108-#144, filed by the graph audit pass 2 (learning-research PR 57) at Jonathan's ask that every term of art be in the glossary. Nothing breaking.
+- `glossary.md`: **new** section "Subject terms of art" with 39 `candidate` entries: the 37 asked for (phonics and early reading, handwriting, word study, early number and data) plus `phonics` and `grapheme-phoneme-correspondence`, which approved entries already named or used with no entry. `antonym` is labelled over the asker's "opposite" (an alias). J8 items 6-8 for veto (antonym, mass-noun plural flags, aliases left out and near misses that keep `sorting` and `array` apart from the mechanic and arrangement of the same names).
+- `requests.md`: `issue-108` to `issue-144` outcome `candidate`.
+
 **Weekly intake: answer learning-research's #105 and #106 (branch `claude/term-intake-2026-12-08`).** Both asked by the graph audit (learning-research PR 55).
 - `glossary.md`: **new** candidate `skill-graph` (issue-105), aliases "canonical graph", "curriculum graph", "prerequisite graph"; label on J8 item 5 for veto. The glossary's 12 existing uses of the two aliases in other entries are left as written, so as not to touch approved facet-value definitions in an intake; switch them at the domain's next round.
 - `glossary.md`: redefine `parameter-dimension` (issue-106): its scope gains a rule of thumb for splitting a skill (same task on the same material made harder is a dimension; new things to learn or different material is a separate skill; when unsure, split, Jonathan 2026-12-04), and its near miss the Phases 2-5 grapheme case. A narrowing, so breaking. Breaking: split any skill whose parameter values bring new things to learn or different material into separate skills (e.g. one grapheme skill per phonics phase, object patterns apart from shape patterns).

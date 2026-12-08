@@ -57,3 +57,447 @@ outcome, so the asker can look the answer up.
 - **From**: [#105](https://github.com/jburnhams/taxonomies/issues/105)
 - **Outcome**: candidate, `skill-graph`, labelled "skill graph" (R3), the asker's word. Aliases "canonical graph", "curriculum graph" (this glossary's own working words, 12 uses without an entry) and "prerequisite graph". "Knowledge graph" is not an alias: the wider field uses it for graphs of facts (N2, J35). The definition keeps the asker's draft and adds that the graph also holds the groups above skills (`part-of` edges). On J8 item 5 for veto, with "curriculum graph" as the alternative. Approval waits for a fresh-reader name test (T9) and use in two docs.
 - **Answered**: 2026-12-08, Claude, weekly intake
+
+### decoding (`issue-144`)
+
+- **Ask**: new
+- **Concept**: Decoding is reading an unfamiliar written word by turning its graphemes into sounds and blending them, without guessing from pictures.
+- **Looked at**: Lookup of "decoding" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#144](https://github.com/jburnhams/taxonomies/issues/144)
+- **Outcome**: candidate, `decoding`, labelled "decoding" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### high-frequency word (`issue-143`)
+
+- **Ask**: new
+- **Concept**: A high-frequency word is one of the words that make up much of what children read and write (the, and, was), some decodable and some exception words.
+- **Looked at**: Lookup of "high-frequency word" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#143](https://github.com/jburnhams/taxonomies/issues/143)
+- **Outcome**: candidate, `high-frequency-word`, labelled "high-frequency word" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### affix (`issue-142`)
+
+- **Ask**: new
+- **Concept**: An affix is a prefix (un- on the front) or a suffix (-ing, -ed, -ly on the end) added to a root word to change its meaning or use.
+- **Looked at**: Lookup of "affix" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#142](https://github.com/jburnhams/taxonomies/issues/142)
+- **Outcome**: candidate, `affix`, labelled "affix" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### contraction (`issue-141`)
+
+- **Ask**: new
+- **Concept**: A contraction is a shortened word or pair of words with an apostrophe where letters are left out (don't, it's).
+- **Looked at**: Lookup of "contraction" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#141](https://github.com/jburnhams/taxonomies/issues/141)
+- **Outcome**: candidate, `contraction`, labelled "contraction" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### homophone (`issue-140`)
+
+- **Ask**: new
+- **Concept**: A homophone is a word that sounds like another but is spelled differently and means something else (there, their).
+- **Looked at**: Lookup of "homophone" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#140](https://github.com/jburnhams/taxonomies/issues/140)
+- **Outcome**: candidate, `homophone`, labelled "homophone" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### letter formation (`issue-139`)
+
+- **Ask**: new
+- **Concept**: Letter formation is writing each letter with the correct strokes, starting point and direction.
+- **Looked at**: Lookup of "letter formation" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#139](https://github.com/jburnhams/taxonomies/issues/139)
+- **Outcome**: candidate, `letter-formation`, labelled "letter formation" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### pre-writing (`issue-138`)
+
+- **Ask**: new
+- **Concept**: Pre-writing is the hand control that comes before forming letters: lines, curves, loops and patterns made with a pencil or finger, and holding the pencil well.
+- **Looked at**: Lookup of "pre-writing" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#138](https://github.com/jburnhams/taxonomies/issues/138)
+- **Outcome**: candidate, `pre-writing`, labelled "pre-writing" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### bar model (`issue-137`)
+
+- **Ask**: new
+- **Concept**: A bar model is a drawing of a number story as a bar for the whole over bars for its parts, used to find a missing part.
+- **Looked at**: Lookup of "bar model" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#137](https://github.com/jburnhams/taxonomies/issues/137)
+- **Outcome**: candidate, `bar-model`, labelled "bar model" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### number bond (`issue-136`)
+
+- **Ask**: new
+- **Concept**: A number bond is a pair of parts that make a whole number (3 and 2 make 5), recalled as a fact and used in adding and taking away.
+- **Looked at**: Lookup of "number bond" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#136](https://github.com/jburnhams/taxonomies/issues/136)
+- **Outcome**: candidate, `number-bond`, labelled "number bond" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### place value (`issue-135`)
+
+- **Ask**: new
+- **Concept**: Place value is that a digit's worth depends on its place in a number (the 3 in 34 is thirty), the base of reading, comparing and calculating with numbers beyond ten.
+- **Looked at**: Lookup of "place value" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#135](https://github.com/jburnhams/taxonomies/issues/135)
+- **Outcome**: candidate, `place-value`, labelled "place value" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### ordinal number (`issue-134`)
+
+- **Ask**: new
+- **Concept**: An ordinal number says position in an order (first, second, third) rather than how many.
+- **Looked at**: Lookup of "ordinal number" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#134](https://github.com/jburnhams/taxonomies/issues/134)
+- **Outcome**: candidate, `ordinal-number`, labelled "ordinal number" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### cardinality (`issue-133`)
+
+- **Ask**: new
+- **Concept**: Cardinality is knowing that the last number said in a count tells how many there are altogether, and that moving the things does not change it.
+- **Looked at**: Lookup of "cardinality" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#133](https://github.com/jburnhams/taxonomies/issues/133)
+- **Outcome**: candidate, `cardinality`, labelled "cardinality" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### subitising (`issue-132`)
+
+- **Ask**: new
+- **Concept**: Subitising is seeing how many in a small set at once without counting, perceptually for a pattern seen as a whole or conceptually by seeing it as smaller groups.
+- **Looked at**: Lookup of "subitising" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#132](https://github.com/jburnhams/taxonomies/issues/132)
+- **Outcome**: candidate, `subitising`, labelled "subitising" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### array (`issue-131`)
+
+- **Ask**: new
+- **Concept**: An array is objects laid out in equal rows and columns, used to show multiplication and that the order of two factors does not change the total.
+- **Looked at**: Lookup of "array" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#131](https://github.com/jburnhams/taxonomies/issues/131)
+- **Outcome**: candidate, `array`, labelled "array" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### tally (`issue-130`)
+
+- **Ask**: new
+- **Concept**: A tally is a count kept by marks, one per thing, with every fifth mark crossing the four before it.
+- **Looked at**: Lookup of "tally" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#130](https://github.com/jburnhams/taxonomies/issues/130)
+- **Outcome**: candidate, `tally`, labelled "tally" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### pictogram (`issue-129`)
+
+- **Ask**: new
+- **Concept**: A pictogram is a chart that shows how many in each category by a row of pictures, one picture for one or for a set number of things.
+- **Looked at**: Lookup of "pictogram" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#129](https://github.com/jburnhams/taxonomies/issues/129)
+- **Outcome**: candidate, `pictogram`, labelled "pictogram" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### hundred square (`issue-128`)
+
+- **Ask**: new
+- **Concept**: A hundred square is a grid of the numbers 1 to 100 in ten rows of ten, used to count, find 10 more or less and see patterns in number.
+- **Looked at**: Lookup of "hundred square" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#128](https://github.com/jburnhams/taxonomies/issues/128)
+- **Outcome**: candidate, `hundred-square`, labelled "hundred square" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### seriation (`issue-127`)
+
+- **Ask**: new
+- **Concept**: Seriation is putting three or more things in order along one dimension such as length, height or size.
+- **Looked at**: Lookup of "seriation" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#127](https://github.com/jburnhams/taxonomies/issues/127)
+- **Outcome**: candidate, `seriation`, labelled "seriation" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### sorting (`issue-126`)
+
+- **Ask**: new
+- **Concept**: Sorting is putting objects or words into groups by one attribute such as colour, size or kind, and saying what each group has in common.
+- **Looked at**: Lookup of "sorting" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#126](https://github.com/jburnhams/taxonomies/issues/126)
+- **Outcome**: candidate, `sorting`, labelled "sorting" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### repeating pattern (`issue-125`)
+
+- **Ask**: new
+- **Concept**: A repeating pattern is a row of objects, colours, shapes or sounds in which a unit repeats (AB, ABB, ABC), copied, continued and completed.
+- **Looked at**: Lookup of "repeating pattern" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#125](https://github.com/jburnhams/taxonomies/issues/125)
+- **Outcome**: candidate, `repeating-pattern`, labelled "repeating pattern" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### alliteration (`issue-124`)
+
+- **Ask**: new
+- **Concept**: Alliteration is words that begin with the same sound (big blue ball), heard and picked out as a phonological skill.
+- **Looked at**: Lookup of "alliteration" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#124](https://github.com/jburnhams/taxonomies/issues/124)
+- **Outcome**: candidate, `alliteration`, labelled "alliteration" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### rhyme (`issue-123`)
+
+- **Ask**: new
+- **Concept**: A rhyme is a pair of words that end with the same sound (cat, hat), heard before it can be made.
+- **Looked at**: Lookup of "rhyme" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#123](https://github.com/jburnhams/taxonomies/issues/123)
+- **Outcome**: candidate, `rhyme`, labelled "rhyme" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### alternative pronunciation (`issue-122`)
+
+- **Ask**: new
+- **Concept**: An alternative pronunciation is one of the sounds a single grapheme can make in different words (i in fin and find, ow in cow and blow).
+- **Looked at**: Lookup of "alternative pronunciation" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#122](https://github.com/jburnhams/taxonomies/issues/122)
+- **Outcome**: candidate, `alternative-pronunciation`, labelled "alternative pronunciation" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### alternative spelling (`issue-121`)
+
+- **Ask**: new
+- **Concept**: An alternative spelling is one of several graphemes that write the same sound (ai, ay, a-e), learned from Phase 5 of Letters and Sounds.
+- **Looked at**: Lookup of "alternative spelling" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#121](https://github.com/jburnhams/taxonomies/issues/121)
+- **Outcome**: candidate, `alternative-spelling`, labelled "alternative spelling" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### sound position (`issue-120`)
+
+- **Ask**: new
+- **Concept**: A sound position is where a sound falls in a spoken word: initial (first), medial (middle) or final (last).
+- **Looked at**: Lookup of "sound position" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#120](https://github.com/jburnhams/taxonomies/issues/120)
+- **Outcome**: candidate, `sound-position`, labelled "sound position" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### segmenting (`issue-119`)
+
+- **Ask**: new
+- **Concept**: Segmenting is splitting a spoken word into its separate sounds (cat into c-a-t), the reverse of blending, used to spell.
+- **Looked at**: Lookup of "segmenting" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#119](https://github.com/jburnhams/taxonomies/issues/119)
+- **Outcome**: candidate, `segmenting`, labelled "segmenting" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### blending (`issue-118`)
+
+- **Ask**: new
+- **Concept**: Blending is joining separate sounds, said or written as taught graphemes, into a word from left to right (c-a-t, cat); oral blending is done with spoken sounds alone.
+- **Looked at**: Lookup of "blending" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#118](https://github.com/jburnhams/taxonomies/issues/118)
+- **Outcome**: candidate, `blending`, labelled "blending" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### exception word (`issue-117`)
+
+- **Ask**: new
+- **Concept**: An exception word is a word whose spelling is not fully predictable from the usual sound-letter matches (the, said), also called a common exception word or tricky word, and learned by noting its unusual part.
+- **Looked at**: Lookup of "exception word" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#117](https://github.com/jburnhams/taxonomies/issues/117)
+- **Outcome**: candidate, `exception-word`, labelled "exception word" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### opposite (`issue-116`)
+
+- **Ask**: new
+- **Concept**: An opposite (antonym) is a word whose meaning is the reverse of another's (hot, cold).
+- **Looked at**: Lookup of "opposite" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#116](https://github.com/jburnhams/taxonomies/issues/116)
+- **Outcome**: candidate, `antonym`, labelled "antonym" (R3), in the new "Subject terms of art" section. The asker's "opposite" is an alias: it has other senses in maths and geography (N2, J35); on J8 item 6 for veto. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### compound word (`issue-115`)
+
+- **Ask**: new
+- **Concept**: A compound word is a word made by joining two whole words (football, playground), read and spelled by its two parts.
+- **Looked at**: Lookup of "compound word" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#115](https://github.com/jburnhams/taxonomies/issues/115)
+- **Outcome**: candidate, `compound-word`, labelled "compound word" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### print concepts (`issue-114`)
+
+- **Ask**: new
+- **Concept**: Print concepts are what a learner knows about how print works before reading: it runs left to right and top to bottom, spoken words are written as letters, and spaces separate words.
+- **Looked at**: Lookup of "print concepts" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#114](https://github.com/jburnhams/taxonomies/issues/114)
+- **Outcome**: candidate, `print-concepts`, labelled "print concepts" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### alphabetical order (`issue-113`)
+
+- **Ask**: new
+- **Concept**: Alphabetical order is the fixed order of the letters of the alphabet, said or used to find a letter or sort words.
+- **Looked at**: Lookup of "alphabetical order" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#113](https://github.com/jburnhams/taxonomies/issues/113)
+- **Outcome**: candidate, `alphabetical-order`, labelled "alphabetical order" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### letter name (`issue-112`)
+
+- **Ask**: new
+- **Concept**: A letter name is the name a letter is called when the alphabet is said (bee, em), as against the sound it makes in a word.
+- **Looked at**: Lookup of "letter name" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#112](https://github.com/jburnhams/taxonomies/issues/112)
+- **Outcome**: candidate, `letter-name`, labelled "letter name" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### syllable (`issue-111`)
+
+- **Ask**: new
+- **Concept**: A syllable is a unit of speech made of one vowel sound, with or without consonant sounds around it (rab-bit has two), that a learner hears, claps or counts before splitting a word into single sounds.
+- **Looked at**: Lookup of "syllable" finds no term, or only a near one that is about something else (`morphology`, `oral-language`, `skill`).
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/design/graph-gaps.md (skills in the English and maths graph use the word)
+- **Warrant**: A term of art in skill titles and descriptions of learning-research's graph, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#111](https://github.com/jburnhams/taxonomies/issues/111)
+- **Outcome**: candidate, `syllable`, labelled "syllable" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### digraph (`issue-110`)
+
+- **Ask**: new
+- **Concept**: A digraph is a grapheme of two letters that writes one phoneme (ch, ai, oa), or a split digraph whose two letters are apart in a word (a-e in cake); a trigraph is its three-letter form (igh).
+- **Looked at**: Lookup of "digraph" finds no term (phoneme finds only `phoneme-manipulation`, near). `phonics-phase` and `phonics` name the programme and its blocks, not the units a skill is written in.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/english/word-reading/nodes.json (skills `gpc_phase3` and `sound_phase3`)
+- **Warrant**: "digraph" used in 10+ skill titles and descriptions of learning-research's English word-reading skills, 2026-12-08
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#110](https://github.com/jburnhams/taxonomies/issues/110)
+- **Outcome**: candidate, `digraph`, labelled "digraph" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### grapheme (`issue-109`)
+
+- **Ask**: new
+- **Concept**: A grapheme is a letter or group of letters (s, ch, igh, a-e) that writes one phoneme, and the unit a phonics skill teaches a learner to read and spell.
+- **Looked at**: Lookup of "grapheme" finds no term (phoneme finds only `phoneme-manipulation`, near). `phonics-phase` and `phonics` name the programme and its blocks, not the units a skill is written in.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/english/word-reading/nodes.json (skills `gpc_phase3` and `sound_phase3`)
+- **Warrant**: "grapheme" used in 10+ skill titles and descriptions of learning-research's English word-reading skills, 2026-12-08
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#109](https://github.com/jburnhams/taxonomies/issues/109)
+- **Outcome**: candidate, `grapheme`, labelled "grapheme" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### phoneme (`issue-108`)
+
+- **Ask**: new
+- **Concept**: A phoneme is a sound unit of a spoken language that distinguishes one word from another (/k/ in cat), which a grapheme writes down in one or more letters.
+- **Looked at**: Lookup of "phoneme" finds no term (phoneme finds only `phoneme-manipulation`, near). `phonics-phase` and `phonics` name the programme and its blocks, not the units a skill is written in.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/english/word-reading/nodes.json (skills `gpc_phase3` and `sound_phase3`)
+- **Warrant**: "phoneme" used in 10+ skill titles and descriptions of learning-research's English word-reading skills, 2026-12-08
+- **Asked**: learning-research, graph audit pass 2, PR 57
+- **From**: [#108](https://github.com/jburnhams/taxonomies/issues/108)
+- **Outcome**: candidate, `phoneme`, labelled "phoneme" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
