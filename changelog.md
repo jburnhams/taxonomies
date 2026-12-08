@@ -2,6 +2,12 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-08
+
+**Weekly term intake (branch `claude/term-intake-2026-12-08`).** The scheduled run at 08:43 found nothing open; Jonathan asked to look again after learning-research's graph audit filed #105 and #106 at 13:30. No requests were listed for filing in the newest prompts (2026-12-07) or ux-research (2026-12-03) changelog entries. Nothing newly meets J28 for promotion here; the agents candidates of 2026-12-02 are used in `jburnhams/agent-design`, which this session cannot read.
+- `domains/learning/glossary.md`: **new** candidate `skill-graph` (#105). `parameter-dimension` redefined with a rule of thumb for splitting a skill (#106); a narrowing, so **breaking**, for Jonathan's veto.
+- `domains/learning/requests.md`, `domains/learning/changelog.md`: outcomes and operations.
+
 ## 2026-12-07
 
 **Term intake for agent-design's judge design (branch `claude/project-thread-e0zn1l`).** Jonathan asked to run the taxonomy process on the additions in agent-design #26 (second models that judge) and in particular on completion gate. Three requests were filed (#101-#103) and answered.
