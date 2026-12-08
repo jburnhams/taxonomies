@@ -32,3 +32,28 @@ outcome, so the asker can look the answer up.
 - **From**: [#93](https://github.com/jburnhams/taxonomies/issues/93)
 - **Outcome**: candidate, `parameter-scale`, labelled "parameter scale" (R3). The label was weighed under N2: "scale" had no entry, and "ladder", the asker's working word, is used loosely for a series of difficulty steps and for the progression levels, so it is not an alias (T2). Approval waits for a fresh-reader name test (T9) and use in two docs.
 - **Answered**: 2026-12-03, Claude (intake in the learning-research thread, asked by Jonathan)
+
+### split a skill (`issue-106`)
+
+- **Ask**: clarify
+- **Term**: parameter-dimension
+- **Concept**: When is a difference between an early and a later form of the same thing a second skill, and when is it a value of a `parameter-dimension` on one skill? Jonathan's rule (2026-12-04) is to split readily where forms differ, "err on the side of dupes"; the glossary says a parameter dimension controls complexity or range "without multiplying separate skill nodes". Case: object patterns (AB, ABB) against shape patterns, and the single "Phases 2-5" grapheme skill against one skill per phase. A rule of thumb in the scope or near miss would settle both.
+- **Looked at**: `parameter-dimension` (near: complexity or range on one skill). `skill` (a unit of knowing that is practised and estimated on its own). Neither says what makes two forms separate skills.
+- **Example**: https://github.com/jburnhams/learning-research/blob/claude/project-thread-ztyfrc/design/graph-gaps.md
+- **Warrant**: The rule has driven 3 splits in 2026-12 (#50 and pass 1); the phonics-phase split is next.
+- **Asked**: learning-research, graph audit pass 1, PR 55
+- **From**: [#106](https://github.com/jburnhams/taxonomies/issues/106)
+- **Outcome**: changed, `parameter-dimension` (a boundary **redefine**, R4-R5). The scope gains a rule of thumb: two forms are one skill with a parameter dimension only when the later form is the same task on the same material made harder (a wider range that contains the smaller, a longer or more complex structure such as AB to ABB, or less support); they are separate skills when the later form brings new things to learn that the earlier does not contain, or works on different material a learner may handle in one form and not the other; when a case could be read either way, split (Jonathan's rule of 2026-12-04). The near miss gains the Phases 2-5 case. For the asker's cases: object patterns and shape patterns are two skills (different material), AB and ABB stay a dimension on each, and the Phases 2-5 grapheme skill becomes one skill per phase. It narrows the term, so it is breaking: `Breaking: split any skill whose parameter values bring new things to learn or different material into separate skills (e.g. one grapheme skill per phonics phase)`. `parameter-dimension` is not a facet value, so no round is needed (R5); named in the PR for Jonathan's veto.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### skill graph (`issue-105`)
+
+- **Ask**: new
+- **Concept**: A skill graph is a set of skills joined by prerequisite and other typed edges, with each skill in a progression sub-level, that an app reads to decide what a learner can start next.
+- **Looked at**: Lookup of "skill graph" finds only `parameter-dimension` (near). `skill` and `prerequisite` define the nodes and edges but nothing names the whole; `curriculum-objective` is the statement a curriculum makes, not the graph.
+- **Example**: https://github.com/jburnhams/learning-research/blob/claude/project-thread-ztyfrc/design/graph-gaps.md
+- **Warrant**: "graph" or "skill graph" 40+ times in learning-research curriculum README, changelog and design, 2026-12-08
+- **Asked**: learning-research, graph audit pass 1, PR 55
+- **From**: [#105](https://github.com/jburnhams/taxonomies/issues/105)
+- **Outcome**: candidate, `skill-graph`, labelled "skill graph" (R3), the asker's word. Aliases "canonical graph", "curriculum graph" (this glossary's own working words, 12 uses without an entry) and "prerequisite graph". "Knowledge graph" is not an alias: the wider field uses it for graphs of facts (N2, J35). The definition keeps the asker's draft and adds that the graph also holds the groups above skills (`part-of` edges). On J8 item 5 for veto, with "curriculum graph" as the alternative. Approval waits for a fresh-reader name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake

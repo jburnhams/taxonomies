@@ -19,6 +19,7 @@ learning-research (private) at `d6e1959`.
 3. **`cross-subject`** and **`unstated`** are not catch-alls: they are used only when an item names no subject
    or no learners.
 4. **`population`** values use the curricula's stage labels, never ages, because Flashtap never sorts a learner by age.
+5. **`skill graph`** (2026-12-08, issue-105), the asker's word, over "curriculum graph", which is as clear but less used in learning-research; the nodes are skills and the groups above them. "Canonical graph", the glossary's own working word, is an alias.
 
 ## Area values (`area`)
 
@@ -1223,14 +1224,14 @@ learning-research (private) at `d6e1959`.
 ### parameter dimension (`parameter-dimension`)
 
 - **Definition**: A parameter dimension is a variable attribute of a skill that controls complexity or range without multiplying separate skill nodes.
-- **Scope**: Covers continuous or discrete axes such as number range (`[1, 10]`, `[1, 100]`), spatial arrangement (`line`, `array`, `scattered`), word structure (`CVC`, `CCVC`), or exposure duration, preventing Cartesian explosion in the skill graph (`spec-v0.1.md` §3). Excludes distinct conceptual skills (`skill`).
+- **Scope**: Covers continuous or discrete axes such as number range (`[1, 10]`, `[1, 100]`), spatial arrangement (`line`, `array`, `scattered`), word structure (`CVC`, `CCVC`), or exposure duration, preventing Cartesian explosion in the skill graph (`spec-v0.1.md` §3). Excludes distinct conceptual skills (`skill`). Rule of thumb for two forms of one thing: they are one skill with a parameter dimension only when the later form is the same task on the same material made harder (more of it, as a wider number range that contains the smaller one; a longer or more complex structure, as AB to ABB or CVC to CCVC; or less support, as a line to scattered objects). They are separate skills when the later form brings new things to learn that the earlier form does not contain (each phonics phase's new graphemes) or works on different material that a learner may handle in one form and not the other (patterns of objects against patterns of drawn shapes). When a case could be read either way, split (Jonathan, 2026-12-04: "err on the side of dupes").
 - **Aliases**: difficulty dimension, skill parameter
 - **Example**: `number_range: [1, 20]` and `arrangement: ["line", "scattered"]` on `maths.counting.objects`.
-- **Near miss**: A discrete `difficulty-step` inside one Flashtap game template: a concrete point chosen along one or more parameter dimensions.
+- **Near miss**: A discrete `difficulty-step` inside one Flashtap game template: a concrete point chosen along one or more parameter dimensions. One grapheme skill for Phases 2-5 with the phase as its parameter: each phase teaches graphemes the earlier ones do not contain, so each phase is its own `skill`.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: `spec-v0.1.md` §§3, 6 (`ParameterDimension`); Flashtap `maths-number.toml`
-- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto).
+- **History**: 2026-12-01 added (stage 2 curriculum draft). 2026-12-01 approved (stage 2 adopted: round 1 passed J23 on all four facets, T9 94%; subject to Jonathan veto). 2026-12-08 redefine (issue-106): the scope gains a rule of thumb for when two forms are one skill with a dimension and when they are separate skills, and the near miss a second case. It narrows the term (forms that bring new things to learn, or different material, are no longer dimensions), so it is breaking (growth R4-R5); named in the PR for Jonathan's veto.
 
 ### parameter scale (`parameter-scale`)
 
@@ -1254,6 +1255,18 @@ learning-research (private) at `d6e1959`.
 - **Status**: approved
 - **Warrant**: Cross-country curriculum diffing (England KS1 vs Singapore P1–P2) and lesson-level Flashtap gap analysis (2026-12-01)
 - **History**: 2026-12-01 added (stage 2 deepening). 2026-12-01 approved (stage 2b round 1 T9 92%; subject to Jonathan veto).
+
+### skill graph (`skill-graph`)
+
+- **Definition**: A skill graph is a content structure of skills joined by typed relations, with each skill placed in a progression sub-level, that an app reads to decide what a learner can start next.
+- **Scope**: Includes learning-research's canonical curriculum graph (nodes from `sub-subject` down to `sub-skill`, its `relation` edges such as `prerequisite-strong` and `part-of`, and each skill's `progression-band`) and the graph of skills Flashtap reads. Excludes one curriculum's ordered list (`progression`), the alignment of our nodes to an external framework (`curriculum-mapping`), a learner's estimates over the skills (`learner-state`) and the runtime unlock rule (`pacing-gate`).
+- **Aliases**: canonical graph, curriculum graph, prerequisite graph
+- **Example**: [design/graph-gaps.md](https://github.com/jburnhams/learning-research/blob/claude/project-thread-ztyfrc/design/graph-gaps.md) in learning-research: the gaps found by auditing the skill graph.
+- **Near miss**: A knowledge graph of facts such as Wikidata: it links entities and their properties, not skills to learn, so "knowledge graph" is not an alias.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#105): "graph" or "skill graph" 40+ times in its curriculum README, changelog and design; this glossary already says "skill graph" (`content`, `skill`, `parameter-dimension`), "canonical graph" (9) and "curriculum graph" (3) without an entry
+- **History**: 2026-12-08 added as candidate (issue-105). Label weighed under N2 against "curriculum graph" (on J8 item 5 for veto); "knowledge graph" rejected, because the wider field uses it for graphs of facts.
 
 ### schooling year (`schooling-year`)
 
