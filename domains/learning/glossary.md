@@ -25,6 +25,7 @@ learning-research (private) at `d6e1959`.
 8. **Subject terms of art** (2026-12-08): "sound" is not an alias of `phoneme` (science's sound) and "beat" not one of `syllable` (music's beat). `sorting` (the skill) and `sort-classify` (the screen mechanic, labelled "group classification") are kept apart by near misses; so are `array` (multiplication) and the `array` arrangement value of a counting task.
 9. **`pitch`** and **`pulse`** (2026-12-08, issues 148 and 147) keep the music field's words, though PE has a football pitch and science and PE a heart's pulse: no clearer established term exists, so each scope names the other sense. `dynamics` is a mass noun (T3 plural flag).
 10. **Bundled requests split** (2026-12-08): #151, #153, #155, #156 and #158 each asked for two or three concepts under one word (carnivore-herbivore-omnivore, ...); each concept is its own term. **`edge of a shape`** (`shape-edge`), not "edge", because "edge" is already an alias of `prerequisite` (T2); `vertex` keeps the maths word, its graph sense named in the scope.
+11. **`loop`** (2026-12-08, issue-164) over the asker's "repetition" (an alias), which collides with spaced repetition (`spaced-practice`); "selection" is not an alias of `branching`, since "item selection" is an alias of `sequencing`. `food chain role` is kept as one term, its four roles in the scope, since "producer" and "consumer" alone have other senses (financial literacy).
 
 ## Area values (`area`)
 
@@ -2974,3 +2975,62 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#160): a term of art in skill titles or descriptions of its skill graph
 - **History**: 2026-12-08 added as candidate (issue-160).
+
+### consonant cluster (`consonant-cluster`)
+
+- **Definition**: A consonant cluster is a run of two or three consonant phonemes side by side in a word, each still said.
+- **Scope**: Includes initial clusters (st in *stop*, str in *strap*) and final clusters (nd in *hand*), read and spelled in CCVC and CVCC words. Excludes two letters that write one phoneme (`digraph`).
+- **Aliases**: adjacent consonants, consonant blend
+- **Example**: st in *stop*; str in *strap*; mp in *jump*.
+- **Near miss**: sh in *ship*: two letters for one phoneme, so a `digraph`.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#161): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-161).
+
+### equals sign (`equals-sign`)
+
+- **Definition**: An equals sign is a symbol (=) that means both sides have the same value.
+- **Scope**: Includes reading = as "is the same as" in equations written either way round (7 = 3 + 4) and in missing-number problems. Excludes reading it only as "makes" or "the answer is", the misconception it is taught against.
+- **Aliases**: equality sign
+- **Example**: 3 + 4 = 7 and 7 = 3 + 4 both true.
+- **Near miss**: Writing 3 + 4 = 7 + 2 = 9 as a running total: the "answer comes next" misuse, not equality.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#162): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-162).
+
+### food chain role (`food-chain-role`)
+
+- **Definition**: A food chain role is a role that a living thing plays in a food chain.
+- **Scope**: Includes the four roles named in primary science: producer (a plant that makes its own food), consumer (an animal that eats), predator (an animal that hunts others) and prey (an animal that is hunted); an animal can be both predator and prey. Excludes what an animal eats (`carnivore`, `herbivore`, `omnivore`).
+- **Example**: Grass (producer) is eaten by a rabbit (consumer, prey), eaten by a fox (consumer, predator).
+- **Near miss**: A rabbit as a `herbivore`: what it eats, not its place in a chain.
+- **Kind**: role
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#163): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-163).
+
+### loop (`loop`)
+
+- **Definition**: A loop is a part of a set of instructions that runs again, a stated number of times or until something happens.
+- **Scope**: Includes repeat blocks and repeat commands for programmable toys and on-screen sprites (the National Curriculum's "repetition"). Excludes a choice of what to do next (`branching`) and spaced repetition in practice (`spaced-practice`).
+- **Aliases**: repetition, repeat
+- **Example**: repeat 4 [forward 2, turn right] draws a square.
+- **Near miss**: Revisiting a skill after a week: `spaced-practice`, not a loop.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#164): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-164).
+
+### branching (`branching`)
+
+- **Definition**: Branching is a part of a set of instructions where what happens next depends on a condition.
+- **Scope**: Includes if and if-else in block and text programs, and decision points in an algorithm drawn as a flowchart (the National Curriculum's "selection"). Excludes running steps again (`loop`).
+- **Aliases**: conditional, if statement
+- **Example**: if touching the wall, turn round.
+- **Near miss**: repeat 3 [jump]: runs again with no choice, so a `loop`.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#165): a term of art in skill titles or descriptions of its skill graph
+- **History**: 2026-12-08 added as candidate (issue-165).
