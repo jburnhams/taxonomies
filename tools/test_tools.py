@@ -14,6 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import check_round as cr  # noqa: E402
 import run_rater as rr  # noqa: E402
+import term  # noqa: E402
 
 
 def sha(text: str) -> str:
@@ -362,3 +363,24 @@ class RoundTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class IntakeTests(unittest.TestCase):
+    """term.py intake finds requests in any title form, or by the form's sections alone (#146-#160)."""
+
+    def test_title_forms(self) -> None:
+        self.assertEqual(term.title_parts("[term] learning: skill graph"), ("learning", "skill graph"))
+        self.assertEqual(term.title_parts("Term request: rime (learning)"), ("learning", "rime"))
+        self.assertEqual(term.title_parts("Term request: voice: pitch"), ("voice", "pitch"))
+        self.assertEqual(term.title_parts("Term request: pulse"), ("", "pulse"))
+        self.assertEqual(term.title_parts("Bump strata-react"), ("", ""))
+
+    def test_request_without_label_or_title_form(self) -> None:
+        body = "### Domain\n\nlearning\n\n### Ask\n\nnew\n\n### Word\n\nequator\n\n---\n_footer_"
+        f = term.issue_fields(body)
+        self.assertTrue(term.is_request("Please add equator", f))
+        self.assertFalse(term.is_request("Bump the minor-and-patch group", term.issue_fields("Bumps x")))
+        i = {"title": "Term request: equator (learning)", **f}
+        self.assertEqual((term.issue_domain(i), term.issue_word(i)), ("learning", "equator"))
+        i = {"title": "Term request: equator (learning)"}
+        self.assertEqual((term.issue_domain(i), term.issue_word(i)), ("learning", "equator"))

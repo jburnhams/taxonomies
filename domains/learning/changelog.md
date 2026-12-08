@@ -2,6 +2,14 @@
 
 ## 2026-12-08
 
+**Weekly intake, fourth batch: ten more terms of art (branch `claude/term-intake-2026-12-08c`).** Issues #151-#160 from learning-research (science, geography, art, maths, computing). Five named two or three concepts under one word; each concept became its own term. Nothing breaking.
+- `glossary.md`: **new** candidates `carnivore`, `herbivore`, `omnivore`, `vertebrate`, `deciduous`, `evergreen`, `equator`, `continent`, `ocean`, `primary-colour`, `secondary-colour`, `line-of-symmetry`, `shape-edge` (labelled "edge of a shape", since "edge" is an alias of `prerequisite`), `vertex`, `face`, `capacity`, `programmable-toy`. J8 item 10 for veto.
+- `requests.md`: `issue-151` to `issue-160` outcome `candidate`.
+
+**Weekly intake, third batch: rime and three music elements (branch `claude/term-intake-2026-12-08c`).** Issues #146-#149 from learning-research, filed without the `term-request` label or `[term]` title, so intake did not see them; both were added to the issues. Nothing breaking.
+- `glossary.md`: **new** candidates `rime`, `pulse`, `pitch`, `dynamics`; `rhyme`'s scope names `rime` (no boundary moved). J8 item 9 for veto: `pitch` and `pulse` keep the music words despite their PE and science senses.
+- `requests.md`: `issue-146` to `issue-149` outcome `candidate`.
+
 **Weekly intake, second batch: 37 subject terms of art from learning-research (branch `claude/term-intake-2026-12-08b`).** Issues #108-#144, filed by the graph audit pass 2 (learning-research PR 57) at Jonathan's ask that every term of art be in the glossary. Nothing breaking.
 - `glossary.md`: **new** section "Subject terms of art" with 39 `candidate` entries: the 37 asked for (phonics and early reading, handwriting, word study, early number and data) plus `phonics` and `grapheme-phoneme-correspondence`, which approved entries already named or used with no entry. `antonym` is labelled over the asker's "opposite" (an alias). J8 items 6-8 for veto (antonym, mass-noun plural flags, aliases left out and near misses that keep `sorting` and `array` apart from the mechanic and arrangement of the same names).
 - `requests.md`: `issue-108` to `issue-144` outcome `candidate`.

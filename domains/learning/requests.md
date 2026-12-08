@@ -501,3 +501,171 @@ outcome, so the asker can look the answer up.
 - **From**: [#108](https://github.com/jburnhams/taxonomies/issues/108)
 - **Outcome**: candidate, `phoneme`, labelled "phoneme" (R3), in the new "Subject terms of art" section. Approval waits for a fresh-reader name test (T9) and use in two docs.
 - **Answered**: 2026-12-08, Claude, weekly intake
+
+### dynamics (`issue-149`)
+
+- **Ask**: new
+- **Concept**: How loud or quiet music is, and how that changes.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/music/foundations/nodes.json
+- **Warrant**: A term of art in new music skills in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: 2026-12-08
+- **From**: [#149](https://github.com/jburnhams/taxonomies/issues/149)
+- **Outcome**: candidate, `dynamics`, labelled "dynamics" (R3), in "Subject terms of art". Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### pitch (`issue-148`)
+
+- **Ask**: new
+- **Concept**: How high or low a musical sound is.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/music/foundations/nodes.json
+- **Warrant**: A term of art in new music skills in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: 2026-12-08
+- **From**: [#148](https://github.com/jburnhams/taxonomies/issues/148)
+- **Outcome**: candidate, `pitch`, labelled "pitch" (R3), in "Subject terms of art". On J8 item 9 for veto (other senses in PE and science, named in the scope). Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### pulse (`issue-147`)
+
+- **Ask**: new
+- **Concept**: The steady beat underneath music that listeners tap or step along to.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/music/foundations/nodes.json
+- **Warrant**: A term of art in new music skills in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: 2026-12-08
+- **From**: [#147](https://github.com/jburnhams/taxonomies/issues/147)
+- **Outcome**: candidate, `pulse`, labelled "pulse" (R3), in "Subject terms of art". On J8 item 9 for veto (other senses in PE and science, named in the scope). Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### rime (`issue-146`)
+
+- **Ask**: new
+- **Concept**: The part of a syllable from its vowel to its end (the "at" in cat, hat and flat); words that share a rime rhyme.
+- **Looked at**: Lookup of "rime" finds no term; `rhyme` and `syllable` are candidates but neither names the vowel-plus-ending part.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/english/word-reading/nodes.json (skill rhyme and rhyme_produce descriptions use the word)
+- **Warrant**: A term of art in the descriptions of the rhyme skills in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: 2026-12-08
+- **From**: [#146](https://github.com/jburnhams/taxonomies/issues/146)
+- **Outcome**: candidate, `rime`, labelled "rime" (R3), in "Subject terms of art". Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### programmable-toy (`issue-160`)
+
+- **Ask**: new
+- **Concept**: A toy or on-screen character that follows a short run of commands a child enters.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/computing/foundations/nodes.json
+- **Warrant**: A term of art in skill titles or descriptions in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: 2026-12-08
+- **From**: [#160](https://github.com/jburnhams/taxonomies/issues/160)
+- **Outcome**: candidate, `programmable-toy` ("programmable toy") (R3), in "Subject terms of art". Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### capacity (`issue-159`)
+
+- **Ask**: new
+- **Concept**: How much a container holds, measured in litres and millilitres.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/maths/measurement/nodes.json
+- **Warrant**: A term of art in skill titles or descriptions in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: 2026-12-08
+- **From**: [#159](https://github.com/jburnhams/taxonomies/issues/159)
+- **Outcome**: candidate, `capacity` ("capacity") (R3), in "Subject terms of art". Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### edge-vertex-face (`issue-158`)
+
+- **Ask**: new
+- **Concept**: The parts of a 3-D shape: the line where two faces meet, the corner where edges meet, and a flat or curved surface.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/maths/geometry/nodes.json
+- **Warrant**: A term of art in skill titles or descriptions in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: 2026-12-08
+- **From**: [#158](https://github.com/jburnhams/taxonomies/issues/158)
+- **Outcome**: candidate, `shape-edge` ("edge of a shape"), `vertex` ("vertex"), `face` ("face") (R3), in "Subject terms of art". The word named several concepts, so each is its own term (one concept per term). `shape-edge` is not labelled "edge", already an alias of `prerequisite` (T2); J8 item 10. Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### line-of-symmetry (`issue-157`)
+
+- **Ask**: new
+- **Concept**: A line that splits a shape into two halves that match when folded.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/maths/geometry/nodes.json
+- **Warrant**: A term of art in skill titles or descriptions in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: 2026-12-08
+- **From**: [#157](https://github.com/jburnhams/taxonomies/issues/157)
+- **Outcome**: candidate, `line-of-symmetry` ("line of symmetry") (R3), in "Subject terms of art". Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### primary-secondary-colour (`issue-156`)
+
+- **Ask**: new
+- **Concept**: The colours (red, yellow, blue) that cannot be mixed from others, and the colours made by mixing two of them.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/art/foundations/nodes.json
+- **Warrant**: A term of art in skill titles or descriptions in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: 2026-12-08
+- **From**: [#156](https://github.com/jburnhams/taxonomies/issues/156)
+- **Outcome**: candidate, `primary-colour` ("primary colour"), `secondary-colour` ("secondary colour") (R3), in "Subject terms of art". The word named several concepts, so each is its own term (one concept per term). Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### continent-ocean (`issue-155`)
+
+- **Ask**: new
+- **Concept**: The seven large land masses and five large seas used to say where in the world a place is.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/geography/foundations/nodes.json
+- **Warrant**: A term of art in skill titles or descriptions in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: 2026-12-08
+- **From**: [#155](https://github.com/jburnhams/taxonomies/issues/155)
+- **Outcome**: candidate, `continent` ("continent"), `ocean` ("ocean") (R3), in "Subject terms of art". The word named several concepts, so each is its own term (one concept per term). Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### equator (`issue-154`)
+
+- **Ask**: new
+- **Concept**: The imaginary line round the middle of the Earth, between the hot and cold parts of the world; with the poles it organises early climate talk.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/geography/foundations/nodes.json
+- **Warrant**: A term of art in skill titles or descriptions in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: 2026-12-08
+- **From**: [#154](https://github.com/jburnhams/taxonomies/issues/154)
+- **Outcome**: candidate, `equator` ("equator") (R3), in "Subject terms of art". Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### deciduous-evergreen (`issue-153`)
+
+- **Ask**: new
+- **Concept**: A tree that loses its leaves in autumn, and one that keeps them all year.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/science/living-things/nodes.json
+- **Warrant**: A term of art in skill titles or descriptions in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: 2026-12-08
+- **From**: [#153](https://github.com/jburnhams/taxonomies/issues/153)
+- **Outcome**: candidate, `deciduous` ("deciduous"), `evergreen` ("evergreen") (R3), in "Subject terms of art". The word named several concepts, so each is its own term (one concept per term). Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### vertebrate (`issue-152`)
+
+- **Ask**: new
+- **Concept**: An animal with a backbone; the groups are fish, amphibians, reptiles, birds and mammals.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/science/living-things/nodes.json
+- **Warrant**: A term of art in skill titles or descriptions in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: 2026-12-08
+- **From**: [#152](https://github.com/jburnhams/taxonomies/issues/152)
+- **Outcome**: candidate, `vertebrate` ("vertebrate") (R3), in "Subject terms of art". Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### carnivore-herbivore-omnivore (`issue-151`)
+
+- **Ask**: new
+- **Concept**: Words for what an animal eats: only meat, only plants, or both.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/science/living-things/nodes.json
+- **Warrant**: A term of art in skill titles or descriptions in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary
+- **Asked**: 2026-12-08
+- **From**: [#151](https://github.com/jburnhams/taxonomies/issues/151)
+- **Outcome**: candidate, `carnivore` ("carnivore"), `herbivore` ("herbivore"), `omnivore` ("omnivore") (R3), in "Subject terms of art". The word named several concepts, so each is its own term (one concept per term). Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake

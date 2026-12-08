@@ -21,7 +21,11 @@ Commands:
                                the heading word to write instead. Exit 1 if any are found
   intake [--write]             (taxonomies repo) open term-request issues not yet logged,
                                each with its lookup; --write adds them to
-                               domains/<name>/requests.md as `open` (ID issue-<number>)
+                               domains/<name>/requests.md as `open` (ID issue-<number>).
+                               An issue counts as a request with the label, a title such
+                               as "[term] <domain>: <word>" or "Term request: <word>
+                               (<domain>)", or a body with the form's Domain and Word
+                               sections; one not in the form's shape gets a note
 
 Where the files come from: --root DIR, else $TAXONOMIES_ROOT, else this script's own repo
 when it sits in a checkout, else raw.githubusercontent.com (main branch).
@@ -356,8 +360,32 @@ def issue_fields(body):
     return out
 
 
+TITLE_FORMS = [  # (pattern, domain group, word group); "[term] <domain>: <word>" is the form's title
+    (re.compile(r"^\[term\]\s*([\w-]+)\s*:\s*(.*)$", re.I), 1, 2),
+    (re.compile(r"^term[ -]request\s*:\s*(.*?)\s*\(([\w-]+)\)\s*$", re.I), 2, 1),  # "Term request: <word> (<domain>)"
+    (re.compile(r"^term[ -]request\s*:\s*([\w-]+)\s*:\s*(.*)$", re.I), 1, 2),      # "Term request: <domain>: <word>"
+    (re.compile(r"^term[ -]request\s*:\s*(.*)$", re.I), None, 1),                    # "Term request: <word>"
+]
+
+
+def title_parts(title):
+    """(domain, word) read from a request's title in any of TITLE_FORMS, or ("", "") if none fits."""
+    for pat, dg, wg in TITLE_FORMS:
+        m = pat.match(title.strip())
+        if m:
+            return (m.group(dg).lower() if dg else ""), m.group(wg).strip()
+    return "", ""
+
+
+def is_request(title, fields, labelled=False):
+    """A term request: labelled `term-request`, titled in a TITLE_FORMS form, or a body with the form's
+    Domain and Word sections (an agent that left off the label and the title form, as #146-#160 did)."""
+    return labelled or any(p.match(title.strip()) for p, _, _ in TITLE_FORMS) or \
+        bool(fields.get("Domain") and fields.get("Word"))
+
+
 def request_issues(state="open"):
-    """Term-request issues: label `term-request`, or a title starting "[term]". Public repo, no token needed."""
+    """Term-request issues (is_request). Public repo, no token needed."""
     out, page = [], 1
     while True:
         req = urllib.request.Request(f"{API}?state={state}&per_page=100&page={page}",
@@ -370,24 +398,23 @@ def request_issues(state="open"):
         for i in batch:
             if "pull_request" in i:
                 continue
-            if any(l["name"] == "term-request" for l in i.get("labels", [])) or i["title"].lower().startswith("[term]"):
-                f = issue_fields(i.get("body"))
-                out.append({"number": i["number"], "url": i["html_url"], "title": i["title"], "state": i["state"], **f})
+            f = issue_fields(i.get("body"))
+            labelled = any(l["name"] == "term-request" for l in i.get("labels", []))
+            if is_request(i["title"], f, labelled):
+                out.append({"number": i["number"], "url": i["html_url"], "title": i["title"], "state": i["state"],
+                            "labelled": labelled, **f})
         if len(batch) < 100:
             return out
         page += 1
 
 
 def issue_domain(i):
-    d = (i.get("Domain") or "").strip().lower()
-    if not d:
-        m = re.match(r"\[term\]\s*([\w-]+)\s*:", i["title"], re.I)
-        d = m.group(1).lower() if m else ""
+    d = (i.get("Domain") or "").strip().lower() or title_parts(i["title"])[0]
     return domain_name(d, note=False)
 
 
 def issue_word(i):
-    return i.get("Word") or re.sub(r"^\[term\]\s*[\w-]+\s*:\s*", "", i["title"], flags=re.I)
+    return i.get("Word") or title_parts(i["title"])[1] or i["title"]
 
 
 def cmd_intake(a):
@@ -415,6 +442,9 @@ def cmd_intake(a):
         word = issue_word(i)
         print(f"\n{d}: #{i['number']} {word} ask: {i.get('Ask', 'new')}  term: {i.get('Term', '-')}  {i['url']}")
         print(f"    Concept: {i.get('Concept', '')}")
+        if not i.get("labelled") or not i["title"].lower().startswith("[term]"):
+            print(f"    Note: not in the form's shape (label `term-request`, title `[term] {d}: {word}`); "
+                  "add them so GitHub's label filter finds it")
         terms, exact, near, _ = lookup(root, d, word)
         print("    Lookup: " + (", ".join(f"`{t['id']}`" + (" (exact)" if t in exact else "") for t in exact or near) or "nothing"))
         if a.write:
