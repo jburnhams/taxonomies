@@ -669,3 +669,63 @@ outcome, so the asker can look the answer up.
 - **From**: [#151](https://github.com/jburnhams/taxonomies/issues/151)
 - **Outcome**: candidate, `carnivore` ("carnivore"), `herbivore` ("herbivore"), `omnivore` ("omnivore") (R3), in "Subject terms of art". The word named several concepts, so each is its own term (one concept per term). Approval waits for a name test (T9) and use in two docs.
 - **Answered**: 2026-12-08, Claude, weekly intake
+
+### branching (`issue-165`)
+
+- **Ask**: new
+- **Concept**: A point in a set of instructions where what happens next depends on a choice, written as if.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/computing/foundations/nodes.json
+- **Warrant**: A term of art in skill titles or descriptions in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary.
+- **Asked**: 2026-12-08
+- **From**: [#165](https://github.com/jburnhams/taxonomies/issues/165)
+- **Outcome**: candidate, `branching`, labelled "branching" (R3), in "Subject terms of art". Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### repetition (`issue-164`)
+
+- **Ask**: new
+- **Concept**: Part of a set of instructions that runs again a stated number of times, written as repeat or a loop.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/computing/foundations/nodes.json
+- **Warrant**: A term of art in skill titles or descriptions in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary.
+- **Asked**: 2026-12-08
+- **From**: [#164](https://github.com/jburnhams/taxonomies/issues/164)
+- **Outcome**: candidate, `loop`, labelled "loop" (R3), in "Subject terms of art". The asker's "repetition" is an alias: as a label it collides with spaced repetition (N2, J35); J8 item 11. Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### food-chain-role (`issue-163`)
+
+- **Ask**: new
+- **Concept**: The part a living thing plays in a food chain: producer, consumer, predator or prey.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/science/living-things/nodes.json
+- **Warrant**: A term of art in skill titles or descriptions in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary.
+- **Asked**: 2026-12-08
+- **From**: [#163](https://github.com/jburnhams/taxonomies/issues/163)
+- **Outcome**: candidate, `food-chain-role`, labelled "food chain role" (R3), in "Subject terms of art". One term, with producer, consumer, predator and prey in its scope; J8 item 11. Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### equals-sign (`issue-162`)
+
+- **Ask**: new
+- **Concept**: The sign = read as 'has the same value as': both sides of an equation are equal.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/maths/number/nodes.json
+- **Warrant**: A term of art in skill titles or descriptions in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary.
+- **Asked**: 2026-12-08
+- **From**: [#162](https://github.com/jburnhams/taxonomies/issues/162)
+- **Outcome**: candidate, `equals-sign`, labelled "equals sign" (R3), in "Subject terms of art". Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
+
+### consonant-cluster (`issue-161`)
+
+- **Ask**: new
+- **Concept**: Two or three consonant letters side by side in a word, each still said, as in stop or strap.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/english/word-reading/nodes.json
+- **Warrant**: A term of art in skill titles or descriptions in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary.
+- **Asked**: 2026-12-08
+- **From**: [#161](https://github.com/jburnhams/taxonomies/issues/161)
+- **Outcome**: candidate, `consonant-cluster`, labelled "consonant cluster" (R3), in "Subject terms of art". Approval waits for a name test (T9) and use in two docs.
+- **Answered**: 2026-12-08, Claude, weekly intake
