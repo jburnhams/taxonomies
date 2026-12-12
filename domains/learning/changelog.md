@@ -1,5 +1,15 @@
 # Learning taxonomy: changelog
 
+## 2026-12-12
+
+Learning, primary maths. No breaking changes.
+- Added candidates `digit-sum` and `digit-product` for Year 4 number puzzles.
+- Added candidates `prime-number` and `statistical-range` from Year 4 exercises. Their near misses distinguish prime factors and the median.
+- Added candidates `debt` and `net-balance` for MEP cash and debt exercises. The amount owed and the signed result have separate definitions.
+- `glossary.md` added 97 further candidates for the MEP review. The 73 skill proposals include geometric volume, lateral direction, equal grouping and pair of brackets. Another 24 entries cover lesson headings and reusable exercise families. All await independent review.
+- `glossary.md` added candidates `factor`, `multiple`, `fraction`, `negative-number`, `median`, `number-sequence`, `expanded-form` and `ten-frame`. The first five came directly from the MEP exercise review in learning-research.
+- `requests.md` recorded candidates for #167, #168 and #170. Reused `line-of-symmetry` for #169. Phonics requests remain open.
+
 ## 2026-12-08
 
 **Weekly intake, fifth batch (branch `claude/term-intake-2026-12-08d`).** Issues #161-#165 from learning-research. Nothing breaking.

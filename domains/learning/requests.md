@@ -729,3 +729,51 @@ outcome, so the asker can look the answer up.
 - **From**: [#161](https://github.com/jburnhams/taxonomies/issues/161)
 - **Outcome**: candidate, `consonant-cluster`, labelled "consonant cluster" (R3), in "Subject terms of art". Approval waits for a name test (T9) and use in two docs.
 - **Answered**: 2026-12-08, Claude, weekly intake
+
+### number-sequence (`issue-170`)
+
+- **Ask**: new
+- **Concept**: A list of numbers that follows a rule, such as adding 3 each time.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/maths/number/nodes.json
+- **Warrant**: A term of art in skill titles or descriptions in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary.
+- **Asked**: 2026-12-08
+- **From**: [#170](https://github.com/jburnhams/taxonomies/issues/170)
+- **Outcome**: candidate, `number-sequence`
+- **Answered**: 2026-12-12 by Codex
+
+### line-of-symmetry (`issue-169`)
+
+- **Ask**: new
+- **Concept**: A line that splits a shape into two halves that match exactly when folded or mirrored.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/maths/number/nodes.json
+- **Warrant**: A term of art in skill titles or descriptions in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary.
+- **Asked**: 2026-12-08
+- **From**: [#169](https://github.com/jburnhams/taxonomies/issues/169)
+- **Outcome**: use, `line-of-symmetry`
+- **Answered**: 2026-12-12 by Codex
+
+### expanded-form (`issue-168`)
+
+- **Ask**: new
+- **Concept**: A number written as the sum of its place values, such as 687 = 600 + 80 + 7.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/maths/number/nodes.json
+- **Warrant**: A term of art in skill titles or descriptions in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary.
+- **Asked**: 2026-12-08
+- **From**: [#168](https://github.com/jburnhams/taxonomies/issues/168)
+- **Outcome**: candidate, `expanded-form`
+- **Answered**: 2026-12-12 by Codex
+
+### ten-frame (`issue-167`)
+
+- **Ask**: new
+- **Concept**: A grid of two rows of five boxes in which counters show a number up to ten, used to see a number and its distance from ten.
+- **Looked at**: Lookup finds no term.
+- **Example**: https://github.com/jburnhams/learning-research/blob/main/curriculum/subjects/maths/number/nodes.json
+- **Warrant**: A term of art in skill titles or descriptions in learning-research, 2026-12-08; Jonathan asked that every term of art be in the glossary.
+- **Asked**: 2026-12-08
+- **From**: [#167](https://github.com/jburnhams/taxonomies/issues/167)
+- **Outcome**: candidate, `ten-frame`
+- **Answered**: 2026-12-12 by Codex
