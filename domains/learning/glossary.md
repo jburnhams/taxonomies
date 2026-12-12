@@ -26,6 +26,8 @@ learning-research (private) at `d6e1959`.
 9. **`pitch`** and **`pulse`** (2026-12-08, issues 148 and 147) keep the music field's words, though PE has a football pitch and science and PE a heart's pulse: no clearer established term exists, so each scope names the other sense. `dynamics` is a mass noun (T3 plural flag).
 10. **Bundled requests split** (2026-12-08): #151, #153, #155, #156 and #158 each asked for two or three concepts under one word (carnivore-herbivore-omnivore, ...); each concept is its own term. **`edge of a shape`** (`shape-edge`), not "edge", because "edge" is already an alias of `prerequisite` (T2); `vertex` keeps the maths word, its graph sense named in the scope.
 11. **`loop`** (2026-12-08, issue-164) over the asker's "repetition" (an alias), which collides with spaced repetition (`spaced-practice`); "selection" is not an alias of `branching`, since "item selection" is an alias of `sequencing`. `food chain role` is kept as one term, its four roles in the scope, since "producer" and "consumer" alone have other senses (financial literacy).
+12. **Primary maths** (2026-12-12). Use `factor` for either input in a multiplication and `multiple` for a result relative to a given number. The statistics sense of `median` excludes the geometric sense.
+13. **Primary maths families** (2026-12-12). Use geometric volume to keep the musical alias “volume” with dynamics. Lateral direction covers left and right. Pair of brackets, order of operations and set of objects each name a single concept despite their final plural noun.
 
 ## Area values (`area`)
 
@@ -3034,3 +3036,1224 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#165): a term of art in skill titles or descriptions of its skill graph
 - **History**: 2026-12-08 added as candidate (issue-165).
+
+### factor (`factor`)
+
+- **Definition**: A factor is a number multiplied by another number to give a product.
+- **Scope**: For factor pairs of a positive integer use positive whole numbers that divide it without a remainder. Either position in the multiplication counts.
+- **Example**: 3 and 4 are factors of 12 because 3 × 4 = 12.
+- **Near miss**: 24 is a multiple of 12. It cannot divide 12 into whole groups.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research MEP, 99 candidate records at intake, including `y2/lesson/l080/a03`
+- **History**: 2026-12-12 added as candidate.
+
+### multiple (`multiple`)
+
+- **Definition**: A multiple is a number formed by multiplying a given number by an integer.
+- **Scope**: Include zero. For lists of positive results start with the given positive number. Exclude the everyday sense of several.
+- **Example**: 0, 6 and 12 are multiples of 6.
+- **Near miss**: 3 divides 6 but is not a multiple of 6.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research MEP, 146 candidate records at intake, including `y2/lesson/l074/a01`
+- **History**: 2026-12-12 added as candidate.
+
+### fraction (`fraction`)
+
+- **Definition**: A fraction is a numerical expression in which a numerator is divided by a nonzero denominator.
+- **Scope**: In primary maths both terms are integers. Include improper fractions and fractions of quantities. Equal parts refer to size or measure.
+- **Example**: Three quarters of 20 is 15.
+- **Near miss**: Three shaded regions out of four unequal regions need not cover three quarters of the area.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research MEP, 153 candidate records at intake, including `y2/lesson/l113/a06`
+- **History**: 2026-12-12 added as candidate.
+
+### negative number (`negative-number`)
+
+- **Definition**: A negative number is a number less than zero.
+- **Scope**: Include integers, fractions and decimals to the left of zero on an increasing horizontal number line. A subtraction sign alone gives no evidence about the sign of the result.
+- **Example**: −2 is two units below zero.
+- **Near miss**: Zero is neither positive nor negative.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research MEP, 4 candidate records at intake, including `y3/lesson/l104/a02`
+- **History**: 2026-12-12 added as candidate.
+
+### median (`median`)
+
+- **Definition**: A median is a measure of centre found by ordering a nonempty list of numbers and taking the middle value or the mean of the two middle values for an even count.
+- **Scope**: Keep repeated values. Exclude the line segment in a triangle that joins a vertex to the midpoint of the opposite side.
+- **Example**: For 8, 1, 9, 4 the middle values after sorting are 4 and 8, so the median is 6.
+- **Near miss**: The mean of 1, 4, 10 is 5. Its median is 4.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research MEP, 21 candidate records at intake, including `y4/interactive/p117/f01`
+- **History**: 2026-12-12 added as candidate.
+
+### number sequence (`number-sequence`)
+
+- **Definition**: A number sequence is an ordered list of numbers indexed by position.
+- **Scope**: Include finite lists and sequences generated by a rule. A short prefix may fit several rules.
+- **Example**: 2, 5, 8, 11 follows a rule of adding 3.
+- **Near miss**: A set of four numbers without an order has no next position.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research maths skill graph, issue-170
+- **History**: 2026-12-12 added as candidate.
+
+### expanded form (`expanded-form`)
+
+- **Definition**: Expanded form is a representation of a number as a sum of its place values.
+- **Scope**: Include digit times unit expressions and sums omitting zero terms. Exclude arbitrary decompositions.
+- **Example**: 607 = 600 + 7.
+- **Near miss**: 607 = 500 + 107 is a partition that does not separate the place values.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research maths skill graph, issue-168
+- **History**: 2026-12-12 added as candidate.
+
+### ten-frame (`ten-frame`)
+
+- **Definition**: A ten-frame is a grid of two rows of five spaces for showing a quantity with counters.
+- **Scope**: Use one counter per space. Empty spaces show the complement to ten.
+- **Example**: Seven counters leave three spaces empty.
+- **Near miss**: A row of ten numbered positions is a number track.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research maths skill graph, issue-167
+- **History**: 2026-12-12 added as candidate.
+
+### addition (`addition`)
+
+- **Definition**: Addition is an operation that combines quantities to give their sum.
+- **Scope**: Combine like units or convert them first.
+- **Example**: 7 + 5 = 12.
+- **Near miss**: 7 × 5 repeats a group.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.add_sub.calculate
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### area (`area`)
+
+- **Definition**: Area is a measure of the surface covered by a region.
+- **Scope**: Use square units for plane figures.
+- **Example**: A 2 by 3 rectangle covers six unit squares.
+- **Near miss**: Its boundary length is ten units.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.measurement.measures.area
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### bar chart (`bar-chart`)
+
+- **Definition**: A bar chart is a display that uses bar lengths on a common scale to represent values.
+- **Scope**: Compare categories with equally scaled bars.
+- **Example**: Bars of height three and five show votes.
+- **Near miss**: A line joining successive temperatures shows change over time.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.statistics.data.bar_chart
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### block diagram (`block-diagram`)
+
+- **Definition**: A block diagram is a display that stacks equal blocks to represent counts.
+- **Scope**: Each block has the same stated value.
+- **Example**: Four blocks stand for four votes.
+- **Near miss**: One continuous scaled bar need not show unit blocks.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.statistics.block_diagrams
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### pair of brackets (`pair-of-brackets`)
+
+- **Definition**: A pair of brackets is a pair of symbols marking a group within an expression.
+- **Scope**: Evaluate nested groups from inside out.
+- **Example**: In 2 × (3 + 4), add first.
+- **Near miss**: In 2 × 3 + 4, multiply first.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.add_sub.brackets
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### calendar (`calendar`)
+
+- **Definition**: A calendar is a system that organises dates into days, months and years.
+- **Scope**: Use dates to locate events.
+- **Example**: Find the Monday after 12 June.
+- **Near miss**: A clock shows time within a day.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.measurement.time.days_and_months
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### categorical data (`categorical-data`)
+
+- **Definition**: Categorical data is a collection of observations recorded as group labels.
+- **Scope**: Labels can be ordered or unordered.
+- **Example**: Red, red, blue.
+- **Near miss**: Exact heights in centimetres are measurements.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.statistics.compare_categorical
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### certainty (`certainty`)
+
+- **Definition**: Certainty is a property of an event that occurs in every possible outcome.
+- **Scope**: Use the stated sample space.
+- **Example**: Rolling less than seven on a standard die.
+- **Near miss**: Rolling six is possible.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.statistics.chance.certainty
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### change in money (`change-in-money`)
+
+- **Definition**: Change in money is an amount returned when payment exceeds a price.
+- **Scope**: Subtract price from payment.
+- **Example**: Pay £1 for 70p and receive 30p.
+- **Near miss**: The 70p is the price.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.measurement.money.combine_and_change
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### chronological order (`chronological-order`)
+
+- **Definition**: Chronological order is an arrangement of events by time.
+- **Scope**: Specify earliest or latest first.
+- **Example**: Breakfast before lunch before dinner.
+- **Near miss**: Alphabetical order ignores time.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.measurement.time.sequence_events
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### coin (`coin`)
+
+- **Definition**: A coin is a physical piece of currency with a denomination.
+- **Scope**: Compare amounts by face value.
+- **Example**: A 5p piece.
+- **Near miss**: A printed price of 5p.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.measurement.money.recognise_coins
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### commutativity (`commutativity`)
+
+- **Definition**: Commutativity is a property of a binary operation whose result is unchanged when its inputs swap.
+- **Scope**: Holds for addition and multiplication.
+- **Example**: 3 × 5 = 5 × 3.
+- **Near miss**: 5 − 3 differs from 3 − 5.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.multiplication.commutativity
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### concave polygon (`concave-polygon`)
+
+- **Definition**: A concave polygon is a simple polygon with an interior angle exceeding 180 degrees.
+- **Scope**: A segment joining interior points can leave the figure.
+- **Example**: An L-shaped tile.
+- **Near miss**: A rectangle has no inward corner.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.geometry.shapes.convex
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### congruence (`congruence`)
+
+- **Definition**: Congruence is a relation between figures that can coincide under rigid motion.
+- **Scope**: Allow translations, rotations and reflections.
+- **Example**: Two squares of side 3.
+- **Near miss**: A larger square is similar.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.geometry.shapes.congruence
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### conservation of number (`conservation-of-number`)
+
+- **Definition**: Conservation of number is a counting principle that rearranging objects preserves their total.
+- **Scope**: No object may be added or removed.
+- **Example**: Six counters remain six when spread out.
+- **Near miss**: Adding a seventh changes the total.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.cardinality.conservation
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### convex polygon (`convex-polygon`)
+
+- **Definition**: A convex polygon is a simple polygon containing each segment joining any two of its points.
+- **Scope**: Include boundary points.
+- **Example**: A rectangle.
+- **Near miss**: An L-shaped region has a notch.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.geometry.shapes.convex
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### coordinate (`coordinate`)
+
+- **Definition**: A coordinate is a value specifying position along one axis of a reference system.
+- **Scope**: Read ordered pairs in the stated axis order.
+- **Example**: In (3, 5) the horizontal value is 3.
+- **Near miss**: The distance between two points alone does not locate either.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.geometry.position.coordinates
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### counting (`counting`)
+
+- **Definition**: Counting is a process of assigning successive number words in order.
+- **Scope**: For collections track each item once.
+- **Example**: Touch each of five beads in turn.
+- **Near miss**: Recognising five instantly is subitising.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.cardinality.count_objects
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### data table (`data-table`)
+
+- **Definition**: A data table is a display organising observations into labelled rows and columns.
+- **Scope**: Labels determine what an entry measures.
+- **Example**: Fruit and votes in two columns.
+- **Near miss**: An unlabelled list lacks the column meanings.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.statistics.simple_tables
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### decimal notation (`decimal-notation`)
+
+- **Definition**: Decimal notation is a base-ten representation in which positions after a point show powers of one tenth.
+- **Scope**: Include trailing zeros.
+- **Example**: 0.50 represents one half.
+- **Near miss**: The fraction 1/2 uses a division bar.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.measurement.money.decimal_notation
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### denominator (`denominator`)
+
+- **Definition**: A denominator is a nonzero term below a fraction bar that specifies the divisor.
+- **Scope**: For unit partitions it counts equal parts of the whole.
+- **Example**: In 3/8 it is 8.
+- **Near miss**: The 3 counts selected parts.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.fractions.equivalent
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### direction (`direction`)
+
+- **Definition**: A direction is a spatial orientation of movement or facing.
+- **Scope**: State a reference frame.
+- **Example**: North on a map.
+- **Near miss**: Three metres specifies distance.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.geometry.position.directed_movement
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### division (`division`)
+
+- **Definition**: Division is an operation that finds the missing factor given a product and a nonzero factor.
+- **Scope**: Include sharing and grouping.
+- **Example**: 12 ÷ 3 = 4.
+- **Near miss**: 12 − 3 removes only one group.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.multiplication.equal_groups_sharing
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### double (`double`)
+
+- **Definition**: A double is a quantity equal to twice a given quantity.
+- **Scope**: Combine two equal copies.
+- **Example**: 14 is twice 7.
+- **Near miss**: Adding two to 7 gives 9.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.composition.doubles
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### duration (`duration`)
+
+- **Definition**: A duration is a measure of elapsed time between two events.
+- **Scope**: Use consistent units across time boundaries.
+- **Example**: From 9.50 to 10.10 takes 20 minutes.
+- **Near miss**: 10.10 alone names an instant.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.measurement.time.compare_intervals
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### enlargement (`enlargement`)
+
+- **Definition**: An enlargement is a transformation scaling every distance from a centre by a common positive factor.
+- **Scope**: Include factors below one in primary scaling tasks.
+- **Example**: Scale a 2 by 3 rectangle to 4 by 6.
+- **Near miss**: Stretching only its width changes its proportions.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: learning-research, maths.geometry.shapes.enlarge
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### equal grouping (`equal-grouping`)
+
+- **Definition**: Equal grouping is a process of arranging items into collections of the same size.
+- **Scope**: Distinguish group count from group size.
+- **Example**: Twelve as three groups of four.
+- **Near miss**: Groups of three, four and five also total twelve but differ in size.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.multiplication.equal_groups_sharing
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### equation (`equation`)
+
+- **Definition**: An equation is a mathematical statement asserting equality between expressions.
+- **Scope**: Include unknowns on either side.
+- **Example**: 7 + x = 12.
+- **Near miss**: 7 + x alone is an expression.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.equality.unknown_in_equation
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### equivalent fraction (`equivalent-fraction`)
+
+- **Definition**: An equivalent fraction is a fraction expressing the same value as another fraction.
+- **Scope**: Compare against the same whole.
+- **Example**: 2/4 and 3/6.
+- **Near miss**: 2/4 and 2/6 share only a numerator.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.fractions.equivalence_half_quarters
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### even number (`even-number`)
+
+- **Definition**: An even number is an integer divisible by two.
+- **Scope**: Include zero and negative integers.
+- **Example**: −4 = 2 × −2.
+- **Near miss**: 5 leaves one unpaired.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.multiplication.odd_even
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### grid (`grid`)
+
+- **Definition**: A grid is an arrangement of intersecting lines defining positions or cells.
+- **Scope**: Distinguish cells from intersections.
+- **Example**: Four rows of ten squares.
+- **Near miss**: A single number line has only one axis.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.geometry.shapes.copy_on_grid
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### half turn (`half-turn`)
+
+- **Definition**: A half turn is a rotation through 180 degrees.
+- **Scope**: Either direction reaches the opposite orientation.
+- **Example**: North to south.
+- **Near miss**: North to east is a quarter turn.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: learning-research, maths.geometry.position.quarter_half_turns
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### inequality (`inequality`)
+
+- **Definition**: An inequality is a mathematical statement comparing expressions using an order relation or unequal sign.
+- **Scope**: Distinguish strict and inclusive bounds.
+- **Example**: 5 ≤ 5.
+- **Near miss**: 5 = 5 states equality alone.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.comparison.inequality_signs
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### inverse operation (`inverse-operation`)
+
+- **Definition**: An inverse operation is an operation that reverses another operation on its valid inputs.
+- **Scope**: Restrict division to nonzero divisors.
+- **Example**: Subtracting three undoes adding three.
+- **Near miss**: Swapping addends leaves the sum unchanged.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.add_sub.properties_inverse
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### lateral direction (`lateral-direction`)
+
+- **Definition**: A lateral direction is a direction to the left or right of an observer.
+- **Scope**: Changing viewpoint can reverse the labels.
+- **Example**: Facing north, east is on the right.
+- **Near miss**: East stays fixed when the observer turns.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.geometry.position.left_right_other
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### length (`length`)
+
+- **Definition**: Length is a measure of extent along a line or path.
+- **Scope**: Use linear units.
+- **Example**: A ribbon measures 40 cm.
+- **Near miss**: The surface covered by the ribbon has area.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.measurement.measures.compare_length
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### mass (`mass`)
+
+- **Definition**: Mass is a physical quantity measured in kilograms or related units.
+- **Scope**: Use balances for primary comparisons.
+- **Example**: A 500 g bag.
+- **Near miss**: Weight as a force is measured in newtons.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.measurement.measures.compare_mass
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### measurement (`measurement`)
+
+- **Definition**: Measurement is a process of comparing a quantity with a unit.
+- **Scope**: Include repeated informal units.
+- **Example**: A pencil spans six identical clips.
+- **Near miss**: Calling it long states no unit.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: learning-research, maths.measurement.measures.begin_measure_record
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### millimetre (`millimetre`)
+
+- **Definition**: A millimetre is a unit of length equal to one thousandth of a metre.
+- **Scope**: Ten make one centimetre.
+- **Example**: 35 mm equals 3.5 cm.
+- **Near miss**: 35 cm is ten times as long.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.measurement.measures.millimetres
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### monetary value (`monetary-value`)
+
+- **Definition**: A monetary value is an amount of money represented by currency or a price.
+- **Scope**: Combine denominations in consistent units.
+- **Example**: Two 50p coins make £1.
+- **Near miss**: The count of coins is two.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.measurement.money.compare_values
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### multiplication (`multiplication`)
+
+- **Definition**: Multiplication is an operation that combines factors to produce their product.
+- **Scope**: Include equal groups and scaling.
+- **Example**: Four groups of three give twelve.
+- **Near miss**: Adding four and three gives seven.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.multiplication.commutativity
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### multiplication table (`multiplication-table`)
+
+- **Definition**: A multiplication table is an organised collection of products for a specified set of factors.
+- **Scope**: Include a single times table or a rectangular display.
+- **Example**: Three times one through three times ten.
+- **Near miss**: An addition grid shows sums.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.multiplication.tables
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### number word (`number-word`)
+
+- **Definition**: A number word is a spoken or written word naming a number.
+- **Scope**: Include cardinal and ordinal forms.
+- **Example**: Seven.
+- **Near miss**: 7 is a digit.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.numerals.words
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### numeral (`numeral`)
+
+- **Definition**: A numeral is a symbol or sequence of symbols representing a number.
+- **Scope**: Include decimal and Roman forms.
+- **Example**: 14 and XIV.
+- **Near miss**: A collection of fourteen counters represents quantity through objects.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.numerals.quantity_link
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### numerator (`numerator`)
+
+- **Definition**: A numerator is a term above a fraction bar that specifies the dividend.
+- **Scope**: For equal shares it counts selected parts.
+- **Example**: In 3/8 it is 3.
+- **Near miss**: The 8 sets the unit share.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.fractions.equivalent
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### numerical order (`numerical-order`)
+
+- **Definition**: Numerical order is an arrangement of numbers by their values.
+- **Scope**: Allow ascending or descending order.
+- **Example**: 2, 10, 21 in ascending order.
+- **Near miss**: Lexicographic sorting puts 10 before 2.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.comparison.order_numbers
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### odd number (`odd-number`)
+
+- **Definition**: An odd number is an integer that leaves remainder one on division by two.
+- **Scope**: Include negative integers.
+- **Example**: 7 = 2 × 3 + 1.
+- **Near miss**: Zero divides evenly by two.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.multiplication.odd_even
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### one-to-one correspondence (`one-to-one-correspondence`)
+
+- **Definition**: One-to-one correspondence is a pairing in which each member of either collection has exactly one partner in the other.
+- **Scope**: For counting pair each item with one distinct count word.
+- **Example**: One lid on each of four jars with none left.
+- **Near miss**: Two jars sharing one lid.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.cardinality.one_to_one
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### part-whole relationship (`part-whole-relationship`)
+
+- **Definition**: A part-whole relationship is a relation connecting a whole to the parts that together compose it.
+- **Scope**: Specify the whole and avoid overlaps.
+- **Example**: Ten partitioned into six and four.
+- **Near miss**: Counting one object in both groups inflates the total.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.composition.bar_model_missing_part
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### perimeter (`perimeter`)
+
+- **Definition**: A perimeter is a measure of the total boundary length of a plane figure.
+- **Scope**: Count each boundary segment once.
+- **Example**: A 2 by 3 rectangle has boundary length 10.
+- **Near miss**: Six unit squares measure its area.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.measurement.measures.perimeter
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### pie chart (`pie-chart`)
+
+- **Definition**: A pie chart is a circular display whose sectors show proportions of a whole.
+- **Scope**: The sector angles total 360 degrees.
+- **Example**: A quarter of votes occupies 90 degrees.
+- **Near miss**: An arbitrary circle partition without proportional data.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.statistics.data.pie
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### position (`position`)
+
+- **Definition**: A position is a location relative to a reference point or frame.
+- **Scope**: Use coordinates or spatial words.
+- **Example**: The block is behind the box.
+- **Near miss**: Move forwards describes an action.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.geometry.position.position_words
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### prime factor (`prime-factor`)
+
+- **Definition**: A prime factor is a positive prime integer that divides a given positive integer exactly.
+- **Scope**: Allow repeats in a decomposition.
+- **Example**: 12 = 2 × 2 × 3.
+- **Near miss**: 4 divides 12 but is composite.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.multiplication.primes
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### probability (`probability`)
+
+- **Definition**: Probability is a numerical measure of likelihood between zero and one inclusive.
+- **Scope**: Count favourable outcomes over total outcomes only when equally likely.
+- **Example**: Three of eight equal spinner sectors give 3/8.
+- **Near miss**: Three unequal sectors need not give 3/8.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.statistics.chance.probability
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### quantity (`quantity`)
+
+- **Definition**: A quantity is a magnitude or count that can be compared with another of its kind.
+- **Scope**: Include discrete counts and continuous measures.
+- **Example**: Five litres of water.
+- **Near miss**: Blue names a colour.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.comparison.compare_quantities
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### quarter turn (`quarter-turn`)
+
+- **Definition**: A quarter turn is a rotation through 90 degrees.
+- **Scope**: Specify clockwise or anticlockwise.
+- **Example**: Facing north turn clockwise to east.
+- **Near miss**: Facing north turn to south through 180 degrees.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: learning-research, maths.geometry.position.quarter_half_turns
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### reflection (`reflection`)
+
+- **Definition**: A reflection is a transformation mapping each point to its mirror image across a line.
+- **Scope**: Points on the line stay fixed.
+- **Example**: Across the vertical axis (2, 3) maps to (−2, 3).
+- **Near miss**: Sliding every point the same distance is translation.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: learning-research, maths.geometry.shapes.reflect
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### right angle (`right-angle`)
+
+- **Definition**: A right angle is an angle measuring 90 degrees.
+- **Scope**: Orientation does not affect the measure.
+- **Example**: A square corner.
+- **Near miss**: A straight angle measures 180 degrees.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.geometry.position.right_angle_turns
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### Roman numeral (`roman-numeral`)
+
+- **Definition**: A Roman numeral is a representation of a number using Roman letter symbols and their combination rules.
+- **Scope**: Use conventional subtractive notation where applicable.
+- **Example**: IX represents nine.
+- **Near miss**: 9 uses a decimal digit.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.numerals.roman_to_12
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### rounding (`rounding`)
+
+- **Definition**: Rounding is a process replacing a value with a nearby value at a specified precision.
+- **Scope**: State the tie rule.
+- **Example**: 368 to the nearest ten gives 370.
+- **Near miss**: Dropping the units digit gives 360.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.place_value.round
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### similarity (`similarity`)
+
+- **Definition**: Similarity is a relation between figures having the same shape under uniform scaling and rigid motion.
+- **Scope**: Allow equal sizes.
+- **Example**: Rectangles 2 by 3 and 4 by 6.
+- **Near miss**: A 4 by 5 rectangle has a different aspect ratio.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.geometry.shapes.similarity
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### standard unit (`standard-unit`)
+
+- **Definition**: A standard unit is an agreed reference quantity used to express measurements.
+- **Scope**: Include metric units.
+- **Example**: A metre.
+- **Near miss**: An individual hand span varies by person.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.measurement.measures.standard_units
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### straight line (`straight-line`)
+
+- **Definition**: A straight line is a line of constant direction without bends.
+- **Scope**: A drawn segment represents part of the infinite line.
+- **Example**: The path through two distinct points extended both ways.
+- **Near miss**: A circular arc changes direction.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.geometry.shapes.draw_with_straight_edge
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### subtraction (`subtraction`)
+
+- **Definition**: Subtraction is an operation that finds the difference between two numbers.
+- **Scope**: Include removal, comparison and missing addends.
+- **Example**: 9 − 4 = 5.
+- **Near miss**: 9 + 4 combines the quantities.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.add_sub.calculate
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### temperature (`temperature`)
+
+- **Definition**: Temperature is a physical measure of how hot or cold something is on a named scale.
+- **Scope**: Include values below zero on the Celsius scale.
+- **Example**: −3 °C.
+- **Near miss**: Three degrees of rotation describes an angle.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.measurement.measures.temperature_units
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### three-dimensional shape (`three-dimensional-shape`)
+
+- **Definition**: A three-dimensional shape is a figure extending in three spatial dimensions.
+- **Scope**: Include solids and their models.
+- **Example**: A cuboid.
+- **Near miss**: A square is planar.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.geometry.shapes.name_3d
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### time of day (`time-of-day`)
+
+- **Definition**: A time of day is a clock reading identifying a point within a day.
+- **Scope**: Specify am or pm when necessary.
+- **Example**: 14.30.
+- **Near miss**: Thirty minutes is a duration.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.measurement.time.day_parts
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### turn (`turn`)
+
+- **Definition**: A turn is a rotation about a fixed point.
+- **Scope**: Specify direction and angle.
+- **Example**: A clockwise rotation of 90 degrees.
+- **Near miss**: A sideways slide changes location without rotation.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: learning-research, maths.geometry.position.turns_and_direction
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### two-dimensional shape (`two-dimensional-shape`)
+
+- **Definition**: A two-dimensional shape is a figure confined to a plane.
+- **Scope**: Use length and width without thickness.
+- **Example**: A triangle.
+- **Near miss**: A triangular prism extends out of the plane.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.geometry.shapes.compose_decompose_2d
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### unit fraction (`unit-fraction`)
+
+- **Definition**: A unit fraction is a fraction with numerator one and positive integer denominator.
+- **Scope**: Include one equal share of a partition.
+- **Example**: 1/6.
+- **Near miss**: 2/6 counts two such shares.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.fractions.unit_and_non_unit
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### Venn diagram (`venn-diagram`)
+
+- **Definition**: A Venn diagram is a set diagram using regions to represent all membership combinations.
+- **Scope**: Include intersections and the outside region.
+- **Example**: A multiple of six lies in both the multiples of two and three.
+- **Near miss**: A bar chart compares counts.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.statistics.data.venn
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### geometric volume (`geometric-volume`)
+
+- **Definition**: Geometric volume is a measure of three-dimensional space occupied by a solid or region.
+- **Scope**: Use cubic units and distinguish musical loudness.
+- **Example**: A 2 by 3 by 4 cuboid occupies 24 cubic units.
+- **Near miss**: The loudness of a sound belongs to musical dynamics.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, maths.measurement.measures.volume
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### zero (`zero`)
+
+- **Definition**: Zero is a number representing an empty count and acting as the additive identity.
+- **Scope**: Distinguish the value from its placeholder digit.
+- **Example**: 5 + 0 = 5.
+- **Near miss**: An unanswered box carries no numerical value.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, maths.number.numerals.zero
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### number line (`number-line`)
+
+- **Definition**: A number line is a line on which equal numerical differences correspond to equal distances.
+- **Scope**: Include signed scales.
+- **Example**: −1 and 1 sit equally far from zero.
+- **Near miss**: An irregular list lacks a uniform scale.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### estimation (`estimation`)
+
+- **Definition**: Estimation is a process of finding a plausible approximate value.
+- **Scope**: Use benchmarks to judge reasonableness.
+- **Example**: About 200 for 98 + 103.
+- **Near miss**: An exact total alone does not show an estimate.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### angle (`angle`)
+
+- **Definition**: An angle is a measure of rotation between two rays with a common endpoint.
+- **Scope**: Specify which rotation is measured.
+- **Example**: A square corner measures 90 degrees.
+- **Near miss**: The length of one ray cannot determine the opening.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### divisibility (`divisibility`)
+
+- **Definition**: Divisibility is a relation in which one integer divides another with zero remainder.
+- **Scope**: The divisor must be nonzero.
+- **Example**: 3 divides 12.
+- **Near miss**: 3 leaves a remainder of 1 in 13.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### remainder (`remainder`)
+
+- **Definition**: A remainder is a whole amount left after forming the maximum number of complete equal groups.
+- **Scope**: For positive whole-number division the amount is smaller than the divisor.
+- **Example**: 17 divided by 5 leaves 2.
+- **Near miss**: Leaving 7 allows another group.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### rectangle (`rectangle`)
+
+- **Definition**: A rectangle is a quadrilateral with four right angles.
+- **Scope**: Include squares.
+- **Example**: A square with side two.
+- **Near miss**: A skew parallelogram lacks right angles.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### square shape (`square-shape`)
+
+- **Definition**: A square shape is a rectangle whose four sides have equal length.
+- **Scope**: Include rotated examples.
+- **Example**: A 4 by 4 tile.
+- **Near miss**: A 4 by 6 tile.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### triangle (`triangle`)
+
+- **Definition**: A triangle is a polygon with three sides.
+- **Scope**: Corners must be distinct and noncollinear.
+- **Example**: A shape with sides 3, 4 and 5.
+- **Near miss**: Lengths 1, 2 and 3 cannot enclose a region.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### circle (`circle`)
+
+- **Definition**: A circle is a plane curve consisting of all points a fixed positive distance from a centre.
+- **Scope**: Distinguish its boundary from the enclosed disc.
+- **Example**: A compass traces one.
+- **Near miss**: An oval with varying radius.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### parallel line (`parallel-line`)
+
+- **Definition**: A parallel line is a straight line in the same plane as a given straight line that never meets it.
+- **Scope**: Consider extensions beyond drawn endpoints.
+- **Example**: Opposite sides of a rectangle lie on such lines.
+- **Near miss**: Two short segments can be disjoint yet converge.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### perpendicular line (`perpendicular-line`)
+
+- **Definition**: A perpendicular line is a straight line meeting a given line at a right angle.
+- **Scope**: Orientation is arbitrary.
+- **Example**: Adjacent sides of a square lie on such lines.
+- **Near miss**: An intersection at 60 degrees.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### positive number (`positive-number`)
+
+- **Definition**: A positive number is a number greater than zero.
+- **Scope**: Include positive fractions.
+- **Example**: 0.2.
+- **Near miss**: Zero is the boundary.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### whole number (`whole-number`)
+
+- **Definition**: A whole number is a nonnegative integer.
+- **Scope**: Include zero in this primary convention.
+- **Example**: 17.
+- **Near miss**: −2 is an integer below zero.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### order of operations (`order-of-operations`)
+
+- **Definition**: The order of operations is a convention for deciding which calculation to perform first in an expression.
+- **Scope**: Apply grouping before multiplication and division, then addition and subtraction, with ties left to right.
+- **Example**: 2 + 3 × 4 gives 14.
+- **Near miss**: Always working left to right would give 20.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### divisor (`divisor`)
+
+- **Definition**: A divisor is a nonzero number by which another is divided.
+- **Scope**: Include divisions with a remainder.
+- **Example**: In 17 ÷ 5 the divisor is 5.
+- **Near miss**: 17 is the dividend.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### product (`product`)
+
+- **Definition**: A product is a result of multiplying factors.
+- **Scope**: Include zero results.
+- **Example**: 3 × 4 gives 12.
+- **Near miss**: 3 + 4 gives a sum.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### polygon (`polygon`)
+
+- **Definition**: A polygon is a closed plane figure bounded by straight segments.
+- **Scope**: Use simple figures in primary geometry.
+- **Example**: A pentagon.
+- **Near miss**: A circle has a curved boundary.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### cube (`cube`)
+
+- **Definition**: A cube is a solid bounded by six equal square faces.
+- **Scope**: Rotations preserve the solid.
+- **Example**: A unit block with equal edges.
+- **Near miss**: A 1 by 2 by 3 block.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### cuboid (`cuboid`)
+
+- **Definition**: A cuboid is a solid with six rectangular faces meeting at right angles.
+- **Scope**: Include cubes.
+- **Example**: A 1 by 2 by 3 box.
+- **Near miss**: A cylinder has a curved surface.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### set of objects (`set-of-objects`)
+
+- **Definition**: A set of objects is a collection specified by membership.
+- **Scope**: Order and repeated mentions do not change membership.
+- **Example**: The even numbers below ten and above zero.
+- **Near miss**: A sequence can distinguish repeated entries.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### direct proportion (`direct-proportion`)
+
+- **Definition**: Direct proportion is a relationship in which one quantity equals a constant times the other.
+- **Scope**: Doubling the input doubles the output.
+- **Example**: Three pounds per ticket without fees.
+- **Near miss**: A fixed booking fee breaks the relationship.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### digit (`digit`)
+
+- **Definition**: A digit is a single symbol used to write a numeral in a positional system.
+- **Scope**: Use 0 through 9 in base ten.
+- **Example**: 7 in 72.
+- **Near miss**: 72 contains two symbols.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### number pyramid (`number-pyramid`)
+
+- **Definition**: A number pyramid is a triangular arrangement of cells in which a stated rule determines a parent from neighbouring children.
+- **Scope**: State the operation and direction.
+- **Example**: A 3 and 4 pair supports 7 under addition.
+- **Near miss**: An unrelated triangular pattern has no parent rule.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### number grid (`number-grid`)
+
+- **Definition**: A number grid is a rectangular arrangement of numbers in indexed rows and columns.
+- **Scope**: Specify the traversal and rule.
+- **Example**: A hundred square read across rows.
+- **Near miss**: A single scale on a ruler is a number line.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research, MEP lesson headings and exercise families
+- **History**: 2026-12-12 added as a primary maths candidate.
+
+### debt (`debt`)
+
+- **Definition**: A debt is an amount owed to another person or organisation.
+- **Scope**: Record the amount owed as a positive magnitude before subtracting it from cash.
+- **Example**: Owing £3 means a debt of £3.
+- **Near miss**: A negative temperature is below zero but represents no money owed.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research MEP, `y3/practice/p104/q02` and `y4/lesson/l117/a07`
+- **History**: 2026-12-12 added as candidate.
+
+### net balance (`net-balance`)
+
+- **Definition**: A net balance is a signed amount remaining after subtracting what is owed from what is held.
+- **Scope**: In cash and debt tasks, use the same currency unit for both amounts. Equal amounts give zero.
+- **Example**: With £2 in cash and £5 owed, the net balance is −£3.
+- **Near miss**: The £5 debt alone omits the cash held.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research MEP, `y4/revision/p030/q01` and `y4/lesson/l117/a07`
+- **History**: 2026-12-12 added as candidate.
+
+### prime number (`prime-number`)
+
+- **Definition**: A prime number is a positive integer with exactly two distinct positive factors.
+- **Scope**: Count 1 and the number itself. Exclude 1 because it has only one positive factor.
+- **Example**: 7 has exactly the factors 1 and 7.
+- **Near miss**: A prime factor must divide a specified number. For instance, 7 is prime but is not a factor of 12.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research MEP, `y4/practice/p129/q02`
+- **History**: 2026-12-12 added as candidate.
+
+### statistical range (`statistical-range`)
+
+- **Definition**: A statistical range is a measure of spread equal to the greatest observation minus the least observation.
+- **Scope**: Use a single unit throughout. A constant data set has range zero.
+- **Example**: The range of 2, 5 and 9 is 7.
+- **Near miss**: The median is 5. It describes the middle of the ordered data.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research MEP, `y4/practice/p121/q02`
+- **History**: 2026-12-12 added as candidate.
+
+### digit sum (`digit-sum`)
+
+- **Definition**: A digit sum is a total obtained by adding the digits of a whole number.
+- **Scope**: Use the decimal digits once each, including repeated digits.
+- **Example**: The digit sum of 121 is 4.
+- **Near miss**: The expanded form 100 + 20 + 1 gives the number itself.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research MEP, `y4/practice/p110/q05`
+- **History**: 2026-12-12 added as candidate.
+
+### digit product (`digit-product`)
+
+- **Definition**: A digit product is a result of multiplying the digits of a whole number together.
+- **Scope**: Use ordinary decimal notation. A zero digit makes the product zero.
+- **Example**: The digit product of 1312 is 6.
+- **Near miss**: Adding the digits of 1312 gives 7, its digit sum.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-research MEP, `y4/practice/p136/q03`
+- **History**: 2026-12-12 added as candidate.
