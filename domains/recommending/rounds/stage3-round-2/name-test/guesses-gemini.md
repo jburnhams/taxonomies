@@ -1,0 +1,25 @@
+- version of a work: A specific edition, release, format, or recording of an underlying media work, such as an unabridged audiobook edition, director's cut, or dubbed version.
+- work collection: A grouped entity of multiple related works—such as a book series, show, anthology, franchise, or curated bundle—that can be offered or navigated as a unit.
+- popularity: A descriptive or ranking signal capturing how widely a work or item is played, searched, or engaged with across the audience.
+- creator: A person or entity responsible for making or performing a work, such as an author, narrator, director, studio, or channel.
+- up next: A recommendation surface or queue slot suggesting the item to play immediately after the current video or audiobook finishes.
+- follow: A user action or explicit relationship indicating ongoing interest in a creator, series, or collection to influence future recommendations.
+- coverage: A descriptive measure of how much of the catalog, item metadata, or user-interest space is populated or reached by available features or recommendations.
+- related list: A screen section or list displaying items recommended alongside a specific video or audiobook based on similarity or co-engagement with it.
+- every surface: A cross-cutting scope denoting rules, signals, or behaviors that apply across all recommendation screens and placements rather than a single one.
+- search: The query-driven screen where recommendations retrieve and rank items in response to a user's explicit search input.
+- skippable segment: A labeled time range within a video or audiobook—such as an intro, recap, ad read, or credits—that a user can skip over during playback.
+- row: A horizontal shelf of recommended items placed on a screen, typically organized around a single theme, strategy, or candidate source.
+- part of a work: A sub-unit inside a single media work—such as a chapter, scene, or clip—that can be described, played, or recommended below the whole-work level.
+- watch time: A playback metric recording the amount of time a user spent watching a video or listening to an audiobook.
+- creator page: A screen dedicated to a particular creator that showcases their works, collections, and creator-centered recommendations.
+- continue list: A shelf or list on a screen displaying in-progress videos, audiobooks, or series so the user can return to unfinished playback.
+- resumption: The playback event or recommendation pattern of picking up a partially finished video or audiobook from where the user last stopped.
+- repeat play: The playback pattern of a user re-watching a video or re-listening to an audiobook or segment they have already played before.
+- enrichment tier: A classification indicating the depth or level of descriptive metadata, annotations, or derived features available for a work.
+- watch history: The record of a user's past playback activity across videos and audiobooks, used as both a recommendation signal and a user-facing log.
+- home page: The main landing screen where the recommendation engine presents personalized rows and top-level offers when a user opens the product.
+- theme page: A dedicated screen organized around a specific genre, topic, mood, or curated theme featuring matching works and rows.
+- media work: The core conceptual title being offered—such as an individual video, film, or audiobook—distinct from its specific versions, parts, or enclosing collections.
+- play: A recorded playback interaction representing a user starting or engaging in a session of watching a video or listening to an audiobook.
+- series continuation: A recommendation or playback progression that offers the next installment, such as the next episode or next book, in a sequential collection the user is following.

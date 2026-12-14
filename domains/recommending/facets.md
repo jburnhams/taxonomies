@@ -136,7 +136,7 @@ elearning use's decisions.
 
 ## Stage 3 (media): grain and surface
 
-Two sorting questions for the video and audiobook uses (scope CQ21 and CQ22). Status: `candidate`, 2026-12-14. They come from the framework's catalogue identity (§10.3: work, edition, recording, narrator) and its surface table (§10.2: homepage, up next, detail, channel, theme, search, continue). Set A still sorts every source and finding; these sort only media decisions and facts.
+Two sorting questions for the video and audiobook uses (scope CQ21 and CQ22). Status: `candidate`, 2026-12-14: agreed by two raters, waiting for the third family (OpenAI, over its usage limit until 2026-12-19). They come from the framework's catalogue identity (§10.3: work, edition, recording, narrator) and its surface table (§10.2: homepage, up next, detail, channel, theme, search, continue). Set A still sorts every source and finding; these sort only media decisions and facts.
 
 ### What level of thing (`grain`)
 

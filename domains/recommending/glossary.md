@@ -1325,23 +1325,23 @@ use for it, a definition, an example and a near miss.
 - **Scope**: Includes listening time. Excludes the length of the work and a skipped part counted as seen.
 - **Aliases**: listening time, time spent, seconds seen
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.3: listen time and content coverage differ at variable playback speed.
-- **Near miss**: Coverage: the share of the work, not the seconds.
+- **Near miss**: Share seen: the share of the work, not the seconds.
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: watch time 77 / 18
 - **History**: 2026-12-14 added (stage 3 started).
 
-### coverage (`coverage`)
+### share seen (`coverage`)
 
-- **Definition**: Coverage is a measure: the share of a work that was seen or heard, whatever time it took.
+- **Definition**: Share seen is a measure: the share of a work that was seen or heard, whatever time it took.
 - **Scope**: Includes the 90% seen that counts a video as finished.
-- **Aliases**: share seen, progress through
+- **Aliases**: coverage, progress through
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.3.
 - **Near miss**: Watch time: seconds, which a faster playback speed shortens.
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: coverage 30 / 14; completion 62 / 21
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 relabelled from "coverage" after the round 2 name test: Gemini read it as how much of the catalogue the recommendations reach, which is the usual meaning of "coverage" in the field.
 
 ### skippable segment (`skippable-segment`)
 

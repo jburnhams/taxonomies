@@ -1,0 +1,22 @@
+{
+  "family": "gemini",
+  "route": "cli",
+  "tool": "agy -p",
+  "model": "gemini-4-neon-high",
+  "effort": "high",
+  "date_utc": "2026-12-14T23:55Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": false,
+    "read_only": false,
+    "user_settings_and_memory": "not disabled: agy has no switch for it"
+  },
+  "deviations": [
+    "tools_off, read_only: agy -p has no switch; run in a new empty folder"
+  ],
+  "prompt_file": "prompt-gemini.md",
+  "prompt_sha256": "0492c82657ab739e484cbf93c530f42d1da08cf2574aa5940197539b2cf1e7f8",
+  "answer_file": "answers/gemini.csv",
+  "answer_sha256": "84b4eb865a23d99fcb95ad37153c21524b973321e1fff6e0e730ab2c64f84386",
+  "raw_file": "gemini.raw.txt"
+}

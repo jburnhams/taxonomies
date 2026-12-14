@@ -1,5 +1,14 @@
 # Recommending taxonomy: changelog
 
+## 2026-12-14
+
+**Start stage 3 (media): frame, facets, candidate glossary, two rounds with two of three raters (branch `claude/recommending-stage-3`).** Jonathan asked for stage 3 while Tubes gathers data. Left `candidate`: Codex was over its usage limit until 2026-12-19, so the third family has not rated.
+- `scope.md`: stage 3 in progress; competency questions 21-26.
+- `facets.md`: `grain` (creator, media work, version of a work, work collection, part of a work) and `surface` (home page, up next, related list, creator page, theme page, search, continue list, every surface).
+- `glossary.md`: 25 `candidate` entries: 13 facet values and 12 terms (play, resumption, series continuation, repeat play, watch time, share seen, skippable segment, popularity, enrichment tier, row, follow, watch history). `check_domain.py`: 111 terms, only the three known plural flags.
+- `rounds/stage3-round-1/` **new** (40 quoted sentences: κ 0.84 and 0.92, Claude and Gemini) and `rounds/stage3-round-2/` **new** (48 fresh sentences written by Gemini: κ 1.00 and 1.00, every value five items or more; name test 24 of 25 with one reader). `coverage` relabelled `share seen` (ID kept) after the name test.
+- Not done: the OpenAI rater for both rounds and the name test; adoption.
+
 ## 2026-12-07
 
 **Adopt stage 2 after rounds 2-3 (branch `claude/recommending-stage-2`).**
