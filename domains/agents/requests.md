@@ -270,3 +270,27 @@ answers back to the asker. Nothing here is deleted.
 - **From**: [#101](https://github.com/jburnhams/taxonomies/issues/101)
 - **Outcome**: clarified, `completion-gate`. Non-breaking (R4): the label stays "completion gate" and "completion check" becomes an alias, so `lookup` on agent-design's word finds the term; the scope now says a gate here is a code check, never a wait for a person (that is `ask-person`; Keel's schema identifier `gate` names the wait, and the glossary's own `gate` is a control response that settles the case itself, so the two are not the same word in prose). Prose in agent-design and strata-agent uses "completion gate". agent-design's 2026-10-23 decision row ("completion checks") is a design record and is Jonathan's to reword; this does not edit it.
 - **Answered**: 2026-12-07, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### workload credential (`issue-177`)
+
+- **Ask**: new
+- **Concept**: A workload credential is an authority grant that a harness issues to an agent (not to a person) so a downstream service can tell which agent is calling and scope what it may do, such as a Workload Authorization Grant.
+- **Looked at**: `lookup agents "agent identity credential for calling tools"` gave `agent`, `model` (area) and `agent-tool`: none covers the credential an agent presents as itself. `authority` is what a run may do, not the credential that carries it downstream.
+- **Example**: https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/ ; agent-design `spec/keel/authority.md` §8 `workload` mode (adopted 2026-12-14).
+- **Warrant**: 3: the WAG draft and MCP's workload identity federation extension, Keel's `service` and `workload` auth modes, Claude Tag's federated access.
+- **Asked**: Weekly research pass 2026-12-14, branch `claude/project-thread-ouldi4` (prompts and agent-design).
+- **From**: [#177](https://github.com/jburnhams/taxonomies/issues/177)
+- **Outcome**: backlog: tool use or control (credentials a run presents downstream), not built for this. Open row in [`backlog.md`](./backlog.md); write "workload credential" until then. `authority` stays what a run may do.
+- **Answered**: 2026-12-14, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### async tool call (`issue-176`)
+
+- **Ask**: new
+- **Concept**: An async tool call is a tool call whose first tool result says the call is still running, so the agent keeps working and the final result arrives later for the same call.
+- **Looked at**: `lookup agents "tool call whose result arrives later while the agent keeps working"` gave `tool-call` and `tool-result` as near: neither names a call that stays open across turns with a running first result and a late final one. `mcp-events` and task handles cover the server side, not what the model is told.
+- **Example**: https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools (running result, late result, wait tool); agent-design `spec/keel/tools-and-agents.md` §4e (adopted 2026-12-14).
+- **Warrant**: 3: Anthropic's Messages API and Managed Agents (2026-12-09), MCP task handles as Keel follows them, Claude Code's background `Bash` notices.
+- **Asked**: Weekly research pass 2026-12-14, branch `claude/project-thread-ouldi4` (prompts and agent-design).
+- **From**: [#176](https://github.com/jburnhams/taxonomies/issues/176)
+- **Outcome**: backlog: tool use, which no stage has built. Open row in [`backlog.md`](./backlog.md); write "async tool call" until then. `tool-result` stays the message and `task handle` (#84) the MCP token.
+- **Answered**: 2026-12-14, Claude (intake in the Taxonomies project, asked by Jonathan)

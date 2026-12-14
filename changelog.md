@@ -2,6 +2,12 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-14
+
+**Weekly term intake (branch `claude/project-thread-ghgo9x`).** Five new requests answered: learning #172-#174 as candidates, agents #176-#177 as backlog. Nothing breaking.
+- `domains/learning/glossary.md`, `requests.md`, `changelog.md`: three new candidates (`onset`, `schwa`, `minimal-pair`), J8 item 14.
+- `domains/agents/requests.md`, `backlog.md`, `changelog.md`: two backlog rows for tool use.
+
 ## 2026-12-12
 
 Learning, primary maths. No breaking changes.
