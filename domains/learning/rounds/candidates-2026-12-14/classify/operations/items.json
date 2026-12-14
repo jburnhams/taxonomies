@@ -1,0 +1,527 @@
+[
+ {
+  "term": "addition",
+  "kind": "target",
+  "belongs_to": "addition",
+  "text": "Year 3 learners convert 1 metre and 35 centimetres into matching units before joining them to find the combined length.",
+  "id": "ope001"
+ },
+ {
+  "term": "addition",
+  "kind": "target",
+  "belongs_to": "addition",
+  "text": "You have 14 red marbles in one jar and 9 blue marbles in another; put both quantities together to calculate their overall sum.",
+  "id": "ope002"
+ },
+ {
+  "term": "addition",
+  "kind": "target",
+  "belongs_to": "addition",
+  "text": "During tidy-up time, a teacher asks Reception children to merge a stack of 6 picture books with a stack of 8 picture books and report how many books there are altogether.",
+  "id": "ope003"
+ },
+ {
+  "term": "addition",
+  "kind": "near",
+  "belongs_to": "multiplication",
+  "text": "To price six cinema tickets costing £4 each, a pupil scales the single ticket price sixfold instead of combining two separate costs.",
+  "id": "ope004"
+ },
+ {
+  "term": "subtraction",
+  "kind": "target",
+  "belongs_to": "subtraction",
+  "text": "Year 2 pupils compare a 19 cm ribbon against a 12 cm ribbon to work out how much longer one strip is than the other.",
+  "id": "ope005"
+ },
+ {
+  "term": "subtraction",
+  "kind": "target",
+  "belongs_to": "subtraction",
+  "text": "A baker places 24 scones on a display tray and sells 9 before lunchtime; calculate how many scones stay unsold.",
+  "id": "ope006"
+ },
+ {
+  "term": "subtraction",
+  "kind": "target",
+  "belongs_to": "subtraction",
+  "text": "Sam already holds 7 stickers and needs 15 to fill a chart; which calculation determines the missing part required to bridge the gap?",
+  "id": "ope007"
+ },
+ {
+  "term": "subtraction",
+  "kind": "near",
+  "belongs_to": "inverse-operation",
+  "text": "To verify whether 15 − 6 = 9 is right, Maya reverses the step by combining 9 and 6 to return to her starting value of 15.",
+  "id": "ope008"
+ },
+ {
+  "term": "multiplication",
+  "kind": "target",
+  "belongs_to": "multiplication",
+  "text": "Key Stage 2 learners stretch a 6 cm strip fourfold through scaling to determine the length of the enlarged bar.",
+  "id": "ope009"
+ },
+ {
+  "term": "multiplication",
+  "kind": "target",
+  "belongs_to": "multiplication",
+  "text": "Five fruit crates hold 3 pears each; perform the calculation that combines the crate count and the crate size to yield the total fruit.",
+  "id": "ope010"
+ },
+ {
+  "term": "multiplication",
+  "kind": "target",
+  "belongs_to": "multiplication",
+  "text": "In today's lesson, pupils represent 4 rows of 7 chairs as a single arithmetic calculation rather than repeatedly summing sevens.",
+  "id": "ope011"
+ },
+ {
+  "term": "multiplication",
+  "kind": "near",
+  "belongs_to": "equal-grouping",
+  "text": "Before writing any number sentence, children gather 20 loose counters and sort them into four dishes holding five counters each.",
+  "id": "ope012"
+ },
+ {
+  "term": "division",
+  "kind": "target",
+  "belongs_to": "division",
+  "text": "Year 3 pupils solve fair-sharing tasks in which 24 pencils are handed out equally among 6 tables to find each table's allocation.",
+  "id": "ope013"
+ },
+ {
+  "term": "division",
+  "kind": "target",
+  "belongs_to": "division",
+  "text": "Seven identical packs hold 42 crayons altogether; use a single calculation to work out the missing crayon count inside one pack.",
+  "id": "ope014"
+ },
+ {
+  "term": "division",
+  "kind": "target",
+  "belongs_to": "division",
+  "text": "At the start of the lesson, the teacher models how many 4 cm strips can be snipped from a 28 cm paper tape using one calculation.",
+  "id": "ope015"
+ },
+ {
+  "term": "division",
+  "kind": "near",
+  "belongs_to": "subtraction",
+  "text": "From a shelf holding 16 storybooks, a child removes just one bundle of 4 books to see how many stay on the shelf.",
+  "id": "ope016"
+ },
+ {
+  "term": "inverse-operation",
+  "kind": "target",
+  "belongs_to": "inverse-operation",
+  "text": "Pupils check completed calculations by applying the opposite process that undoes the first step and restores the original input.",
+  "id": "ope017"
+ },
+ {
+  "term": "inverse-operation",
+  "kind": "target",
+  "belongs_to": "inverse-operation",
+  "text": "You trebled a hidden number and then raised it by 4 to reach 25; undo each step backwards to uncover the starting number.",
+  "id": "ope018"
+ },
+ {
+  "term": "inverse-operation",
+  "kind": "target",
+  "belongs_to": "inverse-operation",
+  "text": "A teacher reminds Year 5 that halving undoes doubling, while noting that multiplying by zero has no valid reversal because zero cannot act as a divisor.",
+  "id": "ope019"
+ },
+ {
+  "term": "inverse-operation",
+  "kind": "near",
+  "belongs_to": "commutativity",
+  "text": "Instead of undoing 7 + 9 = 16, a pupil checks the total by rewriting it as 9 + 7, knowing that switching the two inputs keeps the answer identical.",
+  "id": "ope020"
+ },
+ {
+  "term": "commutativity",
+  "kind": "target",
+  "belongs_to": "commutativity",
+  "text": "Year 2 children rotate a pegboard array through a quarter turn to observe that trading the positions of two multiplied numbers keeps the total unchanged.",
+  "id": "ope021"
+ },
+ {
+  "term": "commutativity",
+  "kind": "target",
+  "belongs_to": "commutativity",
+  "text": "Why do 4 + 13 and 13 + 4 give the same total, and what mathematical property explains why swapping the pair of inputs works for both adding and multiplying?",
+  "id": "ope022"
+ },
+ {
+  "term": "commutativity",
+  "kind": "target",
+  "belongs_to": "commutativity",
+  "text": "A teacher threads 3 yellow beads followed by 8 green beads onto a lace, then reverses the order on a second lace to demonstrate that the combined count stays unaltered.",
+  "id": "ope023"
+ },
+ {
+  "term": "commutativity",
+  "kind": "near",
+  "belongs_to": "inverse-operation",
+  "text": "Rather than trading the order of 6 and 4 in 6 × 4 = 24, a learner starts at 24 and reverses the step with 24 ÷ 4 to get back to 6.",
+  "id": "ope024"
+ },
+ {
+  "term": "double",
+  "kind": "target",
+  "belongs_to": "double",
+  "text": "Reception pupils pair a tower of 6 interlocking cubes with a second matching tower of 6 cubes to form twice the starting amount.",
+  "id": "ope025"
+ },
+ {
+  "term": "double",
+  "kind": "target",
+  "belongs_to": "double",
+  "text": "Look at a domino displaying 9 dots on its left half and an identical 9 dots on its right half; write down the combined value of the two matching halves.",
+  "id": "ope026"
+ },
+ {
+  "term": "double",
+  "kind": "target",
+  "belongs_to": "double",
+  "text": "One watering can holds 3 litres; how much water do you hold altogether if you pick up a second identical full can?",
+  "id": "ope027"
+ },
+ {
+  "term": "double",
+  "kind": "near",
+  "belongs_to": "addition",
+  "text": "Beginning with 8 conkers on the mat, a learner brings over just 2 extra conkers to find a combined total of 10.",
+  "id": "ope028"
+ },
+ {
+  "term": "equal-grouping",
+  "kind": "target",
+  "belongs_to": "equal-grouping",
+  "text": "Year 1 learners sort 18 counters into trays holding identical counts, distinguishing how many trays exist from how many counters sit inside each tray.",
+  "id": "ope029"
+ },
+ {
+  "term": "equal-grouping",
+  "kind": "target",
+  "belongs_to": "equal-grouping",
+  "text": "Pack these 15 shells into small pouches containing 3 shells apiece, then record both the pouch count and the number of shells per pouch.",
+  "id": "ope030"
+ },
+ {
+  "term": "equal-grouping",
+  "kind": "target",
+  "belongs_to": "equal-grouping",
+  "text": "During practical work, children organise 12 cubes into rows of matching length so every row holds four cubes rather than uneven amounts.",
+  "id": "ope031"
+ },
+ {
+  "term": "equal-grouping",
+  "kind": "near",
+  "belongs_to": "remainder",
+  "text": "After packing 19 marbles into as many complete bags of 4 as possible, pupils focus on the 3 spare marbles left outside the bags.",
+  "id": "ope032"
+ },
+ {
+  "term": "factor",
+  "kind": "target",
+  "belongs_to": "factor",
+  "text": "Year 4 pupils list every pair of positive integers whose product is 18, noting that a number qualifies whichever side of the multiplication sign it occupies.",
+  "id": "ope033"
+ },
+ {
+  "term": "factor",
+  "kind": "target",
+  "belongs_to": "factor",
+  "text": "Find every counting number that goes into 20 cleanly so you can match each one with its partner to produce 20.",
+  "id": "ope034"
+ },
+ {
+  "term": "factor",
+  "kind": "target",
+  "belongs_to": "factor",
+  "text": "In the equation 4 × 9 = 36, what mathematical term names the role shared by both 4 and 9?",
+  "id": "ope035"
+ },
+ {
+  "term": "factor",
+  "kind": "near",
+  "belongs_to": "multiple",
+  "text": "Asked about the number 12, a learner writes down 36 because 12 multiplied by 3 makes 36, even though 36 cannot split 12 into whole sets.",
+  "id": "ope036"
+ },
+ {
+  "term": "multiple",
+  "kind": "target",
+  "belongs_to": "multiple",
+  "text": "Pupils build ascending lists starting at 7—such as 7, 14, 21 and 28—by multiplying 7 by successive whole numbers, while recognising that 0 also belongs to this set.",
+  "id": "ope037"
+ },
+ {
+  "term": "multiple",
+  "kind": "target",
+  "belongs_to": "multiple",
+  "text": "Circle every value in the row 0, 4, 8, 12, 15, 20 that results from multiplying 4 by an integer.",
+  "id": "ope038"
+ },
+ {
+  "term": "multiple",
+  "kind": "target",
+  "belongs_to": "multiple",
+  "text": "The teacher explains that in maths this word does not mean 'several'; it denotes any value obtained when a chosen integer is scaled by another integer.",
+  "id": "ope039"
+ },
+ {
+  "term": "multiple",
+  "kind": "near",
+  "belongs_to": "factor",
+  "text": "When working with 10, a pupil picks 5 because 5 pairs with 2 to produce 10 and goes into 10 cleanly.",
+  "id": "ope040"
+ },
+ {
+  "term": "product",
+  "kind": "target",
+  "belongs_to": "product",
+  "text": "Learners name the numerical result produced when two factors are multiplied, recognising that multiplying by zero still yields a valid outcome of zero.",
+  "id": "ope041"
+ },
+ {
+  "term": "product",
+  "kind": "target",
+  "belongs_to": "product",
+  "text": "When you compute 8 × 7, what single mathematical noun names the final answer alone rather than the two numbers being multiplied?",
+  "id": "ope042"
+ },
+ {
+  "term": "product",
+  "kind": "target",
+  "belongs_to": "product",
+  "text": "During mental maths, the teacher asks Year 3 to call out only the final value from 0 × 9, reinforcing that zero counts as an outcome of multiplying.",
+  "id": "ope043"
+ },
+ {
+  "term": "product",
+  "kind": "near",
+  "belongs_to": "multiplication-table",
+  "text": "Pupils scan a full 12-by-12 wall display that organises all answers for pairs of factors from 1 to 12 into neat rows and columns.",
+  "id": "ope044"
+ },
+ {
+  "term": "divisor",
+  "kind": "target",
+  "belongs_to": "divisor",
+  "text": "Year 5 learners pinpoint the nonzero number doing the dividing in any sharing calculation, including cases that leave a spare amount.",
+  "id": "ope045"
+ },
+ {
+  "term": "divisor",
+  "kind": "target",
+  "belongs_to": "divisor",
+  "text": "In the statement 19 ÷ 4 = 4 with 3 spare, circle the 4 that you are splitting 19 by and explain why zero is forbidden in that position.",
+  "id": "ope046"
+ },
+ {
+  "term": "divisor",
+  "kind": "target",
+  "belongs_to": "divisor",
+  "text": "When working out 23 ÷ 5, what term names the number 5 acting on 23, even though 5 does not fit cleanly into 23?",
+  "id": "ope047"
+ },
+ {
+  "term": "divisor",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "In the calculation 29 ÷ 6, the teacher highlights the starting value 29—the whole quantity waiting to be split up—and asks pupils for its technical name.",
+  "id": "ope048"
+ },
+ {
+  "term": "remainder",
+  "kind": "target",
+  "belongs_to": "remainder",
+  "text": "Pupils verify that after packing as many full cartons of 6 eggs as possible from 29 eggs, the spare whole count is strictly less than 6.",
+  "id": "ope049"
+ },
+ {
+  "term": "remainder",
+  "kind": "target",
+  "belongs_to": "remainder",
+  "text": "Deal 22 biscuits fairly onto 5 plates until no more full rounds can be made; how many unshared biscuits are left over?",
+  "id": "ope050"
+ },
+ {
+  "term": "remainder",
+  "kind": "target",
+  "belongs_to": "remainder",
+  "text": "A teacher stops a child who finished with 7 loose counters while making sets of 5, pointing out that one extra full set of 5 can still be built so the leftover amount must drop below 5.",
+  "id": "ope051"
+ },
+ {
+  "term": "remainder",
+  "kind": "near",
+  "belongs_to": "divisibility",
+  "text": "Year 4 pupils test whether 42 sweets pack neatly into bags of 6 with zero spare, checking whether 6 goes cleanly into 42.",
+  "id": "ope052"
+ },
+ {
+  "term": "divisibility",
+  "kind": "target",
+  "belongs_to": "divisibility",
+  "text": "Year 5 learners practise quick digit checks to tell whether a nonzero integer such as 3 or 9 goes cleanly into a larger integer with nothing left spare.",
+  "id": "ope053"
+ },
+ {
+  "term": "divisibility",
+  "kind": "target",
+  "belongs_to": "divisibility",
+  "text": "Decide whether 5 fits into 85 with nothing left over, and explain why zero cannot occupy the first place in this integer relation.",
+  "id": "ope054"
+ },
+ {
+  "term": "divisibility",
+  "kind": "target",
+  "belongs_to": "divisibility",
+  "text": "Instead of working out the quotient, the class simply decides whether 4 fits a whole number of times into each integer on the board with zero surplus.",
+  "id": "ope055"
+ },
+ {
+  "term": "divisibility",
+  "kind": "near",
+  "belongs_to": "remainder",
+  "text": "When splitting 25 into sets of 4, a learner records the leftover amount of 1 that stays ungrouped after six complete sets are formed.",
+  "id": "ope056"
+ },
+ {
+  "term": "prime-number",
+  "kind": "target",
+  "belongs_to": "prime-number",
+  "text": "Year 5 pupils explain why 1 is left out of this special class of positive integers, since 1 possesses only a single positive divisor rather than two separate ones.",
+  "id": "ope057"
+ },
+ {
+  "term": "prime-number",
+  "kind": "target",
+  "belongs_to": "prime-number",
+  "text": "During an investigation, a learner concludes that 2 belongs to this set because its only whole-number divisors are 1 and 2, whereas 9 has three.",
+  "id": "ope058"
+ },
+ {
+  "term": "prime-number",
+  "kind": "near",
+  "belongs_to": "prime-factor",
+  "text": "Learners decompose 30 into two-divisor components that each go cleanly into 30, rejecting 7 because 7 does not go into 30.",
+  "id": "ope059"
+ },
+ {
+  "term": "prime-factor",
+  "kind": "target",
+  "belongs_to": "prime-factor",
+  "text": "Year 6 learners draw branching trees to break a chosen positive integer into indivisible building blocks that each have just two distinct divisors, allowing repeated values such as 2, 2 and 3 for 12.",
+  "id": "ope060"
+ },
+ {
+  "term": "prime-factor",
+  "kind": "target",
+  "belongs_to": "prime-factor",
+  "text": "List the smallest unbreakable whole numbers greater than 1 that go cleanly into 18, showing how repeating one of them rebuilds 18.",
+  "id": "ope061"
+ },
+ {
+  "term": "prime-factor",
+  "kind": "target",
+  "belongs_to": "prime-factor",
+  "text": "The teacher explains that 5 qualifies for 20 because it cannot be broken down further and goes cleanly into 20, while 4 is rejected because 4 splits into 2 and 2.",
+  "id": "ope062"
+ },
+ {
+  "term": "prime-factor",
+  "kind": "near",
+  "belongs_to": "factor",
+  "text": "When writing down all whole-number pairs whose multiplication makes 24, a pupil includes 6 and 8 even though both can be split into smaller parts.",
+  "id": "ope063"
+ },
+ {
+  "term": "even-number",
+  "kind": "target",
+  "belongs_to": "even-number",
+  "text": "Pupils extend their understanding of integers that split cleanly into twos to recognise that 0 and −6 also belong to this category.",
+  "id": "ope064"
+ },
+ {
+  "term": "even-number",
+  "kind": "target",
+  "belongs_to": "even-number",
+  "text": "Sort the integers −8, −3, 0, 5 and 14 by ticking every integer that forms exact pairs with no single item left out.",
+  "id": "ope065"
+ },
+ {
+  "term": "even-number",
+  "kind": "target",
+  "belongs_to": "even-number",
+  "text": "Can −12 be shared into two matching halves with nothing spare, and what kind of integer does that make −12?",
+  "id": "ope066"
+ },
+ {
+  "term": "even-number",
+  "kind": "near",
+  "belongs_to": "odd-number",
+  "text": "A pupil tests −7 by arranging counters into pairs and discovers one left without a partner, placing −7 in the opposite integer category.",
+  "id": "ope067"
+ },
+ {
+  "term": "odd-number",
+  "kind": "target",
+  "belongs_to": "odd-number",
+  "text": "Learners identify integers—including negative values such as −5 and −11—that always leave a surplus of 1 when split by 2.",
+  "id": "ope068"
+ },
+ {
+  "term": "odd-number",
+  "kind": "target",
+  "belongs_to": "odd-number",
+  "text": "Line up 13 cubes in pairs along a desk; notice the lone cube at the end and name the class of integer that behaves in this way.",
+  "id": "ope069"
+ },
+ {
+  "term": "odd-number",
+  "kind": "target",
+  "belongs_to": "odd-number",
+  "text": "The teacher highlights that 9 and 15 both fall into this integer class even though they split cleanly into threes, because splitting either by 2 leaves 1 spare.",
+  "id": "ope070"
+ },
+ {
+  "term": "odd-number",
+  "kind": "near",
+  "belongs_to": "even-number",
+  "text": "A Year 2 learner wonders where 0 fits and discovers that zero counters leave nothing unpaired when arranged into twos.",
+  "id": "ope071"
+ },
+ {
+  "term": "multiplication-table",
+  "kind": "target",
+  "belongs_to": "multiplication-table",
+  "text": "Year 4 pupils track across rows and down columns on a 12-by-12 square grid to read off the products of paired whole numbers.",
+  "id": "ope072"
+ },
+ {
+  "term": "multiplication-table",
+  "kind": "target",
+  "belongs_to": "multiplication-table",
+  "text": "Complete the blank squares in this organised wall chart displaying every product from 1 × 8 through to 12 × 8.",
+  "id": "ope073"
+ },
+ {
+  "term": "multiplication-table",
+  "kind": "target",
+  "belongs_to": "multiplication-table",
+  "text": "Every morning the class recites the ordered list of 6-fact products from one six up to twelve sixes displayed on the classroom poster.",
+  "id": "ope074"
+ },
+ {
+  "term": "multiplication-table",
+  "kind": "near",
+  "belongs_to": "product",
+  "text": "Pointing to a single cell showing 42 on a wall chart of sixes and sevens, the teacher asks what word names that individual outcome rather than the whole chart.",
+  "id": "ope075"
+ }
+]

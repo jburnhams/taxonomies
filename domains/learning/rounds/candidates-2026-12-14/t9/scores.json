@@ -11,6 +11,10 @@
   "free": {
    "score": "missed",
    "why": "Describes app difficulty/pacing adjustment, which key idea explicitly excludes."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Range/measurement scale; misses ordered values tied to progression sub-levels, leans difficulty."
   }
  },
  "skill-graph": {
@@ -25,6 +29,10 @@
   "free": {
    "score": "partial",
    "why": "Captures network and prerequisites; misses typed relations and progression levels."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Skills map with relationships/dependencies guiding progression; captures core idea."
   }
  },
  "phoneme": {
@@ -39,6 +47,10 @@
   "free": {
    "score": "partial",
    "why": "Speech-sound unit, but omits distinguishing words and not-a-letter contrast."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Smallest sound unit distinguishing meaning; extra skill sense doesn't contradict."
   }
  },
  "grapheme": {
@@ -53,6 +65,10 @@
   "free": {
    "score": "partial",
    "why": "Letter(s) unit of writing, but misses link to representing one phoneme."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Written letter(s) representing a speech sound."
   }
  },
  "digraph": {
@@ -67,6 +83,10 @@
   "free": {
    "score": "clear",
    "why": "Two letters making a single sound, with examples."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Two letters representing a single sound."
   }
  },
  "syllable": {
@@ -81,6 +101,10 @@
   "free": {
    "score": "clear",
    "why": "Word part with a single vowel sound."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Pronunciation unit with one vowel sound."
   }
  },
  "letter-name": {
@@ -95,6 +119,10 @@
   "free": {
    "score": "clear",
    "why": "Saying the letter's name, e.g. B as bee."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Name of the letter, e.g. 'bee' for B."
   }
  },
  "alphabetical-order": {
@@ -109,6 +137,10 @@
   "free": {
    "score": "partial",
    "why": "A–Z sequence for locating, but applied to curriculum topics rather than letters/words."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Arranging items by A-to-Z letter sequence."
   }
  },
  "print-concepts": {
@@ -123,6 +155,10 @@
   "free": {
    "score": "clear",
    "why": "Covers how print works: direction, words vs letters, book handling."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Understanding how print works, directionality, print carries meaning."
   }
  },
  "compound-word": {
@@ -137,6 +173,10 @@
   "free": {
    "score": "clear",
    "why": "Word formed by combining existing words, with examples."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Two smaller words combined into one word."
   }
  },
  "antonym": {
@@ -149,6 +189,10 @@
    "why": "Opposite-meaning word; extra taxonomy speculation doesn't contradict."
   },
   "free": {
+   "score": "clear",
+   "why": "Word with opposite meaning."
+  },
+  "opencode": {
    "score": "clear",
    "why": "Word with opposite meaning."
   }
@@ -165,6 +209,10 @@
   "free": {
    "score": "partial",
    "why": "Irregular spelling idea, but rules framed as absolute, not taught-so-far."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Irregular spelling word; misses relativity to correspondences taught so far."
   }
  },
  "blending": {
@@ -179,6 +227,10 @@
   "free": {
    "score": "missed",
    "why": "Describes blended learning, not joining phonemes into a word."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Blended learning sense, not joining phonemes into words"
   }
  },
  "segmenting": {
@@ -193,6 +245,10 @@
   "free": {
    "score": "missed",
    "why": "Describes splitting curriculum or learners, not word into phonemes."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Breaking content or grouping learners, not splitting words into phonemes"
   }
  },
  "sound-position": {
@@ -207,6 +263,10 @@
   "free": {
    "score": "clear",
    "why": "Phoneme position beginning, middle or end matches key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Where a sound occurs: beginning, middle or end"
   }
  },
  "alternative-spelling": {
@@ -221,6 +281,10 @@
   "free": {
    "score": "missed",
    "why": "Regional word spelling variants, not multiple graphemes for one sound."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Variant spelling of a word, not multiple graphemes for one sound"
   }
  },
  "alternative-pronunciation": {
@@ -235,6 +299,10 @@
   "free": {
    "score": "partial",
    "why": "Word-level variant pronunciation, not one grapheme representing different sounds."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Variant pronunciation by dialect; misses one grapheme representing several sounds"
   }
  },
  "rhyme": {
@@ -249,6 +317,10 @@
   "free": {
    "score": "clear",
    "why": "Matching ending sounds of words captures the key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Words sharing same ending sounds"
   }
  },
  "alliteration": {
@@ -263,6 +335,10 @@
   "free": {
    "score": "clear",
    "why": "Same initial sound in nearby words matches key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Repetition of same beginning sound in nearby words"
   }
  },
  "repeating-pattern": {
@@ -277,6 +353,10 @@
   "free": {
    "score": "partial",
    "why": "Repeating sequence idea present but shifted to curriculum review cycles."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Sequence of elements recurring in predictable order"
   }
  },
  "sorting": {
@@ -291,6 +371,10 @@
   "free": {
    "score": "partial",
    "why": "Includes grouping by attribute but also ordering by size, which is excluded."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Grouping items by shared characteristics; 'arranging' mention is minor"
   }
  },
  "seriation": {
@@ -305,6 +389,10 @@
   "free": {
    "score": "clear",
    "why": "Ordering items by a measurable attribute matches key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Arranging objects in order by characteristic like size"
   }
  },
  "hundred-square": {
@@ -319,6 +407,10 @@
   "free": {
    "score": "clear",
    "why": "10×10 grid numbered 1 to 100 matches key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "10x10 grid of numbers 1 to 100"
   }
  },
  "pictogram": {
@@ -333,6 +425,10 @@
   "free": {
    "score": "partial",
    "why": "Picture symbol for a word, not a chart of quantities."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Single icon sense, not a chart of quantities using pictures"
   }
  },
  "tally": {
@@ -347,6 +443,10 @@
   "free": {
    "score": "partial",
    "why": "Counting with marks, but omits the five-bar grouping."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Captures counting/running total but not marks grouped in fives."
   }
  },
  "array": {
@@ -361,6 +461,10 @@
   "free": {
    "score": "missed",
    "why": "Programming data structure sense, not rows/columns for multiplication."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Rows and columns arrangement used for multiplication."
   }
  },
  "subitising": {
@@ -375,6 +479,10 @@
   "free": {
    "score": "clear",
    "why": "Instantly recognising small set quantity without counting."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Instant recognition of small quantities without counting."
   }
  },
  "cardinality": {
@@ -389,6 +497,10 @@
   "free": {
    "score": "partial",
    "why": "Set size sense, missing last-number-counted principle."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Number as total quantity, but misses last-number-counted principle."
   }
  },
  "ordinal-number": {
@@ -403,6 +515,10 @@
   "free": {
    "score": "clear",
    "why": "Position in order, first, second, third."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Position in sequence, first, second, third."
   }
  },
  "place-value": {
@@ -417,6 +533,10 @@
   "free": {
    "score": "clear",
    "why": "Digit value depends on position; ones, tens, hundreds."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Digit position determines value, ones, tens, hundreds."
   }
  },
  "number-bond": {
@@ -431,6 +551,10 @@
   "free": {
    "score": "clear",
    "why": "Pair of numbers adding to a total."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Parts combining to make a whole number."
   }
  },
  "bar-model": {
@@ -445,6 +569,10 @@
   "free": {
    "score": "partial",
    "why": "Bar diagram for quantities, lacks whole-above-parts structure."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Bars represent quantities, but misses whole-above-parts structure."
   }
  },
  "pre-writing": {
@@ -459,6 +587,10 @@
   "free": {
    "score": "partial",
    "why": "Includes strokes and motor control but adds planning ideas sense."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Fine motor, strokes and shapes before writing letters."
   }
  },
  "letter-formation": {
@@ -473,6 +605,10 @@
   "free": {
    "score": "clear",
    "why": "Correctly writing letters with shapes and stroke order."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Correct letter shapes, stroke order and direction."
   }
  },
  "homophone": {
@@ -485,6 +621,10 @@
    "why": "Pronounced same, different meaning and spelling."
   },
   "free": {
+   "score": "clear",
+   "why": "Same sound, different meaning and spelling."
+  },
+  "opencode": {
    "score": "clear",
    "why": "Same sound, different meaning and spelling."
   }
@@ -501,6 +641,10 @@
   "free": {
    "score": "clear",
    "why": "Shortened form with apostrophe for omitted letters."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Shortened words like don't, but apostrophe/omission not explicit."
   }
  },
  "affix": {
@@ -513,6 +657,10 @@
    "why": "Prefix/suffix attached to root changing meaning or form; matches."
   },
   "free": {
+   "score": "clear",
+   "why": "Matches: prefix/suffix added to root to change meaning or function."
+  },
+  "opencode": {
    "score": "clear",
    "why": "Matches: prefix/suffix added to root to change meaning or function."
   }
@@ -529,6 +677,10 @@
   "free": {
    "score": "clear",
    "why": "Very common word prioritized in reading; matches key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Very common word, priority for early reading; matches key idea."
   }
  },
  "decoding": {
@@ -543,6 +695,10 @@
   "free": {
    "score": "clear",
    "why": "Converting letters to sounds to read words; blending implied."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Letters to sounds captured, but adds meanings and omits blending unfamiliar words."
   }
  },
  "phonics": {
@@ -557,6 +713,10 @@
   "free": {
    "score": "clear",
    "why": "Teaching letter-sound relationships for decoding; matches key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Teaching reading/spelling via letter-sound links; omits blending but core matches."
   }
  },
  "grapheme-phoneme-correspondence": {
@@ -571,6 +731,10 @@
   "free": {
    "score": "clear",
    "why": "Mapping between letters and sounds they represent."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Relationship between letters and the sounds they represent."
   }
  },
  "rime": {
@@ -585,6 +749,10 @@
   "free": {
    "score": "clear",
    "why": "Vowel onward in syllable, with correct -at example."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Matching ending sound pattern; lacks vowel-to-end syllable part definition."
   }
  },
  "pulse": {
@@ -599,6 +767,10 @@
   "free": {
    "score": "missed",
    "why": "Describes learner check-in metric, not musical steady beat."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Describes learner check-in, not musical steady beat."
   }
  },
  "pitch": {
@@ -613,6 +785,10 @@
   "free": {
    "score": "missed",
    "why": "Sales/presentation pitch, not highness or lowness of sound."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Persuasive presentation, not how high or low a sound is."
   }
  },
  "dynamics": {
@@ -627,6 +803,10 @@
   "free": {
    "score": "missed",
    "why": "Physics sense of forces and motion, not musical loudness."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Physics forces and motion, not musical loudness."
   }
  },
  "carnivore": {
@@ -641,6 +821,10 @@
   "free": {
    "score": "missed",
    "why": "Metaphorical learner profile, not meat-eating animal."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Animals that primarily eat meat; matches key idea."
   }
  },
  "herbivore": {
@@ -655,6 +839,10 @@
   "free": {
    "score": "clear",
    "why": "Animal that eats only plants; exact match."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Animals feeding primarily on plants; matches key idea."
   }
  },
  "omnivore": {
@@ -669,6 +857,10 @@
   "free": {
    "score": "missed",
    "why": "Metaphorical broad learner, not animal eating plants and animals."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Describes broad learner, not animal eating plants and animals."
   }
  },
  "vertebrate": {
@@ -683,6 +875,10 @@
   "free": {
    "score": "missed",
    "why": "Metaphorical curriculum backbone, not an animal with a backbone."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Framed as topic but conveys animals with a backbone."
   }
  },
  "deciduous": {
@@ -697,6 +893,10 @@
   "free": {
    "score": "missed",
    "why": "Metaphor for temporary learning content, not trees shedding leaves."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Seasonal leaf shedding matches key idea."
   }
  },
  "evergreen": {
@@ -711,6 +911,10 @@
   "free": {
    "score": "missed",
    "why": "Figurative lasting content, not plants keeping leaves year-round."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Different sense: lasting relevance, not plants keeping leaves."
   }
  },
  "equator": {
@@ -725,6 +929,10 @@
   "free": {
    "score": "clear",
    "why": "Imaginary line around Earth's middle dividing hemispheres."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Imaginary line halfway between poles."
   }
  },
  "continent": {
@@ -739,6 +947,10 @@
   "free": {
    "score": "clear",
    "why": "One of seven major landmasses, with correct examples."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Large landmass with correct examples; topic framing doesn't contradict."
   }
  },
  "ocean": {
@@ -753,6 +965,10 @@
   "free": {
    "score": "partial",
    "why": "Ocean as topic; lacks five largest salt-water bodies distinction."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Topic about oceans; lacks largest salt-water body distinction."
   }
  },
  "primary-colour": {
@@ -767,6 +983,10 @@
   "free": {
    "score": "partial",
    "why": "Basic building-block colours; omits that they cannot be mixed."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Cannot be made by mixing others; core idea conveyed."
   }
  },
  "secondary-colour": {
@@ -781,6 +1001,10 @@
   "free": {
    "score": "clear",
    "why": "Colour made by mixing two primaries, correct examples."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Made by mixing two primary colours."
   }
  },
  "line-of-symmetry": {
@@ -795,6 +1019,10 @@
   "free": {
    "score": "clear",
    "why": "Line dividing figure into mirror-image halves."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Divides shape into mirror-image halves."
   }
  },
  "shape-edge": {
@@ -809,6 +1037,10 @@
   "free": {
    "score": "clear",
    "why": "Side of shape where faces meet."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Boundary line where two parts of a shape meet."
   }
  },
  "vertex": {
@@ -823,6 +1055,10 @@
   "free": {
    "score": "clear",
    "why": "Point where edges meet forming a corner."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Graph node in learning map, not corner of a shape."
   }
  },
  "face": {
@@ -837,6 +1073,10 @@
   "free": {
    "score": "missed",
    "why": "Interface of app, not surface of a 3-D shape."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Face-to-face learning, not a surface of a 3-D shape."
   }
  },
  "capacity": {
@@ -851,6 +1091,10 @@
   "free": {
    "score": "missed",
    "why": "Describes learner workload, not container volume."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Describes learner ability, not how much a container holds."
   }
  },
  "programmable-toy": {
@@ -865,6 +1109,10 @@
   "free": {
    "score": "clear",
    "why": "Toy given step-by-step instructions it executes; matches key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Toy controlled by instructions children give; conveys stored command sequence."
   }
  },
  "consonant-cluster": {
@@ -879,6 +1127,10 @@
   "free": {
    "score": "clear",
    "why": "Adjacent consonant sounds pronounced together, with valid example."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Adjacent consonant sounds without vowel; examples fit key idea."
   }
  },
  "equals-sign": {
@@ -893,6 +1145,10 @@
   "free": {
    "score": "clear",
    "why": "Symbol showing two values are equal; same-value meaning."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Symbol indicating two values are equal."
   }
  },
  "food-chain-role": {
@@ -907,6 +1163,10 @@
   "free": {
    "score": "clear",
    "why": "Organism's position in food chain, e.g. producer, consumer."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Roles organisms play in food chain, e.g. producer, consumer."
   }
  },
  "loop": {
@@ -921,6 +1181,10 @@
   "free": {
    "score": "missed",
    "why": "Learning cycle, not repeated instructions in a program."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Learning feedback cycle, not repeating instructions in a program."
   }
  },
  "branching": {
@@ -935,6 +1199,10 @@
   "free": {
    "score": "partial",
    "why": "Condition-dependent divergence, but in learning paths rather than instructions."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Path splits on learner responses; related conditional idea, shifted to learning design."
   }
  },
  "factor": {
@@ -949,6 +1217,10 @@
   "free": {
    "score": "missed",
    "why": "Influencing variable, not a number dividing a product."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Influencing variable, not a number dividing another exactly."
   }
  },
  "multiple": {
@@ -963,6 +1235,10 @@
   "free": {
    "score": "missed",
    "why": "Multiple-choice questions, not a number times an integer."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Multiple-choice format, not product of a number and integer."
   }
  },
  "fraction": {
@@ -977,6 +1253,10 @@
   "free": {
    "score": "clear",
    "why": "Part of a whole with numerator over denominator."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Parts of a whole, numerator over denominator."
   }
  },
  "negative-number": {
@@ -991,6 +1271,10 @@
   "free": {
    "score": "clear",
    "why": "Number less than zero."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Numbers less than zero."
   }
  },
  "median": {
@@ -1005,6 +1289,10 @@
   "free": {
    "score": "partial",
    "why": "Middle idea present but applied to skill tiers, conflates with average."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Middle value of ordered set; extra context does not contradict."
   }
  },
  "number-sequence": {
@@ -1019,6 +1307,10 @@
   "free": {
    "score": "clear",
    "why": "Ordered list of numbers; pattern detail is extra, not contradictory."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Ordered list of numbers; pattern rule is compatible extra detail."
   }
  },
  "expanded-form": {
@@ -1033,6 +1325,10 @@
   "free": {
    "score": "clear",
    "why": "Sum of place values with matching example."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Number written as sum of place values, with matching example."
   }
  },
  "ten-frame": {
@@ -1047,6 +1343,10 @@
   "free": {
    "score": "clear",
    "why": "2-by-5 grid with dots representing quantities."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Two rows of five boxes for counting; counters implied by use."
   }
  },
  "addition": {
@@ -1061,6 +1361,10 @@
   "free": {
    "score": "clear",
    "why": "Combining numbers to find total matches sum."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Combining numbers to find their sum."
   }
  },
  "area": {
@@ -1073,6 +1377,10 @@
    "why": "Subject domain grouping, not amount of surface"
   },
   "free": {
+   "score": "missed",
+   "why": "Interprets as subject domain, not surface measure."
+  },
+  "opencode": {
    "score": "missed",
    "why": "Interprets as subject domain, not surface measure."
   }
@@ -1089,6 +1397,10 @@
   "free": {
    "score": "clear",
    "why": "Bars of varying lengths representing values."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Rectangular bars comparing quantities across categories."
   }
  },
  "block-diagram": {
@@ -1103,6 +1415,10 @@
   "free": {
    "score": "missed",
    "why": "Describes system flow diagram, not stacked blocks for counts."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Systems diagram with connecting lines, not stacked count blocks."
   }
  },
  "pair-of-brackets": {
@@ -1117,6 +1433,10 @@
   "free": {
    "score": "partial",
    "why": "Grouping symbols noted, but lacks treating-together-or-first sense in expressions."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Matching symbols grouping parts of an expression."
   }
  },
  "calendar": {
@@ -1131,6 +1451,10 @@
   "free": {
    "score": "partial",
    "why": "Schedule of lessons; shifted from system organising days, months, years."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "System organizing dates over time."
   }
  },
  "categorical-data": {
@@ -1145,6 +1469,10 @@
   "free": {
    "score": "clear",
    "why": "Data in categories rather than measurements."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Data as distinct groups or labels, not numeric values."
   }
  },
  "certainty": {
@@ -1159,6 +1487,10 @@
   "free": {
    "score": "missed",
    "why": "Confidence level, not event sure to happen."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Subjective confidence, not an event sure to happen."
   }
  },
  "change-in-money": {
@@ -1173,6 +1505,10 @@
   "free": {
    "score": "clear",
    "why": "Money returned when payment exceeds price."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Money returned after payment in a purchase."
   }
  },
  "chronological-order": {
@@ -1187,6 +1523,10 @@
   "free": {
    "score": "clear",
    "why": "Arranging events in time sequence, earliest to latest."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Ordering events by time, earliest to latest."
   }
  },
  "coin": {
@@ -1201,6 +1541,10 @@
   "free": {
    "score": "partial",
    "why": "Virtual reward currency; shifted from physical money with set value."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Virtual reward unit, not physical money."
   }
  },
  "commutativity": {
@@ -1215,6 +1559,10 @@
   "free": {
    "score": "clear",
    "why": "Swapping operand order leaves result unchanged."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Swapping order leaves result unchanged."
   }
  },
  "concave-polygon": {
@@ -1229,6 +1577,10 @@
   "free": {
    "score": "clear",
    "why": "Interior angle over 180 degrees, dented inward."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Interior angle over 180 degrees, inward dent."
   }
  },
  "congruence": {
@@ -1243,6 +1595,10 @@
   "free": {
    "score": "missed",
    "why": "Curriculum alignment sense, not identical shape and size."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Curriculum alignment, not identical shape and size."
   }
  },
  "conservation-of-number": {
@@ -1257,6 +1613,10 @@
   "free": {
    "score": "clear",
    "why": "Number unchanged when objects are rearranged."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Number stays same when rearranged."
   }
  },
  "convex-polygon": {
@@ -1271,6 +1631,10 @@
   "free": {
    "score": "clear",
    "why": "Angles under 180; segment between points stays inside."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "All angles under 180, no inward vertices; equivalent definition."
   }
  },
  "coordinate": {
@@ -1285,6 +1649,10 @@
   "free": {
    "score": "partial",
    "why": "Describes locating a point, not a number along one axis."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Organizing tasks, not a positional number on an axis."
   }
  },
  "counting": {
@@ -1299,6 +1667,10 @@
   "free": {
    "score": "clear",
    "why": "Reciting numbers and enumerating objects to find how many."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Determining how many items via number sequence."
   }
  },
  "data-table": {
@@ -1313,6 +1685,10 @@
   "free": {
    "score": "clear",
    "why": "Organized grid of rows and columns presenting data."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Rows and columns organizing data."
   }
  },
  "decimal-notation": {
@@ -1327,6 +1703,10 @@
   "free": {
    "score": "clear",
    "why": "Base-ten digits with decimal point for fractional values."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Base-ten with decimal point for fractional parts."
   }
  },
  "denominator": {
@@ -1341,6 +1721,10 @@
   "free": {
    "score": "clear",
    "why": "Bottom number giving equal parts of the whole."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Bottom number of fraction, but omits equal-parts meaning."
   }
  },
  "direction": {
@@ -1355,6 +1739,10 @@
   "free": {
    "score": "missed",
    "why": "Learning pathway sense, not physical orientation or way of movement"
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Guidance/instructions sense, not orientation or way of movement"
   }
  },
  "division": {
@@ -1369,6 +1757,10 @@
   "free": {
    "score": "clear",
    "why": "Splitting into equal groups; matches key idea"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Splitting quantity into equal groups; arithmetic operation"
   }
  },
  "double": {
@@ -1383,6 +1775,10 @@
   "free": {
    "score": "partial",
    "why": "Mentions twice, but applied to learning/lessons, not number times two"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Multiply a quantity by two"
   }
  },
  "duration": {
@@ -1397,6 +1793,10 @@
   "free": {
    "score": "partial",
    "why": "Length of time, but narrowed to lessons and activities"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Length of time, but narrowed to activity completion time"
   }
  },
  "enlargement": {
@@ -1411,6 +1811,10 @@
   "free": {
    "score": "clear",
    "why": "Scaling a shape by scale factor matches transformation"
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Curriculum expansion, not geometric scaling transformation"
   }
  },
  "equal-grouping": {
@@ -1425,6 +1829,10 @@
   "free": {
    "score": "clear",
    "why": "Groups of same size; extra context consistent"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Dividing items into groups of same size"
   }
  },
  "equation": {
@@ -1437,6 +1845,10 @@
    "why": "Statement asserting equality of two expressions."
   },
   "free": {
+   "score": "clear",
+   "why": "Statement that two expressions are equal"
+  },
+  "opencode": {
    "score": "clear",
    "why": "Statement that two expressions are equal"
   }
@@ -1453,6 +1865,10 @@
   "free": {
    "score": "clear",
    "why": "Same value, different fraction, with correct example"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Different fraction with same value, with example"
   }
  },
  "even-number": {
@@ -1467,6 +1883,10 @@
   "free": {
    "score": "clear",
    "why": "Integer divisible by two without remainder"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Whole number divisible by two without remainder"
   }
  },
  "grid": {
@@ -1481,6 +1901,10 @@
   "free": {
    "score": "partial",
    "why": "Rows and columns structure, but shifted to curriculum organisation matrix"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Rows and columns layout, but content-organisation sense, not lines/cells"
   }
  },
  "half-turn": {
@@ -1495,6 +1919,10 @@
   "free": {
    "score": "clear",
    "why": "180-degree rotation matches key idea"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Rotation through 180 degrees"
   }
  },
  "inequality": {
@@ -1509,6 +1937,10 @@
   "free": {
    "score": "clear",
    "why": "Statement comparing unequal quantities with symbols"
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Social inequity sense, not mathematical comparison statement"
   }
  },
  "inverse-operation": {
@@ -1523,6 +1955,10 @@
   "free": {
    "score": "clear",
    "why": "Describes one operation reversing another with correct examples."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Reverses another operation; gives subtraction/addition example."
   }
  },
  "lateral-direction": {
@@ -1537,6 +1973,10 @@
   "free": {
    "score": "missed",
    "why": "Interprets as sideways curriculum movement, not left/right spatial direction."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Sideways learning path, not left/right relative to observer."
   }
  },
  "length": {
@@ -1551,6 +1991,10 @@
   "free": {
    "score": "missed",
    "why": "Duration or extent of curriculum, not linear measure of an object."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Duration or content size, not spatial extent along a line."
   }
  },
  "mass": {
@@ -1565,6 +2009,10 @@
   "free": {
    "score": "clear",
    "why": "Amount of matter in an object, matches key idea."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Large-scale instruction, not amount of matter."
   }
  },
  "measurement": {
@@ -1579,6 +2027,10 @@
   "free": {
    "score": "missed",
    "why": "Educational assessment sense, not quantifying size against a standard unit."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Assessment sense of measuring; not comparing quantity to standard unit."
   }
  },
  "millimetre": {
@@ -1593,6 +2045,10 @@
   "free": {
    "score": "clear",
    "why": "Exactly one-thousandth of a metre, unit of length."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "One-thousandth of a metre, metric length unit."
   }
  },
  "monetary-value": {
@@ -1607,6 +2063,10 @@
   "free": {
    "score": "clear",
    "why": "Amount of money something is worth."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Financial worth expressed in money matches key idea."
   }
  },
  "multiplication": {
@@ -1621,6 +2081,10 @@
   "free": {
    "score": "partial",
    "why": "Mentions repeated addition but lacks factors/product idea; fairly close."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Multiplying numbers, but lacks factors/product or repeated-addition idea."
   }
  },
  "multiplication-table": {
@@ -1635,6 +2099,10 @@
   "free": {
    "score": "clear",
    "why": "Chart of products of number pairs, matches."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Chart of products of numbers for times tables."
   }
  },
  "number-word": {
@@ -1649,6 +2117,10 @@
   "free": {
    "score": "clear",
    "why": "Word naming a number, contrasted with numerals."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Written or spoken name of a number, with examples."
   }
  },
  "numeral": {
@@ -1663,6 +2135,10 @@
   "free": {
    "score": "clear",
    "why": "Number symbol; extra learning detail doesn't contradict."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Written symbols representing numbers."
   }
  },
  "numerator": {
@@ -1677,6 +2153,10 @@
   "free": {
    "score": "clear",
    "why": "Top number of fraction showing parts considered."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Top number of fraction, how many parts considered."
   }
  },
  "numerical-order": {
@@ -1691,6 +2171,10 @@
   "free": {
    "score": "clear",
    "why": "Arranging numbers in sequence by size, ascending or descending."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Arranging numbers smallest to largest or reverse matches key idea."
   }
  },
  "odd-number": {
@@ -1705,6 +2189,10 @@
   "free": {
    "score": "clear",
    "why": "Whole number not divisible by 2, matching key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Whole number not evenly divisible by 2 matches."
   }
  },
  "one-to-one-correspondence": {
@@ -1719,6 +2207,10 @@
   "free": {
    "score": "clear",
    "why": "Matching each item to exactly one item in another set."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Matching each object with exactly one item in another set."
   }
  },
  "part-whole-relationship": {
@@ -1733,6 +2225,10 @@
   "free": {
    "score": "partial",
    "why": "Component-of-larger idea, but shifted to curriculum/skill context."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "General part-whole idea but shifted to curriculum components."
   }
  },
  "perimeter": {
@@ -1747,6 +2243,10 @@
   "free": {
    "score": "clear",
    "why": "Total boundary length around a 2D shape."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Total distance around boundary of a 2D shape."
   }
  },
  "pie-chart": {
@@ -1761,6 +2261,10 @@
   "free": {
    "score": "clear",
    "why": "Circular graph with slices showing proportions of a whole."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Circular graph sliced into proportions of a whole."
   }
  },
  "position": {
@@ -1775,6 +2279,10 @@
   "free": {
    "score": "missed",
    "why": "Stance or viewpoint, not spatial location."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Learner progress in curriculum, not spatial location relative to reference."
   }
  },
  "prime-factor": {
@@ -1789,6 +2297,10 @@
   "free": {
    "score": "clear",
    "why": "Divisor that is prime; extra curriculum framing doesn't contradict."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Describes prime factorisation process rather than a single prime divisor."
   }
  },
  "probability": {
@@ -1803,6 +2315,10 @@
   "free": {
    "score": "partial",
    "why": "Likelihood of events, but lacks numerical 0-to-1 measure."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Measuring likelihood of an event; scale form differs but compatible."
   }
  },
  "quantity": {
@@ -1817,6 +2333,10 @@
   "free": {
    "score": "partial",
    "why": "Amount or number, but narrowed to lessons/questions covered."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Amount idea present but narrowed to learning materials count."
   }
  },
  "quarter-turn": {
@@ -1831,6 +2351,10 @@
   "free": {
    "score": "clear",
    "why": "90-degree rotation, quarter of full turn."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Rotation by 90 degrees, one-fourth turn."
   }
  },
  "reflection": {
@@ -1845,6 +2369,10 @@
   "free": {
    "score": "missed",
    "why": "Metacognitive thinking, not geometric mirror transformation."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Learner self-review, not geometric mirror transformation."
   }
  },
  "right-angle": {
@@ -1859,6 +2387,10 @@
   "free": {
    "score": "clear",
    "why": "90-degree angle from perpendicular lines matches key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Exactly 90 degrees matches key idea."
   }
  },
  "roman-numeral": {
@@ -1873,6 +2405,10 @@
   "free": {
    "score": "partial",
    "why": "Mentions Roman numeral symbols but shifts to curriculum level labeling."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Framed as skill of reading them; core notation idea present."
   }
  },
  "rounding": {
@@ -1887,6 +2423,10 @@
   "free": {
    "score": "clear",
    "why": "Approximating to nearest ten etc. matches replacing with simpler value."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Approximating to nearby simpler value, nearest ten, matches."
   }
  },
  "similarity": {
@@ -1901,6 +2441,10 @@
   "free": {
    "score": "missed",
    "why": "Describes content likeness in adaptive learning, not geometric similarity."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Content-likeness measure, not geometric same-shape scaling."
   }
  },
  "standard-unit": {
@@ -1915,6 +2459,10 @@
   "free": {
    "score": "clear",
    "why": "Universally accepted measurement unit conveys agreed fixed reference quantity."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Commonly accepted measurement unit conveys agreed fixed reference."
   }
  },
  "straight-line": {
@@ -1929,6 +2477,10 @@
   "free": {
    "score": "clear",
    "why": "Non-curved line in one direction matches constant direction, no bends."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Topic about straight lines; doesn't state no bends or constant direction."
   }
  },
  "subtraction": {
@@ -1943,6 +2495,10 @@
   "free": {
    "score": "clear",
    "why": "Taking one number from another to find difference matches."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Taking away to find the difference matches."
   }
  },
  "temperature": {
@@ -1957,6 +2513,10 @@
   "free": {
    "score": "clear",
    "why": "Measure of how hot or cold matches key idea."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "AI sampling setting, not hot/cold measure."
   }
  },
  "three-dimensional-shape": {
@@ -1971,6 +2531,10 @@
   "free": {
    "score": "clear",
    "why": "Solid figure with length, width, depth matches key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Solid shapes with length, width, height matches."
   }
  },
  "time-of-day": {
@@ -1985,6 +2549,10 @@
   "free": {
    "score": "partial",
    "why": "Point in day (morning/evening) but study-time sense, not clock reading."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Point in the day, but broad periods rather than clock reading."
   }
  },
  "turn": {
@@ -1999,6 +2567,10 @@
   "free": {
    "score": "missed",
    "why": "Interaction step, not rotation about a fixed point."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Opportunity to act, not rotation about a point."
   }
  },
  "two-dimensional-shape": {
@@ -2013,6 +2585,10 @@
   "free": {
    "score": "clear",
    "why": "Flat figure with length and width, no depth matches."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Flat figure with length and width, no depth."
   }
  },
  "unit-fraction": {
@@ -2027,6 +2603,10 @@
   "free": {
    "score": "clear",
    "why": "Numerator one, one equal part of whole."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Numerator one, one equal part of a whole."
   }
  },
  "venn-diagram": {
@@ -2041,6 +2621,10 @@
   "free": {
    "score": "clear",
    "why": "Overlapping circles showing sets and intersections."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Overlapping circles showing set relationships; matches key idea."
   }
  },
  "geometric-volume": {
@@ -2053,6 +2637,10 @@
    "why": "Three-dimensional space enclosed by solid shapes."
   },
   "free": {
+   "score": "clear",
+   "why": "Three-dimensional space occupied by a solid."
+  },
+  "opencode": {
    "score": "clear",
    "why": "Three-dimensional space occupied by a solid."
   }
@@ -2069,6 +2657,10 @@
   "free": {
    "score": "missed",
    "why": "Beginner level meaning, not the number for none."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Describes a beginner level, not the number zero."
   }
  },
  "number-line": {
@@ -2083,6 +2675,10 @@
   "free": {
    "score": "clear",
    "why": "Line with numbers at equal spacing."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Numbers ordered on a line; omits equal spacing for equal differences."
   }
  },
  "estimation": {
@@ -2097,6 +2693,10 @@
   "free": {
    "score": "clear",
    "why": "Approximate value rather than exact answer."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Approximate, reasonable value instead of exact calculation."
   }
  },
  "angle": {
@@ -2111,6 +2711,10 @@
   "free": {
    "score": "clear",
    "why": "Amount of turn between rays at common vertex."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Names the topic but doesn't convey amount of turn between rays."
   }
  },
  "divisibility": {
@@ -2125,6 +2729,10 @@
   "free": {
    "score": "clear",
    "why": "Divides exactly with no remainder."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Divides evenly without remainder."
   }
  },
  "remainder": {
@@ -2139,6 +2747,10 @@
   "free": {
    "score": "partial",
    "why": "Leftover after division; omits less-than-divisor and equal groups idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Amount left over when division isn't even."
   }
  },
  "rectangle": {
@@ -2153,6 +2765,10 @@
   "free": {
    "score": "clear",
    "why": "Four sides with four right angles."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Four-sided figure with four right angles."
   }
  },
  "square-shape": {
@@ -2167,6 +2783,10 @@
   "free": {
    "score": "clear",
    "why": "Four equal sides and right angles."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Four equal sides and four right angles."
   }
  },
  "triangle": {
@@ -2181,6 +2801,10 @@
   "free": {
    "score": "missed",
    "why": "Three-part framework, not three-sided polygon."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Three-sided shape; matches polygon with three sides."
   }
  },
  "circle": {
@@ -2195,6 +2819,10 @@
   "free": {
    "score": "partial",
    "why": "Names the shape but omits the equal-distance-from-centre definition."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Describes a study group, not the geometric curve of equidistant points"
   }
  },
  "parallel-line": {
@@ -2209,6 +2837,10 @@
   "free": {
    "score": "clear",
    "why": "Same plane, constant distance, never intersects."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Same distance apart, never intersect; matches key idea"
   }
  },
  "perpendicular-line": {
@@ -2223,6 +2855,10 @@
   "free": {
    "score": "clear",
    "why": "Intersects at a right angle of 90 degrees."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Intersects at a right angle, 90 degrees"
   }
  },
  "positive-number": {
@@ -2237,6 +2873,10 @@
   "free": {
    "score": "clear",
    "why": "Greater than zero, matching the key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Value greater than zero"
   }
  },
  "whole-number": {
@@ -2251,6 +2891,10 @@
   "free": {
    "score": "clear",
    "why": "Non-negative integers with no fractional part."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "No fractions; examples 0,1,2,3 imply non-negative integers"
   }
  },
  "order-of-operations": {
@@ -2265,6 +2909,10 @@
   "free": {
    "score": "clear",
    "why": "Rules for sequence of operations; precedence implied beyond left-to-right."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Rules for sequence of operations when evaluating expressions"
   }
  },
  "divisor": {
@@ -2279,6 +2927,10 @@
   "free": {
    "score": "partial",
    "why": "Factor sense, a plausible different meaning of divisor."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Number by which another is divided"
   }
  },
  "product": {
@@ -2293,6 +2945,10 @@
   "free": {
    "score": "missed",
    "why": "Commercial product sense, not the result of multiplication."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Commercial item sense, not result of multiplication"
   }
  },
  "polygon": {
@@ -2307,6 +2963,10 @@
   "free": {
    "score": "clear",
    "why": "Closed plane figure bounded by straight sides."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Closed 2D shapes with straight sides"
   }
  },
  "cube": {

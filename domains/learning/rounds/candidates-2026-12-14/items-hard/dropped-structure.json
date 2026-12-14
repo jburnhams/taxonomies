@@ -1,0 +1,9 @@
+[
+ {
+  "term": "parameter-scale",
+  "kind": "target",
+  "belongs_to": "parameter-scale",
+  "text": "For counting objects, record each quantity limit in order with the sub-level where it starts and its source.",
+  "why": "4+ words shared with parameter-scale"
+ }
+]

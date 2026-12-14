@@ -1,0 +1,44 @@
+[
+ {
+  "term": "parameter-scale",
+  "kind": "target",
+  "belongs_to": "parameter-scale",
+  "text": "Write one shared ladder of dot count, spread and display time that each app can pin its own settings to."
+ },
+ {
+  "term": "parameter-scale",
+  "kind": "near",
+  "belongs_to": "difficulty-step",
+  "text": "Flashtap dot game, hardest setting: twenty scattered dots flashed on screen for one second."
+ },
+ {
+  "term": "parameter-scale",
+  "kind": "near",
+  "belongs_to": "parameter-scope",
+  "text": "Note on the aligned Reception objective that this framework expects counting to stop at twenty."
+ },
+ {
+  "term": "skill-graph",
+  "kind": "target",
+  "belongs_to": "skill-graph",
+  "text": "Draw arrows from blending CVC words to the skills it unlocks, labelling each arrow must-come-first or is-part-of."
+ },
+ {
+  "term": "skill-graph",
+  "kind": "target",
+  "belongs_to": "skill-graph",
+  "text": "Check each new phonics node sits in a band and has its links in, so the app can choose what follows."
+ },
+ {
+  "term": "skill-graph",
+  "kind": "near",
+  "belongs_to": "curriculum-mapping",
+  "text": "Link our blending node to England's 2013 code and wording, keeping the 2026 draft in a separate file."
+ },
+ {
+  "term": "skill-graph",
+  "kind": "near",
+  "belongs_to": "pacing-gate",
+  "text": "Hold the next band shut until two-thirds of the child's live skills are secure, with no subject lagging."
+ }
+]

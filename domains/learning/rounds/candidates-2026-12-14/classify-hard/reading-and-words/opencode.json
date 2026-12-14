@@ -1,0 +1,22 @@
+{
+  "family": "opencode",
+  "route": "api (strata-models chat)",
+  "tool": "strata-models",
+  "tool_version": "n/a",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "effort": "service default",
+  "date_utc": "2026-12-14T12:43Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "none: an API call with the prompt only"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [],
+  "prompt_sha256": "87d31d3ce378e51ade8811294aad4f87df13ff9682334af8ec7a63dd51c52334",
+  "prompt_file": "opencode.prompt.md",
+  "answer_file": "opencode.answer.md",
+  "answer_sha256": "daa9808ae6073d348b102de78b1b1cd878d5aa898f43bf054e0ca114d71d278c",
+  "raw_file": "opencode.raw.txt"
+}

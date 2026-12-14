@@ -1,0 +1,132 @@
+[
+ {
+  "cluster": "counting-and-number-forms",
+  "id": "cou039",
+  "term": "zero",
+  "kind": "near",
+  "gold": "none",
+  "text": "Because Sam skipped the final challenge box on his maths paper and left it completely blank, that empty space holds no numerical entry at all.",
+  "votes": {
+   "claude": "zero",
+   "neon": "none",
+   "carbon": "none"
+  }
+ },
+ {
+  "cluster": "counting-and-number-forms",
+  "id": "cou047",
+  "term": "number-sequence",
+  "kind": "near",
+  "gold": "none",
+  "text": "Inside a drawstring pouch sit four prize values—11, 4, 27 and 8—jumbled together as an unordered collection with no first slot and no next entry.",
+  "votes": {
+   "claude": "number-sequence",
+   "neon": "none",
+   "carbon": "none"
+  }
+ },
+ {
+  "cluster": "counting-and-number-forms",
+  "id": "cou051",
+  "term": "numerical-order",
+  "kind": "near",
+  "gold": "none",
+  "text": "The computer file manager sorted folders titled 10, 14, 2 and 3 alphabetically character by character, putting folder 10 before folder 2.",
+  "votes": {
+   "claude": "numerical-order",
+   "neon": "none",
+   "carbon": "none"
+  }
+ },
+ {
+  "cluster": "counting-and-number-forms",
+  "id": "cou063",
+  "term": "negative-number",
+  "kind": "near",
+  "gold": "positive-number",
+  "text": "Even though the subtraction 7.5 − 4 contains a minus sign, its outcome of 3.5 lies above 0.",
+  "votes": {
+   "claude": "negative-number",
+   "neon": "positive-number",
+   "carbon": "positive-number"
+  }
+ },
+ {
+  "cluster": "place-value-and-representation",
+  "id": "pla043",
+  "term": "part-whole-relationship",
+  "kind": "near",
+  "gold": "none",
+  "text": "While sorting playground equipment into balls and red items, Sam places a red football into both hoops, causing his combined count to exceed the actual number of objects.",
+  "votes": {
+   "claude": "part-whole-relationship",
+   "neon": "none",
+   "carbon": "none"
+  }
+ },
+ {
+  "cluster": "shapes",
+  "id": "sha023",
+  "term": "rectangle",
+  "kind": "target",
+  "gold": "rectangle",
+  "text": "Address the Year 3 misconception that a four-sided cutout with equal sides and 90-degree corners sits outside the wider family of right-angled quadrilaterals.",
+  "votes": {
+   "claude": "square-shape",
+   "neon": "rectangle",
+   "carbon": "rectangle"
+  }
+ },
+ {
+  "cluster": "shapes",
+  "id": "sha024",
+  "term": "rectangle",
+  "kind": "near",
+  "gold": "none",
+  "text": "Hannah pushes the top bar of a hinged four-rod frame sideways until its slanted corners measure 70 degrees and 110 degrees, asking what specific quadrilateral she has formed now that none of the corners is a right angle.",
+  "votes": {
+   "claude": "rectangle",
+   "neon": "none",
+   "carbon": "none"
+  }
+ },
+ {
+  "cluster": "shapes",
+  "id": "sha032",
+  "term": "triangle",
+  "kind": "near",
+  "gold": "none",
+  "text": "Three plastic straws measuring 3 cm, 4 cm, and 9 cm are laid out in a failed attempt to enclose a three-sided region, because the two shorter straws cannot span the gap across the longest one.",
+  "votes": {
+   "claude": "triangle",
+   "neon": "none",
+   "carbon": "none"
+  }
+ },
+ {
+  "cluster": "shapes",
+  "id": "sha052",
+  "term": "vertex",
+  "kind": "near",
+  "gold": "face",
+  "text": "Asked to point to one of the sharp meeting spots on a large foam die, Ben instead rests his whole palm flat across the square panel displaying six spots.",
+  "votes": {
+   "claude": "vertex",
+   "neon": "face",
+   "carbon": "face"
+  }
+ },
+ {
+  "cluster": "measures-and-money",
+  "id": "mea068",
+  "term": "change-in-money",
+  "kind": "near",
+  "gold": "monetary-value",
+  "text": "Looking at a tuck-shop slip where £1 was handed over for a 65p pear, pupils underline the figure representing the pear's price.",
+  "votes": {
+   "claude": "change-in-money",
+   "neon": "monetary-value",
+   "carbon": "monetary-value"
+  }
+ }
+]

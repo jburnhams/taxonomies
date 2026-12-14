@@ -1,0 +1,194 @@
+{
+ "phonics-units": {
+  "n": 55,
+  "raters": [
+   "claude",
+   "neon",
+   "carbon"
+  ],
+  "accuracy": {
+   "claude": 1.0,
+   "neon": 1.0,
+   "carbon": 1.0
+  },
+  "fleiss": 1.0,
+  "unanimous": 55,
+  "majority_correct": 55
+ },
+ "reading-and-words": {
+  "n": 62,
+  "raters": [
+   "claude",
+   "neon",
+   "carbon"
+  ],
+  "accuracy": {
+   "claude": 1.0,
+   "neon": 1.0,
+   "carbon": 1.0
+  },
+  "fleiss": 1.0,
+  "unanimous": 62,
+  "majority_correct": 62
+ },
+ "data-and-patterns": {
+  "n": 64,
+  "raters": [
+   "claude",
+   "neon",
+   "carbon"
+  ],
+  "accuracy": {
+   "claude": 1.0,
+   "neon": 1.0,
+   "carbon": 1.0
+  },
+  "fleiss": 1.0,
+  "unanimous": 64,
+  "majority_correct": 64
+ },
+ "counting-and-number-forms": {
+  "n": 83,
+  "raters": [
+   "claude",
+   "neon",
+   "carbon"
+  ],
+  "accuracy": {
+   "claude": 0.952,
+   "neon": 1.0,
+   "carbon": 1.0
+  },
+  "fleiss": 0.966,
+  "unanimous": 79,
+  "majority_correct": 83
+ },
+ "place-value-and-representation": {
+  "n": 47,
+  "raters": [
+   "claude",
+   "neon",
+   "carbon"
+  ],
+  "accuracy": {
+   "claude": 0.979,
+   "neon": 1.0,
+   "carbon": 1.0
+  },
+  "fleiss": 0.984,
+  "unanimous": 46,
+  "majority_correct": 47
+ },
+ "operations": {
+  "n": 75,
+  "raters": [
+   "claude",
+   "neon",
+   "carbon"
+  ],
+  "accuracy": {
+   "claude": 1.0,
+   "neon": 1.0,
+   "carbon": 1.0
+  },
+  "fleiss": 1.0,
+  "unanimous": 75,
+  "majority_correct": 75
+ },
+ "equations-and-fractions": {
+  "n": 44,
+  "raters": [
+   "claude",
+   "neon",
+   "carbon"
+  ],
+  "accuracy": {
+   "claude": 1.0,
+   "neon": 1.0,
+   "carbon": 1.0
+  },
+  "fleiss": 1.0,
+  "unanimous": 44,
+  "majority_correct": 44
+ },
+ "shapes": {
+  "n": 68,
+  "raters": [
+   "claude",
+   "neon",
+   "carbon"
+  ],
+  "accuracy": {
+   "claude": 0.941,
+   "neon": 1.0,
+   "carbon": 1.0
+  },
+  "fleiss": 0.958,
+  "unanimous": 64,
+  "majority_correct": 68
+ },
+ "angles-symmetry-and-movement": {
+  "n": 59,
+  "raters": [
+   "claude",
+   "neon",
+   "carbon"
+  ],
+  "accuracy": {
+   "claude": 1.0,
+   "neon": 1.0,
+   "carbon": 1.0
+  },
+  "fleiss": 1.0,
+  "unanimous": 59,
+  "majority_correct": 59
+ },
+ "measures-and-money": {
+  "n": 76,
+  "raters": [
+   "claude",
+   "neon",
+   "carbon"
+  ],
+  "accuracy": {
+   "claude": 0.987,
+   "neon": 1.0,
+   "carbon": 1.0
+  },
+  "fleiss": 0.991,
+  "unanimous": 75,
+  "majority_correct": 76
+ },
+ "science-art-music-computing": {
+  "n": 66,
+  "raters": [
+   "claude",
+   "neon",
+   "carbon"
+  ],
+  "accuracy": {
+   "claude": 1.0,
+   "neon": 1.0,
+   "carbon": 1.0
+  },
+  "fleiss": 1.0,
+  "unanimous": 66,
+  "majority_correct": 66
+ },
+ "structure": {
+  "n": 8,
+  "raters": [
+   "claude",
+   "neon",
+   "carbon"
+  ],
+  "accuracy": {
+   "claude": 1.0,
+   "neon": 1.0,
+   "carbon": 1.0
+  },
+  "fleiss": 1.0,
+  "unanimous": 8,
+  "majority_correct": 8
+ }
+}

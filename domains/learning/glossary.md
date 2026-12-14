@@ -29,6 +29,8 @@ learning-research (private) at `d6e1959`.
 12. **Primary maths** (2026-12-12). Use `factor` for either input in a multiplication and `multiple` for a result relative to a given number. The statistics sense of `median` excludes the geometric sense.
 13. **Primary maths families** (2026-12-12). Use geometric volume to keep the musical alias “volume” with dynamics. Lateral direction covers left and right. Pair of brackets, order of operations and set of objects each name a single concept despite their final plural noun.
 14. **Phonics terms** (2026-12-14, issues 172-174). `onset` keeps the phonics word, paired with `rime`; its scope says it is not a musical note's start, and "syllable onset" is an alias. `schwa` and `minimal pair` are the linguistics words every phonics source uses, with no clearer plain term.
+15. **Relabelled after the name test** (2026-12-14, rounds/candidates-2026-12-14). Read alone in a learning-app taxonomy, 33 of 181 candidate labels were missed by two or more of three reader families, because the bare word has another sense there (a `face` is a flashcard side, a `vertex` a graph node, `area` and `length` are a facet and a lesson length, a `turn` a tutoring exchange, `pulse`, `loop` and `product` meanings in apps). Read as a primary-school term, 95% were clear, so the concepts are fine and the words collide. For 23 of them a qualified label read clearly (by Claude and Gemini, and two of three readers) where the bare one did not, and each took it, with the old label as an alias (the principle: the clear label that needs no context, ambiguous ones become aliases). `left and right` names one concept with "and" in the label (T3 flag), as `pair of brackets` does; `segmenting into sounds`, `congruence of shapes`, `similarity of shapes` and `product of numbers` are singular in head (T3 plural flag). Kept despite a miss in the taxonomy framing, because they have one dominant meaning: `omnivore`, `herbivore`, `carnivore`, `deciduous`, `evergreen`, `equator`, `ocean`. Kept with no better label found: `parameter scale`, `block diagram` (no alternative beat it), `direction`, `array`, `temperature`.
+16. **Content units** (2026-12-14, issues 179 to 183). "lesson" reads as a class period (missed by all three readers) so the label is `spoken lesson`, with "lesson" an alias; "claim" read as a legal or insurance claim, so `key claim` (it pairs with a story's key fact), "claim" an alias. `story`, `read-aloud text` and `diagram brief` keep the asked words; all three read as partly or fully clear.
 
 ## Area values (`area`)
 
@@ -2413,17 +2415,17 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#118): a term of art in skill titles and descriptions of its skill graph
 - **History**: 2026-12-08 added as candidate (issue-118).
 
-### segmenting (`segmenting`)
+### segmenting into sounds (`segmenting`)
 
-- **Definition**: Segmenting is a phonics process that splits a spoken word into its separate phonemes, in order.
+- **Definition**: Segmenting into sounds is a phonics process that splits a spoken word into its separate phonemes, in order.
 - **Scope**: Includes oral segmenting and segmenting to spell, writing a grapheme for each phoneme. Excludes joining sounds into a word (`blending`), changing a sound (`phoneme-manipulation`) and splitting a word into syllables (`syllable`).
-- **Aliases**: oral segmenting
+- **Aliases**: segmenting, oral segmenting
 - **Example**: *cat* into /c/ /a/ /t/, then writing c, a, t.
 - **Near miss**: Clapping *rab-bit*: splitting into syllables, not phonemes.
 - **Kind**: happening
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#119): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-119).
+- **History**: 2026-12-08 added as candidate (issue-119). 2026-12-14 relabelled from "segmenting" after the name test (rounds/candidates-2026-12-14).
 
 ### sound position (`sound-position`)
 
@@ -2437,27 +2439,29 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#120): a term of art in skill titles and descriptions of its skill graph
 - **History**: 2026-12-08 added as candidate (issue-120).
 
-### alternative spelling (`alternative-spelling`)
+### alternative spelling of a sound (`alternative-spelling`)
 
-- **Definition**: An alternative spelling is a grapheme that writes a phoneme which other graphemes also write.
+- **Definition**: An alternative spelling of a sound is a grapheme that writes a phoneme which other graphemes also write.
 - **Scope**: Includes the Phase 5 sets of Letters and Sounds and the same teaching in validated programmes (ai, ay, a-e for /ai/). Excludes one grapheme with several sounds (`alternative-pronunciation`).
+- **Aliases**: alternative spelling
 - **Example**: ai in *rain*, ay in *day* and a-e in *cake* all write /ai/.
 - **Near miss**: ow in *cow* and *blow*: one grapheme, two sounds (`alternative-pronunciation`).
 - **Kind**: role
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#121): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-121).
+- **History**: 2026-12-08 added as candidate (issue-121). 2026-12-14 relabelled from "alternative spelling" after the name test (rounds/candidates-2026-12-14).
 
-### alternative pronunciation (`alternative-pronunciation`)
+### alternative sound of a spelling (`alternative-pronunciation`)
 
-- **Definition**: An alternative pronunciation is a phoneme that a grapheme writes in some words, where the same grapheme writes a different phoneme in others.
+- **Definition**: An alternative sound of a spelling is a phoneme that a grapheme writes in some words, where the same grapheme writes a different phoneme in others.
 - **Scope**: Includes the Phase 5 teaching of graphemes with more than one sound (i, ow, ea, c, g). Excludes one sound with several graphemes (`alternative-spelling`).
+- **Aliases**: alternative pronunciation
 - **Example**: i in *fin* and *find*; ow in *cow* and *blow*.
 - **Near miss**: ai, ay and a-e for /ai/: one sound, several graphemes (`alternative-spelling`).
 - **Kind**: role
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#122): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-122).
+- **History**: 2026-12-08 added as candidate (issue-122). 2026-12-14 relabelled from "alternative pronunciation" after the name test (rounds/candidates-2026-12-14).
 
 ### rhyme (`rhyme`)
 
@@ -2752,40 +2756,41 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#146): a term of art in its rhyme skills' descriptions
 - **History**: 2026-12-08 added as candidate (issue-146).
 
-### pulse (`pulse`)
+### musical pulse (`pulse`)
 
-- **Definition**: A pulse is a musical element that is the steady beat underneath music, which listeners tap, clap or step along to.
+- **Definition**: A musical pulse is a musical element that is the steady beat underneath music, which listeners tap, clap or step along to.
 - **Scope**: Includes finding and keeping a steady beat while listening, moving, singing or playing. Excludes the pattern of long and short sounds over it (rhythm) and how fast it goes (tempo). Not the heartbeat felt at the wrist in science and PE.
-- **Aliases**: steady beat, beat
+- **Aliases**: pulse, steady beat, beat
 - **Example**: Marching in time to a march, one step per beat.
 - **Near miss**: Clapping the words "Twin-kle twin-kle": the rhythm of the words, not the pulse under them.
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#147): a term of art in its new music skills (`curriculum/subjects/music/foundations/`)
-- **History**: 2026-12-08 added as candidate (issue-147).
+- **History**: 2026-12-08 added as candidate (issue-147). 2026-12-14 relabelled from "pulse" after the name test (rounds/candidates-2026-12-14).
 
-### pitch (`pitch`)
+### musical pitch (`pitch`)
 
-- **Definition**: Pitch is a musical element that is how high or low a sound is.
+- **Definition**: Musical pitch is a musical element that is how high or low a sound is.
 - **Scope**: Includes hearing and showing high and low sounds, and higher and lower, by voice, movement or tuned instruments. Excludes how loud a sound is (`dynamics`). Not a playing area in PE (a football pitch).
+- **Aliases**: pitch
 - **Example**: A swanee whistle sliding up from low to high.
 - **Near miss**: A drum played louder: that is `dynamics`, not a change of pitch.
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#148): a term of art in its new music skills (`curriculum/subjects/music/foundations/`)
-- **History**: 2026-12-08 added as candidate (issue-148).
+- **History**: 2026-12-08 added as candidate (issue-148). 2026-12-14 relabelled from "pitch" after the name test (rounds/candidates-2026-12-14).
 
-### dynamics (`dynamics`)
+### musical dynamics (`dynamics`)
 
-- **Definition**: Dynamics is a musical element that is how loud or quiet music is, and how that changes.
+- **Definition**: Musical dynamics is a musical element that is how loud or quiet music is, and how that changes.
 - **Scope**: Includes loud and quiet, getting louder and quieter (crescendo, diminuendo), and their marks (f, p). Excludes how high or low a sound is (`pitch`) and how fast music goes (tempo).
-- **Aliases**: volume, loud and quiet
+- **Aliases**: dynamics, volume, loud and quiet
 - **Example**: Singing a verse quietly, then the chorus loudly.
 - **Near miss**: A tune moving from low notes to high: that is `pitch`.
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#149): a term of art in its new music skills (`curriculum/subjects/music/foundations/`)
-- **History**: 2026-12-08 added as candidate (issue-149).
+- **History**: 2026-12-08 added as candidate (issue-149). 2026-12-14 relabelled from "dynamics" after the name test (rounds/candidates-2026-12-14).
 
 ### carnivore (`carnivore`)
 
@@ -2933,39 +2938,41 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#158): a term of art in skill titles or descriptions of its skill graph
 - **History**: 2026-12-08 added as candidate (issue-158).
 
-### vertex (`vertex`)
+### vertex of a shape (`vertex`)
 
-- **Definition**: A vertex is a point of a shape where edges meet.
+- **Definition**: A vertex of a shape is a point of a shape where edges meet.
 - **Scope**: Includes counting vertices of 2-D and 3-D shapes; plural vertices. Excludes the lines between them (`shape-edge`) and a node of the skill graph.
-- **Aliases**: corner
+- **Aliases**: vertex, corner
 - **Example**: A cube has 8 vertices.
 - **Near miss**: A cube's flat side: a `face`.
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#158): a term of art in skill titles or descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-158).
+- **History**: 2026-12-08 added as candidate (issue-158). 2026-12-14 relabelled from "vertex" after the name test (rounds/candidates-2026-12-14).
 
-### face (`face`)
+### face of a shape (`face`)
 
-- **Definition**: A face is a flat or curved surface of a 3-D shape.
+- **Definition**: A face of a shape is a flat or curved surface of a 3-D shape.
 - **Scope**: Includes counting faces and naming their 2-D shapes (a cube's faces are squares). Excludes the lines where faces meet (`shape-edge`).
+- **Aliases**: face
 - **Example**: A cube has 6 square faces.
 - **Near miss**: The line along the top of a cube: an `edge of a shape`.
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#158): a term of art in skill titles or descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-158).
+- **History**: 2026-12-08 added as candidate (issue-158). 2026-12-14 relabelled from "face" after the name test (rounds/candidates-2026-12-14).
 
-### capacity (`capacity`)
+### capacity of a container (`capacity`)
 
-- **Definition**: Capacity is a measure of how much a container can hold.
+- **Definition**: Capacity of a container is a measure of how much a container can hold.
 - **Scope**: Includes comparing and measuring capacity in non-standard units and in litres and millilitres (KS1-KS2), and full, half full and empty. Excludes how much is in it now (volume of liquid) and how heavy it is (mass).
+- **Aliases**: capacity
 - **Example**: A jug that holds 1 litre.
 - **Near miss**: A jug half full of water: 500 ml is the volume of water in it; its capacity is still 1 litre.
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#159): a term of art in skill titles or descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-159).
+- **History**: 2026-12-08 added as candidate (issue-159). 2026-12-14 relabelled from "capacity" after the name test (rounds/candidates-2026-12-14).
 
 ### programmable toy (`programmable-toy`)
 
@@ -3014,17 +3021,17 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#163): a term of art in skill titles or descriptions of its skill graph
 - **History**: 2026-12-08 added as candidate (issue-163).
 
-### loop (`loop`)
+### programming loop (`loop`)
 
-- **Definition**: A loop is a part of a set of instructions that runs again, a stated number of times or until something happens.
+- **Definition**: A programming loop is a part of a set of instructions that runs again, a stated number of times or until something happens.
 - **Scope**: Includes repeat blocks and repeat commands for programmable toys and on-screen sprites (the National Curriculum's "repetition"). Excludes a choice of what to do next (`branching`) and spaced repetition in practice (`spaced-practice`).
-- **Aliases**: repetition, repeat
+- **Aliases**: loop, repetition, repeat
 - **Example**: repeat 4 [forward 2, turn right] draws a square.
 - **Near miss**: Revisiting a skill after a week: `spaced-practice`, not a loop.
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#164): a term of art in skill titles or descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-164).
+- **History**: 2026-12-08 added as candidate (issue-164). 2026-12-14 relabelled from "loop" after the name test (rounds/candidates-2026-12-14).
 
 ### branching (`branching`)
 
@@ -3038,27 +3045,29 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#165): a term of art in skill titles or descriptions of its skill graph
 - **History**: 2026-12-08 added as candidate (issue-165).
 
-### factor (`factor`)
+### factor of a number (`factor`)
 
-- **Definition**: A factor is a number multiplied by another number to give a product.
+- **Definition**: A factor of a number is a number multiplied by another number to give a product.
 - **Scope**: For factor pairs of a positive integer use positive whole numbers that divide it without a remainder. Either position in the multiplication counts.
+- **Aliases**: factor
 - **Example**: 3 and 4 are factors of 12 because 3 × 4 = 12.
 - **Near miss**: 24 is a multiple of 12. It cannot divide 12 into whole groups.
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: learning-research MEP, 99 candidate records at intake, including `y2/lesson/l080/a03`
-- **History**: 2026-12-12 added as candidate.
+- **History**: 2026-12-12 added as candidate. 2026-12-14 relabelled from "factor" after the name test (rounds/candidates-2026-12-14).
 
-### multiple (`multiple`)
+### multiple of a number (`multiple`)
 
-- **Definition**: A multiple is a number formed by multiplying a given number by an integer.
+- **Definition**: A multiple of a number is a number formed by multiplying a given number by an integer.
 - **Scope**: Include zero. For lists of positive results start with the given positive number. Exclude the everyday sense of several.
+- **Aliases**: multiple
 - **Example**: 0, 6 and 12 are multiples of 6.
 - **Near miss**: 3 divides 6 but is not a multiple of 6.
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: learning-research MEP, 146 candidate records at intake, including `y2/lesson/l074/a01`
-- **History**: 2026-12-12 added as candidate.
+- **History**: 2026-12-12 added as candidate. 2026-12-14 relabelled from "multiple" after the name test (rounds/candidates-2026-12-14).
 
 ### fraction (`fraction`)
 
@@ -3137,16 +3146,17 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Warrant**: learning-research, maths.number.add_sub.calculate
 - **History**: 2026-12-12 added as a primary maths candidate.
 
-### area (`area`)
+### area of a shape (`area`)
 
-- **Definition**: Area is a measure of the surface covered by a region.
+- **Definition**: Area of a shape is a measure of the surface covered by a region.
 - **Scope**: Use square units for plane figures.
+- **Aliases**: area
 - **Example**: A 2 by 3 rectangle covers six unit squares.
 - **Near miss**: Its boundary length is ten units.
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: learning-research, maths.measurement.measures.area
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-14 relabelled from "area" after the name test (rounds/candidates-2026-12-14).
 
 ### bar chart (`bar-chart`)
 
@@ -3203,16 +3213,17 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Warrant**: learning-research, maths.statistics.compare_categorical
 - **History**: 2026-12-12 added as a primary maths candidate.
 
-### certainty (`certainty`)
+### certain event (`certainty`)
 
-- **Definition**: Certainty is a property of an event that occurs in every possible outcome.
+- **Definition**: Certain event is a property of an event that occurs in every possible outcome.
 - **Scope**: Use the stated sample space.
+- **Aliases**: certainty
 - **Example**: Rolling less than seven on a standard die.
 - **Near miss**: Rolling six is possible.
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: learning-research, maths.statistics.chance.certainty
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-14 relabelled from "certainty" after the name test (rounds/candidates-2026-12-14).
 
 ### change in money (`change-in-money`)
 
@@ -3269,16 +3280,17 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Warrant**: learning-research, maths.geometry.shapes.convex
 - **History**: 2026-12-12 added as a primary maths candidate.
 
-### congruence (`congruence`)
+### congruence of shapes (`congruence`)
 
-- **Definition**: Congruence is a relation between figures that can coincide under rigid motion.
+- **Definition**: Congruence of shapes is a relation between figures that can coincide under rigid motion.
 - **Scope**: Allow translations, rotations and reflections.
+- **Aliases**: congruence
 - **Example**: Two squares of side 3.
 - **Near miss**: A larger square is similar.
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: learning-research, maths.geometry.shapes.congruence
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-14 relabelled from "congruence" after the name test (rounds/candidates-2026-12-14).
 
 ### conservation of number (`conservation-of-number`)
 
@@ -3500,27 +3512,29 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Warrant**: learning-research, maths.number.add_sub.properties_inverse
 - **History**: 2026-12-12 added as a primary maths candidate.
 
-### lateral direction (`lateral-direction`)
+### left and right (`lateral-direction`)
 
-- **Definition**: A lateral direction is a direction to the left or right of an observer.
+- **Definition**: A left and right is a direction to the left or right of an observer.
 - **Scope**: Changing viewpoint can reverse the labels.
+- **Aliases**: lateral direction
 - **Example**: Facing north, east is on the right.
 - **Near miss**: East stays fixed when the observer turns.
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: learning-research, maths.geometry.position.left_right_other
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-14 relabelled from "lateral direction" after the name test (rounds/candidates-2026-12-14).
 
-### length (`length`)
+### length of an object (`length`)
 
-- **Definition**: Length is a measure of extent along a line or path.
+- **Definition**: Length of an object is a measure of extent along a line or path.
 - **Scope**: Use linear units.
+- **Aliases**: length
 - **Example**: A ribbon measures 40 cm.
 - **Near miss**: The surface covered by the ribbon has area.
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: learning-research, maths.measurement.measures.compare_length
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-14 relabelled from "length" after the name test (rounds/candidates-2026-12-14).
 
 ### mass (`mass`)
 
@@ -3742,16 +3756,17 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Warrant**: learning-research, maths.geometry.position.quarter_half_turns
 - **History**: 2026-12-12 added as a primary maths candidate.
 
-### reflection (`reflection`)
+### reflection of a shape (`reflection`)
 
-- **Definition**: A reflection is a transformation mapping each point to its mirror image across a line.
+- **Definition**: A reflection of a shape is a transformation mapping each point to its mirror image across a line.
 - **Scope**: Points on the line stay fixed.
+- **Aliases**: reflection
 - **Example**: Across the vertical axis (2, 3) maps to (−2, 3).
 - **Near miss**: Sliding every point the same distance is translation.
 - **Kind**: happening
 - **Status**: candidate
 - **Warrant**: learning-research, maths.geometry.shapes.reflect
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-14 relabelled from "reflection" after the name test (rounds/candidates-2026-12-14).
 
 ### right angle (`right-angle`)
 
@@ -3786,16 +3801,17 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Warrant**: learning-research, maths.number.place_value.round
 - **History**: 2026-12-12 added as a primary maths candidate.
 
-### similarity (`similarity`)
+### similarity of shapes (`similarity`)
 
-- **Definition**: Similarity is a relation between figures having the same shape under uniform scaling and rigid motion.
+- **Definition**: Similarity of shapes is a relation between figures having the same shape under uniform scaling and rigid motion.
 - **Scope**: Allow equal sizes.
+- **Aliases**: similarity
 - **Example**: Rectangles 2 by 3 and 4 by 6.
 - **Near miss**: A 4 by 5 rectangle has a different aspect ratio.
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: learning-research, maths.geometry.shapes.similarity
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-14 relabelled from "similarity" after the name test (rounds/candidates-2026-12-14).
 
 ### standard unit (`standard-unit`)
 
@@ -3863,16 +3879,17 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Warrant**: learning-research, maths.measurement.time.day_parts
 - **History**: 2026-12-12 added as a primary maths candidate.
 
-### turn (`turn`)
+### turn of a shape (`turn`)
 
-- **Definition**: A turn is a rotation about a fixed point.
+- **Definition**: A turn of a shape is a rotation about a fixed point.
 - **Scope**: Specify direction and angle.
+- **Aliases**: turn
 - **Example**: A clockwise rotation of 90 degrees.
 - **Near miss**: A sideways slide changes location without rotation.
 - **Kind**: happening
 - **Status**: candidate
 - **Warrant**: learning-research, maths.geometry.position.turns_and_direction
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-14 relabelled from "turn" after the name test (rounds/candidates-2026-12-14).
 
 ### two-dimensional shape (`two-dimensional-shape`)
 
@@ -3918,16 +3935,17 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Warrant**: learning-research, maths.measurement.measures.volume
 - **History**: 2026-12-12 added as a primary maths candidate.
 
-### zero (`zero`)
+### number zero (`zero`)
 
-- **Definition**: Zero is a number representing an empty count and acting as the additive identity.
+- **Definition**: Number zero is a number representing an empty count and acting as the additive identity.
 - **Scope**: Distinguish the value from its placeholder digit.
+- **Aliases**: zero
 - **Example**: 5 + 0 = 5.
 - **Near miss**: An unanswered box carries no numerical value.
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: learning-research, maths.number.numerals.zero
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-14 relabelled from "zero" after the name test (rounds/candidates-2026-12-14).
 
 ### number line (`number-line`)
 
@@ -4094,16 +4112,17 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Warrant**: learning-research, MEP lesson headings and exercise families
 - **History**: 2026-12-12 added as a primary maths candidate.
 
-### product (`product`)
+### product of numbers (`product`)
 
-- **Definition**: A product is a result of multiplying factors.
+- **Definition**: A product of numbers is a result of multiplying factors.
 - **Scope**: Include zero results.
+- **Aliases**: product
 - **Example**: 3 × 4 gives 12.
 - **Near miss**: 3 + 4 gives a sum.
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: learning-research, MEP lesson headings and exercise families
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-14 relabelled from "product" after the name test (rounds/candidates-2026-12-14).
 
 ### polygon (`polygon`)
 
@@ -4193,16 +4212,17 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Warrant**: learning-research, MEP lesson headings and exercise families
 - **History**: 2026-12-12 added as a primary maths candidate.
 
-### debt (`debt`)
+### money owed (`debt`)
 
-- **Definition**: A debt is an amount owed to another person or organisation.
+- **Definition**: A money owed is an amount owed to another person or organisation.
 - **Scope**: Record the amount owed as a positive magnitude before subtracting it from cash.
+- **Aliases**: debt
 - **Example**: Owing £3 means a debt of £3.
 - **Near miss**: A negative temperature is below zero but represents no money owed.
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: learning-research MEP, `y3/practice/p104/q02` and `y4/lesson/l117/a07`
-- **History**: 2026-12-12 added as candidate.
+- **History**: 2026-12-12 added as candidate. 2026-12-14 relabelled from "debt" after the name test (rounds/candidates-2026-12-14).
 
 ### net balance (`net-balance`)
 
@@ -4292,3 +4312,64 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#174): 6 uses in its curriculum and exercises, `english.word_reading.hear_minimal_pairs`
 - **History**: 2026-12-14 added as candidate (issue-174).
+
+## Content units for read-aloud texts (2026-12-14)
+
+### read-aloud text (`read-aloud-text`)
+
+- **Definition**: A read-aloud text is a short, checked text that is spoken to a learner who does not read it, with rounds derived from the facts it carries.
+- **Scope**: Includes a `story` and a `spoken-lesson`, which share one pack shape, one store and one generation loop. Excludes a text the learner reads for themselves (`decoding`) and a parent-guided reading scoring mode (`adult-observed`).
+- **Aliases**: spoken text
+- **Example**: A 120-word story about a fox, read aloud, followed by questions on what happened.
+- **Near miss**: A decodable reader a child sounds out alone: the learner reads it, so it is not a read-aloud text.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-14 (taxonomies#181): the shared shape of Flashtap stories and the proposed lessons
+- **History**: 2026-12-14 added as candidate (issue-181).
+
+### story (`story`)
+
+- **Definition**: A story is a short, checked, invented text of events and characters, with sentence ids, key facts and a reading level, from which read-aloud rounds are generated.
+- **Scope**: Includes fables and made-up tales in Flashtap's stories pack. Excludes a true account of the past (`history`), a non-fiction text that states claims (`spoken-lesson`) and a story the learner has to read and decode alone.
+- **Aliases**: read-aloud story
+- **Example**: "Mia the fox loses her red scarf" with three key facts and a reading level.
+- **Near miss**: A short passage explaining why leaves fall: it is true and states claims, so it is a `spoken-lesson`, not a story.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-14 (taxonomies#180): used throughout exercises/stories and the Flashtap stories pack
+- **History**: 2026-12-14 added as candidate (issue-180).
+
+### spoken lesson (`spoken-lesson`)
+
+- **Definition**: A spoken lesson is a short, checked, spoken non-fiction text that states a few claims about the world or explains one idea, with an optional diagram, from which exercises that check understanding are generated.
+- **Scope**: Includes the lessons proposed for Flashtap, the non-fiction twin of a `story`. Excludes a class period of teaching (the MEP lesson headings), a lesson-sized unit of a skill (`sub-skill`) and the way something is taught (`instruction`).
+- **Aliases**: lesson
+- **Example**: A 90-second talk on why we have day and night, stating three claims, with a diagram of the Earth turning.
+- **Near miss**: A 45-minute maths lesson in a timetable: it is a class period, not a spoken lesson.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-14 (taxonomies#179), as "lesson"; labelled "spoken lesson" because the bare word reads as a class period (name test, rounds/candidates-2026-12-14)
+- **History**: 2026-12-14 added as candidate (issue-179).
+
+### key claim (`key-claim`)
+
+- **Definition**: A key claim is a true statement in a spoken lesson that the learner is meant to keep, with its source.
+- **Scope**: Includes the unit every lesson round tests. Excludes a story's key fact, which is true only inside the story, and a knowledge form such as `factual` or `conceptual`, which says what kind of knowing a statement asks for.
+- **Aliases**: claim
+- **Example**: "Day and night happen because the Earth turns on its axis," with its source.
+- **Near miss**: "Mia's scarf was red": a fact that is true only in a story, so a key fact, not a key claim.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-14 (taxonomies#182), as "claim"; labelled "key claim" (it pairs with a story's key fact) because the bare word read as an insurance or legal claim in the name test
+- **History**: 2026-12-14 added as candidate (issue-182).
+
+### diagram brief (`diagram-brief`)
+
+- **Definition**: A diagram brief is a written description of a diagram a spoken lesson wants, precise enough for an agent to draw it and a judge to check it.
+- **Scope**: Includes its purpose and the claims it carries, each element with an id and a position in words, its labels, what must not appear and which round uses it. Excludes the diagram itself, which is tracked as a `representation` on a node, and a particular kind of diagram (`block-diagram`, `venn-diagram`, `bar-model`).
+- **Example**: "A circle for the Earth with an arrow around it (id e1, centre); a lamp on the left (id s1); label the lit half 'day'; no people."
+- **Near miss**: A finished bar model drawn for a lesson: that is the diagram, not the brief.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-14 (taxonomies#183): the lesson gives a detailed description of the diagram it wants
+- **History**: 2026-12-14 added as candidate (issue-183).

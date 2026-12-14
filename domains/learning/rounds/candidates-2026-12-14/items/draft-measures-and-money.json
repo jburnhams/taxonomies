@@ -1,0 +1,458 @@
+[
+ {
+  "term": "measurement",
+  "kind": "target",
+  "belongs_to": "measurement",
+  "text": "By the end of Reception, pupils find how big or heavy everyday classroom items are by repeatedly matching each one against identical informal units such as wooden blocks or plastic scoops and recording the total."
+ },
+ {
+  "term": "measurement",
+  "kind": "target",
+  "belongs_to": "measurement",
+  "text": "During practical carousel work, remind Year 1 children to repeat their chosen informal unit consistently without gaps or overlaps when comparing a quantity. Paperclips, egg cups and linking tiles all work well."
+ },
+ {
+  "term": "measurement",
+  "kind": "target",
+  "belongs_to": "measurement",
+  "text": "Pick one informal unit from the tray, such as corks, spoonfuls or multilink cubes, and see how many identical copies match the quantity of your chosen object."
+ },
+ {
+  "term": "measurement",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "In a Year 1 warm-up, children glance at a cardboard box and a pebble and describe them as huge and tiny without picking any unit to compare them against."
+ },
+ {
+  "term": "length",
+  "kind": "target",
+  "belongs_to": "length",
+  "text": "Year 2 pupils find how far a straight edge or winding path extends from start to finish, recording their results in centimetres or metres."
+ },
+ {
+  "term": "length",
+  "kind": "target",
+  "belongs_to": "length",
+  "text": "Lay a piece of wool along the chalk squiggle on the playground. Straighten it beside a metre stick and write down the linear distance in centimetres."
+ },
+ {
+  "term": "length",
+  "kind": "target",
+  "belongs_to": "length",
+  "text": "While tracking sunflower growth in the school garden, prompt learners to align the zero mark of the tape accurately at soil level before reading off the height in centimetres."
+ },
+ {
+  "term": "length",
+  "kind": "near",
+  "belongs_to": "area",
+  "text": "Spread a wide strip of satin ribbon flat across centimetre-squared paper and count how many whole squares fit across its entire top face."
+ },
+ {
+  "term": "mass",
+  "kind": "target",
+  "belongs_to": "mass",
+  "text": "Key Stage 1 learners compare how heavy everyday parcels are using two-pan balance scales before expressing their findings in grams and kilograms."
+ },
+ {
+  "term": "mass",
+  "kind": "target",
+  "belongs_to": "mass",
+  "text": "Set the red wooden brick in the left pan of the rocker balance and add ten-gram brass pieces to the right pan until the beam sits level."
+ },
+ {
+  "term": "mass",
+  "kind": "target",
+  "belongs_to": "mass",
+  "text": "During a Year 3 baking investigation, pupils read a kitchen dial in grams to check whether a sack of flour is heavier or lighter than half a kilogram."
+ },
+ {
+  "term": "mass",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Year 5 pupils suspend a filled schoolbag from a spring forcemeter and record the downward gravitational pull acting on it in newtons."
+ },
+ {
+  "term": "capacity",
+  "kind": "target",
+  "belongs_to": "capacity",
+  "text": "Year 1 children describe bottles and buckets as empty, half full or full, and investigate which vessel can hold the most water using cupfuls or millilitres."
+ },
+ {
+  "term": "capacity",
+  "kind": "target",
+  "belongs_to": "capacity",
+  "text": "Pour ladlefuls of dry sand into both the tall cylinder and the wide jug right up to the brim to discover which container can hold more."
+ },
+ {
+  "term": "capacity",
+  "kind": "target",
+  "belongs_to": "capacity",
+  "text": "Even when a two-litre watering can contains only a shallow puddle at the bottom, remind Year 4 learners that the maximum amount the vessel could hold remains two litres."
+ },
+ {
+  "term": "capacity",
+  "kind": "near",
+  "belongs_to": "mass",
+  "text": "Place a sealed water bottle onto a kitchen balance and match it with 650 grams of brass discs to see how heavy the bottle is."
+ },
+ {
+  "term": "geometric-volume",
+  "kind": "target",
+  "belongs_to": "geometric-volume",
+  "text": "Year 5 pupils calculate how much three-dimensional space solid cuboids take up, stating their answers in cubic centimetres or cubic metres."
+ },
+ {
+  "term": "geometric-volume",
+  "kind": "target",
+  "belongs_to": "geometric-volume",
+  "text": "Assemble a rectangular prism from interlocking centimetre cubes and tally the unit cubes that make up the entire solid block."
+ },
+ {
+  "term": "geometric-volume",
+  "kind": "target",
+  "belongs_to": "geometric-volume",
+  "text": "In a Year 6 geometry session, pupils examine two different solid sculptures built from twenty-four centimetre cubes. They observe that both models take up 24 cubic centimetres of 3D space."
+ },
+ {
+  "term": "geometric-volume",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "In a lower-KS2 music rehearsal, the teacher asks pupils to lower the playback slider and play their glockenspiels softly, shifting from forte to piano."
+ },
+ {
+  "term": "area",
+  "kind": "target",
+  "belongs_to": "area",
+  "text": "Year 4 learners find how much flat surface a rectilinear polygon covers by counting enclosed grid squares and recording results in square centimetres."
+ },
+ {
+  "term": "area",
+  "kind": "target",
+  "belongs_to": "area",
+  "text": "Cover the rectangular art mat completely with identical square sticky notes, leaving no gaps or overlaps, to see how many square units fit across its flat top."
+ },
+ {
+  "term": "area",
+  "kind": "target",
+  "belongs_to": "area",
+  "text": "A vegetable plot on your geography plan is six squares wide and four squares deep. How many square metres of soil cover the whole flat patch?"
+ },
+ {
+  "term": "area",
+  "kind": "near",
+  "belongs_to": "perimeter",
+  "text": "Before sticking coloured border tape around a rectangular display board, Year 4 learners add the dimensions of all four outer edges together."
+ },
+ {
+  "term": "perimeter",
+  "kind": "target",
+  "belongs_to": "perimeter",
+  "text": "Year 3 pupils calculate the total distance around the outer border of a plane polygon by summing each outside edge once."
+ },
+ {
+  "term": "perimeter",
+  "kind": "target",
+  "belongs_to": "perimeter",
+  "text": "Walk your finger along the outline of the L-shaped playground on centimetre-squared paper, counting every outer edge segment once to see how much fencing it requires."
+ },
+ {
+  "term": "perimeter",
+  "kind": "target",
+  "belongs_to": "perimeter",
+  "text": "Watch for learners who double-count corners when stepping around a drawn hexagon. Advise them to tick off each exterior side individually."
+ },
+ {
+  "term": "perimeter",
+  "kind": "near",
+  "belongs_to": "area",
+  "text": "Pupils draw a closed polygon on squared paper and tally every whole square enclosed inside its border to see how much flat paper it covers."
+ },
+ {
+  "term": "temperature",
+  "kind": "target",
+  "belongs_to": "temperature",
+  "text": "Year 4 pupils read liquid thermometers using the Celsius scale, including chilly winter figures that fall below zero."
+ },
+ {
+  "term": "temperature",
+  "kind": "target",
+  "belongs_to": "temperature",
+  "text": "At dawn the greenhouse gauge showed -3 degrees Celsius and by lunchtime it stood at 11 degrees Celsius. How many degrees warmer did the air become?"
+ },
+ {
+  "term": "temperature",
+  "kind": "target",
+  "belongs_to": "temperature",
+  "text": "In a Year 2 science activity, children dip digital probes into bowls of icy water and warm tap water to log the warmth or coldness of each sample in degrees Celsius."
+ },
+ {
+  "term": "temperature",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "In a Year 3 computing lesson, pupils program a floor robot to rotate 90 degrees clockwise on the mat so it faces the classroom door."
+ },
+ {
+  "term": "standard-unit",
+  "kind": "target",
+  "belongs_to": "standard-unit",
+  "text": "Pupils explain why scientists and builders rely on agreed metric references such as metres, grams and litres instead of footsteps or cupfuls so that everyone obtains matching readings."
+ },
+ {
+  "term": "standard-unit",
+  "kind": "target",
+  "belongs_to": "standard-unit",
+  "text": "After two children reach conflicting counts using their own paces across the hall, introduce a universally agreed metric reference so the whole class shares one fixed scale."
+ },
+ {
+  "term": "standard-unit",
+  "kind": "target",
+  "belongs_to": "standard-unit",
+  "text": "Why would a carpenter in Leeds and a carpenter in Bristol both choose an agreed metric reference like centimetres rather than their own thumb widths when cutting timber?"
+ },
+ {
+  "term": "standard-unit",
+  "kind": "near",
+  "belongs_to": "measurement",
+  "text": "During an exploratory task, each pupil picks a personal informal unit such as a cupful, a pebble or a hand span and counts how many copies match a chosen classroom item."
+ },
+ {
+  "term": "millimetre",
+  "kind": "target",
+  "belongs_to": "millimetre",
+  "text": "Year 3 learners use the tiniest marked ticks on a school ruler, recognising that ten of these subdivisions equal one centimetre and one thousand make a metre."
+ },
+ {
+  "term": "millimetre",
+  "kind": "target",
+  "belongs_to": "millimetre",
+  "text": "A beetle's wing case spans seven of the tiny equal intervals between 0 cm and 1 cm on your ruler. State that tiny span in thousandths of a metre."
+ },
+ {
+  "term": "millimetre",
+  "kind": "target",
+  "belongs_to": "millimetre",
+  "text": "When checking the thickness of mountboard or the width of a sunflower seed in DT, remind pupils that every centimetre splits into ten tiny equal ruler divisions."
+ },
+ {
+  "term": "millimetre",
+  "kind": "near",
+  "belongs_to": "length",
+  "text": "A Year 3 learner aligns a ruler beside a sketchbook and records that its straight spine extends for 24 cm from one corner to the other."
+ },
+ {
+  "term": "duration",
+  "kind": "target",
+  "belongs_to": "duration",
+  "text": "Year 3 pupils determine how much time passes between the start and finish of an event, bridging neatly across the hour in consistent minutes."
+ },
+ {
+  "term": "duration",
+  "kind": "target",
+  "belongs_to": "duration",
+  "text": "The school coach leaves at 9:45 am and reaches the museum at 10:35 am. Find how many minutes the journey lasts."
+ },
+ {
+  "term": "duration",
+  "kind": "target",
+  "belongs_to": "duration",
+  "text": "Encourage Year 4 learners to sketch a number line when finding the elapsed span of a concert running from 2:50 pm to 4:15 pm, keeping hours and minutes consistent."
+ },
+ {
+  "term": "duration",
+  "kind": "near",
+  "belongs_to": "time-of-day",
+  "text": "Glance at the classroom wall clock just as morning assembly begins and record the exact moment it displays, including am or pm."
+ },
+ {
+  "term": "time-of-day",
+  "kind": "target",
+  "belongs_to": "time-of-day",
+  "text": "Year 3 pupils read both analogue faces and digital displays to pinpoint a specific instant within a twenty-four-hour cycle, adding am or pm where needed."
+ },
+ {
+  "term": "time-of-day",
+  "kind": "target",
+  "belongs_to": "time-of-day",
+  "text": "Check the hour and minute hands on the classroom clock and note the exact moment morning play starts, remembering to state am or pm."
+ },
+ {
+  "term": "time-of-day",
+  "kind": "target",
+  "belongs_to": "time-of-day",
+  "text": "When the afternoon bell rings for home, Reception and Year 1 children inspect the big wall clock and call out that it shows half past three."
+ },
+ {
+  "term": "time-of-day",
+  "kind": "near",
+  "belongs_to": "duration",
+  "text": "School lunchtime starts at 12:15 pm and ends at 1:05 pm. Calculate the number of minutes passing between the two bells."
+ },
+ {
+  "term": "calendar",
+  "kind": "target",
+  "belongs_to": "calendar",
+  "text": "Year 3 pupils navigate the yearly grid of days, weeks and months to locate upcoming school trips and recall how many days belong to each month, including leap years."
+ },
+ {
+  "term": "calendar",
+  "kind": "target",
+  "belongs_to": "calendar",
+  "text": "Turn to the page for November, locate the date of the third Tuesday and check which weekday 1 December falls on."
+ },
+ {
+  "term": "calendar",
+  "kind": "target",
+  "belongs_to": "calendar",
+  "text": "During morning registration, invite a child to move the peg along the monthly wall chart and announce today's weekday, date, month and year."
+ },
+ {
+  "term": "calendar",
+  "kind": "near",
+  "belongs_to": "time-of-day",
+  "text": "Check the digital clock above the whiteboard to see whether the afternoon reading group starts at 2:15 pm or 2:30 pm."
+ },
+ {
+  "term": "chronological-order",
+  "kind": "target",
+  "belongs_to": "chronological-order",
+  "text": "Key Stage 1 pupils sequence famous inventions along a history timeline, placing them from the earliest breakthrough to the most recent."
+ },
+ {
+  "term": "chronological-order",
+  "kind": "target",
+  "belongs_to": "chronological-order",
+  "text": "Cut out the five storyboard cards from the Great Fire of London and arrange them from first to last according to when each incident took place."
+ },
+ {
+  "term": "chronological-order",
+  "kind": "target",
+  "belongs_to": "chronological-order",
+  "text": "Before Year 4 children sort the Tudor monarchs' reigns along their display strip, specify whether the line runs from oldest to newest or from latest back to earliest."
+ },
+ {
+  "term": "chronological-order",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Year 2 learners arrange the names of six historical monarchs from A to Z for a classroom glossary wall, ignoring when each ruler lived."
+ },
+ {
+  "term": "coin",
+  "kind": "target",
+  "belongs_to": "coin",
+  "text": "Year 1 pupils identify UK metallic currency pieces by their colour, size, rim and stamped denomination, comparing which individual piece carries the greater face value."
+ },
+ {
+  "term": "coin",
+  "kind": "target",
+  "belongs_to": "coin",
+  "text": "Pick up one round copper piece and one seven-sided silver piece from the classroom purse. Which physical piece of money shows the larger denomination?"
+ },
+ {
+  "term": "coin",
+  "kind": "target",
+  "belongs_to": "coin",
+  "text": "During a Reception sorting activity, learners handle replicas of 1p, 2p, 5p, 10p, 20p and 50p discs, noticing that a smaller silver disc can hold a higher face value than a bigger bronze one."
+ },
+ {
+  "term": "coin",
+  "kind": "near",
+  "belongs_to": "monetary-value",
+  "text": "Working through a Year 2 maths booklet, learners read printed price labels of £1.25 and 40p on two illustrated toys and combine them in pence to find the total cost."
+ },
+ {
+  "term": "monetary-value",
+  "kind": "target",
+  "belongs_to": "monetary-value",
+  "text": "Year 2 learners work out the total sum of pounds and pence shown by a mixed collection of notes and prices, converting everything into consistent units before adding."
+ },
+ {
+  "term": "monetary-value",
+  "kind": "target",
+  "belongs_to": "monetary-value",
+  "text": "A wallet contains a £5 note alongside 50p, 20p and 5p denominations. Combine all the sums in consistent pence and write the total in pounds."
+ },
+ {
+  "term": "monetary-value",
+  "kind": "target",
+  "belongs_to": "monetary-value",
+  "text": "A comic carries a price tag of £1.45 and a sticker sheet is marked at 60p. What combined sum of money do both prices represent?"
+ },
+ {
+  "term": "monetary-value",
+  "kind": "near",
+  "belongs_to": "coin",
+  "text": "Pupils handle the metal discs in a till tray, sorting each physical currency token by its shape, edge and stamped 20p or 50p denomination."
+ },
+ {
+  "term": "change-in-money",
+  "kind": "target",
+  "belongs_to": "change-in-money",
+  "text": "Lower Key Stage 2 pupils work out the excess money a shopkeeper returns when a customer pays more than the marked cost of an item."
+ },
+ {
+  "term": "change-in-money",
+  "kind": "target",
+  "belongs_to": "change-in-money",
+  "text": "Omar hands over a £5 note for a sketchbook priced at £3.65. Take the cost away from his payment to work out what the cashier gives back."
+ },
+ {
+  "term": "change-in-money",
+  "kind": "target",
+  "belongs_to": "change-in-money",
+  "text": "In the role-play post office, a Year 2 pupil tenders £1 for a 72p stamp and counts up from 72p to £1 to verify the leftover sum handed back across the counter."
+ },
+ {
+  "term": "change-in-money",
+  "kind": "near",
+  "belongs_to": "monetary-value",
+  "text": "Looking at a tuck-shop slip where £1 was handed over for a 65p pear, pupils underline the figure representing the pear's price."
+ },
+ {
+  "term": "debt",
+  "kind": "target",
+  "belongs_to": "debt",
+  "text": "Upper KS2 pupils identify sums owed to a friend, club or bank and note each unpaid sum as a positive figure prior to deducting it from cash held."
+ },
+ {
+  "term": "debt",
+  "kind": "target",
+  "belongs_to": "debt",
+  "text": "Aisha borrowed £6 from her brother for a cinema ticket and has not repaid him yet. Record the positive figure representing what she still owes him."
+ },
+ {
+  "term": "debt",
+  "kind": "target",
+  "belongs_to": "debt",
+  "text": "When setting up a Year 6 budgeting task, ensure learners log any unpaid library fines or borrowed amounts owed to the school fund as positive figures first, before combining them with savings."
+ },
+ {
+  "term": "debt",
+  "kind": "near",
+  "belongs_to": "temperature",
+  "text": "Overnight in January, the outdoor thermometer falls to minus four degrees Celsius, displaying a negative reading well below freezing."
+ },
+ {
+  "term": "net-balance",
+  "kind": "target",
+  "belongs_to": "net-balance",
+  "text": "Year 6 pupils calculate the signed sum left over once money owed is deducted from cash held, keeping both figures in matching currency units and noting that equal totals leave zero."
+ },
+ {
+  "term": "net-balance",
+  "kind": "target",
+  "belongs_to": "net-balance",
+  "text": "Ben holds £4.50 in his wallet but owes £6.00 to his friend. Deduct what he owes from what he holds in pounds to find the signed figure remaining."
+ },
+ {
+  "term": "net-balance",
+  "kind": "target",
+  "belongs_to": "net-balance",
+  "text": "If you hold 350p in your moneybox and owe £3.50 for a class raffle ticket, why does converting both figures into pounds produce an overall position of £0?"
+ },
+ {
+  "term": "net-balance",
+  "kind": "near",
+  "belongs_to": "debt",
+  "text": "Sam has £8 in his pocket and owes £4 to the class book club. The teacher asks learners to write down only the borrowed £4 as a positive entry before doing any subtraction."
+ }
+]

@@ -1,6 +1,7 @@
 """Probe round: raters sort each cluster's items into the cluster's terms (definitions in view) or `none`.
 Usage: classify.py CLUSTER READER [READER...]   Writes classify/<cluster>/<reader>.csv, prompts and run records."""
-import csv, io, json, random, re, sys
+import csv, io, json, os, random, re, sys
+IT = os.environ.get('ITEMS', 'items'); CL = 'classify' if IT == 'items' else 'classify-hard'
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import lib
@@ -11,7 +12,7 @@ def label(r): return re.sub(r' \(`.*', '', r['heading'])
 def build(cluster, seed):
     ids = CLUSTERS[cluster] + CONTEXT.get(cluster, [])
     rng = random.Random(seed); order = ids[:]; rng.shuffle(order)
-    items = json.load(open(f'../items/items-{cluster}.json'))
+    items = json.load(open(f'../{IT}/items-{cluster}.json'))
     for n, it in enumerate(items): it['id'] = f'{cluster[:3]}{n+1:03d}'
     shuf = items[:]; random.Random(seed + 1).shuffle(shuf)
     terms = "\n".join(f"### `{i}`\n- **Definition**: {G[i]['Definition']}\n- **Scope**: {G[i]['Scope']}\n- **Near miss**: {G[i]['Near miss']}\n" for i in order)
@@ -20,9 +21,9 @@ def build(cluster, seed):
          "Each item is about one concept. Do NOT use any tools or external lookups. Output ONLY a CSV with header `id,term` (no markdown fences, no commentary).\n\n## Terms\n\n" + terms + "\n## Items\n\n" + lst + "\n")
     return items, p, ids
 def run(cluster, reader):
-    seed = {'claude': 11, 'neon': 12, 'carbon': 13, 'free': 14, 'claude-opus': 15, 'openai': 16}[reader] + sum(map(ord, cluster))
+    seed = {'claude': 11, 'neon': 12, 'carbon': 13, 'free': 14, 'claude-opus': 15, 'openai': 16, 'opencode': 17, 'gneon': 18, 'gcarbon': 19}[reader] + sum(map(ord, cluster))
     items, p, ids = build(cluster, seed)
-    d = Path(f'../classify/{cluster}'); d.mkdir(parents=True, exist_ok=True)
+    d = Path(f'../{CL}/{cluster}'); d.mkdir(parents=True, exist_ok=True)
     for attempt in range(3):
         a, rec, raw = lib.call(reader, p)
         a = re.sub(r"^```(?:csv)?|```$", "", a.strip(), flags=re.M).strip()

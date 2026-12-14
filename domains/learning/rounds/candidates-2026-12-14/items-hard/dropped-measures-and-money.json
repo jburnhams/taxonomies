@@ -1,0 +1,9 @@
+[
+ {
+  "term": "monetary-value",
+  "kind": "target",
+  "belongs_to": "monetary-value",
+  "text": "Total a 20p, two 10ps and a 5p to find how much is in the purse.",
+  "why": "4+ words shared with capacity"
+ }
+]

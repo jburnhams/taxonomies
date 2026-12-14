@@ -1,0 +1,464 @@
+[
+ {
+  "term": "carnivore",
+  "kind": "target",
+  "belongs_to": "carnivore",
+  "text": "Circle the creatures on your sheet, such as lions, owls and sharks, whose diet consists solely of meat or insects.",
+  "id": "sci001"
+ },
+ {
+  "term": "carnivore",
+  "kind": "target",
+  "belongs_to": "carnivore",
+  "text": "Year 1 pupils will identify wild animals like crocodiles, eagles and seals that survive almost entirely on flesh, fish or spiders.",
+  "id": "sci002"
+ },
+ {
+  "term": "carnivore",
+  "kind": "target",
+  "belongs_to": "carnivore",
+  "text": "During our table sort, Sam moved the barn owl into the meat-only hoop once he remembered it swallows mice and voles rather than seeds.",
+  "id": "sci003"
+ },
+ {
+  "term": "carnivore",
+  "kind": "near",
+  "belongs_to": "omnivore",
+  "text": "Even though wild boars snap up lizards and grubs, their daily meals also rely heavily on roots, acorns and fallen fruit. Which diet group do they belong to?",
+  "id": "sci004"
+ },
+ {
+  "term": "herbivore",
+  "kind": "target",
+  "belongs_to": "herbivore",
+  "text": "Giraffes munch acacia leaves and rabbits nibble grass and clover; what name do scientists give to creatures whose meals are made purely of greenery, fruit and seeds?",
+  "id": "sci005"
+ },
+ {
+  "term": "herbivore",
+  "kind": "target",
+  "belongs_to": "herbivore",
+  "text": "Pupils should be able to group familiar wildlife, including sheep, caterpillars and tortoises, according to a strictly plant-based diet.",
+  "id": "sci006"
+ },
+ {
+  "term": "herbivore",
+  "kind": "target",
+  "belongs_to": "herbivore",
+  "text": "Remind the class before the farm visit that horses, guinea pigs and elephants never touch meat or worms, living solely on foliage, hay and roots.",
+  "id": "sci007"
+ },
+ {
+  "term": "herbivore",
+  "kind": "near",
+  "belongs_to": "carnivore",
+  "text": "Many young children assume garden moles nibble roots underground, yet their diet consists almost wholly of earthworms and beetle larvae. Which feeding group should pupils put them in?",
+  "id": "sci008"
+ },
+ {
+  "term": "omnivore",
+  "kind": "target",
+  "belongs_to": "omnivore",
+  "text": "Tick every entry on the chart, such as chimpanzees, crows and humans, whose usual menu combines vegetation with meat, fish or grubs.",
+  "id": "sci009"
+ },
+ {
+  "term": "omnivore",
+  "kind": "target",
+  "belongs_to": "omnivore",
+  "text": "Use the school dinner menu of roast chicken, carrots and peas to help Year 1 pupils realise that human beings eat animal foods alongside crops.",
+  "id": "sci010"
+ },
+ {
+  "term": "omnivore",
+  "kind": "target",
+  "belongs_to": "omnivore",
+  "text": "A robin pecks at mealworms in the morning and blackberries in the afternoon; how would you label an animal with that kind of mixed diet?",
+  "id": "sci011"
+ },
+ {
+  "term": "omnivore",
+  "kind": "near",
+  "belongs_to": "herbivore",
+  "text": "Despite having enormous jaws that make them look like fierce hunters, hippopotamuses graze strictly on grasses and water plants. Which diet group do they fit into?",
+  "id": "sci012"
+ },
+ {
+  "term": "vertebrate",
+  "kind": "target",
+  "belongs_to": "vertebrate",
+  "text": "Learners will recognise that mammals, birds, reptiles, amphibians and fish all share an internal spine running along their bodies.",
+  "id": "sci013"
+ },
+ {
+  "term": "vertebrate",
+  "kind": "target",
+  "belongs_to": "vertebrate",
+  "text": "Feel the row of hard bones down the centre of your own back, then sort the picture cards to keep only the creatures that possess that same skeletal column.",
+  "id": "sci014"
+ },
+ {
+  "term": "vertebrate",
+  "kind": "target",
+  "belongs_to": "vertebrate",
+  "text": "Children were surprised to discover that snakes belong in the backboned category alongside salmon, toads and sparrows, because a snake's long skeleton is built around a flexible spine.",
+  "id": "sci015"
+ },
+ {
+  "term": "vertebrate",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Point out that crabs, beetles and jellyfish rely on hard shells or soft fluid-filled bodies instead of a bony spine, placing them in the spineless animal group.",
+  "id": "sci016"
+ },
+ {
+  "term": "deciduous",
+  "kind": "target",
+  "belongs_to": "deciduous",
+  "text": "Take the class back to the playground oak and silver birch in November so they can sketch the bare branches after every leaf has dropped for winter.",
+  "id": "sci017"
+ },
+ {
+  "term": "deciduous",
+  "kind": "target",
+  "belongs_to": "deciduous",
+  "text": "Horse chestnut and sycamore trees turn golden in autumn and stand completely leafless through the frosty months. What scientific word describes trees that shed their foliage each year?",
+  "id": "sci018"
+ },
+ {
+  "term": "deciduous",
+  "kind": "target",
+  "belongs_to": "deciduous",
+  "text": "Year 1 pupils will observe seasonal changes in local woodland by naming common broad-leaved trees that drop their entire canopy before winter and grow fresh buds in spring.",
+  "id": "sci019"
+ },
+ {
+  "term": "deciduous",
+  "kind": "near",
+  "belongs_to": "evergreen",
+  "text": "Walk past the school hedge in January to examine how yew and laurel keep a full coat of glossy green foliage right through the coldest months.",
+  "id": "sci020"
+ },
+ {
+  "term": "evergreen",
+  "kind": "target",
+  "belongs_to": "evergreen",
+  "text": "Collect a sprig of pine, holly or rosemary on your nature walk and explain why these woody plants stay leafy and green from January to December.",
+  "id": "sci021"
+ },
+ {
+  "term": "evergreen",
+  "kind": "target",
+  "belongs_to": "evergreen",
+  "text": "Pupils will identify familiar conifers and shrubs, such as Scots pine and box, that retain live foliage throughout every season without ever going bare.",
+  "id": "sci022"
+ },
+ {
+  "term": "evergreen",
+  "kind": "target",
+  "belongs_to": "evergreen",
+  "text": "Place a spruce branch beside an autumn photograph of the same tree so learners notice that its dark needles remain green in winter snow as well as summer sunshine.",
+  "id": "sci023"
+ },
+ {
+  "term": "evergreen",
+  "kind": "near",
+  "belongs_to": "deciduous",
+  "text": "Notice how the larch, despite having feathery needles like a pine, turns yellow in October and drops every single needle before winter arrives.",
+  "id": "sci024"
+ },
+ {
+  "term": "food-chain-role",
+  "kind": "target",
+  "belongs_to": "food-chain-role",
+  "text": "Label the dandelion, aphid, ladybird and blue tit in your diagram as producer, consumer, predator or prey, remembering that one creature can hold more than one position.",
+  "id": "sci025"
+ },
+ {
+  "term": "food-chain-role",
+  "kind": "target",
+  "belongs_to": "food-chain-role",
+  "text": "Year 4 learners will describe how green plants act as producers making their own nourishment while animals act as consumers, hunters or hunted creatures within a feeding sequence.",
+  "id": "sci026"
+ },
+ {
+  "term": "food-chain-role",
+  "kind": "target",
+  "belongs_to": "food-chain-role",
+  "text": "Help pupils trace the feeding pathway from oak leaf to caterpillar to thrush to sparrowhawk, discussing how the thrush serves as both hunter and hunted in that sequence.",
+  "id": "sci027"
+ },
+ {
+  "term": "food-chain-role",
+  "kind": "near",
+  "belongs_to": "herbivore",
+  "text": "Before building any feeding diagrams, Year 2 children sort deer, voles and caterpillars into a group solely because their meals consist exclusively of leaves, grass and bark.",
+  "id": "sci028"
+ },
+ {
+  "term": "equator",
+  "kind": "target",
+  "belongs_to": "equator",
+  "text": "Run your finger around the globe's central belt, midway between the northernmost and southernmost icy tips, and name two hot countries that lie along it.",
+  "id": "sci029"
+ },
+ {
+  "term": "equator",
+  "kind": "target",
+  "belongs_to": "equator",
+  "text": "KS1 geography pupils will locate the warmest regions of the planet by spotting how close they sit to the invisible band circling Earth's waist.",
+  "id": "sci030"
+ },
+ {
+  "term": "equator",
+  "kind": "target",
+  "belongs_to": "equator",
+  "text": "Stretch an elastic band around the widest centre of an orange to model the imaginary ring dividing the northern and southern halves of our world equally.",
+  "id": "sci031"
+ },
+ {
+  "term": "equator",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Ask older primary pupils to trace the imaginary vertical line running from pole to pole through Greenwich in London to see how time zones are measured.",
+  "id": "sci032"
+ },
+ {
+  "term": "continent",
+  "kind": "target",
+  "belongs_to": "continent",
+  "text": "Use your classroom atlas to colour in Africa, Asia, Europe, Antarctica, Oceania and both Americas, checking that you have found all seven giant landmasses.",
+  "id": "sci033"
+ },
+ {
+  "term": "continent",
+  "kind": "target",
+  "belongs_to": "continent",
+  "text": "By the end of Key Stage 1, pupils should point to and name each of Earth's seven major stretches of land on a world wall map.",
+  "id": "sci034"
+ },
+ {
+  "term": "continent",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "On the blank world map, challenge the class to locate Spain, Kenya and Japan as individual nations with their own capital cities and flags.",
+  "id": "sci035"
+ },
+ {
+  "term": "ocean",
+  "kind": "target",
+  "belongs_to": "ocean",
+  "text": "Place sticky labels onto the globe for the Pacific, Atlantic, Indian, Southern and Arctic stretches of deep salt water.",
+  "id": "sci036"
+ },
+ {
+  "term": "ocean",
+  "kind": "target",
+  "belongs_to": "ocean",
+  "text": "Year 2 pupils will identify the five enormous expanses of salty water covering most of the Earth's surface.",
+  "id": "sci037"
+ },
+ {
+  "term": "ocean",
+  "kind": "target",
+  "belongs_to": "ocean",
+  "text": "Sing our geography rhyme to help the class recall all five immense saltwater basins, starting with the widest one between Asia and the Americas.",
+  "id": "sci038"
+ },
+ {
+  "term": "ocean",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Zoom into the map of Europe so learners can trace the smaller coastal waters of the Irish Sea and the Baltic Sea lying tucked between neighbouring nations.",
+  "id": "sci039"
+ },
+ {
+  "term": "primary-colour",
+  "kind": "target",
+  "belongs_to": "primary-colour",
+  "text": "Give each table pots of yellow, blue and red poster paint only, explaining that no blend of other hues can produce these three foundational pigments.",
+  "id": "sci040"
+ },
+ {
+  "term": "primary-colour",
+  "kind": "target",
+  "belongs_to": "primary-colour",
+  "text": "Paint the three inner sections of your wheel with the pure base shades, blue, red and yellow, that artists combine to build every other hue on the palette.",
+  "id": "sci041"
+ },
+ {
+  "term": "primary-colour",
+  "kind": "target",
+  "belongs_to": "primary-colour",
+  "text": "Why do we always need ready-made bottles of blue, yellow and red paint in the art cupboard instead of blending them from other shades?",
+  "id": "sci042"
+ },
+ {
+  "term": "primary-colour",
+  "kind": "near",
+  "belongs_to": "secondary-colour",
+  "text": "Ask the children to swirl equal dabs of red and yellow powder paint together on their palettes until a vivid orange appears, then name the type of hue they have just created.",
+  "id": "sci043"
+ },
+ {
+  "term": "secondary-colour",
+  "kind": "target",
+  "belongs_to": "secondary-colour",
+  "text": "Blend pairs of starter paints on your tray to create purple, orange and green, then brush each newly mixed tint onto the outer ring of your chart.",
+  "id": "sci044"
+ },
+ {
+  "term": "secondary-colour",
+  "kind": "target",
+  "belongs_to": "secondary-colour",
+  "text": "Year 1 art learners will experiment with wet brushes to produce the three intermediate tones formed whenever two original hues are stirred together.",
+  "id": "sci045"
+ },
+ {
+  "term": "secondary-colour",
+  "kind": "target",
+  "belongs_to": "secondary-colour",
+  "text": "Maya cheered when her blue and yellow brush strokes turned into bright green, discovering one of the three blended shades you can manufacture from basic paints.",
+  "id": "sci046"
+ },
+ {
+  "term": "secondary-colour",
+  "kind": "near",
+  "belongs_to": "primary-colour",
+  "text": "Challenge Reception pupils to test whether blending green, purple and orange paints can ever recreate pure yellow, showing that yellow belongs to the unmixable starting trio.",
+  "id": "sci047"
+ },
+ {
+  "term": "pulse",
+  "kind": "target",
+  "belongs_to": "pulse",
+  "text": "March on the spot like soldiers while the recording plays, matching every footstep to the regular, unchanging throb running beneath the melody.",
+  "id": "sci048"
+ },
+ {
+  "term": "pulse",
+  "kind": "target",
+  "belongs_to": "pulse",
+  "text": "Ask the class to pat their shoulders on every regular count throughout London Bridge so they hold the continuous musical throb even during silent bars.",
+  "id": "sci049"
+ },
+ {
+  "term": "pulse",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Have the children tap out the exact syllable pattern of Humpty Dumpty on woodblocks, noticing where shorter and longer notes fit the spoken lyrics.",
+  "id": "sci050"
+ },
+ {
+  "term": "pitch",
+  "kind": "target",
+  "belongs_to": "pitch",
+  "text": "Listen as I strike two bars on the glockenspiel, then lift your hand towards the ceiling if the second note climbs higher or point to the floor if it drops lower.",
+  "id": "sci051"
+ },
+ {
+  "term": "pitch",
+  "kind": "target",
+  "belongs_to": "pitch",
+  "text": "Year 2 pupils will control their singing voices to match rising and falling melodies, distinguishing squeaky high notes from deep, low ones.",
+  "id": "sci052"
+ },
+ {
+  "term": "pitch",
+  "kind": "target",
+  "belongs_to": "pitch",
+  "text": "Let learners explore chime bars from largest to smallest so they can hear each tone stepping gradually upwards from a low rumble to a bright chime.",
+  "id": "sci053"
+ },
+ {
+  "term": "pitch",
+  "kind": "near",
+  "belongs_to": "dynamics",
+  "text": "While playing a single C chime bar repeatedly, ask the class to move smoothly from a whisper-soft tap to a booming strike and back to a hush.",
+  "id": "sci054"
+ },
+ {
+  "term": "dynamics",
+  "kind": "target",
+  "belongs_to": "dynamics",
+  "text": "Follow the conductor's hands as we sing the storm chant, swelling from a tiny whisper into a roaring forte before fading gently away to piano.",
+  "id": "sci055"
+ },
+ {
+  "term": "dynamics",
+  "kind": "target",
+  "belongs_to": "dynamics",
+  "text": "Remind Year 1 drummers to watch for the quiet and loud picture cards so the whole percussion circle drops to a hush together on the final verse.",
+  "id": "sci056"
+ },
+ {
+  "term": "loop",
+  "kind": "target",
+  "belongs_to": "loop",
+  "text": "Shorten your Scratch script for drawing a square by wrapping the move and turn steps inside a block that executes them four times automatically.",
+  "id": "sci057"
+ },
+ {
+  "term": "loop",
+  "kind": "target",
+  "belongs_to": "loop",
+  "text": "Pupils in Year 3 computing will streamline simple algorithms by grouping identical commands so the computer cycles through them continuously until a sprite touches the edge.",
+  "id": "sci058"
+ },
+ {
+  "term": "loop",
+  "kind": "target",
+  "belongs_to": "loop",
+  "text": "Instead of snapping twelve separate jump blocks together for the dancing cat, show the class how one counter block makes the same action run over and over.",
+  "id": "sci059"
+ },
+ {
+  "term": "loop",
+  "kind": "near",
+  "belongs_to": "branching",
+  "text": "In the maze game, add an if-else block so the sprite plays a cheer if it touches the star or bounces backwards if it touches a wall.",
+  "id": "sci060"
+ },
+ {
+  "term": "branching",
+  "kind": "target",
+  "belongs_to": "branching",
+  "text": "Draw a diamond question box in your morning-routine flowchart that sends the reader to grab an umbrella when it is raining, or sunglasses when it is sunny.",
+  "id": "sci061"
+ },
+ {
+  "term": "branching",
+  "kind": "target",
+  "belongs_to": "branching",
+  "text": "Model an if-else structure in block code so the class sees how the computer tests a true-or-false rule before choosing which pathway to follow.",
+  "id": "sci062"
+ },
+ {
+  "term": "branching",
+  "kind": "near",
+  "belongs_to": "loop",
+  "text": "Ask the pupils to replace five identical forward-and-clap instructions with a single block that runs those two steps five times in a row without making any decisions.",
+  "id": "sci063"
+ },
+ {
+  "term": "programmable-toy",
+  "kind": "target",
+  "belongs_to": "programmable-toy",
+  "text": "Year 1 learners will predict and test the path taken by a small classroom floor bot or screen turtle after keying in a brief list of directional moves.",
+  "id": "sci064"
+ },
+ {
+  "term": "programmable-toy",
+  "kind": "target",
+  "belongs_to": "programmable-toy",
+  "text": "Remember to clear the previous child's stored button presses on the Bee-Bot before the next pair enters their four-step route across the alphabet mat.",
+  "id": "sci065"
+ },
+ {
+  "term": "programmable-toy",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Let Reception children steer the battery-powered radio-controlled truck around the cones using the handheld joystick, where every tilt instantly turns the wheels with no saved list of steps.",
+  "id": "sci066"
+ }
+]

@@ -1,6 +1,7 @@
 """Mechanical guard on drafted probe items: no label or alias in an item, and no run of 4+ words shared with any
 definition, scope, example or near miss the raters will see (check_round's leakage rule). Writes items/items-<cluster>.json."""
-import json, re, sys
+import json, os, re, sys
+IT = os.environ.get('ITEMS', 'items')
 from pathlib import Path
 from clusters import CLUSTERS
 G = {r['id']: r for r in json.load(open('glossary-all.json'))}
@@ -22,7 +23,7 @@ def run(a, b):
     return 0
 report = {}
 for name, ids in CLUSTERS.items():
-    p = Path(f'../items/draft-{name}.json')
+    p = Path(f'../{IT}/draft-{name}.json')
     if not p.exists(): continue
     items = json.load(open(p))
     seen = ids + CONTEXT.get(name, [])
@@ -45,6 +46,6 @@ for name, ids in CLUSTERS.items():
         if it['belongs_to'] != 'none' and it['belongs_to'] not in seen: why = 'belongs_to not in the group'
         (drop if why else keep).append(dict(it, why=why) if why else it)
     report[name] = (len(items), len(keep), drop)
-    json.dump(keep, open(f'../items/items-{name}.json', 'w'), indent=1, ensure_ascii=False)
-    json.dump(drop, open(f'../items/dropped-{name}.json', 'w'), indent=1, ensure_ascii=False)
+    json.dump(keep, open(f'../{IT}/items-{name}.json', 'w'), indent=1, ensure_ascii=False)
+    json.dump(drop, open(f'../{IT}/dropped-{name}.json', 'w'), indent=1, ensure_ascii=False)
     print(name, len(items), 'kept', len(keep), 'dropped', len(drop))

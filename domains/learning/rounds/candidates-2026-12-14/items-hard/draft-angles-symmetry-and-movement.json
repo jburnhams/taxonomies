@@ -1,0 +1,362 @@
+[
+ {
+  "term": "angle",
+  "kind": "target",
+  "belongs_to": "angle",
+  "text": "Order these pairs of joined straws from the narrowest to the widest opening between the arms."
+ },
+ {
+  "term": "angle",
+  "kind": "target",
+  "belongs_to": "angle",
+  "text": "Which clock shows the hands spread further apart, quarter past or twenty past? Explain how you know."
+ },
+ {
+  "term": "angle",
+  "kind": "near",
+  "belongs_to": "right-angle",
+  "text": "Tick the shapes whose every corner would fit the corner of a sheet of paper exactly."
+ },
+ {
+  "term": "angle",
+  "kind": "near",
+  "belongs_to": "half-turn",
+  "text": "Measure how far the robot rotated going from facing the board to facing the back wall."
+ },
+ {
+  "term": "right-angle",
+  "kind": "target",
+  "belongs_to": "right-angle",
+  "text": "Find the square corners on this tilted rectangle and mark each one with a small box."
+ },
+ {
+  "term": "right-angle",
+  "kind": "target",
+  "belongs_to": "right-angle",
+  "text": "Is the corner of this book still a square corner when the book is tipped diagonally?"
+ },
+ {
+  "term": "right-angle",
+  "kind": "near",
+  "belongs_to": "angle",
+  "text": "Lay two halves of a metre stick end to end in a line; what opening do they make?"
+ },
+ {
+  "term": "right-angle",
+  "kind": "near",
+  "belongs_to": "quarter-turn",
+  "text": "Face the board, then rotate clockwise until you face the window beside it; name the move."
+ },
+ {
+  "term": "line-of-symmetry",
+  "kind": "target",
+  "belongs_to": "line-of-symmetry",
+  "text": "Fold the paper butterfly so both wings match exactly, then draw along the crease."
+ },
+ {
+  "term": "line-of-symmetry",
+  "kind": "target",
+  "belongs_to": "line-of-symmetry",
+  "text": "Stand a mirror on the dashed line and complete the other half of the house picture."
+ },
+ {
+  "term": "line-of-symmetry",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Spin the square a quarter of the way round; does it land exactly on its own outline?"
+ },
+ {
+  "term": "line-of-symmetry",
+  "kind": "near",
+  "belongs_to": "reflection",
+  "text": "Flip triangle A over the y-axis and plot where each of its vertices lands."
+ },
+ {
+  "term": "reflection",
+  "kind": "target",
+  "belongs_to": "reflection",
+  "text": "Draw the image of the flag after flipping it over the dotted mirror line on squared paper."
+ },
+ {
+  "term": "reflection",
+  "kind": "target",
+  "belongs_to": "reflection",
+  "text": "Which corners of the shape stay put when it is flipped across a line passing through them?"
+ },
+ {
+  "term": "reflection",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Slide the shape three squares right and one square up, then draw its new place."
+ },
+ {
+  "term": "reflection",
+  "kind": "near",
+  "belongs_to": "line-of-symmetry",
+  "text": "Check whether the two halves of the capital letter A match when folded down the middle."
+ },
+ {
+  "term": "congruence",
+  "kind": "target",
+  "belongs_to": "congruence",
+  "text": "Decide which of these triangles are exact copies of each other, even if flipped or rotated."
+ },
+ {
+  "term": "congruence",
+  "kind": "target",
+  "belongs_to": "congruence",
+  "text": "Cut out both shapes and check whether one can sit perfectly on top of the other."
+ },
+ {
+  "term": "congruence",
+  "kind": "near",
+  "belongs_to": "similarity",
+  "text": "These two squares have different side lengths; are they exact copies, scaled versions or neither?"
+ },
+ {
+  "term": "congruence",
+  "kind": "near",
+  "belongs_to": "enlargement",
+  "text": "Draw this triangle again with every side twice as long, measuring out from point P."
+ },
+ {
+  "term": "similarity",
+  "kind": "target",
+  "belongs_to": "similarity",
+  "text": "Identify which rectangles are the same shape as A, though not necessarily the same size."
+ },
+ {
+  "term": "similarity",
+  "kind": "target",
+  "belongs_to": "similarity",
+  "text": "Are a 2 by 3 rectangle and a 6 by 9 rectangle the same shape? Explain."
+ },
+ {
+  "term": "similarity",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Make the photo wider while keeping its height; describe what happens to its proportions."
+ },
+ {
+  "term": "similarity",
+  "kind": "near",
+  "belongs_to": "congruence",
+  "text": "Do two identical triangles, one flipped over, fit exactly onto each other when moved?"
+ },
+ {
+  "term": "enlargement",
+  "kind": "target",
+  "belongs_to": "enlargement",
+  "text": "Redraw the shape with every side three times longer, counting squares out from the marked dot."
+ },
+ {
+  "term": "enlargement",
+  "kind": "target",
+  "belongs_to": "enlargement",
+  "text": "Scale the picture down to half size, using the dot as the fixed starting point."
+ },
+ {
+  "term": "enlargement",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Stretch the rectangle sideways so it is twice as wide but keeps the same height."
+ },
+ {
+  "term": "enlargement",
+  "kind": "near",
+  "belongs_to": "similarity",
+  "text": "Are the big and small triangles on the poster the same shape? Use their sides to explain."
+ },
+ {
+  "term": "position",
+  "kind": "target",
+  "belongs_to": "position",
+  "text": "Describe where the teddy is sitting using words such as behind, between and on top of."
+ },
+ {
+  "term": "position",
+  "kind": "target",
+  "belongs_to": "position",
+  "text": "Where is the cat compared with the tree in this picture?"
+ },
+ {
+  "term": "position",
+  "kind": "near",
+  "belongs_to": "direction",
+  "text": "Move forwards two squares on the floor mat, then stop and wait."
+ },
+ {
+  "term": "position",
+  "kind": "near",
+  "belongs_to": "coordinate",
+  "text": "Read the pair (3, 5) and mark the point, going across first."
+ },
+ {
+  "term": "direction",
+  "kind": "target",
+  "belongs_to": "direction",
+  "text": "Which way is the arrow pointing: towards the door, the window or the sink?"
+ },
+ {
+  "term": "direction",
+  "kind": "target",
+  "belongs_to": "direction",
+  "text": "Give the robot instructions so it heads towards the north wall of the hall."
+ },
+ {
+  "term": "direction",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "How far is it from the bench to the gate, in metres?"
+ },
+ {
+  "term": "direction",
+  "kind": "near",
+  "belongs_to": "lateral-direction",
+  "text": "Standing facing the board, which hand is the clock nearer to?"
+ },
+ {
+  "term": "lateral-direction",
+  "kind": "target",
+  "belongs_to": "lateral-direction",
+  "text": "Hold up the hand you write with and say which side of your body it is on."
+ },
+ {
+  "term": "lateral-direction",
+  "kind": "target",
+  "belongs_to": "lateral-direction",
+  "text": "When your partner faces you, is their raised hand on the same side as yours?"
+ },
+ {
+  "term": "lateral-direction",
+  "kind": "near",
+  "belongs_to": "direction",
+  "text": "Point east, then face the other way; which way does east point now?"
+ },
+ {
+  "term": "lateral-direction",
+  "kind": "near",
+  "belongs_to": "position",
+  "text": "Is the book next to the pencil pot or behind it?"
+ },
+ {
+  "term": "turn",
+  "kind": "target",
+  "belongs_to": "turn",
+  "text": "Program the floor robot to spin on the spot by a stated amount, clockwise or anticlockwise."
+ },
+ {
+  "term": "turn",
+  "kind": "target",
+  "belongs_to": "turn",
+  "text": "Pin the card at one corner, swing it round and describe how it moved."
+ },
+ {
+  "term": "turn",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Shift the triangle two squares sideways without changing which way it faces."
+ },
+ {
+  "term": "turn",
+  "kind": "near",
+  "belongs_to": "half-turn",
+  "text": "Stand facing the clock and spin until you face the opposite wall."
+ },
+ {
+  "term": "half-turn",
+  "kind": "target",
+  "belongs_to": "half-turn",
+  "text": "Spin the arrow so it points the opposite way; does it matter which way you spin?"
+ },
+ {
+  "term": "half-turn",
+  "kind": "target",
+  "belongs_to": "half-turn",
+  "text": "Sitting in the circle, rotate so your back is where your face was."
+ },
+ {
+  "term": "half-turn",
+  "kind": "near",
+  "belongs_to": "quarter-turn",
+  "text": "From facing north, rotate clockwise to face east; name the move you made."
+ },
+ {
+  "term": "half-turn",
+  "kind": "near",
+  "belongs_to": "angle",
+  "text": "Use a protractor to measure the opening between the two hands at five o'clock."
+ },
+ {
+  "term": "quarter-turn",
+  "kind": "target",
+  "belongs_to": "quarter-turn",
+  "text": "Rotate the shape clockwise so that its top edge becomes its right-hand edge."
+ },
+ {
+  "term": "quarter-turn",
+  "kind": "target",
+  "belongs_to": "quarter-turn",
+  "text": "How far round does the minute hand travel from the 12 to the 3?"
+ },
+ {
+  "term": "quarter-turn",
+  "kind": "near",
+  "belongs_to": "half-turn",
+  "text": "Face north and spin round to face south; how far have you rotated?"
+ },
+ {
+  "term": "quarter-turn",
+  "kind": "near",
+  "belongs_to": "right-angle",
+  "text": "Mark the square corner inside this L-shape with a little box."
+ },
+ {
+  "term": "coordinate",
+  "kind": "target",
+  "belongs_to": "coordinate",
+  "text": "Plot the treasure at (4, 2), counting along the bottom first and then up."
+ },
+ {
+  "term": "coordinate",
+  "kind": "target",
+  "belongs_to": "coordinate",
+  "text": "Write the pair of numbers that locates the pirate ship using the map's axes."
+ },
+ {
+  "term": "coordinate",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Points A and B are 5 units apart; where exactly is point B?"
+ },
+ {
+  "term": "coordinate",
+  "kind": "near",
+  "belongs_to": "grid",
+  "text": "Count how many squares the map is divided into across and down."
+ },
+ {
+  "term": "grid",
+  "kind": "target",
+  "belongs_to": "grid",
+  "text": "Rule lines across and down the paper to make equal squares for the board game."
+ },
+ {
+  "term": "grid",
+  "kind": "target",
+  "belongs_to": "grid",
+  "text": "Shade the box in the third column and second row."
+ },
+ {
+  "term": "grid",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Mark 7 on the number line that runs from 0 to 10."
+ },
+ {
+  "term": "grid",
+  "kind": "near",
+  "belongs_to": "coordinate",
+  "text": "Use the axes to give the exact location of the house's corner as an ordered pair."
+ }
+]

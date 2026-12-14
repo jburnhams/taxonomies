@@ -1,0 +1,37 @@
+[
+ {
+  "term": "segmenting",
+  "kind": "near",
+  "belongs_to": "syllable",
+  "text": "Clap the beats in butterfly and count how many there are.",
+  "why": "belongs_to not in the group"
+ },
+ {
+  "term": "rhyme",
+  "kind": "near",
+  "belongs_to": "sound-position",
+  "text": "What sound do you hear at the very start of moon?",
+  "why": "belongs_to not in the group"
+ },
+ {
+  "term": "alliteration",
+  "kind": "near",
+  "belongs_to": "sound-position",
+  "text": "Name only the opening sound for each picture: van, leg, rope.",
+  "why": "belongs_to not in the group"
+ },
+ {
+  "term": "homophone",
+  "kind": "near",
+  "belongs_to": "antonym",
+  "text": "Match each word to its opposite: wet, fast, open.",
+  "why": "contains the name of antonym: opposite"
+ },
+ {
+  "term": "alphabetical-order",
+  "kind": "near",
+  "belongs_to": "phonics-phase",
+  "text": "Learn s, a, t, p, i, n this week before moving on to the next set.",
+  "why": "belongs_to not in the group"
+ }
+]

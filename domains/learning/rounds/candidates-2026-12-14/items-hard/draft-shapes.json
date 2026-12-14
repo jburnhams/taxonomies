@@ -1,0 +1,410 @@
+[
+ {
+  "term": "two-dimensional-shape",
+  "kind": "target",
+  "belongs_to": "two-dimensional-shape",
+  "text": "Recognise common shapes that lie entirely on a page, including those with curved and straight boundaries."
+ },
+ {
+  "term": "two-dimensional-shape",
+  "kind": "target",
+  "belongs_to": "two-dimensional-shape",
+  "text": "Which of these could you draw completely on a sheet of paper without any part sticking out?"
+ },
+ {
+  "term": "two-dimensional-shape",
+  "kind": "near",
+  "belongs_to": "shape-edge",
+  "text": "Count the sides of each drawn shape and record the totals in the table."
+ },
+ {
+  "term": "two-dimensional-shape",
+  "kind": "near",
+  "belongs_to": "vertex",
+  "text": "Sort the drawn outlines by how many pointed tips each one has."
+ },
+ {
+  "term": "three-dimensional-shape",
+  "kind": "target",
+  "belongs_to": "three-dimensional-shape",
+  "text": "Handle tins, boxes and balls and describe how they differ from pictures of shapes on paper."
+ },
+ {
+  "term": "three-dimensional-shape",
+  "kind": "target",
+  "belongs_to": "three-dimensional-shape",
+  "text": "Can you find something in the classroom you could hold, turn over and look at from underneath?"
+ },
+ {
+  "term": "three-dimensional-shape",
+  "kind": "near",
+  "belongs_to": "face",
+  "text": "Count all the surfaces of a tin of beans, both the flat ones and the curved one."
+ },
+ {
+  "term": "three-dimensional-shape",
+  "kind": "near",
+  "belongs_to": "square-shape",
+  "text": "A child holds up a drawing of four equal sides and calls it a box; correct the mistake."
+ },
+ {
+  "term": "polygon",
+  "kind": "target",
+  "belongs_to": "polygon",
+  "text": "Sort closed figures into those made only from ruler lines and those with any curved part."
+ },
+ {
+  "term": "polygon",
+  "kind": "target",
+  "belongs_to": "polygon",
+  "text": "Explain why a ruler-drawn outline with a gap between two sides does not belong in this family."
+ },
+ {
+  "term": "polygon",
+  "kind": "near",
+  "belongs_to": "circle",
+  "text": "Describe the outline of a dinner plate, which has no straight parts anywhere."
+ },
+ {
+  "term": "polygon",
+  "kind": "near",
+  "belongs_to": "concave-polygon",
+  "text": "Draw a closed shape with ruler lines where one corner points in towards the middle."
+ },
+ {
+  "term": "convex-polygon",
+  "kind": "target",
+  "belongs_to": "convex-polygon",
+  "text": "Pick any two dots inside each shape; does the ruler line between them always stay inside?"
+ },
+ {
+  "term": "convex-polygon",
+  "kind": "target",
+  "belongs_to": "convex-polygon",
+  "text": "Identify straight-sided shapes whose tips all point outwards, with no dents anywhere in the outline."
+ },
+ {
+  "term": "convex-polygon",
+  "kind": "near",
+  "belongs_to": "triangle",
+  "text": "Can sticks of 1, 2 and 3 units close up to make a dent-free outline?"
+ },
+ {
+  "term": "convex-polygon",
+  "kind": "near",
+  "belongs_to": "three-dimensional-shape",
+  "text": "Check whether a football has any dents or hollows anywhere on its surface."
+ },
+ {
+  "term": "concave-polygon",
+  "kind": "target",
+  "belongs_to": "concave-polygon",
+  "text": "Draw a straight-sided outline with one tip pushed inwards, like an arrowhead."
+ },
+ {
+  "term": "concave-polygon",
+  "kind": "target",
+  "belongs_to": "concave-polygon",
+  "text": "Find the inside angle in this six-sided outline that opens wider than a half turn."
+ },
+ {
+  "term": "concave-polygon",
+  "kind": "near",
+  "belongs_to": "rectangle",
+  "text": "Explain why the outline of a doorframe has no tips pointing inwards."
+ },
+ {
+  "term": "concave-polygon",
+  "kind": "near",
+  "belongs_to": "vertex",
+  "text": "Count every point on a five-pointed star outline, including those that point inwards."
+ },
+ {
+  "term": "rectangle",
+  "kind": "target",
+  "belongs_to": "rectangle",
+  "text": "Use a set square to check that every corner of the door outline is a quarter turn."
+ },
+ {
+  "term": "rectangle",
+  "kind": "target",
+  "belongs_to": "rectangle",
+  "text": "On dotted paper, draw a four-sided shape with square corners but a long side and a short side."
+ },
+ {
+  "term": "rectangle",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Draw a pushed-over four-sided shape whose opposite sides match but whose corners are not square."
+ },
+ {
+  "term": "rectangle",
+  "kind": "near",
+  "belongs_to": "square-shape",
+  "text": "Sort the tiles: which have four square corners and every side the same length?"
+ },
+ {
+  "term": "square-shape",
+  "kind": "target",
+  "belongs_to": "square-shape",
+  "text": "A child turns a sticky note onto its point and calls it a diamond; what is its proper name?"
+ },
+ {
+  "term": "square-shape",
+  "kind": "target",
+  "belongs_to": "square-shape",
+  "text": "Measure all four sides of a chessboard tile and check each corner with a right-angle tester."
+ },
+ {
+  "term": "square-shape",
+  "kind": "near",
+  "belongs_to": "rectangle",
+  "text": "Measure a 4 cm by 6 cm floor tile and check whether its corners are square."
+ },
+ {
+  "term": "square-shape",
+  "kind": "near",
+  "belongs_to": "cube",
+  "text": "Tape six matching equal-sided tiles together to make a closed box."
+ },
+ {
+  "term": "triangle",
+  "kind": "target",
+  "belongs_to": "triangle",
+  "text": "Join three straws at their ends to make closed shapes and compare the ones you make."
+ },
+ {
+  "term": "triangle",
+  "kind": "target",
+  "belongs_to": "triangle",
+  "text": "How many sides and how many tips does a road warning sign have?"
+ },
+ {
+  "term": "triangle",
+  "kind": "near",
+  "belongs_to": "three-dimensional-shape",
+  "text": "Name the kind of shape a tent-shaped chocolate box with three-sided ends is."
+ },
+ {
+  "term": "triangle",
+  "kind": "near",
+  "belongs_to": "perpendicular-line",
+  "text": "From one tip of a three-sided shape, draw a line meeting the opposite side squarely."
+ },
+ {
+  "term": "circle",
+  "kind": "target",
+  "belongs_to": "circle",
+  "text": "Use a pin, string and pencil to draw a round outline equally far from the middle all the way round."
+ },
+ {
+  "term": "circle",
+  "kind": "target",
+  "belongs_to": "circle",
+  "text": "When we name this shape, do we mean the rim of the plate or the whole plate?"
+ },
+ {
+  "term": "circle",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Draw an egg outline and compare its widest and narrowest parts."
+ },
+ {
+  "term": "circle",
+  "kind": "near",
+  "belongs_to": "face",
+  "text": "Name the print left in the sand by the flat end of a cylinder block."
+ },
+ {
+  "term": "cube",
+  "kind": "target",
+  "belongs_to": "cube",
+  "text": "Build a model of a dice from a net and check every side matches."
+ },
+ {
+  "term": "cube",
+  "kind": "target",
+  "belongs_to": "cube",
+  "text": "Which building block looks exactly the same whichever way up you place it?"
+ },
+ {
+  "term": "cube",
+  "kind": "near",
+  "belongs_to": "cuboid",
+  "text": "Measure a block that is 1 cm by 2 cm by 3 cm and name the solid."
+ },
+ {
+  "term": "cube",
+  "kind": "near",
+  "belongs_to": "face",
+  "text": "Name the shape you see on each side of a dice."
+ },
+ {
+  "term": "cuboid",
+  "kind": "target",
+  "belongs_to": "cuboid",
+  "text": "Measure the length, width and height of a cereal box and sketch its net."
+ },
+ {
+  "term": "cuboid",
+  "kind": "target",
+  "belongs_to": "cuboid",
+  "text": "What solid shape is a house brick, and what do its six sides look like?"
+ },
+ {
+  "term": "cuboid",
+  "kind": "near",
+  "belongs_to": "three-dimensional-shape",
+  "text": "Explain why a kitchen-roll tube is not a box shape, even though it has flat ends."
+ },
+ {
+  "term": "cuboid",
+  "kind": "near",
+  "belongs_to": "cube",
+  "text": "A box has six sides that are all identical in size; what is it called?"
+ },
+ {
+  "term": "face",
+  "kind": "target",
+  "belongs_to": "face",
+  "text": "Count the flat surfaces on a tissue box and name the outline of each one."
+ },
+ {
+  "term": "face",
+  "kind": "target",
+  "belongs_to": "face",
+  "text": "Press each side of a solid into playdough and name the print it leaves."
+ },
+ {
+  "term": "face",
+  "kind": "near",
+  "belongs_to": "shape-edge",
+  "text": "Tally the creases where the cardboard folds on an unopened cereal box."
+ },
+ {
+  "term": "face",
+  "kind": "near",
+  "belongs_to": "two-dimensional-shape",
+  "text": "Trace round one side of a block; is your drawing a solid or something lying on the page?"
+ },
+ {
+  "term": "vertex",
+  "kind": "target",
+  "belongs_to": "vertex",
+  "text": "How many points does a square-based pyramid have where its lines come together?"
+ },
+ {
+  "term": "vertex",
+  "kind": "target",
+  "belongs_to": "vertex",
+  "text": "Put a sticker on every pointy tip of the cereal box; how many stickers did you use?"
+ },
+ {
+  "term": "vertex",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "In the skill map, label each node with the learning step it stands for."
+ },
+ {
+  "term": "vertex",
+  "kind": "near",
+  "belongs_to": "face",
+  "text": "Touch one flat side of the cube and say how many there are altogether."
+ },
+ {
+  "term": "shape-edge",
+  "kind": "target",
+  "belongs_to": "shape-edge",
+  "text": "Run your finger along each line where two sides of the box join and count them."
+ },
+ {
+  "term": "shape-edge",
+  "kind": "target",
+  "belongs_to": "shape-edge",
+  "text": "Use straws to build the skeleton of a dice; how many straws are needed?"
+ },
+ {
+  "term": "shape-edge",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "In the learning map, draw an arrow from counting to adding to show which comes first."
+ },
+ {
+  "term": "shape-edge",
+  "kind": "near",
+  "belongs_to": "vertex",
+  "text": "Put a dot on each spot where three lines of the box come together."
+ },
+ {
+  "term": "straight-line",
+  "kind": "target",
+  "belongs_to": "straight-line",
+  "text": "Use a ruler to join two dots without any bend or wobble."
+ },
+ {
+  "term": "straight-line",
+  "kind": "target",
+  "belongs_to": "straight-line",
+  "text": "Sort these path drawings into those that never turn and those that change direction."
+ },
+ {
+  "term": "straight-line",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Draw part of a round outline with compasses and say whether the line keeps the same direction."
+ },
+ {
+  "term": "straight-line",
+  "kind": "near",
+  "belongs_to": "parallel-line",
+  "text": "Draw two ruler lines that would never meet however far you carried them on."
+ },
+ {
+  "term": "parallel-line",
+  "kind": "target",
+  "belongs_to": "parallel-line",
+  "text": "Find pairs of tennis court markings that run side by side and would never cross."
+ },
+ {
+  "term": "parallel-line",
+  "kind": "target",
+  "belongs_to": "parallel-line",
+  "text": "Which opposite sides of the window frame stay the same distance apart all the way along?"
+ },
+ {
+  "term": "parallel-line",
+  "kind": "near",
+  "belongs_to": "perpendicular-line",
+  "text": "Mark where the goalpost meets the crossbar and describe the angle between them."
+ },
+ {
+  "term": "parallel-line",
+  "kind": "near",
+  "belongs_to": "rectangle",
+  "text": "Check that opposite sides of the tabletop match in length and every corner is square."
+ },
+ {
+  "term": "perpendicular-line",
+  "kind": "target",
+  "belongs_to": "perpendicular-line",
+  "text": "Draw a line crossing this tilted one so they make a square corner."
+ },
+ {
+  "term": "perpendicular-line",
+  "kind": "target",
+  "belongs_to": "perpendicular-line",
+  "text": "Find pairs of streets on the map that cross to make four quarter turns."
+ },
+ {
+  "term": "perpendicular-line",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Two roads meet at 60 degrees; describe the angle between them."
+ },
+ {
+  "term": "perpendicular-line",
+  "kind": "near",
+  "belongs_to": "parallel-line",
+  "text": "Draw two lines that both go straight up the page beside each other."
+ }
+]

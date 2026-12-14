@@ -1,0 +1,23 @@
+[
+ {
+  "term": "herbivore",
+  "kind": "near",
+  "belongs_to": "food-chain-role",
+  "text": "In grass, caterpillar, thrush, which living thing makes its own food from sunlight?",
+  "why": "4+ words shared with food-chain-role"
+ },
+ {
+  "term": "equator",
+  "kind": "target",
+  "belongs_to": "equator",
+  "text": "Why are countries near the middle of the globe hot all year round?",
+  "why": "4+ words shared with equator"
+ },
+ {
+  "term": "primary-colour",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "On the screen, red, green and blue light combine to make white.",
+  "why": "4+ words shared with primary-colour"
+ }
+]

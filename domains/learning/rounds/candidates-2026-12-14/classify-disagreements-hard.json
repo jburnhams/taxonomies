@@ -1,0 +1,1034 @@
+[
+ {
+  "cluster": "phonics-units",
+  "id": "pho014",
+  "term": "syllable",
+  "kind": "near",
+  "gold": "none",
+  "text": "Split 'tin' into t-i-n by pushing a counter forward for each sound.",
+  "votes": {
+   "claude": "none",
+   "gneon": "none",
+   "gcarbon": "none",
+   "opencode": "segmenting",
+   "neon": "none"
+  }
+ },
+ {
+  "cluster": "phonics-units",
+  "id": "pho017",
+  "term": "letter-name",
+  "kind": "near",
+  "gold": "grapheme-phoneme-correspondence",
+  "text": "Flash the b card and the class responds with its short sound, not 'bee'.",
+  "votes": {
+   "claude": "grapheme-phoneme-correspondence",
+   "gneon": "grapheme-phoneme-correspondence",
+   "gcarbon": "grapheme-phoneme-correspondence",
+   "opencode": "phoneme",
+   "neon": "grapheme-phoneme-correspondence"
+  }
+ },
+ {
+  "cluster": "phonics-units",
+  "id": "pho020",
+  "term": "onset",
+  "kind": "target",
+  "gold": "onset",
+  "text": "Swap the opening consonant sound of 'mop' for t, then for sh.",
+  "votes": {
+   "claude": "minimal-pair",
+   "gneon": "onset",
+   "gcarbon": "none",
+   "opencode": "phoneme-manipulation",
+   "neon": "onset"
+  }
+ },
+ {
+  "cluster": "phonics-units",
+  "id": "pho025",
+  "term": "rime",
+  "kind": "near",
+  "gold": "alternative-spelling",
+  "text": "Do 'rain' and 'lane' end the same way? Spot the two different spellings.",
+  "votes": {
+   "claude": "rime",
+   "gneon": "alternative-spelling",
+   "gcarbon": "none",
+   "opencode": "alternative-spelling",
+   "neon": "alternative-spelling"
+  }
+ },
+ {
+  "cluster": "phonics-units",
+  "id": "pho028",
+  "term": "schwa",
+  "kind": "near",
+  "gold": "phoneme",
+  "text": "Say the short vowel in 'bus' clearly and stretch it out.",
+  "votes": {
+   "claude": "none",
+   "gneon": "phoneme",
+   "gcarbon": "phoneme",
+   "opencode": "phoneme",
+   "neon": "phoneme"
+  }
+ },
+ {
+  "cluster": "phonics-units",
+  "id": "pho029",
+  "term": "schwa",
+  "kind": "near",
+  "gold": "alternative-spelling",
+  "text": "Find three ways the unstressed ending is spelt: doctor, sugar, letter.",
+  "votes": {
+   "claude": "schwa",
+   "gneon": "alternative-spelling",
+   "gcarbon": "alternative-spelling",
+   "opencode": "alternative-spelling",
+   "neon": "alternative-spelling"
+  }
+ },
+ {
+  "cluster": "phonics-units",
+  "id": "pho032",
+  "term": "minimal-pair",
+  "kind": "near",
+  "gold": "none",
+  "text": "Are 'stamp' and 'tap' only one sound apart? Say both and listen.",
+  "votes": {
+   "claude": "minimal-pair",
+   "gneon": "none",
+   "gcarbon": "none",
+   "opencode": "minimal-pair",
+   "neon": "none"
+  }
+ },
+ {
+  "cluster": "phonics-units",
+  "id": "pho036",
+  "term": "consonant-cluster",
+  "kind": "near",
+  "gold": "onset",
+  "text": "Say only the 'gr' part of 'grin' that comes before the vowel.",
+  "votes": {
+   "claude": "onset",
+   "gneon": "onset",
+   "gcarbon": "onset",
+   "opencode": "consonant-cluster",
+   "neon": "onset"
+  }
+ },
+ {
+  "cluster": "phonics-units",
+  "id": "pho040",
+  "term": "sound-position",
+  "kind": "near",
+  "gold": "syllable",
+  "text": "Clap the first beat of 'butterfly' louder than the rest.",
+  "votes": {
+   "claude": "syllable",
+   "gneon": "syllable",
+   "gcarbon": "none",
+   "opencode": "syllable",
+   "neon": "syllable"
+  }
+ },
+ {
+  "cluster": "phonics-units",
+  "id": "pho044",
+  "term": "alternative-spelling",
+  "kind": "near",
+  "gold": "grapheme-phoneme-correspondence",
+  "text": "Introduce igh and its sound for the first time in Phase 3.",
+  "votes": {
+   "claude": "digraph",
+   "gneon": "grapheme-phoneme-correspondence",
+   "gcarbon": "grapheme-phoneme-correspondence",
+   "opencode": "grapheme-phoneme-correspondence",
+   "neon": "grapheme-phoneme-correspondence"
+  }
+ },
+ {
+  "cluster": "reading-and-words",
+  "id": "rea001",
+  "term": "blending",
+  "kind": "target",
+  "gold": "blending",
+  "text": "Listen as I say m-u-g slowly, then tell me what I said.",
+  "votes": {
+   "claude": "blending",
+   "gneon": "blending",
+   "gcarbon": "blending",
+   "opencode": "segmenting",
+   "neon": "blending"
+  }
+ },
+ {
+  "cluster": "data-and-patterns",
+  "id": "dat004",
+  "term": "repeating-pattern",
+  "kind": "near",
+  "gold": "none",
+  "text": "Build towers of 2, 4 and 6 cubes, then say how many cubes the next tower needs.",
+  "votes": {
+   "claude": "block-diagram",
+   "gneon": "none",
+   "gcarbon": "none",
+   "opencode": "repeating-pattern",
+   "neon": "none",
+   "carbon": "none"
+  }
+ },
+ {
+  "cluster": "data-and-patterns",
+  "id": "dat008",
+  "term": "sorting",
+  "kind": "near",
+  "gold": "none",
+  "text": "On the tablet, slide every animal picture into the hoop where the app says it goes.",
+  "votes": {
+   "claude": "none",
+   "gneon": "none",
+   "gcarbon": "none",
+   "opencode": "sort-classify",
+   "neon": "none",
+   "carbon": "none"
+  }
+ },
+ {
+  "cluster": "counting-and-number-forms",
+  "id": "cou016",
+  "term": "one-to-one-correspondence",
+  "kind": "near",
+  "gold": "none",
+  "text": "Two jam jars have only one lid between them; can both jars be closed?",
+  "votes": {
+   "claude": "one-to-one-correspondence",
+   "gneon": "none",
+   "gcarbon": "none",
+   "opencode": "none"
+  }
+ },
+ {
+  "cluster": "counting-and-number-forms",
+  "id": "cou020",
+  "term": "conservation-of-number",
+  "kind": "near",
+  "gold": "none",
+  "text": "Drop one more marble into the bag of six; is the total still the same?",
+  "votes": {
+   "claude": "conservation-of-number",
+   "gneon": "none",
+   "gcarbon": "none",
+   "opencode": "none"
+  }
+ },
+ {
+  "cluster": "counting-and-number-forms",
+  "id": "cou021",
+  "term": "conservation-of-number",
+  "kind": "near",
+  "gold": "array",
+  "text": "Turn the sticker sheet sideways so there are 4 lines of 3; is the total unchanged?",
+  "votes": {
+   "claude": "conservation-of-number",
+   "gneon": "array",
+   "gcarbon": "array",
+   "opencode": "conservation-of-number"
+  }
+ },
+ {
+  "cluster": "counting-and-number-forms",
+  "id": "cou031",
+  "term": "digit",
+  "kind": "target",
+  "gold": "digit",
+  "text": "Using the cards 3, 5 and 1 once each, make the largest three-figure number.",
+  "votes": {
+   "claude": "numerical-order",
+   "gneon": "digit",
+   "gcarbon": "digit",
+   "opencode": "numeral"
+  }
+ },
+ {
+  "cluster": "counting-and-number-forms",
+  "id": "cou036",
+  "term": "zero",
+  "kind": "near",
+  "gold": "digit",
+  "text": "In 507, what does the middle figure tell us about the tens?",
+  "votes": {
+   "claude": "digit",
+   "gneon": "digit",
+   "gcarbon": "zero",
+   "opencode": "digit"
+  }
+ },
+ {
+  "cluster": "counting-and-number-forms",
+  "id": "cou048",
+  "term": "numerical-order",
+  "kind": "near",
+  "gold": "none",
+  "text": "A computer listed files as 1, 10, 2, 20; explain why it looks wrong.",
+  "votes": {
+   "claude": "numerical-order",
+   "gneon": "none",
+   "gcarbon": "numerical-order",
+   "opencode": "numerical-order"
+  }
+ },
+ {
+  "cluster": "counting-and-number-forms",
+  "id": "cou055",
+  "term": "positive-number",
+  "kind": "target",
+  "gold": "positive-number",
+  "text": "Say which temperatures are warmer than freezing: 3°C, −2°C, 0°C, 11°C.",
+  "votes": {
+   "claude": "negative-number",
+   "gneon": "positive-number",
+   "gcarbon": "positive-number",
+   "opencode": "negative-number"
+  }
+ },
+ {
+  "cluster": "counting-and-number-forms",
+  "id": "cou060",
+  "term": "negative-number",
+  "kind": "near",
+  "gold": "positive-number",
+  "text": "Does 10 − 4 give an answer below nought because of the minus sign?",
+  "votes": {
+   "claude": "negative-number",
+   "gneon": "none",
+   "gcarbon": "negative-number",
+   "opencode": "none"
+  }
+ },
+ {
+  "cluster": "counting-and-number-forms",
+  "id": "cou064",
+  "term": "ten-frame",
+  "kind": "near",
+  "gold": "none",
+  "text": "Hop a frog along a strip of squares numbered 1 to 10.",
+  "votes": {
+   "claude": "none",
+   "gneon": "none",
+   "gcarbon": "none",
+   "opencode": "number-line"
+  }
+ },
+ {
+  "cluster": "counting-and-number-forms",
+  "id": "cou068",
+  "term": "array",
+  "kind": "near",
+  "gold": "counting",
+  "text": "On the tablet game, tap each of the 12 fish laid out in a grid as you count them.",
+  "votes": {
+   "claude": "counting",
+   "gneon": "counting",
+   "gcarbon": "counting",
+   "opencode": "none"
+  }
+ },
+ {
+  "cluster": "counting-and-number-forms",
+  "id": "cou075",
+  "term": "number-grid",
+  "kind": "target",
+  "gold": "number-grid",
+  "text": "Complete the times table square up to 5 × 5.",
+  "votes": {
+   "claude": "array",
+   "gneon": "number-grid",
+   "gcarbon": "number-grid",
+   "opencode": "number-grid"
+  }
+ },
+ {
+  "cluster": "counting-and-number-forms",
+  "id": "cou080",
+  "term": "number-line",
+  "kind": "near",
+  "gold": "none",
+  "text": "Plot 1, 3, 4 and 9 on a strip with marks spaced unevenly.",
+  "votes": {
+   "claude": "number-line",
+   "gneon": "none",
+   "gcarbon": "none",
+   "opencode": "none"
+  }
+ },
+ {
+  "cluster": "place-value-and-representation",
+  "id": "pla007",
+  "term": "expanded-form",
+  "kind": "near",
+  "gold": "part-whole-relationship",
+  "text": "Split 834 into 700 and 134 to make taking away 99 easier.",
+  "votes": {
+   "claude": "none",
+   "gneon": "none",
+   "gcarbon": "none",
+   "opencode": "none"
+  }
+ },
+ {
+  "cluster": "place-value-and-representation",
+  "id": "pla015",
+  "term": "roman-numeral",
+  "kind": "near",
+  "gold": "place-value",
+  "text": "Rewrite the old clock's top hour as ordinary figures and say what the 1 in 12 stands for.",
+  "votes": {
+   "claude": "roman-numeral",
+   "gneon": "place-value",
+   "gcarbon": "place-value",
+   "opencode": "roman-numeral"
+  }
+ },
+ {
+  "cluster": "place-value-and-representation",
+  "id": "pla043",
+  "term": "part-whole-relationship",
+  "kind": "near",
+  "gold": "none",
+  "text": "Sam likes apples and bananas, so he was tallied in both columns; why is our total 31?",
+  "votes": {
+   "claude": "part-whole-relationship",
+   "gneon": "none",
+   "gcarbon": "none",
+   "opencode": "part-whole-relationship"
+  }
+ },
+ {
+  "cluster": "place-value-and-representation",
+  "id": "pla048",
+  "term": "number-pyramid",
+  "kind": "near",
+  "gold": "part-whole-relationship",
+  "text": "Split 20 into two groups, then split each group again, drawing it as a branching tree.",
+  "votes": {
+   "claude": "none",
+   "gneon": "part-whole-relationship",
+   "gcarbon": "part-whole-relationship",
+   "opencode": "none"
+  }
+ },
+ {
+  "cluster": "operations",
+  "id": "ope028",
+  "term": "double",
+  "kind": "near",
+  "gold": "division",
+  "text": "Halve 16 by sharing the counters between two children.",
+  "votes": {
+   "claude": "division",
+   "gcarbon": "none",
+   "opencode": "division"
+  }
+ },
+ {
+  "cluster": "operations",
+  "id": "ope030",
+  "term": "equal-grouping",
+  "kind": "target",
+  "gold": "equal-grouping",
+  "text": "Sort 15 pencils into pots of 5 and count how many pots you used.",
+  "votes": {
+   "claude": "division",
+   "gcarbon": "equal-grouping",
+   "opencode": "equal-grouping"
+  }
+ },
+ {
+  "cluster": "operations",
+  "id": "ope031",
+  "term": "equal-grouping",
+  "kind": "near",
+  "gold": "addition",
+  "text": "Make 12 using one tower each of 3, 4 and 5 cubes.",
+  "votes": {
+   "claude": "none",
+   "gcarbon": "addition",
+   "opencode": "none"
+  }
+ },
+ {
+  "cluster": "operations",
+  "id": "ope046",
+  "term": "divisor",
+  "kind": "target",
+  "gold": "divisor",
+  "text": "In 29 ÷ 4 = 7 r 1, which number must the leftover always be smaller than?",
+  "votes": {
+   "claude": "remainder",
+   "gcarbon": "divisor",
+   "opencode": "remainder"
+  }
+ },
+ {
+  "cluster": "operations",
+  "id": "ope047",
+  "term": "divisor",
+  "kind": "near",
+  "gold": "none",
+  "text": "In 17 ÷ 5, which number is the amount being shared out?",
+  "votes": {
+   "claude": "none",
+   "gcarbon": "none",
+   "opencode": "divisor"
+  }
+ },
+ {
+  "cluster": "operations",
+  "id": "ope051",
+  "term": "remainder",
+  "kind": "near",
+  "gold": "none",
+  "text": "Ravi grouped 19 bean bags in fours and stopped with 7 still unplaced.",
+  "votes": {
+   "claude": "remainder",
+   "gcarbon": "none",
+   "opencode": "none"
+  }
+ },
+ {
+  "cluster": "operations",
+  "id": "ope059",
+  "term": "prime-number",
+  "kind": "near",
+  "gold": "prime-factor",
+  "text": "Is 7 one of the building blocks of 12 when you break it down by multiplying?",
+  "votes": {
+   "claude": "prime-factor",
+   "gcarbon": "prime-factor",
+   "opencode": "none"
+  }
+ },
+ {
+  "cluster": "operations",
+  "id": "ope060",
+  "term": "prime-number",
+  "kind": "near",
+  "gold": "odd-number",
+  "text": "Sort 2, 9, 15 and 21 into those that pair up and those that do not.",
+  "votes": {
+   "claude": "even-number",
+   "gcarbon": "even-number",
+   "opencode": "even-number"
+  }
+ },
+ {
+  "cluster": "operations",
+  "id": "ope067",
+  "term": "even-number",
+  "kind": "near",
+  "gold": "odd-number",
+  "text": "Make 5 socks into pairs. What happens to the last one?",
+  "votes": {
+   "claude": "remainder",
+   "gcarbon": "odd-number",
+   "opencode": "odd-number"
+  }
+ },
+ {
+  "cluster": "operations",
+  "id": "ope069",
+  "term": "odd-number",
+  "kind": "target",
+  "gold": "odd-number",
+  "text": "Line up 15 children in twos. Who is left without a partner?",
+  "votes": {
+   "claude": "remainder",
+   "gcarbon": "odd-number",
+   "opencode": "odd-number"
+  }
+ },
+ {
+  "cluster": "operations",
+  "id": "ope071",
+  "term": "odd-number",
+  "kind": "near",
+  "gold": "even-number",
+  "text": "Is 0 on the list of numbers that leave one over when halved?",
+  "votes": {
+   "claude": "odd-number",
+   "gcarbon": "odd-number",
+   "opencode": "odd-number"
+  }
+ },
+ {
+  "cluster": "operations",
+  "id": "ope075",
+  "term": "multiplication-table",
+  "kind": "near",
+  "gold": "addition",
+  "text": "Fill in the grid where each box shows its row number plus its column number.",
+  "votes": {
+   "claude": "none",
+   "gcarbon": "none",
+   "opencode": "none"
+  }
+ },
+ {
+  "cluster": "equations-and-fractions",
+  "id": "equ007",
+  "term": "inequality",
+  "kind": "near",
+  "gold": "equals-sign",
+  "text": "Check that 5 + 5 and 2 × 5 have matching values, then write one statement to show it.",
+  "votes": {
+   "claude": "equation",
+   "gneon": "equation",
+   "opencode": "equation"
+  }
+ },
+ {
+  "cluster": "equations-and-fractions",
+  "id": "equ010",
+  "term": "equals-sign",
+  "kind": "near",
+  "gold": "none",
+  "text": "A pupil keeps score by writing 5 + 3 = 8 + 4 = 12; talk about what they did.",
+  "votes": {
+   "claude": "equals-sign",
+   "gneon": "equals-sign",
+   "opencode": "equals-sign"
+  }
+ },
+ {
+  "cluster": "equations-and-fractions",
+  "id": "equ011",
+  "term": "equals-sign",
+  "kind": "near",
+  "gold": "inequality",
+  "text": "Use the balance scales to decide whether 9 + 2 weighs more or less than 13.",
+  "votes": {
+   "claude": "none",
+   "gneon": "inequality",
+   "opencode": "inequality"
+  }
+ },
+ {
+  "cluster": "equations-and-fractions",
+  "id": "equ022",
+  "term": "direct-proportion",
+  "kind": "near",
+  "gold": "none",
+  "text": "A taxi charges £3 to start plus £2 per mile; does 4 miles cost twice as much as 2?",
+  "votes": {
+   "claude": "direct-proportion",
+   "gneon": "direct-proportion",
+   "opencode": "none"
+  }
+ },
+ {
+  "cluster": "equations-and-fractions",
+  "id": "equ029",
+  "term": "numerator",
+  "kind": "target",
+  "gold": "numerator",
+  "text": "Write 3 ÷ 4 as a fraction and say where the 3 ends up.",
+  "votes": {
+   "claude": "fraction",
+   "gneon": "numerator",
+   "opencode": "fraction"
+  }
+ },
+ {
+  "cluster": "equations-and-fractions",
+  "id": "equ031",
+  "term": "numerator",
+  "kind": "near",
+  "gold": "fraction",
+  "text": "A circle is cut into four unequal pieces and 3 are shaded; is three quarters shaded?",
+  "votes": {
+   "claude": "fraction",
+   "gneon": "fraction",
+   "opencode": "none"
+  }
+ },
+ {
+  "cluster": "equations-and-fractions",
+  "id": "equ042",
+  "term": "equivalent-fraction",
+  "kind": "near",
+  "gold": "fraction",
+  "text": "Which is bigger, 2/4 or 2/6, when both have 2 pieces chosen?",
+  "votes": {
+   "claude": "fraction",
+   "gneon": "fraction",
+   "opencode": "none"
+  }
+ },
+ {
+  "cluster": "equations-and-fractions",
+  "id": "equ043",
+  "term": "equivalent-fraction",
+  "kind": "near",
+  "gold": "none",
+  "text": "Is half of a small pizza worth the same as half of a large pizza?",
+  "votes": {
+   "claude": "fraction",
+   "gneon": "equivalent-fraction",
+   "opencode": "none"
+  }
+ },
+ {
+  "cluster": "shapes",
+  "id": "sha003",
+  "term": "two-dimensional-shape",
+  "kind": "near",
+  "gold": "shape-edge",
+  "text": "Count the sides of each drawn shape and record the totals in the table.",
+  "votes": {
+   "claude": "polygon",
+   "gcarbon": "shape-edge",
+   "opencode": "polygon"
+  }
+ },
+ {
+  "cluster": "shapes",
+  "id": "sha004",
+  "term": "two-dimensional-shape",
+  "kind": "near",
+  "gold": "vertex",
+  "text": "Sort the drawn outlines by how many pointed tips each one has.",
+  "votes": {
+   "claude": "polygon",
+   "gcarbon": "vertex",
+   "opencode": "polygon"
+  }
+ },
+ {
+  "cluster": "shapes",
+  "id": "sha015",
+  "term": "convex-polygon",
+  "kind": "near",
+  "gold": "three-dimensional-shape",
+  "text": "Check whether a football has any dents or hollows anywhere on its surface.",
+  "votes": {
+   "claude": "none",
+   "gcarbon": "none",
+   "opencode": "none"
+  }
+ },
+ {
+  "cluster": "shapes",
+  "id": "sha018",
+  "term": "concave-polygon",
+  "kind": "near",
+  "gold": "rectangle",
+  "text": "Explain why the outline of a doorframe has no tips pointing inwards.",
+  "votes": {
+   "claude": "convex-polygon",
+   "gcarbon": "convex-polygon",
+   "opencode": "convex-polygon"
+  }
+ },
+ {
+  "cluster": "shapes",
+  "id": "sha019",
+  "term": "concave-polygon",
+  "kind": "near",
+  "gold": "vertex",
+  "text": "Count every point on a five-pointed star outline, including those that point inwards.",
+  "votes": {
+   "claude": "concave-polygon",
+   "gcarbon": "vertex",
+   "opencode": "concave-polygon"
+  }
+ },
+ {
+  "cluster": "shapes",
+  "id": "sha029",
+  "term": "triangle",
+  "kind": "target",
+  "gold": "triangle",
+  "text": "How many sides and how many tips does a road warning sign have?",
+  "votes": {
+   "claude": "none",
+   "gcarbon": "triangle",
+   "opencode": "triangle"
+  }
+ },
+ {
+  "cluster": "shapes",
+  "id": "sha030",
+  "term": "triangle",
+  "kind": "near",
+  "gold": "three-dimensional-shape",
+  "text": "Name the kind of shape a tent-shaped chocolate box with three-sided ends is.",
+  "votes": {
+   "claude": "none",
+   "gcarbon": "none",
+   "opencode": "three-dimensional-shape"
+  }
+ },
+ {
+  "cluster": "shapes",
+  "id": "sha035",
+  "term": "circle",
+  "kind": "near",
+  "gold": "face",
+  "text": "Name the print left in the sand by the flat end of a cylinder block.",
+  "votes": {
+   "claude": "face",
+   "gcarbon": "circle",
+   "opencode": "face"
+  }
+ },
+ {
+  "cluster": "shapes",
+  "id": "sha038",
+  "term": "cube",
+  "kind": "near",
+  "gold": "cuboid",
+  "text": "Measure a block that is 1 cm by 2 cm by 3 cm and name the solid.",
+  "votes": {
+   "claude": "none",
+   "gcarbon": "cuboid",
+   "opencode": "cuboid"
+  }
+ },
+ {
+  "cluster": "shapes",
+  "id": "sha039",
+  "term": "cube",
+  "kind": "near",
+  "gold": "face",
+  "text": "Name the shape you see on each side of a dice.",
+  "votes": {
+   "claude": "face",
+   "gcarbon": "square-shape",
+   "opencode": "face"
+  }
+ },
+ {
+  "cluster": "shapes",
+  "id": "sha042",
+  "term": "cuboid",
+  "kind": "near",
+  "gold": "three-dimensional-shape",
+  "text": "Explain why a kitchen-roll tube is not a box shape, even though it has flat ends.",
+  "votes": {
+   "claude": "none",
+   "gcarbon": "cuboid",
+   "opencode": "cuboid"
+  }
+ },
+ {
+  "cluster": "shapes",
+  "id": "sha047",
+  "term": "face",
+  "kind": "near",
+  "gold": "two-dimensional-shape",
+  "text": "Trace round one side of a block; is your drawing a solid or something lying on the page?",
+  "votes": {
+   "claude": "none",
+   "gcarbon": "two-dimensional-shape",
+   "opencode": "two-dimensional-shape"
+  }
+ },
+ {
+  "cluster": "shapes",
+  "id": "sha058",
+  "term": "straight-line",
+  "kind": "near",
+  "gold": "none",
+  "text": "Draw part of a round outline with compasses and say whether the line keeps the same direction.",
+  "votes": {
+   "claude": "straight-line",
+   "gcarbon": "straight-line",
+   "opencode": "straight-line"
+  }
+ },
+ {
+  "cluster": "shapes",
+  "id": "sha062",
+  "term": "parallel-line",
+  "kind": "near",
+  "gold": "perpendicular-line",
+  "text": "Mark where the goalpost meets the crossbar and describe the angle between them.",
+  "votes": {
+   "claude": "none",
+   "gcarbon": "perpendicular-line",
+   "opencode": "perpendicular-line"
+  }
+ },
+ {
+  "cluster": "shapes",
+  "id": "sha066",
+  "term": "perpendicular-line",
+  "kind": "near",
+  "gold": "none",
+  "text": "Two roads meet at 60 degrees; describe the angle between them.",
+  "votes": {
+   "claude": "none",
+   "gcarbon": "none",
+   "opencode": "perpendicular-line"
+  }
+ },
+ {
+  "cluster": "angles-symmetry-and-movement",
+  "id": "ang004",
+  "term": "angle",
+  "kind": "near",
+  "gold": "half-turn",
+  "text": "Measure how far the robot rotated going from facing the board to facing the back wall.",
+  "votes": {
+   "claude": "angle",
+   "opencode": "angle"
+  }
+ },
+ {
+  "cluster": "angles-symmetry-and-movement",
+  "id": "ang008",
+  "term": "right-angle",
+  "kind": "near",
+  "gold": "quarter-turn",
+  "text": "Face the board, then rotate clockwise until you face the window beside it; name the move.",
+  "votes": {
+   "claude": "turn",
+   "opencode": "quarter-turn"
+  }
+ },
+ {
+  "cluster": "angles-symmetry-and-movement",
+  "id": "ang011",
+  "term": "line-of-symmetry",
+  "kind": "near",
+  "gold": "none",
+  "text": "Spin the square a quarter of the way round; does it land exactly on its own outline?",
+  "votes": {
+   "claude": "none",
+   "opencode": "line-of-symmetry"
+  }
+ },
+ {
+  "cluster": "angles-symmetry-and-movement",
+  "id": "ang015",
+  "term": "reflection",
+  "kind": "near",
+  "gold": "none",
+  "text": "Slide the shape three squares right and one square up, then draw its new place.",
+  "votes": {
+   "claude": "translation",
+   "opencode": "none"
+  }
+ },
+ {
+  "cluster": "angles-symmetry-and-movement",
+  "id": "ang030",
+  "term": "position",
+  "kind": "near",
+  "gold": "direction",
+  "text": "Move forwards two squares on the floor mat, then stop and wait.",
+  "votes": {
+   "claude": "none",
+   "opencode": "none"
+  }
+ },
+ {
+  "cluster": "angles-symmetry-and-movement",
+  "id": "ang054",
+  "term": "coordinate",
+  "kind": "near",
+  "gold": "none",
+  "text": "Points A and B are 5 units apart; where exactly is point B?",
+  "votes": {
+   "claude": "coordinate",
+   "opencode": "none"
+  }
+ },
+ {
+  "cluster": "angles-symmetry-and-movement",
+  "id": "ang058",
+  "term": "grid",
+  "kind": "near",
+  "gold": "none",
+  "text": "Mark 7 on the number line that runs from 0 to 10.",
+  "votes": {
+   "claude": "none",
+   "opencode": "coordinate"
+  }
+ },
+ {
+  "cluster": "measures-and-money",
+  "id": "mea003",
+  "term": "measurement",
+  "kind": "near",
+  "gold": "length",
+  "text": "Hold the pencil next to your finger and tell me whether it is longer or shorter.",
+  "votes": {
+   "claude": "measurement",
+   "opencode": "length"
+  }
+ },
+ {
+  "cluster": "measures-and-money",
+  "id": "mea039",
+  "term": "millimetre",
+  "kind": "near",
+  "gold": "length",
+  "text": "Which is ten times longer, a 3.5 cm crayon or a 35 cm ruler?",
+  "votes": {
+   "claude": "millimetre",
+   "opencode": "length"
+  }
+ },
+ {
+  "cluster": "measures-and-money",
+  "id": "mea062",
+  "term": "monetary-value",
+  "kind": "near",
+  "gold": "none",
+  "text": "How many pieces of money are in the pot? Count them one by one.",
+  "votes": {
+   "claude": "coin",
+   "opencode": "none"
+  }
+ },
+ {
+  "cluster": "science-art-music-computing",
+  "id": "sci019",
+  "term": "deciduous",
+  "kind": "near",
+  "gold": "secondary-colour",
+  "text": "Which two paints would you mix for the orange leaves of an autumn tree?",
+  "votes": {
+   "claude": "primary-colour",
+   "opencode": "secondary-colour"
+  }
+ },
+ {
+  "cluster": "science-art-music-computing",
+  "id": "sci021",
+  "term": "evergreen",
+  "kind": "target",
+  "gold": "evergreen",
+  "text": "Pine, fir and yew: what do their leaves do in winter that the horse chestnut's do not?",
+  "votes": {
+   "claude": "evergreen",
+   "opencode": "deciduous"
+  }
+ },
+ {
+  "cluster": "structure",
+  "id": "str004",
+  "term": "skill-graph",
+  "kind": "target",
+  "gold": "skill-graph",
+  "text": "Draw arrows from blending CVC words to the skills it unlocks, labelling each arrow must-come-first or is-part-of.",
+  "votes": {
+   "claude": "skill-graph",
+   "opencode": "prerequisite"
+  }
+ }
+]

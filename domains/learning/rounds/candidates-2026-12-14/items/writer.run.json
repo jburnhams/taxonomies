@@ -5,7 +5,7 @@
   "tool_version": "1.5.30",
   "model": "Gemini 4 Neon (High)",
   "effort": "High (set in model name)",
-  "date_utc": "2026-12-14T12:17Z",
+  "date_utc": "2026-12-14T12:20Z",
   "isolation": {
     "empty_cwd": true,
     "tools_off": false,
@@ -17,5 +17,5 @@
     "tools_off: agy has no tools-off switch; --sandbox in a new empty directory instead",
     "user_settings_and_memory: agy's own settings and memory cannot be switched off"
   ],
-  "prompt_sha256": "3a30e9cb71d941a1f1ec3773f16cd320138db433a91db1efa62b8d13e3c953ee"
+  "prompt_sha256": "b9b9f4568f977d1929430627a51cf192bedea32dc89ce0de8319372da78284eb"
 }

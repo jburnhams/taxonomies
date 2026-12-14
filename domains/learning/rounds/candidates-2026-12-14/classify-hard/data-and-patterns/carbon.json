@@ -1,0 +1,25 @@
+{
+  "family": "gemini",
+  "route": "cli",
+  "tool": "agy",
+  "tool_version": "1.5.30",
+  "model": "Gemini 4 Carbon (High)",
+  "effort": "High (set in model name)",
+  "date_utc": "2026-12-14T12:40Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": false,
+    "read_only": true,
+    "user_settings_and_memory": "not switched off (agy has no such flag); --sandbox, new empty directory"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [
+    "tools_off: agy has no tools-off switch; --sandbox in a new empty directory instead",
+    "user_settings_and_memory: agy's own settings and memory cannot be switched off"
+  ],
+  "prompt_sha256": "b309fb296b4c1d0cbf718fd070a42767e11519d15d1228fafe943a75fc397e5e",
+  "prompt_file": "carbon.prompt.md",
+  "answer_file": "carbon.answer.md",
+  "answer_sha256": "2f28263beb4144843c0b8d50062e9b8a1cf5e00f4224bbacea847c1a46d9b24b",
+  "raw_file": "carbon.raw.txt"
+}

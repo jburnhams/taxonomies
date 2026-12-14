@@ -1,0 +1,51 @@
+[
+ {
+  "term": "phoneme",
+  "kind": "target",
+  "belongs_to": "phoneme",
+  "text": "Practise saying each of the forty-four speech sounds of English clearly, without looking at any letters.",
+  "why": "contains the name of phoneme: speech sound"
+ },
+ {
+  "term": "syllable",
+  "kind": "near",
+  "belongs_to": "schwa",
+  "text": "Say the soft 'uh' at the end of 'teacher' quietly, since it carries no stress.",
+  "why": "4+ words shared with schwa"
+ },
+ {
+  "term": "rime",
+  "kind": "near",
+  "belongs_to": "rhyme",
+  "text": "Do 'bell' and 'shell' sound alike? Thumbs up if they do.",
+  "why": "belongs_to not in the group"
+ },
+ {
+  "term": "minimal-pair",
+  "kind": "near",
+  "belongs_to": "peer-pair",
+  "text": "Work with your talk partner to sort the picture cards together.",
+  "why": "belongs_to not in the group"
+ },
+ {
+  "term": "grapheme-phoneme-correspondence",
+  "kind": "target",
+  "belongs_to": "grapheme-phoneme-correspondence",
+  "text": "Week 4: teach s, a, t, p, matching each to its sound with action cards.",
+  "why": "4+ words shared with phonics"
+ },
+ {
+  "term": "phonics",
+  "kind": "near",
+  "belongs_to": "phoneme-manipulation",
+  "text": "Take the first sound off 'spin' aloud: what word is left?",
+  "why": "belongs_to not in the group"
+ },
+ {
+  "term": "phonics",
+  "kind": "near",
+  "belongs_to": "morphology",
+  "text": "Learn that 'tele' means far in 'telephone' and 'television'.",
+  "why": "belongs_to not in the group"
+ }
+]

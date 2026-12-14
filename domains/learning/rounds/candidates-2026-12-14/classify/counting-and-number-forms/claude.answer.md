@@ -37,7 +37,7 @@ cou035,numeral
 cou036,zero
 cou037,zero
 cou038,zero
-cou039,none
+cou039,zero
 cou040,quantity
 cou041,quantity
 cou042,quantity
@@ -45,11 +45,11 @@ cou043,none
 cou044,number-sequence
 cou045,number-sequence
 cou046,number-sequence
-cou047,none
+cou047,number-sequence
 cou048,numerical-order
 cou049,numerical-order
 cou050,numerical-order
-cou051,none
+cou051,numerical-order
 cou052,whole-number
 cou053,whole-number
 cou054,whole-number
@@ -61,7 +61,7 @@ cou059,zero
 cou060,negative-number
 cou061,negative-number
 cou062,negative-number
-cou063,positive-number
+cou063,negative-number
 cou064,ten-frame
 cou065,ten-frame
 cou066,ten-frame

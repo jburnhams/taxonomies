@@ -1,0 +1,9 @@
+[
+ {
+  "term": "similarity",
+  "kind": "target",
+  "belongs_to": "similarity",
+  "text": "Are a 2 by 3 rectangle and a 6 by 9 rectangle the same shape? Explain.",
+  "why": "4+ words shared with enlargement"
+ }
+]
