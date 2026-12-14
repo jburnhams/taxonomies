@@ -1,0 +1,30 @@
+Traceback (most recent call last):
+  File "/home/jburnhams/work/taxonomies-candidates/domains/learning/rounds/candidates-2026-12-14/scripts/t9.py", line 18, in <module>
+    for res in ex.map(one, todo):
+               ~~~~~~^^^^^^^^^^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 645, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 312, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 454, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 396, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/home/jburnhams/work/taxonomies-candidates/domains/learning/rounds/candidates-2026-12-14/scripts/t9.py", line 14, in one
+    a, rec, raw = lib.call(reader, p)
+                  ~~~~~~~~^^^^^^^^^^^
+  File "/home/jburnhams/work/taxonomies-candidates/domains/learning/rounds/candidates-2026-12-14/scripts/lib.py", line 62, in call
+    raise last
+  File "/home/jburnhams/work/taxonomies-candidates/domains/learning/rounds/candidates-2026-12-14/scripts/lib.py", line 42, in call
+    ans, model, raw = rr.run_codex(prompt, cwd, None, None); tool = "codex"; fam = "openai"
+                      ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jburnhams/work/taxonomies-candidates/tools/run_rater.py", line 118, in run_codex
+    raise RuntimeError(f"codex failed (exit {res.returncode}): {raw.strip().splitlines()[-1][:300] if raw.strip() else ''}")
+RuntimeError: codex failed (exit 1): ERROR: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 19th, 2026 10:01 AM.

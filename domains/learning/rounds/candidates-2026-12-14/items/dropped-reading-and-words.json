@@ -1,0 +1,16 @@
+[
+ {
+  "term": "high-frequency-word",
+  "kind": "target",
+  "belongs_to": "high-frequency-word",
+  "text": "During guided reading, the teaching assistant tallies how often 'in', 'was', 'of' and 'went' recur across two pages so pupils see why automatic recall of common words speeds up reading.",
+  "why": "contains the name of high-frequency-word: common word"
+ },
+ {
+  "term": "pre-writing",
+  "kind": "near",
+  "belongs_to": "letter-formation",
+  "text": "Begin at the top right, curve anticlockwise, climb straight up and finish with a neat flick downwards when writing a small 'a'.",
+  "why": "4+ words shared with letter-formation"
+ }
+]

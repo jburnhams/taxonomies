@@ -1,0 +1,410 @@
+[
+ {
+  "term": "two-dimensional-shape",
+  "kind": "target",
+  "belongs_to": "two-dimensional-shape",
+  "text": "Classify flat paper cutouts such as hearts, crescents, and stepped silhouettes as planar figures having breadth and length yet zero thickness."
+ },
+ {
+  "term": "two-dimensional-shape",
+  "kind": "target",
+  "belongs_to": "two-dimensional-shape",
+  "text": "During Reception carpet time, point out that shadows cast across the classroom wall spread sideways and upwards across one flat surface without rising outwards into space."
+ },
+ {
+  "term": "two-dimensional-shape",
+  "kind": "target",
+  "belongs_to": "two-dimensional-shape",
+  "text": "Which drawings on your worksheet lie completely flat across the paper with zero depth? Tick those and leave out the pictures of wooden blocks and balls."
+ },
+ {
+  "term": "two-dimensional-shape",
+  "kind": "near",
+  "belongs_to": "three-dimensional-shape",
+  "text": "Although its flat base rests neatly on the table, this cardboard tent-like prism rises upwards off the desk so you can measure its length, breadth, and height."
+ },
+ {
+  "term": "three-dimensional-shape",
+  "kind": "target",
+  "belongs_to": "three-dimensional-shape",
+  "text": "Sort classroom solids and clay models, including cones, spheres, pyramids, and wooden packaging, according to how they occupy space across height, breadth, and depth."
+ },
+ {
+  "term": "three-dimensional-shape",
+  "kind": "target",
+  "belongs_to": "three-dimensional-shape",
+  "text": "Holding a hollow wireframe pyramid beside a solid wooden cone, Year 1 learners notice that both models extend outwards through space rather than lying flat on a sheet."
+ },
+ {
+  "term": "three-dimensional-shape",
+  "kind": "target",
+  "belongs_to": "three-dimensional-shape",
+  "text": "Choose three objects from the modelling tray that you can wrap your fingers around from every side. How tall, wide, and deep does each object feel?"
+ },
+ {
+  "term": "three-dimensional-shape",
+  "kind": "near",
+  "belongs_to": "two-dimensional-shape",
+  "text": "A pupil mistakes a flat vinyl sticker of a cloud for a solid object until the teacher explains that the printed picture stays strictly within one flat plane without any depth."
+ },
+ {
+  "term": "polygon",
+  "kind": "target",
+  "belongs_to": "polygon",
+  "text": "Distinguish simple closed flat outlines formed solely from straight border pieces from open zigzags and outlines that include curved arcs."
+ },
+ {
+  "term": "polygon",
+  "kind": "target",
+  "belongs_to": "polygon",
+  "text": "Stretch an elastic band around pegs on your geoboard to construct five different closed outlines built purely from straight segments. Reject any attempt whose sides cross over or bend."
+ },
+ {
+  "term": "polygon",
+  "kind": "target",
+  "belongs_to": "polygon",
+  "text": "Remind Year 4 pupils that pentagons, hexagons, and octagons all belong to one overarching family of flat closed outlines whose boundaries contain no curves."
+ },
+ {
+  "term": "polygon",
+  "kind": "near",
+  "belongs_to": "circle",
+  "text": "Mia tries to place a compass-drawn ring into the straight-sided closed outlines hoop, then realises every point along its smooth loop sits an identical reach from the pinhole in the centre."
+ },
+ {
+  "term": "convex-polygon",
+  "kind": "target",
+  "belongs_to": "convex-polygon",
+  "text": "Verify whether a simple straight-sided closed figure keeps every straight ruler chord drawn between any two spots on its interior or border completely within the figure."
+ },
+ {
+  "term": "convex-polygon",
+  "kind": "target",
+  "belongs_to": "convex-polygon",
+  "text": "Mark any pair of dots inside or along the outer rim of this pentagon and link them with a ruler. Can you confirm that none of your drawn chords ever pass outside the outline?"
+ },
+ {
+  "term": "convex-polygon",
+  "kind": "target",
+  "belongs_to": "convex-polygon",
+  "text": "Show Year 5 learners that stretching an elastic band tightly around a cluster of nails yields a closed straight-sided outline with no inward dents, trapping every chord between boundary points inside."
+ },
+ {
+  "term": "convex-polygon",
+  "kind": "near",
+  "belongs_to": "concave-polygon",
+  "text": "On squared paper, Ben sketches an L-shaped six-sided outline and discovers a reflex inside angle of 270 degrees, so a ruler laid across the inward notch crosses empty space outside the figure."
+ },
+ {
+  "term": "concave-polygon",
+  "kind": "target",
+  "belongs_to": "concave-polygon",
+  "text": "Identify simple closed outlines built from straight segments that feature at least one inward-pointing reflex corner wider than a half-turn."
+ },
+ {
+  "term": "concave-polygon",
+  "kind": "target",
+  "belongs_to": "concave-polygon",
+  "text": "Sketch a four-sided dart outline on dotted paper and mark two spots inside it whose straight connecting stroke leaves the shaded interior."
+ },
+ {
+  "term": "concave-polygon",
+  "kind": "target",
+  "belongs_to": "concave-polygon",
+  "text": "Sorting paper stars and notched hexagons, Dev spots a dart-like tile with a 220-degree inside angle where a ruler bridging its two tips passes across empty table outside the tile."
+ },
+ {
+  "term": "concave-polygon",
+  "kind": "near",
+  "belongs_to": "convex-polygon",
+  "text": "Searching for a notched tile in the sorting hoop, Priya tests a five-sided cutout and finds that every ruler stroke linking any two spots inside or on its border remains wholly within the cutout."
+ },
+ {
+  "term": "rectangle",
+  "kind": "target",
+  "belongs_to": "rectangle",
+  "text": "Classify four-sided flat figures whose four corners are all 90-degree right angles, recognising that equal-sided examples belong in this family alongside elongated ones."
+ },
+ {
+  "term": "rectangle",
+  "kind": "target",
+  "belongs_to": "rectangle",
+  "text": "Test each four-sided card with a folded right-angle checker and ring every figure that has four quarter-turn corners, whether adjacent sides match in length or differ."
+ },
+ {
+  "term": "rectangle",
+  "kind": "target",
+  "belongs_to": "rectangle",
+  "text": "Address the Year 3 misconception that a four-sided cutout with equal sides and 90-degree corners sits outside the wider family of right-angled quadrilaterals."
+ },
+ {
+  "term": "rectangle",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Hannah pushes the top bar of a hinged four-rod frame sideways until its slanted corners measure 70 degrees and 110 degrees, asking what specific quadrilateral she has formed now that none of the corners is a right angle."
+ },
+ {
+  "term": "square-shape",
+  "kind": "target",
+  "belongs_to": "square-shape",
+  "text": "Recognise four-sided figures with 90-degree corners everywhere and sides sharing one identical length, including examples rotated through 45 degrees so a corner points downwards."
+ },
+ {
+  "term": "square-shape",
+  "kind": "target",
+  "belongs_to": "square-shape",
+  "text": "When Leo calls a tilted four-sided wooden tile a diamond, the teacher invites the class to measure all four sides and test every corner to verify equal lengths and right angles throughout."
+ },
+ {
+  "term": "square-shape",
+  "kind": "target",
+  "belongs_to": "square-shape",
+  "text": "Draw a closed four-sided tile having 90-degree corners and sides each measuring 5 centimetres. Can you draw a matching second one turned diagonally across the grid?"
+ },
+ {
+  "term": "square-shape",
+  "kind": "near",
+  "belongs_to": "rectangle",
+  "text": "On grid paper, pupils shade a four-sided patio tile measuring four units across and six units down, checking that every corner forms a 90-degree turn."
+ },
+ {
+  "term": "triangle",
+  "kind": "target",
+  "belongs_to": "triangle",
+  "text": "Construct closed flat figures from three straight segments joined at three separate points that do not all sit along one single line."
+ },
+ {
+  "term": "triangle",
+  "kind": "target",
+  "belongs_to": "triangle",
+  "text": "Plot three dots on your whiteboard that do not line up in a row, then join each pair with a ruler to enclose a three-sided flat region."
+ },
+ {
+  "term": "triangle",
+  "kind": "target",
+  "belongs_to": "triangle",
+  "text": "Invite Year 2 children to collect three-sided road signs and wooden tiles from the maths box, checking that each example is closed and bounded by exactly three straight sides."
+ },
+ {
+  "term": "triangle",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Three plastic straws measuring 3 cm, 4 cm, and 9 cm are laid out in a failed attempt to enclose a three-sided region, because the two shorter straws cannot span the gap across the longest one."
+ },
+ {
+  "term": "circle",
+  "kind": "target",
+  "belongs_to": "circle",
+  "text": "Trace the closed planar loop made of every point at an equal positive reach from a fixed central dot, distinguishing that curved outline from the filled interior disc."
+ },
+ {
+  "term": "circle",
+  "kind": "target",
+  "belongs_to": "circle",
+  "text": "Pin one end of a taut string to a chalk mark on the tarmac and sweep the other end right round to draw the smooth outer boundary keeping one unchanging distance from the centre."
+ },
+ {
+  "term": "circle",
+  "kind": "target",
+  "belongs_to": "circle",
+  "text": "Clarify for Year 6 pupils working with a pair of compasses that the pencilled rim alone, rather than the shaded disc inside it, is the curve whose points all share one fixed radius from the middle."
+ },
+ {
+  "term": "circle",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Looping thread around two separate drawing pins, a learner traces a stretched oval rim whose reach from the middle is longer towards the top and bottom than across the waist."
+ },
+ {
+  "term": "cube",
+  "kind": "target",
+  "belongs_to": "cube",
+  "text": "Identify a solid enclosed by six identical square flat surfaces, confirming that rotating it onto an upturned corner preserves the exact same solid."
+ },
+ {
+  "term": "cube",
+  "kind": "target",
+  "belongs_to": "cube",
+  "text": "Inspect a standard numbered die to check that all six flat square panels match in size, then build a matching hollow framework from twelve equal straws and eight clay blobs."
+ },
+ {
+  "term": "cube",
+  "kind": "target",
+  "belongs_to": "cube",
+  "text": "Turning a wooden unit block around in her hands, Maya explains to her partner why every one of its six outer squares stays identical whichever way the block rests."
+ },
+ {
+  "term": "cube",
+  "kind": "near",
+  "belongs_to": "cuboid",
+  "text": "A wooden building brick measures 2 cm by 4 cm by 6 cm, enclosed by six flat rectangular walls that join one another at right angles."
+ },
+ {
+  "term": "cuboid",
+  "kind": "target",
+  "belongs_to": "cuboid",
+  "text": "Recognise solids bounded by six rectangular outer panels joining at 90-degree angles, understanding that equal-sided dice blocks belong within this same family."
+ },
+ {
+  "term": "cuboid",
+  "kind": "target",
+  "belongs_to": "cuboid",
+  "text": "Compare a cereal box, a rectangular rubber, and a six-sided wooden die. Do all three solids have six rectangular surfaces joining at 90 degrees?"
+ },
+ {
+  "term": "cuboid",
+  "kind": "target",
+  "belongs_to": "cuboid",
+  "text": "Remind Year 2 learners sorting recycled packaging that a shoebox, a domino, and a standard unit block all belong to the single family of six-panel right-angled box solids."
+ },
+ {
+  "term": "cuboid",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Sorting kitchen packaging by specific solid name, Amir separates a sealed soup tin from the six-panel right-angled boxes because its middle curves smoothly around between two round ends."
+ },
+ {
+  "term": "face",
+  "kind": "target",
+  "belongs_to": "face",
+  "text": "Count the flat and curved outer surfaces of everyday solids, and identify the two-dimensional outline shown on each flat panel of a prism or pyramid."
+ },
+ {
+  "term": "face",
+  "kind": "target",
+  "belongs_to": "face",
+  "text": "Press each flat outer surface of a wooden pyramid into soft clay. How many stamped prints did you produce, and what flat shape appears in each print?"
+ },
+ {
+  "term": "face",
+  "kind": "target",
+  "belongs_to": "face",
+  "text": "Point out to Key Stage 1 children that a closed biscuit tin possesses two flat round surfaces plus one curved wrap-around surface, totalling three outer surfaces."
+ },
+ {
+  "term": "face",
+  "kind": "near",
+  "belongs_to": "shape-edge",
+  "text": "Handling a wooden unit cube, Tariq glides his fingertip along the crisp straight ridge at the top where two square panels meet."
+ },
+ {
+  "term": "vertex",
+  "kind": "target",
+  "belongs_to": "vertex",
+  "text": "Count the pointed meeting spots where straight borders or ridges come together on both flat figures and solid models, practising the correct singular and plural mathematical names."
+ },
+ {
+  "term": "vertex",
+  "kind": "target",
+  "belongs_to": "vertex",
+  "text": "Press a tiny ball of modelling clay onto every sharp tip where three ridges of your wooden block meet. How many clay balls did you place altogether?"
+ },
+ {
+  "term": "vertex",
+  "kind": "target",
+  "belongs_to": "vertex",
+  "text": "Running a pencil around a pentagonal card, Nia taps each of the five pointed spots where two straight borders join and notes that the total matches the number of borders."
+ },
+ {
+  "term": "vertex",
+  "kind": "near",
+  "belongs_to": "face",
+  "text": "Asked to point to one of the sharp meeting spots on a large foam die, Ben instead rests his whole palm flat across the square panel displaying six spots."
+ },
+ {
+  "term": "shape-edge",
+  "kind": "target",
+  "belongs_to": "shape-edge",
+  "text": "Count the straight or curved join lines along which pairs of outer surfaces meet on Key Stage 1 and Key Stage 2 solids, alongside the outer boundary segments of flat figures."
+ },
+ {
+  "term": "shape-edge",
+  "kind": "target",
+  "belongs_to": "shape-edge",
+  "text": "Trace a red felt-tip pen along every straight seam where two flat surfaces of a cardboard parcel meet. How many coloured seams did you count in total?"
+ },
+ {
+  "term": "shape-edge",
+  "kind": "target",
+  "belongs_to": "shape-edge",
+  "text": "Assembling a skeleton triangular prism from cocktail sticks and clay peas, pupils realise each stick stands for one straight join between two panels rather than a clay meeting point."
+ },
+ {
+  "term": "shape-edge",
+  "kind": "near",
+  "belongs_to": "vertex",
+  "text": "Asked to count the twelve straight seams on a cardboard box, Isla instead sticks a small gold star onto each of the eight sharp points where three seams come together."
+ },
+ {
+  "term": "straight-line",
+  "kind": "target",
+  "belongs_to": "straight-line",
+  "text": "Recognise an unbending path that maintains one unchanging heading throughout, understanding that a pencilled ruler stroke shows just a finite stretch of an endless path."
+ },
+ {
+  "term": "straight-line",
+  "kind": "target",
+  "belongs_to": "straight-line",
+  "text": "Pull a piece of twine taut between two playground cones and chalk the uncurving trail beneath it, noting that its direction never bends left or right."
+ },
+ {
+  "term": "straight-line",
+  "kind": "target",
+  "belongs_to": "straight-line",
+  "text": "Help Year 3 pupils appreciate that drawing alongside a ruler produces a finite portion of an endless unbending path whose heading remains fixed from end to end."
+ },
+ {
+  "term": "straight-line",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "A child sweeps a wide paintbrush through a curved rainbow arch across the easel, watching how the stroke's heading turns smoothly from start to finish."
+ },
+ {
+  "term": "parallel-line",
+  "kind": "target",
+  "belongs_to": "parallel-line",
+  "text": "Identify pairs of straight paths lying on one flat sheet that will never intersect, testing them by extending both strokes past their drawn endpoints."
+ },
+ {
+  "term": "parallel-line",
+  "kind": "target",
+  "belongs_to": "parallel-line",
+  "text": "Lay a clear ruler along each pair of ink marks on the worksheet and continue them right across the page. Which pairs keep an unchanging gap and never meet?"
+ },
+ {
+  "term": "parallel-line",
+  "kind": "target",
+  "belongs_to": "parallel-line",
+  "text": "Use the opposite rails of a wooden train track laid on a flat carpet to illustrate for Year 3 learners two straight tracks in one plane running side by side without ever crossing."
+ },
+ {
+  "term": "parallel-line",
+  "kind": "near",
+  "belongs_to": "perpendicular-line",
+  "text": "Two short ruler strokes on a worksheet do not touch as drawn, yet extending both strokes past their ends reveals that they cross at 90 degrees."
+ },
+ {
+  "term": "perpendicular-line",
+  "kind": "target",
+  "belongs_to": "perpendicular-line",
+  "text": "Recognise when one straight line meets another at a quarter-turn right angle, regardless of whether the crossing is tilted diagonally or aligned with the page margins."
+ },
+ {
+  "term": "perpendicular-line",
+  "kind": "target",
+  "belongs_to": "perpendicular-line",
+  "text": "Tuck the right-angled corner of a folded card into each tilted cross on your sheet. Which pairs of intersecting ruler strokes form an exact 90-degree angle?"
+ },
+ {
+  "term": "perpendicular-line",
+  "kind": "target",
+  "belongs_to": "perpendicular-line",
+  "text": "Spinning a plus-shaped pair of lolly sticks into a tilted X, Year 3 pupils check with a set square that the two sticks still join with a quarter-turn angle even when neither stick stands upright."
+ },
+ {
+  "term": "perpendicular-line",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Two chalk lines cross in the playground at an acute angle of 60 degrees, leaving too narrow a gap for the right-angled corner of a set square to fit between them."
+ }
+]

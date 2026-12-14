@@ -1,0 +1,9 @@
+[
+ {
+  "term": "cardinality",
+  "kind": "target",
+  "belongs_to": "cardinality",
+  "text": "Having tapped six wooden ducks while saying \"one, two, three, four, five, six\", Isla still started back at one when asked how many ducks were in the pond, showing she has not yet grasped that the closing word states the full total.",
+  "why": "4+ words shared with cardinality"
+ }
+]

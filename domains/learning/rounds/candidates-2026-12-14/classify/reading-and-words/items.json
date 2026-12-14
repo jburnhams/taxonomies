@@ -1,0 +1,436 @@
+[
+ {
+  "term": "blending",
+  "kind": "target",
+  "belongs_to": "blending",
+  "text": "During Reception carpet time, a puppet speaks in separate speech sounds — /b/ /r/ /u/ /sh/ — and the children run those spoken sounds smoothly together to guess the mystery object.",
+  "id": "rea001"
+ },
+ {
+  "term": "blending",
+  "kind": "target",
+  "belongs_to": "blending",
+  "text": "Pupils can listen to four isolated spoken phonemes and merge them in sequence into a single recognisable word.",
+  "id": "rea002"
+ },
+ {
+  "term": "blending",
+  "kind": "target",
+  "belongs_to": "blending",
+  "text": "Listen closely as I call out the individual sounds /p/ /l/ /a/ /n/ /t/, then push them together without pauses to say the whole word.",
+  "id": "rea003"
+ },
+ {
+  "term": "blending",
+  "kind": "near",
+  "belongs_to": "segmenting",
+  "text": "Hold up one finger for every individual speech sound you hear as you break the spoken word 'frog' apart from start to finish.",
+  "id": "rea004"
+ },
+ {
+  "term": "segmenting",
+  "kind": "target",
+  "belongs_to": "segmenting",
+  "text": "Learners hear a spoken one-syllable word, pull it apart into its separate speech sounds in sequence, and jot down one grapheme for each sound.",
+  "id": "rea005"
+ },
+ {
+  "term": "segmenting",
+  "kind": "target",
+  "belongs_to": "segmenting",
+  "text": "Before spelling 'chest' in their notebooks, Year 1 pupils slide four counters into a phoneme frame, pronouncing one sound aloud for each counter.",
+  "id": "rea006"
+ },
+ {
+  "term": "segmenting",
+  "kind": "target",
+  "belongs_to": "segmenting",
+  "text": "Say the word 'lamp' slowly to your partner: how many separate speech sounds do you hear, and what are they in sequence?",
+  "id": "rea007"
+ },
+ {
+  "term": "segmenting",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Clap once for each word beat in 'garden', 'umbrella' and 'pencil', then sort the picture cards into piles of two-beat and three-beat words.",
+  "id": "rea008"
+ },
+ {
+  "term": "decoding",
+  "kind": "target",
+  "belongs_to": "decoding",
+  "text": "Children read unfamiliar printed words built from taught letter-sound correspondences by converting each grapheme into its sound and merging them aloud rather than guessing from illustrations.",
+  "id": "rea009"
+ },
+ {
+  "term": "decoding",
+  "kind": "target",
+  "belongs_to": "decoding",
+  "text": "When Noah hesitates at the unseen printed word 'sprout' in his storybook, Mrs Khan covers the picture and asks him to work across every grapheme to read it out loud.",
+  "id": "rea010"
+ },
+ {
+  "term": "decoding",
+  "kind": "target",
+  "belongs_to": "decoding",
+  "text": "Look at the unfamiliar invented words on this card — 'thrimp', 'splog' and 'quain' — convert each printed grapheme into its spoken sound, and read every word aloud.",
+  "id": "rea011"
+ },
+ {
+  "term": "decoding",
+  "kind": "near",
+  "belongs_to": "blending",
+  "text": "Close your eyes and listen as I speak the isolated sounds /c/ /r/ /a/ /b/ aloud, then fuse them smoothly to name the sea creature.",
+  "id": "rea012"
+ },
+ {
+  "term": "exception-word",
+  "kind": "target",
+  "belongs_to": "exception-word",
+  "text": "Key Stage 1 learners tackle words such as 'friend', 'school' and 'once' by pinpointing the unexpected letter patterns that depart from their current phonics knowledge.",
+  "id": "rea013"
+ },
+ {
+  "term": "exception-word",
+  "kind": "target",
+  "belongs_to": "exception-word",
+  "text": "Mr Patel writes 'said' on the interactive whiteboard and asks the class to ring the 'ai' in red because those two letters behave unexpectedly for their current phonics stage.",
+  "id": "rea014"
+ },
+ {
+  "term": "exception-word",
+  "kind": "target",
+  "belongs_to": "exception-word",
+  "text": "Examine 'people' and 'busy' on your spelling strip and underline the unusual letter part that breaks the regular letter-sound patterns you have learned.",
+  "id": "rea015"
+ },
+ {
+  "term": "exception-word",
+  "kind": "near",
+  "belongs_to": "high-frequency-word",
+  "text": "Practise reading 'with', 'from' and 'went' swiftly on flashcards because these completely regular words recur on almost every page children pick up.",
+  "id": "rea016"
+ },
+ {
+  "term": "high-frequency-word",
+  "kind": "target",
+  "belongs_to": "high-frequency-word",
+  "text": "By the end of Reception, children swiftly read and write the everyday words that fill the bulk of early reading books, covering both phonically regular items like 'that' and irregular ones like 'the'.",
+  "id": "rea017"
+ },
+ {
+  "term": "high-frequency-word",
+  "kind": "target",
+  "belongs_to": "high-frequency-word",
+  "text": "Scan your reading page and count how many times the everyday words 'and', 'to' and 'said' pop up across three short paragraphs.",
+  "id": "rea018"
+ },
+ {
+  "term": "high-frequency-word",
+  "kind": "near",
+  "belongs_to": "exception-word",
+  "text": "Inspect the rarely seen word 'yacht' on the display board and spot which letters refuse to follow standard phonics expectations.",
+  "id": "rea019"
+ },
+ {
+  "term": "print-concepts",
+  "kind": "target",
+  "belongs_to": "print-concepts",
+  "text": "Before tackling written text independently, Nursery learners hold a picture book the right way up, turn pages one by one, and sweep a finger across each line before dropping down to the next.",
+  "id": "rea020"
+ },
+ {
+  "term": "print-concepts",
+  "kind": "target",
+  "belongs_to": "print-concepts",
+  "text": "Using a big storybook on the easel, Miss Green asks a child to point to a single letter, frame a whole word with two fingers, and notice the blank gaps separating words.",
+  "id": "rea021"
+ },
+ {
+  "term": "print-concepts",
+  "kind": "target",
+  "belongs_to": "print-concepts",
+  "text": "Without reading the story yet, show me with your finger where the print begins on this page and which direction your eyes travel along the sentence.",
+  "id": "rea022"
+ },
+ {
+  "term": "print-concepts",
+  "kind": "near",
+  "belongs_to": "decoding",
+  "text": "Spot the unseen printed label 'crisp' beside the snack bowl, work out the sound for each letter in turn, and read what it says.",
+  "id": "rea023"
+ },
+ {
+  "term": "rhyme",
+  "kind": "target",
+  "belongs_to": "rhyme",
+  "text": "Early-years learners identify when spoken pairs finish identically from the final vowel sound onwards and generate further matching words orally.",
+  "id": "rea024"
+ },
+ {
+  "term": "rhyme",
+  "kind": "target",
+  "belongs_to": "rhyme",
+  "text": "While sharing a nursery verse, Mrs Okafor pauses after 'spoon' and invites the group to call out spoken words that end the exact same way.",
+  "id": "rea025"
+ },
+ {
+  "term": "rhyme",
+  "kind": "target",
+  "belongs_to": "rhyme",
+  "text": "Listen to these three animal names — 'frog', 'dog' and 'fish' — and tell me which two finish with the same ending sound.",
+  "id": "rea026"
+ },
+ {
+  "term": "rhyme",
+  "kind": "near",
+  "belongs_to": "alliteration",
+  "text": "Drop only the everyday objects whose names share an opening phoneme — 'sock', 'soap' and 'scarf' — into the basket.",
+  "id": "rea027"
+ },
+ {
+  "term": "alliteration",
+  "kind": "target",
+  "belongs_to": "alliteration",
+  "text": "Children build playful phrases in which every word opens with the same initial speech sound, strengthening their ear for spoken language ahead of phonics.",
+  "id": "rea028"
+ },
+ {
+  "term": "alliteration",
+  "kind": "target",
+  "belongs_to": "alliteration",
+  "text": "At the sound table, Reception pupils sort wooden toys so that 'pig', 'pan' and 'peg' sit together as a set of objects sharing one starting phoneme.",
+  "id": "rea029"
+ },
+ {
+  "term": "alliteration",
+  "kind": "target",
+  "belongs_to": "alliteration",
+  "text": "Invent a funny three-word café special — like 'silly sizzling sausages' — where every word launches with the same opening sound.",
+  "id": "rea030"
+ },
+ {
+  "term": "alliteration",
+  "kind": "near",
+  "belongs_to": "rhyme",
+  "text": "Pair up picture cards whose spoken endings chime alike from their last vowel onwards, setting 'coat' beside 'goat' and 'star' beside 'car'.",
+  "id": "rea031"
+ },
+ {
+  "term": "homophone",
+  "kind": "target",
+  "belongs_to": "homophone",
+  "text": "Key Stage 1 and 2 pupils distinguish words that are pronounced identically yet carry different spellings and distinct meanings, selecting the right option in context.",
+  "id": "rea032"
+ },
+ {
+  "term": "homophone",
+  "kind": "target",
+  "belongs_to": "homophone",
+  "text": "While marking Year 2 diaries, Mr Evans spots 'I can sea the boats' and prompts the class to compare two identically sounded words so the meaning fits the spelling.",
+  "id": "rea033"
+ },
+ {
+  "term": "homophone",
+  "kind": "target",
+  "belongs_to": "homophone",
+  "text": "Choose between 'flour' and 'flower' for each gap below, thinking carefully about meaning since both words sound identical when spoken.",
+  "id": "rea034"
+ },
+ {
+  "term": "homophone",
+  "kind": "near",
+  "belongs_to": "antonym",
+  "text": "Swap the underlined word 'whisper' for a word with the exact contrary meaning so the character sounds loud instead of quiet.",
+  "id": "rea035"
+ },
+ {
+  "term": "contraction",
+  "kind": "target",
+  "belongs_to": "contraction",
+  "text": "Year 2 writers shorten everyday word pairs such as 'we are' and 'did not' into a single form, inserting an apostrophe precisely where letters have been omitted.",
+  "id": "rea036"
+ },
+ {
+  "term": "contraction",
+  "kind": "target",
+  "belongs_to": "contraction",
+  "text": "On the board, Miss Clarke rubs out the 'o' in 'should not', squeezes the remaining letters together, and places an apostrophe in the gap left behind.",
+  "id": "rea037"
+ },
+ {
+  "term": "contraction",
+  "kind": "target",
+  "belongs_to": "contraction",
+  "text": "Rewrite 'I have' and 'she will' as single shortened forms using an apostrophe to mark the missing letters.",
+  "id": "rea038"
+ },
+ {
+  "term": "contraction",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Insert an apostrophe and an 's' to show who owns each item in phrases like 'Maya's rucksack' and 'the rabbit's hutch'.",
+  "id": "rea039"
+ },
+ {
+  "term": "affix",
+  "kind": "target",
+  "belongs_to": "affix",
+  "text": "Learners read and spell bound word parts such as 're-', 'dis-', '-ment' and '-less' attached to base words, explaining how each addition shifts meaning or grammatical role.",
+  "id": "rea040"
+ },
+ {
+  "term": "affix",
+  "kind": "target",
+  "belongs_to": "affix",
+  "text": "In a Year 3 spelling investigation, pairs attach '-ful' or '-ness' onto base words like 'care' and 'dark' on magnetic tiles to observe how the word changes.",
+  "id": "rea041"
+ },
+ {
+  "term": "affix",
+  "kind": "target",
+  "belongs_to": "affix",
+  "text": "Add a small word part to the start of 'appear' or the end of 'hope' to alter its meaning, and explain what your new word signifies.",
+  "id": "rea042"
+ },
+ {
+  "term": "affix",
+  "kind": "near",
+  "belongs_to": "compound-word",
+  "text": "Split 'sunflower' and 'playground' cleanly down the middle to reveal two standalone words that each make complete sense on their own.",
+  "id": "rea043"
+ },
+ {
+  "term": "compound-word",
+  "kind": "target",
+  "belongs_to": "compound-word",
+  "text": "Year 1 pupils read and spell longer nouns formed by fusing two independent words together, breaking them into their two complete halves when writing.",
+  "id": "rea044"
+ },
+ {
+  "term": "compound-word",
+  "kind": "target",
+  "belongs_to": "compound-word",
+  "text": "During a literacy starter, children match cards from two bowls — pairing 'rain' with 'coat' and 'star' with 'fish' — to construct single joined words.",
+  "id": "rea045"
+ },
+ {
+  "term": "compound-word",
+  "kind": "target",
+  "belongs_to": "compound-word",
+  "text": "Pick two standalone words from the box — 'snow', 'cup', 'ball', 'board', 'tea', 'spoon' — and join them together to build three longer words.",
+  "id": "rea046"
+ },
+ {
+  "term": "compound-word",
+  "kind": "near",
+  "belongs_to": "affix",
+  "text": "Attach '-ed' or '-ing' onto the end of 'jump' and 'help' so each base verb fits the tense of your sentence.",
+  "id": "rea047"
+ },
+ {
+  "term": "antonym",
+  "kind": "target",
+  "belongs_to": "antonym",
+  "text": "Pupils broaden their vocabulary by pairing adjectives and adverbs whose meanings pull in directly contrary directions, such as 'noisy' with 'quiet' and 'broad' with 'narrow'.",
+  "id": "rea048"
+ },
+ {
+  "term": "antonym",
+  "kind": "target",
+  "belongs_to": "antonym",
+  "text": "To liven up a Year 2 story opening, Mrs Morris challenges the table to replace 'cheerful', 'bright' and 'smooth' with words of contrary meaning.",
+  "id": "rea049"
+ },
+ {
+  "term": "antonym",
+  "kind": "target",
+  "belongs_to": "antonym",
+  "text": "What single word carries the exact reverse sense of 'shallow' when describing how far down the far end of the swimming pool goes?",
+  "id": "rea050"
+ },
+ {
+  "term": "antonym",
+  "kind": "near",
+  "belongs_to": "homophone",
+  "text": "Compare 'blue' and 'blew' in these two sentences, noticing that both are spoken identically despite having unrelated spellings and meanings.",
+  "id": "rea051"
+ },
+ {
+  "term": "alphabetical-order",
+  "kind": "target",
+  "belongs_to": "alphabetical-order",
+  "text": "Learners organise word lists and locate dictionary entries using the fixed A-to-Z sequence, checking second and third letters whenever initial letters match.",
+  "id": "rea052"
+ },
+ {
+  "term": "alphabetical-order",
+  "kind": "target",
+  "belongs_to": "alphabetical-order",
+  "text": "Before filing pupils' project folders, Mr Davies asks Year 2 to arrange six surnames from A through to Z using the banner along the wall.",
+  "id": "rea053"
+ },
+ {
+  "term": "alphabetical-order",
+  "kind": "target",
+  "belongs_to": "alphabetical-order",
+  "text": "Arrange these animal names — 'badger', 'beaver', 'bison' and 'beetle' — into the fixed sequence a dictionary uses.",
+  "id": "rea054"
+ },
+ {
+  "term": "alphabetical-order",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Introduce the next batch of graphemes to Reception in the phonics teaching sequence m, d, g, o, c, k so children can build simple CVC words straight away.",
+  "id": "rea055"
+ },
+ {
+  "term": "pre-writing",
+  "kind": "target",
+  "belongs_to": "pre-writing",
+  "text": "Nursery children strengthen wrist stability, finger dexterity and tripod pencil grip by tracing continuous arcs, spirals and straight tracks ahead of formal handwriting.",
+  "id": "rea056"
+ },
+ {
+  "term": "pre-writing",
+  "kind": "target",
+  "belongs_to": "pre-writing",
+  "text": "In the outdoor area, the early-years practitioner sets out chunky chalks and trays of damp sand so toddlers practise drawing wavy ribbons and bumpy hills before attempting any letters.",
+  "id": "rea057"
+ },
+ {
+  "term": "pre-writing",
+  "kind": "target",
+  "belongs_to": "pre-writing",
+  "text": "Hold your crayon comfortably near the tip and glide smoothly along the dotted zigzags and curly snail trails without letting your line wobble.",
+  "id": "rea058"
+ },
+ {
+  "term": "letter-formation",
+  "kind": "target",
+  "belongs_to": "letter-formation",
+  "text": "Year 1 pupils write every small and capital character cleanly by beginning at the right start position and following the taught stroke direction for each movement family.",
+  "id": "rea059"
+ },
+ {
+  "term": "letter-formation",
+  "kind": "target",
+  "belongs_to": "letter-formation",
+  "text": "During a handwriting session, Miss Shah groups 'r', 'n', 'm' and 'h' together on the whiteboard to model how each begins with a straight downward stroke followed by an upward bounce.",
+  "id": "rea060"
+ },
+ {
+  "term": "letter-formation",
+  "kind": "target",
+  "belongs_to": "letter-formation",
+  "text": "Trace the directional arrows on your laminated card to practise the exact start spot and anticlockwise stroke sequence for 'o', 'd' and 'g'.",
+  "id": "rea061"
+ },
+ {
+  "term": "letter-formation",
+  "kind": "near",
+  "belongs_to": "pre-writing",
+  "text": "Warm up your fingers at the easel by painting sweeping rainbow arcs, spiral shells and wavy sea tracks to build steady hand control.",
+  "id": "rea062"
+ }
+]

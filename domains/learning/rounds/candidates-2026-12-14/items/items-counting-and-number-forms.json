@@ -1,0 +1,500 @@
+[
+ {
+  "term": "counting",
+  "kind": "target",
+  "belongs_to": "counting",
+  "text": "Assign successive spoken names in sequence while moving through a tray of pebbles, ensuring every pebble is tracked once without skipping or repeating any."
+ },
+ {
+  "term": "counting",
+  "kind": "target",
+  "belongs_to": "counting",
+  "text": "Slide each seashell from the left bowl into the right bowl as you recite \"one, two, three\" onwards in order so no seashell is missed or checked twice."
+ },
+ {
+  "term": "counting",
+  "kind": "target",
+  "belongs_to": "counting",
+  "text": "During the morning register, Reception pupils practised stepping verbally from one up to fifteen while pointing once to each child seated on the carpet."
+ },
+ {
+  "term": "counting",
+  "kind": "near",
+  "belongs_to": "subitising",
+  "text": "Before the flashcard is turned face down after half a second, Amira glances at the cluster of four dots and calls out the total immediately without working through them singly."
+ },
+ {
+  "term": "subitising",
+  "kind": "target",
+  "belongs_to": "subitising",
+  "text": "Perceive how many objects sit inside a small group of up to five in a single glance, without going through them one at a time."
+ },
+ {
+  "term": "subitising",
+  "kind": "target",
+  "belongs_to": "subitising",
+  "text": "When shown a card displaying seven dots arranged as a cluster of four beside a cluster of three, Noah instantly recognised the combined amount by spotting those two smaller groups together."
+ },
+ {
+  "term": "subitising",
+  "kind": "target",
+  "belongs_to": "subitising",
+  "text": "I am going to uncover these five acorns on the cloth for just a moment; can you tell me straight away how many you saw without pointing to them individually?"
+ },
+ {
+  "term": "subitising",
+  "kind": "near",
+  "belongs_to": "counting",
+  "text": "Facing a jumble of nine scattered buttons on the desk, Leo touches them one after another and recites from one through nine to keep track of every button."
+ },
+ {
+  "term": "cardinality",
+  "kind": "target",
+  "belongs_to": "cardinality",
+  "text": "Recognise that after pointing through a basket of toys in sequence, the final value named tells the overall total inside the basket."
+ },
+ {
+  "term": "cardinality",
+  "kind": "target",
+  "belongs_to": "cardinality",
+  "text": "You just worked through every crayon in the tin up to eight; without starting over, what does that last spoken value tell us about the entire tin?"
+ },
+ {
+  "term": "cardinality",
+  "kind": "near",
+  "belongs_to": "ordinal-number",
+  "text": "Point to the 3rd child standing in the cloakroom queue and state who will walk through the doorway 5th."
+ },
+ {
+  "term": "ordinal-number",
+  "kind": "target",
+  "belongs_to": "ordinal-number",
+  "text": "Use spoken rank labels like fourth and sixth alongside abbreviated forms such as 4th and 6th to identify where an item stands in a race or queue."
+ },
+ {
+  "term": "ordinal-number",
+  "kind": "target",
+  "belongs_to": "ordinal-number",
+  "text": "Look at the row of painted carriages leaving the station, circle the 2nd carriage behind the engine, and write which position the green carriage holds."
+ },
+ {
+  "term": "ordinal-number",
+  "kind": "target",
+  "belongs_to": "ordinal-number",
+  "text": "While reviewing the sports day results, pupils pinned rosettes reading 1st, 2nd and 3rd onto the winning lanes to show finishing rank rather than team size."
+ },
+ {
+  "term": "ordinal-number",
+  "kind": "near",
+  "belongs_to": "cardinality",
+  "text": "After pointing through all seven pupils waiting by the library door, beginning at one and ending at seven, Owen knows that the final word he said tells him there are seven children altogether."
+ },
+ {
+  "term": "one-to-one-correspondence",
+  "kind": "target",
+  "belongs_to": "one-to-one-correspondence",
+  "text": "Before snack time, Zara pairs each saucer with a single mug so that every mug sits on its own saucer and no saucer is left without a partner."
+ },
+ {
+  "term": "one-to-one-correspondence",
+  "kind": "target",
+  "belongs_to": "one-to-one-correspondence",
+  "text": "Match every wooden brick in a pile to exactly one distinct verbal label during a tap-and-say routine, leaving no brick tapped twice and no label unpaired."
+ },
+ {
+  "term": "one-to-one-correspondence",
+  "kind": "target",
+  "belongs_to": "one-to-one-correspondence",
+  "text": "Can you give each clay flowerpot its own single seed so that every pot matches just one seed and every seed belongs to a pot?"
+ },
+ {
+  "term": "one-to-one-correspondence",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "On the craft table, three wooden paintbrushes are tucked inside a single plastic cup while two spare cups stand completely empty beside them."
+ },
+ {
+  "term": "conservation-of-number",
+  "kind": "target",
+  "belongs_to": "conservation-of-number",
+  "text": "After spacing six conkers wide apart across the felt mat where they had previously sat clustered tightly together, the teacher checks whether Ben realises the total is still six without recounting."
+ },
+ {
+  "term": "conservation-of-number",
+  "kind": "target",
+  "belongs_to": "conservation-of-number",
+  "text": "Recognise that moving a group of seven glass beads from a neat straight row into a scattered ring leaves the total unchanged, provided nothing is put in or taken away."
+ },
+ {
+  "term": "conservation-of-number",
+  "kind": "target",
+  "belongs_to": "conservation-of-number",
+  "text": "I stacked your five wooden cubes into a tall column instead of spreading them flat across the desk without adding or removing any; do we still have the same total?"
+ },
+ {
+  "term": "conservation-of-number",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "While rearranging a row of six shells into a loose cluster, the teacher quietly drops an extra shell onto the mat so the group grows to seven."
+ },
+ {
+  "term": "number-word",
+  "kind": "target",
+  "belongs_to": "number-word",
+  "text": "Read aloud and spell standard English lexical names for values up to twenty, covering both naming totals like \"fourteen\" and naming positions like \"fourth\"."
+ },
+ {
+  "term": "number-word",
+  "kind": "target",
+  "belongs_to": "number-word",
+  "text": "Write out the full alphabetic spellings for 13, 18 and 40 on the handwriting sheet instead of using figures."
+ },
+ {
+  "term": "number-word",
+  "kind": "target",
+  "belongs_to": "number-word",
+  "text": "During phonics and maths crossover work, Year 1 pupils practised pronouncing \"twelve\" and \"sixteenth\" clearly and matching each written spelling to its spoken form."
+ },
+ {
+  "term": "number-word",
+  "kind": "near",
+  "belongs_to": "numeral",
+  "text": "On the Roman heritage trail, pupils copy the carved symbol sequence XIV from the stone plaque and record its everyday base-ten form 14 beside it."
+ },
+ {
+  "term": "numeral",
+  "kind": "target",
+  "belongs_to": "numeral",
+  "text": "Read and write symbolic notations representing values in both standard base-ten form, such as 28 and 104, and Roman form, such as IX and XII."
+ },
+ {
+  "term": "numeral",
+  "kind": "target",
+  "belongs_to": "numeral",
+  "text": "Match each Roman clock-face notation—IV, VI and XI—to its matching everyday written figure on the worksheet."
+ },
+ {
+  "term": "numeral",
+  "kind": "target",
+  "belongs_to": "numeral",
+  "text": "Year 4 noticed that the written symbol strings 45 and XLV convey the exact same value through two different historical notation systems."
+ },
+ {
+  "term": "numeral",
+  "kind": "near",
+  "belongs_to": "quantity",
+  "text": "Rather than writing any symbols, pupils compare the mass of two bags of dried lentils on a balance scale and contrast a pile of fourteen walnut shells with a pile of nineteen to see which amount is larger."
+ },
+ {
+  "term": "digit",
+  "kind": "target",
+  "belongs_to": "digit",
+  "text": "In the base-ten notation 649, which individual symbol chosen from 0 to 9 occupies the hundreds place?"
+ },
+ {
+  "term": "digit",
+  "kind": "target",
+  "belongs_to": "digit",
+  "text": "Distinguish the ten individual base-ten characters from 0 up to 9 and explain how each character changes worth depending on its place-value column."
+ },
+ {
+  "term": "digit",
+  "kind": "target",
+  "belongs_to": "digit",
+  "text": "Rearrange the three individual base-ten characters 2, 7 and 5 to form the smallest possible three-place notation."
+ },
+ {
+  "term": "digit",
+  "kind": "near",
+  "belongs_to": "numeral",
+  "text": "Record the full multi-character notation 72 on the whiteboard and show how the same value is written as LXXII in Roman notation."
+ },
+ {
+  "term": "zero",
+  "kind": "target",
+  "belongs_to": "zero",
+  "text": "Understand the numerical value that records an empty collection and leaves any other value completely unchanged whenever it is added."
+ },
+ {
+  "term": "zero",
+  "kind": "target",
+  "belongs_to": "zero",
+  "text": "Once every strawberry has been eaten off the plate, Maya explains that the value representing the empty plate also gives back nine whenever you add it to nine."
+ },
+ {
+  "term": "zero",
+  "kind": "target",
+  "belongs_to": "zero",
+  "text": "If a bird feeder holds no sparrows at all, which numerical value names that empty tally and acts as the value you can add to any amount without altering it?"
+ },
+ {
+  "term": "zero",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Because Sam skipped the final challenge box on his maths paper and left it completely blank, that empty space holds no numerical entry at all."
+ },
+ {
+  "term": "quantity",
+  "kind": "target",
+  "belongs_to": "quantity",
+  "text": "Compare discrete totals of chestnuts and continuous measures such as water volume or fabric length against another amount of the same kind."
+ },
+ {
+  "term": "quantity",
+  "kind": "target",
+  "belongs_to": "quantity",
+  "text": "During the cooking lesson, pupils treated both the mass of butter in grams and the tally of eggs in the carton as comparable magnitudes rather than mere labels."
+ },
+ {
+  "term": "quantity",
+  "kind": "target",
+  "belongs_to": "quantity",
+  "text": "Decide which jug holds the greater volume of orange squash and which jar holds more marbles, comparing each amount only against another measurement of the same type."
+ },
+ {
+  "term": "quantity",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Sort the plastic triangles into separate hoops based on whether their painted surface is scarlet, indigo or ochre."
+ },
+ {
+  "term": "number-sequence",
+  "kind": "target",
+  "belongs_to": "number-sequence",
+  "text": "Follow the doubling rule in the progression 3, 6, 12, 24 to calculate which value belongs in the sixth position."
+ },
+ {
+  "term": "number-sequence",
+  "kind": "target",
+  "belongs_to": "number-sequence",
+  "text": "Build finite progressions indexed by term position and explain why a brief opening such as 2, 4, 8 might fit more than one generating rule."
+ },
+ {
+  "term": "number-sequence",
+  "kind": "target",
+  "belongs_to": "number-sequence",
+  "text": "Pupils studied the repeating list 5, 9, 5, 9, 5 and worked out which entry sits at the eleventh place by tracking each indexed slot."
+ },
+ {
+  "term": "number-sequence",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Inside a drawstring pouch sit four prize values—11, 4, 27 and 8—jumbled together as an unordered collection with no first slot and no next entry."
+ },
+ {
+  "term": "numerical-order",
+  "kind": "target",
+  "belongs_to": "numerical-order",
+  "text": "Arrange the rainfall readings 18, 4, 31 and 12 from lowest value up to highest value along the weather chart."
+ },
+ {
+  "term": "numerical-order",
+  "kind": "target",
+  "belongs_to": "numerical-order",
+  "text": "Sort sets of integer and decimal scores by value, placing them either from smallest to greatest or from greatest down to smallest."
+ },
+ {
+  "term": "numerical-order",
+  "kind": "target",
+  "belongs_to": "numerical-order",
+  "text": "If you line up the house prices 245, 89 and 170 from largest value down to smallest value, which one sits in the middle?"
+ },
+ {
+  "term": "numerical-order",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "The computer file manager sorted folders titled 10, 14, 2 and 3 alphabetically character by character, putting folder 10 before folder 2."
+ },
+ {
+  "term": "whole-number",
+  "kind": "target",
+  "belongs_to": "whole-number",
+  "text": "Identify the set of complete, undivided, non-negative integers starting at 0 (0, 1, 2, 3 and upwards), distinguishing them from fractions and values below 0."
+ },
+ {
+  "term": "whole-number",
+  "kind": "target",
+  "belongs_to": "whole-number",
+  "text": "Underline every value in the list (0, 3/4, 8, −5, 19, 2.6) that has no fractional or decimal part and is not below 0."
+ },
+ {
+  "term": "whole-number",
+  "kind": "target",
+  "belongs_to": "whole-number",
+  "text": "The teacher reminded Year 4 that 0 belongs alongside 1, 2, 3 and all higher integers in our primary convention, whereas 4.5 and −1 do not qualify."
+ },
+ {
+  "term": "whole-number",
+  "kind": "near",
+  "belongs_to": "negative-number",
+  "text": "Overnight frost pushed the garden thermometer down to −2 degrees Celsius, sitting two units leftward from 0 on the scale."
+ },
+ {
+  "term": "positive-number",
+  "kind": "target",
+  "belongs_to": "positive-number",
+  "text": "Recognise that values greater than 0—including integers like 6, fractions like 2/5 and decimals like 0.3—sit to the right of the origin on a horizontal scale running left to right."
+ },
+ {
+  "term": "positive-number",
+  "kind": "target",
+  "belongs_to": "positive-number",
+  "text": "Circle every entry in the box (−4, 0, 1/4, 3.8, −0.5, 11) that exceeds 0."
+ },
+ {
+  "term": "positive-number",
+  "kind": "target",
+  "belongs_to": "positive-number",
+  "text": "Several pupils assumed 1/2 fell outside this category because it is not an integer, so the teacher confirmed that any fraction or decimal above 0 belongs here."
+ },
+ {
+  "term": "positive-number",
+  "kind": "near",
+  "belongs_to": "zero",
+  "text": "Resting squarely on the dividing boundary between values above freezing and values below freezing, this neutral value represents an empty tally and leaves any sum unchanged when added."
+ },
+ {
+  "term": "negative-number",
+  "kind": "target",
+  "belongs_to": "negative-number",
+  "text": "Identify values falling below 0—covering integers such as −7, fractions like −3/4 and decimals like −1.2—placed leftward of the origin along a calibrated scale rising left to right."
+ },
+ {
+  "term": "negative-number",
+  "kind": "target",
+  "belongs_to": "negative-number",
+  "text": "Express a submarine depth of 15.5 metres below sea level and a freezer temperature of 4 degrees below freezing as values lying below 0."
+ },
+ {
+  "term": "negative-number",
+  "kind": "target",
+  "belongs_to": "negative-number",
+  "text": "Year 6 pupils checked both 9 − 4 and 4 − 9 to see that a minus operator alone never proves an outcome will fall below 0."
+ },
+ {
+  "term": "negative-number",
+  "kind": "near",
+  "belongs_to": "positive-number",
+  "text": "Even though the subtraction 7.5 − 4 contains a minus sign, its outcome of 3.5 lies above 0."
+ },
+ {
+  "term": "ten-frame",
+  "kind": "target",
+  "belongs_to": "ten-frame",
+  "text": "Place six blue discs into the two-by-five rectangular mat, putting a single disc in each box, and inspect the four vacant squares to see how many more reach ten."
+ },
+ {
+  "term": "ten-frame",
+  "kind": "target",
+  "belongs_to": "ten-frame",
+  "text": "Represent small amounts inside a twin-row box layout of five spaces per row so pupils can read off the partner needed to make ten from the unfilled cells."
+ },
+ {
+  "term": "ten-frame",
+  "kind": "target",
+  "belongs_to": "ten-frame",
+  "text": "Filling the top strip of five boxes and placing three pinecones into the bottom strip of five, Freya immediately spots two empty spaces and announces that eight and two make ten."
+ },
+ {
+  "term": "ten-frame",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Children hop a toy frog along a single straight strip of ten numbered squares printed 1 through 10 to practise stepping forwards and backwards."
+ },
+ {
+  "term": "array",
+  "kind": "target",
+  "belongs_to": "array",
+  "text": "Lay out twelve bottle tops in matching rows of four and columns of three, then turn the board sideways to show why 3 × 4 and 4 × 3 produce the same product."
+ },
+ {
+  "term": "array",
+  "kind": "target",
+  "belongs_to": "array",
+  "text": "Organise tiles into neat, matching horizontal rows and vertical columns to model multiplication as repeated equal groups and demonstrate that swapping the two factors preserves the product."
+ },
+ {
+  "term": "array",
+  "kind": "target",
+  "belongs_to": "array",
+  "text": "By rotating a rectangular sticker layout of 2 rows of 5 stickers by a quarter turn, Year 2 discovered visually that 2 × 5 matches 5 × 2."
+ },
+ {
+  "term": "array",
+  "kind": "near",
+  "belongs_to": "counting",
+  "text": "Twelve stars appear neatly spaced on the tablet screen purely so a Reception pupil can tap each star once and step aloud through the sequence up to twelve."
+ },
+ {
+  "term": "hundred-square",
+  "kind": "target",
+  "belongs_to": "hundred-square",
+  "text": "Put a translucent disc on 46 on the ten-by-ten chart displaying 1 up to 100, then slide one cell down to add ten and one cell up to subtract ten."
+ },
+ {
+  "term": "hundred-square",
+  "kind": "target",
+  "belongs_to": "hundred-square",
+  "text": "Explore vertical and diagonal patterns across the ten-by-ten layout of values running from 1 through 100 while moving forwards and backwards in steps of one and ten."
+ },
+ {
+  "term": "hundred-square",
+  "kind": "target",
+  "belongs_to": "hundred-square",
+  "text": "Shading every multiple of 9 on their laminated ten-by-ten mat from 1 through 100 revealed a striking diagonal stripe running down and left across the rows."
+ },
+ {
+  "term": "hundred-square",
+  "kind": "near",
+  "belongs_to": "number-line",
+  "text": "Values spanning 0 through 100 sit at evenly spaced tick marks along a single horizontal axis, so multiples of ten lie side by side instead of stacked in columns."
+ },
+ {
+  "term": "number-grid",
+  "kind": "target",
+  "belongs_to": "number-grid",
+  "text": "Fill in the missing entries inside this 4-by-5 rectangular table where rows are labelled A to D and columns 1 to 5, following the rule of adding 4 across each row and 20 down each column."
+ },
+ {
+  "term": "number-grid",
+  "kind": "target",
+  "belongs_to": "number-grid",
+  "text": "Navigate a rectangular chart of values organised by row and column indices, applying a stated movement rule to deduce neighbouring entries."
+ },
+ {
+  "term": "number-grid",
+  "kind": "target",
+  "belongs_to": "number-grid",
+  "text": "Rather than handing out a standard 1-to-100 chart, the teacher gave Year 5 a 6-by-6 rectangular table beginning at 50 with a stated traversal rule that adds 6 rightward and 36 downward."
+ },
+ {
+  "term": "number-grid",
+  "kind": "near",
+  "belongs_to": "number-line",
+  "text": "Measuring ribbon along the single evenly graduated edge of a wooden ruler shows how equal jumps in centimetres match equal physical lengths."
+ },
+ {
+  "term": "number-line",
+  "kind": "target",
+  "belongs_to": "number-line",
+  "text": "Mark signed and unsigned values along a straight horizontal axis where identical differences in value always match identical physical distances."
+ },
+ {
+  "term": "number-line",
+  "kind": "target",
+  "belongs_to": "number-line",
+  "text": "Place −4, 0 and 8 on the calibrated axis so that the physical span between 0 and 8 is twice the span between −4 and 0."
+ },
+ {
+  "term": "number-line",
+  "kind": "target",
+  "belongs_to": "number-line",
+  "text": "When Ollie spaced 0, 5 and 50 evenly apart, the teacher showed on a straight calibrated scale that equal gaps in value must occupy equal lengths."
+ },
+ {
+  "term": "number-line",
+  "kind": "near",
+  "belongs_to": "number-sequence",
+  "text": "Written across the board in comma-separated order, the progression 2, 5, 11, 23 follows a doubling-plus-one rule by term position without any uniform distance scale between entries."
+ }
+]

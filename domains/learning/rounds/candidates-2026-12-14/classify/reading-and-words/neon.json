@@ -1,0 +1,25 @@
+{
+  "family": "gemini",
+  "route": "cli",
+  "tool": "agy",
+  "tool_version": "1.5.30",
+  "model": "Gemini 4 Neon (High)",
+  "effort": "High (set in model name)",
+  "date_utc": "2026-12-14T12:18Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": false,
+    "read_only": true,
+    "user_settings_and_memory": "not switched off (agy has no such flag); --sandbox, new empty directory"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [
+    "tools_off: agy has no tools-off switch; --sandbox in a new empty directory instead",
+    "user_settings_and_memory: agy's own settings and memory cannot be switched off"
+  ],
+  "prompt_sha256": "b2ed79e001a55b5922cf7daaf9a2516a2c1557e413e816cdddd495dc0edddbd0",
+  "prompt_file": "neon.prompt.md",
+  "answer_file": "neon.answer.md",
+  "answer_sha256": "f0ec4acf2633ae2d23a63d3683f40969e5e0adfb839955c47c862d10987bd5df",
+  "raw_file": "neon.raw.txt"
+}

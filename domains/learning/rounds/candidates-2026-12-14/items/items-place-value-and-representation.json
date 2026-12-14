@@ -1,0 +1,284 @@
+[
+ {
+  "term": "place-value",
+  "kind": "target",
+  "belongs_to": "place-value",
+  "text": "Pupils explain why the digit 6 stands for sixty in 64 yet stands for six hundred in 618, and apply this principle when ordering three-digit numbers."
+ },
+ {
+  "term": "place-value",
+  "kind": "target",
+  "belongs_to": "place-value",
+  "text": "Look at 38 and 83 on the board: why is the second number larger even though both use the exact same two digits?"
+ },
+ {
+  "term": "place-value",
+  "kind": "target",
+  "belongs_to": "place-value",
+  "text": "Using Dienes rods and unit cubes, Nadia swaps the digits of 47 to build 74 and observes how moving each digit changes how many tens and ones the number holds."
+ },
+ {
+  "term": "place-value",
+  "kind": "near",
+  "belongs_to": "number-bond",
+  "text": "During morning arithmetic warm-ups, Year 1 pupils rapidly recall that 6 and 3 make 9, then use that single-digit fact to solve 9 subtract 6 mentally."
+ },
+ {
+  "term": "expanded-form",
+  "kind": "target",
+  "belongs_to": "expanded-form",
+  "text": "Rewrite 5,049 as an addition showing the contribution of each non-zero digit, leaving out the empty hundreds term."
+ },
+ {
+  "term": "expanded-form",
+  "kind": "target",
+  "belongs_to": "expanded-form",
+  "text": "Year 4 pupils express four-digit numbers as additions of single digits multiplied by a thousand, a hundred, ten or one, omitting any zero positions."
+ },
+ {
+  "term": "expanded-form",
+  "kind": "target",
+  "belongs_to": "expanded-form",
+  "text": "Before adding two three-digit values, Owen breaks 726 into a hundreds addend, a tens addend and a ones addend joined with plus signs on his mini whiteboard."
+ },
+ {
+  "term": "expanded-form",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "To make a mental subtraction easier, Leo rewrites 614 as 500 + 114 instead of separating the hundreds, tens and ones into distinct addends."
+ },
+ {
+  "term": "decimal-notation",
+  "kind": "target",
+  "belongs_to": "decimal-notation",
+  "text": "Learners read and write base-ten measurements using a dot to separate whole units from tenths and hundredths, recognising why a trailing zero in 3.50 still denotes the same amount as 3.5."
+ },
+ {
+  "term": "decimal-notation",
+  "kind": "target",
+  "belongs_to": "decimal-notation",
+  "text": "Record the mass of the parcel in kilograms by placing the tenths digit directly after the point and the hundredths digit immediately to its right."
+ },
+ {
+  "term": "decimal-notation",
+  "kind": "target",
+  "belongs_to": "decimal-notation",
+  "text": "In the race time 12.40 seconds, what does each position to the right of the dot tell you, and why is that final zero written?"
+ },
+ {
+  "term": "decimal-notation",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Write three quarters of a litre with a numerator above a horizontal line and a denominator underneath rather than using a point."
+ },
+ {
+  "term": "roman-numeral",
+  "kind": "target",
+  "belongs_to": "roman-numeral",
+  "text": "Year 4 pupils read dates and clock faces written with classical Latin letters such as I, V, X, L and C, applying standard subtractive pairs where a smaller letter precedes a larger one."
+ },
+ {
+  "term": "roman-numeral",
+  "kind": "target",
+  "belongs_to": "roman-numeral",
+  "text": "Convert the year 1994 into capital letter symbols, applying the standard subtractive convention for 900, 90 and 4."
+ },
+ {
+  "term": "roman-numeral",
+  "kind": "target",
+  "belongs_to": "roman-numeral",
+  "text": "On the museum sundial, why is four o'clock carved as IV with the I placed to the left of the V rather than as four Is in a row?"
+ },
+ {
+  "term": "roman-numeral",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "When copying the hour markers onto a cardboard clock, Sami writes the ordinary single figure 7 instead of combining classical letters."
+ },
+ {
+  "term": "rounding",
+  "kind": "target",
+  "belongs_to": "rounding",
+  "text": "Replace 3,450 with the closest multiple of one hundred, moving upwards whenever a number lies exactly halfway between two multiples."
+ },
+ {
+  "term": "rounding",
+  "kind": "target",
+  "belongs_to": "rounding",
+  "text": "Pupils adjust measured lengths to the closest whole centimetre, following the convention that an exact half-centimetre goes up to the next whole unit."
+ },
+ {
+  "term": "rounding",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Asked to simplify 489 to a multiple of ten, Callum simply chops off the ones digit and writes 480 without checking how close 489 is to 490."
+ },
+ {
+  "term": "estimation",
+  "kind": "target",
+  "belongs_to": "estimation",
+  "text": "Before counting the marbles in the jar, Year 3 pupils inspect a reference handful of twenty marbles so they can suggest a sensible rough figure and check whether a classmate's guess of five hundred is realistic."
+ },
+ {
+  "term": "estimation",
+  "kind": "target",
+  "belongs_to": "estimation",
+  "text": "Learners judge whether a calculated shopping bill looks sensible by comparing it mentally against familiar reference prices such as £1 and £5."
+ },
+ {
+  "term": "estimation",
+  "kind": "target",
+  "belongs_to": "estimation",
+  "text": "Knowing that our classroom doorway is about two metres tall, roughly how high would you say the hall ceiling is, and how can you tell your figure is plausible?"
+ },
+ {
+  "term": "estimation",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Use formal written column addition to compute the exact cost of all six items on the receipt to the last penny."
+ },
+ {
+  "term": "digit-sum",
+  "kind": "target",
+  "belongs_to": "digit-sum",
+  "text": "Take the whole number 4,552, add each of its individual base-ten figures once, counting both fives, and record the resulting total."
+ },
+ {
+  "term": "digit-sum",
+  "kind": "target",
+  "belongs_to": "digit-sum",
+  "text": "Pupils test whether a three-digit whole number divides cleanly by 3 by adding its separate single figures together, including any figure that appears twice."
+ },
+ {
+  "term": "digit-sum",
+  "kind": "target",
+  "belongs_to": "digit-sum",
+  "text": "If you add the three separate figures of 707 together, using each seven once, what total do you obtain?"
+ },
+ {
+  "term": "digit-sum",
+  "kind": "near",
+  "belongs_to": "expanded-form",
+  "text": "Instead of adding the separate figures of 341, Hannah writes 300 + 40 + 1 so that each positional component keeps its full magnitude and totals back to the original number."
+ },
+ {
+  "term": "digit-product",
+  "kind": "target",
+  "belongs_to": "digit-product",
+  "text": "Multiply the individual digits of 324 together, and then explain what happens when you perform the same calculation for 304."
+ },
+ {
+  "term": "digit-product",
+  "kind": "target",
+  "belongs_to": "digit-product",
+  "text": "Learners investigate whole numbers in ordinary base-ten script by multiplying every digit together, observing that a zero anywhere in the number yields zero."
+ },
+ {
+  "term": "digit-product",
+  "kind": "target",
+  "belongs_to": "digit-product",
+  "text": "Which two-digit whole number gives the greatest outcome when you multiply its tens digit by its ones digit?"
+ },
+ {
+  "term": "digit-product",
+  "kind": "near",
+  "belongs_to": "digit-sum",
+  "text": "Given the whole number 2,312, Tariq adds all four of its individual figures together rather than multiplying them, making sure to include both twos."
+ },
+ {
+  "term": "number-bond",
+  "kind": "target",
+  "belongs_to": "number-bond",
+  "text": "Reception and Year 1 children practise rapid recall of pairs totalling 5, 10 or 20, alongside pairs of multiples of ten totalling 100, and apply these facts when adding and subtracting."
+ },
+ {
+  "term": "number-bond",
+  "kind": "target",
+  "belongs_to": "number-bond",
+  "text": "Without using pictures or blocks, write down every pair of whole numbers that combine to make 10, then use one of those facts to find 10 minus 4."
+ },
+ {
+  "term": "number-bond",
+  "kind": "target",
+  "belongs_to": "number-bond",
+  "text": "During a quick-fire oral game, the teacher calls out 70 and the class immediately chorus 30 to complete the pair to 100."
+ },
+ {
+  "term": "number-bond",
+  "kind": "near",
+  "belongs_to": "bar-model",
+  "text": "To illustrate why 4 and 6 make 10, Amelia sketches an upper strip marked 10 directly over two abutting blocks marked 4 and 6."
+ },
+ {
+  "term": "bar-model",
+  "kind": "target",
+  "belongs_to": "bar-model",
+  "text": "Sketch one long rectangle for the 24 stickers altogether and place two joined rectangles underneath it, one labelled 15 and the other with a question mark, to represent the missing quantity."
+ },
+ {
+  "term": "bar-model",
+  "kind": "target",
+  "belongs_to": "bar-model",
+  "text": "Pupils move from laying paper strips side by side to sketching aligned rectangular diagrams that compare two quantities and highlight the difference between them."
+ },
+ {
+  "term": "bar-model",
+  "kind": "target",
+  "belongs_to": "bar-model",
+  "text": "To unpack a word problem about two ribbons of unequal length, Zara draws one longer strip directly above a shorter strip and brackets the overhang to mark how much longer the first ribbon is."
+ },
+ {
+  "term": "bar-model",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Starting at 37 on a number line, draw curved forward hops of 10 and 3 to display the calculation."
+ },
+ {
+  "term": "part-whole-relationship",
+  "kind": "target",
+  "belongs_to": "part-whole-relationship",
+  "text": "Children identify the complete set of fruit in a basket and sort every piece into separate, non-overlapping groups by colour so they can see how those subsets together make up the entire collection."
+ },
+ {
+  "term": "part-whole-relationship",
+  "kind": "target",
+  "belongs_to": "part-whole-relationship",
+  "text": "If the full class of twenty-eight pupils is the complete group and every child joins either the choir or the orchestra, never both, how do the two club sizes relate to the class total?"
+ },
+ {
+  "term": "part-whole-relationship",
+  "kind": "target",
+  "belongs_to": "part-whole-relationship",
+  "text": "During a science sorting activity, Mr Davies specifies that the tray of thirty-two shells is the complete collection and guides pupils to divide them into three disjoint piles whose combined count restores the full tray."
+ },
+ {
+  "term": "part-whole-relationship",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "While sorting playground equipment into balls and red items, Sam places a red football into both hoops, causing his combined count to exceed the actual number of objects."
+ },
+ {
+  "term": "number-pyramid",
+  "kind": "target",
+  "belongs_to": "number-pyramid",
+  "text": "Fill in the empty boxes of this stacked triangle of bricks, working upwards so that each box holds the sum of the two adjacent boxes resting directly beneath it."
+ },
+ {
+  "term": "number-pyramid",
+  "kind": "target",
+  "belongs_to": "number-pyramid",
+  "text": "Year 5 learners complete tiered triangular grids by moving from the bottom row towards the apex, multiplying each pair of side-by-side entries to determine the cell sitting above them."
+ },
+ {
+  "term": "number-pyramid",
+  "kind": "target",
+  "belongs_to": "number-pyramid",
+  "text": "In this four-row triangular wall of boxes where every higher entry is formed by adding the two adjoining entries below it, how can you work downwards to uncover a missing brick in the base row?"
+ },
+ {
+  "term": "number-pyramid",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Arrange the counting numbers 1 to 10 in a triangle with one entry on the top row, two on the second, three on the third and four on the fourth, simply listing them in order from left to right without any rule linking one row to the next."
+ }
+]

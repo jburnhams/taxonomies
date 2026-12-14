@@ -27,6 +27,19 @@ def run_agy(prompt, cwd, model_key):
         raise RuntimeError(f"agy failed (exit {res.returncode}): {(res.stderr or res.stdout)[:300]}")
     return res.stdout.strip(), AGY_MODELS[model_key], res.stdout + "\n--stderr--\n" + res.stderr
 
+def run_free(prompt):
+    """strata-models' free group through its chat endpoint (the service picks the model; it is recorded)."""
+    import urllib.request
+    body = json.dumps({"model": "free", "messages": [{"role": "user", "content": prompt}], "max_tokens": 8192}).encode()
+    req = urllib.request.Request("http://127.0.0.1:8366/v1/chat/completions", data=body, method="POST",
+                                 headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=rr.TIMEOUT_S) as resp:
+        raw = resp.read().decode()
+    d = json.loads(raw)
+    txt = (d.get("choices") or [{}])[0].get("message", {}).get("content")
+    if not txt or not txt.strip(): raise RuntimeError("empty answer: " + raw[:200])
+    return txt.strip(), "strata-models free group: " + d.get("strata", {}).get("model", d.get("model", "?")), raw
+
 def call(reader, prompt, attempts=3):
     """reader: claude | claude-opus | openai | carbon | neon. Returns (answer, record_fields)."""
     last = None
@@ -40,17 +53,19 @@ def call(reader, prompt, attempts=3):
                     ans, model, raw = rr.run_claude(prompt, cwd, "claude-opus-5-5", None); tool = "claude"; fam = "claude"
                 elif reader == "openai":
                     ans, model, raw = rr.run_codex(prompt, cwd, None, None); tool = "codex"; fam = "openai"
+                elif reader == "free":
+                    ans, model, raw = run_free(prompt); tool = "strata-models"; fam = "other-free"
                 else:
                     ans, model, raw = run_agy(prompt, cwd, reader); tool = "agy"; fam = "gemini"
-            rec = {"family": fam, "route": "cli", "tool": tool, "tool_version": version(tool), "model": model,
-                   "effort": "High (set in model name)" if tool == "agy" else "unset (CLI default)",
+            rec = {"family": fam, "route": "api (strata-models chat)" if tool == "strata-models" else "cli", "tool": tool, "tool_version": "n/a" if tool == "strata-models" else version(tool), "model": model,
+                   "effort": "High (set in model name)" if tool == "agy" else ("service default" if tool == "strata-models" else "unset (CLI default)"),
                    "date_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
-                   "isolation": {"empty_cwd": True, "tools_off": tool == "claude", "read_only": True,
-                                 "user_settings_and_memory": {"claude": "not loaded (--setting-sources '')",
+                   "isolation": {"empty_cwd": True, "tools_off": tool in ("claude", "strata-models"), "read_only": True,
+                                 "user_settings_and_memory": {"strata-models": "none: an API call with the prompt only", "claude": "not loaded (--setting-sources '')",
                                     "codex": "user config ignored; ~/.codex/AGENTS.md still loaded",
                                     "agy": "not switched off (agy has no such flag); --sandbox, new empty directory"}[tool]},
                    "system_prompt_caveat": rr.SYSTEM_PROMPT_CAVEAT,
-                   "deviations": [] if tool == "claude" else (
+                   "deviations": [] if tool in ("claude", "strata-models") else (
                         ["tools_off: codex exec has no tools-off switch; read-only sandbox in an empty directory instead",
                          "user_settings_and_memory: ~/.codex/AGENTS.md is still loaded"] if tool == "codex" else
                         ["tools_off: agy has no tools-off switch; --sandbox in a new empty directory instead",

@@ -1,0 +1,22 @@
+{
+  "family": "other-free",
+  "route": "api (strata-models chat)",
+  "tool": "strata-models",
+  "tool_version": "n/a",
+  "model": "strata-models free group: muse-ember-1.1-free-opencode-api",
+  "effort": "service default",
+  "date_utc": "2026-12-14T12:17Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "none: an API call with the prompt only"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [],
+  "prompt_sha256": "55da9bfe75473af64a0e0987aa5963aa3930afbe74f0e386262a8487742cc151",
+  "prompt_file": "free.prompt.md",
+  "answer_file": "free.answer.md",
+  "answer_sha256": "e9de38d04db9e7d1ed5b97ad0a8ede1fe2349c809b2b4c4befece5a126cab3ed",
+  "raw_file": "free.raw.txt"
+}

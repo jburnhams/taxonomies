@@ -1,0 +1,2536 @@
+{
+ "parameter-scale": {
+  "claude": {
+   "score": "missed",
+   "why": "Describes measurement scale for model parameters, not ordered skill values tied to sub-levels."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Captures ordered exercise values controlling difficulty, but misses sub-level ties; framed as difficulty."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Describes app difficulty/pacing adjustment, which key idea explicitly excludes."
+  }
+ },
+ "skill-graph": {
+  "neon": {
+   "score": "clear",
+   "why": "Skills as nodes with typed relations, used to determine what learner can learn next."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Skills network with relationship edges used to decide next skill; levels implicit."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Captures network and prerequisites; misses typed relations and progression levels."
+  }
+ },
+ "phoneme": {
+  "claude": {
+   "score": "clear",
+   "why": "Smallest sound unit distinguishing words; examples are sounds, not letters."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Smallest sound unit distinguishing words, matches key idea."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Speech-sound unit, but omits distinguishing words and not-a-letter contrast."
+  }
+ },
+ "grapheme": {
+  "claude": {
+   "score": "clear",
+   "why": "Letter or letter combination representing a phoneme."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Letter or combination representing a distinct sound/phoneme."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Letter(s) unit of writing, but misses link to representing one phoneme."
+  }
+ },
+ "digraph": {
+  "neon": {
+   "score": "partial",
+   "why": "Correct phonics sense given, but hedges with unrelated directed-graph alternative."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Pair of letters representing a single sound."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Two letters making a single sound, with examples."
+  }
+ },
+ "syllable": {
+  "claude": {
+   "score": "clear",
+   "why": "Spoken unit built around a vowel with optional consonants."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Unit of pronunciation containing a vowel sound."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Word part with a single vowel sound."
+  }
+ },
+ "letter-name": {
+  "neon": {
+   "score": "clear",
+   "why": "Spoken name of letter, explicitly distinguished from its sound."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Spoken letter name, distinct from the sound it makes."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Saying the letter's name, e.g. B as bee."
+  }
+ },
+ "alphabetical-order": {
+  "neon": {
+   "score": "clear",
+   "why": "A-to-Z sequence used for sorting and dictionary use."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Alphabet sequence used to arrange words, sort, look things up."
+  },
+  "free": {
+   "score": "partial",
+   "why": "A–Z sequence for locating, but applied to curriculum topics rather than letters/words."
+  }
+ },
+ "print-concepts": {
+  "neon": {
+   "score": "clear",
+   "why": "How print works: direction, words, book handling; foundational early literacy."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Print conventions before decoding words; direction, spaces, pages."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Covers how print works: direction, words vs letters, book handling."
+  }
+ },
+ "compound-word": {
+  "neon": {
+   "score": "clear",
+   "why": "Word formed by combining independent words."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Word formed by combining independent words."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Word formed by combining existing words, with examples."
+  }
+ },
+ "antonym": {
+  "claude": {
+   "score": "clear",
+   "why": "Word meaning the opposite of another."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Opposite-meaning word; extra taxonomy speculation doesn't contradict."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Word with opposite meaning."
+  }
+ },
+ "exception-word": {
+  "claude": {
+   "score": "clear",
+   "why": "Doesn't follow phonics rules taught so far; must be memorized."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Irregular against standard rules generally, not relative to correspondences taught so far."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Irregular spelling idea, but rules framed as absolute, not taught-so-far."
+  }
+ },
+ "blending": {
+  "claude": {
+   "score": "clear",
+   "why": "Identifies phoneme blending into a word as most likely sense"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Leads with combining phonemes to pronounce a word; extra sense secondary"
+  },
+  "free": {
+   "score": "missed",
+   "why": "Describes blended learning, not joining phonemes into a word."
+  }
+ },
+ "segmenting": {
+  "neon": {
+   "score": "missed",
+   "why": "Chunking lesson content, not splitting words into phonemes"
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Content chunking or learner grouping, not phoneme segmentation"
+  },
+  "free": {
+   "score": "missed",
+   "why": "Describes splitting curriculum or learners, not word into phonemes."
+  }
+ },
+ "sound-position": {
+  "neon": {
+   "score": "clear",
+   "why": "Beginning, middle, end position of phoneme in word"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Initial, medial, final location of sound in word"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Phoneme position beginning, middle or end matches key idea."
+  }
+ },
+ "alternative-spelling": {
+  "claude": {
+   "score": "missed",
+   "why": "Variant word spellings like color/colour, not graphemes for one sound"
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Mentions letter patterns for same sound, but leads with variant word spellings"
+  },
+  "free": {
+   "score": "missed",
+   "why": "Regional word spelling variants, not multiple graphemes for one sound."
+  }
+ },
+ "alternative-pronunciation": {
+  "claude": {
+   "score": "missed",
+   "why": "Regional pronunciation variants of words, not one grapheme several sounds"
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Accent variants of words, not grapheme representing different sounds"
+  },
+  "free": {
+   "score": "partial",
+   "why": "Word-level variant pronunciation, not one grapheme representing different sounds."
+  }
+ },
+ "rhyme": {
+  "neon": {
+   "score": "clear",
+   "why": "Words with same ending sounds"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Words ending with same sound, e.g. cat/hat"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Matching ending sounds of words captures the key idea."
+  }
+ },
+ "alliteration": {
+  "claude": {
+   "score": "clear",
+   "why": "Repeated initial sound in nearby words"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Words sharing same initial sound"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Same initial sound in nearby words matches key idea."
+  }
+ },
+ "repeating-pattern": {
+  "neon": {
+   "score": "clear",
+   "why": "Sequence of elements recurring in regular cycle, ABAB"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Includes growing number rule 2-4-6-8, broader than repeating unit"
+  },
+  "free": {
+   "score": "partial",
+   "why": "Repeating sequence idea present but shifted to curriculum review cycles."
+  }
+ },
+ "sorting": {
+  "claude": {
+   "score": "partial",
+   "why": "Grouping by attributes, but also includes ordering, blurring with seriation"
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Classifying plus ordering and sequencing; broader than grouping by attribute"
+  },
+  "free": {
+   "score": "partial",
+   "why": "Includes grouping by attribute but also ordering by size, which is excluded."
+  }
+ },
+ "seriation": {
+  "claude": {
+   "score": "clear",
+   "why": "Ordering items by attribute like size, smallest to largest"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Ordering along a dimension such as size or length"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Ordering items by a measurable attribute matches key idea."
+  }
+ },
+ "hundred-square": {
+  "neon": {
+   "score": "clear",
+   "why": "10×10 grid of numbers 1 to 100"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "10×10 grid of numbers 1 to 100"
+  },
+  "free": {
+   "score": "clear",
+   "why": "10×10 grid numbered 1 to 100 matches key idea."
+  }
+ },
+ "pictogram": {
+  "neon": {
+   "score": "partial",
+   "why": "Mainly icon symbol; mentions picture chart only as one possibility"
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Icon representing a concept, not a data chart"
+  },
+  "free": {
+   "score": "partial",
+   "why": "Picture symbol for a word, not a chart of quantities."
+  }
+ },
+ "tally": {
+  "claude": {
+   "score": "partial",
+   "why": "Running count of results; no marks-per-item or grouping of five."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Mentions tally marks as secondary sense; primary is running total."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Counting with marks, but omits the five-bar grouping."
+  }
+ },
+ "array": {
+  "neon": {
+   "score": "clear",
+   "why": "Equal rows and columns modelling multiplication, primary sense."
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Ordered collection of items or data structure, not multiplication arrangement."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Programming data structure sense, not rows/columns for multiplication."
+  }
+ },
+ "subitising": {
+  "claude": {
+   "score": "clear",
+   "why": "Instant recognition of small quantities without counting."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Instant recognition without counting; extra conceptual subitising detail consistent."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Instantly recognising small set quantity without counting."
+  }
+ },
+ "cardinality": {
+  "claude": {
+   "score": "partial",
+   "why": "Number of items in a set; lacks last-number-counted principle."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Key idea only as secondary alternative; primary is relationship multiplicity."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Set size sense, missing last-number-counted principle."
+  }
+ },
+ "ordinal-number": {
+  "claude": {
+   "score": "clear",
+   "why": "Position in sequence, not quantity, with first/second examples."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Position or rank rather than quantity."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Position in order, first, second, third."
+  }
+ },
+ "place-value": {
+  "neon": {
+   "score": "clear",
+   "why": "Digit value depends on position: ones, tens, hundreds."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Digit value depends on position, with 352 example."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Digit value depends on position; ones, tens, hundreds."
+  }
+ },
+ "number-bond": {
+  "claude": {
+   "score": "clear",
+   "why": "Number split into two parts adding to whole."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Pair of numbers combining to make a total."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Pair of numbers adding to a total."
+  }
+ },
+ "bar-model": {
+  "claude": {
+   "score": "partial",
+   "why": "Bars for quantities and part-whole; lacks whole-above-parts structure explicitly."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Bars showing part-whole relations; whole-bar-above-parts layout not specified."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Bar diagram for quantities, lacks whole-above-parts structure."
+  }
+ },
+ "pre-writing": {
+  "claude": {
+   "score": "partial",
+   "why": "Primary sense is brainstorming stage; motor skills only secondary."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Primary sense is planning stage; fine-motor mark-making secondary."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Includes strokes and motor control but adds planning ideas sense."
+  }
+ },
+ "letter-formation": {
+  "neon": {
+   "score": "clear",
+   "why": "Correct letters with starting points, stroke order, direction."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Correct shape, stroke order and direction for each letter."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Correctly writing letters with shapes and stroke order."
+  }
+ },
+ "homophone": {
+  "claude": {
+   "score": "clear",
+   "why": "Sounds same, differs in spelling and meaning."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Pronounced same, different meaning and spelling."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Same sound, different meaning and spelling."
+  }
+ },
+ "contraction": {
+  "neon": {
+   "score": "clear",
+   "why": "Shortened word combinations with apostrophe, primary sense."
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Primary sense is scope reduction; grammatical contraction only secondary."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Shortened form with apostrophe for omitted letters."
+  }
+ },
+ "affix": {
+  "claude": {
+   "score": "clear",
+   "why": "Prefix or suffix attached to root to change meaning or function."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Prefix/suffix attached to root changing meaning or form; matches."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Matches: prefix/suffix added to root to change meaning or function."
+  }
+ },
+ "high-frequency-word": {
+  "neon": {
+   "score": "clear",
+   "why": "Very common word in texts, taught early; matches key idea."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Word appearing very often in text, prioritized in early reading."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Very common word prioritized in reading; matches key idea."
+  }
+ },
+ "decoding": {
+  "claude": {
+   "score": "clear",
+   "why": "Translating letters to sounds, blending to read unfamiliar words."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Letters to sounds and blending to read words; matches."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Converting letters to sounds to read words; blending implied."
+  }
+ },
+ "phonics": {
+  "neon": {
+   "score": "clear",
+   "why": "Teaching reading and spelling via letter-sound relationships and sounding out."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Teaching reading through letter-sound links and blending; matches."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Teaching letter-sound relationships for decoding; matches key idea."
+  }
+ },
+ "grapheme-phoneme-correspondence": {
+  "claude": {
+   "score": "clear",
+   "why": "Relationship between letters and the sounds they represent."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Mapping written letters to spoken sounds; matches key idea."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Mapping between letters and sounds they represent."
+  }
+ },
+ "rime": {
+  "claude": {
+   "score": "clear",
+   "why": "Syllable part from vowel onward, e.g. -at in cat."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Vowel sound plus following consonants, e.g. -at; matches."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Vowel onward in syllable, with correct -at example."
+  }
+ },
+ "pulse": {
+  "claude": {
+   "score": "missed",
+   "why": "Describes a learner check-in, not musical steady beat."
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Engagement snapshot, unrelated to the underlying musical beat."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Describes learner check-in metric, not musical steady beat."
+  }
+ },
+ "pitch": {
+  "claude": {
+   "score": "clear",
+   "why": "Primary sense is how high or low a sound is."
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Persuasive presentation or difficulty level, not sound height."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Sales/presentation pitch, not highness or lowness of sound."
+  }
+ },
+ "dynamics": {
+  "claude": {
+   "score": "missed",
+   "why": "Learner change over time, not musical loudness."
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Learning evolution over time, unrelated to musical volume."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Physics sense of forces and motion, not musical loudness."
+  }
+ },
+ "carnivore": {
+  "neon": {
+   "score": "clear",
+   "why": "Primary sense: meat-eating animals in food webs."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Animals eating mainly meat, contrasted with herbivore/omnivore."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Metaphorical learner profile, not meat-eating animal."
+  }
+ },
+ "herbivore": {
+  "neon": {
+   "score": "clear",
+   "why": "Primary sense: animals that eat only plants."
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Favors metaphorical learner sense; literal plant-eater only as alternative."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Animal that eats only plants; exact match."
+  }
+ },
+ "omnivore": {
+  "neon": {
+   "score": "missed",
+   "why": "Learner archetype with broad interests, not animal diet."
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Learner consuming varied content, not plant-and-animal eater."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Metaphorical broad learner, not animal eating plants and animals."
+  }
+ },
+ "vertebrate": {
+  "neon": {
+   "score": "partial",
+   "why": "Primary sense metaphorical; literal backbone-animal meaning only as alternative."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Animals with backbones, as curriculum topic."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Metaphorical curriculum backbone, not an animal with a backbone."
+  }
+ },
+ "deciduous": {
+  "claude": {
+   "score": "partial",
+   "why": "Primary sense metaphorical; literal leaf-shedding trees only as alternative."
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Only metaphorical temporary content; no tree losing leaves."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Metaphor for temporary learning content, not trees shedding leaves."
+  }
+ },
+ "evergreen": {
+  "neon": {
+   "score": "missed",
+   "why": "Long-lasting content; no tree keeping leaves year-round."
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Content staying relevant; not about trees or leaves."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Figurative lasting content, not plants keeping leaves year-round."
+  }
+ },
+ "equator": {
+  "neon": {
+   "score": "missed",
+   "why": "Score-equating tool; midpoint alternative is metaphorical, not Earth's line."
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Balancing/normalizing mechanism; not Earth's middle line."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Imaginary line around Earth's middle dividing hemispheres."
+  }
+ },
+ "continent": {
+  "claude": {
+   "score": "clear",
+   "why": "Large world landmasses like Africa, Asia, Europe."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Broad geographical region; vague, not specifically large landmasses."
+  },
+  "free": {
+   "score": "clear",
+   "why": "One of seven major landmasses, with correct examples."
+  }
+ },
+ "ocean": {
+  "claude": {
+   "score": "partial",
+   "why": "Primarily Big Five; oceans topic only as alternative."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Primarily Big Five; literal oceans only as alternative."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Ocean as topic; lacks five largest salt-water bodies distinction."
+  }
+ },
+ "primary-colour": {
+  "claude": {
+   "score": "clear",
+   "why": "Can't be mixed from others; mixes to make others."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Cannot be created by mixing; omits mixing to make others."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Basic building-block colours; omits that they cannot be mixed."
+  }
+ },
+ "secondary-colour": {
+  "claude": {
+   "score": "clear",
+   "why": "Colour made by mixing two primaries."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Colour from mixing two primaries; UI sense secondary alternative."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Colour made by mixing two primaries, correct examples."
+  }
+ },
+ "line-of-symmetry": {
+  "neon": {
+   "score": "clear",
+   "why": "Line dividing shape into mirror-image halves; reflectional."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Line dividing shape into mirror-image halves."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Line dividing figure into mirror-image halves."
+  }
+ },
+ "shape-edge": {
+  "neon": {
+   "score": "clear",
+   "why": "2D boundary sides or where two 3D faces meet."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Boundary segment; for solids where two faces meet."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Side of shape where faces meet."
+  }
+ },
+ "vertex": {
+  "claude": {
+   "score": "missed",
+   "why": "Graph node for skills, not corner of a shape."
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Knowledge-graph node, not a shape's corner point."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Point where edges meet forming a corner."
+  }
+ },
+ "face": {
+  "claude": {
+   "score": "missed",
+   "why": "Flashcard side, not surface of a 3-D shape."
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Flashcard side or in-person instruction; not shape surface."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Interface of app, not surface of a 3-D shape."
+  }
+ },
+ "capacity": {
+  "claude": {
+   "score": "partial",
+   "why": "partial"
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Learner ability or bandwidth, not container volume"
+  },
+  "free": {
+   "score": "missed",
+   "why": "Describes learner workload, not container volume."
+  }
+ },
+ "programmable-toy": {
+  "claude": {
+   "score": "clear",
+   "why": "Toy children program to follow sequences of commands"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Toy learners code to follow instructions; matches stored command sequence"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Toy given step-by-step instructions it executes; matches key idea."
+  }
+ },
+ "consonant-cluster": {
+  "claude": {
+   "score": "clear",
+   "why": "Adjacent consonant sounds without vowel, examples correct"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Consecutive consonant sounds pronounced together; matches key idea"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Adjacent consonant sounds pronounced together, with valid example."
+  }
+ },
+ "equals-sign": {
+  "neon": {
+   "score": "clear",
+   "why": "Equivalence relation, not operational cue to compute"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Both sides same value, not answer comes next"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Symbol showing two values are equal; same-value meaning."
+  }
+ },
+ "food-chain-role": {
+  "neon": {
+   "score": "clear",
+   "why": "Organism's position in food chain: producer, consumer, decomposer"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Part organism plays in food chain with role examples"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Organism's position in food chain, e.g. producer, consumer."
+  }
+ },
+ "loop": {
+  "neon": {
+   "score": "missed",
+   "why": "Pedagogical practice cycle, not repeating instructions in code"
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Learning feedback cycle, not programming repetition construct"
+  },
+  "free": {
+   "score": "missed",
+   "why": "Learning cycle, not repeated instructions in a program."
+  }
+ },
+ "branching": {
+  "claude": {
+   "score": "partial",
+   "why": "Conditional paths idea, but about learning routes, not instructions"
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Condition-based routing of learners, not program instructions"
+  },
+  "free": {
+   "score": "partial",
+   "why": "Condition-dependent divergence, but in learning paths rather than instructions."
+  }
+ },
+ "factor": {
+  "neon": {
+   "score": "missed",
+   "why": "Influencing variable, not a number dividing exactly"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Mentions multiplication concept only as secondary alternative"
+  },
+  "free": {
+   "score": "missed",
+   "why": "Influencing variable, not a number dividing a product."
+  }
+ },
+ "multiple": {
+  "neon": {
+   "score": "missed",
+   "why": "Multiple-choice or multi-element, not product of integers"
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Multiple-choice question type, not arithmetic multiple"
+  },
+  "free": {
+   "score": "missed",
+   "why": "Multiple-choice questions, not a number times an integer."
+  }
+ },
+ "fraction": {
+  "claude": {
+   "score": "clear",
+   "why": "Numbers representing parts of a whole, like 1/2"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Parts of whole as numerator over denominator"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Part of a whole with numerator over denominator."
+  }
+ },
+ "negative-number": {
+  "claude": {
+   "score": "clear",
+   "why": "Number less than zero, with minus sign"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Numbers with values less than zero"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Number less than zero."
+  }
+ },
+ "median": {
+  "neon": {
+   "score": "clear",
+   "why": "Middle value of an ordered dataset"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Middle value splitting set in half"
+  },
+  "free": {
+   "score": "partial",
+   "why": "Middle idea present but applied to skill tiers, conflates with average."
+  }
+ },
+ "number-sequence": {
+  "claude": {
+   "score": "clear",
+   "why": "Ordered list of numbers with patterns; skill framing adds context"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Ordered list of numbers; rule emphasis is compatible extra detail"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Ordered list of numbers; pattern detail is extra, not contradictory."
+  }
+ },
+ "expanded-form": {
+  "neon": {
+   "score": "clear",
+   "why": "Sum of place values of digits, with example"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Sum of place-value parts, matching key idea"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Sum of place values with matching example."
+  }
+ },
+ "ten-frame": {
+  "claude": {
+   "score": "clear",
+   "why": "2×5 grid with counters representing quantities"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "2-by-5 grid with counters for quantities"
+  },
+  "free": {
+   "score": "clear",
+   "why": "2-by-5 grid with dots representing quantities."
+  }
+ },
+ "addition": {
+  "neon": {
+   "score": "clear",
+   "why": "Combining quantities to find total sum"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Combining quantities to find a sum"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Combining numbers to find total matches sum."
+  }
+ },
+ "area": {
+  "claude": {
+   "score": "missed",
+   "why": "Curriculum subject domain, not surface measure"
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Subject domain grouping, not amount of surface"
+  },
+  "free": {
+   "score": "missed",
+   "why": "Interprets as subject domain, not surface measure."
+  }
+ },
+ "bar-chart": {
+  "neon": {
+   "score": "clear",
+   "why": "Bars comparing quantities; length on scale implied"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Rectangular bars of varying lengths compare quantities"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Bars of varying lengths representing values."
+  }
+ },
+ "block-diagram": {
+  "neon": {
+   "score": "missed",
+   "why": "Systems schematic with connected boxes, not stacked count blocks"
+  },
+  "claude": {
+   "score": "missed",
+   "why": "System flow diagram, not blocks stacked per item"
+  },
+  "free": {
+   "score": "missed",
+   "why": "Describes system flow diagram, not stacked blocks for counts."
+  }
+ },
+ "pair-of-brackets": {
+  "neon": {
+   "score": "clear",
+   "why": "Matched grouping symbols enclosing expression, order of operations"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Matched bracket symbols for grouping and order of operations"
+  },
+  "free": {
+   "score": "partial",
+   "why": "Grouping symbols noted, but lacks treating-together-or-first sense in expressions."
+  }
+ },
+ "calendar": {
+  "neon": {
+   "score": "partial",
+   "why": "Mainly study schedule; alternative mentions dates, weeks, months"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Course schedule sense; shifted from date-organising system"
+  },
+  "free": {
+   "score": "partial",
+   "why": "Schedule of lessons; shifted from system organising days, months, years."
+  }
+ },
+ "categorical-data": {
+  "claude": {
+   "score": "clear",
+   "why": "Data as distinct group labels rather than measurements"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Qualitative categories rather than numerical measurements"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Data in categories rather than measurements."
+  }
+ },
+ "certainty": {
+  "neon": {
+   "score": "missed",
+   "why": "Confidence in mastery estimate, not sure-to-happen event"
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Learner or system confidence, not probability certainty"
+  },
+  "free": {
+   "score": "missed",
+   "why": "Confidence level, not event sure to happen."
+  }
+ },
+ "change-in-money": {
+  "claude": {
+   "score": "clear",
+   "why": "Money returned after purchase, amount paid minus cost"
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Mainly increase/decrease of money; change returned only one example"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Money returned when payment exceeds price."
+  }
+ },
+ "chronological-order": {
+  "claude": {
+   "score": "clear",
+   "why": "Arranging events in time sequence, earliest to latest."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Placing events in temporal sequence; matches key idea."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Arranging events in time sequence, earliest to latest."
+  }
+ },
+ "coin": {
+  "neon": {
+   "score": "partial",
+   "why": "Virtual reward currency; shifted sense, not physical money."
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Virtual reward token; related but not a physical coin."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Virtual reward currency; shifted from physical money with set value."
+  }
+ },
+ "commutativity": {
+  "neon": {
+   "score": "clear",
+   "why": "Order of operands doesn't change result; matches key idea."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Swapping operands leaves result unchanged; correct."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Swapping operand order leaves result unchanged."
+  }
+ },
+ "concave-polygon": {
+  "neon": {
+   "score": "clear",
+   "why": "Interior angle over 180 degrees, inward dent; correct."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Angle over 180°, dent; matches key idea."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Interior angle over 180 degrees, dented inward."
+  }
+ },
+ "congruence": {
+  "claude": {
+   "score": "missed",
+   "why": "Instructional alignment, not identical shape and size."
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Alignment of learning elements; different meaning."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Curriculum alignment sense, not identical shape and size."
+  }
+ },
+ "conservation-of-number": {
+  "neon": {
+   "score": "clear",
+   "why": "Quantity unchanged by rearrangement; matches key idea."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Quantity stays same regardless of arrangement; correct."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Number unchanged when objects are rearranged."
+  }
+ },
+ "convex-polygon": {
+  "neon": {
+   "score": "clear",
+   "why": "All angles under 180°, no inward sides; conveys idea."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Segment between points stays inside; matches key idea."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Angles under 180; segment between points stays inside."
+  }
+ },
+ "coordinate": {
+  "neon": {
+   "score": "partial",
+   "why": "Position along dimensions, but in curriculum space, not numeric axis."
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Position in skill map; shifted sense, not numeric axis value."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Describes locating a point, not a number along one axis."
+  }
+ },
+ "counting": {
+  "claude": {
+   "score": "clear",
+   "why": "Number words in sequence matched one-to-one to find how many."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Reciting numbers, one-to-one correspondence to find quantity."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Reciting numbers and enumerating objects to find how many."
+  }
+ },
+ "data-table": {
+  "neon": {
+   "score": "clear",
+   "why": "Information organized in rows and columns; correct."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Rows and columns representation of data; matches."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Organized grid of rows and columns presenting data."
+  }
+ },
+ "decimal-notation": {
+  "neon": {
+   "score": "clear",
+   "why": "Base-10 with decimal point, tenths and hundredths."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Base-10 place value with decimal point; correct."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Base-ten digits with decimal point for fractional values."
+  }
+ },
+ "denominator": {
+  "claude": {
+   "score": "clear",
+   "why": "Primary guess is fraction bottom, parts of whole."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Leads with baseline total; fraction sense only as alternative."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Bottom number giving equal parts of the whole."
+  }
+ },
+ "direction": {
+  "neon": {
+   "score": "partial",
+   "why": "Mainly learning trajectory; mentions orientation/which way only as secondary sense."
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Guidance or instructions sense, not physical orientation of movement."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Learning pathway sense, not physical orientation or way of movement"
+  }
+ },
+ "division": {
+  "neon": {
+   "score": "clear",
+   "why": "Splitting quantity into equal parts; how many times one fits another."
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Names dividing arithmetic but omits equal groups/inverse of multiplication idea."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Splitting into equal groups; matches key idea"
+  }
+ },
+ "double": {
+  "neon": {
+   "score": "clear",
+   "why": "Includes multiplying a number by two as primary sense."
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Repetition or double-weighted points, not twice a quantity."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Mentions twice, but applied to learning/lessons, not number times two"
+  }
+ },
+ "duration": {
+  "neon": {
+   "score": "clear",
+   "why": "Amount of time required; length of time, not a point."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Length of time an activity takes."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Length of time, but narrowed to lessons and activities"
+  }
+ },
+ "enlargement": {
+  "neon": {
+   "score": "clear",
+   "why": "Scaling shape proportionally from centre by scale factor."
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Broadening curriculum scope, not geometric scaling transformation."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Scaling a shape by scale factor matches transformation"
+  }
+ },
+ "equal-grouping": {
+  "neon": {
+   "score": "clear",
+   "why": "Partitioning quantity into same-size groups."
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Includes equal-size grouping but leads with grouping learners, balanced ability."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Groups of same size; extra context consistent"
+  }
+ },
+ "equation": {
+  "claude": {
+   "score": "clear",
+   "why": "Statement that two expressions are equal."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Statement asserting equality of two expressions."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Statement that two expressions are equal"
+  }
+ },
+ "equivalent-fraction": {
+  "neon": {
+   "score": "clear",
+   "why": "Different fractions representing same value, e.g. 1/2 and 2/4."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Fraction with same value, different numerator and denominator."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Same value, different fraction, with correct example"
+  }
+ },
+ "even-number": {
+  "claude": {
+   "score": "clear",
+   "why": "Integer divisible by 2 with no remainder."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Integers divisible by two with no remainder."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Integer divisible by two without remainder"
+  }
+ },
+ "grid": {
+  "neon": {
+   "score": "partial",
+   "why": "Matrix/table mapping relationships; layout sense, no intersecting lines geometry."
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Rows-and-columns tabular layout; related but organizational table sense."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Rows and columns structure, but shifted to curriculum organisation matrix"
+  }
+ },
+ "half-turn": {
+  "claude": {
+   "score": "clear",
+   "why": "180-degree rotation, facing opposite direction."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "180-degree rotation as primary sense."
+  },
+  "free": {
+   "score": "clear",
+   "why": "180-degree rotation matches key idea"
+  }
+ },
+ "inequality": {
+  "claude": {
+   "score": "clear",
+   "why": "Comparing quantities with <, >, ≤, ≥ as primary meaning."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Leads with educational disparity; math sense only secondary."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Statement comparing unequal quantities with symbols"
+  }
+ },
+ "inverse-operation": {
+  "claude": {
+   "score": "clear",
+   "why": "Undoes another operation, with subtraction/addition example."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Reverses or undoes another operation; matching example."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Describes one operation reversing another with correct examples."
+  }
+ },
+ "lateral-direction": {
+  "neon": {
+   "score": "missed",
+   "why": "Sideways curriculum movement, not left/right relative to observer."
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Breadth learning path, not left/right spatial direction."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Interprets as sideways curriculum movement, not left/right spatial direction."
+  }
+ },
+ "length": {
+  "claude": {
+   "score": "missed",
+   "why": "Duration or content size of learning unit, not spatial extent."
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Duration or size of activity, not measure along a line."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Duration or extent of curriculum, not linear measure of an object."
+  }
+ },
+ "mass": {
+  "neon": {
+   "score": "clear",
+   "why": "Amount of matter in an object, as primary sense."
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Mastery score acronym; unrelated to amount of matter."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Amount of matter in an object, matches key idea."
+  }
+ },
+ "measurement": {
+  "claude": {
+   "score": "partial",
+   "why": "Primarily assessment; measuring quantities only secondary, no unit comparison."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Primarily learner assessment; physical quantities secondary, no standard unit."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Educational assessment sense, not quantifying size against a standard unit."
+  }
+ },
+ "millimetre": {
+  "claude": {
+   "score": "clear",
+   "why": "Exactly one thousandth of a metre, unit of length."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Metric length unit, but no thousandth-of-metre definition."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Exactly one-thousandth of a metre, unit of length."
+  }
+ },
+ "monetary-value": {
+  "claude": {
+   "score": "clear",
+   "why": "What things are worth in currency terms."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Worth of currency and prices; extra sense doesn't contradict."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Amount of money something is worth."
+  }
+ },
+ "multiplication": {
+  "claude": {
+   "score": "partial",
+   "why": "Multiplying numbers, but no factors/product or equal groups idea."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Arithmetic operation including repeated addition concept."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Mentions repeated addition but lacks factors/product idea; fairly close."
+  }
+ },
+ "multiplication-table": {
+  "claude": {
+   "score": "clear",
+   "why": "Grid or chart listing products of number pairs."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Reference grid of products of pairs of whole numbers."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Chart of products of number pairs, matches."
+  }
+ },
+ "number-word": {
+  "neon": {
+   "score": "clear",
+   "why": "Spoken or written word naming a number, e.g. seven."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Written or spoken word form of a number."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Word naming a number, contrasted with numerals."
+  }
+ },
+ "numeral": {
+  "neon": {
+   "score": "clear",
+   "why": "Written symbol representing a number."
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Symbol for a number, but wrongly includes words like 'seven'."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Number symbol; extra learning detail doesn't contradict."
+  }
+ },
+ "numerator": {
+  "neon": {
+   "score": "clear",
+   "why": "Top number of fraction counting parts considered."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Top number of fraction, how many parts counted."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Top number of fraction showing parts considered."
+  }
+ },
+ "numerical-order": {
+  "neon": {
+   "score": "clear",
+   "why": "Arranging numbers by value, least to greatest or reverse."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Ordering numbers smallest to largest or reverse by value."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Arranging numbers in sequence by size, ascending or descending."
+  }
+ },
+ "odd-number": {
+  "claude": {
+   "score": "clear",
+   "why": "Integer not divisible by 2, remainder 1."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Integers not evenly divisible by two."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Whole number not divisible by 2, matching key idea."
+  }
+ },
+ "one-to-one-correspondence": {
+  "claude": {
+   "score": "clear",
+   "why": "Matching each object with exactly one in another set."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Pairing each element with exactly one element in another set."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Matching each item to exactly one item in another set."
+  }
+ },
+ "part-whole-relationship": {
+  "neon": {
+   "score": "partial",
+   "why": "Component-of-whole relation, but shifted to curriculum structure only."
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Component-of-larger-whole link, applied narrowly to curriculum hierarchy."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Component-of-larger idea, but shifted to curriculum/skill context."
+  }
+ },
+ "perimeter": {
+  "neon": {
+   "score": "missed",
+   "why": "Primarily mastery frontier; geometry sense only a minor alternative."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Total distance around outside of a shape."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Total boundary length around a 2D shape."
+  }
+ },
+ "pie-chart": {
+  "claude": {
+   "score": "clear",
+   "why": "Circular graph with slices proportional to parts of whole."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Circular visualization showing parts of a whole."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Circular graph with slices showing proportions of a whole."
+  }
+ },
+ "position": {
+  "claude": {
+   "score": "partial",
+   "why": "Location concept shifted to learner's place in curriculum."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Relative placement idea, but shifted to curriculum progression."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Stance or viewpoint, not spatial location."
+  }
+ },
+ "prime-factor": {
+  "claude": {
+   "score": "clear",
+   "why": "Prime number dividing a given integer evenly."
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Indivisible building-block skill or key variable; not math sense."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Divisor that is prime; extra curriculum framing doesn't contradict."
+  }
+ },
+ "probability": {
+  "claude": {
+   "score": "partial",
+   "why": "Likelihood of events, lacks numerical 0-to-1 measure."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Study of chance and likelihood; no numeric 0-1 scale."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Likelihood of events, but lacks numerical 0-to-1 measure."
+  }
+ },
+ "quantity": {
+  "neon": {
+   "score": "clear",
+   "why": "Amounts, counting, measurement concept."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "How many or how much; comparing and measuring amounts."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Amount or number, but narrowed to lessons/questions covered."
+  }
+ },
+ "quarter-turn": {
+  "claude": {
+   "score": "clear",
+   "why": "Rotation of 90 degrees, quarter of full circle."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "90-degree rotation, one-fourth of a full turn."
+  },
+  "free": {
+   "score": "clear",
+   "why": "90-degree rotation, quarter of full turn."
+  }
+ },
+ "reflection": {
+  "claude": {
+   "score": "missed",
+   "why": "Metacognitive review, not geometric mirror transformation."
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Metacognitive activity, not mirror-image transformation."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Metacognitive thinking, not geometric mirror transformation."
+  }
+ },
+ "right-angle": {
+  "neon": {
+   "score": "clear",
+   "why": "Covers 90-degree angles as a curriculum topic"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "States 90-degree angle formed by perpendicular lines"
+  },
+  "free": {
+   "score": "clear",
+   "why": "90-degree angle from perpendicular lines matches key idea."
+  }
+ },
+ "roman-numeral": {
+  "claude": {
+   "score": "clear",
+   "why": "Numbers written with I, V, X etc."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Numbers in Roman system with I, V, X; alternatives extra"
+  },
+  "free": {
+   "score": "partial",
+   "why": "Mentions Roman numeral symbols but shifts to curriculum level labeling."
+  }
+ },
+ "rounding": {
+  "claude": {
+   "score": "clear",
+   "why": "Approximating to nearby value at given place, e.g. nearest ten"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Approximating to specified place value like nearest ten"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Approximating to nearest ten etc. matches replacing with simpler value."
+  }
+ },
+ "similarity": {
+  "neon": {
+   "score": "missed",
+   "why": "Content relatedness measure, not geometric same-shape figures"
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Item resemblance score, not geometric scaling similarity"
+  },
+  "free": {
+   "score": "missed",
+   "why": "Describes content likeness in adaptive learning, not geometric similarity."
+  }
+ },
+ "standard-unit": {
+  "neon": {
+   "score": "missed",
+   "why": "Curricular building block, not a measurement reference quantity"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Mentions standardized measure, but of learning, not physical measurement"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Universally accepted measurement unit conveys agreed fixed reference quantity."
+  }
+ },
+ "straight-line": {
+  "neon": {
+   "score": "missed",
+   "why": "Linear learning path, not a geometric line without bends"
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Fixed learning sequence, not geometric straight line"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Non-curved line in one direction matches constant direction, no bends."
+  }
+ },
+ "subtraction": {
+  "claude": {
+   "score": "clear",
+   "why": "Taking one number from another to find difference"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Finding difference by taking one number away"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Taking one number from another to find difference matches."
+  }
+ },
+ "temperature": {
+  "claude": {
+   "score": "missed",
+   "why": "Randomness parameter, not hot/cold measurement"
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Algorithm randomness or engagement metaphor, not physical heat"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Measure of how hot or cold matches key idea."
+  }
+ },
+ "three-dimensional-shape": {
+  "claude": {
+   "score": "clear",
+   "why": "Solid figures with length, width, and height"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Solid figure with length, width, height"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Solid figure with length, width, depth matches key idea."
+  }
+ },
+ "time-of-day": {
+  "claude": {
+   "score": "partial",
+   "why": "Period of day for studying, not clock reading concept"
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Day period like morning, not a clock reading"
+  },
+  "free": {
+   "score": "partial",
+   "why": "Point in day (morning/evening) but study-time sense, not clock reading."
+  }
+ },
+ "turn": {
+  "claude": {
+   "score": "missed",
+   "why": "Interaction exchange, not a rotation"
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Dialogue step, not rotation about a point"
+  },
+  "free": {
+   "score": "missed",
+   "why": "Interaction step, not rotation about a fixed point."
+  }
+ },
+ "two-dimensional-shape": {
+  "neon": {
+   "score": "clear",
+   "why": "Flat figure with only length and width"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Flat figure with length and width, no depth"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Flat figure with length and width, no depth matches."
+  }
+ },
+ "unit-fraction": {
+  "claude": {
+   "score": "clear",
+   "why": "Numerator one, one equal part of a whole."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Single equal part, numerator 1, as 1/n."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Numerator one, one equal part of whole."
+  }
+ },
+ "venn-diagram": {
+  "neon": {
+   "score": "clear",
+   "why": "Overlapping circles showing shared and distinct set properties."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Overlapping circles showing commonalities and differences among sets."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Overlapping circles showing sets and intersections."
+  }
+ },
+ "geometric-volume": {
+  "claude": {
+   "score": "clear",
+   "why": "3D space occupied by solids."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Three-dimensional space enclosed by solid shapes."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Three-dimensional space occupied by a solid."
+  }
+ },
+ "zero": {
+  "neon": {
+   "score": "partial",
+   "why": "Leads with proficiency baseline; number zero only an alternative."
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Only proficiency level or blank state; no number meaning."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Beginner level meaning, not the number for none."
+  }
+ },
+ "number-line": {
+  "claude": {
+   "score": "clear",
+   "why": "Straight line with numbers at evenly spaced points."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Numbers as ordered, evenly spaced points on a line."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Line with numbers at equal spacing."
+  }
+ },
+ "estimation": {
+  "claude": {
+   "score": "clear",
+   "why": "Approximating quantities without computing exactly."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Leads with learner-ability inference; numeric approximation secondary."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Approximate value rather than exact answer."
+  }
+ },
+ "angle": {
+  "neon": {
+   "score": "missed",
+   "why": "Teaching perspective, not geometric turn between rays."
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Favours teaching perspective; geometry angles only mentioned in passing."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Amount of turn between rays at common vertex."
+  }
+ },
+ "divisibility": {
+  "claude": {
+   "score": "clear",
+   "why": "Whole number divided evenly by another."
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Decomposability of skills, not exact integer division."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Divides exactly with no remainder."
+  }
+ },
+ "remainder": {
+  "claude": {
+   "score": "partial",
+   "why": "Favours what's left to learn; division leftover only alternative."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Leads with uncompleted work; division leftover as alternative."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Leftover after division; omits less-than-divisor and equal groups idea."
+  }
+ },
+ "rectangle": {
+  "neon": {
+   "score": "clear",
+   "why": "Four-sided polygon with four right angles."
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Names rectangles as topic but never states defining properties."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Four sides with four right angles."
+  }
+ },
+ "square-shape": {
+  "claude": {
+   "score": "clear",
+   "why": "Four equal sides and right angles."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Four equal sides and four right angles."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Four equal sides and right angles."
+  }
+ },
+ "triangle": {
+  "claude": {
+   "score": "partial",
+   "why": "Favours three-part framework; geometry only secondary."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Three-sided geometric shape as primary sense."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Three-part framework, not three-sided polygon."
+  }
+ },
+ "circle": {
+  "neon": {
+   "score": "partial",
+   "why": "Primarily study group; geometric shape mentioned only as alternative topic"
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Study group meaning, not the geometric curve"
+  },
+  "free": {
+   "score": "partial",
+   "why": "Names the shape but omits the equal-distance-from-centre definition."
+  }
+ },
+ "parallel-line": {
+  "neon": {
+   "score": "missed",
+   "why": "Concurrent learning track, not geometric lines"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Coplanar lines never intersecting, constant distance apart"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Same plane, constant distance, never intersects."
+  }
+ },
+ "perpendicular-line": {
+  "neon": {
+   "score": "clear",
+   "why": "Lines intersecting at a right angle"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Line meeting another at a right angle"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Intersects at a right angle of 90 degrees."
+  }
+ },
+ "positive-number": {
+  "neon": {
+   "score": "clear",
+   "why": "Numbers greater than zero"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Number greater than zero"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Greater than zero, matching the key idea."
+  }
+ },
+ "whole-number": {
+  "neon": {
+   "score": "clear",
+   "why": "Non-negative integers without fractional part"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Mentions integers generally, possibly including negatives; otherwise matches"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Non-negative integers with no fractional part."
+  }
+ },
+ "order-of-operations": {
+  "neon": {
+   "score": "clear",
+   "why": "Rules determining sequence of operations, PEMDAS/BODMAS"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Conventions for which operations come first"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Rules for sequence of operations; precedence implied beyond left-to-right."
+  }
+ },
+ "divisor": {
+  "neon": {
+   "score": "partial",
+   "why": "Number by which another is divided; but offers unrelated alternative"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Shifted to factor sense: divides evenly, not divisor in division"
+  },
+  "free": {
+   "score": "partial",
+   "why": "Factor sense, a plausible different meaning of divisor."
+  }
+ },
+ "product": {
+  "claude": {
+   "score": "missed",
+   "why": "Learner-created artifact, not multiplication result"
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Educational offering or artifact, not multiplication result"
+  },
+  "free": {
+   "score": "missed",
+   "why": "Commercial product sense, not the result of multiplication."
+  }
+ },
+ "polygon": {
+  "claude": {
+   "score": "clear",
+   "why": "Closed shapes with straight sides"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Closed 2D shapes of straight segments; alternative is secondary"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Closed plane figure bounded by straight sides."
+  }
+ },
+ "cube": {
+  "neon": {
+   "score": "partial",
+   "why": "Mainly data structure; geometric solid only as alternative, faces unspecified"
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Data cube or learning module, not geometric solid"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Solid with six equal square faces."
+  }
+ },
+ "cuboid": {
+  "neon": {
+   "score": "clear",
+   "why": "Box-shaped solid with six rectangular faces"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "3D rectangular box shape"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Solid with six rectangular faces; right angles implied by box shape."
+  }
+ },
+ "set-of-objects": {
+  "neon": {
+   "score": "partial",
+   "why": "Grouped collection, but misses membership-defined, order/repetition ignored"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Collection of concrete items; misses abstract membership-defined sense"
+  },
+  "free": {
+   "score": "missed",
+   "why": "Lesson materials collection, not the mathematical membership-defined set."
+  }
+ },
+ "direct-proportion": {
+  "neon": {
+   "score": "clear",
+   "why": "Constant multiple y=kx conveys key idea."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "y=kx, doubling doubles; captures constant multiple."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Constant ratio y = kx conveys a constant multiple with no offset."
+  }
+ },
+ "digit": {
+  "claude": {
+   "score": "clear",
+   "why": "Single numeral 0–9."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Single symbol 0–9 used to write numbers."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Single symbols 0–9 used to write numbers."
+  }
+ },
+ "number-pyramid": {
+  "neon": {
+   "score": "clear",
+   "why": "Each block from two beneath by defined operation."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Each number determined by two below, e.g., sum."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Triangle where each cell is built from the two below."
+  }
+ },
+ "number-grid": {
+  "claude": {
+   "score": "clear",
+   "why": "Numbers in rows and columns, hundreds board."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Table/chart like 1–100 chart; rows/columns implied."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Numbers in rows and columns, as in a hundred square."
+  }
+ },
+ "debt": {
+  "claude": {
+   "score": "missed",
+   "why": "Learning gaps, not money owed."
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Learning backlog metaphor, not money owed."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Means learning gaps, not money owed."
+  }
+ },
+ "net-balance": {
+  "claude": {
+   "score": "partial",
+   "why": "Gains minus losses idea, but learning-score sense, not owed money."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Mentions financial remaining total as alternative; primary sense shifted."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Credits minus debits fits, but it is hedged with a learning sense and omits negatives."
+  }
+ },
+ "prime-number": {
+  "claude": {
+   "score": "clear",
+   "why": "Greater than 1, divisible only by 1 and itself."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Correct definition of prime within curriculum framing."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Greater than 1, with only 1 and itself as divisors."
+  }
+ },
+ "statistical-range": {
+  "claude": {
+   "score": "clear",
+   "why": "Largest minus smallest, measure of spread."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Max minus min, measure of spread."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Maximum minus minimum shows the spread."
+  }
+ },
+ "digit-sum": {
+  "claude": {
+   "score": "clear",
+   "why": "Adding individual digits of a number."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Adding all digits of a number."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Adds together the individual digits of a number."
+  }
+ },
+ "digit-product": {
+  "neon": {
+   "score": "clear",
+   "why": "Multiplying a number's digits together."
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Primary sense is partial products; correct sense only alternative."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Multiplies the digits of a number; the extra sense doesn't contradict."
+  }
+ },
+ "onset": {
+  "claude": {
+   "score": "missed",
+   "why": "Start of learning or skill, not syllable consonants."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Initial consonant(s) of syllable before vowel."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Initial consonant sound before the vowel in a syllable."
+  }
+ },
+ "schwa": {
+  "neon": {
+   "score": "clear",
+   "why": "Unstressed neutral vowel, as in 'about'."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Unstressed neutral vowel /ə/, as in 'about'."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Reduced unstressed vowel, as in 'about'."
+  }
+ },
+ "minimal-pair": {
+  "claude": {
+   "score": "clear",
+   "why": "Words differing in one sound, bat/pat example; extra spelling sense doesn't contradict."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Broadens to any single feature in learning items; sound only one option."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Two words differing by only one sound matches the key idea."
+  }
+ }
+}

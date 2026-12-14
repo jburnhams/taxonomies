@@ -1,0 +1,232 @@
+{
+ "segmenting|segmenting into sounds": {
+  "neon": {
+   "score": "clear",
+   "why": "Splitting spoken word into individual phonemes in order."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Splitting word into phonemes; matches key idea."
+  }
+ },
+ "alternative-spelling|alternative spelling of a sound": {
+  "neon": {
+   "score": "clear",
+   "why": "Different graphemes for the same sound."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "One sound spelled with several graphemes."
+  }
+ },
+ "alternative-pronunciation|alternative sound of a spelling": {
+  "neon": {
+   "score": "clear",
+   "why": "One spelling representing different sounds in different words."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Grapheme pronounced differently in different words."
+  }
+ },
+ "pulse|musical pulse": {
+  "claude": {
+   "score": "clear",
+   "why": "Steady underlying beat clapped or tapped along to."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Steady beat, distinguished from rhythm."
+  }
+ },
+ "pitch|musical pitch": {
+  "claude": {
+   "score": "clear",
+   "why": "How high or low a sound is."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "How high or low a sound is."
+  }
+ },
+ "dynamics|musical dynamics": {
+  "claude": {
+   "score": "clear",
+   "why": "Loudness and quietness, including gradual changes."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Volume levels and how they change."
+  }
+ },
+ "vertex|vertex of a shape": {
+  "neon": {
+   "score": "clear",
+   "why": "Corner point where edges meet."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Corner where edges meet."
+  }
+ },
+ "face|face of a shape": {
+  "claude": {
+   "score": "partial",
+   "why": "Limits faces to flat surfaces; key idea includes curved."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Flat or curved surface of a 3D shape."
+  }
+ },
+ "loop|programming loop": {
+  "neon": {
+   "score": "clear",
+   "why": "Repeats commands fixed times or until condition."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Repeats instructions set times or until something happens."
+  }
+ },
+ "factor|factor of a number": {
+  "claude": {
+   "score": "clear",
+   "why": "Divides exactly with no remainder."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Divides exactly; multiplies to give number."
+  }
+ },
+ "multiple|multiple of a number": {
+  "claude": {
+   "score": "clear",
+   "why": "Number multiplied by a whole number."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Product of number and whole number."
+  }
+ },
+ "area|area of a shape": {
+  "claude": {
+   "score": "clear",
+   "why": "Amount of surface inside a shape."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Amount of surface a 2D shape covers."
+  }
+ },
+ "congruence|congruence of shapes": {
+  "neon": {
+   "score": "clear",
+   "why": "Same size and shape, matches exactly by moving, rotating or flipping."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Identical size and shape, matches perfectly after moving or flipping."
+  }
+ },
+ "lateral-direction|left and right": {
+  "neon": {
+   "score": "clear",
+   "why": "Directions from a person's or object's own point of view."
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Sides of body or space; observer-relative facing not made explicit."
+  }
+ },
+ "length|length of an object": {
+  "claude": {
+   "score": "clear",
+   "why": "How long an object is, end to end."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Measurement of how long an item is, end to end."
+  }
+ },
+ "reflection|reflection of a shape": {
+  "claude": {
+   "score": "clear",
+   "why": "Mirror image made by flipping over a mirror line."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Flipping across a mirror line to form a mirror image."
+  }
+ },
+ "similarity|similarity of shapes": {
+  "neon": {
+   "score": "clear",
+   "why": "Same form, proportional sides, differing in size or position."
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Includes enlargement but broadens to loosely shared features."
+  }
+ },
+ "turn|turn of a shape": {
+  "neon": {
+   "score": "clear",
+   "why": "Rotating about a fixed point."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Rotating around a fixed point by an amount."
+  }
+ },
+ "zero|number zero": {
+  "claude": {
+   "score": "partial",
+   "why": "Conveys none/empty count; omits additive identity."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Conveys nothing/none; omits that adding zero leaves values unchanged."
+  }
+ },
+ "product|product of numbers": {
+  "claude": {
+   "score": "clear",
+   "why": "Answer from multiplying numbers together."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Result of multiplying numbers together."
+  }
+ },
+ "debt|money owed": {
+  "neon": {
+   "score": "clear",
+   "why": "Money someone must pay back to someone else."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Amount borrowed or owed to another person."
+  }
+ },
+ "certainty|certain event": {
+  "claude": {
+   "score": "clear",
+   "why": "Will definitely happen, probability 1."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Guaranteed every time, no possibility of not occurring."
+  }
+ },
+ "capacity|capacity of a container": {
+  "claude": {
+   "score": "clear",
+   "why": "Amount a container can hold when full."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Maximum amount a container holds when completely full."
+  }
+ }
+}

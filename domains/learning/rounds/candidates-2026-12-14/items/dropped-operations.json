@@ -1,0 +1,9 @@
+[
+ {
+  "term": "prime-number",
+  "kind": "target",
+  "belongs_to": "prime-number",
+  "text": "Examine the whole numbers from 2 to 15 and ring every value that can only form a single rectangle of width 1 because it has just two distinct positive divisors.",
+  "why": "4+ words shared with prime-number"
+ }
+]

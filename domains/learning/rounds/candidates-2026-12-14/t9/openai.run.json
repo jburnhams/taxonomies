@@ -1,0 +1,21 @@
+{
+  "family": "openai",
+  "route": "cli",
+  "tool": "codex",
+  "tool_version": "codex-cli 0.177.3",
+  "model": "gpt-6.3-astra",
+  "effort": "unset (CLI default)",
+  "date_utc": "2026-12-14T12:05Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": false,
+    "read_only": true,
+    "user_settings_and_memory": "user config ignored; ~/.codex/AGENTS.md still loaded"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [
+    "tools_off: codex exec has no tools-off switch; read-only sandbox in an empty directory instead",
+    "user_settings_and_memory: ~/.codex/AGENTS.md is still loaded"
+  ],
+  "prompt_sha256": "d8f5bf8471d3739d66ce207cb6891d3c70e40b164a266afbca74d2aaa5cea76e"
+}
