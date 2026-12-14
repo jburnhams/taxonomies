@@ -29,7 +29,7 @@ learning-research (private) at `d6e1959`.
 12. **Primary maths** (2026-12-12). Use `factor` for either input in a multiplication and `multiple` for a result relative to a given number. The statistics sense of `median` excludes the geometric sense.
 13. **Primary maths families** (2026-12-12). Use geometric volume to keep the musical alias “volume” with dynamics. Lateral direction covers left and right. Pair of brackets, order of operations and set of objects each name a single concept despite their final plural noun.
 14. **Phonics terms** (2026-12-14, issues 172-174). `onset` keeps the phonics word, paired with `rime`; its scope says it is not a musical note's start, and "syllable onset" is an alias. `schwa` and `minimal pair` are the linguistics words every phonics source uses, with no clearer plain term.
-15. **Relabelled after the name test** (2026-12-14, rounds/candidates-2026-12-14). Read alone in a learning-app taxonomy, 33 of 181 candidate labels were missed by two or more of three reader families, because the bare word has another sense there (a `face` is a flashcard side, a `vertex` a graph node, `area` and `length` are a facet and a lesson length, a `turn` a tutoring exchange, `pulse`, `loop` and `product` meanings in apps). Read as a primary-school term, 95% were clear, so the concepts are fine and the words collide. For 23 of them a qualified label read clearly (by Claude and Gemini, and two of three readers) where the bare one did not, and each took it, with the old label as an alias (the principle: the clear label that needs no context, ambiguous ones become aliases). `left and right` names one concept with "and" in the label (T3 flag), as `pair of brackets` does; `segmenting into sounds`, `congruence of shapes`, `similarity of shapes` and `product of numbers` are singular in head (T3 plural flag). Kept despite a miss in the taxonomy framing, because they have one dominant meaning: `omnivore`, `herbivore`, `carnivore`, `deciduous`, `evergreen`, `equator`, `ocean`. Kept with no better label found: `parameter scale`, `block diagram` (no alternative beat it), `direction`, `array`, `temperature`.
+15. **Relabelled after the name test** (2026-12-14, rounds/candidates-2026-12-14). Read alone in a learning-app taxonomy, 33 of 181 candidate labels were missed by two or more of three reader families, because the bare word has another sense there (a `face` is a flashcard side, a `vertex` a graph node, `area` and `length` are a facet and a lesson length, a `turn` a tutoring exchange, `pulse`, `loop` and `product` meanings in apps). Read as a primary-school term, 95% were clear, so the concepts are fine and the words collide. For 23 of them a qualified label read clearly (by Claude and Gemini, and two of three readers) where the bare one did not, and each took it, with the old label as an alias (the principle: the clear label that needs no context, ambiguous ones become aliases). `left-right direction` is the label because "left and right" read best (clear 3/3) but a label may not contain "and" (T3); "left-right direction" read partial and the bare "lateral direction" was missed 3/3; `segmenting into sounds`, `congruence of shapes`, `similarity of shapes` and `product of numbers` are singular in head (T3 plural flag). Kept despite a miss in the taxonomy framing, because they have one dominant meaning: `omnivore`, `herbivore`, `carnivore`, `deciduous`, `evergreen`, `equator`, `ocean`. Kept with no better label found: `parameter scale`, `block diagram` (no alternative beat it), `direction`, `array`, `temperature`.
 16. **Content units** (2026-12-14, issues 179 to 183). "lesson" reads as a class period (missed by all three readers) so the label is `spoken lesson`, with "lesson" an alias; "claim" read as a legal or insurance claim, so `key claim` (it pairs with a story's key fact), "claim" an alias. `story`, `read-aloud text` and `diagram brief` keep the asked words; all three read as partly or fully clear.
 
 ## Area values (`area`)
@@ -3215,7 +3215,7 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 
 ### certain event (`certainty`)
 
-- **Definition**: Certain event is a property of an event that occurs in every possible outcome.
+- **Definition**: A certain event is an event that occurs in every possible outcome.
 - **Scope**: Use the stated sample space.
 - **Aliases**: certainty
 - **Example**: Rolling less than seven on a standard die.
@@ -3512,17 +3512,17 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Warrant**: learning-research, maths.number.add_sub.properties_inverse
 - **History**: 2026-12-12 added as a primary maths candidate.
 
-### left and right (`lateral-direction`)
+### left-right direction (`lateral-direction`)
 
-- **Definition**: A left and right is a direction to the left or right of an observer.
+- **Definition**: A left-right direction is a direction to the left or right of an observer.
 - **Scope**: Changing viewpoint can reverse the labels.
-- **Aliases**: lateral direction
+- **Aliases**: left and right, lateral direction
 - **Example**: Facing north, east is on the right.
 - **Near miss**: East stays fixed when the observer turns.
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: learning-research, maths.geometry.position.left_right_other
-- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-14 relabelled from "lateral direction" after the name test (rounds/candidates-2026-12-14).
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-14 relabelled from "lateral direction" (first to "left and right", which fails the no-"and" rule T3, then to "left-right direction") after the name test (rounds/candidates-2026-12-14).
 
 ### length of an object (`length`)
 
@@ -4214,7 +4214,7 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 
 ### money owed (`debt`)
 
-- **Definition**: A money owed is an amount owed to another person or organisation.
+- **Definition**: Money owed is an amount owed to another person or organisation.
 - **Scope**: Record the amount owed as a positive magnitude before subtracting it from cash.
 - **Aliases**: debt
 - **Example**: Owing £3 means a debt of £3.

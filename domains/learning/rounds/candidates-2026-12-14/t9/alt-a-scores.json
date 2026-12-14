@@ -656,5 +656,25 @@
    "score": "clear",
    "why": "Zero as empty quantity/none; matches core idea."
   }
+ },
+ "lateral-direction|left-right direction": {
+  "claude": {
+   "score": "partial",
+   "why": "Left-right distinction, but adds reading direction; lacks observer-relative framing"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Skill of distinguishing left/right, not the direction itself relative to observer"
+  }
+ },
+ "lateral-direction|sideways direction": {
+  "claude": {
+   "score": "missed",
+   "why": "Metaphorical learning path, not spatial left/right direction"
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Curriculum lateral movement, not spatial left/right relative to observer"
+  }
  }
 }

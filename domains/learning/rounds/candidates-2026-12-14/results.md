@@ -68,7 +68,7 @@ None of these changed a definition in this branch: the probes are indicative, it
 
 ## Needs Jonathan's veto or decision
 
-1. **J8 item 15**: the 23 relabels (reversible: old label stays an alias). Particularly `left and right` (an "and" label), `face of a shape` (partial), `money owed` (for `debt`) and `number zero`.
+1. **J8 item 15**: the 23 relabels (reversible: old label stays an alias). Particularly `left-right direction` ("left and right" read best but a label may not contain "and"), `face of a shape` (partial), `money owed` (for `debt`) and `number zero`.
 2. **J8 item 16**: `spoken lesson` and `key claim` over the asked "lesson" and "claim".
 3. Whether to spend time on a better label for `block diagram` and `parameter scale` (no tested alternative beat them).
 4. OpenAI is missing as a judge until the Codex plan resets (19 Dec) or a key exists; say if you want a rerun then.
