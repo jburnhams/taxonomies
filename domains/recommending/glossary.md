@@ -1095,3 +1095,322 @@ use for it, a definition, an example and a near miss.
 - **Status**: approved
 - **Warrant**: session state 4 / 3
 - **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
+
+## Stage 3 (media): what level of thing (`grain`)
+
+### creator (`creator`)
+
+- **Definition**: Creator is a grain value for a person or body that makes works: a channel, an author, a narrator, a publisher or a studio.
+- **Scope**: Includes a followed channel, an author's other books and a narrator across many recordings. Excludes what they made (`media-work`).
+- **Aliases**: channel, author, narrator, publisher, studio
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2 Channel and §10.3 narrator.
+- **Near miss**: A follow of a creator: the act, not the creator (`follow`).
+- **Kind**: thing
+- **Facet**: `grain`
+- **Status**: candidate
+- **Warrant**: channel 28 / 11; narrator 24 / 6
+- **History**: 2026-12-14 added (stage 3 started).
+
+### media work (`media-work`)
+
+- **Definition**: Media work is a grain value for one film, book or video as a made thing, whichever version of it is shown.
+- **Scope**: Includes an episode of a series taken alone, a documentary and a novel. Excludes one edition or recording of it (`work-version`) and a set of works (`work-collection`).
+- **Aliases**: work, film, book, episode
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.3: a work-level review cannot establish the quality of a narrator.
+- **Near miss**: An edition of a book: the same work, a different version.
+- **Kind**: thing
+- **Facet**: `grain`
+- **Status**: candidate
+- **Warrant**: work 694 / 122 (all senses); audiobook 166 / 47
+- **History**: 2026-12-14 added (stage 3 started).
+
+### version of a work (`work-version`)
+
+- **Definition**: Version of a work is a grain value for one realisation of a media work: an edition, a recording, a translation, an abridgement or a cut.
+- **Scope**: Includes an audiobook recording by one narrator and a director's cut. Excludes the work itself (`media-work`).
+- **Aliases**: edition, recording, translation, abridgement, cut
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.3 catalogue identity.
+- **Near miss**: A software or model version, which `recommending` writes as a version of a model or policy.
+- **Kind**: thing
+- **Facet**: `grain`
+- **Status**: candidate
+- **Warrant**: edition 123 / 99; recording 17 / 5
+- **History**: 2026-12-14 added (stage 3 started).
+
+### work collection (`work-collection`)
+
+- **Definition**: Work collection is a grain value for a set of media works kept together: a series, a season, a playlist, a theme or a group.
+- **Scope**: Includes a show's season, an author's series and a theme page's members. Excludes a set of items on a screen (`row`).
+- **Aliases**: series, season, playlist, theme, group
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2 Theme surface.
+- **Near miss**: A row: works laid out on a screen, not kept together by the catalogue.
+- **Kind**: thing
+- **Facet**: `grain`
+- **Status**: candidate
+- **Warrant**: series 39 / 24
+- **History**: 2026-12-14 added (stage 3 started).
+
+### part of a work (`work-part`)
+
+- **Definition**: Part of a work is a grain value for a stretch inside one work: a chapter, a scene, a segment or a clip.
+- **Scope**: Includes a skippable intro and a sponsor segment. Excludes a short work that stands alone (`media-work`).
+- **Aliases**: chapter, scene, segment, clip
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2: playback segments can refine topic preferences.
+- **Near miss**: An episode of a series: a work of its own.
+- **Kind**: thing
+- **Facet**: `grain`
+- **Status**: candidate
+- **Warrant**: chapter 25 / 7; segment 19 / 5
+- **History**: 2026-12-14 added (stage 3 started).
+
+## Stage 3 (media): where it is offered (`surface`)
+
+### home page (`home-page`)
+
+- **Definition**: Home page is a surface value for the first screen, offering many eligible works from many providers.
+- **Scope**: Includes a front page of rows and a grid of the newest.
+- **Aliases**: front page, home, browse
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2 Homepage.
+- **Near miss**: Up next: offered beside what is playing.
+- **Kind**: role
+- **Facet**: `surface`
+- **Status**: candidate
+- **Warrant**: home 100 / 40
+- **History**: 2026-12-14 added (stage 3 started).
+
+### up next (`up-next`)
+
+- **Definition**: Up next is a surface value for the works offered beside or after the one playing.
+- **Scope**: Includes series continuation and an exploratory bridge to another work.
+- **Aliases**: next up, autoplay queue, what to watch next
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2 Up next.
+- **Near miss**: Related list: offered about the work being looked at, not played.
+- **Kind**: role
+- **Facet**: `surface`
+- **Status**: candidate
+- **Warrant**: up next 9 / 5
+- **History**: 2026-12-14 added (stage 3 started).
+
+### related list (`related-list`)
+
+- **Definition**: Related list is a surface value for the works offered on a work's detail page, as like it.
+- **Scope**: Includes more like this and other versions left out.
+- **Aliases**: related, more like this, video detail
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2 Video detail.
+- **Near miss**: Up next: what plays after.
+- **Kind**: role
+- **Facet**: `surface`
+- **Status**: candidate
+- **Warrant**: related 100 / 30
+- **History**: 2026-12-14 added (stage 3 started).
+
+### creator page (`creator-page`)
+
+- **Definition**: Creator page is a surface value for one creator's own works, filtered strictly to them.
+- **Scope**: Includes a channel page and an author's page.
+- **Aliases**: channel page, author page
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2 Channel.
+- **Near miss**: Theme page: a subject, not a maker.
+- **Kind**: role
+- **Facet**: `surface`
+- **Status**: candidate
+- **Warrant**: channel page 12 / 6
+- **History**: 2026-12-14 added (stage 3 started).
+
+### theme page (`theme-page`)
+
+- **Definition**: Theme page is a surface value for works that belong to a subject or group, strictly or with a clearly labelled widening.
+- **Scope**: Includes a group of videos and a genre shelf.
+- **Aliases**: group page, topic page, genre page
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2 Theme.
+- **Near miss**: Creator page: a maker, not a subject.
+- **Kind**: role
+- **Facet**: `surface`
+- **Status**: candidate
+- **Warrant**: theme 40 / 14
+- **History**: 2026-12-14 added (stage 3 started).
+
+### search (`search-results`)
+
+- **Definition**: Search is a surface value for works matched to what the person typed, exact matches first.
+- **Scope**: Includes a lexical match and a semantic one under a relevance floor.
+- **Aliases**: search, query results
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2 Search.
+- **Near miss**: Home page: no query.
+- **Kind**: role
+- **Facet**: `surface`
+- **Status**: candidate
+- **Warrant**: search 120 / 40
+- **History**: 2026-12-14 added (stage 3 started).
+
+### continue list (`continue-list`)
+
+- **Definition**: Continue list is a surface value for works the person started and has not finished, for picking up where they stopped.
+- **Scope**: Includes continue watching and a resume prompt on a book.
+- **Aliases**: continue watching, resume list
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2 Continue.
+- **Near miss**: Up next: new works, not unfinished ones.
+- **Kind**: role
+- **Facet**: `surface`
+- **Status**: candidate
+- **Warrant**: continue watching 6 / 4
+- **History**: 2026-12-14 added (stage 3 started).
+
+### every surface (`every-surface`)
+
+- **Definition**: Every surface is a surface value for something that applies on every screen alike, not to one.
+- **Scope**: Used for a rule about all of them: relevance floors, exposure logging, children's safeguards.
+- **Aliases**: any surface, all surfaces
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §8.
+- **Near miss**: A rule for one surface only.
+- **Kind**: role
+- **Facet**: `surface`
+- **Status**: candidate
+- **Warrant**: the engine 0 (no single word)
+- **History**: 2026-12-14 added (stage 3 started).
+
+## Stage 3 (media) terms
+
+### play (`play`)
+
+- **Definition**: Play is a start of a video or a book and what follows until it stops, with how much of it was seen or heard.
+- **Scope**: Includes a video watched to the end, one stopped after a minute and a listening session. Several plays of one work may be one sitting.
+- **Aliases**: playback episode, viewing, listen, session of play
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2: a later manual resume yields two correlated playback episodes.
+- **Near miss**: Exposure: the work being shown, not played.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: play 400 / 80 (all senses); playback 40 / 12
+- **History**: 2026-12-14 added (stage 3 started).
+
+### resumption (`resumption`)
+
+- **Definition**: Resumption is a later play of a work that picks up where an earlier one stopped.
+- **Scope**: Includes continuing a book across days and a video resumed from the continue list.
+- **Aliases**: resume, picking up
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.3: many separate voluntary resumptions are strong sustained-preference evidence.
+- **Near miss**: A repeat play from the start.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: resum 47 / 14
+- **History**: 2026-12-14 added (stage 3 started).
+
+### series continuation (`series-continuation`)
+
+- **Definition**: Series continuation is a work: the next of a series after the one just finished, offered as what follows.
+- **Scope**: Includes the next episode and the next book of a series.
+- **Aliases**: next episode, next in series
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2 Up next.
+- **Near miss**: Autoplay: how it starts, not what it is.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: series 39 / 24; continuation 30 / 12
+- **History**: 2026-12-14 added (stage 3 started).
+
+### repeat play (`repeat-play`)
+
+- **Definition**: Repeat play is a play of a work the person has already finished or played before, from the start.
+- **Scope**: Includes a child's favourite and a lecture deliberately revisited; not automatically undesirable.
+- **Aliases**: rewatch, relisten, replay
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2: rewatching is not automatically undesirable.
+- **Near miss**: Resumption: picks up, does not restart.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: rewatch 6 / 4; repeat 60 / 20
+- **History**: 2026-12-14 added (stage 3 started).
+
+### watch time (`watch-time`)
+
+- **Definition**: Watch time is a measure: the seconds of a work actually seen or heard, each second counted once.
+- **Scope**: Includes listening time. Excludes the length of the work and a skipped part counted as seen.
+- **Aliases**: listening time, time spent, seconds seen
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.3: listen time and content coverage differ at variable playback speed.
+- **Near miss**: Coverage: the share of the work, not the seconds.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: watch time 77 / 18
+- **History**: 2026-12-14 added (stage 3 started).
+
+### coverage (`coverage`)
+
+- **Definition**: Coverage is a measure: the share of a work that was seen or heard, whatever time it took.
+- **Scope**: Includes the 90% seen that counts a video as finished.
+- **Aliases**: share seen, progress through
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.3.
+- **Near miss**: Watch time: seconds, which a faster playback speed shortens.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: coverage 30 / 14; completion 62 / 21
+- **History**: 2026-12-14 added (stage 3 started).
+
+### skippable segment (`skippable-segment`)
+
+- **Definition**: Skippable segment is a stretch inside a work that a player can skip or mute: an intro, credits, a sponsor read or a preview.
+- **Scope**: Includes ones marked by the broadcaster and ones reported by viewers.
+- **Aliases**: intro, credits, sponsor segment, preview
+- **Example**: [docs/progress.md](https://github.com/jburnhams/tubes/blob/main/docs/progress.md), skipping.
+- **Near miss**: A chapter: a stretch the person may want.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: segment 19 / 5
+- **History**: 2026-12-14 added (stage 3 started).
+
+### popularity (`popularity`)
+
+- **Definition**: Popularity is a count: how much other people watched, liked or followed a work.
+- **Scope**: Includes views, likes and subscriber counts. It is evidence about other people's responses, not about what the application values.
+- **Aliases**: views, likes, trending
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §7.1: popularity is evidence about other people's responses.
+- **Near miss**: Desirability: what the application values, set apart from popularity.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: popularity 95 / 29
+- **History**: 2026-12-14 added (stage 3 started).
+
+### enrichment tier (`enrichment-tier`)
+
+- **Definition**: Enrichment tier is a level of how much work was spent describing a work: bare metadata, then text embeddings, then a cheap language-model assessment, then transcripts, then scene-level analysis.
+- **Scope**: Chosen by likely use and uncertainty, not applied to the whole catalogue alike.
+- **Aliases**: enrichment level, tier
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2 Enrichment tiers.
+- **Near miss**: Evidence: what a person did, not how well a work is described.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: enrichment 30 / 8
+- **History**: 2026-12-14 added (stage 3 started).
+
+### row (`row`)
+
+- **Definition**: Row is a labelled set of works laid out together on a surface, such as a shelf or a carousel.
+- **Scope**: Includes a front-page row and a related shelf. Excludes the set the engine chose for it (`slate`).
+- **Aliases**: shelf, carousel, strip
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §8.2.
+- **Near miss**: Slate: the choice set, scored as a whole; the row is how it is drawn.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: row 97 / 47; shelf 14 / 8
+- **History**: 2026-12-14 added (stage 3 started).
+
+### follow (`follow`)
+
+- **Definition**: Follow is a person's choice to keep up with a creator or a series, so that its new works are offered.
+- **Scope**: Includes subscribing to a channel. It is a stated interest, not a play.
+- **Aliases**: subscribe, subscription
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2.
+- **Near miss**: A play: one start, not a standing choice.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: follow 114 / 39; subscription 34 / 10
+- **History**: 2026-12-14 added (stage 3 started).
+
+### watch history (`watch-history`)
+
+- **Definition**: Watch history is a record imported from elsewhere of which works a person watched and when, without how much of each.
+- **Scope**: Includes a downloaded account history. Kept apart from plays recorded here.
+- **Aliases**: viewing history, history
+- **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2.
+- **Near miss**: A play: recorded here, with how much was seen.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: history 100 / 30
+- **History**: 2026-12-14 added (stage 3 started).

@@ -1,0 +1,112 @@
+0,Listen time and content coverage differ at variable playback speed.,recommending-research/design/inputs/framework-v0.1.md
+1,"Up next: Contextually related items, series continuation, optional exploratory bridge.",recommending-research/design/inputs/framework-v0.1.md
+2,"McDonald et al. (KDD 2023) model each listener's 60-day daily-activity trace as Gaussian around a show mean, fit the prior and noise covariances from complete traces of 200 older shows (8.77 million traces), and update a show's posterior from partial traces each day.",recommending-research/rec-outcomes.md
+3,"Fetcher (`fetcher.py`, `ytdlp.py`): `POST /api/videos/{id}/play` records the play and, unless a copy exists, starts yt-dlp (format AV1 > VP9 > H.264 at `max_height`, width checked too, original audio) writing to stdout into ffmpeg, which writes an fMP4 HLS event playlist in the video's cache folder.",tubes/docs/overview.md
+4,"Catalogue: the KDD 2023 paper (folder `zhang-2023-impatient-bandits`) is by McDonald, Maystre, Lalmas, Russo and Ciosek",recommending-research/rec-outcomes.md
+5,"D12: A fixed baseline table every model must beat, tuned with the same budget: household and external popularity, item cosine with shrinkage, content-only kNN, content plus co-occurrence, and the mean-embedding kNN to each interest cluster.",recommending-research/design/engine.md
+6,Brute-force cosine over each child-safe or channel subset.,recommending-research/rec-item-representation.md
+7,"Switch to HNSW (M = 16, ef raised until recall@100 against exact search is above 0.95) only when the measured p95 exceeds the homepage budget.",recommending-research/rec-item-representation.md
+8,"D1: Every decision is logged from the first release: time, eligible pool, every shown item with slot and inclusion propensity, a random-or-deterministic flag, overrides and their rule, policy and model versions, presentation (chosen, assigned, autoplay), visibility, and the outcome, including ""none chosen"".",recommending-research/design/engine.md
+9,"The multi-behaviour survey shows the field treats auxiliary behaviours (click, cart, follow) as labels in cascades",recommending-research/rec-implicit-signals.md
+10,A channel request first filters to X; a search request for an exact title keeps the exact match first.,recommending-research/design/inputs/framework-v0.1.md
+11,"H4 lambda > 0 is safe: 30 home rows rated with lambda 0 and 1, against named guardrails.",recommending-research/design/engine.md
+12,A video added on its own brings its channel in unfollowed.,tubes/docs/overview.md
+13,Imported co-reading/similar-book vectors can provide neighbours absent in local behaviour.,recommending-research/design/inputs/framework-v0.1.md
+14,"Between video and audiobooks, with no shared users, the paper shows nothing.",recommending-research/rec-item-representation.md
+15,"On the video library's logs, fit one outcome model four ways: raw watch time; binary watched; binary with saturating-effort confidence and an autoplay discount; and the last with higher zero-confidence for shown-and-passed-over items.",recommending-research/rec-implicit-signals.md
+16,"Entities and outside links: author, narrator, series, channel and work/edition identity resolved with match confidence (framework §10.3).",recommending-research/rec-item-representation.md
+17,"Re-ranking the plays model towards each user's subscription category mix raised offline precision on both signals up to λ = 0.6 (papers/nazari-2022-podcast-signals, Tables 1-4, Fig. 1-2, 6).",recommending-research/rec-implicit-signals.md
+18,Include a sample of underexposed content to avoid an enrichment feedback loop that only improves already popular items.,recommending-research/design/inputs/framework-v0.1.md
+19,"For each user, take the top 50 neighbours of what they watched meaningfully in weeks 1 to k, and measure recall@50 of week k+1 against BM25 and popularity.",recommending-research/rec-item-representation.md
+20,Only videos the watching side shows (library.shown) are offered.,tubes/src/tubes/viewing.py
+21,The graph trains on one T4 GPU (papers/denadai-2024-spotify-audiobooks).,recommending-research/rec-item-representation.md
+22,"Between 0.1% and 1.6% of generated top-10 codes match no item, and decoding costs more than nearest-neighbour search (papers/rajput-2023-tiger).",recommending-research/rec-item-representation.md
+23,"Tubes keeps the library (which channels and videos exist) itself, from YouTube's Data API; it fetches a video the first time someone plays it, and keeps copies on a large local disk so the next play is instant.",tubes/docs/overview.md
+24,"Hu et al. discounted the t-th show after a channel tune by a logistic with a = 2, b = 6, halving weight at the third show and removing 99% by the fifth; a TV left on is their example of noise (papers/hu-2008-implicit-cf).",recommending-research/rec-implicit-signals.md
+25,A report only moves `watched` up: a late report from a page that knew less cannot undo a fuller one.,tubes/src/tubes/viewing.py
+26,"Discount autoplay chains with Hu's momentum curve as a prior, and fit it to our own follow-up choices.",recommending-research/rec-implicit-signals.md
+27,"Its content-only baseline (mean SBERT vector of a user's audiobooks, then nearest neighbours) reached MRR 0.202 against 0.218 for the full system and covered 54.7% of the catalogue against 22.3% (papers/denadai-2024-spotify-audiobooks).",recommending-research/rec-item-representation.md
+28,"Adult desktop search, ranked list; nothing on grids or touch.",recommending-research/rec-implicit-signals.md
+29,"Admin > Library adds, syncs (one background sync at a time, polled by the page), starts a channel again and removes it.",tubes/docs/overview.md
+30,"It does not treat a completed play as censored; short video and search sessions only, no online test, no intervals (papers/r16-2026-invariant-watch-time, Tables 1-3).",recommending-research/rec-implicit-signals.md
+31,"Store the encoder name and version with every vector, and re-embed the whole catalogue on any upgrade.",recommending-research/rec-item-representation.md
+32,"Goodreads (UCSD Book Graph, 2017) holds 2.36 million books, 1.52 million works, 228.6 million shelf interactions and about 15 million reviews, with a Children subset of 124,082 books.",recommending-research/rec-item-representation.md
+33,"Ranking emphasis: Resume intent, recent progress, abandonment uncertainty.",recommending-research/design/inputs/framework-v0.1.md
+34,Example: a completed historical biography with many deliberate listening sessions strengthens historical biography/author/narrator preferences.,recommending-research/design/inputs/framework-v0.1.md
+35,"Separate signals lead to different exposure: optimising podcasts for plays rather than subscriptions changed what users were shown and heard (abstract only, no numbers) (papers/nazari-2022-podcast-signals).",recommending-research/rec-outcomes.md
+36,An unfinished 24-hour book may remain pending for weeks; model resumption hazard and compare with that user's normal listening gaps.,recommending-research/design/inputs/framework-v0.1.md
+37,"Model audiobook completion as survival, censored at the present and at the book's end (Zhao; §10.3).",recommending-research/rec-outcomes.md
+38,"A few hundred thousand vectors of 384 to 768 dimensions are a few hundred megabytes, small enough for exact search (our arithmetic; the latency is unchecked).",recommending-research/rec-item-representation.md
+39,"What multimodal (image, audio, video) representations add over text for our video library.",recommending-research/rec-item-representation.md
+40,D9: A completed short item is a lower bound on interest and an unfinished audiobook is censored; audiobook completion is a survival model.,recommending-research/design/engine.md
+41,"D22: A non-profiling fallback policy that still serves (fixed order through the skill graph), and separate switches that follow the three-model split.",recommending-research/design/engine.md
+42,"It probably does not, so external co-consumption may serve audiobooks only, through ISBN or work matching.",recommending-research/rec-item-representation.md
+43,"Use rating shrinkage, source/review count and uncertainty; distinguish popularity, consensus and polarisation.",recommending-research/design/inputs/framework-v0.1.md
+44,"In plain words: an untagged catalogue can be described automatically by turning each item's text into a vector, so that items about the same thing sit close together, and by linking items that other people's data say go together.",recommending-research/rec-item-representation.md
+45,"Category predicts the two signals with opposite signs (Knowledge +0.41 for subscriptions, −0.44 for plays",recommending-research/rec-implicit-signals.md
+46,On Amazon Books it reached 55.98% accuracy against 50.38% for the best LLM baseline.,recommending-research/rec-item-representation.md
+47,"Censoring is the other half of delay: a completed short video is a lower bound on interest, and a long item in progress has not yet stopped; a survival-style likelihood handles both (papers/zhao-2024-counterfactual-watch-time; rec-implicit-signals.md).",recommending-research/rec-outcomes.md
+48,"How strong position bias is on a grid of cards, or a three-game slate, rather than a ranked list: Craswell's swap design answers it for ranked search lists only; it needs a swap experiment of our own on the uniform slice.",recommending-research/rec-implicit-signals.md
+49,Most popular scored AUC 0.8794 against a non-personalised upper bound of 0.8801 (papers/rendle-2009-bpr).,recommending-research/rec-implicit-signals.md
+50,"Catalogue: hundreds of thousands of items, tens of users.",recommending-research/design/inputs/framework-v0.1.md
+51,"The ingestion pipeline supplies canonical ID, title, description, source/channel, duration, language, dates, transcripts where available, thumbnails and optional scene descriptions.",recommending-research/design/inputs/framework-v0.1.md
+52,"Canonicalise using ISBN/ASIN/provider IDs where licensed, plus normalised title/author/edition matching and explicit match confidence.",recommending-research/design/inputs/framework-v0.1.md
+53,"Weak signals predict later consumption: in Spotify's audiobook work, more follows raised the odds of a later stream by 118%, previews by 18% (Spotify, 198 million interactions, authors' claim) (papers/denadai-2024-spotify-audiobooks).",recommending-research/rec-implicit-signals.md
+54,"Playback segments can refine topic preferences if available, but segment-level skipping or rewinding must be interpreted cautiously.",recommending-research/design/inputs/framework-v0.1.md
+55,"Log for duration from day one: media duration, unique coverage, wall-clock time, whether the end was reached, what followed, start source.",recommending-research/rec-implicit-signals.md
+56,"Exact against approximate search: time exact top-100 search against hnswlib at ef 50, 100 and 200.",recommending-research/rec-item-representation.md
+57,"One preference reading per episode, with five fields kept apart as §5.3 asks: preference sign, confidence weight, exposure opportunity (slot, visible time), intentionality (chosen, autoplayed, assigned, resumed) and end reason.",recommending-research/rec-implicit-signals.md
+58,"H2 exposure signals help: One outcome model fitted four ways (raw watch time, binary, weighted, plus passed-over negatives) on chronological held-out choices",recommending-research/design/engine.md
+59,"Library (`catalogue.py` writes, `library.py` reads, `youtube.py` asks): ported in November 2026 from the storage service (a Cloudflare Worker over D1), which managed it until then.",tubes/docs/overview.md
+60,"Their example: the most loved film is watched once, a merely liked series every week (papers/hu-2008-implicit-cf).",recommending-research/rec-implicit-signals.md
+61,D20: Planning beyond the next item only where an activity changes the next state (learning first; series and long books later).,recommending-research/design/engine.md
+62,Whether any public dataset shares item identity with our video catalogue.,recommending-research/rec-item-representation.md
+63,"Reviews of a work describe the book, not the listener.",recommending-research/rec-item-representation.md
+64,"KuaiRand logs 12 outcomes per interaction (click, long view, like, follow, hate and others), enough to test separate predictors on public data (repos/kuairand-dataset).",recommending-research/rec-outcomes.md
+65,"Outside graphs: on Goodreads, time-split, compare popularity, mean-embedding kNN, similar-books neighbours and a blend, for warm and cold users.",recommending-research/rec-item-representation.md
+66,"Weak signals (follows, previews, abandoned purchases) were the biggest ablation (HR@10 0.353 to 0.267).",recommending-research/rec-item-representation.md
+67,"Watch a library of online videos at home, at 1080p, without waiting and without depending on a third-party player.",tubes/docs/overview.md
+68,"Observed watch time is `min(counterfactual watch time, duration)`, so a completed play says only ""at least this long""",recommending-research/rec-implicit-signals.md
+69,Optimise expected satisfaction and desirable listening within realistic time budgets rather than recommending long books solely for potential hours.,recommending-research/design/inputs/framework-v0.1.md
+70,"Database (`db.py`, `models.py`, `migrations/`): Tubes' own tables through strata-python's `strata_python.db`: the library (`channels` with their sync state, `videos`), `copies` (one row per cached video: state, size, formats, pinned) and `plays` (one row per play).",tubes/docs/overview.md
+71,Until now Up next was a plain random pick of the library (`library.shuffle`).,tubes/src/tubes/upnext.py
+72,"Its ranking label is built from watch time, so the comparison partly measures agreement with the authors' own idea of interest.",recommending-research/rec-implicit-signals.md
+73,"Ekstrand and Willemsen argue that behaviour measures what people do, not what they would endorse, and cite Netflix's admission that watching ""cannot distinguish between a user deriving value from the service and addiction""; a position paper with no data (papers/ekstrand-2016-behaviorism).",recommending-research/rec-implicit-signals.md
+74,"Review aspects for books: a fixed list of about eight aspects per domain, extracted by a language model with quoted evidence and audited on a hand-labelled sample.",recommending-research/rec-item-representation.md
+75,"D15: Items are represented by one versioned sentence encoder (subject and style embeddings kept apart), resolved entities, and outside item-item links; search is exact per eligibility class until measured latency needs HNSW.",recommending-research/design/engine.md
+76,"Multimodal: no stored source measures what images, audio or video add to text.",recommending-research/rec-item-representation.md
+77,"Extract aspects (pacing, prose, depth, accessibility, characterisation, narrative structure, humour, narrator delivery), aspect sentiment, disagreement, review counts and evidence spans.",recommending-research/design/inputs/framework-v0.1.md
+78,Long items get finished less often and short ones more often whatever people think of them; the top slot gets clicked whatever is in it; autoplay keeps going without anyone choosing.,recommending-research/rec-implicit-signals.md
+79,No stored source measures autoplay on a modern player.,recommending-research/rec-implicit-signals.md
+80,"So the engine should record what was shown, where, how it started and how it ended, and turn each episode into a small amount of evidence rather than a vote per event.",recommending-research/rec-implicit-signals.md
+81,"Example mapping: `video:123` is a 52-minute documentary, topics Roman history/engineering, creator X, editorial D=.8, semantic and presentation vectors.",recommending-research/design/inputs/framework-v0.1.md
+82,"Whether duration bias can be removed for long-form video: R16 and Zhao test short video only, and R16 does not model censoring.",recommending-research/rec-implicit-signals.md
+83,"On KuaiRand-Pure, compare raw watch time, a duration-conditioned percentile and the censored likelihood as labels, judged by calibration per duration bucket on the random exposures (repos/kuairand-dataset).",recommending-research/rec-implicit-signals.md
+84,"Elearning content offered later (videos, books) is represented as media.",recommending-research/rec-item-representation.md
+85,"Generic: nothing in the repo names real channels, videos or viewers; which channels are followed is data.",tubes/docs/overview.md
+86,"Reuse outputs from automated video ingest and scene segmentation where available, with provenance and compatible timestamps.",recommending-research/design/inputs/framework-v0.1.md
+87,"Long-term behaviour: sample completion may reveal narrator preference; acquisition/download is aspiration, not consumption.",recommending-research/design/inputs/framework-v0.1.md
+88,"A deliberate 30-minute play, followed by a later manual resume, yields two correlated playback episodes and a stronger persistence estimate.",recommending-research/design/inputs/framework-v0.1.md
+89,"On about 300,000 set-top boxes (operator's data, one split, no intervals), expected percentile rank was 8.35% at 200 factors against 10.74% for item-item cosine and 16.46% for popularity; factorising raw counts gave 13.40% and binary without confidence 10.49% (100 factors).",recommending-research/rec-implicit-signals.md
+90,Record p50 and p95 latency and recall against exact search.,recommending-research/rec-item-representation.md
+91,UCSD Book Graph [R36] offers a historical research dataset with roughly 2.3 million books and interaction/review graphs; verify permitted use and current applicability.,recommending-research/design/inputs/framework-v0.1.md
+92,"Treat a completed short item as a lower bound and an unfinished audiobook as censored, modelled by survival (Zhao; rec-outcomes.md).",recommending-research/rec-implicit-signals.md
+93,"Amazon Reviews 2023 has 571.5 million reviews in 33 categories, Books with 29.5 million ratings, no audiobook category and no stated licence (repos/amazon-reviews-2023).",recommending-research/rec-item-representation.md
+94,A work-level rating or review cannot establish the quality of a particular narrator.,recommending-research/design/inputs/framework-v0.1.md
+95,Embeddings against text search (H1): embed the video catalogue.,recommending-research/rec-item-representation.md
+96,Removing audiobook-audiobook edges cut coverage from 22.3% to 9.4%.,recommending-research/rec-item-representation.md
+97,"In plain words: a play, a finished video or a hover tells us something, but not the same thing, and not as much as a raw count suggests.",recommending-research/rec-implicit-signals.md
+98,"Keep a few explicit signals: saves and follows as their own outcome (Nazari, De Nadai), and an adult's stated aims (Ekstrand).",recommending-research/rec-implicit-signals.md
+99,"D7: One preference reading per episode with five separate fields: preference sign, confidence weight, exposure opportunity, intentionality, end reason.",recommending-research/design/engine.md
+100,"For Flashtap: the delayed outcome is next-session first-try accuracy on a skill, the headline metric in learning-research (L11 evaluation, its `design/flashtap-changes.md` E8); in-session accuracy, hints, response time and choosing to continue are its progressive trace, never the reward (the day-two proxy failure).",recommending-research/rec-outcomes.md
+101,"About ten days explain over half the per-listener variance; for the show mean, eight days explain 50% and a month 95%.",recommending-research/rec-outcomes.md
+102,"From audiobook logs, fit daily coverage traces over 60 days and report how many days explain half the variance of completion.",recommending-research/rec-outcomes.md
+103,"Web app (`web/`): React 19 on strata-react; playback is Strata's `MediaPlayer` with its HLS engine (`strata-react/hls`, set up in `web/src/player.ts`).",tubes/docs/overview.md
+104,"A channel added by link, id or @handle is followed; a sync reads its uploads playlist 50 at a time and asks for the details of videos not already held, 50 per call (one quota unit each).",tubes/docs/overview.md
+105,How large Spotify's play-against-subscription effect was on total listening: the paper reports only relative bars by category.,recommending-research/rec-implicit-signals.md
+106,"Represent users as several interest clusters of item embeddings with recency weights (framework §6.1), and use the mean-embedding kNN as the first baseline for every surface.",recommending-research/rec-item-representation.md
+107,"H1 content-first beats local CF: The D12 table on MovieLens and Goodreads cut to 30-user samples, 20 repeats, then our video logs.",recommending-research/design/engine.md
+108,"Catalogue identity: distinguish work, edition, translation, abridgement, recording, narrator, publisher and language.",recommending-research/design/inputs/framework-v0.1.md
+109,"Many separate voluntary resumptions and a completed long book are strong sustained-preference evidence, but cap within-book correlation and account for habitual listening, sleep timers and offline data.",recommending-research/design/inputs/framework-v0.1.md
+110,"A video YouTube no longer has is hidden, not deleted: each sync of every channel rechecks a rolling slice of the library, and a fetch yt-dlp says is unavailable marks it at once; a recheck or fetch that finds it again brings it back.",tubes/docs/overview.md
+111,"The censored-likelihood model reached ranking AUC 0.735 against 0.661 for plain regression and 0.686 for completion rate on KuaiRand, and +2.9% mean watch time in a one-week test (Huawei platform, 5% traffic each arm, no intervals).",recommending-research/rec-implicit-signals.md
