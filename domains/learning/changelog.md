@@ -1,5 +1,11 @@
 # Learning taxonomy: changelog
 
+## 2026-12-14
+
+**Weekly intake: three phonics terms (branch `claude/project-thread-ghgo9x`).** Issues #172-#174 from learning-research. Nothing breaking.
+- `glossary.md`: **new** candidates `onset`, `schwa` and `minimal-pair`. J8 item 14 for veto.
+- `requests.md`: `issue-172` to `issue-174` outcome `candidate`.
+
 ## 2026-12-12
 
 Learning, primary maths. No breaking changes.

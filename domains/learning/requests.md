@@ -777,3 +777,39 @@ outcome, so the asker can look the answer up.
 - **From**: [#167](https://github.com/jburnhams/taxonomies/issues/167)
 - **Outcome**: candidate, `ten-frame`
 - **Answered**: 2026-12-12 by Codex
+
+### minimal pair (`issue-174`)
+
+- **Ask**: new
+- **Concept**: A minimal pair is two spoken words that differ in only one phoneme (pin, pen), which a learner must hear the whole word to tell apart.
+- **Looked at**: lookup 'minimal pair': only 'peer pair' came back, which is about people.
+- **Example**: curriculum/subjects/english/word-reading/nodes.json, english.word_reading.hear_minimal_pairs
+- **Warrant**: minimal pair 6 in curriculum and exercises, 2026-12-08
+- **Asked**: jburnhams/learning-research, branch claude/project-thread-u08956 (phonics skills from three phonics repos), 2026-12-08
+- **From**: [#174](https://github.com/jburnhams/taxonomies/issues/174)
+- **Outcome**: candidate, `minimal-pair`
+- **Answered**: 2026-12-14, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### schwa (`issue-173`)
+
+- **Ask**: new
+- **Concept**: A schwa is a weak vowel phoneme, the unstressed sound at the end of ladder or in about, which phonics teaching warns against adding after a consonant.
+- **Looked at**: lookup 'schwa': no term found; 'phoneme' is broader and does not carry the rule about not adding it.
+- **Example**: curriculum/subjects/english/word-reading/nodes.json, english.word_reading.schwa_er_ending
+- **Warrant**: schwa 5 in curriculum, exercises and the changelog, 2026-12-08 (misc.english.added_schwa already uses it)
+- **Asked**: jburnhams/learning-research, branch claude/project-thread-u08956 (phonics skills from three phonics repos), 2026-12-08
+- **From**: [#173](https://github.com/jburnhams/taxonomies/issues/173)
+- **Outcome**: candidate, `schwa`
+- **Answered**: 2026-12-14, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### onset (`issue-172`)
+
+- **Ask**: new
+- **Concept**: An onset is the part of a syllable that comes before its vowel, which with the rime makes the syllable (the m in mat).
+- **Looked at**: lookup 'onset': no term found; 'rime' is its other half, and 'phoneme' is a single sound, where an onset may be one phoneme or several (the str in strap).
+- **Example**: curriculum/subjects/english/word-reading/nodes.json, english.word_reading.blend_onset_rime
+- **Warrant**: onset 4 in curriculum and exercises, 2026-12-08
+- **Asked**: jburnhams/learning-research, branch claude/project-thread-u08956 (phonics skills from three phonics repos), 2026-12-08
+- **From**: [#172](https://github.com/jburnhams/taxonomies/issues/172)
+- **Outcome**: candidate, `onset`
+- **Answered**: 2026-12-14, Claude (intake in the Taxonomies project, asked by Jonathan)

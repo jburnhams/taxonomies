@@ -28,6 +28,7 @@ learning-research (private) at `d6e1959`.
 11. **`loop`** (2026-12-08, issue-164) over the asker's "repetition" (an alias), which collides with spaced repetition (`spaced-practice`); "selection" is not an alias of `branching`, since "item selection" is an alias of `sequencing`. `food chain role` is kept as one term, its four roles in the scope, since "producer" and "consumer" alone have other senses (financial literacy).
 12. **Primary maths** (2026-12-12). Use `factor` for either input in a multiplication and `multiple` for a result relative to a given number. The statistics sense of `median` excludes the geometric sense.
 13. **Primary maths families** (2026-12-12). Use geometric volume to keep the musical alias “volume” with dynamics. Lateral direction covers left and right. Pair of brackets, order of operations and set of objects each name a single concept despite their final plural noun.
+14. **Phonics terms** (2026-12-14, issues 172-174). `onset` keeps the phonics word, paired with `rime`; its scope says it is not a musical note's start, and "syllable onset" is an alias. `schwa` and `minimal pair` are the linguistics words every phonics source uses, with no clearer plain term.
 
 ## Area values (`area`)
 
@@ -4257,3 +4258,37 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Status**: candidate
 - **Warrant**: learning-research MEP, `y4/practice/p136/q03`
 - **History**: 2026-12-12 added as candidate.
+
+### onset (`onset`)
+
+- **Definition**: An onset is a part of a syllable: the sounds that come before its vowel sound.
+- **Scope**: Includes one consonant sound (the *m* in *mat*) or a cluster of them (the *str* in *strap*), and none at all in a syllable that starts with its vowel (*at*). Excludes the rest of the syllable from the vowel on (`rime`), a single sound (`phoneme`) and the start of a musical note.
+- **Aliases**: syllable onset
+- **Example**: The onset of *flat* is *fl* and its rime is -at; blending the two reads the word.
+- **Near miss**: The -at in *mat*: it comes after the onset and is the `rime`.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#172): 4 uses in its curriculum and exercises, `english.word_reading.blend_onset_rime`
+- **History**: 2026-12-14 added as candidate (issue-172). `rime`'s scope already named it.
+
+### schwa (`schwa`)
+
+- **Definition**: A schwa is a weak, unstressed vowel sound, the "uh" heard at the end of *ladder* and the start of *about*.
+- **Scope**: Includes the sound a learner wrongly adds after a consonant when saying it alone (saying "buh" for /b/), which phonics teaching avoids by keeping consonant sounds short and pure. Excludes the other vowel phonemes, which are stressed or full (`phoneme`), and the letters that write it, which vary (*er*, *a*, *o*).
+- **Example**: The last sound of *ladder*; saying "muh" for /m/ adds a schwa.
+- **Near miss**: The /u/ in *cup*: a full short vowel, not a schwa.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#173): 5 uses in its curriculum, exercises and changelog, `english.word_reading.schwa_er_ending`
+- **History**: 2026-12-14 added as candidate (issue-173).
+
+### minimal pair (`minimal-pair`)
+
+- **Definition**: A minimal pair is a pair of spoken words that differ in one phoneme only.
+- **Scope**: Includes pairs that differ in the first, middle or last sound (*pin* and *pen*, *pin* and *bin*, *pin* and *pit*), used to train a learner to hear the whole word. Excludes words that differ in more than one sound, and two people paired for work (`peer-pair`).
+- **Example**: *ship* and *sheep*: they differ in one vowel sound.
+- **Near miss**: *seat* and *street*: they differ in more than one sound, so they are not a minimal pair.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-08 (taxonomies#174): 6 uses in its curriculum and exercises, `english.word_reading.hear_minimal_pairs`
+- **History**: 2026-12-14 added as candidate (issue-174).
