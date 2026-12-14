@@ -1,0 +1,71 @@
+"""Thin runner for one fresh-session rater call, with a run record (format of tools/run_rater.py).
+
+Adds the Antigravity CLI (`agy`) as a route, which run_rater.py does not have, without
+editing run_rater.py (another branch is changing it). Each call runs in a new empty
+directory with only the prompt. Claude and Codex go through run_rater's own runners.
+"""
+import json, re, subprocess, sys, tempfile, hashlib, time, threading
+from datetime import datetime, timezone
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[5] / "tools"))
+import run_rater as rr
+
+AGY_MODELS = {"carbon": "Gemini 4 Carbon (High)", "neon": "Gemini 4 Neon (High)", "neon-x": "Gemini 4 Neon (XHigh)"}
+_versions = {}
+_lock = threading.Lock()
+
+def version(tool):
+    with _lock:
+        if tool not in _versions:
+            _versions[tool] = rr.tool_version(tool)
+    return _versions[tool]
+
+def run_agy(prompt, cwd, model_key):
+    cmd = ["agy", "--model", AGY_MODELS[model_key], "--sandbox", "--output-format", "text", "-p", prompt]
+    res = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, timeout=rr.TIMEOUT_S)
+    if res.returncode != 0 or not res.stdout.strip():
+        raise RuntimeError(f"agy failed (exit {res.returncode}): {(res.stderr or res.stdout)[:300]}")
+    return res.stdout.strip(), AGY_MODELS[model_key], res.stdout + "\n--stderr--\n" + res.stderr
+
+def call(reader, prompt, attempts=3):
+    """reader: claude | claude-opus | openai | carbon | neon. Returns (answer, record_fields)."""
+    last = None
+    for n in range(attempts):
+        try:
+            with tempfile.TemporaryDirectory(prefix="rater-") as tmp:
+                cwd = Path(tmp)
+                if reader == "claude":
+                    ans, model, raw = rr.run_claude(prompt, cwd, "claude-sonnet-5-5", None); tool = "claude"; fam = "claude"
+                elif reader == "claude-opus":
+                    ans, model, raw = rr.run_claude(prompt, cwd, "claude-opus-5-5", None); tool = "claude"; fam = "claude"
+                elif reader == "openai":
+                    ans, model, raw = rr.run_codex(prompt, cwd, None, None); tool = "codex"; fam = "openai"
+                else:
+                    ans, model, raw = run_agy(prompt, cwd, reader); tool = "agy"; fam = "gemini"
+            rec = {"family": fam, "route": "cli", "tool": tool, "tool_version": version(tool), "model": model,
+                   "effort": "High (set in model name)" if tool == "agy" else "unset (CLI default)",
+                   "date_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+                   "isolation": {"empty_cwd": True, "tools_off": tool == "claude", "read_only": True,
+                                 "user_settings_and_memory": {"claude": "not loaded (--setting-sources '')",
+                                    "codex": "user config ignored; ~/.codex/AGENTS.md still loaded",
+                                    "agy": "not switched off (agy has no such flag); --sandbox, new empty directory"}[tool]},
+                   "system_prompt_caveat": rr.SYSTEM_PROMPT_CAVEAT,
+                   "deviations": [] if tool == "claude" else (
+                        ["tools_off: codex exec has no tools-off switch; read-only sandbox in an empty directory instead",
+                         "user_settings_and_memory: ~/.codex/AGENTS.md is still loaded"] if tool == "codex" else
+                        ["tools_off: agy has no tools-off switch; --sandbox in a new empty directory instead",
+                         "user_settings_and_memory: agy's own settings and memory cannot be switched off"]),
+                   "prompt_sha256": rr.sha256(prompt)}
+            return ans, rec, raw
+        except Exception as e:  # retry transient failures
+            last = e; time.sleep(3 * (n + 1))
+    raise last
+
+def save(dirpath, stem, prompt, ans, rec, raw):
+    d = Path(dirpath); d.mkdir(parents=True, exist_ok=True)
+    (d / f"{stem}.prompt.md").write_text(prompt, encoding="utf-8")
+    (d / f"{stem}.answer.md").write_text(ans + "\n", encoding="utf-8")
+    (d / f"{stem}.raw.txt").write_text(raw, encoding="utf-8")
+    rec = dict(rec, prompt_file=f"{stem}.prompt.md", answer_file=f"{stem}.answer.md",
+               answer_sha256=rr.sha256((d / f"{stem}.answer.md").read_text(encoding="utf-8")), raw_file=f"{stem}.raw.txt")
+    (d / f"{stem}.json").write_text(json.dumps(rec, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
