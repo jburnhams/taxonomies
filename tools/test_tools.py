@@ -5,10 +5,12 @@ import copy
 import csv
 import hashlib
 import json
+import os
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -118,6 +120,44 @@ class WordTests(unittest.TestCase):
         t = cr.parse_terms(text)
         self.assertEqual(t["alpha"]["Status"], "approved")
         self.assertEqual(t["beta"]["Definition"], "e")
+
+
+class OpencodeTests(unittest.TestCase):
+    """The OpenCode route, against a stand-in `opencode` that prints the JSON events the real one does."""
+
+    def stand_in(self, tmp: Path, body: str) -> dict:
+        script = tmp / "opencode"
+        script.write_text("#!/bin/sh\n" + body)
+        script.chmod(0o755)
+        return dict(os.environ, PATH=f"{tmp}{os.pathsep}{os.environ['PATH']}")
+
+    def test_the_answer_is_the_text_events_and_the_run_is_recorded_with_its_deviations(self) -> None:
+        events = ('{"type":"step_start"}\n{"type":"text","part":{"type":"text","text":"id,v\\n"}}\n'
+                  '{"type":"text","part":{"type":"text","text":"a,x\\n"}}\n{"type":"step_finish"}')
+        with tempfile.TemporaryDirectory() as t:
+            tmp = Path(t)
+            env = self.stand_in(tmp, "if [ \"$1\" = --version ]; then echo opencode v9.9.9; exit 0; fi\ncat >/dev/null\n"
+                                     f"printf '%s' '{events}'\n")
+            (tmp / "prompt.md").write_text("sort these")
+            with mock.patch.dict(os.environ, env, clear=True):
+                code = rr.main(["cli", "opencode", str(tmp / "prompt.md"), "--family", "openai", "--model", "opencode-go/some-model",
+                                "--run-json", str(tmp / "run.json"), "--out", str(tmp / "answer.csv"), "--extract", "csv"])
+            record = json.loads((tmp / "run.json").read_text())
+            self.assertEqual(code, 0)
+            self.assertEqual((tmp / "answer.csv").read_text(), "id,v\na,x\n")
+            self.assertEqual((record["family"], record["tool"], record["tool_version"], record["model"]),
+                             ("openai", "opencode", "opencode v9.9.9", "opencode-go/some-model"))
+            self.assertTrue(any("OpenCode" in d for d in record["deviations"]))
+            self.assertTrue(record["isolation"]["empty_cwd"] and record["isolation"]["read_only"])
+
+    def test_it_needs_a_family_a_model_and_no_effort(self) -> None:
+        with tempfile.TemporaryDirectory() as t:
+            tmp = Path(t)
+            (tmp / "prompt.md").write_text("x")
+            base = ["cli", "opencode", str(tmp / "prompt.md"), "--run-json", str(tmp / "run.json")]
+            self.assertEqual(rr.main(base + ["--model", "p/m"]), 2)  # whose model is it
+            self.assertEqual(rr.main(base + ["--family", "openai"]), 2)  # which model
+            self.assertEqual(rr.main(base + ["--family", "openai", "--model", "p/m", "--effort", "high"]), 2)
 
 
 class StampTests(unittest.TestCase):

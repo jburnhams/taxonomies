@@ -16,6 +16,8 @@ Usage:
                              [--model M] [--effort E]
   python3 tools/run_rater.py cli codex  PROMPT --run-json RUN.json [--out ANSWER] [--extract csv]
                              [--model M] [--effort E]
+  python3 tools/run_rater.py cli opencode PROMPT --family F --model PROVIDER/MODEL --run-json RUN.json
+                             [--out ANSWER] [--extract csv]
   python3 tools/run_rater.py api gemini PROMPT --run-json RUN.json [--out ANSWER] [--extract csv]
                              [--model M] [--paid]
   python3 tools/run_rater.py subagent CONVERSATION_ID --family gemini --prompt PROMPT
@@ -123,6 +125,27 @@ def run_codex(prompt: str, cwd: Path, model: str | None, effort: str | None) -> 
     return out_file.read_text(encoding="utf-8"), m.group(1), raw + (f"\n[effort {e.group(1)}]" if e else "")
 
 
+def run_opencode(prompt: str, cwd: Path, model: str | None, effort: str | None) -> tuple[str, str, str]:
+    """OpenCode (its Go plan and free models): `opencode run --agent plan` in an empty folder, prompt on stdin, the answer from the
+    text events of the JSON stream. `plan` is its read-only agent; the CLI has no reasoning-effort switch, so `effort` is refused."""
+    if not model:
+        raise RuntimeError("opencode needs --model PROVIDER/MODEL (opencode models lists them)")
+    if effort:
+        raise RuntimeError("opencode run has no reasoning-effort switch; pick a model variant in --model (provider/model#variant)")
+    cmd = ["opencode", "run", "--archived", "--format", "json", "--agent", "plan", "-m", model]
+    res = subprocess.run(cmd, input=prompt, cwd=cwd, capture_output=True, text=True, timeout=TIMEOUT_S)
+    events = []
+    for line in res.stdout.splitlines():
+        try:
+            events.append(json.loads(line))
+        except json.JSONDecodeError:
+            continue
+    text = "".join(e["part"].get("text", "") for e in events if e.get("type") == "text" and isinstance(e.get("part"), dict))
+    if res.returncode != 0 or not text.strip():
+        raise RuntimeError(f"opencode failed (exit {res.returncode}): {(res.stderr or res.stdout).strip()[-300:]}")
+    return text, model, res.stdout
+
+
 SECRETS_ENV = Path.home() / ".config/strata-models/secrets.env"
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 GEMINI_DEFAULT_MODEL = "gemini-3.8-flash"
@@ -195,7 +218,9 @@ def finish(args: argparse.Namespace, record: dict, answer: str) -> None:
 
 def cmd_cli(args: argparse.Namespace) -> int:
     prompt = Path(args.prompt).read_text(encoding="utf-8")
-    runner = {"claude": run_claude, "codex": run_codex}[args.tool]
+    runner = {"claude": run_claude, "codex": run_codex, "opencode": run_opencode}[args.tool]
+    if args.tool == "opencode" and not args.family:
+        raise ValueError("opencode serves models of every family: say whose with --family claude, openai or gemini")
     version = tool_version(args.tool)  # before the paid call, so a metadata failure cannot lose an answer
     with tempfile.TemporaryDirectory(prefix="rater-") as tmp:
         cwd = Path(tmp)
@@ -203,9 +228,10 @@ def cmd_cli(args: argparse.Namespace) -> int:
         answer, model, raw = runner(prompt, cwd, args.model, args.effort)
     save_raw(Path(args.run_json), raw)
     claude = args.tool == "claude"
+    opencode = args.tool == "opencode"
     reported = re.search(r"^reasoning effort:\s*(\S+)", raw, re.M)  # codex prints it; claude does not
     record = {
-        "family": "claude" if claude else "openai",
+        "family": args.family if opencode else ("claude" if claude else "openai"),
         "route": "cli",
         "tool": args.tool,
         "tool_version": version,
@@ -217,16 +243,22 @@ def cmd_cli(args: argparse.Namespace) -> int:
             "tools_off": claude,
             "read_only": True,
             "user_settings_and_memory": "not loaded (--setting-sources '')" if claude else (
+                "not disabled: opencode has no switch for its user config or rules; run in an empty folder with its read-only plan agent"
+                if opencode else
                 "user config ignored (--ignore-user-config, --ignore-rules, project_doc_max_bytes=0); "
                 "~/.codex/AGENTS.md is still loaded"
             ),
         },
         "system_prompt_caveat": SYSTEM_PROMPT_CAVEAT,
-        "deviations": [] if claude else [
+        "deviations": [] if claude else ([
+            "route: the model is reached through OpenCode (Go plan), not its vendor's own CLI (method M4 names codex exec and agy -p)",
+            "tools_off: `opencode run` has no tools-off switch; its read-only plan agent in an empty directory instead",
+            "user_settings_and_memory: opencode's own config and rules are not switched off (none refer to this repo)",
+        ] if opencode else [
             "tools_off: codex exec has no tools-off switch; a read-only sandbox in an empty directory instead",
             "user_settings_and_memory: no supported switch removes the user's ~/.codex/AGENTS.md "
             "(a probe on 2026-12-03 showed the reader answering from it); its content is about repo workflow",
-        ],
+        ]),
         "prompt_file": args.prompt,
         "prompt_sha256": sha256(prompt),
     }
@@ -328,10 +360,11 @@ def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="mode", required=True)
     c = sub.add_parser("cli")
-    c.add_argument("tool", choices=["claude", "codex"])
+    c.add_argument("tool", choices=["claude", "codex", "opencode"])
     c.add_argument("prompt")
     c.add_argument("--model")
     c.add_argument("--effort")
+    c.add_argument("--family", choices=["claude", "openai", "gemini"], help="whose model it is (required for opencode)")
     a = sub.add_parser("api")
     a.add_argument("provider", choices=["gemini"])
     a.add_argument("prompt")
