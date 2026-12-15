@@ -1321,11 +1321,11 @@ use for it, a definition, an example and a near miss.
 
 ### watch time (`watch-time`)
 
-- **Definition**: Watch time is a measure: the seconds of a work actually seen or heard, each second counted once.
-- **Scope**: Includes listening time. Excludes the length of the work and a skipped part counted as seen.
+- **Definition**: Watch time is a measure: the elapsed time a person spent watching or listening, which a faster playback speed shortens.
+- **Scope**: Includes listening time. Excludes the length of the work and the content covered (`coverage`).
 - **Aliases**: listening time, time spent, seconds seen
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.3: listen time and content coverage differ at variable playback speed.
-- **Near miss**: Fraction of a work played: the share of the work, not the seconds.
+- **Near miss**: Fraction of a work played: the share of the work, which does not change with playback speed.
 - **Kind**: property
 - **Status**: approved
 - **Warrant**: watch time 77 / 18

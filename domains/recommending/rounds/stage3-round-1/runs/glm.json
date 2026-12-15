@@ -1,0 +1,24 @@
+{
+  "family": "zhipu",
+  "route": "api",
+  "tool": "strata-models POST /api/jobs, role text (http://127.0.0.1:8366)",
+  "tool_version": "service on the home server",
+  "model": "glm-5.3-opencode-go (job 804815)",
+  "effort": "default (the model's own; no sampling settings sent)",
+  "date_utc": "2026-12-15T00:08Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "none: a text job carries only the prompt"
+  },
+  "system_prompt_caveat": "No system prompt was sent by this tool; the model's provider may add its own.",
+  "deviations": [
+    "route: reached through strata-models' queue (its OpenCode Go plan windows and budgets), not the vendor's own CLI"
+  ],
+  "prompt_file": "prompt-openai.md",
+  "prompt_sha256": "11f752c0d485188863176e9a00227a8ede80e919936ccb20ca2b1580a2770e5d",
+  "answer_file": "answers/glm.csv",
+  "answer_sha256": "db0cff7afc2e933597e4591ff3452c8c49e796f2f6c167b72c1f0fc282f3c02b",
+  "raw_file": "glm.raw.txt"
+}
