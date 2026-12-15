@@ -134,6 +134,17 @@ three ways that matter:
   is from Jonathan's machine notes (`jburnhams/docs`, `tech/code/strata-models/log.md`:
   Google disables accounts for it).
 - **Changes**: process step 8; each round's `README.md`.
+- **OpenCode as a route** (Jonathan, 2026-12-14: "update taxonomy so it also uses opencode go"): a family's model may be reached through OpenCode
+  (the Go plan and its free models) when its own CLI cannot be used, for example when Codex is over its usage limit:
+  `python3 tools/run_rater.py cli opencode PROMPT --family openai --model opencode-go/<model> --run-json RUN.json`. The family is the model
+  maker's, not OpenCode's, so three families still means three makers. The run is the same M6 run (a new empty folder, OpenCode's
+  read-only `plan` agent, the prompt on stdin, the answer from its JSON events) and its record names the route as a deviation (the
+  model was not reached through its vendor's CLI, tools are not switched off, the user's own config is not switched off). `--effort` is
+  refused: OpenCode has no such switch.
+  The service on the home server, strata-models, also serves OpenCode's Go plan and free models (its usage windows and budgets are kept
+  there), and `python3 tools/run_rater.py api strata-models PROMPT --family F --model KEY --run-json RUN.json` runs one as a `text` job,
+  the prompt as its only input; `GET /api/roles/text/models` lists the keys. That is the route to use when the model is one the
+  service offers (Jonathan, 2026-12-14: "it's on strata-models"); the CLI route is for a model it does not.
 
 ## M7. An item is a section's heading and its opening text, and raters sort the mechanism (◆ J26)
 

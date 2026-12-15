@@ -16,8 +16,12 @@ Usage:
                              [--model M] [--effort E]
   python3 tools/run_rater.py cli codex  PROMPT --run-json RUN.json [--out ANSWER] [--extract csv]
                              [--model M] [--effort E]
+  python3 tools/run_rater.py cli opencode PROMPT --family F --model PROVIDER/MODEL --run-json RUN.json
+                             [--out ANSWER] [--extract csv]
   python3 tools/run_rater.py api gemini PROMPT --run-json RUN.json [--out ANSWER] [--extract csv]
                              [--model M] [--paid]
+  python3 tools/run_rater.py api strata-models PROMPT --family F --model KEY --run-json RUN.json
+                             [--out ANSWER] [--extract csv]
   python3 tools/run_rater.py subagent CONVERSATION_ID --family gemini --prompt PROMPT
                              --run-json RUN.json [--out ANSWER] [--extract csv] [--model-note TEXT]
                              [--deviation TEXT ...]
@@ -123,6 +127,34 @@ def run_codex(prompt: str, cwd: Path, model: str | None, effort: str | None) -> 
     return out_file.read_text(encoding="utf-8"), m.group(1), raw + (f"\n[effort {e.group(1)}]" if e else "")
 
 
+def run_opencode(prompt: str, cwd: Path, model: str | None, effort: str | None) -> tuple[str, str, str]:
+    """OpenCode (its Go plan and free models): `opencode run --agent plan` in an empty folder, prompt on stdin, the answer from the
+    text events of the JSON stream. `plan` is its read-only agent; the CLI has no reasoning-effort switch, so `effort` is refused."""
+    if not model:
+        raise RuntimeError("opencode needs --model PROVIDER/MODEL (opencode models lists them)")
+    if effort:
+        raise RuntimeError("opencode run has no reasoning-effort switch; pick a model variant in --model (provider/model#variant)")
+    cmd = ["opencode", "run", "--archived", "--format", "json", "--agent", "plan", "-m", model]
+    res = subprocess.run(cmd, input=prompt, cwd=cwd, capture_output=True, text=True, timeout=TIMEOUT_S)
+    events: list[dict] = []
+    for line in res.stdout.splitlines():
+        try:
+            e = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        if isinstance(e, dict):
+            events.append(e)
+    parts = [e["part"] for e in events if isinstance(e.get("part"), dict)]
+    # The plan agent is read-only by its name alone, which a user's config could change: a rater that used any tool is refused.
+    tools = sorted({str(x.get("tool") or x.get("type")) for x in parts if x.get("type") in ("tool", "tool-call", "tool_use")})
+    if tools:
+        raise RuntimeError(f"the opencode rater used tools ({', '.join(tools)}); a rater must answer from the prompt alone (M6)")
+    text = "".join(str(x.get("text") or "") for x in parts if x.get("type") == "text")
+    if res.returncode != 0 or not text.strip():
+        raise RuntimeError(f"opencode failed (exit {res.returncode}): {(res.stderr or res.stdout).strip()[-300:]}")
+    return text, model, res.stdout
+
+
 SECRETS_ENV = Path.home() / ".config/strata-models/secrets.env"
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 GEMINI_DEFAULT_MODEL = "gemini-3.8-flash"
@@ -169,6 +201,39 @@ def run_gemini_api(prompt: str, model: str, key: str, attempts: int = 6) -> tupl
     return text, data.get("modelVersion") or model, raw
 
 
+STRATA_MODELS_URL = "http://127.0.0.1:8366"
+
+
+def run_strata_models(prompt: str, model: str, base: str, max_tokens: int, app: str = "taxonomies") -> tuple[str, str, str]:
+    """A `text` job on the strata-models service (its OpenCode Go and free models, among others): queued with the prompt and a `max_tokens`
+    cap as its params, polled until it finishes. The service keeps the plan's usage windows and the budgets, so this is the way to reach
+    OpenCode Go. An answer the model stopped short of (its finish reason is a length cut) is refused, not kept as a partial one."""
+    def call(method: str, path: str, body: dict | None = None) -> dict:
+        req = urllib.request.Request(base + path, method=method, headers={"Content-Type": "application/json"},
+                                     data=None if body is None else json.dumps(body).encode("utf-8"))
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT_S) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            raise RuntimeError(f"strata-models at {base}: HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:300]}") from e
+        except urllib.error.URLError as e:
+            raise RuntimeError(f"strata-models at {base}: {e}") from e
+    job = call("POST", "/api/jobs", {"role": "text", "params": {"prompt": prompt, "max_tokens": max_tokens}, "app": app, "model": model})
+    deadline = time.monotonic() + 3600
+    while job.get("status") in ("queued", "running"):
+        if time.monotonic() > deadline:
+            raise RuntimeError(f"strata-models job {job.get('id')} was still {job.get('status')} after an hour")
+        job = call("GET", f"/api/jobs/{int(job['id'])}?wait=30")
+    result = job.get("result") or {}
+    text = result.get("text") if isinstance(result, dict) else None
+    if job.get("status") != "done" or not isinstance(text, str) or not text.strip():
+        raise RuntimeError(f"strata-models job {job.get('id')} {job.get('status')}: {job.get('error') or 'no text'}")
+    finish = str(result.get("finish") or "")
+    if finish.upper() in ("MAX_TOKENS", "LENGTH", "MAX_OUTPUT_TOKENS"):
+        raise RuntimeError(f"strata-models job {job['id']} stopped at the {max_tokens}-token cap (finish {finish}); raise --max-tokens")
+    return text, f"{model} (job {job['id']})", json.dumps(job)
+
+
 def save_raw(run_json: Path, raw: str) -> None:
     run_json.parent.mkdir(parents=True, exist_ok=True)
     run_json.with_suffix(".raw.txt").write_text(raw, encoding="utf-8")
@@ -195,7 +260,11 @@ def finish(args: argparse.Namespace, record: dict, answer: str) -> None:
 
 def cmd_cli(args: argparse.Namespace) -> int:
     prompt = Path(args.prompt).read_text(encoding="utf-8")
-    runner = {"claude": run_claude, "codex": run_codex}[args.tool]
+    if args.family and args.tool != "opencode":
+        raise ValueError(f"--family is for the opencode route (it serves every family's models); {args.tool} is one family's own CLI")
+    runner = {"claude": run_claude, "codex": run_codex, "opencode": run_opencode}[args.tool]
+    if args.tool == "opencode" and not args.family:
+        raise ValueError("opencode serves models of every family: say whose with --family claude, openai or gemini")
     version = tool_version(args.tool)  # before the paid call, so a metadata failure cannot lose an answer
     with tempfile.TemporaryDirectory(prefix="rater-") as tmp:
         cwd = Path(tmp)
@@ -203,9 +272,10 @@ def cmd_cli(args: argparse.Namespace) -> int:
         answer, model, raw = runner(prompt, cwd, args.model, args.effort)
     save_raw(Path(args.run_json), raw)
     claude = args.tool == "claude"
+    opencode = args.tool == "opencode"
     reported = re.search(r"^reasoning effort:\s*(\S+)", raw, re.M)  # codex prints it; claude does not
     record = {
-        "family": "claude" if claude else "openai",
+        "family": args.family if opencode else ("claude" if claude else "openai"),
         "route": "cli",
         "tool": args.tool,
         "tool_version": version,
@@ -217,16 +287,23 @@ def cmd_cli(args: argparse.Namespace) -> int:
             "tools_off": claude,
             "read_only": True,
             "user_settings_and_memory": "not loaded (--setting-sources '')" if claude else (
+                "not disabled: opencode has no switch for its user config or rules; run in an empty folder with its read-only plan agent, "
+                "and refused if its events show any tool used"
+                if opencode else
                 "user config ignored (--ignore-user-config, --ignore-rules, project_doc_max_bytes=0); "
                 "~/.codex/AGENTS.md is still loaded"
             ),
         },
         "system_prompt_caveat": SYSTEM_PROMPT_CAVEAT,
-        "deviations": [] if claude else [
+        "deviations": [] if claude else ([
+            "route: the model is reached through OpenCode (Go plan), not its vendor's own CLI (method M4 names codex exec and agy -p)",
+            "tools_off: `opencode run` has no tools-off switch; its read-only plan agent in an empty directory instead",
+            "user_settings_and_memory: opencode's own config and rules are not switched off (none refer to this repo)",
+        ] if opencode else [
             "tools_off: codex exec has no tools-off switch; a read-only sandbox in an empty directory instead",
             "user_settings_and_memory: no supported switch removes the user's ~/.codex/AGENTS.md "
             "(a probe on 2026-12-03 showed the reader answering from it); its content is about repo workflow",
-        ],
+        ]),
         "prompt_file": args.prompt,
         "prompt_sha256": sha256(prompt),
     }
@@ -236,6 +313,14 @@ def cmd_cli(args: argparse.Namespace) -> int:
 
 def cmd_api(args: argparse.Namespace) -> int:
     prompt = Path(args.prompt).read_text(encoding="utf-8")
+    if args.provider == "strata-models":
+        if args.paid:
+            raise ValueError("--paid is for the gemini route; strata-models picks its own keys")
+        args.url = args.url or STRATA_MODELS_URL
+        args.max_tokens = args.max_tokens or 64000
+        return cmd_strata_models(args, prompt)
+    if args.family or args.url or args.max_tokens:
+        raise ValueError("--family, --url and --max-tokens are for the strata-models route; the gemini route takes --model and --paid")
     key_name = "GEMINI_API_KEY" if args.paid else "GEMINI_FREE_API_KEY"
     key = read_key(key_name)
     answer, model, raw = run_gemini_api(prompt, args.model or GEMINI_DEFAULT_MODEL, key)
@@ -258,6 +343,37 @@ def cmd_api(args: argparse.Namespace) -> int:
         "deviations": [],
         "credential": ("GEMINI_API_KEY (paid; used with the owner's permission; a direct call, so not in "
                        "strata-models' spend ledger)" if args.paid else "GEMINI_FREE_API_KEY (free tier; the paid key was not used)"),
+        "prompt_file": args.prompt,
+        "prompt_sha256": sha256(prompt),
+    }
+    finish(args, record, answer)
+    return 0
+
+
+def cmd_strata_models(args: argparse.Namespace, prompt: str) -> int:
+    if not (args.family and args.model):
+        raise ValueError("strata-models needs --family (whose model it is) and --model (its key: GET /api/roles/text/models)")
+    answer, model, raw = run_strata_models(prompt, args.model, args.url, args.max_tokens)
+    save_raw(Path(args.run_json), raw)
+    record = {
+        "family": args.family,
+        "route": "api",
+        "tool": f"strata-models POST /api/jobs, role text ({args.url})",
+        "tool_version": "service on the home server",
+        "model": model,
+        "effort": "default (the model's own; no sampling settings sent)",
+        "date_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+        "isolation": {
+            "empty_cwd": True,
+            "tools_off": True,
+            "read_only": True,
+            "user_settings_and_memory": "not loaded (a text job carries only the prompt)",
+        },
+        "max_tokens": args.max_tokens,
+        "system_prompt_caveat": "No system prompt was sent by this tool; the model's provider may add its own.",
+        "deviations": [
+            "route: reached through strata-models' queue (its OpenCode Go plan windows and budgets), not the vendor's own CLI"
+        ],
         "prompt_file": args.prompt,
         "prompt_sha256": sha256(prompt),
     }
@@ -328,15 +444,19 @@ def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="mode", required=True)
     c = sub.add_parser("cli")
-    c.add_argument("tool", choices=["claude", "codex"])
+    c.add_argument("tool", choices=["claude", "codex", "opencode"])
     c.add_argument("prompt")
     c.add_argument("--model")
     c.add_argument("--effort")
+    c.add_argument("--family", choices=["claude", "openai", "gemini"], help="whose model it is (required for opencode)")
     a = sub.add_parser("api")
-    a.add_argument("provider", choices=["gemini"])
+    a.add_argument("provider", choices=["gemini", "strata-models"])
     a.add_argument("prompt")
     a.add_argument("--model")
     a.add_argument("--paid", action="store_true", help="use the paid GEMINI_API_KEY (only with the owner's say-so)")
+    a.add_argument("--family", help="strata-models: whose model it is (claude, openai, gemini, zhipu, ...)")
+    a.add_argument("--url", help=f"strata-models' address (default {STRATA_MODELS_URL})")
+    a.add_argument("--max-tokens", type=int, help="strata-models: the answer's token cap, thinking included (default 64000)")
     s = sub.add_parser("subagent")
     s.add_argument("conversation_id")
     s.add_argument("--family", required=True, choices=["gemini", "claude", "openai"])
