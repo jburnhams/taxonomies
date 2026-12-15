@@ -20,6 +20,8 @@ Usage:
                              [--out ANSWER] [--extract csv]
   python3 tools/run_rater.py api gemini PROMPT --run-json RUN.json [--out ANSWER] [--extract csv]
                              [--model M] [--paid]
+  python3 tools/run_rater.py api strata-models PROMPT --family F --model KEY --run-json RUN.json
+                             [--out ANSWER] [--extract csv]
   python3 tools/run_rater.py subagent CONVERSATION_ID --family gemini --prompt PROMPT
                              --run-json RUN.json [--out ANSWER] [--extract csv] [--model-note TEXT]
                              [--deviation TEXT ...]
@@ -192,6 +194,33 @@ def run_gemini_api(prompt: str, model: str, key: str, attempts: int = 6) -> tupl
     return text, data.get("modelVersion") or model, raw
 
 
+STRATA_MODELS_URL = "http://127.0.0.1:8366"
+
+
+def run_strata_models(prompt: str, model: str, base: str, app: str = "taxonomies") -> tuple[str, str, str]:
+    """A `text` job on the strata-models service (its OpenCode Go and free models, among others): queued with the prompt as the only
+    param, polled until it finishes. The service keeps the plan's usage windows and the budgets, so this is the way to reach OpenCode Go."""
+    def call(method: str, path: str, body: dict | None = None) -> dict:
+        req = urllib.request.Request(base + path, method=method, headers={"Content-Type": "application/json"},
+                                     data=None if body is None else json.dumps(body).encode("utf-8"))
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT_S) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.URLError as e:
+            raise RuntimeError(f"strata-models at {base}: {e}") from e
+    job = call("POST", "/api/jobs", {"role": "text", "params": {"prompt": prompt, "max_tokens": 32000}, "app": app, "model": model})
+    deadline = time.monotonic() + 3600
+    while job["status"] in ("queued", "running"):
+        if time.monotonic() > deadline:
+            raise RuntimeError(f"strata-models job {job['id']} was still {job['status']} after an hour")
+        job = call("GET", f"/api/jobs/{int(job['id'])}?wait=30")
+    result = job.get("result") or {}
+    text = result.get("text") if isinstance(result, dict) else None
+    if job["status"] != "done" or not isinstance(text, str) or not text.strip():
+        raise RuntimeError(f"strata-models job {job['id']} {job['status']}: {job.get('error') or 'no text'}")
+    return text, f"{model} (job {job['id']})", json.dumps(job)
+
+
 def save_raw(run_json: Path, raw: str) -> None:
     run_json.parent.mkdir(parents=True, exist_ok=True)
     run_json.with_suffix(".raw.txt").write_text(raw, encoding="utf-8")
@@ -268,6 +297,8 @@ def cmd_cli(args: argparse.Namespace) -> int:
 
 def cmd_api(args: argparse.Namespace) -> int:
     prompt = Path(args.prompt).read_text(encoding="utf-8")
+    if args.provider == "strata-models":
+        return cmd_strata_models(args, prompt)
     key_name = "GEMINI_API_KEY" if args.paid else "GEMINI_FREE_API_KEY"
     key = read_key(key_name)
     answer, model, raw = run_gemini_api(prompt, args.model or GEMINI_DEFAULT_MODEL, key)
@@ -290,6 +321,36 @@ def cmd_api(args: argparse.Namespace) -> int:
         "deviations": [],
         "credential": ("GEMINI_API_KEY (paid; used with the owner's permission; a direct call, so not in "
                        "strata-models' spend ledger)" if args.paid else "GEMINI_FREE_API_KEY (free tier; the paid key was not used)"),
+        "prompt_file": args.prompt,
+        "prompt_sha256": sha256(prompt),
+    }
+    finish(args, record, answer)
+    return 0
+
+
+def cmd_strata_models(args: argparse.Namespace, prompt: str) -> int:
+    if not (args.family and args.model):
+        raise ValueError("strata-models needs --family (whose model it is) and --model (its key: GET /api/roles/text/models)")
+    answer, model, raw = run_strata_models(prompt, args.model, args.url)
+    save_raw(Path(args.run_json), raw)
+    record = {
+        "family": args.family,
+        "route": "api",
+        "tool": f"strata-models POST /api/jobs, role text ({args.url})",
+        "tool_version": "service on the home server",
+        "model": model,
+        "effort": "default (the model's own; no sampling settings sent)",
+        "date_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+        "isolation": {
+            "empty_cwd": True,
+            "tools_off": True,
+            "read_only": True,
+            "user_settings_and_memory": "none: a text job carries only the prompt",
+        },
+        "system_prompt_caveat": "No system prompt was sent by this tool; the model's provider may add its own.",
+        "deviations": [
+            "route: reached through strata-models' queue (its OpenCode Go plan windows and budgets), not the vendor's own CLI"
+        ],
         "prompt_file": args.prompt,
         "prompt_sha256": sha256(prompt),
     }
@@ -366,10 +427,12 @@ def main(argv: list[str] | None = None) -> int:
     c.add_argument("--effort")
     c.add_argument("--family", choices=["claude", "openai", "gemini"], help="whose model it is (required for opencode)")
     a = sub.add_parser("api")
-    a.add_argument("provider", choices=["gemini"])
+    a.add_argument("provider", choices=["gemini", "strata-models"])
     a.add_argument("prompt")
     a.add_argument("--model")
     a.add_argument("--paid", action="store_true", help="use the paid GEMINI_API_KEY (only with the owner's say-so)")
+    a.add_argument("--family", help="strata-models: whose model it is (claude, openai, gemini, zhipu, ...)")
+    a.add_argument("--url", default=STRATA_MODELS_URL, help="strata-models' address (default %(default)s)")
     s = sub.add_parser("subagent")
     s.add_argument("conversation_id")
     s.add_argument("--family", required=True, choices=["gemini", "claude", "openai"])
