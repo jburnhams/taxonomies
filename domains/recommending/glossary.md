@@ -3,7 +3,7 @@
 **In one line**: one entry per concept in recommending-research, with the word to use, the other words people
 use for it, a definition, an example and a near miss.
 
-**Status**: stage 1 in use since 2026-11-30, when Jonathan chose to adopt it. All 61 stage 1 entries are `approved`. Stage 2 (elearning, 25 entries) was approved on 2026-12-07 (rounds [stage 2-2](./rounds/stage2-round-2/results.md) and [2-3](./rounds/stage2-round-3/results.md); subject to Jonathan's veto). 12 labels were relabelled after the name tests (rounds [1](./rounds/round-1/name-test/results.md) and [2](./rounds/round-2/name-test/results.md); 15 relabelled, 3 reverted; IDs kept). "value", "model", "state" and "domain" alone get no entry (homonyms 1-3, 7): use the labelled sense. Field rules: [`design/spec.md` §4](../../design/spec.md#4-glossarymd). Counts: `grep -ioE` over recommending-research's `*.md` at `b153f23` (uses / files). Examples link to recommending-research (private) at `1b3f3bd`.
+**Status**: stage 1 in use since 2026-11-30, when Jonathan chose to adopt it. All 61 stage 1 entries are `approved`. Stage 3 (media, 25 entries) was approved on 2026-12-14 (rounds [stage 3-1](./rounds/stage3-round-1/results.md) and [3-2](./rounds/stage3-round-2/results.md); subject to Jonathan's veto). Stage 2 (elearning, 25 entries) was approved on 2026-12-07 (rounds [stage 2-2](./rounds/stage2-round-2/results.md) and [2-3](./rounds/stage2-round-3/results.md); subject to Jonathan's veto). 12 labels were relabelled after the name tests (rounds [1](./rounds/round-1/name-test/results.md) and [2](./rounds/round-2/name-test/results.md); 15 relabelled, 3 reverted; IDs kept). "value", "model", "state" and "domain" alone get no entry (homonyms 1-3, 7): use the labelled sense. Field rules: [`design/spec.md` §4](../../design/spec.md#4-glossarymd). Counts: `grep -ioE` over recommending-research's `*.md` at `b153f23` (uses / files). Examples link to recommending-research (private) at `1b3f3bd`.
 
 ## Label choices for Jonathan's veto (J8)
 
@@ -1107,9 +1107,9 @@ use for it, a definition, an example and a near miss.
 - **Near miss**: A follow of a creator: the act, not the creator (`follow`).
 - **Kind**: thing
 - **Facet**: `grain`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: channel 28 / 11; narrator 24 / 6
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### media work (`media-work`)
 
@@ -1120,9 +1120,9 @@ use for it, a definition, an example and a near miss.
 - **Near miss**: An edition of a book: the same work, a different version.
 - **Kind**: thing
 - **Facet**: `grain`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: work 694 / 122 (all senses); audiobook 166 / 47
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### version of a work (`work-version`)
 
@@ -1133,9 +1133,9 @@ use for it, a definition, an example and a near miss.
 - **Near miss**: A software or model version, which `recommending` writes as a version of a model or policy.
 - **Kind**: thing
 - **Facet**: `grain`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: edition 123 / 99; recording 17 / 5
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### work collection (`work-collection`)
 
@@ -1146,9 +1146,9 @@ use for it, a definition, an example and a near miss.
 - **Near miss**: A row: works laid out on a screen, not kept together by the catalogue.
 - **Kind**: thing
 - **Facet**: `grain`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: series 39 / 24
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### part of a work (`work-part`)
 
@@ -1159,9 +1159,9 @@ use for it, a definition, an example and a near miss.
 - **Near miss**: An episode of a series: a work of its own.
 - **Kind**: thing
 - **Facet**: `grain`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: chapter 25 / 7; segment 19 / 5
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ## Stage 3 (media): where it is offered (`surface`)
 
@@ -1174,9 +1174,9 @@ use for it, a definition, an example and a near miss.
 - **Near miss**: Up next: offered beside what is playing.
 - **Kind**: role
 - **Facet**: `surface`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: home 100 / 40
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### up next (`up-next`)
 
@@ -1187,9 +1187,9 @@ use for it, a definition, an example and a near miss.
 - **Near miss**: Related list: offered about the work being looked at, not played.
 - **Kind**: role
 - **Facet**: `surface`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: up next 9 / 5
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### related list (`related-list`)
 
@@ -1200,9 +1200,9 @@ use for it, a definition, an example and a near miss.
 - **Near miss**: Up next: what plays after.
 - **Kind**: role
 - **Facet**: `surface`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: related 100 / 30
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### creator page (`creator-page`)
 
@@ -1213,9 +1213,9 @@ use for it, a definition, an example and a near miss.
 - **Near miss**: Theme page: a subject, not a maker.
 - **Kind**: role
 - **Facet**: `surface`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: channel page 12 / 6
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### theme page (`theme-page`)
 
@@ -1226,9 +1226,9 @@ use for it, a definition, an example and a near miss.
 - **Near miss**: Creator page: a maker, not a subject.
 - **Kind**: role
 - **Facet**: `surface`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: theme 40 / 14
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### search (`search-results`)
 
@@ -1239,9 +1239,9 @@ use for it, a definition, an example and a near miss.
 - **Near miss**: Home page: no query.
 - **Kind**: role
 - **Facet**: `surface`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: search 120 / 40
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### continue list (`continue-list`)
 
@@ -1252,9 +1252,9 @@ use for it, a definition, an example and a near miss.
 - **Near miss**: Up next: new works, not unfinished ones.
 - **Kind**: role
 - **Facet**: `surface`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: continue watching 6 / 4
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### every surface (`every-surface`)
 
@@ -1265,9 +1265,9 @@ use for it, a definition, an example and a near miss.
 - **Near miss**: A rule for one surface only.
 - **Kind**: role
 - **Facet**: `surface`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: the engine 0 (no single word)
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ## Stage 3 (media) terms
 
@@ -1279,9 +1279,9 @@ use for it, a definition, an example and a near miss.
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2: a later manual resume yields two correlated playback episodes.
 - **Near miss**: Exposure: the work being shown, not played.
 - **Kind**: happening
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: play 400 / 80 (all senses); playback 40 / 12
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### resumption (`resumption`)
 
@@ -1291,9 +1291,9 @@ use for it, a definition, an example and a near miss.
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.3: many separate voluntary resumptions are strong sustained-preference evidence.
 - **Near miss**: A repeat play from the start.
 - **Kind**: happening
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: resum 47 / 14
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### series continuation (`series-continuation`)
 
@@ -1303,9 +1303,9 @@ use for it, a definition, an example and a near miss.
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2 Up next.
 - **Near miss**: Autoplay: how it starts, not what it is.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: series 39 / 24; continuation 30 / 12
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### repeat play (`repeat-play`)
 
@@ -1315,9 +1315,9 @@ use for it, a definition, an example and a near miss.
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2: rewatching is not automatically undesirable.
 - **Near miss**: Resumption: picks up, does not restart.
 - **Kind**: happening
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: rewatch 6 / 4; repeat 60 / 20
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### watch time (`watch-time`)
 
@@ -1325,23 +1325,23 @@ use for it, a definition, an example and a near miss.
 - **Scope**: Includes listening time. Excludes the length of the work and a skipped part counted as seen.
 - **Aliases**: listening time, time spent, seconds seen
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.3: listen time and content coverage differ at variable playback speed.
-- **Near miss**: Share seen: the share of the work, not the seconds.
+- **Near miss**: Fraction of a work played: the share of the work, not the seconds.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: watch time 77 / 18
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
-### share seen (`coverage`)
+### fraction of a work played (`coverage`)
 
-- **Definition**: Share seen is a measure: the share of a work that was seen or heard, whatever time it took.
+- **Definition**: Fraction of a work played is a measure: the share of a work that was seen or heard, whatever time it took.
 - **Scope**: Includes the 90% seen that counts a video as finished.
-- **Aliases**: coverage, progress through
+- **Aliases**: coverage, share seen, progress through
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.3.
 - **Near miss**: Watch time: seconds, which a faster playback speed shortens.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: coverage 30 / 14; completion 62 / 21
-- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 relabelled from "coverage" after the round 2 name test: Gemini read it as how much of the catalogue the recommendations reach, which is the usual meaning of "coverage" in the field.
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 relabelled from "coverage" after the round 2 name test: Gemini and OpenAI read it as how much of the catalogue the recommendations reach, which is the usual meaning of "coverage" in the field; "share seen" was read as a share of the catalogue shown (or as something shared); "fraction of a work played" was read right by both. 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### skippable segment (`skippable-segment`)
 
@@ -1351,9 +1351,9 @@ use for it, a definition, an example and a near miss.
 - **Example**: [docs/progress.md](https://github.com/jburnhams/tubes/blob/main/docs/progress.md), skipping.
 - **Near miss**: A chapter: a stretch the person may want.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: segment 19 / 5
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### popularity (`popularity`)
 
@@ -1363,9 +1363,9 @@ use for it, a definition, an example and a near miss.
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §7.1: popularity is evidence about other people's responses.
 - **Near miss**: Desirability: what the application values, set apart from popularity.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: popularity 95 / 29
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### enrichment tier (`enrichment-tier`)
 
@@ -1375,9 +1375,9 @@ use for it, a definition, an example and a near miss.
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2 Enrichment tiers.
 - **Near miss**: Evidence: what a person did, not how well a work is described.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: enrichment 30 / 8
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### row (`row`)
 
@@ -1387,9 +1387,9 @@ use for it, a definition, an example and a near miss.
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §8.2.
 - **Near miss**: Slate: the choice set, scored as a whole; the row is how it is drawn.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: row 97 / 47; shelf 14 / 8
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### follow (`follow`)
 
@@ -1399,9 +1399,9 @@ use for it, a definition, an example and a near miss.
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2.
 - **Near miss**: A play: one start, not a standing choice.
 - **Kind**: happening
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: follow 114 / 39; subscription 34 / 10
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
 
 ### watch history (`watch-history`)
 
@@ -1411,6 +1411,6 @@ use for it, a definition, an example and a near miss.
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2.
 - **Near miss**: A play: recorded here, with how much was seen.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: history 100 / 30
-- **History**: 2026-12-14 added (stage 3 started).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).

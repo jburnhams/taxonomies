@@ -2,12 +2,15 @@
 
 ## 2026-12-14
 
-**Start stage 3 (media): frame, facets, candidate glossary, two rounds with two of three raters (branch `claude/recommending-stage-3`).** Jonathan asked for stage 3 while Tubes gathers data. Left `candidate`: Codex was over its usage limit until 2026-12-19, so the third family has not rated.
+**Adopt stage 3 (media) after rounds 1-2 (branch `claude/recommending-stage-3`).** Jonathan asked for stage 3 while Tubes gathers data. Codex was over its usage limit until 2026-12-19, so the OpenAI rater (`gpt-6-luna`) was reached through OpenCode's Go plan, the route Jonathan asked for the same day (`tools/run_rater.py cli opencode`, method M6).
 - `scope.md`: stage 3 in progress; competency questions 21-26.
 - `facets.md`: `grain` (creator, media work, version of a work, work collection, part of a work) and `surface` (home page, up next, related list, creator page, theme page, search, continue list, every surface).
-- `glossary.md`: 25 `candidate` entries: 13 facet values and 12 terms (play, resumption, series continuation, repeat play, watch time, share seen, skippable segment, popularity, enrichment tier, row, follow, watch history). `check_domain.py`: 111 terms, only the three known plural flags.
-- `rounds/stage3-round-1/` **new** (40 quoted sentences: κ 0.84 and 0.92, Claude and Gemini) and `rounds/stage3-round-2/` **new** (48 fresh sentences written by Gemini: κ 1.00 and 1.00, every value five items or more; name test 24 of 25 with one reader). `coverage` relabelled `share seen` (ID kept) after the name test.
-- Not done: the OpenAI rater for both rounds and the name test; adoption.
+- `glossary.md`: 25 entries: 13 facet values and 12 terms (play, resumption, series continuation, repeat play, watch time, fraction of a work played, skippable segment, popularity, enrichment tier, row, follow, watch history). `check_domain.py`: 111 terms, only the three known plural flags.
+- `rounds/stage3-round-1/` **new** (40 quoted sentences) and `rounds/stage3-round-2/` **new** (48 fresh sentences written by Gemini; name test). `tools/run_rater.py` gains `cli opencode` (`--family`, `--model`), with tests, and `design/method-v1.1.md` M6 says what the route is and what it records as a deviation.
+- **Agreement (J23)**: round 1 (40 quoted sentences) Fleiss κ 0.76 (`grain`) and 0.90 (`surface`), OpenAI-Gemini 0.74 and 0.86; round 2 (48 fresh sentences) 0.97 and 1.00, 0.95 and 1.00; every value five items or more in round 2; no three-way splits.
+- **Name test (T9)**: two readers (Gemini, OpenAI), 24 of 25 first time; `coverage` relabelled, after "share seen" missed with both, to `fraction of a work played`, which both read right.
+- **T10**, competency questions 21-26: 21 by `grain`; 22 by `surface`; 23 by `play`, `resumption`, `repeat-play` and `series-continuation`; 24 by `watch-time`, `coverage` (fraction of a work played) and `fulfilment`; 25 by `popularity`, `desirability` and `follow`; 26 by `row`, `slate` and `work-collection`.
+- **adopt** stage 3 (step 10, spec G1 / J8, subject to Jonathan's veto): the 25 entries are `approved`.
 
 ## 2026-12-07
 

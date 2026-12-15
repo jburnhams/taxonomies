@@ -1,0 +1,25 @@
+- version of a work: A particular edition or adaptation of a work, such as a specific cut of a film or audiobook recording.
+- work collection: A group of works presented or treated together.
+- popularity: How widely a work is viewed, listened to, or otherwise engaged with.
+- creator: The person or entity responsible for making a work.
+- up next: The next item offered for playback after the current one.
+- follow: A way to subscribe to updates or recommendations related to a creator or work.
+- coverage: How much of the relevant catalog, content, or user activity is represented.
+- related list: A list of works connected by some relationship, such as topic, creator, or similarity.
+- every surface: All places in the product where recommendations or content can appear.
+- search: A screen or feature for finding works by entering a query.
+- skippable segment: A portion of playback the person can skip, such as an intro or recap.
+- row: A horizontal group of content items shown together on a screen.
+- part of a work: A component within a larger work, such as an episode, chapter, or installment.
+- watch time: The amount of time a person spends watching a work.
+- creator page: A screen showing a creator’s profile and associated works.
+- continue list: A list of works the person can resume or continue.
+- resumption: Returning to playback from where the person previously stopped.
+- repeat play: Playing a work or segment again after it has already been played.
+- enrichment tier: A level indicating how much descriptive or structured information is available for a work.
+- watch history: A record of works the person has watched and their playback activity.
+- home page: The main screen shown when a person opens the product.
+- theme page: A screen collecting works around a particular theme or topic.
+- media work: A piece of video or audio content that can be offered or played.
+- play: An instance of starting or engaging with playback of a work.
+- series continuation: The next installment in a series, offered after a person finishes or watches an earlier one.

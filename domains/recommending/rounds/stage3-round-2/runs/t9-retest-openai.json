@@ -1,0 +1,26 @@
+{
+  "family": "openai",
+  "route": "cli",
+  "tool": "opencode",
+  "tool_version": "opencode v2.5.1",
+  "model": "opencode-go/gpt-6-luna",
+  "effort": "unset (CLI default)",
+  "date_utc": "2026-12-14T23:59Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": false,
+    "read_only": true,
+    "user_settings_and_memory": "not disabled: opencode has no switch for its user config or rules; run in an empty folder with its read-only plan agent"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [
+    "route: the model is reached through OpenCode (Go plan), not its vendor's own CLI (method M4 names codex exec and agy -p)",
+    "tools_off: `opencode run` has no tools-off switch; its read-only plan agent in an empty directory instead",
+    "user_settings_and_memory: opencode's own config and rules are not switched off (none refer to this repo)"
+  ],
+  "prompt_file": "name-test/retest/prompt.md",
+  "prompt_sha256": "c19db1a7d1dc49689ee1ec549fb719a322bdde86f7b9c7140da846089abbd1e0",
+  "answer_file": "name-test/retest/guesses-openai.md",
+  "answer_sha256": "72b23b46c46559c2714cd4864f63e4cd97ac5055aff1c763c31fee441b9a6ce9",
+  "raw_file": "t9-retest-openai.raw.txt"
+}
