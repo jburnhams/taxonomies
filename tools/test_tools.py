@@ -160,6 +160,71 @@ class OpencodeTests(unittest.TestCase):
             self.assertEqual(rr.main(base + ["--family", "openai", "--model", "p/m", "--effort", "high"]), 2)
 
 
+class StrataModelsTests(unittest.TestCase):
+    """The strata-models route, against a stand-in service that queues a job and finishes it on the second look."""
+
+    def serve(self):
+        import http.server
+        import threading
+
+        seen: list[tuple[str, str, str]] = []
+
+        class Handler(http.server.BaseHTTPRequestHandler):
+            polls = 0
+
+            def reply(self, body: dict) -> None:
+                data = json.dumps(body).encode()
+                self.send_response(200)
+                self.send_header("Content-Length", str(len(data)))
+                self.end_headers()
+                self.wfile.write(data)
+
+            def do_POST(self) -> None:  # noqa: N802
+                n = int(self.headers["Content-Length"])
+                seen.append(("POST", self.path, self.rfile.read(n).decode()))
+                self.reply({"id": 7, "status": "queued"})
+
+            def do_GET(self) -> None:  # noqa: N802
+                seen.append(("GET", self.path, ""))
+                Handler.polls += 1
+                done = Handler.polls > 1
+                self.reply({"id": 7, "status": "done" if done else "running", "result": {"text": "id,v\na,x\n"} if done else None})
+
+            def log_message(self, *a) -> None:
+                pass
+
+        server = http.server.HTTPServer(("127.0.0.1", 0), Handler)
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        return server, seen
+
+    def test_a_job_is_queued_polled_and_recorded_with_its_route_as_a_deviation(self) -> None:
+        server, seen = self.serve()
+        try:
+            with tempfile.TemporaryDirectory() as t:
+                tmp = Path(t)
+                (tmp / "prompt.md").write_text("sort these")
+                code = rr.main(["api", "strata-models", str(tmp / "prompt.md"), "--family", "zhipu", "--model", "glm-5.3-opencode-go",
+                                "--url", f"http://127.0.0.1:{server.server_port}", "--run-json", str(tmp / "run.json"),
+                                "--out", str(tmp / "answer.csv"), "--extract", "csv"])
+                record = json.loads((tmp / "run.json").read_text())
+                self.assertEqual(code, 0)
+                self.assertEqual((tmp / "answer.csv").read_text(), "id,v\na,x\n")
+                self.assertEqual((record["family"], record["route"], record["model"]), ("zhipu", "api", "glm-5.3-opencode-go (job 7)"))
+                self.assertTrue(any("strata-models" in d for d in record["deviations"]))
+                body = json.loads(seen[0][2])
+                self.assertEqual((body["role"], body["model"], body["params"]["prompt"]), ("text", "glm-5.3-opencode-go", "sort these"))
+                self.assertTrue(seen[1][1].startswith("/api/jobs/7?wait="))
+        finally:
+            server.shutdown()
+
+    def test_it_needs_a_family_and_a_model(self) -> None:
+        with tempfile.TemporaryDirectory() as t:
+            tmp = Path(t)
+            (tmp / "prompt.md").write_text("x")
+            self.assertEqual(rr.main(["api", "strata-models", str(tmp / "prompt.md"), "--model", "m", "--run-json", str(tmp / "r.json")]), 2)
+            self.assertEqual(rr.main(["api", "strata-models", str(tmp / "prompt.md"), "--family", "f", "--run-json", str(tmp / "r.json")]), 2)
+
+
 class StampTests(unittest.TestCase):
     def setUp(self) -> None:
         self._tmp = tempfile.TemporaryDirectory()
