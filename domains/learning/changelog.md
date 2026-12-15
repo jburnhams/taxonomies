@@ -1,5 +1,11 @@
 # Learning taxonomy: changelog
 
+## 2026-12-15
+
+**Weekly intake: lessons and stories (branch `claude/term-intake-2026-12-15`).** Issues #179-#183 from learning-research. Nothing breaking.
+- `glossary.md`: **new** candidates `read-aloud-text`, `story`, `lesson`, `claim` and `diagram-brief`. J8 item 15 for veto.
+- `requests.md`: `issue-179` to `issue-183` outcome `candidate`.
+
 ## 2026-12-14
 
 **Weekly intake: three phonics terms (branch `claude/project-thread-ghgo9x`).** Issues #172-#174 from learning-research. Nothing breaking.

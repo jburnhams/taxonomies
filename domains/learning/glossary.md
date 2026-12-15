@@ -30,6 +30,8 @@ learning-research (private) at `d6e1959`.
 13. **Primary maths families** (2026-12-12). Use geometric volume to keep the musical alias “volume” with dynamics. Lateral direction covers left and right. Pair of brackets, order of operations and set of objects each name a single concept despite their final plural noun.
 14. **Phonics terms** (2026-12-14, issues 172-174). `onset` keeps the phonics word, paired with `rime`; its scope says it is not a musical note's start, and "syllable onset" is an alias. `schwa` and `minimal pair` are the linguistics words every phonics source uses, with no clearer plain term.
 
+15. **Lessons and stories** (2026-12-15, issues 179-183). `story` and `lesson` keep the plain school words, each scope naming the other and the MEP lesson (a class period); `claim` keeps the asker's word, its scope separating it from a story's key fact; `read-aloud text` is the broader term that holds both.
+
 ## Area values (`area`)
 
 ### content (`content`)
@@ -4292,3 +4294,59 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#174): 6 uses in its curriculum and exercises, `english.word_reading.hear_minimal_pairs`
 - **History**: 2026-12-14 added as candidate (issue-174).
+
+### read-aloud text (`read-aloud-text`)
+
+- **Definition**: A read-aloud text is a short, checked text spoken to a learner who does not read it, from which rounds are generated.
+- **Scope**: Includes a `story` and a `lesson`, which share one pack format and one generation loop. Excludes a text the learner reads for themselves (`word-reading`) and an adult reading a book aloud with no checked text behind it (`adult-observed`).
+- **Aliases**: read-aloud
+- **Example**: A Flashtap story read to a four-year-old, then asked about.
+- **Near miss**: A set of phonics words for a learner to sound out: it is read by the learner, so it is not a read-aloud text.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-14 (taxonomies#181): Shared shape of Flashtap stories and the proposed lessons (one pack codec, one store, one agentic loop); learning-research exercises/lessons, 2026-12-14
+- **History**: 2026-12-15 added as candidate (issue-181).
+
+### story (`story`)
+
+- **Definition**: A story is a read-aloud text of invented events and characters, with sentence ids, key facts and a reading level.
+- **Scope**: Includes the key facts that read-aloud rounds are made from; each is true only inside the story. Excludes a true account of the past (`history`) and a text that states claims about the world (`lesson`).
+- **Example**: A story about a fox who loses her hat, with the key fact "the fox lost her hat".
+- **Near miss**: A text on how foxes live: it states claims that are true of the world, so it is a `lesson`.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-14 (taxonomies#180): "story" is used throughout exercises/stories and the Flashtap stories pack; needed to define `lesson` against it, 2026-12-14
+- **History**: 2026-12-15 added as candidate (issue-180).
+
+### lesson (`lesson`)
+
+- **Definition**: A lesson is a read-aloud text of true statements about the world, or an explanation of one idea, from which exercises that check understanding are made.
+- **Scope**: Includes a few `claim`s and an optional diagram described by a `diagram-brief`. Excludes an invented text (`story`), the approach to teaching (`instruction`), a lesson-sized part of a skill (`sub-skill`) and a class period, which the MEP lesson headings name.
+- **Example**: A 60-second spoken lesson on why leaves fall in autumn, with three claims and a diagram.
+- **Near miss**: A class period in the MEP scheme: a slot in a timetable, not a text.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-14 (taxonomies#179): Proposed content unit for Flashtap, the non-fiction twin of a story; learning-research exercises/lessons, 2026-12-14
+- **History**: 2026-12-15 added as candidate (issue-179).
+
+### claim (`claim`)
+
+- **Definition**: A claim is a true statement in a lesson that the learner is meant to keep, with its source.
+- **Scope**: It is the unit every lesson round tests. Excludes a story's key fact, which is true only inside the story, and the knowledge form of a statement (`factual`, `conceptual`).
+- **Example**: "Leaves stop making green chlorophyll in autumn", with the book it came from.
+- **Near miss**: The fox lost her hat: a key fact of a `story`, true only in the story.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-14 (taxonomies#182): Used throughout the lessons proposal as the unit of a lesson; learning-research exercises/lessons, 2026-12-14
+- **History**: 2026-12-15 added as candidate (issue-182).
+
+### diagram brief (`diagram-brief`)
+
+- **Definition**: A diagram brief is a written description of a diagram a lesson wants, precise enough for an agent to draw it and a judge to check it.
+- **Scope**: Gives the purpose and the claims carried, each element with an id and a position in words, the labels, what must not appear, and which round uses it. Excludes the diagram itself (`representation`) and a particular kind of diagram such as a `block-diagram` or `venn-diagram`.
+- **Example**: The brief for the leaf-fall lesson: element e1, a green leaf at the left; e2, a brown leaf at the right; an arrow from e1 to e2; no text but the two labels.
+- **Near miss**: A finished picture of the leaf cycle: it is the diagram, not the brief.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-14 (taxonomies#183): Jonathan, 2026-12-14: the lesson gives a detailed description of the diagram it wants; learning-research exercises/lessons
+- **History**: 2026-12-15 added as candidate (issue-183).

@@ -2,6 +2,11 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-15
+
+**Weekly term intake (branch `claude/term-intake-2026-12-15`).** Five learning requests answered (#179-#183) as candidates; nothing breaking, nothing to promote, no unfiled requests in the prompts or ux-research changelogs.
+- `domains/learning/glossary.md`, `requests.md`, `changelog.md`: five new candidates (`read-aloud-text`, `story`, `lesson`, `claim`, `diagram-brief`), J8 item 15.
+
 ## 2026-12-14
 
 **Weekly term intake (branch `claude/project-thread-ghgo9x`).** Five new requests answered: learning #172-#174 as candidates, agents #176-#177 as backlog. Nothing breaking.

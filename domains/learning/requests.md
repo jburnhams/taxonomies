@@ -813,3 +813,58 @@ outcome, so the asker can look the answer up.
 - **From**: [#172](https://github.com/jburnhams/taxonomies/issues/172)
 - **Outcome**: candidate, `onset`
 - **Answered**: 2026-12-14, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### diagram brief (`issue-183`)
+
+- **Ask**: new
+- **Concept**: A diagram brief is a written description of a diagram a lesson wants, precise enough for an agent to draw it and a judge to check it: purpose and claims carried, each element with an id and a position in words, labels, what must not appear, and which round uses it.
+- **Looked at**: `representation` (the diagram itself, tracked on nodes), `block-diagram`, `venn-diagram`, `bar-model` (particular diagrams); lookup found no term (2026-12-14).
+- **Example**: https://github.com/jburnhams/learning-research/blob/claude/project-thread-gdc7ws/exercises/lessons/README.md
+- **Warrant**: Jonathan, 2026-12-14: the lesson gives a detailed description of the diagram it wants; learning-research exercises/lessons
+- **From**: [#183](https://github.com/jburnhams/taxonomies/issues/183)
+- **Outcome**: candidate, `diagram-brief`
+- **Answered**: 2026-12-15, Claude, weekly intake
+
+### claim (`issue-182`)
+
+- **Ask**: new
+- **Concept**: A claim is one true statement in a lesson that the learner is meant to keep, with its source. It is the unit every lesson round tests. Excludes a story's key fact, which is true only inside the story.
+- **Looked at**: `factual` and `conceptual` (knowledge forms of a claim, not the statement); lookup found no term (2026-12-14).
+- **Example**: https://github.com/jburnhams/learning-research/blob/claude/project-thread-gdc7ws/exercises/lessons/README.md
+- **Warrant**: Used throughout the lessons proposal as the unit of a lesson; learning-research exercises/lessons, 2026-12-14
+- **From**: [#182](https://github.com/jburnhams/taxonomies/issues/182)
+- **Outcome**: candidate, `claim`
+- **Answered**: 2026-12-15, Claude, weekly intake
+
+### read-aloud text (`issue-181`)
+
+- **Ask**: new
+- **Concept**: A read-aloud text is a short, checked text, spoken to a learner who does not read it, whose rounds are derived from facts the text carries. It includes a story and a lesson.
+- **Looked at**: `oral-language`, `oracy` (the skill, not the text), `adult-observed` (mentions parent-guided read-alouds as a scoring mode); lookup found no term (2026-12-14).
+- **Example**: https://github.com/jburnhams/learning-research/blob/claude/project-thread-gdc7ws/exercises/lessons/README.md
+- **Warrant**: Shared shape of Flashtap stories and the proposed lessons (one pack codec, one store, one agentic loop); learning-research exercises/lessons, 2026-12-14
+- **From**: [#181](https://github.com/jburnhams/taxonomies/issues/181)
+- **Outcome**: candidate, `read-aloud-text`
+- **Answered**: 2026-12-15, Claude, weekly intake
+
+### story (`issue-180`)
+
+- **Ask**: new
+- **Concept**: A story is a short, checked, invented text of events and characters, with sentence ids, key facts and a reading level, from which read-aloud rounds are generated.
+- **Looked at**: `history` (excludes fictional storytelling), `app-content`; `term.py lookup learning "story"` found no term (2026-12-14). Stories are already used across learning-research exercises/stories and Flashtap.
+- **Example**: https://github.com/jburnhams/learning-research/tree/main/exercises/stories
+- **Warrant**: "story" is used throughout exercises/stories and the Flashtap stories pack; needed to define `lesson` against it, 2026-12-14
+- **From**: [#180](https://github.com/jburnhams/taxonomies/issues/180)
+- **Outcome**: candidate, `story`
+- **Answered**: 2026-12-15, Claude, weekly intake
+
+### lesson (`issue-179`)
+
+- **Ask**: new
+- **Concept**: A lesson is a short, checked, spoken non-fiction text that states a few claims about the world or explains one idea, with an optional diagram, from which exercises that check understanding are generated.
+- **Looked at**: `sub-skill` ("lesson-sized" unit inside a skill, not a text), the MEP lesson headings (a class period), `instruction` (the approach, not the unit), `app-content` (a framework role, not the unit); `term.py lookup learning "lesson"` found no term (2026-12-14).
+- **Example**: https://github.com/jburnhams/learning-research/blob/claude/project-thread-gdc7ws/exercises/lessons/README.md
+- **Warrant**: Proposed content unit for Flashtap, the non-fiction twin of a story; learning-research exercises/lessons, 2026-12-14
+- **From**: [#179](https://github.com/jburnhams/taxonomies/issues/179)
+- **Outcome**: candidate, `lesson`
+- **Answered**: 2026-12-15, Claude, weekly intake
