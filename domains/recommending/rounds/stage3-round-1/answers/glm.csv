@@ -1,0 +1,41 @@
+id,grain,surface,note
+m01,media-work,every-surface,
+m02,media-work,every-surface,
+m03,creator,creator-page,channel request read as the channel's own page; search request named second
+m04,media-work,every-surface,
+m05,media-work,every-surface,about modelling resumption of one unfinished book; no screen named
+m06,media-work,every-surface,unsure: video ingest named first; scene segmentation points to work-part
+m07,creator,every-surface,author first of several entity types named
+m08,media-work,every-surface,unsure: resume emphasis hints at continue list but no screen named
+m09,media-work,up-next,autoplay chain taken as the up-next queue
+m10,media-work,every-surface,
+m11,media-work,every-surface,work named first among the identity levels
+m12,work-collection,every-surface,unsure: child-safe subset read as a group of works; channel subset also named
+m13,media-work,every-surface,grain taken from the works being rated
+m14,work-version,every-surface,ISBN/ASIN are edition-level IDs; title/author/edition matching follows
+m15,media-work,search-results,
+m16,media-work,every-surface,
+m17,media-work,every-surface,pacing first among aspects; narrator delivery also listed
+m18,work-part,every-surface,
+m19,media-work,every-surface,documentary named first; creator and topics follow
+m20,media-work,up-next,
+m21,media-work,every-surface,unsure: work-level rating named first; narrator quality is the focus
+m22,media-work,every-surface,film named first; series second
+m23,media-work,every-surface,a play of one work
+m24,media-work,every-surface,no media thing named; closest is the works watched
+m25,media-work,every-surface,audiobook read as the work itself
+m26,media-work,every-surface,what a person does with one video; channel consequence second
+m27,media-work,every-surface,no media thing named; closest is watching of works
+m28,media-work,every-surface,audiobooks named first; ISBN and work matching after
+m29,media-work,every-surface,closest grain is the works listened to
+m30,media-work,every-surface,
+m31,media-work,every-surface,
+m32,media-work,every-surface,unsure: position and autoplay biases named but the rule is general
+m33,media-work,every-surface,
+m34,media-work,every-surface,
+m35,media-work,up-next,contextually related items named first; series continuation and bridge follow
+m36,media-work,every-surface,
+m37,media-work,home-page,homepage budget names the screen; exact search is only the recall yardstick
+m38,creator,every-surface,channel named first; uploads playlist and videos follow
+m39,media-work,every-surface,biography named first; author and narrator follow
+m40,work-part,every-surface,unsure: sample read as a clip inside one work; narrator preference points to creator

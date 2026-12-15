@@ -30,7 +30,7 @@ Built with the method in [`design/process.md`](../../design/process.md) (version
   recommending-research and Flashtap. Where they conflict, Jonathan's reading wins.
 - **Owner**: Jonathan. Agents approve changes that pass T1-T6 with a logged reason; Jonathan reviews
   [`changelog.md`](./changelog.md) and can veto (J8, spec G1).
-- **Status**: `in use`, 2026-11-30 (stage 1 adopted by Jonathan). Steps 0 to 11 done: facet set A ([`facets.md`](./facets.md)), 61 approved entries ([`glossary.md`](./glossary.md)), rounds 1-4 ([`rounds/`](./rounds/)). Stage 2 (elearning) in use since 2026-12-07, subject to veto; stage 3 (media) not started.
+- **Status**: `in use`, 2026-11-30 (stage 1 adopted by Jonathan). Steps 0 to 11 done: facet set A ([`facets.md`](./facets.md)), 61 approved entries ([`glossary.md`](./glossary.md)), rounds 1-4 ([`rounds/`](./rounds/)). Stage 2 (elearning) in use since 2026-12-07; stage 3 (media) in use since 2026-12-14, subject to veto.
 
 ## Step 0: start, and reuse
 
@@ -56,7 +56,7 @@ Built with the method in [`design/process.md`](../../design/process.md) (version
 |---|---|---|
 | 1. Kernel | the words every part uses (activity, item, person, observation, exposure, evidence, outcome, desirability, utility, policy, slate, exploration, propensity, ...) and the sorting questions | in use since 2026-11-30 |
 | 2. Elearning | where the engine meets the `learning` domain: activity kinds, the curriculum service's desirability, instrumental value, recovery and rest, assigned versus chosen | in use since 2026-12-07: facets `owner` and `cadence`, 25 entries (Jonathan can veto) |
-| 3. Media | video and audiobook words: work, edition, recording, surface, row, autoplay, resumption | not started |
+| 3. Media | video and audiobook words: work, edition, recording, surface, row, autoplay, resumption | in use since 2026-12-14: facets `grain` and `surface`, 25 entries (Jonathan can veto) |
 
 ## Competency questions (stage 1)
 
@@ -85,6 +85,15 @@ Answered from `facets.md` and `glossary.md` alone (T10).
 18. What is the difference between instrumental value, readiness potential, a recovery activity and Flashtap's breather?
 19. What is the difference between reward, learning progress and the next-session check?
 20. What runs when adaptive choice is switched off?
+
+## Competency questions (stage 3: media)
+
+21. What level of thing does a statement name: a creator, one work, a version of it, a collection of works, or a part of one?
+22. Which screen is a statement about: home, up next, related, a creator's page, a theme's page, search, continue, or every one alike?
+23. What is the difference between a play, a resumption, a repeat play and a series continuation?
+24. What is the difference between watch time, coverage and completion (`fulfilment`)?
+25. What is the difference between popularity, desirability and a follow?
+26. What is the difference between a row, a slate and a work collection?
 
 ## Out of scope
 

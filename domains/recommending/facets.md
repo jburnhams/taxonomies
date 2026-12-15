@@ -134,6 +134,34 @@ elearning use's decisions.
   is always `on-review`, but the curriculum's and the recommender's calls each take three or four cadences.
 - **Counts**: five and four values, so T6 is met.
 
+## Stage 3 (media): grain and surface
+
+Two sorting questions for the video and audiobook uses (scope CQ21 and CQ22). Status: in use since 2026-12-14 (subject to Jonathan's veto); the OpenAI rater was reached through OpenCode Go, as Codex was over its usage limit. They come from the framework's catalogue identity (§10.3: work, edition, recording, narrator) and its surface table (§10.2: homepage, up next, detail, channel, theme, search, continue). Set A still sorts every source and finding; these sort only media decisions and facts.
+
+### What level of thing (`grain`)
+
+- **Question**: what level of thing does it name?
+- **Principle**: the level of the thing the item is about, first named when it names several.
+- **Values**: `creator`, `media-work`, `work-version`, `work-collection`, `work-part`
+- **Value notes**:
+  - `creator`: a channel, author, narrator, publisher or studio.
+  - `media-work`: one film, book or video as a made thing, whichever version of it is shown.
+  - `work-version`: an edition, recording, translation, abridgement or cut of a work.
+  - `work-collection`: a series, season, playlist, theme or group of works.
+  - `work-part`: a chapter, scene, segment or clip inside one work.
+
+### Where it is offered (`surface`)
+
+- **Question**: where is it offered?
+- **Principle**: the one screen the item is about; `every-surface` when it holds for all of them or none in particular.
+- **Values**: `home-page`, `up-next`, `related-list`, `creator-page`, `theme-page`, `search-results`, `continue-list`, `every-surface`
+- **Value notes**: the first seven are the framework's surfaces (§10.2); a rule about all of them, or a fact with no screen, is `every-surface`.
+
+### Checks
+
+- **Independence**: the two facets vary apart: a rule about a creator can hold on every surface, and a surface can offer any grain.
+- **Counts**: five and eight values, so T6 is met.
+
 ## Set B: set A plus `stance`
 
 Set B adds a fourth facet, `stance` (`finding`, `decision`, `experiment`, `correction`, `open`), to say what an

@@ -1,0 +1,26 @@
+{
+  "family": "openai",
+  "route": "cli",
+  "tool": "opencode",
+  "tool_version": "opencode v2.5.1",
+  "model": "opencode-go/gpt-6-luna",
+  "effort": "unset (CLI default)",
+  "date_utc": "2026-12-14T23:58Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": false,
+    "read_only": true,
+    "user_settings_and_memory": "not disabled: opencode has no switch for its user config or rules; run in an empty folder with its read-only plan agent"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [
+    "route: the model is reached through OpenCode (Go plan), not its vendor's own CLI (method M4 names codex exec and agy -p)",
+    "tools_off: `opencode run` has no tools-off switch; its read-only plan agent in an empty directory instead",
+    "user_settings_and_memory: opencode's own config and rules are not switched off (none refer to this repo)"
+  ],
+  "prompt_file": "prompt-openai.md",
+  "prompt_sha256": "db351ed48f0497e16085d2927abfc59df121bedb5ba022a04083f826936ec63d",
+  "answer_file": "answers/openai.csv",
+  "answer_sha256": "b1f14f4876c75212155c5c254a001ec2e72fed749008815de1f83f09d70d3719",
+  "raw_file": "openai.raw.txt"
+}

@@ -1,0 +1,18 @@
+{
+  "family": "gemini",
+  "route": "cli",
+  "tool": "agy -p",
+  "model": "gemini-4-neon-high",
+  "role": "writer of the test sentences",
+  "date_utc": "2026-12-14T23:53Z",
+  "isolation": {
+    "empty_cwd": true
+  },
+  "deviations": [
+    "Codex, the writer for stage 2, was over its usage limit until 2026-12-19, so Gemini wrote these"
+  ],
+  "prompt_file": "writer-prompt.md",
+  "prompt_sha256": "f89201ba00667dee28116accefbd0052cd31c47144dc84c4bc37cb99920af539",
+  "answer_file": "written.csv",
+  "answer_sha256": "9ff5bc81c683f4d02527a0450fa6885423ad0ce9af49a457c8fa3532c98228c4"
+}

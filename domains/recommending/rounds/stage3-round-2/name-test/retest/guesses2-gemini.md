@@ -1,0 +1,3 @@
+- portion played: The part or share of a video or audiobook that a person has actually watched or listened to.
+- progress through a work: How far a person has advanced from start to finish in a video or audiobook, such as their current or furthest playback position.
+- fraction of a work played: The numeric proportion (from 0 to 1) of a video or audiobook's total runtime that a person has played.

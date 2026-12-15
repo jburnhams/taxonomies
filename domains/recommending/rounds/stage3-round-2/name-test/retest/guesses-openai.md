@@ -1,0 +1,1 @@
+- share seen: My guess is that this marks a video or audiobook the person has already watched or listened to because someone shared it with them.

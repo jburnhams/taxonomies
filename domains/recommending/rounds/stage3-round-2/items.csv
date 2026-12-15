@@ -1,0 +1,49 @@
+id,item,from
+f01,A creator's page groups episodic videos by season and multi-book sagas by series instead of flattening every installment into an undifferentiated grid.,written for this round
+f02,The up next list beside what is playing automatically skips marked sponsor segments at the end of a video and advances directly to the next queued item.,written for this round
+f03,"The home page displays only the household's preferred edition, translation, or recording on a work's card instead of listing every version side by side.",written for this round
+f04,The started-but-unfinished list collapses an active season or book series into one continuation entry pointing to the next uncompleted installment.,written for this round
+f05,"Across every screen, selecting a channel, author, or narrator name opens that creator's page without interrupting active playback.",written for this round
+f06,"The related list on a work's page filters out alternate editions, abridgements, and translations of the current work so those versions stay in the version switcher rather than crowding recommendations.",written for this round
+f07,A creator's page indicates when a channel's videos routinely contain marked sponsor segments and exposes a per-channel toggle to skip those segments automatically.,written for this round
+f08,"Every screen treats a film, book, or video as a unified library item with one stable detail page, one completion flag, and one household rating.",written for this round
+f09,A theme's page can link directly to a specific scene or chapter inside a longer film or anthology audiobook so thematic curation is not limited to whole works.,written for this round
+f10,A creator's page presents one canonical biography and alias list that merges duplicate name spellings imported from video feeds and audiobook metadata.,written for this round
+f11,"A creator's page separates roles such as author, narrator, and channel host into distinct tabs when the same person contributes to the library in more than one capacity.",written for this round
+f12,"The home page keeps individual chapters, scenes, and sponsor segments out of top-level shelves, offering a chapter jump preview only after the user opens a title.",written for this round
+f13,A theme's page offers a language toggle that switches displayed titles to available translations or dubbed editions without duplicating entries.,written for this round
+f14,Search indexes chapter titles and bookmarked scene notes so clicking a part-level match opens playback directly at that timestamp inside the video or audiobook.,written for this round
+f15,"Search provides filters for unabridged recordings, director's cut editions, and specific translations whenever multiple versions of a work exist in the library.",written for this round
+f16,Every screen excludes marked sponsor segments from displayed runtimes and progress percentages so duration readouts reflect only actual program content.,written for this round
+f17,"The home page promotes a series, season, or household playlist into the top row whenever a new installment joins that collection within the past month.",written for this round
+f18,"Every screen renders a creator's primary name alongside a role label whenever a narrator and an author share credit, avoiding ambiguity about who wrote or performed the material.",written for this round
+f19,"Search places matching series, seasons, playlists, and themes in a distinct collections section above individual titles when the query names a collection.",written for this round
+f20,"The list of started and unfinished items removes a book, film, or video automatically once playback passes ninety-five percent of its duration.",written for this round
+f21,"The up next list beside the active player excludes any film, book, or video that the current profile already marked as watched or finished.",written for this round
+f22,"Search resolves narrator pen names, former channel handles, and co-author spellings to the same canonical creator record.",written for this round
+f23,"Search ranks an exact title match for a film, book, or video above partial description matches regardless of whether the work is an audiobook or a video.",written for this round
+f24,"On a work's page, the related list lets the user mute a specific narrator or channel directly from a card so that creator's catalog stops appearing in recommendations.",written for this round
+f25,"The unfinished items list lets a household member filter by a single author, narrator, or channel to resume one creator's backlog without scrolling past others.",written for this round
+f26,"On the in-progress list of started works, each entry remembers which exact recording, edition, or abridgement was left unfinished and resumes that version by default.",written for this round
+f27,"While an audiobook plays, the up next list beside the player lets the listener toggle between upcoming chapters of the current recording and subsequent titles in the queue.",written for this round
+f28,The related list on a work's page pairs audiobooks and videos about the same historical event or subject so a book can lead directly to a companion film.,written for this round
+f29,"On every screen, reordering works inside a household playlist updates that playlist's order immediately without altering the canonical numbering of any underlying series or season.",written for this round
+f30,The up next list beside the player deprioritizes consecutive entries from the same channel or narrator once the user skips two items by that creator in one session.,written for this round
+f31,The related list on a work's page can anchor its recommendations to the currently selected chapter or bookmarked scene when a long compilation video covers multiple unrelated topics.,written for this round
+f32,The up next list beside what is playing carries forward the active language and unabridged preference when queueing the next book's recording or film's translation.,written for this round
+f33,"A theme's page includes a contributors strip ranking the channels, authors, and narrators who appear most frequently within that theme.",written for this round
+f34,A theme's page organizes its holdings into curated sub-playlists and multi-part series so visitors can browse by structure rather than only by flat alphabetical order.,written for this round
+f35,"On the list of started and unfinished items, each row displays the title of the current chapter or last active scene beside the remaining-time bar so users recall where they stopped.",written for this round
+f36,"The home page limits any single channel, author, or narrator to at most two featured cards so one prolific creator never crowds out the rest of the library.",written for this round
+f37,"Every screen displays a compact version badge whenever a work card represents an abridged recording, a translated edition, or a restored cut.",written for this round
+f38,"Across every screen, playback progress markers remain anchored to the specific recording, translation, or edition being played rather than assuming identical timestamps across versions.",written for this round
+f39,"The home page collapses a film, book, or video into a single representative tile rather than repeating the same title across multiple shelves.",written for this round
+f40,"A creator's page lets the household pin one flagship film, book, or video at the top of the catalog ahead of chronological releases.",written for this round
+f41,The related list on a work's page displays sibling entries from the same series or season in a labeled strip ahead of unrelated playlists.,written for this round
+f42,"When playback begins from inside a season, series, or playlist, the up next list beside the player locks its remaining slots to that collection's sequence before reverting to general picks.",written for this round
+f43,"Every screen renders a collection card with a stacked-cover treatment and an item count so series, seasons, and playlists are visually distinct from single works.",written for this round
+f44,"When a search query matches text unique to an edition's subtitle or a translator's note, search highlights that specific version directly inside the result row.",written for this round
+f45,"On every screen, hovering over or focusing on a work's card reveals its original release year, media format, and total duration.",written for this round
+f46,"A creator's page identifies the exact recording, edition, or translation a narrator or translator worked on instead of crediting them across every version of the title.",written for this round
+f47,A theme's page allows pinning an introductory video or book as the recommended starting work for newcomers to that topic.,written for this round
+f48,The home page stamps each newly added film or video with its full runtime so household members can pick a work that fits the time they have available.,written for this round

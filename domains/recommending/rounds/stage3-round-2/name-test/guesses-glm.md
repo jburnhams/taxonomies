@@ -1,0 +1,25 @@
+- **version of a work**: A specific edition or cut of the same underlying work (e.g., abridged vs. unabridged, director's cut, re-narrated) treated as its own playable item.
+- **work collection**: A grouping entity above individual works — a series, box set, or curated set that the engine can recommend as a whole.
+- **popularity**: A ranking signal based on aggregate plays or watch time, used to bias recommendations toward what many people consume.
+- **creator**: The person or entity behind a work (author, narrator, channel, studio), usable as a dimension for recommendations and browsing.
+- **up next**: The queue of suggestions shown during or right after playback for what to start next.
+- **follow**: A user's subscription to a creator or collection so their new content is surfaced preferentially.
+- **coverage**: How much of a work a user has actually consumed (e.g., percent of an audiobook listened), as a completion/progress signal.
+- **related list**: A set of items deemed similar to a given work, like a "because you watched X" shelf.
+- **every surface**: Shorthand for all the screens/placements where recommendations can appear (home, search, player, etc.) — as in "must work on every surface."
+- **search**: The search results screen, treated as one of the surfaces where the engine also serves recommendations.
+- **skippable segment**: A portion of a work like an intro, recap, or credits that can be jumped past, probably excluded from (or special-cased in) watch-time accounting.
+- **row**: A horizontal carousel or shelf of items on a page, the standard layout unit for recommendation lists.
+- **part of a work**: An episode, chapter, or track that belongs to a larger work, so plays can be attributed to the parent item.
+- **watch time**: The measured time actually spent playing, used as an engagement signal for ranking.
+- **creator page**: A dedicated screen listing everything by one creator, which the engine needs to populate or rank.
+- **continue list**: The "continue watching/listening" shelf of partially finished works offered for resuming.
+- **resumption**: The act of picking a work back up where the user left off, and the machinery that supports it.
+- **repeat play**: A play of something the user has already consumed, likely a satisfaction signal or something to be treated differently from a fresh play.
+- **enrichment tier**: A level of metadata enrichment attached to items — e.g., how deep the generated descriptions/tags go, tiered by cost or quality.
+- **watch history**: The log of everything a user has played, the main input signal for personalization.
+- **home page**: The main landing screen, the primary surface where recommendations are shown.
+- **theme page**: A page that groups works by a topic, mood, or genre rather than by creator or series.
+- **media work**: The core recommendable entity — a video or audiobook title itself, distinct from its versions or parts.
+- **play**: A single playback event, the atomic signal the engine records and learns from.
+- **series continuation**: A recommendation of the next installment of a series the user has started, to keep them going through the saga.

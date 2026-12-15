@@ -1,0 +1,27 @@
+# Name test key ideas (written before any reader ran)
+
+- creator: a person or body that makes works: a channel, author, narrator, studio
+- media work: one film, book or video as a made thing, independent of version
+- version of a work: one edition, recording, translation or cut of a work
+- work collection: a set of works kept together: a series, season, playlist or theme
+- part of a work: a stretch inside one work: a chapter, scene or segment
+- home page: the front screen of the app
+- up next: works offered beside or after the one playing
+- related list: works offered on a work's own page as like it
+- creator page: one creator's own works
+- theme page: works belonging to a subject or group
+- search: works matched to what was typed
+- continue list: works started and not finished, to pick up
+- every surface: applies to all screens alike
+- play: one start of a video or book and what followed
+- resumption: a later play picking up where an earlier one stopped
+- series continuation: the next work of a series offered after one ends
+- repeat play: a play of something already finished, from the start
+- watch time: seconds of a work actually seen or heard
+- coverage: the share of a work seen or heard
+- skippable segment: an intro, credits, sponsor read or preview that can be skipped
+- popularity: how much other people watched or liked it, as a count
+- enrichment tier: how much work was spent describing a work
+- row: a labelled set of works laid out together on a screen
+- follow: a person's choice to keep up with a creator or series
+- watch history: an imported record of what was watched and when

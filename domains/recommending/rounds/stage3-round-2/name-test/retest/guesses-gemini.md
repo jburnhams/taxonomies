@@ -1,0 +1,1 @@
+- share seen: The proportion of candidate or catalog items that a person has already been shown or consumed.

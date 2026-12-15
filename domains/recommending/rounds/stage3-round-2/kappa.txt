@@ -1,0 +1,20 @@
+raters: claude, openai, gemini; items compared: 48
+
+| Facet | Unanimous | Fleiss' kappa | claude-openai | claude-gemini | openai-gemini |
+|---|---|---|---|---|---|
+| grain | 96% | 0.97 | 0.95 | 1.00 | 0.95 |
+| surface | 100% | 1.00 | 1.00 | 1.00 | 1.00 |
+
+Not unanimous (claude / openai / gemini); majority value, or SPLIT when none (M5):
+- `f07` grain: work-part / creator / work-part -> work-part
+- `f41` grain: work-collection / media-work / work-collection -> work-collection
+raters: openai, gemini; items compared: 48
+
+| Facet | Agreement | Cohen's kappa |
+|---|---|---|
+| grain | 96% | 0.95 |
+| surface | 100% | 1.00 |
+
+Disagreements (openai / gemini):
+- `f07` grain: creator / work-part
+- `f41` grain: media-work / work-collection
