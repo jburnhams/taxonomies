@@ -122,6 +122,13 @@ class WordTests(unittest.TestCase):
         self.assertEqual(t["beta"]["Definition"], "e")
 
 
+def check_record(folder: Path, run: str, prompt: str) -> list[str]:
+    """What check_round says of a run record the tool wrote: the repo's own checker, not a copy of its rules."""
+    res = cr.Result()
+    cr.check_run(folder, run, prompt, res, "test")
+    return res.errors
+
+
 class OpencodeTests(unittest.TestCase):
     """The OpenCode route, against a stand-in `opencode` that prints the JSON events the real one does."""
 
@@ -149,6 +156,18 @@ class OpencodeTests(unittest.TestCase):
                              ("openai", "opencode", "opencode v9.9.9", "opencode-go/some-model"))
             self.assertTrue(any("OpenCode" in d for d in record["deviations"]))
             self.assertTrue(record["isolation"]["empty_cwd"] and record["isolation"]["read_only"])
+            self.assertEqual(check_record(tmp, "run.json", "prompt.md"), [])
+
+    def test_a_rater_that_used_a_tool_or_sent_odd_events_is_handled(self) -> None:
+        events = ('"progress"\n[1,2]\n{"type":"text","part":{"type":"text","text":null}}\n'
+                  '{"type":"tool","part":{"type":"tool","tool":"read"}}\n{"type":"text","part":{"type":"text","text":"x,y"}}')
+        with tempfile.TemporaryDirectory() as t:
+            tmp = Path(t)
+            env = self.stand_in(tmp, f"if [ \"$1\" = --version ]; then echo v1; exit 0; fi\ncat >/dev/null\nprintf '%s' '{events}'\n")
+            (tmp / "prompt.md").write_text("x")
+            with mock.patch.dict(os.environ, env, clear=True):
+                code = rr.main(["cli", "opencode", str(tmp / "prompt.md"), "--family", "openai", "--model", "a/b", "--run-json", str(tmp / "r.json")])
+            self.assertEqual(code, 2)  # the tool event is refused, the odd lines and null text did not crash it
 
     def test_it_needs_a_family_a_model_and_no_effort(self) -> None:
         with tempfile.TemporaryDirectory() as t:
@@ -163,7 +182,7 @@ class OpencodeTests(unittest.TestCase):
 class StrataModelsTests(unittest.TestCase):
     """The strata-models route, against a stand-in service that queues a job and finishes it on the second look."""
 
-    def serve(self):
+    def serve(self, result: dict | None = None):
         import http.server
         import threading
 
@@ -188,7 +207,7 @@ class StrataModelsTests(unittest.TestCase):
                 seen.append(("GET", self.path, ""))
                 Handler.polls += 1
                 done = Handler.polls > 1
-                self.reply({"id": 7, "status": "done" if done else "running", "result": {"text": "id,v\na,x\n"} if done else None})
+                self.reply({"id": 7, "status": "done" if done else "running", "result": (result or {"text": "id,v\na,x\n"}) if done else None})
 
             def log_message(self, *a) -> None:
                 pass
@@ -214,8 +233,32 @@ class StrataModelsTests(unittest.TestCase):
                 body = json.loads(seen[0][2])
                 self.assertEqual((body["role"], body["model"], body["params"]["prompt"]), ("text", "glm-5.3-opencode-go", "sort these"))
                 self.assertTrue(seen[1][1].startswith("/api/jobs/7?wait="))
+                self.assertEqual(body["params"]["max_tokens"], 64000)
+                self.assertEqual(check_record(tmp, "run.json", "prompt.md"), [])
         finally:
             server.shutdown()
+
+    def test_an_answer_cut_at_the_token_cap_is_refused(self) -> None:
+        server, _ = self.serve({"text": "id,v\na,x\n", "finish": "MAX_TOKENS"})
+        try:
+            with tempfile.TemporaryDirectory() as t:
+                tmp = Path(t)
+                (tmp / "prompt.md").write_text("x")
+                code = rr.main(["api", "strata-models", str(tmp / "prompt.md"), "--family", "z", "--model", "m", "--max-tokens", "100",
+                                "--url", f"http://127.0.0.1:{server.server_port}", "--run-json", str(tmp / "r.json")])
+                self.assertEqual(code, 2)
+                self.assertFalse((tmp / "r.json").exists())
+        finally:
+            server.shutdown()
+
+    def test_a_flag_for_another_route_is_refused(self) -> None:
+        with tempfile.TemporaryDirectory() as t:
+            tmp = Path(t)
+            (tmp / "prompt.md").write_text("x")
+            run = ["--run-json", str(tmp / "r.json")]
+            self.assertEqual(rr.main(["cli", "codex", str(tmp / "prompt.md"), "--family", "gemini", *run]), 2)
+            self.assertEqual(rr.main(["api", "gemini", str(tmp / "prompt.md"), "--family", "gemini", *run]), 2)
+            self.assertEqual(rr.main(["api", "strata-models", str(tmp / "prompt.md"), "--family", "f", "--model", "m", "--paid", *run]), 2)
 
     def test_it_needs_a_family_and_a_model(self) -> None:
         with tempfile.TemporaryDirectory() as t:
