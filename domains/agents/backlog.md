@@ -45,6 +45,7 @@ unless marked. **Taken** names the stage and the entry; **answered by intake** r
 
 | Concept | Opened by | Warrant | Expected stage |
 |---|---|---|---|
+| routing by capability: sending a request to any model that has the required capability, or pinning it to one named model (strata-models "role need") | [#190](https://github.com/jburnhams/taxonomies/issues/190), from `model-capability` (#189) | ⚠ asker counts 40+ for "capabilities", not checked here | model calling |
 | fork: a copy of a run or session that goes on separately | `session` (stage 1) | fork ⚠ not counted | coordination |
 | artifact: a file or page a run produces for a person | `output` area (stage 1) | artifact ⚠ not counted | output |
 | three postures on a context file's authority (supreme, advisory, data) | `framing` (stage 2), `kr17` here | ⚠ one doc | context, revisit (could be finer `framing` values) |

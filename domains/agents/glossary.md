@@ -349,6 +349,19 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Warrant**: model 3,759 in 210 files; LLM 308 (Jonathan's words: "llm")
 - **History**: 2026-11-26 added.
 
+### model capability (`model-capability`)
+
+- **Definition**: A model capability is a property of a model that a task can depend on, such as replying as JSON that follows a schema, taking images or audio, calling tools, or accepting a context window of a given size.
+- **Scope**: Includes what a model can do or accept, whether the provider documents it or a harness tests it. Excludes the model itself (`language-model`), the limit alone (`context-window` is one capability) and a harness's own feature, such as compaction, that works on any model.
+- **Aliases**: model feature
+- **Example**: [role-matching.md](https://github.com/jburnhams/strata-models/blob/main/docs/role-matching.md) (strata-models, private; named in request #189, not read here).
+- **Near miss**: A model provider's price or rate limit: a property of the service, not of what the model can do.
+- **Kind**: thing
+- **Related**: `language-model`, `context-window`, `model-provider`
+- **Status**: candidate
+- **Warrant**: "capabilities" 40+ in strata-models src and docs (asker's count, 2026-12-15, not checked here: strata-models is outside this project's repositories)
+- **History**: 2026-12-16 added (request [`issue-189`](./requests.md)). Waits for a round and a usage count over prompts and agent-design.
+
 ### model provider (`model-provider`)
 
 - **Definition**: A model provider is a service that serves models through an API.

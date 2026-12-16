@@ -2,6 +2,11 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-16
+
+**Term intake (branch `claude/project-thread-axmqxw`).** Jonathan asked for any more issues. Two new agents requests from strata-models (#189, #190); no other open issues in the project repos besides dependency bumps and existing PRs. Nothing breaking.
+- `domains/agents/glossary.md`, `requests.md`, `backlog.md`, `changelog.md`: `model-capability` candidate; role need to backlog.
+
 ## 2026-12-14
 
 **Weekly term intake (branch `claude/project-thread-ghgo9x`).** Five new requests answered: learning #172-#174 as candidates, agents #176-#177 as backlog. Nothing breaking.

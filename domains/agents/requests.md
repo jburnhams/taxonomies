@@ -294,3 +294,27 @@ answers back to the asker. Nothing here is deleted.
 - **From**: [#176](https://github.com/jburnhams/taxonomies/issues/176)
 - **Outcome**: backlog: tool use, which no stage has built. Open row in [`backlog.md`](./backlog.md); write "async tool call" until then. `tool-result` stays the message and `task handle` (#84) the MCP token.
 - **Answered**: 2026-12-14, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### model capability (`issue-189`)
+
+- **Ask**: new
+- **Concept**: A model capability is a property of a language model that a task can depend on, such as replying as JSON that follows a schema, taking images or audio, or a context window of a given size.
+- **Looked at**: `language-model` (the model itself, not what it can do) and `context-window` (one capability, a limit). Neither names the set a role can ask for.
+- **Example**: https://github.com/jburnhams/strata-models/blob/main/docs/role-matching.md
+- **Warrant**: "capabilities" 40+ in strata-models src and docs, 2026-12-15
+- **Asked**: strata-models, 2026-12-15
+- **From**: [#189](https://github.com/jburnhams/taxonomies/issues/189)
+- **Outcome**: candidate, `model-capability` (model calling). Clear, widely used word; "model feature" is an alias. `context-window` stays the limit and is one capability.
+- **Answered**: 2026-12-16, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### role need (`issue-190`)
+
+- **Ask**: new
+- **Concept**: A role need is a model capability that a role asks of whatever model serves it, so any model that has the capability can serve the role; a role may instead be pinned to one named model, which bars no other model.
+- **Looked at**: `language-model` and `context-window` do not cover the match between a role and the models that can serve it.
+- **Example**: https://github.com/jburnhams/strata-models/blob/main/docs/role-matching.md
+- **Warrant**: "needs" and "pinned" used throughout role-matching.md and registry.py, 2026-12-15
+- **Asked**: strata-models, 2026-12-15
+- **From**: [#190](https://github.com/jburnhams/taxonomies/issues/190)
+- **Outcome**: backlog: model calling (routing a request to any model that has the capability a task needs, or pinning it to one named model), not built for this. "Role" is strata-models' word with no entry here, and "need" alone is vague, so the plain phrase is "required model capability" (`model-capability`, #189) until a stage defines routing. Open row in [`backlog.md`](./backlog.md).
+- **Answered**: 2026-12-16, Claude (intake in the Taxonomies project, asked by Jonathan)
