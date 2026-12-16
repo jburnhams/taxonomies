@@ -356,7 +356,7 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Aliases**: model feature
 - **Example**: [role-matching.md](https://github.com/jburnhams/strata-models/blob/main/docs/role-matching.md) (strata-models, private; named in request #189, not read here).
 - **Near miss**: A model provider's price or rate limit: a property of the service, not of what the model can do.
-- **Kind**: thing
+- **Kind**: property
 - **Related**: `language-model`, `context-window`, `model-provider`
 - **Status**: candidate
 - **Warrant**: "capabilities" 40+ in strata-models src and docs (asker's count, 2026-12-15, not checked here: strata-models is outside this project's repositories)
