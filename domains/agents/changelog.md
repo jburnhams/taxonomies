@@ -4,6 +4,11 @@ Every change as a named operation (spec G4), newest day first. The approving age
 named on each line (G1); Jonathan can reverse any of them.
 
 
+## 2026-12-16
+
+- **add** `model-capability` as `candidate` (request #189, model calling). Label on J8 item 12 for Jonathan's veto. Proposed by: Claude. Approved by: Claude (R3). Non-breaking.
+- **record** request #190 (role need) as a `backlog` row for model calling; the plain phrase is "required model capability". Proposed by: Claude. Approved by: Claude (R3).
+
 ## 2026-12-14
 
 - **record** requests #176 (async tool call) and #177 (workload credential) as `backlog` rows for tool use. Proposed by: Claude. Approved by: Claude (R3).
