@@ -1,0 +1,30 @@
+[
+ {
+  "term": "subitising",
+  "kind": "near",
+  "belongs_to": "counting",
+  "text": "Point to each of the nine scattered buttons in turn and say how many there are.",
+  "why": "4+ words shared with cardinality"
+ },
+ {
+  "term": "cardinality",
+  "kind": "target",
+  "belongs_to": "cardinality",
+  "text": "Child counts five frogs, then answers five when asked how many frogs there are.",
+  "why": "4+ words shared with cardinality"
+ },
+ {
+  "term": "ordinal-number",
+  "kind": "near",
+  "belongs_to": "cardinality",
+  "text": "There are three children waiting at the slide; how many are in the line?",
+  "why": "4+ words shared with subitising"
+ },
+ {
+  "term": "number-line",
+  "kind": "near",
+  "belongs_to": "negative-number",
+  "text": "Mark −3 to the left of nought and say how far it is below freezing.",
+  "why": "4+ words shared with negative-number"
+ }
+]

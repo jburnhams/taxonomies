@@ -1,0 +1,680 @@
+{
+ "parameter-scale|parameter value scale": {
+  "neon": {
+   "score": "partial",
+   "why": "Generic value range; misses ordering tied to progression sub-levels"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Range of levels, includes difficulty/app settings; no sub-level tie"
+  },
+  "free": {
+   "score": "partial",
+   "why": "Graduated scale for difficulty/mastery; misses skill parameter-to-sub-level link"
+  }
+ },
+ "parameter-scale|skill parameter scale": {
+  "neon": {
+   "score": "partial",
+   "why": "Ordered levels for skill attribute, but difficulty/proficiency; no sub-levels"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Model parameters like learning rate; shifted sense, no progression tie"
+  },
+  "free": {
+   "score": "partial",
+   "why": "Range for skill parameters like proficiency; misses sub-level progression"
+  }
+ },
+ "segmenting|segmenting into sounds": {
+  "neon": {
+   "score": "clear",
+   "why": "Breaking spoken word into individual phonemes"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Breaking spoken word into phonemes, in order"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Breaking spoken words into individual phonemes"
+  }
+ },
+ "segmenting|sound segmenting": {
+  "claude": {
+   "score": "clear",
+   "why": "Breaking spoken word into phonemes with example"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Breaking spoken words into individual phonemes"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Breaking spoken word into individual phonemes"
+  }
+ },
+ "alternative-spelling|alternative spellings of a sound": {
+  "claude": {
+   "score": "clear",
+   "why": "One phoneme mapped to multiple graphemes"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Different graphemes for same phoneme"
+  },
+  "free": {
+   "score": "clear",
+   "why": "One sound written with multiple letter combinations"
+  }
+ },
+ "alternative-pronunciation|alternative sounds of a spelling": {
+  "neon": {
+   "score": "clear",
+   "why": "One grapheme representing different sounds across words"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "One spelling pattern maps to multiple sounds"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Same letter pattern making different pronunciations"
+  }
+ },
+ "array|rows-and-columns array": {
+  "claude": {
+   "score": "clear",
+   "why": "Equal rows and columns modelling multiplication"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Objects in equal rows and columns modelling multiplication"
+  },
+  "free": {
+   "score": "missed",
+   "why": "Curriculum organizing grid, not multiplication arrangement"
+  }
+ },
+ "pulse|musical pulse": {
+  "free": {
+   "score": "clear",
+   "why": "Steady regular underlying beat"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Steady underlying beat, tapping or clapping along"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Steady underlying beat clapped along to"
+  }
+ },
+ "pulse|steady beat": {
+  "claude": {
+   "score": "clear",
+   "why": "Keeping consistent pulse by clapping or tapping"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Maintaining consistent unchanging pulse"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Consistent pulse kept by clapping; precursor to rhythm"
+  }
+ },
+ "pitch|musical pitch": {
+  "free": {
+   "score": "clear",
+   "why": "Highness or lowness of tones"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "How high or low a note sounds"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Highness or lowness of musical tones"
+  }
+ },
+ "dynamics|musical dynamics": {
+  "claude": {
+   "score": "clear",
+   "why": "Variations in loudness, including crescendo"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Variations in loudness from soft to loud"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Volume variations and gradual changes"
+  }
+ },
+ "dynamics|loudness of music": {
+  "neon": {
+   "score": "clear",
+   "why": "How soft or loud music is, with changes"
+  },
+  "free": {
+   "score": "partial",
+   "why": "Physical volume in decibels; shifted from musical dynamics"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "How loud or soft music is played"
+  }
+ },
+ "vertex|vertex of a shape": {
+  "neon": {
+   "score": "clear",
+   "why": "Corner points where sides or edges meet."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Corner point where edges or sides meet."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Corner point where sides or edges meet."
+  }
+ },
+ "vertex|corner of a shape": {
+  "neon": {
+   "score": "clear",
+   "why": "Point where two sides or edges meet."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Vertices are points where sides meet; corners."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Corners (vertices) of shapes."
+  }
+ },
+ "face|face of a shape": {
+  "neon": {
+   "score": "partial",
+   "why": "Only flat surfaces of 3D shapes; omits curved surfaces."
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Flat surface only; key idea includes curved surfaces."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Flat surface only; omits curved surfaces."
+  }
+ },
+ "capacity|capacity of a container": {
+  "claude": {
+   "score": "clear",
+   "why": "How much a container can hold."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Capacity of a curriculum or app, not a container."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "How much a container can hold."
+  }
+ },
+ "loop|programming loop": {
+  "claude": {
+   "score": "clear",
+   "why": "Construct that repeats a block of code."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Repeats code while a condition holds or across items."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Iterative programming constructs like for and while."
+  }
+ },
+ "loop|loop in code": {
+  "neon": {
+   "score": "clear",
+   "why": "Repeats instructions until a condition is met."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Repeats a block of code multiple times."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Instructions repeat until a condition is met."
+  }
+ },
+ "factor|factor of a number": {
+  "claude": {
+   "score": "clear",
+   "why": "Whole number dividing evenly; factor pairs."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Whole numbers dividing evenly without remainder."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Divides the number exactly with no remainder."
+  }
+ },
+ "multiple|multiple of a number": {
+  "free": {
+   "score": "clear",
+   "why": "Numbers produced by multiplying by whole numbers."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Multiplying a given integer by whole numbers."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Result of multiplying the number by a whole number."
+  }
+ },
+ "area|area of a shape": {
+  "claude": {
+   "score": "clear",
+   "why": "Two-dimensional space a shape covers."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Amount of space inside a 2D figure."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Two-dimensional space enclosed within figures."
+  }
+ },
+ "block-diagram|block graph": {
+  "free": {
+   "score": "partial",
+   "why": "Rectangular-block diagram comparing quantities, but about curriculum units."
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Dependency graph of learning blocks, not a count display."
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Directed graph of curriculum modules, not stacked blocks."
+  }
+ },
+ "certainty|certain event": {
+  "claude": {
+   "score": "clear",
+   "why": "Event with probability 1, guaranteed to happen."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Predefined learner milestone, not a guaranteed probability event."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Outcome guaranteed to occur, probability 1."
+  }
+ },
+ "congruence|congruent shapes": {
+  "neon": {
+   "score": "clear",
+   "why": "Exact same size and shape via rigid transformations."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Shapes identical in size and form."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Identical size and shape, mapped by rigid motions."
+  }
+ },
+ "direction|direction of travel": {
+  "neon": {
+   "score": "partial",
+   "why": "partial"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Metaphorical progress direction; shifted sense of which way something moves"
+  },
+  "free": {
+   "score": "partial",
+   "why": "Forward/back through curriculum; metaphorical, not physical orientation"
+  }
+ },
+ "lateral-direction|left and right": {
+  "neon": {
+   "score": "clear",
+   "why": "Distinguishing left and right relative to one's own body"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Telling left from right, spatial orientation"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Distinguishing left from right; observer-relative implied"
+  }
+ },
+ "length|length of an object": {
+  "neon": {
+   "score": "clear",
+   "why": "Linear distance end to end measurement"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "How long an object is, measured"
+  },
+  "free": {
+   "score": "clear",
+   "why": "How long an object is end to end"
+  }
+ },
+ "reflection|reflection of a shape": {
+  "claude": {
+   "score": "clear",
+   "why": "Flipping across a line to produce mirror image"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Flipped across a line creating mirror image"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Flipping across reflection line yielding mirror image"
+  }
+ },
+ "similarity|similar shapes": {
+  "claude": {
+   "score": "clear",
+   "why": "Same shape, different size, proportional sides; extra alternative minor"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Equal angles, proportional sides, differ by size/position"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Same form differing in size, scaling, proportion"
+  }
+ },
+ "straight-line|straight line segment": {
+  "neon": {
+   "score": "clear",
+   "why": "Finite straight line between endpoints"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Part of line between endpoints, no curve"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Portion of straight line between endpoints"
+  }
+ },
+ "temperature|temperature in degrees": {
+  "claude": {
+   "score": "partial",
+   "why": "Focuses on thermometer reading skill; hot/cold idea implicit"
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Reading temperatures skill; doesn't state hot/cold meaning"
+  },
+  "free": {
+   "score": "clear",
+   "why": "How hot or cold, measured in degrees"
+  }
+ },
+ "turn|rotation": {
+  "free": {
+   "score": "missed",
+   "why": "Rotating between activities, not turning about a point"
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Cycling through activities schedule, different meaning"
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Scheduled cycling of learners/content, different meaning"
+  }
+ },
+ "turn|turn of a shape": {
+  "claude": {
+   "score": "clear",
+   "why": "Rotating a figure around a point"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Rotating a shape around a point"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Rotation about fixed point, distinct from slides"
+  }
+ },
+ "zero|the number zero": {
+  "free": {
+   "score": "clear",
+   "why": "Number 0 representing no quantity"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Represents none; adding zero property mentioned"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Number 0 as quantity of nothing"
+  }
+ },
+ "product|product of numbers": {
+  "claude": {
+   "score": "clear",
+   "why": "Result of multiplying numbers together"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Result of multiplying two or more numbers"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Multiplying numbers to find their product"
+  }
+ },
+ "debt|money owed": {
+  "neon": {
+   "score": "clear",
+   "why": "Debt, liabilities, repayment obligations"
+  },
+  "free": {
+   "score": "clear",
+   "why": "Debt a borrower must repay to lender"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Amounts one must pay to others"
+  }
+ },
+ "parameter-scale|parameter ladder": {
+  "claude": {
+   "score": "partial",
+   "why": "Ordered parameter values captured, but framed as app difficulty settings; no sub-level tie."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Gradual change of a difficulty variable; lacks ordered values tied to sub-levels."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Ordered parameter values per skill, but framed as adaptive difficulty steps."
+  }
+ },
+ "parameter-scale|difficulty ladder of a skill": {
+  "neon": {
+   "score": "partial",
+   "why": "Ordered levels for a skill, but not parameter values tied to sub-levels."
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Progressive levels/sub-skills; misses parameter values; leans on app difficulty."
+  },
+  "free": {
+   "score": "partial",
+   "why": "Ranked skill levels; lacks parameter values and sub-level linkage."
+  }
+ },
+ "block-diagram|block chart": {
+  "neon": {
+   "score": "clear",
+   "why": "Stacked blocks representing counts per category; alternative noted but primary matches."
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Curriculum planning grid, not a count display."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Curriculum layout of modules, not blocks representing counts."
+  }
+ },
+ "block-diagram|stacked block chart": {
+  "neon": {
+   "score": "clear",
+   "why": "Countable discrete stacked blocks showing totals; matches key idea."
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Stacked blocks counting units, but applied to progress, not general counts."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Shows composition/mastery of curriculum, not one block per item counts."
+  }
+ },
+ "direction|direction of movement": {
+  "neon": {
+   "score": "missed",
+   "why": "Learner trajectory through curriculum, not physical orientation."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Learning progression pathway, not spatial direction."
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Performance trend or curriculum path, not orientation."
+  }
+ },
+ "direction|direction something faces": {
+  "neon": {
+   "score": "clear",
+   "why": "Spatial orientation, which way something faces."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Orientation, direction something faces."
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Primarily learning trajectory; literal orientation only secondary."
+  }
+ },
+ "alternative-spelling|alternative spelling of a sound": {
+  "claude": {
+   "score": "clear",
+   "why": "Same phoneme written with different graphemes; matches key idea."
+  },
+  "free": {
+   "score": "clear",
+   "why": "One sound, multiple graphemes; exactly the key idea."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Alternate graphemes for same phoneme; matches."
+  }
+ },
+ "alternative-pronunciation|alternative sound of a spelling": {
+  "claude": {
+   "score": "clear",
+   "why": "One spelling pattern representing more than one sound."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Grapheme representing different phonemes; matches key idea."
+  },
+  "free": {
+   "score": "clear",
+   "why": "Single spelling pronounced multiple ways; matches."
+  }
+ },
+ "congruence|congruence of shapes": {
+  "free": {
+   "score": "clear",
+   "why": "Identical size and shape; matches key idea."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Same size and shape, mapped by rigid transformations."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Identical size and shape via rigid motion."
+  }
+ },
+ "similarity|similarity of shapes": {
+  "free": {
+   "score": "clear",
+   "why": "Same form, different sizes, proportional sides; matches scaling idea."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Equal angles, proportional sides, regardless of size; matches."
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Same form, scale factors, proportional sides; matches."
+  }
+ },
+ "zero|number zero": {
+  "claude": {
+   "score": "clear",
+   "why": "Zero as none/nothing; conveys empty count, omits additive identity."
+  },
+  "free": {
+   "score": "missed",
+   "why": "Interprets as starting level, not the number zero."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Zero as empty quantity/none; matches core idea."
+  }
+ },
+ "lateral-direction|left-right direction": {
+  "claude": {
+   "score": "partial",
+   "why": "Left-right distinction, but adds reading direction; lacks observer-relative framing"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Skill of distinguishing left/right, not the direction itself relative to observer"
+  }
+ },
+ "lateral-direction|sideways direction": {
+  "claude": {
+   "score": "missed",
+   "why": "Metaphorical learning path, not spatial left/right direction"
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Curriculum lateral movement, not spatial left/right relative to observer"
+  }
+ }
+}

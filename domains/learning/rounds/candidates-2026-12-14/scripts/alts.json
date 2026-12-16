@@ -1,0 +1,107 @@
+{
+ "parameter-scale": [
+  "parameter value scale",
+  "skill parameter scale",
+  "parameter ladder",
+  "difficulty ladder of a skill"
+ ],
+ "segmenting": [
+  "segmenting into sounds",
+  "sound segmenting"
+ ],
+ "alternative-spelling": [
+  "alternative spellings of a sound",
+  "alternative spelling of a sound"
+ ],
+ "alternative-pronunciation": [
+  "alternative sounds of a spelling",
+  "alternative sound of a spelling"
+ ],
+ "array": [
+  "rows-and-columns array"
+ ],
+ "pulse": [
+  "musical pulse",
+  "steady beat"
+ ],
+ "pitch": [
+  "musical pitch"
+ ],
+ "dynamics": [
+  "musical dynamics",
+  "loudness of music"
+ ],
+ "vertex": [
+  "vertex of a shape",
+  "corner of a shape"
+ ],
+ "face": [
+  "face of a shape"
+ ],
+ "capacity": [
+  "capacity of a container"
+ ],
+ "loop": [
+  "programming loop",
+  "loop in code"
+ ],
+ "factor": [
+  "factor of a number"
+ ],
+ "multiple": [
+  "multiple of a number"
+ ],
+ "area": [
+  "area of a shape"
+ ],
+ "block-diagram": [
+  "block graph",
+  "block chart",
+  "stacked block chart"
+ ],
+ "certainty": [
+  "certain event"
+ ],
+ "congruence": [
+  "congruent shapes",
+  "congruence of shapes"
+ ],
+ "direction": [
+  "direction of travel",
+  "direction of movement",
+  "direction something faces"
+ ],
+ "lateral-direction": [
+  "left and right"
+ ],
+ "length": [
+  "length of an object"
+ ],
+ "reflection": [
+  "reflection of a shape"
+ ],
+ "similarity": [
+  "similar shapes",
+  "similarity of shapes"
+ ],
+ "straight-line": [
+  "straight line segment"
+ ],
+ "temperature": [
+  "temperature in degrees"
+ ],
+ "turn": [
+  "rotation",
+  "turn of a shape"
+ ],
+ "zero": [
+  "the number zero",
+  "number zero"
+ ],
+ "product": [
+  "product of numbers"
+ ],
+ "debt": [
+  "money owed"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "family": "gemini",
+  "route": "api (generateContent)",
+  "tool": "gemini-api",
+  "tool_version": "n/a",
+  "model": "gemini-4-carbon",
+  "effort": "API default",
+  "date_utc": "2026-12-14T12:43Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "none: generateContent with only the prompt"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [],
+  "prompt_sha256": "987d7b783b97f745a56484a8378efefa40018da6849c61cf509be54c1962c59b",
+  "prompt_file": "gcarbon.prompt.md",
+  "answer_file": "gcarbon.answer.md",
+  "answer_sha256": "ec50d9cd8244c9c7aba9f3b28e181e9c34db9b7a1ffec43fcc8b3d79ce5d7f18",
+  "raw_file": "gcarbon.raw.txt"
+}

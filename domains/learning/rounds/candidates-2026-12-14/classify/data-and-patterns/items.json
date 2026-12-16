@@ -1,0 +1,450 @@
+[
+ {
+  "term": "repeating-pattern",
+  "kind": "target",
+  "belongs_to": "repeating-pattern",
+  "text": "Thread coloured beads onto your string in the cycle yellow, green, green, yellow, green, green, then add the next six beads to keep the sequence going.",
+  "id": "dat001"
+ },
+ {
+  "term": "repeating-pattern",
+  "kind": "target",
+  "belongs_to": "repeating-pattern",
+  "text": "Lesson note: clap, stamp, click is our core rhythmic unit today; encourage the Reception group to echo the trio of actions and identify its ABC structure.",
+  "id": "dat002"
+ },
+ {
+  "term": "repeating-pattern",
+  "kind": "target",
+  "belongs_to": "repeating-pattern",
+  "text": "Children create their own alternating border of stamped triangles and circles and spot which missing shape breaks the recurring cycle.",
+  "id": "dat003"
+ },
+ {
+  "term": "repeating-pattern",
+  "kind": "near",
+  "belongs_to": "seriation",
+  "text": "Line up five wooden dowels from shortest to tallest so that every dowel stands slightly higher than the one before it.",
+  "id": "dat004"
+ },
+ {
+  "term": "sorting",
+  "kind": "target",
+  "belongs_to": "sorting",
+  "text": "Learners classify everyday classroom items into distinct groups using a single shared property such as material or colour, and explain what unites each pile.",
+  "id": "dat005"
+ },
+ {
+  "term": "sorting",
+  "kind": "target",
+  "belongs_to": "sorting",
+  "text": "After grouping the autumn leaves by shape, ask the nursery group to empty the trays and divide the very same leaves anew according to their colour.",
+  "id": "dat006"
+ },
+ {
+  "term": "sorting",
+  "kind": "target",
+  "belongs_to": "sorting",
+  "text": "Put these animal picture cards into separate baskets by how many legs each creature has, then tell your partner the rule you used for every basket.",
+  "id": "dat007"
+ },
+ {
+  "term": "sorting",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Software specification: build an interactive screen widget where learners drag digital cards into ringed zones, a mechanic that will be reused across spelling, phonics and number-bond quizzes.",
+  "id": "dat008"
+ },
+ {
+  "term": "seriation",
+  "kind": "target",
+  "belongs_to": "seriation",
+  "text": "Early-years learners arrange four or more everyday containers in sequence from lightest to heaviest and slot an extra tin into its rightful place in the line.",
+  "id": "dat009"
+ },
+ {
+  "term": "seriation",
+  "kind": "target",
+  "belongs_to": "seriation",
+  "text": "Compare the six ribbons on your desk and lay them side by side from narrowest to widest, then insert this blue ribbon where it belongs.",
+  "id": "dat010"
+ },
+ {
+  "term": "seriation",
+  "kind": "target",
+  "belongs_to": "seriation",
+  "text": "Practical note: fill five transparent jugs to different levels so small groups can line them up from least capacity to greatest capacity.",
+  "id": "dat011"
+ },
+ {
+  "term": "seriation",
+  "kind": "near",
+  "belongs_to": "sorting",
+  "text": "Inspect the tin of pencils and divide them into two separate pots: place every thick pencil in the blue pot and every thin pencil in the red pot without lining them up.",
+  "id": "dat012"
+ },
+ {
+  "term": "pictogram",
+  "kind": "target",
+  "belongs_to": "pictogram",
+  "text": "Look at the chart of favourite school lunches where rows of little plate icons show each meal choice and one plate represents five pupils. How many more pupils chose pasta than jacket potato?",
+  "id": "dat013"
+ },
+ {
+  "term": "pictogram",
+  "kind": "target",
+  "belongs_to": "pictogram",
+  "text": "Year 2 pupils construct and interpret visual charts in which rows of matching mini-drawings display group totals, using keys of one, two, five or ten.",
+  "id": "dat014"
+ },
+ {
+  "term": "pictogram",
+  "kind": "target",
+  "belongs_to": "pictogram",
+  "text": "During the weather topic, stick one yellow sun symbol onto the wall chart for every two sunny mornings so the class can read the monthly totals at a glance.",
+  "id": "dat015"
+ },
+ {
+  "term": "pictogram",
+  "kind": "near",
+  "belongs_to": "tally",
+  "text": "As each child names their preferred fruit, jot a vertical pencil stroke next to that fruit and slash diagonally across every fourth stroke with the fifth.",
+  "id": "dat016"
+ },
+ {
+  "term": "tally",
+  "kind": "target",
+  "belongs_to": "tally",
+  "text": "Stand by the school gate for ten minutes and record each passing bicycle with a single upright stroke, crossing diagonally through every batch of four strokes on the fifth sighting.",
+  "id": "dat017"
+ },
+ {
+  "term": "tally",
+  "kind": "target",
+  "belongs_to": "tally",
+  "text": "Count the bundles of five crossed gate-marks beside each playground game on the clipboard sheet to find out how many children voted for skipping.",
+  "id": "dat018"
+ },
+ {
+  "term": "tally",
+  "kind": "target",
+  "belongs_to": "tally",
+  "text": "Pupils keep a live running count across categories using five-stroke clusters while observations arrive, then skip-count in fives to total each row.",
+  "id": "dat019"
+ },
+ {
+  "term": "tally",
+  "kind": "near",
+  "belongs_to": "pictogram",
+  "text": "Represent a playground game survey using neat horizontal rows of miniature football drawings, with each drawing standing for two pupils.",
+  "id": "dat020"
+ },
+ {
+  "term": "bar-chart",
+  "kind": "target",
+  "belongs_to": "bar-chart",
+  "text": "Year 3 learners draw equally wide rectangular columns rising from a baseline against a numbered vertical scale to compare book loans across four classes.",
+  "id": "dat021"
+ },
+ {
+  "term": "bar-chart",
+  "kind": "target",
+  "belongs_to": "bar-chart",
+  "text": "Read the horizontal scaled strips showing average monthly rainfall across four British cities and determine which city received twice as much rain as Cardiff.",
+  "id": "dat022"
+ },
+ {
+  "term": "bar-chart",
+  "kind": "target",
+  "belongs_to": "bar-chart",
+  "text": "Model how to choose sensible intervals along the vertical axis before shading solid continuous columns whose heights correspond to each house team's points.",
+  "id": "dat023"
+ },
+ {
+  "term": "bar-chart",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Plot the greenhouse temperature recorded every hour from dawn until dusk and join consecutive dots with straight segments to track how the heat rose and fell over time.",
+  "id": "dat024"
+ },
+ {
+  "term": "pie-chart",
+  "kind": "target",
+  "belongs_to": "pie-chart",
+  "text": "Year 6 pupils calculate central angles adding up to 360 degrees so each shaded wedge of a circular graphic reflects its exact share of the surveyed cohort.",
+  "id": "dat025"
+ },
+ {
+  "term": "pie-chart",
+  "kind": "target",
+  "belongs_to": "pie-chart",
+  "text": "A circular breakdown of school club membership allocates a right-angled sector to choir and half the full turn to athletics. What fraction of the 120 club members belongs to choir?",
+  "id": "dat026"
+ },
+ {
+  "term": "pie-chart",
+  "kind": "target",
+  "belongs_to": "pie-chart",
+  "text": "Remind the class to check with a protractor that all proportional slices around the centre sum to a full revolution before colouring the legend.",
+  "id": "dat027"
+ },
+ {
+  "term": "pie-chart",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Cut a cardboard disc into eight equal-sized wedges and write a different spelling rule inside each wedge to build a classroom revision wheel.",
+  "id": "dat028"
+ },
+ {
+  "term": "venn-diagram",
+  "kind": "target",
+  "belongs_to": "venn-diagram",
+  "text": "Learners place numbers into two overlapping hoops, using the shared middle zone for multiples of both three and five and the outer margin for numbers matching neither rule.",
+  "id": "dat029"
+ },
+ {
+  "term": "venn-diagram",
+  "kind": "target",
+  "belongs_to": "venn-diagram",
+  "text": "Write each minibeast's name in the overlapping loops labelled Has Wings and Has Six Legs, remembering to place creatures with neither feature outside both loops.",
+  "id": "dat030"
+ },
+ {
+  "term": "venn-diagram",
+  "kind": "target",
+  "belongs_to": "venn-diagram",
+  "text": "Check that pupils understand the four distinct regions formed by two intersecting ovals, including the exterior space for items excluded from both criteria.",
+  "id": "dat031"
+ },
+ {
+  "term": "venn-diagram",
+  "kind": "near",
+  "belongs_to": "bar-chart",
+  "text": "Show how many pupils travel to school by bus, bicycle, car or foot by drawing solid vertical columns measured against a shared numbered axis.",
+  "id": "dat032"
+ },
+ {
+  "term": "data-table",
+  "kind": "target",
+  "belongs_to": "data-table",
+  "text": "Pupils organise experimental findings into a structured grid of titled columns and headed rows so every cell entry has an unambiguous meaning.",
+  "id": "dat033"
+ },
+ {
+  "term": "data-table",
+  "kind": "target",
+  "belongs_to": "data-table",
+  "text": "Consult the railway schedule grid, reading across the Plymouth row and down the Departure Time column to find when the morning express leaves.",
+  "id": "dat034"
+ },
+ {
+  "term": "data-table",
+  "kind": "target",
+  "belongs_to": "data-table",
+  "text": "Before the science investigation begins, help Year 4 sketch a neat two-way grid with clear row names and column headings specifying units for every recorded reading.",
+  "id": "dat035"
+ },
+ {
+  "term": "data-table",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "A learner scribbles 7, 11, 9, 14 and 8 down the back page of an exercise book with no titles, row names or units to explain what any figure stands for.",
+  "id": "dat036"
+ },
+ {
+  "term": "categorical-data",
+  "kind": "target",
+  "belongs_to": "categorical-data",
+  "text": "Distinguish numerical measurements from observations logged purely as named group labels, recognising that such labels may follow a natural order like small, medium, large or have no inherent order.",
+  "id": "dat037"
+ },
+ {
+  "term": "categorical-data",
+  "kind": "target",
+  "belongs_to": "categorical-data",
+  "text": "In geography, pupils record the dominant rock type at each coastal stop using descriptive labels such as chalk, granite or slate rather than numerical readings.",
+  "id": "dat038"
+ },
+ {
+  "term": "categorical-data",
+  "kind": "target",
+  "belongs_to": "categorical-data",
+  "text": "Circle the survey questions below that yield responses recorded strictly as named group labels, such as favourite genre or hair shade, rather than measured numbers.",
+  "id": "dat039"
+ },
+ {
+  "term": "categorical-data",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Measure each Year 6 runner's standing long jump with a tape measure and record every exact distance to the nearest centimetre.",
+  "id": "dat040"
+ },
+ {
+  "term": "block-diagram",
+  "kind": "target",
+  "belongs_to": "block-diagram",
+  "text": "Key Stage 1 learners build vertical towers of identical unit squares stacked directly above each option so that every single square represents the same stated count.",
+  "id": "dat041"
+ },
+ {
+  "term": "block-diagram",
+  "kind": "target",
+  "belongs_to": "block-diagram",
+  "text": "Stack one uniform plastic cube per child above the labels Bus, Walk and Car on the floor mat, then count the identical stacked cubes in each tower to find the busiest travel choice.",
+  "id": "dat042"
+ },
+ {
+  "term": "block-diagram",
+  "kind": "target",
+  "belongs_to": "block-diagram",
+  "text": "Use squared paper where each shaded unit tile stands for two library books, stacking tiles seamlessly upwards without gaps so Year 2 pupils can compare column heights by counting tiles.",
+  "id": "dat043"
+ },
+ {
+  "term": "block-diagram",
+  "kind": "near",
+  "belongs_to": "bar-chart",
+  "text": "Display the number of visitors to four museums using unbroken shaded rectangular columns whose lengths are read off a continuous vertical scale marked in fifties.",
+  "id": "dat044"
+ },
+ {
+  "term": "set-of-objects",
+  "kind": "target",
+  "belongs_to": "set-of-objects",
+  "text": "Pupils recognise that a collection defined strictly by which items belong to it stays identical even when its members are listed in a different order or named more than once.",
+  "id": "dat045"
+ },
+ {
+  "term": "set-of-objects",
+  "kind": "target",
+  "belongs_to": "set-of-objects",
+  "text": "Sam lists the members of a colour collection as red, blue and red again, whereas Priya lists blue and red. Explain whether Sam and Priya have specified the very same collection.",
+  "id": "dat046"
+ },
+ {
+  "term": "set-of-objects",
+  "kind": "target",
+  "belongs_to": "set-of-objects",
+  "text": "Emphasise during the starter that membership alone defines the mathematical collection: listing the coins inside the pouch in a new order or naming the ten-pence piece twice never alters the collection itself.",
+  "id": "dat047"
+ },
+ {
+  "term": "set-of-objects",
+  "kind": "near",
+  "belongs_to": "repeating-pattern",
+  "text": "Tap the rhythm drum, drum, bell, drum, drum, bell and ask pupils why keeping the two consecutive drumbeats in that exact order matters as the sequence continues.",
+  "id": "dat048"
+ },
+ {
+  "term": "probability",
+  "kind": "target",
+  "belongs_to": "probability",
+  "text": "Year 6 learners quantify how likely an event is on a numerical scale running from 0 to 1, using the ratio of desired outcomes to all equally likely possibilities.",
+  "id": "dat049"
+ },
+ {
+  "term": "probability",
+  "kind": "target",
+  "belongs_to": "probability",
+  "text": "A fair twelve-sided die is numbered from one to twelve. Work out the numerical chance, written as a simplified fraction, of rolling a prime number.",
+  "id": "dat050"
+ },
+ {
+  "term": "probability",
+  "kind": "target",
+  "belongs_to": "probability",
+  "text": "Warn the class only to form the fraction of favourable results over total results after checking that every outcome in the spinner trial is equally likely.",
+  "id": "dat051"
+ },
+ {
+  "term": "probability",
+  "kind": "near",
+  "belongs_to": "certainty",
+  "text": "A tin holds exclusively green counters; explain why pulling out a green counter is guaranteed to happen whatever counter you pick from that sample space.",
+  "id": "dat052"
+ },
+ {
+  "term": "certainty",
+  "kind": "target",
+  "belongs_to": "certainty",
+  "text": "Learners identify events that must happen on every trial within a given sample space and distinguish them from outcomes that are merely very likely.",
+  "id": "dat053"
+ },
+ {
+  "term": "certainty",
+  "kind": "target",
+  "belongs_to": "certainty",
+  "text": "You roll a standard cube numbered one to six. Decide whether obtaining a score smaller than seven is guaranteed across all possible outcomes of this roll, and justify your reasoning.",
+  "id": "dat054"
+ },
+ {
+  "term": "certainty",
+  "kind": "target",
+  "belongs_to": "certainty",
+  "text": "During the plenary, present a bag containing only red cubes so pupils see that drawing a red cube is assured in every outcome of that stated experiment.",
+  "id": "dat055"
+ },
+ {
+  "term": "certainty",
+  "kind": "near",
+  "belongs_to": "probability",
+  "text": "When spinning a fair eight-section wheel numbered one to eight, compute the numerical chance, expressed as a fraction between nil and one, of stopping on a multiple of three.",
+  "id": "dat056"
+ },
+ {
+  "term": "median",
+  "kind": "target",
+  "belongs_to": "median",
+  "text": "Pupils arrange any non-empty batch of recorded scores from lowest to highest, retaining duplicate entries, to pinpoint the middle mark or average the two central marks whenever there is an even number of entries.",
+  "id": "dat057"
+ },
+ {
+  "term": "median",
+  "kind": "target",
+  "belongs_to": "median",
+  "text": "Put these eight spelling scores in ascending order (4, 7, 5, 7, 9, 3, 6, 7) without discarding duplicates, then calculate the halfway value between the two central entries.",
+  "id": "dat058"
+ },
+ {
+  "term": "median",
+  "kind": "target",
+  "belongs_to": "median",
+  "text": "Remind Year 6 not to delete tied test marks before finding the middle observation in an ordered list, because every repeated value holds its own position.",
+  "id": "dat059"
+ },
+ {
+  "term": "median",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Using a ruler, draw a straight segment inside triangle PQR joining vertex P to the exact halfway point of side QR.",
+  "id": "dat060"
+ },
+ {
+  "term": "statistical-range",
+  "kind": "target",
+  "belongs_to": "statistical-range",
+  "text": "Learners gauge the spread of a dataset by subtracting the smallest recorded value from the largest, converting all readings into one common unit first.",
+  "id": "dat061"
+ },
+ {
+  "term": "statistical-range",
+  "kind": "target",
+  "belongs_to": "statistical-range",
+  "text": "Four puddles measured 12 cm, 0.35 m, 24 cm and 19 cm across. Convert all measurements to centimetres and find the difference between the widest and narrowest puddle to describe how spread out the sizes are.",
+  "id": "dat062"
+ },
+ {
+  "term": "statistical-range",
+  "kind": "target",
+  "belongs_to": "statistical-range",
+  "text": "Remind the class during the investigation that even when every sunflower in the tray grows to the exact same height, subtracting the shortest reading from the tallest still yields a valid spread measure showing zero variation.",
+  "id": "dat063"
+ },
+ {
+  "term": "statistical-range",
+  "kind": "near",
+  "belongs_to": "median",
+  "text": "Line up the nine daily rainfall totals from driest to wettest, keeping any equal amounts, and pick out the fifth reading sitting halfway along the arranged figures.",
+  "id": "dat064"
+ }
+]

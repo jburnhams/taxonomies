@@ -1,0 +1,9 @@
+[
+ {
+  "term": "convex-polygon",
+  "kind": "near",
+  "belongs_to": "triangle",
+  "text": "Can sticks of 1, 2 and 3 units close up to make a dent-free outline?",
+  "why": "4+ words shared with triangle"
+ }
+]

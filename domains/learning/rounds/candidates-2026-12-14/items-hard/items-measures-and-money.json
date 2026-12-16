@@ -1,0 +1,452 @@
+[
+ {
+  "term": "measurement",
+  "kind": "target",
+  "belongs_to": "measurement",
+  "text": "Lay the same handspan along the desk again and again, with no gaps, and say how many."
+ },
+ {
+  "term": "measurement",
+  "kind": "target",
+  "belongs_to": "measurement",
+  "text": "Why is 'seven spoonfuls' a better answer than 'the pot is big'? Discuss with your partner."
+ },
+ {
+  "term": "measurement",
+  "kind": "near",
+  "belongs_to": "length",
+  "text": "Hold the pencil next to your finger and tell me whether it is longer or shorter."
+ },
+ {
+  "term": "measurement",
+  "kind": "near",
+  "belongs_to": "standard-unit",
+  "text": "Agree one fixed reference amount so that every school in the trust gets matching results."
+ },
+ {
+  "term": "length",
+  "kind": "target",
+  "belongs_to": "length",
+  "text": "Lay string along the winding path, then straighten it against the metre stick."
+ },
+ {
+  "term": "length",
+  "kind": "target",
+  "belongs_to": "length",
+  "text": "Which ribbon stretches further from end to end, the red one or the blue one?"
+ },
+ {
+  "term": "length",
+  "kind": "near",
+  "belongs_to": "area",
+  "text": "How many sticky notes does it take to hide the front of the reading book?"
+ },
+ {
+  "term": "length",
+  "kind": "near",
+  "belongs_to": "perimeter",
+  "text": "Walk round the edge of the playground rectangle and total all four sides."
+ },
+ {
+  "term": "mass",
+  "kind": "target",
+  "belongs_to": "mass",
+  "text": "Put the apple and the orange on the balance pans: which one sinks?"
+ },
+ {
+  "term": "mass",
+  "kind": "target",
+  "belongs_to": "mass",
+  "text": "Read the kitchen scales in grams and order the parcels from lightest to heaviest."
+ },
+ {
+  "term": "mass",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Hang the toy on a forcemeter and record the pull of gravity in newtons."
+ },
+ {
+  "term": "mass",
+  "kind": "near",
+  "belongs_to": "capacity",
+  "text": "How many cups of water does the empty bucket take when filled to the brim?"
+ },
+ {
+  "term": "capacity",
+  "kind": "target",
+  "belongs_to": "capacity",
+  "text": "Fill each jug to the top with cups of water to find which jug takes most."
+ },
+ {
+  "term": "capacity",
+  "kind": "target",
+  "belongs_to": "capacity",
+  "text": "The bottle label says 2 l; how much could it take if poured right to the top?"
+ },
+ {
+  "term": "capacity",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Read the water level in the measuring jug: how many millilitres are in it right now?"
+ },
+ {
+  "term": "capacity",
+  "kind": "near",
+  "belongs_to": "mass",
+  "text": "Weigh the full jug and the empty jug on scales and compare the readings."
+ },
+ {
+  "term": "geometric-volume",
+  "kind": "target",
+  "belongs_to": "geometric-volume",
+  "text": "Build a cuboid from centimetre cubes and count how many cubes you used altogether."
+ },
+ {
+  "term": "geometric-volume",
+  "kind": "target",
+  "belongs_to": "geometric-volume",
+  "text": "How many 1 cm³ blocks pack a box 3 cm by 2 cm by 4 cm?"
+ },
+ {
+  "term": "geometric-volume",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Sing the chorus quietly, then louder, following the markings on the score."
+ },
+ {
+  "term": "geometric-volume",
+  "kind": "near",
+  "belongs_to": "area",
+  "text": "Count the squares on one face of the cube to find how much that face covers."
+ },
+ {
+  "term": "area",
+  "kind": "target",
+  "belongs_to": "area",
+  "text": "Count the whole and half squares inside the leaf drawn on squared paper."
+ },
+ {
+  "term": "area",
+  "kind": "target",
+  "belongs_to": "area",
+  "text": "Which rug covers more floor: a 3 by 4 rug or a 2 by 6 rug?"
+ },
+ {
+  "term": "area",
+  "kind": "near",
+  "belongs_to": "perimeter",
+  "text": "Add the side lengths of the rectangle on the grid; you should get ten."
+ },
+ {
+  "term": "area",
+  "kind": "near",
+  "belongs_to": "geometric-volume",
+  "text": "How many cubes make a solid built from three layers of four?"
+ },
+ {
+  "term": "perimeter",
+  "kind": "target",
+  "belongs_to": "perimeter",
+  "text": "Find the distance all the way round the edge of the L-shaped garden plan."
+ },
+ {
+  "term": "perimeter",
+  "kind": "target",
+  "belongs_to": "perimeter",
+  "text": "A fence goes right round a 5 m by 3 m pen. How long is the fence?"
+ },
+ {
+  "term": "perimeter",
+  "kind": "near",
+  "belongs_to": "area",
+  "text": "How many square tiles are needed for the floor of a 5 m by 3 m room?"
+ },
+ {
+  "term": "perimeter",
+  "kind": "near",
+  "belongs_to": "length",
+  "text": "Use a ruler to measure one straight side of the triangle to the nearest centimetre."
+ },
+ {
+  "term": "temperature",
+  "kind": "target",
+  "belongs_to": "temperature",
+  "text": "Read the thermometer outside each morning and record the reading on the class chart."
+ },
+ {
+  "term": "temperature",
+  "kind": "target",
+  "belongs_to": "temperature",
+  "text": "The freezer shows minus 18 and the fridge shows 4; how many degrees colder is the freezer?"
+ },
+ {
+  "term": "temperature",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Turn the shape through 90 degrees clockwise and draw where it lands."
+ },
+ {
+  "term": "temperature",
+  "kind": "near",
+  "belongs_to": "debt",
+  "text": "Sam's account shows minus £18. How much does Sam owe the bank?"
+ },
+ {
+  "term": "standard-unit",
+  "kind": "target",
+  "belongs_to": "standard-unit",
+  "text": "Explain why the class swapped footsteps for metre sticks when measuring the hall."
+ },
+ {
+  "term": "standard-unit",
+  "kind": "target",
+  "belongs_to": "standard-unit",
+  "text": "Choose grams, litres or metres for each item on the shopping list."
+ },
+ {
+  "term": "standard-unit",
+  "kind": "near",
+  "belongs_to": "measurement",
+  "text": "Measure the desk in your own hand spans and compare your count with your partner's."
+ },
+ {
+  "term": "standard-unit",
+  "kind": "near",
+  "belongs_to": "millimetre",
+  "text": "How many tiny marks sit between 0 and 1 cm on your ruler?"
+ },
+ {
+  "term": "millimetre",
+  "kind": "target",
+  "belongs_to": "millimetre",
+  "text": "Rewrite 4.5 cm using the smallest marked division on a 30 cm ruler."
+ },
+ {
+  "term": "millimetre",
+  "kind": "target",
+  "belongs_to": "millimetre",
+  "text": "The ant is shorter than one centimetre; measure its body exactly using the smallest marks."
+ },
+ {
+  "term": "millimetre",
+  "kind": "near",
+  "belongs_to": "length",
+  "text": "Which is ten times longer, a 3.5 cm crayon or a 35 cm ruler?"
+ },
+ {
+  "term": "millimetre",
+  "kind": "near",
+  "belongs_to": "standard-unit",
+  "text": "Write 1 km in metres for the sponsored walk route sign."
+ },
+ {
+  "term": "duration",
+  "kind": "target",
+  "belongs_to": "duration",
+  "text": "The film starts at 6:45 pm and finishes at 8:20 pm. How long does it last?"
+ },
+ {
+  "term": "duration",
+  "kind": "target",
+  "belongs_to": "duration",
+  "text": "Use a sand timer to find how long it takes you to tie your shoelaces."
+ },
+ {
+  "term": "duration",
+  "kind": "near",
+  "belongs_to": "time-of-day",
+  "text": "The bus leaves at 10.10; draw this on the clock face."
+ },
+ {
+  "term": "duration",
+  "kind": "near",
+  "belongs_to": "calendar",
+  "text": "Find the third Tuesday of next month and circle it."
+ },
+ {
+  "term": "time-of-day",
+  "kind": "target",
+  "belongs_to": "time-of-day",
+  "text": "Is lunch at 12:15 before or after noon? Write it with the right letters."
+ },
+ {
+  "term": "time-of-day",
+  "kind": "target",
+  "belongs_to": "time-of-day",
+  "text": "Draw the hands showing quarter past three on the analogue clock."
+ },
+ {
+  "term": "time-of-day",
+  "kind": "near",
+  "belongs_to": "duration",
+  "text": "The cake needs thirty minutes in the oven; set the kitchen timer."
+ },
+ {
+  "term": "time-of-day",
+  "kind": "near",
+  "belongs_to": "chronological-order",
+  "text": "Order these: wake up, lunch, bath, bedtime."
+ },
+ {
+  "term": "calendar",
+  "kind": "target",
+  "belongs_to": "calendar",
+  "text": "On which day of the week does 1 May fall this year?"
+ },
+ {
+  "term": "calendar",
+  "kind": "target",
+  "belongs_to": "calendar",
+  "text": "How many months have exactly 30 days? Use the rhyme to check."
+ },
+ {
+  "term": "calendar",
+  "kind": "near",
+  "belongs_to": "time-of-day",
+  "text": "The wall clock shows half past two; what will it show an hour later?"
+ },
+ {
+  "term": "calendar",
+  "kind": "near",
+  "belongs_to": "chronological-order",
+  "text": "Sort the old photographs of the town from oldest to newest."
+ },
+ {
+  "term": "chronological-order",
+  "kind": "target",
+  "belongs_to": "chronological-order",
+  "text": "Arrange the five pictures of the butterfly's life, beginning with the egg."
+ },
+ {
+  "term": "chronological-order",
+  "kind": "target",
+  "belongs_to": "chronological-order",
+  "text": "Place the Romans, the Great Fire of London and the Moon landing on a timeline, most recent first."
+ },
+ {
+  "term": "chronological-order",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Put the class names in order from A to Z for the register."
+ },
+ {
+  "term": "chronological-order",
+  "kind": "near",
+  "belongs_to": "duration",
+  "text": "How many years passed between the first powered flight and the Moon landing?"
+ },
+ {
+  "term": "coin",
+  "kind": "target",
+  "belongs_to": "coin",
+  "text": "Which round silver piece is worth more, the 5p or the 20p?"
+ },
+ {
+  "term": "coin",
+  "kind": "target",
+  "belongs_to": "coin",
+  "text": "Tip out the purse, pick up each piece and say its value aloud."
+ },
+ {
+  "term": "coin",
+  "kind": "near",
+  "belongs_to": "monetary-value",
+  "text": "The sticker on the pencil says 5p. How much must you pay?"
+ },
+ {
+  "term": "coin",
+  "kind": "near",
+  "belongs_to": "change-in-money",
+  "text": "Ben pays with 50p for a 35p apple. What does he get back?"
+ },
+ {
+  "term": "monetary-value",
+  "kind": "target",
+  "belongs_to": "monetary-value",
+  "text": "Write £2 and 45p as one amount in pence only."
+ },
+ {
+  "term": "monetary-value",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "How many pieces of money are in the pot? Count them one by one."
+ },
+ {
+  "term": "monetary-value",
+  "kind": "near",
+  "belongs_to": "debt",
+  "text": "Jo borrowed £3 from her brother; write down what she has to repay."
+ },
+ {
+  "term": "change-in-money",
+  "kind": "target",
+  "belongs_to": "change-in-money",
+  "text": "You hand over £1 for a 70p pen. What does the shopkeeper give back?"
+ },
+ {
+  "term": "change-in-money",
+  "kind": "target",
+  "belongs_to": "change-in-money",
+  "text": "Count on from the price up to £5 to find what the customer is handed back."
+ },
+ {
+  "term": "change-in-money",
+  "kind": "near",
+  "belongs_to": "monetary-value",
+  "text": "The comic costs 70p; write that on the shop label in pounds."
+ },
+ {
+  "term": "change-in-money",
+  "kind": "near",
+  "belongs_to": "net-balance",
+  "text": "Kai has £10 and owes £4. What does he have left overall?"
+ },
+ {
+  "term": "debt",
+  "kind": "target",
+  "belongs_to": "debt",
+  "text": "Mia borrowed £6 from her gran. How much must she pay back?"
+ },
+ {
+  "term": "debt",
+  "kind": "target",
+  "belongs_to": "debt",
+  "text": "Record what the class still has to pay the school shop before trip day."
+ },
+ {
+  "term": "debt",
+  "kind": "near",
+  "belongs_to": "temperature",
+  "text": "Is minus 5 degrees warmer or colder than zero?"
+ },
+ {
+  "term": "debt",
+  "kind": "near",
+  "belongs_to": "net-balance",
+  "text": "Lee has £8 in his wallet and owes a friend £8. What is he worth overall?"
+ },
+ {
+  "term": "net-balance",
+  "kind": "target",
+  "belongs_to": "net-balance",
+  "text": "Priya has £12 but owes £15; write her overall position using a sign."
+ },
+ {
+  "term": "net-balance",
+  "kind": "target",
+  "belongs_to": "net-balance",
+  "text": "For each character, take what they must repay away from their savings and record the result."
+ },
+ {
+  "term": "net-balance",
+  "kind": "near",
+  "belongs_to": "debt",
+  "text": "Tom borrowed £5 from his sister. How much does he still have to give her?"
+ },
+ {
+  "term": "net-balance",
+  "kind": "near",
+  "belongs_to": "monetary-value",
+  "text": "Add three £1 coins and four 50p coins to find the total cash."
+ }
+]

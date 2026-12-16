@@ -1,0 +1,9 @@
+id,term
+str001,parameter-scale
+str002,parameter-scale
+str003,parameter-scale
+str004,difficulty-step
+str005,skill-graph
+str006,skill-graph
+str007,skill-graph
+str008,none

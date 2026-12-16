@@ -1,0 +1,373 @@
+[
+ {
+  "term": "phoneme",
+  "kind": "target",
+  "belongs_to": "phoneme",
+  "text": "Recognise that the spoken word 'ship' is made of three separate sounds, not four.",
+  "id": "pho001"
+ },
+ {
+  "term": "phoneme",
+  "kind": "near",
+  "belongs_to": "grapheme",
+  "text": "Circle the letter c wherever it appears in the sentence on your sheet.",
+  "id": "pho002"
+ },
+ {
+  "term": "phoneme",
+  "kind": "near",
+  "belongs_to": "syllable",
+  "text": "Clap the beats in 'elephant' before you say any of its sounds.",
+  "id": "pho003"
+ },
+ {
+  "term": "grapheme",
+  "kind": "target",
+  "belongs_to": "grapheme",
+  "text": "Sort the cards into single letters, letter pairs and letter trios that each spell one sound.",
+  "id": "pho004"
+ },
+ {
+  "term": "grapheme",
+  "kind": "target",
+  "belongs_to": "grapheme",
+  "text": "Mark a dot or dash under each written chunk in 'spring' that stands for one sound.",
+  "id": "pho005"
+ },
+ {
+  "term": "grapheme",
+  "kind": "near",
+  "belongs_to": "letter-name",
+  "text": "Sing the alphabet song and point to each letter as you name it.",
+  "id": "pho006"
+ },
+ {
+  "term": "grapheme",
+  "kind": "near",
+  "belongs_to": "alternative-pronunciation",
+  "text": "Sort these words by whether ow sounds as in 'cow' or as in 'snow'.",
+  "id": "pho007"
+ },
+ {
+  "term": "digraph",
+  "kind": "target",
+  "belongs_to": "digraph",
+  "text": "In 'shop', which pair of letters works together to make just one sound?",
+  "id": "pho008"
+ },
+ {
+  "term": "digraph",
+  "kind": "target",
+  "belongs_to": "digraph",
+  "text": "Read words where the e at the end reaches back over one letter: cake, bike, rope.",
+  "id": "pho009"
+ },
+ {
+  "term": "digraph",
+  "kind": "near",
+  "belongs_to": "consonant-cluster",
+  "text": "Blend the first two letters of 'stop' quickly, keeping both sounds.",
+  "id": "pho010"
+ },
+ {
+  "term": "digraph",
+  "kind": "near",
+  "belongs_to": "alternative-spelling",
+  "text": "Sort 'tree', 'leaf' and 'these' by how each one spells the long e.",
+  "id": "pho011"
+ },
+ {
+  "term": "syllable",
+  "kind": "target",
+  "belongs_to": "syllable",
+  "text": "Clap the beats in your name and say how many there are.",
+  "id": "pho012"
+ },
+ {
+  "term": "syllable",
+  "kind": "target",
+  "belongs_to": "syllable",
+  "text": "Split 'fantastic' into its spoken beats, then write it one beat at a time.",
+  "id": "pho013"
+ },
+ {
+  "term": "syllable",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Split 'tin' into t-i-n by pushing a counter forward for each sound.",
+  "id": "pho014"
+ },
+ {
+  "term": "letter-name",
+  "kind": "target",
+  "belongs_to": "letter-name",
+  "text": "Recite the alphabet and match each capital to its small partner as you call it out.",
+  "id": "pho015"
+ },
+ {
+  "term": "letter-name",
+  "kind": "target",
+  "belongs_to": "letter-name",
+  "text": "Spell your surname aloud for the register: dee, oh, double-u...",
+  "id": "pho016"
+ },
+ {
+  "term": "letter-name",
+  "kind": "near",
+  "belongs_to": "grapheme-phoneme-correspondence",
+  "text": "Flash the b card and the class responds with its short sound, not 'bee'.",
+  "id": "pho017"
+ },
+ {
+  "term": "letter-name",
+  "kind": "near",
+  "belongs_to": "alternative-pronunciation",
+  "text": "Which letter in 'gem' is said differently from the g in 'go'?",
+  "id": "pho018"
+ },
+ {
+  "term": "onset",
+  "kind": "target",
+  "belongs_to": "onset",
+  "text": "Say only the bit of 'splash' that comes before the a.",
+  "id": "pho019"
+ },
+ {
+  "term": "onset",
+  "kind": "target",
+  "belongs_to": "onset",
+  "text": "Swap the opening consonant sound of 'mop' for t, then for sh.",
+  "id": "pho020"
+ },
+ {
+  "term": "onset",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Find the starting note of each bar and clap exactly on it.",
+  "id": "pho021"
+ },
+ {
+  "term": "onset",
+  "kind": "near",
+  "belongs_to": "sound-position",
+  "text": "Say the first sound you hear in 'fish', then the last.",
+  "id": "pho022"
+ },
+ {
+  "term": "rime",
+  "kind": "target",
+  "belongs_to": "rime",
+  "text": "Make a list of words ending in the same -ip chunk: lip, ship, drip.",
+  "id": "pho023"
+ },
+ {
+  "term": "rime",
+  "kind": "target",
+  "belongs_to": "rime",
+  "text": "Cover the first letter of 'pen', 'hen' and 'ten': what part stays the same?",
+  "id": "pho024"
+ },
+ {
+  "term": "rime",
+  "kind": "near",
+  "belongs_to": "alternative-spelling",
+  "text": "Do 'rain' and 'lane' end the same way? Spot the two different spellings.",
+  "id": "pho025"
+ },
+ {
+  "term": "schwa",
+  "kind": "target",
+  "belongs_to": "schwa",
+  "text": "Say /m/ as a short hum, not 'muh', when sounding out words.",
+  "id": "pho026"
+ },
+ {
+  "term": "schwa",
+  "kind": "target",
+  "belongs_to": "schwa",
+  "text": "Which vowel is barely heard in 'sofa' and 'banana'?",
+  "id": "pho027"
+ },
+ {
+  "term": "schwa",
+  "kind": "near",
+  "belongs_to": "phoneme",
+  "text": "Say the short vowel in 'bus' clearly and stretch it out.",
+  "id": "pho028"
+ },
+ {
+  "term": "schwa",
+  "kind": "near",
+  "belongs_to": "alternative-spelling",
+  "text": "Find three ways the unstressed ending is spelt: doctor, sugar, letter.",
+  "id": "pho029"
+ },
+ {
+  "term": "minimal-pair",
+  "kind": "target",
+  "belongs_to": "minimal-pair",
+  "text": "Hold up the right picture when you hear 'pig' or 'big': which did I say?",
+  "id": "pho030"
+ },
+ {
+  "term": "minimal-pair",
+  "kind": "target",
+  "belongs_to": "minimal-pair",
+  "text": "Choose word pairs such as 'bed' and 'bad' to sharpen listening for the middle sound.",
+  "id": "pho031"
+ },
+ {
+  "term": "minimal-pair",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Are 'stamp' and 'tap' only one sound apart? Say both and listen.",
+  "id": "pho032"
+ },
+ {
+  "term": "consonant-cluster",
+  "kind": "target",
+  "belongs_to": "consonant-cluster",
+  "text": "Read CCVC words such as 'frog', 'plan' and 'skip', saying every sound.",
+  "id": "pho033"
+ },
+ {
+  "term": "consonant-cluster",
+  "kind": "target",
+  "belongs_to": "consonant-cluster",
+  "text": "Spell 'tent', 'milk' and 'lamp', listening for both sounds at the end.",
+  "id": "pho034"
+ },
+ {
+  "term": "consonant-cluster",
+  "kind": "near",
+  "belongs_to": "digraph",
+  "text": "Is the wh in 'whale' one sound or two? Explain to your partner.",
+  "id": "pho035"
+ },
+ {
+  "term": "consonant-cluster",
+  "kind": "near",
+  "belongs_to": "onset",
+  "text": "Say only the 'gr' part of 'grin' that comes before the vowel.",
+  "id": "pho036"
+ },
+ {
+  "term": "sound-position",
+  "kind": "target",
+  "belongs_to": "sound-position",
+  "text": "Listen to 'jam' and tell me the sound in the middle.",
+  "id": "pho037"
+ },
+ {
+  "term": "sound-position",
+  "kind": "target",
+  "belongs_to": "sound-position",
+  "text": "Sort picture cards by whether /s/ comes at the start or the end of the word.",
+  "id": "pho038"
+ },
+ {
+  "term": "sound-position",
+  "kind": "near",
+  "belongs_to": "letter-name",
+  "text": "Name the first letter of 'apple' the way it is said in the alphabet song.",
+  "id": "pho039"
+ },
+ {
+  "term": "sound-position",
+  "kind": "near",
+  "belongs_to": "syllable",
+  "text": "Clap the first beat of 'butterfly' louder than the rest.",
+  "id": "pho040"
+ },
+ {
+  "term": "alternative-spelling",
+  "kind": "target",
+  "belongs_to": "alternative-spelling",
+  "text": "Learn that /ee/ can be written ee, ea, ey or y, and sort word cards.",
+  "id": "pho041"
+ },
+ {
+  "term": "alternative-spelling",
+  "kind": "target",
+  "belongs_to": "alternative-spelling",
+  "text": "Which way of writing /oa/ fits 'b_t': oa, ow or o-e?",
+  "id": "pho042"
+ },
+ {
+  "term": "alternative-spelling",
+  "kind": "near",
+  "belongs_to": "alternative-pronunciation",
+  "text": "Read 'head' and 'bead' and notice that ea is said two ways.",
+  "id": "pho043"
+ },
+ {
+  "term": "alternative-spelling",
+  "kind": "near",
+  "belongs_to": "grapheme-phoneme-correspondence",
+  "text": "Introduce igh and its sound for the first time in Phase 3.",
+  "id": "pho044"
+ },
+ {
+  "term": "alternative-pronunciation",
+  "kind": "target",
+  "belongs_to": "alternative-pronunciation",
+  "text": "Read 'giant' and 'goat' and explain why g sounds different in each.",
+  "id": "pho045"
+ },
+ {
+  "term": "alternative-pronunciation",
+  "kind": "target",
+  "belongs_to": "alternative-pronunciation",
+  "text": "Try the other sound if a word with ie doesn't make sense: 'field' or 'pie'?",
+  "id": "pho046"
+ },
+ {
+  "term": "alternative-pronunciation",
+  "kind": "near",
+  "belongs_to": "alternative-spelling",
+  "text": "List every way to write /or/: or, aw, au, ore.",
+  "id": "pho047"
+ },
+ {
+  "term": "alternative-pronunciation",
+  "kind": "near",
+  "belongs_to": "digraph",
+  "text": "Is the ow in 'cow' two letter sounds blended, or one sound from two letters?",
+  "id": "pho048"
+ },
+ {
+  "term": "grapheme-phoneme-correspondence",
+  "kind": "target",
+  "belongs_to": "grapheme-phoneme-correspondence",
+  "text": "When I say a sound, hold up the letter card that writes it.",
+  "id": "pho049"
+ },
+ {
+  "term": "grapheme-phoneme-correspondence",
+  "kind": "near",
+  "belongs_to": "letter-name",
+  "text": "Say 'em', 'en', 'oh' as you trace along the alphabet strip.",
+  "id": "pho050"
+ },
+ {
+  "term": "grapheme-phoneme-correspondence",
+  "kind": "near",
+  "belongs_to": "phoneme",
+  "text": "Say the /ch/ sound on its own, with no card shown.",
+  "id": "pho051"
+ },
+ {
+  "term": "phonics",
+  "kind": "target",
+  "belongs_to": "phonics",
+  "text": "Daily twenty-minute session: revisit, teach, practise and apply new sounds and blending.",
+  "id": "pho052"
+ },
+ {
+  "term": "phonics",
+  "kind": "target",
+  "belongs_to": "phonics",
+  "text": "Teach early reading through a validated, systematic scheme, with sound-to-letter work every day.",
+  "id": "pho053"
+ }
+]

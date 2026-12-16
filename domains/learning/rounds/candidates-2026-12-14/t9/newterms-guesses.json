@@ -1,0 +1,542 @@
+[
+ {
+  "reader": "claude",
+  "id": "lesson",
+  "label": "lesson",
+  "frame": "a",
+  "guess": "A lesson is a single, bounded unit of instruction focused on teaching a specific topic or skill, typically a sitting's worth of content (explanation, examples, and practice) that sits within a larger course or curriculum.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "claude",
+  "id": "lesson",
+  "label": "lesson",
+  "frame": "b",
+  "guess": "A lesson is a single planned session of teaching in which a teacher introduces and works through a particular topic or skill with a class, usually lasting a set period of time (e.g. 30–60 minutes) and often including an introduction, activities and a review of what was learned.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "claude",
+  "id": "lesson",
+  "label": "spoken lesson",
+  "frame": "a",
+  "guess": "A lesson delivered through audio or speech rather than text, such as a recorded lecture, podcast-style episode, or voice-led instruction where the learner listens (and possibly responds aloud) to learn the content.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "claude",
+  "id": "lesson",
+  "label": "spoken lesson",
+  "frame": "b",
+  "guess": "A lesson delivered mainly by the teacher talking aloud, where pupils listen and respond orally rather than reading or writing. It could also mean a lesson where children practise speaking and listening skills, such as in early phonics or language work.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "claude",
+  "id": "lesson",
+  "label": "read-aloud lesson",
+  "frame": "a",
+  "guess": "A lesson in which the learner, a teacher, or the app reads a text out loud (often a story or passage) as the main activity. It is typically used to build listening comprehension, fluency, vocabulary, and a love of reading, especially with young or early readers.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "claude",
+  "id": "lesson",
+  "label": "read-aloud lesson",
+  "frame": "b",
+  "guess": "A lesson in which the teacher reads a book, story, or text out loud to the class while the children listen. It is used to build listening skills, vocabulary, comprehension, and a love of stories and reading.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "claude",
+  "id": "story",
+  "label": "story",
+  "frame": "a",
+  "guess": "A narrative text (fiction or non-fiction) used as a learning unit or activity, such as a reading passage or scenario that learners read or listen to in order to build language, comprehension, or other skills. In an adaptive learning app, it would likely be a content item that frames lessons or exercises within a short narrative.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "claude",
+  "id": "story",
+  "label": "story",
+  "frame": "b",
+  "guess": "A narrative, either real or made up, with characters, a setting and a sequence of events (beginning, middle, end) that children read, listen to, or write. In early reading and English it's used to teach story structure and comprehension. In maths, it can also mean a \"story\" problem, where a number sentence is put into a real-life context.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "claude",
+  "id": "story",
+  "label": "read-aloud story",
+  "frame": "a",
+  "guess": "A short narrative text meant to be read out loud to a learner, typically by a teacher, parent, or the app itself, to build listening comprehension, vocabulary, and early literacy skills. It may include audio narration or highlighted text that follows along as it is read.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "claude",
+  "id": "story",
+  "label": "read-aloud story",
+  "frame": "b",
+  "guess": "A story that a teacher or adult reads out loud to the children while they listen, rather than the children reading it themselves. It is used to build listening skills, vocabulary, comprehension and a love of books.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "claude",
+  "id": "read-aloud-text",
+  "label": "read-aloud text",
+  "frame": "a",
+  "guess": "A passage of text meant to be read out loud, either by a teacher to students or by learners themselves (or by an app's text-to-speech), used to build listening comprehension, fluency, and pronunciation skills.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "claude",
+  "id": "read-aloud-text",
+  "label": "read-aloud text",
+  "frame": "b",
+  "guess": "A passage of text that an adult or teacher reads out loud to children, rather than something the children read themselves. It is used to build listening, comprehension, vocabulary and enjoyment of stories or information, often above the level the children could read independently.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "claude",
+  "id": "claim",
+  "label": "claim",
+  "frame": "a",
+  "guess": "A statement about what a learner knows or can do, which is supported by evidence from their performance. In an adaptive learning context, it's the specific proficiency assertion (e.g., \"can add fractions\") that assessments aim to confirm or refute.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "claude",
+  "id": "claim",
+  "label": "claim",
+  "frame": "b",
+  "guess": "A statement or idea that someone says is true, such as in science or reading/writing lessons where children state a point (e.g. \"I claim that...\") and then back it up with evidence or reasons.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "claude",
+  "id": "claim",
+  "label": "lesson claim",
+  "frame": "a",
+  "guess": "A \"lesson claim\" most likely means the specific statement or assertion a lesson is designed to teach or establish, such as the key idea or learning objective the student should come away believing or understanding. It could alternatively mean a learner \"claiming\" or reserving a lesson to take, but the first reading seems more probable.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "claude",
+  "id": "claim",
+  "label": "lesson claim",
+  "frame": "b",
+  "guess": "A \"lesson claim\" is most likely the specific statement or idea a teacher wants pupils to understand or be able to say by the end of a lesson, a key learning point or take-away (e.g. \"Plants need light to grow\"), which children then test, explain or justify with evidence during the lesson.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "claude",
+  "id": "claim",
+  "label": "key claim",
+  "frame": "a",
+  "guess": "A \"key claim\" is likely the central assertion or main point a learner is expected to understand or be able to justify from a lesson, text, or unit, such as the core idea a piece of content is trying to establish. In an assessment or curriculum context, it may be the specific claim that a skill or piece of evidence is meant to support.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "claude",
+  "id": "claim",
+  "label": "key claim",
+  "frame": "b",
+  "guess": "The main point or statement an author or speaker is making in a text, such as the central idea of an argument or persuasive piece, which children learn to identify and support with evidence from their reading.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "claude",
+  "id": "diagram-brief",
+  "label": "diagram brief",
+  "frame": "a",
+  "guess": "A \"diagram brief\" most likely refers to a short set of instructions or a prompt that tells a learner (or a content creator/AI tool) what diagram to produce, including its purpose, key elements, and constraints. Alternatively, it could be a concise summary of a diagram's content used as a learning aid, such as a quick overview of the concepts and relationships a diagram shows.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "claude",
+  "id": "diagram-brief",
+  "label": "diagram brief",
+  "frame": "b",
+  "guess": "A short set of instructions or a prompt given to pupils asking them to draw or label a diagram (for example, a science diagram of a plant or water cycle), specifying what the diagram should show and include.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "neon",
+  "id": "lesson",
+  "label": "lesson",
+  "frame": "a",
+  "guess": "A discrete instructional unit within a course or curriculum designed to teach a specific concept or skill. In an adaptive learning app, it typically represents a single guided learning session combining explanation, examples, and practice activities.",
+  "model": "Gemini 4 Neon (High)",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "neon",
+  "id": "lesson",
+  "label": "lesson",
+  "frame": "b",
+  "guess": "A lesson is a structured, timed session of teaching and learning focused on a specific topic, skill, or learning objective within a subject. It typically combines teacher instruction, guided practice, and pupil activities to help children understand and apply new concepts.",
+  "model": "Gemini 4 Neon (High)",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "neon",
+  "id": "lesson",
+  "label": "spoken lesson",
+  "frame": "a",
+  "guess": "A spoken lesson most likely refers to an instructional unit delivered primarily through speech or audio—such as a narrated explanation or recorded talk—rather than written text. In an adaptive learning app, it may also include voice-based interaction where the learner listens and responds aloud.",
+  "model": "Gemini 4 Neon (High)",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "neon",
+  "id": "lesson",
+  "label": "spoken lesson",
+  "frame": "b",
+  "guess": "A spoken lesson is a lesson delivered and conducted entirely orally, relying on teacher talk, listening, discussion, or verbal repetition rather than written materials or reading and writing activities. It is likely used to introduce concepts, build oral language and listening skills, or practice ideas aloud before moving to written work.",
+  "model": "Gemini 4 Neon (High)",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "neon",
+  "id": "lesson",
+  "label": "read-aloud lesson",
+  "frame": "a",
+  "guess": "A read-aloud lesson is an instructional activity in which a teacher, narrator, or app reads a text aloud to learners—or prompts learners to read aloud themselves—to build listening comprehension, vocabulary, pronunciation, and reading fluency. In an adaptive learning context, it typically pairs spoken audio with synchronized text and interactive comprehension or pronunciation checks.",
+  "model": "Gemini 4 Neon (High)",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "neon",
+  "id": "lesson",
+  "label": "read-aloud lesson",
+  "frame": "b",
+  "guess": "A read-aloud lesson is a structured teaching session in which the teacher reads a story or informational text out loud to the class to model fluent reading, introduce new vocabulary, and develop listening comprehension. It typically includes pauses to ask questions, check understanding, and engage children in discussion about the text.",
+  "model": "Gemini 4 Neon (High)",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "neon",
+  "id": "story",
+  "label": "story",
+  "frame": "a",
+  "guess": "A short narrative passage or interactive tale designed to help learners practice skills—such as reading comprehension, listening, or vocabulary—within an engaging context.",
+  "model": "Gemini 4 Neon (High)",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "neon",
+  "id": "story",
+  "label": "story",
+  "frame": "b",
+  "guess": "A narrative—usually fictional—with characters, a setting, and a sequence of events (such as a beginning, middle, and end) that children listen to, read, or write in early reading and literacy lessons. In maths, it can also refer to a short everyday scenario used to frame a calculation or word problem.",
+  "model": "Gemini 4 Neon (High)",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "neon",
+  "id": "story",
+  "label": "read-aloud story",
+  "frame": "a",
+  "guess": "A narrative text paired with spoken narration—delivered by a teacher, caregiver, or built-in audio—that allows learners to listen to a story while optionally following along with the written words. In curricula and learning apps, it is used to build listening comprehension, vocabulary, and foundational reading skills.",
+  "model": "Gemini 4 Neon (High)",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "neon",
+  "id": "story",
+  "label": "read-aloud story",
+  "frame": "b",
+  "guess": "A read-aloud story is a narrative text or book that a teacher reads out loud to a class or group of children rather than having them read it independently. It is typically used to model fluent, expressive reading while developing pupils' listening comprehension, vocabulary, and enjoyment of stories.",
+  "model": "Gemini 4 Neon (High)",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "neon",
+  "id": "read-aloud-text",
+  "label": "read-aloud text",
+  "frame": "a",
+  "guess": "Written passages or stories designed to be read aloud—either by a teacher, narrator, or text-to-speech voice to learners, or by learners themselves—to build listening comprehension, vocabulary, or oral reading fluency.",
+  "model": "Gemini 4 Neon (High)",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "neon",
+  "id": "read-aloud-text",
+  "label": "read-aloud text",
+  "frame": "b",
+  "guess": "A story, poem, or passage selected to be read aloud by a teacher to a class or group of children. It is typically used to build listening comprehension, vocabulary, and enjoyment of books, often using richer language than the children can yet decode independently.",
+  "model": "Gemini 4 Neon (High)",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "neon",
+  "id": "claim",
+  "label": "claim",
+  "frame": "a",
+  "guess": "An assertion about what a learner knows, understands, or can do, typically supported by evidence from assessments or learning activities. In a curriculum or adaptive learning system, it represents a specific statement of mastery or competence that the system seeks to evaluate and verify.",
+  "model": "Gemini 4 Neon (High)",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "neon",
+  "id": "claim",
+  "label": "claim",
+  "frame": "b",
+  "guess": "A statement or assertion that something is true—often an answer to an investigation question in science or an opinion in reading and discussion—that needs to be supported with evidence or reasons.",
+  "model": "Gemini 4 Neon (High)",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "neon",
+  "id": "claim",
+  "label": "lesson claim",
+  "frame": "a",
+  "guess": "A statement asserting what specific knowledge, understanding, or skill a learner is expected to gain—or can be inferred to have mastered—by completing a lesson. In an adaptive learning system, it likely links a lesson's activities and performance evidence to underlying curriculum standards or competencies in the learner model.",
+  "model": "Gemini 4 Neon (High)",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "neon",
+  "id": "claim",
+  "label": "lesson claim",
+  "frame": "b",
+  "guess": "A lesson claim is likely the main statement, idea, or learning assertion that a lesson sets out to explore, test, or prove with pupils. In practice, it could be a key proposition—such as a scientific or mathematical statement—that children investigate and support with evidence during the lesson.",
+  "model": "Gemini 4 Neon (High)",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "neon",
+  "id": "claim",
+  "label": "key claim",
+  "frame": "a",
+  "guess": "A central assertion or primary takeaway within a curriculum or instructional unit that learners are expected to understand, evaluate, or support with evidence. In assessment and adaptive learning contexts, it may also refer to a core statement about what a learner knows or can do that performance evidence is designed to substantiate.",
+  "model": "Gemini 4 Neon (High)",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "neon",
+  "id": "claim",
+  "label": "key claim",
+  "frame": "b",
+  "guess": "A key claim is the main statement, idea, or argument that an author, speaker, or pupil puts forward and supports with reasons or evidence.",
+  "model": "Gemini 4 Neon (High)",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "neon",
+  "id": "diagram-brief",
+  "label": "diagram brief",
+  "frame": "a",
+  "guess": "A structured specification or prompt outlining what an educational diagram should depict—including the concept being illustrated, key elements, labels, and visual constraints—to guide a designer, author, or AI in creating it for a lesson or assessment.",
+  "model": "Gemini 4 Neon (High)",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "neon",
+  "id": "diagram-brief",
+  "label": "diagram brief",
+  "frame": "b",
+  "guess": "A diagram brief is a short set of instructions or specifications outlining what a diagram needs to show, such as the topic, key features to include, and required labels. In primary teaching, it guides pupils or resource creators in planning and producing a clear, accurate visual representation for subjects like science, geography, maths, or computing.",
+  "model": "Gemini 4 Neon (High)",
+  "date_utc": "2026-12-14T12:38Z"
+ },
+ {
+  "reader": "opencode",
+  "id": "lesson",
+  "label": "lesson",
+  "frame": "a",
+  "guess": "A lesson is a structured unit of instruction designed to teach a specific topic, concept, or skill within a curriculum.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "opencode",
+  "id": "lesson",
+  "label": "lesson",
+  "frame": "b",
+  "guess": "A structured period of teaching on a particular topic, usually led by a teacher for a group of pupils.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "opencode",
+  "id": "lesson",
+  "label": "spoken lesson",
+  "frame": "a",
+  "guess": "A spoken lesson is an educational lesson delivered orally through speech or audio, rather than being presented primarily in written form.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "opencode",
+  "id": "lesson",
+  "label": "spoken lesson",
+  "frame": "b",
+  "guess": "A lesson that is mainly delivered by the teacher talking out loud to the class, with children listening and responding verbally rather than working mostly from written materials.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-14T12:37Z"
+ },
+ {
+  "reader": "opencode",
+  "id": "lesson",
+  "label": "read-aloud lesson",
+  "frame": "a",
+  "guess": "A read-aloud lesson is an instructional activity in which a teacher or facilitator reads a text aloud to learners to support listening comprehension, vocabulary development, and engagement with the material.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-14T12:38Z"
+ },
+ {
+  "reader": "opencode",
+  "id": "lesson",
+  "label": "read-aloud lesson",
+  "frame": "b",
+  "guess": "A read-aloud lesson is a teaching session where the teacher reads a book or text aloud to the children. It helps them develop listening skills, vocabulary, and an understanding of stories.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-14T12:38Z"
+ },
+ {
+  "reader": "opencode",
+  "id": "story",
+  "label": "story",
+  "frame": "a",
+  "guess": "A narrative account or fictional tale used as content for reading, listening, or learning activities.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-14T12:38Z"
+ },
+ {
+  "reader": "opencode",
+  "id": "story",
+  "label": "story",
+  "frame": "b",
+  "guess": "A story is a made-up or real tale about characters and events, often told or read to teach reading and understanding.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-14T12:38Z"
+ },
+ {
+  "reader": "opencode",
+  "id": "story",
+  "label": "read-aloud story",
+  "frame": "a",
+  "guess": "A story intended to be read aloud to learners, often to support listening comprehension, vocabulary development, and early literacy skills.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-14T12:38Z"
+ },
+ {
+  "reader": "opencode",
+  "id": "story",
+  "label": "read-aloud story",
+  "frame": "b",
+  "guess": "A read-aloud story is a story that a teacher or adult reads out loud to children so they can listen to, enjoy, and follow the narrative together.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-14T12:38Z"
+ },
+ {
+  "reader": "opencode",
+  "id": "read-aloud-text",
+  "label": "read-aloud text",
+  "frame": "a",
+  "guess": "Read-aloud text is written material intended to be spoken aloud by a teacher, student, or app to support listening comprehension, reading fluency, or literacy development.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-14T12:38Z"
+ },
+ {
+  "reader": "opencode",
+  "id": "read-aloud-text",
+  "label": "read-aloud text",
+  "frame": "b",
+  "guess": "A read-aloud text is a story or passage that an adult reads out loud to children to help them listen, understand, and enjoy the content.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-14T12:38Z"
+ },
+ {
+  "reader": "opencode",
+  "id": "claim",
+  "label": "claim",
+  "frame": "a",
+  "guess": "A claim most likely refers to a statement or assertion a learner makes—such as an argument or a declaration of understanding—that is supported by evidence or reasoning.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-14T12:38Z"
+ },
+ {
+  "reader": "opencode",
+  "id": "claim",
+  "label": "claim",
+  "frame": "b",
+  "guess": "A claim is a statement or idea that someone says is true and can support with reasons or evidence.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-14T12:38Z"
+ },
+ {
+  "reader": "opencode",
+  "id": "claim",
+  "label": "lesson claim",
+  "frame": "a",
+  "guess": "A lesson claim most likely refers to a record or assertion that a learner has completed a specific lesson or demonstrated mastery of its learning objectives.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-14T12:38Z"
+ },
+ {
+  "reader": "opencode",
+  "id": "claim",
+  "label": "lesson claim",
+  "frame": "b",
+  "guess": "A lesson claim is likely a statement or idea that a pupil makes during a lesson, which they are expected to explain or support with evidence or reasons.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-14T12:38Z"
+ },
+ {
+  "reader": "opencode",
+  "id": "claim",
+  "label": "key claim",
+  "frame": "a",
+  "guess": "A key claim is the main argument or central assertion in a text or lesson that a learner is expected to identify, understand, or support with evidence.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-14T12:38Z"
+ },
+ {
+  "reader": "opencode",
+  "id": "claim",
+  "label": "key claim",
+  "frame": "b",
+  "guess": "A key claim is the main point or statement someone is trying to make or prove, usually supported by reasons or evidence.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-14T12:38Z"
+ },
+ {
+  "reader": "opencode",
+  "id": "diagram-brief",
+  "label": "diagram brief",
+  "frame": "a",
+  "guess": "A short assignment or set of instructions that asks a learner to create or interpret a diagram to visually represent a concept or information.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-14T12:38Z"
+ },
+ {
+  "reader": "opencode",
+  "id": "diagram-brief",
+  "label": "diagram brief",
+  "frame": "b",
+  "guess": "A short set of instructions asking children to create or label a diagram to show information or explain an idea visually.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-14T12:38Z"
+ }
+]

@@ -1,0 +1,9 @@
+[
+ {
+  "term": "inequality",
+  "kind": "near",
+  "belongs_to": "fraction",
+  "text": "Put 3/4, 2/3 and 5/8 in order from smallest to largest using a fraction wall.",
+  "why": "contains the name of fraction: fraction"
+ }
+]

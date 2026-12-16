@@ -1,0 +1,22 @@
+{
+  "family": "gemini",
+  "route": "api (generateContent)",
+  "tool": "gemini-api",
+  "tool_version": "n/a",
+  "model": "gemini-4-neon",
+  "effort": "API default",
+  "date_utc": "2026-12-14T12:43Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "none: generateContent with only the prompt"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [],
+  "prompt_sha256": "f738279cc1453c2fddc1a57544a4002ef8a6b55af5b3738f2d4ea83080f77c21",
+  "prompt_file": "gneon.prompt.md",
+  "answer_file": "gneon.answer.md",
+  "answer_sha256": "2f28263beb4144843c0b8d50062e9b8a1cf5e00f4224bbacea847c1a46d9b24b",
+  "raw_file": "gneon.raw.txt"
+}

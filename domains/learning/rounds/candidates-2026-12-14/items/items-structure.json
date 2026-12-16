@@ -1,0 +1,50 @@
+[
+ {
+  "term": "parameter-scale",
+  "kind": "target",
+  "belongs_to": "parameter-scale",
+  "text": "In my lesson notes for mental addition, I follow our product-independent ladder of paired values anchored to sub-levels: sums within 5 with counters at L0.3, sums within 15 with number lines at L1.1, and sums within 50 with bare numerals at L1.4. Every rung records whether it stems from national syllabuses, an observed app, or editorial judgement so individual maths products can align their internal tiers to it."
+ },
+ {
+  "term": "parameter-scale",
+  "kind": "target",
+  "belongs_to": "parameter-scale",
+  "text": "Curriculum objective: for tracing movement commands on a square grid, apply the shared ordered sequence of combined grid sizes and instruction lengths paired with the sub-level where each first enters—a 3-by-3 grid with two moves at L0.2, a 4-by-4 grid with four moves at L0.4, and a 6-by-6 grid with seven moves at L1.2. Maintained apart from any single coding product, this sequence allows different tools to tie their own exercise presets to common milestones."
+ },
+ {
+  "term": "parameter-scale",
+  "kind": "target",
+  "belongs_to": "parameter-scale",
+  "text": "Pointing to the shared class chart for copying bead sequences, Ms Patel asks her pupils: 'For this single pattern skill, our app-neutral chart places two-colour repeats at sub-level L0.2, three-colour repeats at L0.4, and four-colour repeats at L1.1—which sub-level's repeat count are we practising today, whichever tablet activity we pick?'"
+ },
+ {
+  "term": "parameter-scale",
+  "kind": "near",
+  "belongs_to": "difficulty-step",
+  "text": "In today's phonics tablet game, the third preset of the word-matching template uses five-letter words, four answer buttons, and a two-second flash. Pupils who breeze through the second preset are moved up to this template setting on their next round."
+ },
+ {
+  "term": "skill-graph",
+  "kind": "target",
+  "belongs_to": "skill-graph",
+  "text": "Before Thursday's biology session, I inspect the central content network that our learning software consults to determine which abilities Year 3 pupils may tackle next. It organises learnable abilities from broad subject branches down to fine-grained sub-abilities, assigning each entry to a designated sub-level and joining them through typed dependency and composition links."
+ },
+ {
+  "term": "skill-graph",
+  "kind": "target",
+  "belongs_to": "skill-graph",
+  "text": "Learning design objective: assemble every primary music competency, from wide domains such as pitch and pulse down to atomic sub-competencies, into one connected architecture where each node holds a sub-level placement and carries labelled part-whole and enabling links. Any adaptive music platform queries this unified architecture to identify which fresh competencies a child is eligible to begin."
+ },
+ {
+  "term": "skill-graph",
+  "kind": "target",
+  "belongs_to": "skill-graph",
+  "text": "On the interactive board, Maya traces the branching web of primary geography capabilities, where wide themes divide into finer sub-capabilities marked with sub-level bands and linked via typed component and build-on arrows. 'Which new fieldwork task will the school programme let you begin right after measuring rainfall?' asks Mr Davies."
+ },
+ {
+  "term": "skill-graph",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "During a Year 4 nature enquiry, pupils browse an interactive web of linked encyclopaedia cards connecting animals, habitats, and food chains through typed arrows such as 'inhabits' and 'feeds on'. Each card stores factual attributes about a living thing so children can follow linked facts across the ecosystem for their group poster."
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "term": "continent",
+  "kind": "target",
+  "belongs_to": "continent",
+  "text": "Australia sits on one of the seven vast regions of dry land covering our planet. Can you name the icy southernmost one where penguins live?",
+  "why": "4+ words shared with continent"
+ },
+ {
+  "term": "pulse",
+  "kind": "target",
+  "belongs_to": "pulse",
+  "text": "Pupils in Key Stage 1 music will feel and maintain an even, clock-like underlying beat by tapping their knees in time with a folk song.",
+  "why": "contains the name of pulse: beat"
+ },
+ {
+  "term": "dynamics",
+  "kind": "target",
+  "belongs_to": "dynamics",
+  "text": "Key Stage 2 learners will interpret Italian symbols such as crescendo and diminuendo on a score to vary the volume of their recorder playing.",
+  "why": "contains the name of dynamics: volume"
+ },
+ {
+  "term": "dynamics",
+  "kind": "near",
+  "belongs_to": "pitch",
+  "text": "Play a xylophone scale stepping steadily from the deepest wooden bar up to the squeakiest top bar while keeping every single strike at the exact same gentle volume.",
+  "why": "contains the name of dynamics: volume"
+ },
+ {
+  "term": "branching",
+  "kind": "target",
+  "belongs_to": "branching",
+  "text": "Year 4 computing pupils will write conditional statements so a quiz program responds differently depending on whether the user types a right or wrong answer.",
+  "why": "contains the name of branching: conditional"
+ },
+ {
+  "term": "programmable-toy",
+  "kind": "target",
+  "belongs_to": "programmable-toy",
+  "text": "Press the arrow buttons on top of the floor robot to enter forward, forward, turn right, then tap Go to see if it reaches the treasure island square.",
+  "why": "contains the name of programmable-toy: floor robot"
+ }
+]

@@ -1,0 +1,534 @@
+[
+ {
+  "term": "addition",
+  "kind": "target",
+  "belongs_to": "addition",
+  "text": "Find the total length when a 23 cm ribbon is joined to a 1 m ribbon.",
+  "id": "ope001"
+ },
+ {
+  "term": "addition",
+  "kind": "target",
+  "belongs_to": "addition",
+  "text": "Sam has 8 apples and Priya brings 6 more. How many are there now?",
+  "id": "ope002"
+ },
+ {
+  "term": "addition",
+  "kind": "near",
+  "belongs_to": "multiplication",
+  "text": "Find the total number of marbles in five bags with 7 marbles in each.",
+  "id": "ope003"
+ },
+ {
+  "term": "addition",
+  "kind": "near",
+  "belongs_to": "commutativity",
+  "text": "Explain why 6 + 9 gives the same answer as 9 + 6.",
+  "id": "ope004"
+ },
+ {
+  "term": "subtraction",
+  "kind": "target",
+  "belongs_to": "subtraction",
+  "text": "Ali has 15 stickers and Ben has 9. How many more does Ali have?",
+  "id": "ope005"
+ },
+ {
+  "term": "subtraction",
+  "kind": "target",
+  "belongs_to": "subtraction",
+  "text": "Solve 8 + ? = 14 by counting the jumps on a number line.",
+  "id": "ope006"
+ },
+ {
+  "term": "subtraction",
+  "kind": "near",
+  "belongs_to": "addition",
+  "text": "Mia had 9 counters and was given 4. How many does she have now?",
+  "id": "ope007"
+ },
+ {
+  "term": "subtraction",
+  "kind": "near",
+  "belongs_to": "inverse-operation",
+  "text": "Use 14 − 6 = 8 to check that 8 + 6 = 14 is correct.",
+  "id": "ope008"
+ },
+ {
+  "term": "multiplication",
+  "kind": "target",
+  "belongs_to": "multiplication",
+  "text": "Cut a strip of paper three times as long as this 4 cm strip.",
+  "id": "ope009"
+ },
+ {
+  "term": "multiplication",
+  "kind": "target",
+  "belongs_to": "multiplication",
+  "text": "Record 6 plates of 4 strawberries as one calculation and find the total.",
+  "id": "ope010"
+ },
+ {
+  "term": "multiplication",
+  "kind": "near",
+  "belongs_to": "addition",
+  "text": "Add four beads and three beads on a bead string.",
+  "id": "ope011"
+ },
+ {
+  "term": "multiplication",
+  "kind": "near",
+  "belongs_to": "commutativity",
+  "text": "Turn a 4 by 7 array on its side. Has the total changed?",
+  "id": "ope012"
+ },
+ {
+  "term": "division",
+  "kind": "target",
+  "belongs_to": "division",
+  "text": "Share 20 sweets fairly between 4 children. How many does each child get?",
+  "id": "ope013"
+ },
+ {
+  "term": "division",
+  "kind": "target",
+  "belongs_to": "division",
+  "text": "How many teams of 5 can be made from 30 players?",
+  "id": "ope014"
+ },
+ {
+  "term": "division",
+  "kind": "near",
+  "belongs_to": "subtraction",
+  "text": "Take 3 pencils out of a pot of 12 and say how many stay.",
+  "id": "ope015"
+ },
+ {
+  "term": "division",
+  "kind": "near",
+  "belongs_to": "remainder",
+  "text": "What is left over when 23 cubes are built into towers of 5?",
+  "id": "ope016"
+ },
+ {
+  "term": "inverse-operation",
+  "kind": "target",
+  "belongs_to": "inverse-operation",
+  "text": "Check 56 ÷ 8 = 7 by working back with the related calculation.",
+  "id": "ope017"
+ },
+ {
+  "term": "inverse-operation",
+  "kind": "target",
+  "belongs_to": "inverse-operation",
+  "text": "Start at 35 and add 17. Which step takes you back to 35?",
+  "id": "ope018"
+ },
+ {
+  "term": "inverse-operation",
+  "kind": "near",
+  "belongs_to": "commutativity",
+  "text": "Use 7 × 6 to say what 6 × 7 must be.",
+  "id": "ope019"
+ },
+ {
+  "term": "inverse-operation",
+  "kind": "near",
+  "belongs_to": "commutativity",
+  "text": "Does taking 4 from 10 give the same as taking 10 from 4?",
+  "id": "ope020"
+ },
+ {
+  "term": "commutativity",
+  "kind": "target",
+  "belongs_to": "commutativity",
+  "text": "Explain why starting with the bigger number when adding still gives the right total.",
+  "id": "ope021"
+ },
+ {
+  "term": "commutativity",
+  "kind": "target",
+  "belongs_to": "commutativity",
+  "text": "Which operations let you swap the two numbers round without changing the answer?",
+  "id": "ope022"
+ },
+ {
+  "term": "commutativity",
+  "kind": "near",
+  "belongs_to": "inverse-operation",
+  "text": "Use 9 + 6 = 15 to work out 15 − 6.",
+  "id": "ope023"
+ },
+ {
+  "term": "commutativity",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Work out (2 + 3) + 4 and 2 + (3 + 4) and compare the brackets.",
+  "id": "ope024"
+ },
+ {
+  "term": "double",
+  "kind": "target",
+  "belongs_to": "double",
+  "text": "Two identical towers of 8 cubes stand side by side. How tall are they together?",
+  "id": "ope025"
+ },
+ {
+  "term": "double",
+  "kind": "target",
+  "belongs_to": "double",
+  "text": "Hold a mirror beside 6 dots and count how many you can now see.",
+  "id": "ope026"
+ },
+ {
+  "term": "double",
+  "kind": "near",
+  "belongs_to": "addition",
+  "text": "Count on two from 7 on a number track.",
+  "id": "ope027"
+ },
+ {
+  "term": "double",
+  "kind": "near",
+  "belongs_to": "division",
+  "text": "Halve 16 by sharing the counters between two children.",
+  "id": "ope028"
+ },
+ {
+  "term": "equal-grouping",
+  "kind": "target",
+  "belongs_to": "equal-grouping",
+  "text": "Put 18 counters into hoops so that every hoop holds the same number.",
+  "id": "ope029"
+ },
+ {
+  "term": "equal-grouping",
+  "kind": "target",
+  "belongs_to": "equal-grouping",
+  "text": "Sort 15 pencils into pots of 5 and count how many pots you used.",
+  "id": "ope030"
+ },
+ {
+  "term": "equal-grouping",
+  "kind": "near",
+  "belongs_to": "addition",
+  "text": "Make 12 using one tower each of 3, 4 and 5 cubes.",
+  "id": "ope031"
+ },
+ {
+  "term": "equal-grouping",
+  "kind": "near",
+  "belongs_to": "remainder",
+  "text": "After dealing 17 cards to 3 players, how many cards stay in the pack?",
+  "id": "ope032"
+ },
+ {
+  "term": "factor",
+  "kind": "target",
+  "belongs_to": "factor",
+  "text": "List every pair of whole numbers that multiply to make 24.",
+  "id": "ope033"
+ },
+ {
+  "term": "factor",
+  "kind": "target",
+  "belongs_to": "factor",
+  "text": "Circle the row sizes that 18 chairs can be set out in: 2, 4, 5, 6, 9.",
+  "id": "ope034"
+ },
+ {
+  "term": "factor",
+  "kind": "near",
+  "belongs_to": "multiple",
+  "text": "Is 24 one of the numbers you reach when counting in twelves?",
+  "id": "ope035"
+ },
+ {
+  "term": "factor",
+  "kind": "near",
+  "belongs_to": "prime-factor",
+  "text": "Find the numbers that cannot be split further which multiply to give 60.",
+  "id": "ope036"
+ },
+ {
+  "term": "multiple",
+  "kind": "target",
+  "belongs_to": "multiple",
+  "text": "Count in sevens from 0 and circle every number you land on up to 70.",
+  "id": "ope037"
+ },
+ {
+  "term": "multiple",
+  "kind": "target",
+  "belongs_to": "multiple",
+  "text": "Is 0 in the counting pattern of 9? Explain why or why not.",
+  "id": "ope038"
+ },
+ {
+  "term": "multiple",
+  "kind": "near",
+  "belongs_to": "divisibility",
+  "text": "Check whether 6 can be split into threes with none left over.",
+  "id": "ope039"
+ },
+ {
+  "term": "multiple",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Pick up several crayons from the tray and put them in your pot.",
+  "id": "ope040"
+ },
+ {
+  "term": "product",
+  "kind": "target",
+  "belongs_to": "product",
+  "text": "What do you get when you multiply 9 by 0?",
+  "id": "ope041"
+ },
+ {
+  "term": "product",
+  "kind": "target",
+  "belongs_to": "product",
+  "text": "Work out 8 lots of 6 and circle the answer on the number line.",
+  "id": "ope042"
+ },
+ {
+  "term": "product",
+  "kind": "near",
+  "belongs_to": "addition",
+  "text": "Roll two dice and find their total.",
+  "id": "ope043"
+ },
+ {
+  "term": "product",
+  "kind": "near",
+  "belongs_to": "multiplication-table",
+  "text": "Fill in the 8 by 8 grid of results for the sevens and eights.",
+  "id": "ope044"
+ },
+ {
+  "term": "divisor",
+  "kind": "target",
+  "belongs_to": "divisor",
+  "text": "In 45 ÷ 9, circle the number you are dividing by.",
+  "id": "ope045"
+ },
+ {
+  "term": "divisor",
+  "kind": "target",
+  "belongs_to": "divisor",
+  "text": "In 29 ÷ 4 = 7 r 1, which number must the leftover always be smaller than?",
+  "id": "ope046"
+ },
+ {
+  "term": "divisor",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "In 17 ÷ 5, which number is the amount being shared out?",
+  "id": "ope047"
+ },
+ {
+  "term": "divisor",
+  "kind": "near",
+  "belongs_to": "divisibility",
+  "text": "Does 7 go into 35 with nothing left over?",
+  "id": "ope048"
+ },
+ {
+  "term": "remainder",
+  "kind": "target",
+  "belongs_to": "remainder",
+  "text": "Pack 26 eggs into boxes of 6. How many eggs will not fit in a full box?",
+  "id": "ope049"
+ },
+ {
+  "term": "remainder",
+  "kind": "target",
+  "belongs_to": "remainder",
+  "text": "After making 4 full teams of 6, how many of 27 children are still waiting?",
+  "id": "ope050"
+ },
+ {
+  "term": "remainder",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Ravi grouped 19 bean bags in fours and stopped with 7 still unplaced.",
+  "id": "ope051"
+ },
+ {
+  "term": "remainder",
+  "kind": "near",
+  "belongs_to": "divisibility",
+  "text": "Explain why 13 cannot be shared equally into threes.",
+  "id": "ope052"
+ },
+ {
+  "term": "divisibility",
+  "kind": "target",
+  "belongs_to": "divisibility",
+  "text": "Use the digit sum to decide whether 117 splits exactly into nines.",
+  "id": "ope053"
+ },
+ {
+  "term": "divisibility",
+  "kind": "target",
+  "belongs_to": "divisibility",
+  "text": "Which of these can be packed into fives with none spare: 35, 42, 60?",
+  "id": "ope054"
+ },
+ {
+  "term": "divisibility",
+  "kind": "near",
+  "belongs_to": "remainder",
+  "text": "Find what is left when 13 is shared into threes.",
+  "id": "ope055"
+ },
+ {
+  "term": "divisibility",
+  "kind": "near",
+  "belongs_to": "multiple",
+  "text": "Show that 24 appears when you count up in eights.",
+  "id": "ope056"
+ },
+ {
+  "term": "prime-number",
+  "kind": "target",
+  "belongs_to": "prime-number",
+  "text": "Find numbers under 30 whose cubes can only be laid out as a single row.",
+  "id": "ope057"
+ },
+ {
+  "term": "prime-number",
+  "kind": "target",
+  "belongs_to": "prime-number",
+  "text": "Is 1 in the same family as 2, 3, 5 and 7? Explain.",
+  "id": "ope058"
+ },
+ {
+  "term": "prime-number",
+  "kind": "near",
+  "belongs_to": "prime-factor",
+  "text": "Is 7 one of the building blocks of 12 when you break it down by multiplying?",
+  "id": "ope059"
+ },
+ {
+  "term": "prime-number",
+  "kind": "near",
+  "belongs_to": "odd-number",
+  "text": "Sort 2, 9, 15 and 21 into those that pair up and those that do not.",
+  "id": "ope060"
+ },
+ {
+  "term": "prime-factor",
+  "kind": "target",
+  "belongs_to": "prime-factor",
+  "text": "Draw a tree splitting 60 until no branch can be split any further.",
+  "id": "ope061"
+ },
+ {
+  "term": "prime-factor",
+  "kind": "target",
+  "belongs_to": "prime-factor",
+  "text": "Write 72 as a multiplication using only numbers that cannot be broken down.",
+  "id": "ope062"
+ },
+ {
+  "term": "prime-factor",
+  "kind": "near",
+  "belongs_to": "factor",
+  "text": "List all the numbers that go into 12 exactly.",
+  "id": "ope063"
+ },
+ {
+  "term": "prime-factor",
+  "kind": "near",
+  "belongs_to": "prime-number",
+  "text": "Is 11 a number with only two whole numbers going into it?",
+  "id": "ope064"
+ },
+ {
+  "term": "even-number",
+  "kind": "target",
+  "belongs_to": "even-number",
+  "text": "Can zero counters be put into pairs with none left out? Discuss.",
+  "id": "ope065"
+ },
+ {
+  "term": "even-number",
+  "kind": "target",
+  "belongs_to": "even-number",
+  "text": "Colour every number on the line ending in 0, 2, 4, 6 or 8, including below zero.",
+  "id": "ope066"
+ },
+ {
+  "term": "even-number",
+  "kind": "near",
+  "belongs_to": "odd-number",
+  "text": "Make 5 socks into pairs. What happens to the last one?",
+  "id": "ope067"
+ },
+ {
+  "term": "even-number",
+  "kind": "near",
+  "belongs_to": "double",
+  "text": "Find twice 13 by adding two thirteens.",
+  "id": "ope068"
+ },
+ {
+  "term": "odd-number",
+  "kind": "target",
+  "belongs_to": "odd-number",
+  "text": "Line up 15 children in twos. Who is left without a partner?",
+  "id": "ope069"
+ },
+ {
+  "term": "odd-number",
+  "kind": "target",
+  "belongs_to": "odd-number",
+  "text": "Is −7 in the same group as 3 and 9? Explain using pairs.",
+  "id": "ope070"
+ },
+ {
+  "term": "odd-number",
+  "kind": "near",
+  "belongs_to": "even-number",
+  "text": "Is 0 on the list of numbers that leave one over when halved?",
+  "id": "ope071"
+ },
+ {
+  "term": "odd-number",
+  "kind": "near",
+  "belongs_to": "remainder",
+  "text": "What is left when 21 is shared into fives?",
+  "id": "ope072"
+ },
+ {
+  "term": "multiplication-table",
+  "kind": "target",
+  "belongs_to": "multiplication-table",
+  "text": "Recite the sevens from 1 × 7 to 12 × 7 in order.",
+  "id": "ope073"
+ },
+ {
+  "term": "multiplication-table",
+  "kind": "target",
+  "belongs_to": "multiplication-table",
+  "text": "Complete the 10 by 10 grid by multiplying each row heading by each column heading.",
+  "id": "ope074"
+ },
+ {
+  "term": "multiplication-table",
+  "kind": "near",
+  "belongs_to": "addition",
+  "text": "Fill in the grid where each box shows its row number plus its column number.",
+  "id": "ope075"
+ },
+ {
+  "term": "multiplication-table",
+  "kind": "near",
+  "belongs_to": "multiple",
+  "text": "Count in threes on a hundred square and shade where you land.",
+  "id": "ope076"
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "term": "phoneme",
+  "kind": "target",
+  "belongs_to": "phoneme",
+  "text": "Pupils can distinguish and produce all forty-four individual speech sounds of English, recognising each spoken unit shown inside forward slashes such as /t/ and /ch/.",
+  "why": "contains the name of phoneme: speech sound"
+ },
+ {
+  "term": "syllable",
+  "kind": "near",
+  "belongs_to": "phoneme",
+  "text": "Even though 'frog' contains only one spoken beat, attend instead to the four smallest individual speech sounds inside the spoken word, each notated inside forward slashes.",
+  "why": "contains the name of phoneme: speech sound"
+ },
+ {
+  "term": "schwa",
+  "kind": "near",
+  "belongs_to": "phoneme",
+  "text": "Listen to the crisp, stressed short vowel /u/ inside 'bus' and 'drum', which is a full English speech sound rather than a faded, unstressed murmur.",
+  "why": "contains the name of phoneme: speech sound"
+ },
+ {
+  "term": "consonant-cluster",
+  "kind": "target",
+  "belongs_to": "consonant-cluster",
+  "text": "Learners read and spell words containing adjacent consonants at either edge—such as 'frog', 'lamp' and 'sprint'—pronouncing every neighbouring consonant sound clearly without omitting any.",
+  "why": "contains the name of consonant-cluster: adjacent consonants"
+ },
+ {
+  "term": "alternative-pronunciation",
+  "kind": "target",
+  "belongs_to": "alternative-pronunciation",
+  "text": "Pupils flex their decoding when a single written character represents two contrasting speech sounds, trying both readings of 'c' in 'cat' and 'cent' until a familiar word emerges.",
+  "why": "4+ words shared with rime"
+ }
+]

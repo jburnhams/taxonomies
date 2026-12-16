@@ -1,5 +1,12 @@
 # Learning taxonomy: changelog
 
+## 2026-12-14 (second entry)
+
+**Review of the 181 unreviewed candidates and intake of #179-#183 (branch `claude/learning-candidates-review`).** Evidence in [`rounds/candidates-2026-12-14/`](./rounds/candidates-2026-12-14/results.md). No breaking changes: IDs are unchanged and every old label is kept as an alias.
+- `glossary.md`: **relabelled** 23 candidates after a name test (T9) in which a label was guessed alone by fresh readers: `segmenting` to "segmenting into sounds", `alternative-spelling` to "alternative spelling of a sound", `alternative-pronunciation` to "alternative sound of a spelling", `pulse`, `pitch`, `dynamics` to "musical ...", `vertex`, `face`, `turn`, `reflection`, `area`, `length`, `capacity`, `congruence`, `similarity` to "... of a shape" (or "of shapes", "of an object", "of a container"), `loop` to "programming loop", `factor` and `multiple` to "... of a number", `product` to "product of numbers", `lateral-direction` to "left-right direction", `zero` to "number zero", `debt` to "money owed", `certainty` to "certain event". Each old label is now an alias and each definition opens with the new label. J8 item 15 for veto.
+- `glossary.md`: **new** candidates `read-aloud-text`, `story`, `spoken-lesson` (asked as "lesson"), `key-claim` (asked as "claim") and `diagram-brief`. J8 item 16 for veto.
+- `requests.md`: `issue-179` to `issue-183` outcome `candidate`.
+
 ## 2026-12-14
 
 **Weekly intake: three phonics terms (branch `claude/project-thread-ghgo9x`).** Issues #172-#174 from learning-research. Nothing breaking.

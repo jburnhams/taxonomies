@@ -1,0 +1,362 @@
+[
+ {
+  "term": "angle",
+  "kind": "target",
+  "belongs_to": "angle",
+  "text": "Learners compare the size of the interior opening where two straight arms meet at a vertex, rather than looking at the exterior sweep around the outside."
+ },
+ {
+  "term": "angle",
+  "kind": "target",
+  "belongs_to": "angle",
+  "text": "Use a protractor to measure the smaller gap between two drawn beams meeting at point P, ignoring the wider reflex sweep."
+ },
+ {
+  "term": "angle",
+  "kind": "target",
+  "belongs_to": "angle",
+  "text": "During carpet time, Priya extended one straw in her hinged pair and claimed the opening had grown, so the teacher asked whether making a side longer actually widens the spread between the two arms."
+ },
+ {
+  "term": "angle",
+  "kind": "near",
+  "belongs_to": "right-angle",
+  "text": "A pupil holds a square corner card against a vertex of a tilted kite to check whether the opening equals exactly 90 degrees."
+ },
+ {
+  "term": "right-angle",
+  "kind": "target",
+  "belongs_to": "right-angle",
+  "text": "Pupils recognise a 90-degree corner in polygons even when the shape is tilted so that neither edge lies horizontally or vertically."
+ },
+ {
+  "term": "right-angle",
+  "kind": "target",
+  "belongs_to": "right-angle",
+  "text": "Place the corner of a set square into each vertex of the slanted pentagon and tick every opening that equals 90 degrees exactly."
+ },
+ {
+  "term": "right-angle",
+  "kind": "target",
+  "belongs_to": "right-angle",
+  "text": "Look at the top vertex of this leaning diamond: if the paper is spun so neither edge sits flat, why does its 90-degree measure stay unchanged?"
+ },
+ {
+  "term": "right-angle",
+  "kind": "near",
+  "belongs_to": "quarter-turn",
+  "text": "Stand facing the whiteboard and spin your whole body 90 degrees clockwise until you face the window."
+ },
+ {
+  "term": "line-of-symmetry",
+  "kind": "target",
+  "belongs_to": "line-of-symmetry",
+  "text": "Fold the paper butterfly in half and check whether the painted wings land directly on top of each other along the crease."
+ },
+ {
+  "term": "line-of-symmetry",
+  "kind": "target",
+  "belongs_to": "line-of-symmetry",
+  "text": "Children place a small upright mirror down the middle of a cut-out heart to check that both sides match, then finish drawing the missing side of the picture."
+ },
+ {
+  "term": "line-of-symmetry",
+  "kind": "target",
+  "belongs_to": "line-of-symmetry",
+  "text": "Ben drew a diagonal pencil stroke across a non-square rectangle expecting the two halves to fold neatly onto each other, so the teacher asked him to crease the paper and see whether the corners actually met."
+ },
+ {
+  "term": "line-of-symmetry",
+  "kind": "near",
+  "belongs_to": "reflection",
+  "text": "Plot the flipped image of pentagon ABCDE on the opposite side of the dashed axis, keeping every mapped vertex at the same perpendicular gap and leaving any vertex on the axis unmoved."
+ },
+ {
+  "term": "reflection",
+  "kind": "target",
+  "belongs_to": "reflection",
+  "text": "Flip triangle PQR across the vertical mirror axis so that each image vertex sits equally far on the far side, while point P on the axis stays put."
+ },
+ {
+  "term": "reflection",
+  "kind": "target",
+  "belongs_to": "reflection",
+  "text": "Learners carry out a mirror-flip transformation on a plotted polygon across a horizontal axis and confirm that vertices resting on that axis remain unmoved."
+ },
+ {
+  "term": "reflection",
+  "kind": "target",
+  "belongs_to": "reflection",
+  "text": "When you map this paper flag across the diagonal axis to draw its reversed image on the other side, which corner stays in the exact same spot?"
+ },
+ {
+  "term": "reflection",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "During a geometry task, Sam slides a cut-out trapezium four centimetres horizontally across his desk without flipping or spinning it, moving every vertex along parallel paths by an identical amount."
+ },
+ {
+  "term": "congruence",
+  "kind": "target",
+  "belongs_to": "congruence",
+  "text": "Pupils decide whether two cut-out triangles match exactly in both size and shape by sliding, spinning or flipping one until it fits completely over the other."
+ },
+ {
+  "term": "congruence",
+  "kind": "target",
+  "belongs_to": "congruence",
+  "text": "Inspect the six quadrilaterals on the worksheet and pair up any two that would overlap completely after spinning or flipping one of them, without any resizing."
+ },
+ {
+  "term": "congruence",
+  "kind": "target",
+  "belongs_to": "congruence",
+  "text": "Maya insisted two identical L-shapes could not be an exact match because one had been flipped upside down, so the teacher showed that rotating and flipping still lets one cover the other precisely."
+ },
+ {
+  "term": "congruence",
+  "kind": "near",
+  "belongs_to": "similarity",
+  "text": "Compare a small equilateral triangle of side 3 cm with a giant one of side 9 cm to verify that their corner measures are equal and all edges stay in the exact same proportion."
+ },
+ {
+  "term": "similarity",
+  "kind": "target",
+  "belongs_to": "similarity",
+  "text": "Learners identify pairs of polygons that share identical proportions and matching corner measures, whether one figure is scaled up, scaled down, rotated, flipped or kept the exact same size."
+ },
+ {
+  "term": "similarity",
+  "kind": "target",
+  "belongs_to": "similarity",
+  "text": "Sort the printed rectangles to find which ones preserve the exact same height-to-width ratio as the starter 2 cm by 3 cm card, even when they are larger, smaller or rotated."
+ },
+ {
+  "term": "similarity",
+  "kind": "target",
+  "belongs_to": "similarity",
+  "text": "Every edge of the larger star is triple the matching edge of the smaller star and all their vertex openings match: how can you tell these two figures share the same shape even though one has been rotated?"
+ },
+ {
+  "term": "similarity",
+  "kind": "near",
+  "belongs_to": "enlargement",
+  "text": "From fixed anchor point O, multiply every vertex's distance from O by three to plot the scaled-up image of quadrilateral WXYZ."
+ },
+ {
+  "term": "enlargement",
+  "kind": "target",
+  "belongs_to": "enlargement",
+  "text": "Starting from focal dot C, triple the distance from C to each corner of the hexagon to construct the new scaled figure."
+ },
+ {
+  "term": "enlargement",
+  "kind": "target",
+  "belongs_to": "enlargement",
+  "text": "Children practise scaling a drawing uniformly from a chosen centre using both multipliers above one and fractional multipliers such as one half, keeping all proportions intact."
+ },
+ {
+  "term": "enlargement",
+  "kind": "target",
+  "belongs_to": "enlargement",
+  "text": "When Liam asked how a shape can shrink under the same uniform scaling operation, the teacher halved each vertex's distance from the fixed centre dot so the pentagon became half as big."
+ },
+ {
+  "term": "enlargement",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Drag only the side handle of a digital photo so it becomes twice as wide while its vertical height remains completely unchanged."
+ },
+ {
+  "term": "position",
+  "kind": "target",
+  "belongs_to": "position",
+  "text": "Reception pupils describe where classroom toys sit using spatial words such as beneath, beside and between, naming a nearby landmark as the reference."
+ },
+ {
+  "term": "position",
+  "kind": "target",
+  "belongs_to": "position",
+  "text": "Look at the kitchen shelf picture and write where the red mug sits relative to the blue teapot, using phrases like above, behind or next to."
+ },
+ {
+  "term": "position",
+  "kind": "target",
+  "belongs_to": "position",
+  "text": "During a classroom hide-and-seek game, Noah said the lost counter was 'over there', so the teacher prompted him to state its exact spot relative to the bookcase or by giving its map reference."
+ },
+ {
+  "term": "position",
+  "kind": "near",
+  "belongs_to": "direction",
+  "text": "Tell your partner which compass heading the toy yacht is pointing towards before it sets sail across the pond."
+ },
+ {
+  "term": "direction",
+  "kind": "target",
+  "belongs_to": "direction",
+  "text": "Pupils state which way a character is heading or facing by referencing the eight compass points on a playground map."
+ },
+ {
+  "term": "direction",
+  "kind": "target",
+  "belongs_to": "direction",
+  "text": "Check the compass rose on the island chart and write which way the explorer must steer to sail straight from the lighthouse to the harbour."
+ },
+ {
+  "term": "direction",
+  "kind": "target",
+  "belongs_to": "direction",
+  "text": "A pupil wrote that the classroom buggy drove 'that way', so the teacher asked her to name the heading against the room's compass markings rather than pointing."
+ },
+ {
+  "term": "direction",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Push a trundle wheel along the school path to measure how many metres separate the bike shed from the hall door, without noting which way the path leads."
+ },
+ {
+  "term": "lateral-direction",
+  "kind": "target",
+  "belongs_to": "lateral-direction",
+  "text": "Standing face to face with the class, the teacher raised her left hand and asked why the pupils saw it on their right side instead."
+ },
+ {
+  "term": "lateral-direction",
+  "kind": "target",
+  "belongs_to": "lateral-direction",
+  "text": "Year 1 learners distinguish left from right relative to their own body and notice that these side labels swap when they face the opposite way."
+ },
+ {
+  "term": "lateral-direction",
+  "kind": "target",
+  "belongs_to": "lateral-direction",
+  "text": "Imagine standing at the park gate looking towards the pond: state whether the swings lie to your left or to your right, then explain how your answer flips if you face back towards the road."
+ },
+ {
+  "term": "lateral-direction",
+  "kind": "near",
+  "belongs_to": "direction",
+  "text": "Spin around in the playground until you face the school gate, then point towards east and explain why that compass heading stays unchanged even after you face a new way."
+ },
+ {
+  "term": "turn",
+  "kind": "target",
+  "belongs_to": "turn",
+  "text": "Learners describe a rotation of a programmable toy rover around its central axle by stating both whether it spins clockwise or anticlockwise and the size of the sweep."
+ },
+ {
+  "term": "turn",
+  "kind": "target",
+  "belongs_to": "turn",
+  "text": "Rotate the cardboard arrow on its split pin by 60 degrees clockwise, keeping the pin fixed in place."
+ },
+ {
+  "term": "turn",
+  "kind": "target",
+  "belongs_to": "turn",
+  "text": "When Oliver told the programmable bee to 'spin a bit', the teacher reminded him to give both the sense of rotation—clockwise or anticlockwise—and the exact number of degrees around its pivot."
+ },
+ {
+  "term": "turn",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Push the wooden train sideways along the desk without rotating it around a pivot, so its front still faces the same wall as before."
+ },
+ {
+  "term": "half-turn",
+  "kind": "target",
+  "belongs_to": "half-turn",
+  "text": "Pupils explore how rotating a figure through 180 degrees around a fixed pivot leaves it facing the exact opposite way, regardless of whether it spins clockwise or anticlockwise."
+ },
+ {
+  "term": "half-turn",
+  "kind": "target",
+  "belongs_to": "half-turn",
+  "text": "Stand facing the north wall and spin on the spot through 180 degrees until you face south, then test whether going the opposite way lands you facing the same wall."
+ },
+ {
+  "term": "half-turn",
+  "kind": "target",
+  "belongs_to": "half-turn",
+  "text": "A clock hand starts pointing straight up at 12 and rotates 180 degrees to point straight down at 6: why does it finish in the same place whether you wind it clockwise or anticlockwise?"
+ },
+ {
+  "term": "half-turn",
+  "kind": "near",
+  "belongs_to": "quarter-turn",
+  "text": "Starting with a toy compass needle pointing north, pivot it clockwise through 90 degrees until it points east."
+ },
+ {
+  "term": "quarter-turn",
+  "kind": "target",
+  "belongs_to": "quarter-turn",
+  "text": "Children programme a floor robot to rotate 90 degrees on the spot, always naming clockwise or anticlockwise because the two choices leave it facing different walls."
+ },
+ {
+  "term": "quarter-turn",
+  "kind": "target",
+  "belongs_to": "quarter-turn",
+  "text": "Start with the toy car facing north and spin it 90 degrees anticlockwise around its centre so the bonnet points west."
+ },
+ {
+  "term": "quarter-turn",
+  "kind": "target",
+  "belongs_to": "quarter-turn",
+  "text": "Amira instructed her partner to pivot 90 degrees on the playground compass mat, and the teacher paused the game to ask why he could not tell whether to face east or west without hearing clockwise or anticlockwise."
+ },
+ {
+  "term": "quarter-turn",
+  "kind": "near",
+  "belongs_to": "half-turn",
+  "text": "Facing the front of the room, pivot around on your heels through 180 degrees so that your back is to the board and you face the rear wall."
+ },
+ {
+  "term": "coordinate",
+  "kind": "target",
+  "belongs_to": "coordinate",
+  "text": "Year 4 pupils read an ordered pair of numbers in the stated horizontal-then-vertical sequence, identifying what each individual value specifies along its own axis."
+ },
+ {
+  "term": "coordinate",
+  "kind": "target",
+  "belongs_to": "coordinate",
+  "text": "For the treasure marker plotted at (4, 2), explain which number gives its measure along the horizontal axis and which gives its measure along the vertical axis, then say why (2, 4) marks a different spot."
+ },
+ {
+  "term": "coordinate",
+  "kind": "target",
+  "belongs_to": "coordinate",
+  "text": "When Freya plotted (3, 5) by counting up three first and then across five, the teacher reminded her to read the first number along the horizontal axis before taking the second number along the vertical axis."
+ },
+ {
+  "term": "coordinate",
+  "kind": "near",
+  "belongs_to": "grid",
+  "text": "Before plotting any data, pupils draw crisscrossing rows and columns on squared paper and agree whether labels belong to each boxed cell or to each crossing point."
+ },
+ {
+  "term": "grid",
+  "kind": "target",
+  "belongs_to": "grid",
+  "text": "Learners examine a crisscrossed layout of horizontal and vertical lines on a local map and distinguish between labelling the enclosed square spaces and labelling the points where lines cross."
+ },
+ {
+  "term": "grid",
+  "kind": "target",
+  "belongs_to": "grid",
+  "text": "Look at the board of crossing rows and columns: shade the whole square cell labelled B3, then circle the dot where two ruled lines meet at the upper-right corner of that square."
+ },
+ {
+  "term": "grid",
+  "kind": "target",
+  "belongs_to": "grid",
+  "text": "During a battleships lesson, Leo placed his submarine on a crossing of two ruled lines instead of inside an enclosed square, prompting the teacher to clarify whether the game uses cells or line intersections."
+ },
+ {
+  "term": "grid",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Mark jumps of three along a single straight ruler-like scale numbered from 0 to 30, using just one horizontal axis with no vertical crossings."
+ }
+]

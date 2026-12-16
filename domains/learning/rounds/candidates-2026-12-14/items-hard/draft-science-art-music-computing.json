@@ -1,0 +1,434 @@
+[
+ {
+  "term": "carnivore",
+  "kind": "target",
+  "belongs_to": "carnivore",
+  "text": "Find three animals in the picture that would only ever eat meat and circle them."
+ },
+ {
+  "term": "carnivore",
+  "kind": "target",
+  "belongs_to": "carnivore",
+  "text": "Why does the lion never graze on the grass alongside the zebras?"
+ },
+ {
+  "term": "carnivore",
+  "kind": "near",
+  "belongs_to": "omnivore",
+  "text": "Put the brown bear in the right hoop: it catches salmon but also gobbles berries."
+ },
+ {
+  "term": "carnivore",
+  "kind": "near",
+  "belongs_to": "food-chain-role",
+  "text": "The owl swoops down on the mouse; label which creature is being hunted."
+ },
+ {
+  "term": "herbivore",
+  "kind": "target",
+  "belongs_to": "herbivore",
+  "text": "Name a farmyard animal that lives on grass, hay and leaves alone."
+ },
+ {
+  "term": "herbivore",
+  "kind": "target",
+  "belongs_to": "herbivore",
+  "text": "Draw a dinner for a rabbit that contains nothing from another creature."
+ },
+ {
+  "term": "herbivore",
+  "kind": "near",
+  "belongs_to": "carnivore",
+  "text": "Hedgehogs snuffle for beetles and slugs in the garden; put them in the right diet group."
+ },
+ {
+  "term": "herbivore",
+  "kind": "near",
+  "belongs_to": "food-chain-role",
+  "text": "In grass, caterpillar, thrush, which living thing makes its own food from sunlight?"
+ },
+ {
+  "term": "omnivore",
+  "kind": "target",
+  "belongs_to": "omnivore",
+  "text": "Look at your lunchbox: does it show that people eat meat as well as vegetables?"
+ },
+ {
+  "term": "omnivore",
+  "kind": "target",
+  "belongs_to": "omnivore",
+  "text": "Which animals belong in the overlap of the plant-eaters and meat-eaters Venn diagram?"
+ },
+ {
+  "term": "omnivore",
+  "kind": "near",
+  "belongs_to": "herbivore",
+  "text": "The cow chews grass all day long; which diet hoop does it go in?"
+ },
+ {
+  "term": "omnivore",
+  "kind": "near",
+  "belongs_to": "food-chain-role",
+  "text": "A fox catches a rabbit but nothing chases the fox; what part does the fox play?"
+ },
+ {
+  "term": "vertebrate",
+  "kind": "target",
+  "belongs_to": "vertebrate",
+  "text": "Feel gently along your partner's spine, then list other creatures with bones like that down their back."
+ },
+ {
+  "term": "vertebrate",
+  "kind": "target",
+  "belongs_to": "vertebrate",
+  "text": "Frog, salmon, robin, lizard, dog: what one body feature do all of these share?"
+ },
+ {
+  "term": "vertebrate",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Under the log we found a snail and a woodlouse; do they have a skeleton inside?"
+ },
+ {
+  "term": "vertebrate",
+  "kind": "near",
+  "belongs_to": "carnivore",
+  "text": "Sort the shark, the eagle and the crocodile by what they hunt and eat."
+ },
+ {
+  "term": "deciduous",
+  "kind": "target",
+  "belongs_to": "deciduous",
+  "text": "On the autumn walk, collect fallen leaves from trees that will stand bare by December."
+ },
+ {
+  "term": "deciduous",
+  "kind": "target",
+  "belongs_to": "deciduous",
+  "text": "Photograph the playground oak each season and describe how its branches change."
+ },
+ {
+  "term": "deciduous",
+  "kind": "near",
+  "belongs_to": "evergreen",
+  "text": "Why is the holly bush by the gate still green in January?"
+ },
+ {
+  "term": "deciduous",
+  "kind": "near",
+  "belongs_to": "secondary-colour",
+  "text": "Which two paints would you mix for the orange leaves of an autumn tree?"
+ },
+ {
+  "term": "evergreen",
+  "kind": "target",
+  "belongs_to": "evergreen",
+  "text": "Find a tree in the school grounds that still has green needles in midwinter."
+ },
+ {
+  "term": "evergreen",
+  "kind": "target",
+  "belongs_to": "evergreen",
+  "text": "Pine, fir and yew: what do their leaves do in winter that the horse chestnut's do not?"
+ },
+ {
+  "term": "evergreen",
+  "kind": "near",
+  "belongs_to": "deciduous",
+  "text": "The beech hedge looks dead in February; explain what has happened to it."
+ },
+ {
+  "term": "evergreen",
+  "kind": "near",
+  "belongs_to": "secondary-colour",
+  "text": "Mix yellow with blue to paint the fir tree in your winter picture."
+ },
+ {
+  "term": "food-chain-role",
+  "kind": "target",
+  "belongs_to": "food-chain-role",
+  "text": "In seaweed, limpet, crab, gull, which living thing hunts and is also hunted?"
+ },
+ {
+  "term": "food-chain-role",
+  "kind": "target",
+  "belongs_to": "food-chain-role",
+  "text": "Explain why every chain you draw must begin with a green plant."
+ },
+ {
+  "term": "food-chain-role",
+  "kind": "near",
+  "belongs_to": "herbivore",
+  "text": "The rabbit nibbles dandelions and clover; sort it by what it eats."
+ },
+ {
+  "term": "food-chain-role",
+  "kind": "near",
+  "belongs_to": "carnivore",
+  "text": "Is a lion a meat-eater or a plant-eater? Tick the right box."
+ },
+ {
+  "term": "equator",
+  "kind": "target",
+  "belongs_to": "equator",
+  "text": "On the globe, trace the line halfway between top and bottom where the hottest countries lie."
+ },
+ {
+  "term": "equator",
+  "kind": "target",
+  "belongs_to": "equator",
+  "text": "Why are countries near the middle of the globe hot all year round?"
+ },
+ {
+  "term": "equator",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Point to the dotted line on the map that circles close to the North Pole."
+ },
+ {
+  "term": "equator",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Find the icy places at the very top and bottom of the globe."
+ },
+ {
+  "term": "continent",
+  "kind": "target",
+  "belongs_to": "continent",
+  "text": "Colour in Africa, Asia and the other big areas of land on the blank world map."
+ },
+ {
+  "term": "continent",
+  "kind": "target",
+  "belongs_to": "continent",
+  "text": "On which huge frozen land at the bottom of the world would you find no cities?"
+ },
+ {
+  "term": "continent",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Mark France and Spain on your map of Europe."
+ },
+ {
+  "term": "continent",
+  "kind": "near",
+  "belongs_to": "ocean",
+  "text": "Label the Pacific and the Atlantic in the gaps between the land."
+ },
+ {
+  "term": "ocean",
+  "kind": "target",
+  "belongs_to": "ocean",
+  "text": "Name the five biggest stretches of salty water and find each one on the globe."
+ },
+ {
+  "term": "ocean",
+  "kind": "target",
+  "belongs_to": "ocean",
+  "text": "Which water would a ship cross to sail from Britain to America?"
+ },
+ {
+  "term": "ocean",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Shade the Mediterranean in blue on your map of southern Europe."
+ },
+ {
+  "term": "ocean",
+  "kind": "near",
+  "belongs_to": "continent",
+  "text": "Which large area of land lies between the Atlantic and the Indian?"
+ },
+ {
+  "term": "primary-colour",
+  "kind": "target",
+  "belongs_to": "primary-colour",
+  "text": "Try to mix yellow from the other paints in your tray. What happens?"
+ },
+ {
+  "term": "primary-colour",
+  "kind": "target",
+  "belongs_to": "primary-colour",
+  "text": "Which three paint pots do you need before you can mix every other colour?"
+ },
+ {
+  "term": "primary-colour",
+  "kind": "near",
+  "belongs_to": "secondary-colour",
+  "text": "Mix blue and yellow on your palette and name the colour you get."
+ },
+ {
+  "term": "primary-colour",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "On the screen, red, green and blue light combine to make white."
+ },
+ {
+  "term": "secondary-colour",
+  "kind": "target",
+  "belongs_to": "secondary-colour",
+  "text": "Blend two of the starting paints to make orange, then purple."
+ },
+ {
+  "term": "secondary-colour",
+  "kind": "target",
+  "belongs_to": "secondary-colour",
+  "text": "Paint a colour wheel, filling each gap between two paint pots with what they make together."
+ },
+ {
+  "term": "secondary-colour",
+  "kind": "near",
+  "belongs_to": "primary-colour",
+  "text": "Can you make red by mixing any two paints in your tray?"
+ },
+ {
+  "term": "secondary-colour",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Add a drop of white to the green to make it paler."
+ },
+ {
+  "term": "pulse",
+  "kind": "target",
+  "belongs_to": "pulse",
+  "text": "March on the spot to the music and keep your feet in time all the way through."
+ },
+ {
+  "term": "pulse",
+  "kind": "target",
+  "belongs_to": "pulse",
+  "text": "Tap your knees evenly while the class sings, never rushing or dragging."
+ },
+ {
+  "term": "pulse",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Clap the syllables of each child's name: Ja-mal, O-li-vi-a."
+ },
+ {
+  "term": "pulse",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "After running, find the throb in your wrist and count it for a minute."
+ },
+ {
+  "term": "pitch",
+  "kind": "target",
+  "belongs_to": "pitch",
+  "text": "Stretch up tall when the glockenspiel note goes up and crouch when it drops."
+ },
+ {
+  "term": "pitch",
+  "kind": "target",
+  "belongs_to": "pitch",
+  "text": "Which is the higher sound, the bird's whistle or the cow's moo?"
+ },
+ {
+  "term": "pitch",
+  "kind": "near",
+  "belongs_to": "dynamics",
+  "text": "Play the drum softly, then strongly, as the conductor raises a hand."
+ },
+ {
+  "term": "pitch",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Mark out the football area on the field with cones before the match."
+ },
+ {
+  "term": "dynamics",
+  "kind": "target",
+  "belongs_to": "dynamics",
+  "text": "Sing the lullaby in a whisper, then the chorus as boldly as you can."
+ },
+ {
+  "term": "dynamics",
+  "kind": "target",
+  "belongs_to": "dynamics",
+  "text": "What do the letters f and p under the stave tell you to do?"
+ },
+ {
+  "term": "dynamics",
+  "kind": "near",
+  "belongs_to": "pitch",
+  "text": "Sing the scale climbing from your lowest note up to your highest."
+ },
+ {
+  "term": "dynamics",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Play the piece a little faster each time we go round."
+ },
+ {
+  "term": "loop",
+  "kind": "target",
+  "belongs_to": "loop",
+  "text": "Make the sprite walk round a square using as few blocks as possible."
+ },
+ {
+  "term": "loop",
+  "kind": "target",
+  "belongs_to": "loop",
+  "text": "Rewrite forward, forward, forward, forward so the robot uses one command four times."
+ },
+ {
+  "term": "loop",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Return to the tricky spellings next Friday to check they have stuck."
+ },
+ {
+  "term": "loop",
+  "kind": "near",
+  "belongs_to": "branching",
+  "text": "If the cat touches the edge, turn round; otherwise keep walking."
+ },
+ {
+  "term": "branching",
+  "kind": "target",
+  "belongs_to": "branching",
+  "text": "Draw a flowchart with a diamond asking 'Is it raining?' and two paths out."
+ },
+ {
+  "term": "branching",
+  "kind": "target",
+  "belongs_to": "branching",
+  "text": "Program the sprite to say 'Ouch!' only when it bumps the red wall."
+ },
+ {
+  "term": "branching",
+  "kind": "near",
+  "belongs_to": "loop",
+  "text": "Make the character jump three times using a single block."
+ },
+ {
+  "term": "branching",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Press the forward arrow on the handset and the car rolls straight away."
+ },
+ {
+  "term": "programmable-toy",
+  "kind": "target",
+  "belongs_to": "programmable-toy",
+  "text": "Press the arrows on the bee-shaped robot to plan a route to the hive, then press go."
+ },
+ {
+  "term": "programmable-toy",
+  "kind": "target",
+  "belongs_to": "programmable-toy",
+  "text": "Predict where the turtle will finish after the commands you typed, then run them."
+ },
+ {
+  "term": "programmable-toy",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Steer the remote-control car round the cones in the hall."
+ },
+ {
+  "term": "programmable-toy",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Write a Python program on the laptop that adds two numbers together."
+ }
+]

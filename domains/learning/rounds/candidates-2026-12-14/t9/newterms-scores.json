@@ -1,0 +1,282 @@
+{
+ "lesson|lesson|a": {
+  "claude": {
+   "score": "missed",
+   "why": "Instructional unit/session, not a short spoken text"
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Guided learning session, not short spoken text for exercises"
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Unit of instruction, not a short spoken text"
+  }
+ },
+ "lesson|lesson|b": {
+  "claude": {
+   "score": "missed",
+   "why": "Class period, explicitly excluded sense"
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Timed teaching session, excluded class-period sense"
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Period of teaching, excluded sense"
+  }
+ },
+ "lesson|spoken lesson|a": {
+  "neon": {
+   "score": "partial",
+   "why": "Narrated explanation via audio; misses short text and exercises"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Audio instruction; broader, lecture/podcast not short claim text"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Orally delivered lesson; misses short text and exercises"
+  }
+ },
+ "lesson|spoken lesson|b": {
+  "opencode": {
+   "score": "missed",
+   "why": "Teacher-talk class lesson, a class-period sense"
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Oral class lesson or speaking practice"
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Oral class session, not a short text"
+  }
+ },
+ "lesson|read-aloud lesson|a": {
+  "neon": {
+   "score": "partial",
+   "why": "Text read aloud with checks; not non-fiction or claim-focused"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Reading text aloud as activity; story-focused, not claims"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Text read aloud for comprehension; activity rather than text"
+  }
+ },
+ "lesson|read-aloud lesson|b": {
+  "neon": {
+   "score": "missed",
+   "why": "Teaching session reading aloud; class-period sense"
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Teaching session, not a short non-fiction text"
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Class lesson reading stories, not explanatory text"
+  }
+ },
+ "story|story|a": {
+  "claude": {
+   "score": "partial",
+   "why": "Narrative content item for exercises; allows non-fiction"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Narrative content for activities; vague on exercises"
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Short narrative for skill practice; close but not read-aloud"
+  }
+ },
+ "story|story|b": {
+  "opencode": {
+   "score": "partial",
+   "why": "Tale with characters/events; not short invented or exercises"
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Narrative for literacy; adds maths sense, no exercises"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Narrative for literacy; real or made up, no exercises"
+  }
+ },
+ "story|read-aloud story|a": {
+  "neon": {
+   "score": "partial",
+   "why": "Narrated story for listening; lacks exercises-derived aspect"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Short narrative read aloud to learner for skills"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Story read aloud to learners; no exercise generation"
+  }
+ },
+ "story|read-aloud story|b": {
+  "neon": {
+   "score": "partial",
+   "why": "Story teacher reads to class; no exercises"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Story read aloud to children; no exercises"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Story read aloud to children; no exercises"
+  }
+ },
+ "read-aloud-text|read-aloud text|a": {
+  "neon": {
+   "score": "partial",
+   "why": "Includes learners reading themselves; key says learner doesn't read"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Read by student too; not exclusively heard"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Learners may read themselves; contradicts listen-only"
+  }
+ },
+ "read-aloud-text|read-aloud text|b": {
+  "claude": {
+   "score": "clear",
+   "why": "Text read to children who don't read it themselves"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Story or passage read aloud to children"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Passage read to class, children don't decode it"
+  }
+ },
+ "claim|claim|a": {
+  "opencode": {
+   "score": "missed",
+   "why": "Learner's argued assertion, not lesson fact"
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Mastery assertion about learner"
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Proficiency assertion about learner"
+  }
+ },
+ "claim|claim|b": {
+  "neon": {
+   "score": "partial",
+   "why": "Assertion needing evidence; not lesson fact to retain"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Statement supported by evidence; generic"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Pupil's assertion with evidence; not lesson content"
+  }
+ },
+ "claim|lesson claim|a": {
+  "opencode": {
+   "score": "missed",
+   "why": "Completion record or mastery assertion"
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Learning outcome/mastery statement, not content fact"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Statement a lesson teaches for learner to keep"
+  }
+ },
+ "claim|lesson claim|b": {
+  "neon": {
+   "score": "partial",
+   "why": "Main proposition explored; not one of several retained facts"
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Pupil's statement during lesson"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Key statement pupils should keep from lesson"
+  }
+ },
+ "claim|key claim|a": {
+  "neon": {
+   "score": "partial",
+   "why": "Central takeaway; also mastery-assertion sense"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Main argument in text; argument not fact kept"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Core idea from lesson; singular main point"
+  }
+ },
+ "claim|key claim|b": {
+  "neon": {
+   "score": "partial",
+   "why": "Main argued point; argument sense"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Main point argued; generic"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Author's main argument point in text"
+  }
+ },
+ "diagram-brief|diagram brief|a": {
+  "neon": {
+   "score": "clear",
+   "why": "Specification guiding designer or AI to create diagram"
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Learner task to create/interpret diagram"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Instructions for diagram; mainly learner-directed, alt sense"
+  }
+ },
+ "diagram-brief|diagram brief|b": {
+  "claude": {
+   "score": "missed",
+   "why": "Pupil task to draw diagram"
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Pupil task to create diagram"
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Specification for diagram; pupils or creators, no checking"
+  }
+ }
+}

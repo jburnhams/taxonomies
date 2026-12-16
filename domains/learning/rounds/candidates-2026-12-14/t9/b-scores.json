@@ -1,0 +1,2536 @@
+{
+ "parameter-scale": {
+  "claude": {
+   "score": "missed",
+   "why": "Map or measurement scale; not ordered skill parameter values tied to sub-levels"
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Generic measurement scale; misses ordered values tied to progression sub-levels"
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Size/scaling setting, not ordered skill parameter values tied to levels"
+  }
+ },
+ "skill-graph": {
+  "claude": {
+   "score": "partial",
+   "why": "Connected skills building in order, but lacks typed relations, levels, next-start decisions"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Network of linked skills with prerequisites organizing learning progression"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Connected skills showing what to learn next; captures key idea"
+  }
+ },
+ "phoneme": {
+  "claude": {
+   "score": "clear",
+   "why": "Smallest unit of speech sound, distinguished from letters"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Smallest distinguishing sound unit; matches key idea"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Smallest sound, but omits word-distinguishing function"
+  }
+ },
+ "grapheme": {
+  "claude": {
+   "score": "clear",
+   "why": "Letter or letters representing one speech sound"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Letter(s) representing one speech sound"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Letters representing a single sound matches key idea"
+  }
+ },
+ "digraph": {
+  "claude": {
+   "score": "clear",
+   "why": "Two letters making a single sound"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Two letters representing a single sound"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Two letters making one sound, matches exactly"
+  }
+ },
+ "syllable": {
+  "claude": {
+   "score": "clear",
+   "why": "Unit of word built around one vowel sound"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Spoken unit containing a vowel sound"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Chunk of sound with one vowel sound matches key idea"
+  }
+ },
+ "letter-name": {
+  "claude": {
+   "score": "clear",
+   "why": "Spoken name of letter, contrasted with its sound"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Alphabet name distinguished from the sound it makes"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Spoken letter name distinct from sound, matches exactly"
+  }
+ },
+ "alphabetical-order": {
+  "claude": {
+   "score": "clear",
+   "why": "A-to-Z sequence used for sorting words"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Standard A-to-Z sequence used for sorting and lookup"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "A-to-Z ordering of words matches key idea"
+  }
+ },
+ "print-concepts": {
+  "claude": {
+   "score": "clear",
+   "why": "Understanding how print works: direction, pages, word spacing"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "How print and books work: direction, spaces, pages"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Understanding how text, direction, pages work matches key idea"
+  }
+ },
+ "compound-word": {
+  "claude": {
+   "score": "clear",
+   "why": "Two whole words joined to form a new word"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Two complete words joined into one"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Two words joined into new word matches key idea"
+  }
+ },
+ "antonym": {
+  "claude": {
+   "score": "clear",
+   "why": "Word with opposite meaning"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Word with opposite meaning"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Opposite meaning word, matches exactly"
+  }
+ },
+ "exception-word": {
+  "claude": {
+   "score": "clear",
+   "why": "Spelling not following taught phonics rules; can't be sounded out"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Spelling not following taught phonics correspondences"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Doesn't follow usual phonics rules; close to key idea"
+  }
+ },
+ "blending": {
+  "claude": {
+   "score": "clear",
+   "why": "Joining phonemes to make a word; extra art sense given as secondary."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Combining individual phonemes to read a whole word matches the key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Combining individual sounds in order to say a word, with example."
+  }
+ },
+ "segmenting": {
+  "claude": {
+   "score": "clear",
+   "why": "Splitting a word into individual phonemes in order."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Breaking a spoken word into individual phonemes in order; matches exactly."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Breaking spoken word into individual sounds matches key idea."
+  }
+ },
+ "sound-position": {
+  "claude": {
+   "score": "clear",
+   "why": "Beginning, middle or end position of a sound in a word."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Initial, medial, or final position of a sound in a word."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Beginning, middle or end location of sound in word."
+  }
+ },
+ "alternative-spelling": {
+  "claude": {
+   "score": "clear",
+   "why": "One sound written with several different graphemes."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Different graphemes for the same phoneme, with fitting examples."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Different letter combinations representing the same sound."
+  }
+ },
+ "alternative-pronunciation": {
+  "claude": {
+   "score": "clear",
+   "why": "One spelling representing different sounds in different words."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "One grapheme making different sounds in different words; correct examples."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Same letters making different sounds in different words."
+  }
+ },
+ "rhyme": {
+  "claude": {
+   "score": "clear",
+   "why": "Words with matching ending sounds; vowel detail not explicit but implied."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Shared ending sound with apt examples; conveys the rhyme concept."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Words ending with same sounds; example fits."
+  }
+ },
+ "alliteration": {
+  "claude": {
+   "score": "clear",
+   "why": "Nearby words starting with the same sound."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Repetition of the same starting sound in closely connected words."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Nearby words beginning with same sound."
+  }
+ },
+ "repeating-pattern": {
+  "claude": {
+   "score": "clear",
+   "why": "Unit of colours, shapes or sounds repeating in the same order."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Sequence where a core unit recurs in a fixed order."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Sequence of units following the same order repeatedly."
+  }
+ },
+ "sorting": {
+  "claude": {
+   "score": "clear",
+   "why": "Grouping by a shared property; 'arranging' addition doesn't contradict."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Includes grouping by attributes but broadens to ordering, which is seriation."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Mostly grouping by features, but 'arranging' by size drifts toward ordering."
+  }
+ },
+ "seriation": {
+  "claude": {
+   "score": "clear",
+   "why": "Ordering things along one property such as size or length."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Ordering objects along a measurable attribute like size or length."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Ordering objects by a property like size or length."
+  }
+ },
+ "hundred-square": {
+  "claude": {
+   "score": "clear",
+   "why": "Grid of 1 to 100 in ten rows of ten."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "10-by-10 grid of numbers 1 to 100."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "10-by-10 grid of numbers 1 to 100."
+  }
+ },
+ "pictogram": {
+  "claude": {
+   "score": "clear",
+   "why": "Chart using pictures or symbols to represent quantities of data."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Chart representing data quantities with pictures or symbols."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Chart using pictures, each representing a number of items."
+  }
+ },
+ "tally": {
+  "claude": {
+   "score": "clear",
+   "why": "Describes one mark per item with every fifth crossing four."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Strokes per item grouped in fives with diagonal fifth matches key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Counting with marks grouped in fives matches the key idea."
+  }
+ },
+ "array": {
+  "claude": {
+   "score": "clear",
+   "why": "Equal rows and columns representing multiplication, with example."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Equal rows and columns for multiplication; computing aside doesn't contradict."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Rows and columns arrangement representing multiplication; equal rows implied."
+  }
+ },
+ "subitising": {
+  "claude": {
+   "score": "clear",
+   "why": "Instantly recognising small quantities without counting, matches exactly."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Instantly recognising small quantities without counting matches exactly."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Instantly recognising small quantities without counting matches exactly."
+  }
+ },
+ "cardinality": {
+  "claude": {
+   "score": "clear",
+   "why": "Includes last number counted tells the total quantity."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Last number counted gives total quantity, matching key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Last number counted gives the total, exactly the key idea."
+  }
+ },
+ "ordinal-number": {
+  "claude": {
+   "score": "clear",
+   "why": "Position in sequence rather than quantity, matches key idea."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Position in order, contrasted with quantity, matches key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Position in a sequence, with first, second, third examples."
+  }
+ },
+ "place-value": {
+  "claude": {
+   "score": "clear",
+   "why": "Digit's value depends on position, with ones/tens/hundreds example."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Digit value depends on position (ones, tens, hundreds) matches."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Digit's position determines its worth: ones, tens, hundreds."
+  }
+ },
+ "number-bond": {
+  "claude": {
+   "score": "clear",
+   "why": "Pair of parts combining to make a whole number."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Pair of parts combining to make a whole total matches."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Two numbers combining to make a total, with example."
+  }
+ },
+ "bar-model": {
+  "claude": {
+   "score": "clear",
+   "why": "Bars representing parts and whole to show problem structure."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Bars representing quantities, but omits whole bar above part bars structure."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Bars representing quantities, but omits whole bar above part bars."
+  }
+ },
+ "pre-writing": {
+  "claude": {
+   "score": "clear",
+   "why": "Lines, patterns, pencil control developed before writing letters."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Fine-motor strokes and shapes before letters; extra sense noted separately."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Pencil control and mark-making before letters matches key idea."
+  }
+ },
+ "letter-formation": {
+  "claude": {
+   "score": "clear",
+   "why": "Correct strokes, starting point and direction for each letter."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Correct strokes, starting point and direction for each letter matches."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Correct shape, stroke order and direction of letters."
+  }
+ },
+ "homophone": {
+  "claude": {
+   "score": "clear",
+   "why": "Sounds same, different spelling and meaning, with examples."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Sounds same, different meaning and spelling matches key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Same sound, different meaning and spelling; 'often' is minor hedge."
+  }
+ },
+ "contraction": {
+  "claude": {
+   "score": "clear",
+   "why": "Shortened words with apostrophe replacing missing letters."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Shortened words with apostrophe marking omitted letters matches."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Shortened words with apostrophe replacing missing letters."
+  }
+ },
+ "affix": {
+  "claude": {
+   "score": "clear",
+   "why": "Prefix or suffix added to a word to change meaning or form."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Prefix or suffix added to root to change meaning or form."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Prefix or suffix added to word to change meaning."
+  }
+ },
+ "high-frequency-word": {
+  "claude": {
+   "score": "clear",
+   "why": "Very common word in written English; sight-word detail doesn't contradict."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Very common word in texts, taught to early readers."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Word appearing very often in reading and writing."
+  }
+ },
+ "decoding": {
+  "claude": {
+   "score": "clear",
+   "why": "Turning letters into sounds and blending them to read words."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Matching letters to sounds and blending to read a word."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Uses letter sounds to read words; blending implied."
+  }
+ },
+ "phonics": {
+  "claude": {
+   "score": "clear",
+   "why": "Letter-sound teaching method covering blending and segmenting."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Teaching reading/spelling via letter-sound links, blending and segmenting."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Teaching letter-sound relationships for reading and spelling."
+  }
+ },
+ "grapheme-phoneme-correspondence": {
+  "claude": {
+   "score": "clear",
+   "why": "Link between written letters and the sounds they represent."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Link between written letters and the sound they represent."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Link between written letters and the sounds they represent."
+  }
+ },
+ "rime": {
+  "claude": {
+   "score": "clear",
+   "why": "Vowel and following consonants after the onset, e.g. -at."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Vowel onward part of syllable, e.g. -at in cat."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Vowel sound and following letters, -at example matches."
+  }
+ },
+ "pulse": {
+  "claude": {
+   "score": "clear",
+   "why": "Steady underlying beat clapped along to; heartbeat only a secondary hedge."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Steady underlying beat clapped along to; extra science sense not contradictory."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Steady regular beat you clap or tap along to."
+  }
+ },
+ "pitch": {
+  "claude": {
+   "score": "clear",
+   "why": "How high or low a sound is."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "How high or low a sound is."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "How high or low a sound is."
+  }
+ },
+ "dynamics": {
+  "claude": {
+   "score": "clear",
+   "why": "Loudness and quietness of music and how it changes."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Loudness and quietness of music and changes in volume."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "How loud or quiet music is, including changes."
+  }
+ },
+ "carnivore": {
+  "claude": {
+   "score": "clear",
+   "why": "Animal eating only or mainly other animals."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Animal that eats other animals (meat)."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Eats mostly meat or other animals."
+  }
+ },
+ "herbivore": {
+  "claude": {
+   "score": "clear",
+   "why": "Animal that eats only plants."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Animal that eats only plants."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Eats only plants."
+  }
+ },
+ "omnivore": {
+  "claude": {
+   "score": "clear",
+   "why": "Animal that eats both plants and animals."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Animal eating both plants and animals."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Eats both plants and animals."
+  }
+ },
+ "vertebrate": {
+  "claude": {
+   "score": "clear",
+   "why": "Animal with a backbone; matches exactly."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Animal with a backbone or spine; matches key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Animal with a backbone or spine matches exactly."
+  }
+ },
+ "deciduous": {
+  "claude": {
+   "score": "clear",
+   "why": "Trees shedding all leaves yearly; matches key idea."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Trees losing leaves seasonally, contrasted with evergreen; matches key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Trees losing leaves each year, seasonally, matches key idea."
+  }
+ },
+ "evergreen": {
+  "claude": {
+   "score": "clear",
+   "why": "Tree or shrub keeping leaves all year round."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Keeps green leaves all year round; matches key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Keeps green leaves all year round matches exactly."
+  }
+ },
+ "equator": {
+  "claude": {
+   "score": "clear",
+   "why": "Imaginary middle line halfway between the poles."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Imaginary line round Earth's middle, halfway between poles."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Imaginary line around Earth's middle dividing hemispheres conveys equidistance."
+  }
+ },
+ "continent": {
+  "claude": {
+   "score": "clear",
+   "why": "One of seven large landmasses containing countries."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "One of seven very large landmasses; matches key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Very large land areas with continent examples matches key idea."
+  }
+ },
+ "ocean": {
+  "claude": {
+   "score": "clear",
+   "why": "Very large salt water body; one of five oceans."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Very large salt water body, one of five oceans named."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Very large body of salt water on Earth conveys key idea."
+  }
+ },
+ "primary-colour": {
+  "claude": {
+   "score": "clear",
+   "why": "Cannot be mixed from others; mixes to make others."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Cannot be made by mixing; mixed to create others."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Basic colours mixed to make others; implies not made by mixing."
+  }
+ },
+ "secondary-colour": {
+  "claude": {
+   "score": "clear",
+   "why": "Made by mixing two primary colours."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Made by mixing two primary colours; matches key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Made by mixing two primary colours matches exactly."
+  }
+ },
+ "line-of-symmetry": {
+  "claude": {
+   "score": "clear",
+   "why": "Line dividing shape into mirror-image halves."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Line dividing shape into two mirror-image halves."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Line dividing shape into mirror-image halves matches exactly."
+  }
+ },
+ "shape-edge": {
+  "claude": {
+   "score": "clear",
+   "why": "Where two faces meet; also 2-D side."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Line where two faces meet, or 2-D shape's side."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Covers 2-D sides only; omits where two faces of 3-D shape meet."
+  }
+ },
+ "vertex": {
+  "claude": {
+   "score": "clear",
+   "why": "Corner point where edges meet."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Corner point where sides or edges meet."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Corner point where lines or edges meet matches exactly."
+  }
+ },
+ "face": {
+  "claude": {
+   "score": "partial",
+   "why": "Only flat surfaces; omits curved surfaces of 3-D shapes."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Flat or curved surface of a 3D shape."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Surface of a 3-D shape; omits curved faces but core idea right."
+  }
+ },
+ "capacity": {
+  "claude": {
+   "score": "clear",
+   "why": "How much a container can hold; total holding amount conveyed."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Maximum amount a container can hold, implying total not current contents."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Gives total holdable amount but omits contrast with current contents."
+  }
+ },
+ "programmable-toy": {
+  "claude": {
+   "score": "clear",
+   "why": "Toy runs button-entered instruction sequence; on-screen variant omitted but core matches."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Toy runs a sequence of instructions children input; omits on-screen variant."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Toy follows sequence of instructions children give; matches stored command idea."
+  }
+ },
+ "consonant-cluster": {
+  "claude": {
+   "score": "clear",
+   "why": "Adjacent consonants each still pronounced, matching key idea."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Adjacent consonant sounds, each retaining its own sound."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Adjacent consonants each still heard; matches key idea."
+  }
+ },
+ "equals-sign": {
+  "claude": {
+   "score": "clear",
+   "why": "Same value on both sides, not 'answer comes next'."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Both sides same value, explicitly not 'answer comes next'."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "States both sides have the same value."
+  }
+ },
+ "food-chain-role": {
+  "claude": {
+   "score": "clear",
+   "why": "Organism's position in food chain with producer/predator/prey examples."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Part a living thing plays: producer, predator, prey, etc."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Part played in food chain, examples producer, consumer, predator."
+  }
+ },
+ "loop": {
+  "claude": {
+   "score": "clear",
+   "why": "Repeating instructions, set times or until condition; programming sense prioritised."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Repeating instructions a set number of times or until condition met."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Repetition captured but omits set number or until-condition stopping."
+  }
+ },
+ "branching": {
+  "claude": {
+   "score": "clear",
+   "why": "Paths depend on a condition, e.g. if/else."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Different paths depending on a condition."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Splitting into paths, but not tied to conditions in instructions."
+  }
+ },
+ "factor": {
+  "claude": {
+   "score": "clear",
+   "why": "Divides exactly into a number; equivalent to key idea."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Divides exactly; multiplies with another to make product."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Number multiplied with another to make given number."
+  }
+ },
+ "multiple": {
+  "claude": {
+   "score": "clear",
+   "why": "Result of multiplying a number by a whole number."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Number obtained by multiplying the given number by a whole number."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Given number multiplied by whole number; matches."
+  }
+ },
+ "fraction": {
+  "claude": {
+   "score": "clear",
+   "why": "Numerator over denominator representing equal parts of a whole."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Equal parts of a whole, numerator over denominator."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Part of a whole, equal parts implied by examples."
+  }
+ },
+ "negative-number": {
+  "claude": {
+   "score": "clear",
+   "why": "Number less than zero."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Value less than zero."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Number less than zero."
+  }
+ },
+ "median": {
+  "claude": {
+   "score": "clear",
+   "why": "Middle value of ordered data; halfway between two middles if even."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Middle of ordered list; halfway between two middles if even."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Middle value of ordered set; even case omitted but fine."
+  }
+ },
+ "number-sequence": {
+  "claude": {
+   "score": "clear",
+   "why": "Ordered list of numbers; adds rule/pattern emphasis without contradiction."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Ordered list of numbers; the rule detail adds to the idea without contradicting it."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Ordered list of numbers; pattern detail is compatible extra."
+  }
+ },
+ "expanded-form": {
+  "claude": {
+   "score": "clear",
+   "why": "Sum of digits' place values, matches key idea."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Number written as a sum of its place values, with an example."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Sum of place values with matching example."
+  }
+ },
+ "ten-frame": {
+  "claude": {
+   "score": "clear",
+   "why": "Two rows of five boxes with counters showing quantity."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Two rows of five boxes, with counters placed to show quantities."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Two rows of five grid for showing numbers to ten."
+  }
+ },
+ "addition": {
+  "claude": {
+   "score": "clear",
+   "why": "Combining numbers to find their sum."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Combining quantities to find their sum."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Combining numbers to find their sum."
+  }
+ },
+ "area": {
+  "claude": {
+   "score": "clear",
+   "why": "Amount of flat space inside a shape; primary sense correct."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Amount of flat surface inside a shape."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Space inside a flat shape in square units."
+  }
+ },
+ "bar-chart": {
+  "claude": {
+   "score": "clear",
+   "why": "Bars of varying length representing values for comparison."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Bar lengths represent values for comparison."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Bars of varying lengths showing and comparing amounts."
+  }
+ },
+ "block-diagram": {
+  "claude": {
+   "score": "missed",
+   "why": "Describes system flow diagram, not stacked blocks representing counts."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Stacked blocks, one per item, representing counts."
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Describes system/structure diagram, not stacked blocks counting items."
+  }
+ },
+ "pair-of-brackets": {
+  "claude": {
+   "score": "clear",
+   "why": "Two symbols enclosing part of calculation worked out first."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Matching symbols grouping part of a calculation to work out first."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Matching symbols grouping parts of a calculation."
+  }
+ },
+ "calendar": {
+  "claude": {
+   "score": "clear",
+   "why": "Organises days, weeks, months of a year."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "System organising days, weeks and months of a year."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Organises days, weeks, months of a year."
+  }
+ },
+ "categorical-data": {
+  "claude": {
+   "score": "clear",
+   "why": "Data sorted into groups rather than measured."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Data sorted into named categories rather than measured."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Data sorted into groups or categories, with examples."
+  }
+ },
+ "certainty": {
+  "claude": {
+   "score": "partial",
+   "why": "Mainly confidence degree; mentions definite events but broader sense."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Main sense is an outcome guaranteed to occur; the hedge doesn't contradict it."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Captures sureness but blends subjective belief with event-will-happen sense."
+  }
+ },
+ "change-in-money": {
+  "claude": {
+   "score": "clear",
+   "why": "Money returned when paying more than the cost."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Money returned when the payment exceeds the price."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Money returned when paying more than the price."
+  }
+ },
+ "chronological-order": {
+  "claude": {
+   "score": "clear",
+   "why": "Ordering events by when they happened, earliest to latest."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Arranging events in time sequence, earliest to latest."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Matches: events ordered by time, earliest to latest."
+  }
+ },
+ "coin": {
+  "claude": {
+   "score": "clear",
+   "why": "Physical metal money piece with denomination like penny or pound."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Metal currency piece with denominations; extra probability use doesn't contradict."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Physical metal money piece; set value implied by penny or pound."
+  }
+ },
+ "commutativity": {
+  "claude": {
+   "score": "clear",
+   "why": "Swapping order doesn't change answer; examples fit the key idea."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Swapping order of inputs leaves result unchanged, with examples."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Swapping order of inputs leaves result unchanged."
+  }
+ },
+ "concave-polygon": {
+  "claude": {
+   "score": "clear",
+   "why": "Inward corner with interior angle over 180 degrees."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Inward corner with interior angle greater than 180 degrees."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Inward-pointing corner/dent matches interior angle over 180 degrees."
+  }
+ },
+ "congruence": {
+  "claude": {
+   "score": "clear",
+   "why": "Exactly same shape and size, matching after turning, flipping, moving."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Same size and shape, matching exactly after turning, flipping, moving."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Exactly same size and shape, allowing turns or flips."
+  }
+ },
+ "conservation-of-number": {
+  "claude": {
+   "score": "clear",
+   "why": "Number unchanged by rearrangement when nothing added or removed."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Quantity unchanged when objects are rearranged."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Rearranging objects does not change their number."
+  }
+ },
+ "convex-polygon": {
+  "claude": {
+   "score": "clear",
+   "why": "No inward angles; segments between interior points stay inside."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "No inward corners; segment between interior points stays inside."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "No inward dents conveys convexity, though segment property unstated."
+  }
+ },
+ "coordinate": {
+  "claude": {
+   "score": "partial",
+   "why": "Describes a coordinate pair, not a single number along one axis."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Describes the pair, not a single value along one axis."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Includes pair of numbers; broader than single-axis position number."
+  }
+ },
+ "counting": {
+  "claude": {
+   "score": "clear",
+   "why": "Number names in order matched one-to-one to find how many."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Reciting numbers in order to find how many, one-to-one."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Saying numbers in order to find how many objects."
+  }
+ },
+ "data-table": {
+  "claude": {
+   "score": "clear",
+   "why": "Grid of rows and columns organising data."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Grid of labelled rows and columns organising data."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Organises data into rows and columns for reading."
+  }
+ },
+ "decimal-notation": {
+  "claude": {
+   "score": "clear",
+   "why": "Base-ten with decimal point; digits after show tenths, hundredths."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Base-ten writing with decimal point showing tenths, hundredths."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Base-ten digits with decimal point showing tenths, hundredths."
+  }
+ },
+ "denominator": {
+  "claude": {
+   "score": "clear",
+   "why": "Bottom number showing how many equal parts the whole has."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Bottom number showing equal parts the whole is divided into."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Bottom number showing equal parts the whole is split into."
+  }
+ },
+ "direction": {
+  "claude": {
+   "score": "clear",
+   "why": "Way something is heading or facing; matches orientation idea."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Orientation/path of movement or facing; matches key idea"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Way something moves or faces; matches orientation idea."
+  }
+ },
+ "division": {
+  "claude": {
+   "score": "clear",
+   "why": "Splitting into equal groups, inverse of multiplication."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Equal groups/sharing, inverse of multiplication"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Splitting into equal groups; core operation captured."
+  }
+ },
+ "double": {
+  "claude": {
+   "score": "clear",
+   "why": "Multiply by two, twice as big."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Twice as much, multiply by two"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Twice as big, multiplying by 2."
+  }
+ },
+ "duration": {
+  "claude": {
+   "score": "clear",
+   "why": "How long something lasts; length of elapsed time."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "How long something lasts start to finish; elapsed time"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "How long something lasts; length of time."
+  }
+ },
+ "enlargement": {
+  "claude": {
+   "score": "partial",
+   "why": "Scale factor and proportions covered, but no centre of enlargement."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Uniform scaling captured but omits centre of enlargement"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Making bigger, but omits uniform scaling, centre, factor, proportions."
+  }
+ },
+ "equal-grouping": {
+  "claude": {
+   "score": "clear",
+   "why": "Groups each containing the same number."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Sets each containing same number of items"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Groups each containing the same number of items."
+  }
+ },
+ "equation": {
+  "claude": {
+   "score": "clear",
+   "why": "Statement two things are equal with equals sign."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Statement with equals sign showing two expressions equal"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Statement two expressions equal with equals sign."
+  }
+ },
+ "equivalent-fraction": {
+  "claude": {
+   "score": "clear",
+   "why": "Different fraction representing same value."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Different fraction, same value"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Different fraction with same value, e.g. 1/2 and 2/4."
+  }
+ },
+ "even-number": {
+  "claude": {
+   "score": "clear",
+   "why": "Whole number divisible by 2 with no remainder."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Whole number divisible by two, none left over"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Whole number divisible by 2 with no remainder."
+  }
+ },
+ "grid": {
+  "claude": {
+   "score": "clear",
+   "why": "Crossing lines forming cells, used for positions."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Intersecting lines forming rows, columns, cells"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Crossing horizontal and vertical lines forming squares/positions."
+  }
+ },
+ "half-turn": {
+  "claude": {
+   "score": "clear",
+   "why": "180-degree rotation facing opposite direction."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "180-degree rotation facing opposite way"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Rotating halfway around to face opposite direction."
+  }
+ },
+ "inequality": {
+  "claude": {
+   "score": "clear",
+   "why": "Statement comparing unequal quantities with < or > signs."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Statement showing values not equal, using < or >"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Describes unequal relationship, not a statement using comparison signs."
+  }
+ },
+ "inverse-operation": {
+  "claude": {
+   "score": "clear",
+   "why": "Undoes another operation, with addition/subtraction examples"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Reverses another operation, with subtraction/addition example"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Reverses another operation, with subtraction/addition example."
+  }
+ },
+ "lateral-direction": {
+  "claude": {
+   "score": "clear",
+   "why": "Sideways, left and right; the observer-relative aspect is implied"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Sideways left or right; observer-relative framing implied, not contradicted"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Sideways left or right; observer-relative framing implied by forward/backward."
+  }
+ },
+ "length": {
+  "claude": {
+   "score": "clear",
+   "why": "How long something is from end to end"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "How long something is end to end"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "How long something is end to end."
+  }
+ },
+ "mass": {
+  "claude": {
+   "score": "clear",
+   "why": "Amount of matter in grams/kg; 'how heavy' is colloquial, not force"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Amount of matter in grams/kg; weighing context doesn't contradict"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Amount of matter correct, but conflates mass with heaviness/weight."
+  }
+ },
+ "measurement": {
+  "claude": {
+   "score": "clear",
+   "why": "Finding size of quantities using standard units and tools"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Finding size using standard and non-standard units"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Finding size using standard units."
+  }
+ },
+ "millimetre": {
+  "claude": {
+   "score": "clear",
+   "why": "Metric length unit, one thousandth of a metre"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "One-thousandth of a metre, metric length unit"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Unit of length, one thousandth of a metre."
+  }
+ },
+ "monetary-value": {
+  "claude": {
+   "score": "clear",
+   "why": "How much something is worth in money"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "How much coins or notes are worth in money"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "How much money something is worth."
+  }
+ },
+ "multiplication": {
+  "claude": {
+   "score": "clear",
+   "why": "Repeated addition of equal groups to find product"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Combining equal groups, repeated addition"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Combining equal groups, repeated addition."
+  }
+ },
+ "multiplication-table": {
+  "claude": {
+   "score": "clear",
+   "why": "Grid or list of products, times tables"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Grid or list of products, times tables"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Chart of products, times tables."
+  }
+ },
+ "number-word": {
+  "claude": {
+   "score": "clear",
+   "why": "Number written in words like 'seven'; spoken form not mentioned"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Spoken or written word naming a number"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Restricts to written words; key idea includes spoken words."
+  }
+ },
+ "numeral": {
+  "claude": {
+   "score": "clear",
+   "why": "Written symbol representing a number"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Written symbol representing a number"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Written symbol representing a number."
+  }
+ },
+ "numerator": {
+  "claude": {
+   "score": "clear",
+   "why": "Top number of fraction, parts taken"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Top number counting parts taken"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Top number of fraction counting parts taken."
+  }
+ },
+ "numerical-order": {
+  "claude": {
+   "score": "clear",
+   "why": "Arranging numbers by value, ascending or descending."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Arranging numbers by value ascending or descending matches key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Arranging numbers in sequence by size, either direction, matches key idea."
+  }
+ },
+ "odd-number": {
+  "claude": {
+   "score": "clear",
+   "why": "Whole number not divisible by 2, remainder 1."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Not divisible evenly by two, one left over; matches remainder one."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Whole number not exactly divisible by 2, with correct examples."
+  }
+ },
+ "one-to-one-correspondence": {
+  "claude": {
+   "score": "clear",
+   "why": "Matching each item with exactly one item; counting context included."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Each object matched to exactly one item in another set."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Matching each object with exactly one item; counting context is consistent."
+  }
+ },
+ "part-whole-relationship": {
+  "claude": {
+   "score": "clear",
+   "why": "Whole made of parts that combine; matches key idea."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Whole split into parts that combine to form whole."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Whole made up of parts that combine or separate."
+  }
+ },
+ "perimeter": {
+  "claude": {
+   "score": "clear",
+   "why": "Total distance around edge of 2D shape."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Total distance around outside edge of 2D shape."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Distance around the outside edge of a 2D shape."
+  }
+ },
+ "pie-chart": {
+  "claude": {
+   "score": "clear",
+   "why": "Circular graph with slices showing shares of whole."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Circular graph with slices showing proportions of a whole."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Circular diagram with slices showing parts of a whole."
+  }
+ },
+ "position": {
+  "claude": {
+   "score": "clear",
+   "why": "Location relative to reference point; extra senses consistent."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Location in space relative to other objects or grid."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Where something is located relative to other things."
+  }
+ },
+ "prime-factor": {
+  "claude": {
+   "score": "clear",
+   "why": "Factor that is prime; correct example."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Factor of a number that is itself prime."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Prime multiplying exactly to make a number is equivalent to dividing it."
+  }
+ },
+ "probability": {
+  "claude": {
+   "score": "clear",
+   "why": "Likelihood, numerically 0 to 1."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Measure of likelihood, scale 0 to 1 mentioned."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Conveys likelihood but omits the numerical 0-to-1 measure."
+  }
+ },
+ "quantity": {
+  "claude": {
+   "score": "clear",
+   "why": "Amount or count that can be measured or compared."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Amount or number that is counted or measured."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Amount or number of something, countable or measurable."
+  }
+ },
+ "quarter-turn": {
+  "claude": {
+   "score": "clear",
+   "why": "Rotation of 90 degrees, a right angle."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Rotation of 90 degrees, right angle."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Quarter of a full circle, 90 degrees rotation."
+  }
+ },
+ "reflection": {
+  "claude": {
+   "score": "partial",
+   "why": "Leads with light reflection; mirror-image transformation only secondary."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Flips shape across mirror line; extra science sense doesn't contradict."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Physics sense of light bouncing; mirror image idea but not geometric transformation."
+  }
+ },
+ "right-angle": {
+  "claude": {
+   "score": "clear",
+   "why": "Exactly 90 degrees, square corner; matches key idea."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Exactly 90 degrees, square corner."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Square corner conveys 90 degrees, matching key idea."
+  }
+ },
+ "roman-numeral": {
+  "claude": {
+   "score": "clear",
+   "why": "Numbers written with Roman letters I, V, X; matches."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Roman letter symbols like I, V, X representing numbers."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Numbers written with Roman letter symbols I, V, X."
+  }
+ },
+ "rounding": {
+  "claude": {
+   "score": "clear",
+   "why": "Replacing with nearby simpler number to nearest ten; matches."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Adjusting to nearest specified place value for simplicity."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Nearby simpler value, nearest ten, matches key idea."
+  }
+ },
+ "similarity": {
+  "claude": {
+   "score": "partial",
+   "why": "Leads with general alikeness; same-shape-different-size sense only secondary."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Leads with general likeness; same-shape-different-size sense only secondary."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "General likeness sense; misses same shape with uniform scaling."
+  }
+ },
+ "standard-unit": {
+  "claude": {
+   "score": "clear",
+   "why": "Agreed fixed unit versus non-standard units; matches."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Agreed consistent unit, contrasted with non-standard units."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Fixed, commonly agreed measurement unit used consistently."
+  }
+ },
+ "straight-line": {
+  "claude": {
+   "score": "clear",
+   "why": "One direction, no bending or curving; matches."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "One direction without bending or curving."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "One direction without bending or curving matches."
+  }
+ },
+ "subtraction": {
+  "claude": {
+   "score": "clear",
+   "why": "Taking away to find difference; matches."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Taking away to find what's left or the difference."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Taking one number from another to find remainder."
+  }
+ },
+ "temperature": {
+  "claude": {
+   "score": "clear",
+   "why": "How hot or cold, measured in degrees; matches."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "How hot or cold, measured in degrees Celsius."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Measure of how hot or cold something is."
+  }
+ },
+ "three-dimensional-shape": {
+  "claude": {
+   "score": "clear",
+   "why": "Solid with length, width, depth, not flat; matches."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Solid with length, width, depth; not flat."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Solid with length, width, depth matches key idea."
+  }
+ },
+ "time-of-day": {
+  "claude": {
+   "score": "partial",
+   "why": "Mainly parts of day vocabulary; clock reading only partly covered."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Parts of day and clock times marking points in day."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Parts of day rather than a specific clock reading."
+  }
+ },
+ "turn": {
+  "claude": {
+   "score": "clear",
+   "why": "Rotation measured in full, half, quarter turns; conveys rotation."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Rotation around a fixed point."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Rotation around a point, quarter/half turns; matches."
+  }
+ },
+ "two-dimensional-shape": {
+  "claude": {
+   "score": "clear",
+   "why": "Flat shape with only length and width; matches."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Flat figure with length and width, no depth."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Flat shape with only length and width."
+  }
+ },
+ "unit-fraction": {
+  "claude": {
+   "score": "clear",
+   "why": "Numerator one, one equal part of a whole."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Numerator of 1, single equal part of a whole."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Numerator one, one equal part of a whole."
+  }
+ },
+ "venn-diagram": {
+  "claude": {
+   "score": "clear",
+   "why": "Overlapping circles showing group membership and shared overlap regions."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Overlapping circles for groups; overlaps show shared membership."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Overlapping circles sorting items by membership, including overlap region."
+  }
+ },
+ "geometric-volume": {
+  "claude": {
+   "score": "clear",
+   "why": "Three-dimensional space a solid occupies, in cubic units."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "3D space occupied by solid, explicitly distinguished from sound volume."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Space a 3D shape occupies or holds."
+  }
+ },
+ "zero": {
+  "claude": {
+   "score": "partial",
+   "why": "Conveys none/empty, but omits the additive identity property."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Covers none/empty quantity but omits additive identity property."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Conveys none/nothing but omits additive identity property."
+  }
+ },
+ "number-line": {
+  "claude": {
+   "score": "clear",
+   "why": "Numbers marked at equal intervals along a straight line."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Numbers in order at regular intervals along a line."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Ordered numbers on a line; equal spacing not mentioned."
+  }
+ },
+ "estimation": {
+  "claude": {
+   "score": "clear",
+   "why": "Approximate answer rather than exact counting or measuring."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Approximate sensible value instead of exact calculation."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Sensible approximate guess without exact calculation."
+  }
+ },
+ "angle": {
+  "claude": {
+   "score": "clear",
+   "why": "Amount of turn between two lines meeting at a point."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Amount of turn between two lines meeting at a vertex."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Amount of turn between lines meeting at a point."
+  }
+ },
+ "divisibility": {
+  "claude": {
+   "score": "clear",
+   "why": "Divides exactly with no remainder."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Divides exactly with no remainder; extra rules don't contradict."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Divides exactly with no remainder."
+  }
+ },
+ "remainder": {
+  "claude": {
+   "score": "clear",
+   "why": "Amount left over after dividing; example consistent with key idea."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Amount left over after division that isn't exact."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Amount left over after inexact division."
+  }
+ },
+ "rectangle": {
+  "claude": {
+   "score": "clear",
+   "why": "Four sides and four right angles."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Four straight sides and four right angles."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Four sides, four right angles; extra detail consistent."
+  }
+ },
+ "square-shape": {
+  "claude": {
+   "score": "clear",
+   "why": "Four equal sides and four right angles."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Four equal sides and four right angles."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Four equal sides and right-angle corners."
+  }
+ },
+ "triangle": {
+  "claude": {
+   "score": "clear",
+   "why": "Three straight sides; extra instrument sense doesn't contradict."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Flat shape with three straight sides; music sense is additional."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Flat shape with three straight sides."
+  }
+ },
+ "circle": {
+  "claude": {
+   "score": "clear",
+   "why": "Round shape with every edge point equidistant from the centre."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Includes every edge point equidistant from centre; disc framing is minor."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Every edge point equidistant from centre matches the key idea."
+  }
+ },
+ "parallel-line": {
+  "claude": {
+   "score": "clear",
+   "why": "Stays the same distance apart and never meets."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Never meet, constant distance apart."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Never meet, constant distance apart; same plane implied."
+  }
+ },
+ "perpendicular-line": {
+  "claude": {
+   "score": "clear",
+   "why": "Meets another line at a right angle."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Meets at right angle, 90 degrees."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Meets at a right angle."
+  }
+ },
+ "positive-number": {
+  "claude": {
+   "score": "clear",
+   "why": "Greater than zero, which matches the key idea."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Greater than zero, zero excluded."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Greater than zero, matching exactly."
+  }
+ },
+ "whole-number": {
+  "claude": {
+   "score": "clear",
+   "why": "Counting numbers from 0 with no fractions or decimals."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "0, 1, 2, 3 with no fractional part."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Excludes fractions but doesn't exclude negatives; examples hint non-negative."
+  }
+ },
+ "order-of-operations": {
+  "claude": {
+   "score": "clear",
+   "why": "Agreed rules for which operations come first, BODMAS."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Rules for calculation sequence, brackets and multiplication before addition."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Rule for calculation sequence, e.g. multiplication before addition."
+  }
+ },
+ "divisor": {
+  "claude": {
+   "score": "clear",
+   "why": "The number you divide by, with a correct example."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Number you divide by, with correct example."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Defined as exact factor; example correctly identifies the number divided by."
+  }
+ },
+ "product": {
+  "claude": {
+   "score": "clear",
+   "why": "The result of multiplying numbers together."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Result of multiplying numbers."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Result of multiplying numbers."
+  }
+ },
+ "polygon": {
+  "claude": {
+   "score": "clear",
+   "why": "Closed flat shape with straight sides."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Closed flat shape with straight sides."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Flat shape with straight sides; closure implied."
+  }
+ },
+ "cube": {
+  "claude": {
+   "score": "clear",
+   "why": "Six identical square faces; the extra numeric sense doesn't contradict."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Six equal square faces; extra cube-number sense doesn't contradict."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Six equal square faces, 3D."
+  }
+ },
+ "cuboid": {
+  "claude": {
+   "score": "clear",
+   "why": "Six rectangular faces, box-like solid."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Box shape, six rectangular faces, right-angled corners."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Box-shaped with six rectangular faces."
+  }
+ },
+ "set-of-objects": {
+  "claude": {
+   "score": "partial",
+   "why": "A collection for counting; misses membership and ignoring order or repetition."
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Physical collection; misses membership, ignoring order and repetition."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "General collection; misses membership-based, order- and repetition-free idea."
+  }
+ },
+ "direct-proportion": {
+  "claude": {
+   "score": "clear",
+   "why": "Constant ratio and doubling together convey the constant multiple idea"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Constant ratio and matching scaling convey constant multiple with no offset."
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Steady rate of increase, but misses constant multiple and both-zero-together, no offset."
+  }
+ },
+ "digit": {
+  "claude": {
+   "score": "clear",
+   "why": "Single symbol 0–9 used to write numbers"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Single symbols 0–9 used to write numbers."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Single symbol 0–9 used to write numbers."
+  }
+ },
+ "number-pyramid": {
+  "claude": {
+   "score": "clear",
+   "why": "Shortening rows, each cell from two below by addition"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Triangular boxes, each computed from two beneath by a rule."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Pyramid of numbers, each computed from two below."
+  }
+ },
+ "number-grid": {
+  "claude": {
+   "score": "clear",
+   "why": "Rows and columns of numbers, hundred square example"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Numbers in rows and columns, e.g. hundred square."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Rows and columns of numbers, like a hundred square."
+  }
+ },
+ "debt": {
+  "claude": {
+   "score": "clear",
+   "why": "Money owed and to be paid back"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Owing money that must be paid back."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Money owed to another person."
+  }
+ },
+ "net-balance": {
+  "claude": {
+   "score": "clear",
+   "why": "Amount left after subtracting outgoings; can combine positive and negative"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Remaining total after subtracting negatives from positives; matches key idea."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Amount left after subtracting what is owed from what you have."
+  }
+ },
+ "prime-number": {
+  "claude": {
+   "score": "clear",
+   "why": "Greater than 1, divisible only by 1 and itself"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Exact match: greater than 1, exactly two factors."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Whole number above 1 divisible only by 1 and itself."
+  }
+ },
+ "statistical-range": {
+  "claude": {
+   "score": "clear",
+   "why": "Largest minus smallest, measures spread"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Highest minus lowest, showing spread."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Highest minus lowest value, showing spread."
+  }
+ },
+ "digit-sum": {
+  "claude": {
+   "score": "clear",
+   "why": "Adding together a number's digits"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Adding together a number's individual digits."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Total from adding a number's digits."
+  }
+ },
+ "digit-product": {
+  "claude": {
+   "score": "clear",
+   "why": "Multiplying together a number's digits"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Multiplying a number's individual digits together."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Result of multiplying a number's digits together."
+  }
+ },
+ "onset": {
+  "claude": {
+   "score": "clear",
+   "why": "Consonant sounds before the vowel in a syllable"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Initial consonant(s) of a syllable before the vowel."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Initial consonant sound(s) before the vowel; word rather than syllable is minor."
+  }
+ },
+ "schwa": {
+  "claude": {
+   "score": "clear",
+   "why": "Weak unstressed 'uh' vowel, as in 'about'"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Unstressed 'uh' vowel sound, as in 'about'."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Weak unstressed 'uh' vowel, as in 'about'."
+  }
+ },
+ "minimal-pair": {
+  "claude": {
+   "score": "clear",
+   "why": "Words differing by just one sound; examples and phoneme focus match."
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Two words differing by a single phoneme; matches key idea exactly."
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Two words differing by only one sound; extra reading context doesn't contradict."
+  }
+ }
+}

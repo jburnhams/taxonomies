@@ -1,0 +1,338 @@
+[
+ {
+  "term": "place-value",
+  "kind": "target",
+  "belongs_to": "place-value",
+  "text": "Explain why the 4 in 342 is worth forty but the 4 in 427 is worth four hundred.",
+  "id": "pla001"
+ },
+ {
+  "term": "place-value",
+  "kind": "target",
+  "belongs_to": "place-value",
+  "text": "Build 56 with rods and cubes, then swap the rods and cubes over to make 65.",
+  "id": "pla002"
+ },
+ {
+  "term": "place-value",
+  "kind": "near",
+  "belongs_to": "expanded-form",
+  "text": "Fill the gaps: 4,306 = 4000 + ____ + 6, leaving out any column holding nothing.",
+  "id": "pla003"
+ },
+ {
+  "term": "place-value",
+  "kind": "near",
+  "belongs_to": "number-bond",
+  "text": "Quick recall: how many more than 6 do you need to get to 10?",
+  "id": "pla004"
+ },
+ {
+  "term": "expanded-form",
+  "kind": "target",
+  "belongs_to": "expanded-form",
+  "text": "Write 2,738 using multiplications by 1000, 100, 10 and 1, joined with plus signs.",
+  "id": "pla005"
+ },
+ {
+  "term": "expanded-form",
+  "kind": "target",
+  "belongs_to": "expanded-form",
+  "text": "Complete the number sentence 8,409 = ____ + 400 + ____ without writing any zero parts.",
+  "id": "pla006"
+ },
+ {
+  "term": "expanded-form",
+  "kind": "near",
+  "belongs_to": "part-whole-relationship",
+  "text": "Split 834 into 700 and 134 to make taking away 99 easier.",
+  "id": "pla007"
+ },
+ {
+  "term": "expanded-form",
+  "kind": "near",
+  "belongs_to": "digit-sum",
+  "text": "Add the separate figures of 2,305 together and record the single total.",
+  "id": "pla008"
+ },
+ {
+  "term": "decimal-notation",
+  "kind": "target",
+  "belongs_to": "decimal-notation",
+  "text": "Write three tenths and seven hundredths as one number with a point, then read it aloud.",
+  "id": "pla009"
+ },
+ {
+  "term": "decimal-notation",
+  "kind": "target",
+  "belongs_to": "decimal-notation",
+  "text": "Is 0.50 the same amount as 0.5? Convince your partner using a hundred square.",
+  "id": "pla010"
+ },
+ {
+  "term": "decimal-notation",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Shade half of the rectangle and label it with one number written over another.",
+  "id": "pla011"
+ },
+ {
+  "term": "decimal-notation",
+  "kind": "near",
+  "belongs_to": "rounding",
+  "text": "Give 4.67 to the nearest whole number; anything exactly halfway goes up.",
+  "id": "pla012"
+ },
+ {
+  "term": "roman-numeral",
+  "kind": "target",
+  "belongs_to": "roman-numeral",
+  "text": "Read the hour on the clock face that shows letters instead of digits.",
+  "id": "pla013"
+ },
+ {
+  "term": "roman-numeral",
+  "kind": "target",
+  "belongs_to": "roman-numeral",
+  "text": "Explain why IV stands for four but VI stands for six.",
+  "id": "pla014"
+ },
+ {
+  "term": "roman-numeral",
+  "kind": "near",
+  "belongs_to": "place-value",
+  "text": "Rewrite the old clock's top hour as ordinary figures and say what the 1 in 12 stands for.",
+  "id": "pla015"
+ },
+ {
+  "term": "roman-numeral",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Record how many cars pass the gate using tally marks bundled in fives.",
+  "id": "pla016"
+ },
+ {
+  "term": "rounding",
+  "kind": "target",
+  "belongs_to": "rounding",
+  "text": "Which multiple of ten is 365 closest to, and what do we do when it sits exactly halfway?",
+  "id": "pla017"
+ },
+ {
+  "term": "rounding",
+  "kind": "target",
+  "belongs_to": "rounding",
+  "text": "Give 2,648 to the nearest hundred, remembering that a fifty always goes up.",
+  "id": "pla018"
+ },
+ {
+  "term": "rounding",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Cross out the last figure of 367, put a nought in its place and write what is left.",
+  "id": "pla019"
+ },
+ {
+  "term": "rounding",
+  "kind": "near",
+  "belongs_to": "estimation",
+  "text": "Before adding 398 and 207, say roughly what the answer will be and why.",
+  "id": "pla020"
+ },
+ {
+  "term": "estimation",
+  "kind": "target",
+  "belongs_to": "estimation",
+  "text": "Without counting, guess how many beans are in the jar, then check your guess.",
+  "id": "pla021"
+ },
+ {
+  "term": "estimation",
+  "kind": "target",
+  "belongs_to": "estimation",
+  "text": "Is 49 × 21 nearer to 100, 1,000 or 10,000? Explain how you know.",
+  "id": "pla022"
+ },
+ {
+  "term": "estimation",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Work out 47 + 38 exactly using the column method and write the answer.",
+  "id": "pla023"
+ },
+ {
+  "term": "estimation",
+  "kind": "near",
+  "belongs_to": "rounding",
+  "text": "Record each child's height measurement to the nearest centimetre, halves going up.",
+  "id": "pla024"
+ },
+ {
+  "term": "digit-sum",
+  "kind": "target",
+  "belongs_to": "digit-sum",
+  "text": "Find a two-figure number whose figures total 11, then list all the others that work.",
+  "id": "pla025"
+ },
+ {
+  "term": "digit-sum",
+  "kind": "target",
+  "belongs_to": "digit-sum",
+  "text": "For 2,277, what do the four figures come to altogether?",
+  "id": "pla026"
+ },
+ {
+  "term": "digit-sum",
+  "kind": "near",
+  "belongs_to": "digit-product",
+  "text": "Times together the figures of 246 and write down what you get.",
+  "id": "pla027"
+ },
+ {
+  "term": "digit-sum",
+  "kind": "near",
+  "belongs_to": "expanded-form",
+  "text": "Write 342 as hundreds plus tens plus ones in a number sentence.",
+  "id": "pla028"
+ },
+ {
+  "term": "digit-product",
+  "kind": "target",
+  "belongs_to": "digit-product",
+  "text": "Find a three-figure number whose figures multiply to give 24.",
+  "id": "pla029"
+ },
+ {
+  "term": "digit-product",
+  "kind": "target",
+  "belongs_to": "digit-product",
+  "text": "Why does any number containing a 0 score nothing in the times-the-figures game?",
+  "id": "pla030"
+ },
+ {
+  "term": "digit-product",
+  "kind": "near",
+  "belongs_to": "digit-sum",
+  "text": "Total the figures of 1,432 to check your answer to the last question.",
+  "id": "pla031"
+ },
+ {
+  "term": "digit-product",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Multiply 23 by 4 using the grid method and show your working.",
+  "id": "pla032"
+ },
+ {
+  "term": "number-bond",
+  "kind": "target",
+  "belongs_to": "number-bond",
+  "text": "I hold up 7 fingers; how many are hidden if there are 10 altogether?",
+  "id": "pla033"
+ },
+ {
+  "term": "number-bond",
+  "kind": "target",
+  "belongs_to": "number-bond",
+  "text": "Know by heart which pairs of multiples of ten go together to make 100.",
+  "id": "pla034"
+ },
+ {
+  "term": "number-bond",
+  "kind": "near",
+  "belongs_to": "bar-model",
+  "text": "Draw a long strip labelled 8 with two shorter strips beneath it showing 5 and 3.",
+  "id": "pla035"
+ },
+ {
+  "term": "number-bond",
+  "kind": "near",
+  "belongs_to": "place-value",
+  "text": "Add 46 and 27 by combining the tens first, then the ones.",
+  "id": "pla036"
+ },
+ {
+  "term": "bar-model",
+  "kind": "target",
+  "belongs_to": "bar-model",
+  "text": "Tom has 12 more stickers than Ana; sketch their amounts as two strips to show the gap.",
+  "id": "pla037"
+ },
+ {
+  "term": "bar-model",
+  "kind": "target",
+  "belongs_to": "bar-model",
+  "text": "Sketch a long rectangle for 80 split into a known 35 and an unknown section.",
+  "id": "pla038"
+ },
+ {
+  "term": "bar-model",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Show 9 + 6 by making hops along a line marked from 0 to 20.",
+  "id": "pla039"
+ },
+ {
+  "term": "bar-model",
+  "kind": "near",
+  "belongs_to": "number-bond",
+  "text": "Say instantly what goes with 4 to make 10, no pictures or strips allowed.",
+  "id": "pla040"
+ },
+ {
+  "term": "part-whole-relationship",
+  "kind": "target",
+  "belongs_to": "part-whole-relationship",
+  "text": "Sort the 20 children into pet owners and non-owners so each child appears in one group only.",
+  "id": "pla041"
+ },
+ {
+  "term": "part-whole-relationship",
+  "kind": "target",
+  "belongs_to": "part-whole-relationship",
+  "text": "The class has 30 pupils and 14 are boys; how does knowing the total help find the girls?",
+  "id": "pla042"
+ },
+ {
+  "term": "part-whole-relationship",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Sam likes apples and bananas, so he was tallied in both columns; why is our total 31?",
+  "id": "pla043"
+ },
+ {
+  "term": "part-whole-relationship",
+  "kind": "near",
+  "belongs_to": "number-bond",
+  "text": "Know that 6 and 4 total 10, so 10 take away 4 leaves 6.",
+  "id": "pla044"
+ },
+ {
+  "term": "number-pyramid",
+  "kind": "target",
+  "belongs_to": "number-pyramid",
+  "text": "Each brick is the total of the two beneath it; fill the empty bricks up to the top.",
+  "id": "pla045"
+ },
+ {
+  "term": "number-pyramid",
+  "kind": "target",
+  "belongs_to": "number-pyramid",
+  "text": "Top block 20, bottom row 3, ?, 5, adding upwards: what is the missing bottom number?",
+  "id": "pla046"
+ },
+ {
+  "term": "number-pyramid",
+  "kind": "near",
+  "belongs_to": "none",
+  "text": "Continue the dot pattern 1, 3, 6, 10, drawing each as a growing triangle.",
+  "id": "pla047"
+ },
+ {
+  "term": "number-pyramid",
+  "kind": "near",
+  "belongs_to": "part-whole-relationship",
+  "text": "Split 20 into two groups, then split each group again, drawing it as a branching tree.",
+  "id": "pla048"
+ }
+]
