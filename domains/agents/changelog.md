@@ -6,7 +6,7 @@ named on each line (G1); Jonathan can reverse any of them.
 
 ## 2026-12-16
 
-- **add** `model-capability` as `candidate` (request #189, model calling). Proposed by: Claude. Approved by: Claude (R2). Non-breaking.
+- **add** `model-capability` as `candidate` (request #189, model calling). Label on J8 item 12 for Jonathan's veto. Proposed by: Claude. Approved by: Claude (R3). Non-breaking.
 - **record** request #190 (role need) as a `backlog` row for model calling; the plain phrase is "required model capability". Proposed by: Claude. Approved by: Claude (R3).
 
 ## 2026-12-14

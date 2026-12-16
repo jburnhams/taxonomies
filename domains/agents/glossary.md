@@ -52,6 +52,10 @@ Counts: [`harvest.md`](./harvest.md). Examples link to prompts at commit `a53147
    asker's word; "scaffold" is an alias of `harness`, so "scaffold richness" is only an
    alias); **`elicitation-responder`**, not the asker's bare "responder", which also names
    incident responders and HTTP handlers (J35). Each asker's word is an alias.
+12. **`model-capability`** (2026-12-16, request #189): the asker's word kept as the label,
+   because "capability" is the established word in model documentation and APIs; "model
+   feature" is an alias. Request #190's "role need" is not a label: its plain phrase is
+   "required model capability" (backlog).
 
 ## Area values (`area`)
 
