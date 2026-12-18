@@ -2,6 +2,11 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-18
+
+**Term intake and Pages update (branch `claude/project-thread-onpy67`).** Jonathan asked for any issues and candidates, and for the Pages site to be updated. One new agents request (#193, from the dreaming pass); no other open issues besides a dependency bump. Nothing breaking.
+- `domains/agents/glossary.md`, `requests.md`, `changelog.md`: `sleep-time-compute` candidate.
+
 ## 2026-12-16
 
 **Term intake (branch `claude/project-thread-axmqxw`).** Jonathan asked for any more issues. Two new agents requests from strata-models (#189, #190); no other open issues in the project repos besides dependency bumps and existing PRs. Nothing breaking.

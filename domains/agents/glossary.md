@@ -56,6 +56,9 @@ Counts: [`harvest.md`](./harvest.md). Examples link to prompts at commit `a53147
    because "capability" is the established word in model documentation and APIs; "model
    feature" is an alias. Request #190's "role need" is not a label: its plain phrase is
    "required model capability" (backlog).
+13. **`sleep-time-compute`** (2026-12-18, request #193): the paper's own phrase kept as the
+   label; it is the established word (Lin et al., 2025) and no plainer one exists. It is kept
+   apart from `consolidation`, which cleans a store and does not anticipate queries.
 
 ## Area values (`area`)
 
@@ -1052,6 +1055,19 @@ Drafted 2026-11-26 from [`stage-2/harvest.md`](./stage-2/harvest.md), tested by 
 - **Status**: approved
 - **Warrant**: consolidat- 113 in the context docs; dream- 26
 - **History**: 2026-11-26 added (stage 2).
+
+### sleep-time compute (`sleep-time-compute`)
+
+- **Definition**: A sleep-time compute is a happening in which a model works over a context between requests, before any query arrives, to precompute inferences that later queries will need.
+- **Scope**: Includes precomputing likely answers, summaries or links over a codebase, a document set or a memory store while the agent is idle. Excludes a `consolidation` that only merges, shortens and cleans a store with no view to future queries, even when it runs at the same idle time and is loosely called the same thing.
+- **Aliases**: offline precomputation
+- **Example**: [agent-memory-learning.md §18](https://github.com/jburnhams/prompts/blob/main/agent-memory-learning.md#18-dreaming-revisited-read-2026-12-18) (Lin et al., arXiv:2504.13171; not re-read here).
+- **Near miss**: A consolidation: it tidies what the store holds, and a sleep-time compute adds new inferences.
+- **Kind**: happening
+- **Related**: `consolidation`, `memory`, `staleness`
+- **Status**: candidate
+- **Warrant**: 3 sources in the 2026-12-18 prompts pass (asker's count, not checked here)
+- **History**: 2026-12-18 added (request [`issue-193`](./requests.md)). Waits for a round and a usage count.
 
 ### promotion (`promotion`)
 

@@ -318,3 +318,15 @@ answers back to the asker. Nothing here is deleted.
 - **From**: [#190](https://github.com/jburnhams/taxonomies/issues/190)
 - **Outcome**: backlog: model calling (routing a request to any model that has the capability a task needs, or pinning it to one named model), not built for this. "Role" is strata-models' word with no entry here, and "need" alone is vague, so the plain phrase is "required model capability" (`model-capability`, #189) until a stage defines routing. Open row in [`backlog.md`](./backlog.md).
 - **Answered**: 2026-12-16, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### sleep-time compute (`issue-193`)
+
+- **Ask**: new
+- **Concept**: Sleep-time compute is a kind of model use in which a model works over a context between requests, before any query arrives, to precompute inferences that later queries will need.
+- **Looked at**: `term.py lookup agents "anticipatory precomputation sleep-time compute"` returned `conditional-loading` and `staleness`, neither close. `consolidation` covers merging and shortening a memory store between runs, which is a different aim: sleep-time compute anticipates queries rather than cleaning a store, and the word is often used loosely for consolidation (Letta named its consolidation agents "sleep-time agents"). A term would keep the two apart.
+- **Example**: https://github.com/jburnhams/prompts/blob/main/agent-memory-learning.md#18-dreaming-revisited-read-2026-12-18 (Lin et al., arXiv:2504.13171; MemDream, arXiv:2609.34545)
+- **Warrant**: 3 sources in the 2026-12-18 pass (the paper, MemDream, OpenClaw's dreaming docs citing it); used in a rejected Keel decision row.
+- **Asked**: Dreaming pass, 2026-12-18, branch `claude/project-thread-gcd6d8` (prompts and agent-design).
+- **From**: [#193](https://github.com/jburnhams/taxonomies/issues/193)
+- **Outcome**: candidate, `sleep-time-compute` (context area, next to `consolidation`). The paper's phrase is the established word. Kept apart from `consolidation` (cleaning a store) by the entry's scope and near miss; "dreaming" stays an alias of `consolidation`, since it names both uses loosely.
+- **Answered**: 2026-12-18, Claude (intake in the Taxonomies project, asked by Jonathan)

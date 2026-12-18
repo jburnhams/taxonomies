@@ -4,6 +4,10 @@ Every change as a named operation (spec G4), newest day first. The approving age
 named on each line (G1); Jonathan can reverse any of them.
 
 
+## 2026-12-18
+
+- **add** `sleep-time-compute` as `candidate` (request #193, context area). Label on J8 item 13 for Jonathan's veto. Proposed by: Claude. Approved by: Claude (R3). Non-breaking.
+
 ## 2026-12-16
 
 - **add** `model-capability` as `candidate` (request #189, model calling). Label on J8 item 12 for Jonathan's veto. Proposed by: Claude. Approved by: Claude (R3). Non-breaking.
