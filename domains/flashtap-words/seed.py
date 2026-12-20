@@ -28,6 +28,15 @@ CATS = {
 }
 
 
+# How to tell a confusable word from its pair (the differentiator): written by hand, since it is a judgement.
+DIFFERENTIATORS = {
+    "boat": "a small vessel for a few people, shown as a sailboat",
+    "ship": "a large vessel for many people or goods, shown as a liner",
+    "rat": "the larger rodent, with a long bare tail",
+    "mouse": "the smaller rodent, with round ears and a thin tail",
+}
+
+
 def art(w: str) -> str:
     return "an" if w[0] in "aeiou" else "a"
 
@@ -35,13 +44,11 @@ def art(w: str) -> str:
 def main(path: str) -> None:
     pack = tomllib.loads(Path(path).read_text(encoding="utf-8"))
     words = pack["words"]
-    labels0 = {x["word"]: x["id"] for x in words}
-    confusable: dict[str, set[str]] = {}
+    confusable: dict[str, set[str]] = {}  # Flashtap's `confusable` is symmetric: naming it on one word is enough
     for x in words:
-        for a in x.get("aliases", []):
-            if a["word"] in labels0:
-                confusable.setdefault(x["id"], set()).add(labels0[a["word"]])
-                confusable.setdefault(labels0[a["word"]], set()).add(x["id"])
+        for c in x.get("confusable", []):
+            confusable.setdefault(x["id"], set()).add(c)
+            confusable.setdefault(c, set()).add(x["id"])
     out = [
         "# Flashtap word list: glossary",
         "",
@@ -75,11 +82,10 @@ def main(path: str) -> None:
     for w in words:
         tid, clabel, _, plural = CATS[w["category"]]
         word = w["word"]
-        # An alias that is also another word's label is a confusable pair (T2: an alias points to one term only), so it is
-        # recorded as `Related`, in each direction, and Flashtap derives the alias from it.
-        labels = {x["word"]: x["id"] for x in words}
-        names = [a["word"] for a in w.get("aliases", []) if a["word"] not in labels]
-        related = sorted({labels[a["word"]] for a in w.get("aliases", []) if a["word"] in labels} | confusable.get(w["id"], set()))
+        # Overlapping aliases are a red flag (owner, 2026-12-20): Flashtap refuses them. A confusable pair (boat, ship) is
+        # `Related` in each direction, and its Scope says how to tell the two apart.
+        names = [a["word"] for a in w.get("aliases", [])]
+        related = sorted(confusable.get(w["id"], set()))
         out += [
             f"### {word} (`{w['id']}`)",
             "",
@@ -87,7 +93,12 @@ def main(path: str) -> None:
             f"- **Scope**: Includes the picture `{w['picture']}`"
             + (f" and the other name{'s' if len(names) > 1 else ''} below" if names else "")
             + ". Excludes the same picture under a word that is not listed here."
-            + (" Related words are confusable: a learner could take one for the other, so a round never pairs them." if related else ""),
+            + (
+                " Related words are confusable: a learner could take one for the other, so a round never pairs them."
+                f" Told apart by: {DIFFERENTIATORS[w['id']]}."
+                if related
+                else ""
+            ),
         ]
         if names:
             out.append(f"- **Aliases**: {', '.join(names)}")
