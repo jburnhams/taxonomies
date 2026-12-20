@@ -58,6 +58,7 @@ Changes for large domains are proposed in
 ## Domains
 
 - [`domains/ux/`](./domains/ux/scope.md): `jburnhams/ux-research`, in use since 2026-11-26.
+- [`domains/flashtap-words/`](./domains/flashtap-words/scope.md): the picture words `jburnhams/flashtap` draws (names, aliases, category, source), a controlled word list rather than a research vocabulary; in use since 2026-12-20.
 - [`domains/agents/`](./domains/agents/scope.md): `jburnhams/prompts` and `jburnhams/agent-design`
   (agent research and design; named `prompts` until 2026-12-03), stage 1 (kernel and areas) started 2026-11-26.
 - [`domains/taxonomies/`](./domains/taxonomies/scope.md): this repo's own method, in use
