@@ -5,7 +5,7 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 ## 2026-12-20
 
 **New domain `flashtap-words` (branch `claude/flashtap-words`).** Jonathan asked for Flashtap's word list to live here, with disputes going through the term-request process (plan: flashtap `docs/words-taxonomy.md`, PR 221). Words only; pictures get their own repo later; `level` stays in Flashtap for now, `source` is kept.
-- `domains/flashtap-words/`: `scope.md`, `facets.md` (one facet, `category`, 10 values), `glossary.md` (192 words seeded by `seed.py` from `packs/words.toml`, all `approved`), `requests.md`, `changelog.md`. A boat that is also called "ship" is recorded as `Related` both ways (T2 allows an alias on one term only); a real alias (peanut, chilli, rooster) is an `Aliases` entry. T1-T6 pass (four plural-word warnings).
+- `domains/flashtap-words/`: `scope.md`, `facets.md` (one facet, `category`, 10 values), `glossary.md` (192 words seeded by `seed.py` from `packs/words.toml`, all `approved`), `requests.md`, `changelog.md`. Overlapping aliases are a red flag (Jonathan): confusable pairs (boat/ship, rat/mouse) are `Related` both ways with the differentiator in the Scope; real aliases (peanut, chilli, rooster) are `Aliases`.
 
 ## 2026-12-18
 
