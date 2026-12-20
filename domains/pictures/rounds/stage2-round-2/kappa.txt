@@ -1,16 +1,16 @@
-raters: claude, openai; items compared: 96
+raters: claude, openai, gemini; items compared: 96
 
-| Facet | Agreement | Cohen's kappa |
-|---|---|---|
-| subject-group | 91% | 0.90 |
+| Facet | Unanimous | Fleiss' kappa | claude-openai | claude-gemini | openai-gemini |
+|---|---|---|---|---|---|
+| subject-group | 91% | 0.92 | 0.90 | 0.92 | 0.94 |
 
-Disagreements (claude / openai):
-- `p05` subject-group: home / party-festival
-- `p27` subject-group: money / home
-- `p33` subject-group: animal / unsorted
-- `p39` subject-group: office / tool-device
-- `p41` subject-group: time / home
-- `p53` subject-group: place / unsorted
-- `p57` subject-group: place / unsorted
-- `p71` subject-group: party-festival / award
-- `p88` subject-group: vehicle / tool-device
+Not unanimous (claude / openai / gemini); majority value, or SPLIT when none (M5):
+- `p05` subject-group: home / party-festival / party-festival -> party-festival
+- `p27` subject-group: money / home / toy-game -> SPLIT
+- `p33` subject-group: animal / unsorted / animal -> animal
+- `p39` subject-group: office / tool-device / tool-device -> tool-device
+- `p41` subject-group: time / home / time -> time
+- `p53` subject-group: place / unsorted / tool-device -> SPLIT
+- `p57` subject-group: place / unsorted / party-festival -> SPLIT
+- `p71` subject-group: party-festival / award / award -> award
+- `p88` subject-group: vehicle / tool-device / tool-device -> tool-device

@@ -13,12 +13,12 @@
   ],
   "revised_terms": [],
   "claims": {
-    "t8": false
+    "t8": true
   },
   "checks": [
     {
       "id": "subject-group",
-      "kind": "supplementary",
+      "kind": "facet-agreement",
       "items": "items-subject-group.csv",
       "gold_column": "intended",
       "values": [
@@ -51,6 +51,11 @@
           "run": "runs/openai.json",
           "prompt": "prompt-openai.md",
           "answers": "answers/openai.csv"
+        },
+        {
+          "run": "runs/gemini.json",
+          "prompt": "prompt-gemini.md",
+          "answers": "answers/gemini.csv"
         }
       ]
     }
@@ -288,7 +293,7 @@
   ],
   "t9_meta": {
     "scored_by": "the drafting agent (Claude), against the key ideas in name-test/PREREGISTRATION.md, written before any reader saw a label (the two relabel candidates were added to it before their readings)",
-    "note": "Two families (Claude CLI, OpenAI Codex CLI) read each label, one per fresh session. Gemini was not available: its free quota was spent, and the OpenCode routes timed out or had no credit."
+    "note": "Two families (Claude CLI, OpenAI Codex CLI) read each label, one per fresh session. Gemini was not used for the name test."
   },
   "term_versions": {
     "award": "d133432b39b6190e",

@@ -8,7 +8,7 @@
 - **Purpose**: to name the concepts pictures show once, so a request resolves to one concept, and to sort them by the question Etch asks of every concept.
 - **Readers**, in priority order: Jonathan; then the agents that build Etch and the apps that ask it for pictures. Where they conflict, Jonathan's reading wins.
 - **Owner**: Jonathan. Agents approve changes that pass T1-T6 with a logged reason; Jonathan reviews [`changelog.md`](./changelog.md) and can veto (J8, spec G1).
-- **Status**: `draft`, 2026-12-20 (stage 1 started on Jonathan's choice, Etch design Q4). Nothing is `approved`. Stage 2 ran on 2026-12-20: round 1 ([results](./rounds/stage2-round-1/results.md)) made eleven `subject-group` values (kappa 0.94, three families); round 2 ([results](./rounds/stage2-round-2/results.md)) split two of them on Jonathan's request into sixteen (kappa 0.90, two families; a third is pending).
+- **Status**: `draft`, 2026-12-20 (stage 1 started on Jonathan's choice, Etch design Q4). Nothing is `approved`. Stage 2 ran on 2026-12-20: round 1 ([results](./rounds/stage2-round-1/results.md)) made eleven `subject-group` values (kappa 0.94, three families); round 2 ([results](./rounds/stage2-round-2/results.md)) split two of them on Jonathan's request into sixteen (kappa 0.92, three families).
 
 ## Stages (proposal M1)
 
