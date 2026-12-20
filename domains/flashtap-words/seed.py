@@ -28,15 +28,6 @@ CATS = {
 }
 
 
-# How to tell a confusable word from its pair (the differentiator): written by hand, since it is a judgement.
-DIFFERENTIATORS = {
-    "boat": "a small vessel for a few people, shown as a sailboat",
-    "ship": "a large vessel for many people or goods, shown as a liner",
-    "rat": "the larger rodent, with a long bare tail",
-    "mouse": "the smaller rodent, with round ears and a thin tail",
-}
-
-
 def art(w: str) -> str:
     return "an" if w[0] in "aeiou" else "a"
 
@@ -95,7 +86,7 @@ def main(path: str) -> None:
             + ". Excludes the same picture under a word that is not listed here."
             + (
                 " Related words are confusable: a learner could take one for the other, so a round never pairs them."
-                f" Told apart by: {DIFFERENTIATORS[w['id']]}."
+                f" Told apart by: {w['differs']}."
                 if related
                 else ""
             ),
