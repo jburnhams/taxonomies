@@ -8,7 +8,7 @@
 - **Purpose**: to name the concepts pictures show once, so a request resolves to one concept, and to sort them by the question Etch asks of every concept.
 - **Readers**, in priority order: Jonathan; then the agents that build Etch and the apps that ask it for pictures. Where they conflict, Jonathan's reading wins.
 - **Owner**: Jonathan. Agents approve changes that pass T1-T6 with a logged reason; Jonathan reviews [`changelog.md`](./changelog.md) and can veto (J8, spec G1).
-- **Status**: stage 1 **started** 2026-12-20 on Jonathan's choice (Etch design Q4). Nothing is `approved`: no sample, no rounds, no name test yet.
+- **Status**: `draft`, 2026-12-20 (stage 1 started on Jonathan's choice, Etch design Q4). Nothing is `approved`: no sample, no rounds, no name test yet.
 
 ## Stages (proposal M1)
 

@@ -17,5 +17,9 @@
 
 - **Question**: which broad kind of thing does the picture show?
 - **Principle**: the thing the picture is of, not what it is used for in a lesson.
+- **Kind**: property
 - **Values**: `living-thing`, `food`, `travel`, `object`, `activity`
+- **Order**: from the living world outward to what people make and do: living things, what is eaten, where people go, what they use, what they do. It is not the catalogue's order or the count order.
+- **Unsorted**: none yet.
+- **Agreement**: no round yet.
 - **Value notes** (catalogue count in brackets): `living-thing` (172), `food` (141), `travel` (226), `object` (276), `activity` (87).
