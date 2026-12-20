@@ -2,6 +2,13 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-20
+
+**New domain `pictures` for the Etch app (branch `claude/project-thread-88mw7a`).** Jonathan chose to start a pictures domain (strata-etch design Q4), seeded from flashtap's words. Nothing breaking.
+- `domains/pictures/` **new**: `scope.md`, `facets.md` (one proposed facet, `subject-group`), `glossary.md` (16 `candidate` terms: the design's five words, the catalogue's five subject groups, six concepts with more than one sense), `requests.md`, `changelog.md`. `tools/check_domain.py` is clean; no rounds have been run.
+- `.github/ISSUE_TEMPLATE/term-request.yml`: `pictures` added to the domain options.
+- `README.md`: the domain is listed.
+
 ## 2026-12-18
 
 **Term intake and Pages update (branch `claude/project-thread-onpy67`).** Jonathan asked for any issues and candidates, and for the Pages site to be updated. One new agents request (#193, from the dreaming pass); no other open issues besides a dependency bump. Nothing breaking.

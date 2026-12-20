@@ -1,0 +1,49 @@
+# Pictures taxonomy: scope
+
+**In one line**: the vocabulary for `jburnhams/strata-etch` (the service that owns, serves and finds the pictures the strata apps show): the words of its design, and the names of what a picture shows, built in stages starting from flashtap's 902 pictures.
+
+**In plain words**: Etch is asked for a picture by name ("cat", "bat"). A name can mean two things, two names can mean one, and a model that draws or matches pictures needs to know which. This folder fixes one word per idea and keeps the list of concepts those names resolve to, so Etch never invents a heading word: an unknown name becomes a `term-request` here (Etch design §3 decision 4, §6).
+
+- **Context**: [`jburnhams/strata-etch`](https://github.com/jburnhams/strata-etch) (`docs/design.md`; short context name: `pictures`) and the catalogue in [`jburnhams/flashtap`](https://github.com/jburnhams/flashtap) (`src/flashtap/pictures/catalogue.json`).
+- **Purpose**: to name the concepts pictures show once, so a request resolves to one concept, and to sort them by the question Etch asks of every concept.
+- **Readers**, in priority order: Jonathan; then the agents that build Etch and the apps that ask it for pictures. Where they conflict, Jonathan's reading wins.
+- **Owner**: Jonathan. Agents approve changes that pass T1-T6 with a logged reason; Jonathan reviews [`changelog.md`](./changelog.md) and can veto (J8, spec G1).
+- **Status**: stage 1 **started** 2026-12-20 on Jonathan's choice (Etch design Q4). Nothing is `approved`: no sample, no rounds, no name test yet.
+
+## Stages (proposal M1)
+
+| Stage | Covers | Status |
+|---|---|---|
+| 1. Kernel | the design's own words (picture, concept, look, audience, subject group), the five subject groups of the catalogue, and the concepts whose names have more than one sense | started 2026-12-20 (first batch, 16 entries) |
+| 2. Concepts | a heading word, plural and aliases for each of the 902 catalogue pictures, in batches by subject group, and a finer subject-group set | not started |
+| 3. Requests | names callers ask for that no concept covers, answered through `term-request` issues | not started (needs Etch serving) |
+
+## Why not all 902 now
+
+The method wants a sample, a facet chosen by Jonathan and rounds with independent raters before entries are approved. The catalogue names are already unique in English (`bat` is the animal, `computer mouse` is the device), so most concepts need no decision. The first batch is therefore the words the design uses and the names that clearly need one.
+
+## Competency questions (stage 1)
+
+1. Which broad kind of thing does a concept show: a living thing, a food, a place or vehicle, an object or an activity?
+2. What is the difference between a picture, a concept and a look?
+3. What is the difference between a look and an audience?
+4. When a name has two senses (bat, mouse, seal), which concept does a request mean, and what are the others called?
+5. Which words mean the same as a `visual`, `learning` or `ux` term, and which only look the same (a look against a `ux` theme; a `capture` in `visual` against a picture here)?
+
+## Out of scope
+
+- **Which picture a lesson or round needs**: the calling app (Etch design §1).
+- **Model and drawing words** (embedding, judge, brief): `agents`.
+- **Interface design** of Etch's screens: `ux`.
+- **Photographs and image processing**: `visual`.
+
+## Neighbours
+
+- **visual**: `capture`, image, generation; a picture here is a drawing, not a capture.
+- **learning**: Flashtap's skills and words; the words packs name the things a picture shows.
+- **ux**: theme, palette; a look is the pictures' counterpart of a theme.
+- **agents**: the diagram task that draws a picture from a brief.
+
+## Ending conditions (each stage)
+
+As `learning`, `recommending` and `visual` (J23 and method v1.1): T1-T6 clean; T7 on a fresh sample of five per value of the largest facet with at most 3 items Unsorted; T8 Fleiss' κ ≥ 0.6 on every facet across three raters from three model families; T9 at least 80% of preferred labels guessed right; T10 every competency question answered in `changelog.md`; T11 no unmarked synonym or missing facet; no facet added, split or merged in the last round.
