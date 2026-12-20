@@ -1,5 +1,14 @@
 # Pictures taxonomy: changelog
 
+## 2026-12-20 (stage 2, round 1)
+
+**The subject groups split from five to eleven, all 902 concepts labelled, 24 more multi-sense names recorded** (branch `pictures-first-round`; Etch had just imported flashtap's 902 pictures on omarchy).
+- `facets.md`: `subject-group` Set B (eleven values) replaces Set A (flashtap's five, kept as the record of where they came from). **Split**: `living-thing` into `animal`, `plant` and part of `sky-weather`; `travel` into `place`, `vehicle`, `sky-weather` and `time`; `object` into `tool-device`, `household-office`, `clothing`; `activity` into `play-celebration` (with some `object`). `food` kept.
+- `glossary.md`: the four retired value entries removed, ten new value entries, 24 new multi-sense concept entries (`joker`, `kite`, `cricket`, `ram`, `turkey`, `wing`, `cookie`, `flute`, `glasses`, `key`, `keyboard`, `musical-keyboard`, `link`, `pen`, `pick`, `present`, `ruler`, `shower`, `sponge`, `window`, `bridge`, `desert`, `fire`, `star`). All `candidate`.
+- `concepts.csv` **new**: all 902 concepts with their Etch heading (qualified where a name has two senses, e.g. `bat (animal)`), plural, subject group, flashtap's tags as aliases and near-duplicate pairs (not merged). `concepts-snapshot.csv` is what Etch held.
+- Round `stage2-round-1`: kappa 0.94 on 66 fresh names across three families, T9 clear 18/22; `household-office` and `play-celebration` are `rename-recommended` (spec G4: Jonathan chooses, after a retest).
+- Not done: T10 and T11, a retest of the two labels, the 61 names only one family flagged as ambiguous, whether near-duplicate pairs are one concept. The competency questions 1 and 4 are now answerable from `facets.md` and the glossary (T10 still waits for a full check).
+
 ## 2026-12-20
 
 **Domain started: scope, one facet and a first batch of 16 candidate entries (branch `claude/project-thread-88mw7a`).** Jonathan chose to start a `pictures` domain (Etch design Q4: a scope note and a first batch seeded from flashtap's words).

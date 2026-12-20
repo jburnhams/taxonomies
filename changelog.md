@@ -4,6 +4,8 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-20
 
+**Pictures domain stage 2, round 1 (branch `pictures-first-round`).** Eleven subject groups replace flashtap's five (kappa 0.94, three families), `domains/pictures/concepts.csv` holds all 902 concepts with headings, and 24 multi-sense names are recorded; details in `domains/pictures/changelog.md`. Nothing breaking: all entries are `candidate`.
+
 **New domain `pictures` for the Etch app (branch `claude/project-thread-88mw7a`).** Jonathan chose to start a pictures domain (strata-etch design Q4), seeded from flashtap's words. Nothing breaking.
 - `domains/pictures/` **new**: `scope.md`, `facets.md` (one proposed facet, `subject-group`), `glossary.md` (16 `candidate` terms: the design's five words, the catalogue's five subject groups, six concepts with more than one sense), `requests.md`, `changelog.md`. `tools/check_domain.py` is clean; no rounds have been run.
 - `.github/ISSUE_TEMPLATE/term-request.yml`: `pictures` added to the domain options.

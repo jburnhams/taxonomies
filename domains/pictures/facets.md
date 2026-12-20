@@ -1,25 +1,26 @@
 # Pictures taxonomy: facets
 
-**In one line**: one sorting question for every concept, which broad kind of thing the picture shows (`subject-group`), taken from flashtap's catalogue as it is.
+**In one line**: one sorting question for every concept, which broad kind of thing the picture shows (`subject-group`), now with eleven values after stage 2 split flashtap's five.
 
-**In plain words**: a facet is a question you can ask of any concept with a short list of answers. Etch needs this one to choose a look's drawing guidelines (an animal and a tool need different ones) and to see which kinds of picture are asked for most. Stage 1 has only this facet because it is the only question the catalogue already answers for all 902 pictures; the audience and look are not facets of a concept (a look is how a picture is drawn, not what it shows).
+**In plain words**: a facet is a question you can ask of any concept with a short list of answers. Etch needs this one to choose a look's drawing guidelines (an animal and a tool need different ones) and to see which kinds of picture are asked for most. The audience and look are not facets of a concept (a look is how a picture is drawn, not what it shows).
 
-**Status**: proposed 2026-12-20, not yet a chosen set (process step 4 is Jonathan's); five values, each with a `candidate` entry in [`glossary.md`](./glossary.md).
+**Status**: proposed 2026-12-20, set B (eleven values) tested once by three raters; not yet chosen by Jonathan (process step 4 is his). Each value has a `candidate` entry in [`glossary.md`](./glossary.md).
 
 ## How these were found
 
-- **Taken from the data**: the `category` field of flashtap's `catalogue.json` has five values over 902 pictures (276, 226, 172, 141 and 87), which is the Noto emoji set's own grouping. No sorter was run: this is the catalogue's grouping renamed, not a facet found by comparing items.
-- **Known weakness**: `travel` mixes places, vehicles, weather and sky, because Noto does. A finer split (place, vehicle, weather) is the first thing a round should test.
+- **Set A (superseded 2026-12-20)**: the `category` field of flashtap's `catalogue.json`, five values over 902 pictures, which is the Noto emoji set's own grouping (`living-thing`, `food`, `travel`, `object`, `activity`). Known weakness: `travel` mixed places, vehicles, weather and sky, and `object` mixed tools, clothes and furniture.
+- **Set B (proposed)**: the split that weakness called for, found by two drafting families (Claude and Gemini) labelling all 902 names against the eleven definitions: they agreed on 864 of 902 (96%); the drafting agent decided the other 38 (`rounds/stage2-round-1/build.py`). A fresh sample of 66 names (six per value) was then labelled by three model families with Fleiss' kappa 0.98 (`rounds/stage2-round-1/results.md`).
 
-## Set A (proposed): subject-group
+## Set B (proposed): subject-group
 
 ### Subject group (`subject-group`)
 
 - **Question**: which broad kind of thing does the picture show?
 - **Principle**: the thing the picture is of, not what it is used for in a lesson.
 - **Kind**: property
-- **Values**: `living-thing`, `food`, `travel`, `object`, `activity`
-- **Order**: from the living world outward to what people make and do: living things, what is eaten, where people go, what they use, what they do. It is not the catalogue's order or the count order.
-- **Unsorted**: none yet.
-- **Agreement**: no round yet.
-- **Value notes** (catalogue count in brackets): `living-thing` (172), `food` (141), `travel` (226), `object` (276), `activity` (87).
+- **Values**: `animal`, `plant`, `sky-weather`, `food`, `place`, `vehicle`, `clothing`, `tool-device`, `household-office`, `play-celebration`, `time`
+- **Order**: from the living world outward to the made world: animals, plants, the sky, what is eaten, where people go, how they travel, what they wear, what they use, what is in a home or office, what they play and celebrate with, and the hours of the day. It is not the catalogue's order or the count order.
+- **Unsorted**: none yet (one answer of three in the round, `p49`, was Unsorted).
+- **Agreement**: Fleiss' kappa 0.98 across three families on 66 fresh items (`rounds/stage2-round-1`); the T7 check (at most 3 Unsorted) and T9 name tests are not yet run for the new labels.
+- **Value notes** (counts over the 902 pictures): `animal` (135), `plant` (33), `sky-weather` (60), `food` (139), `place` (60), `vehicle` (64), `clothing` (52), `tool-device` (124), `household-office` (119), `play-celebration` (88), `time` (28).
+- **Known weak edge**: `tool-device` against `household-office` (the largest source of disagreement between the drafting families: rulers, toolboxes, videocassettes).

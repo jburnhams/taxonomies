@@ -1,0 +1,1 @@
+A category for illustrations of handheld implements and mechanical or electronic equipment, such as hammers, wrenches, scissors, phones, or gadgets. It likely covers pictures of man-made objects used to perform a task, as opposed to animals, plants, or scenery.
