@@ -508,14 +508,14 @@ learning-research (private) at `d6e1959`.
 ### item template (`item-template`)
 
 - **Definition**: Item template is a recipe that makes many items of one kind from parameters and a seed.
-- **Scope**: Includes Flashtap's templates in rounds.py and evidence-centred design's task model. Excludes the screen behaviour shared by templates (`mechanic`).
+- **Scope**: Includes database-stored template definitions across learning apps (such as Flashtap's templates, originally in `rounds.py`) and evidence-centred design's task model. Excludes the screen behaviour shared by templates (`mechanic`), the code that executes it (`item-generator`) and any single immutable snapshot (`template-revision`).
 - **Aliases**: template, task model
 - **Example**: [learning-assessment-design.md](https://github.com/jburnhams/learning-research/blob/d6e1959/learning-assessment-design.md).
 - **Near miss**: A national test's item: one fixed item, not a recipe (`item`).
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: template in Flashtap; task model in mislevy-2003-ecd
-- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt). 2026-12-20 clarified scope (DB-backed templates across apps).
 
 ### item (`item`)
 
@@ -4373,3 +4373,99 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-14 (taxonomies#183): the lesson gives a detailed description of the diagram it wants
 - **History**: 2026-12-14 added as candidate (issue-183).
+
+### item generator (`item-generator`)
+
+- **Definition**: An item generator is a software module that builds an item from a template revision, its inputs and a seed, and verifies a learner's response.
+- **Scope**: Includes registered deterministic Python builders and answer checkers (such as pool pickers, clock setters and parametric maths family engines) referenced by name and version from an `item-template`. Excludes the declarative template data stored in the database (`template-revision`) and the reusable screen component (`mechanic`).
+- **Related**: `item-template`, `mechanic`
+- **Example**: A registered clock-setting generator that turns a target time into a prompt and verifies `{hours, minutes}` into a scored verdict.
+- **Near miss**: A database template row setting step labels and prompts: that is data (`template-revision`), not executable code.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-architecture agreed design 2026-12-20 ("code in code, data in templates").
+- **History**: 2026-12-20 added as candidate (learning-architecture phase 1).
+
+### template revision (`template-revision`)
+
+- **Definition**: A template revision is an immutable, versioned snapshot of an item template identified by its content hash.
+- **Scope**: Includes each saved draft, reviewed or live revision of an `item-template` stored for deterministic rebuild, audit and replay alongside pinned input snapshots. Excludes the mutable lifecycle pointer (`draft`, `reviewed`, `live`, `retired`) that chooses which version serves new rounds.
+- **Related**: `item-template`, `attempt`
+- **Example**: `matching` revision 5, pinned on every attempt answered while it was live so replay reproduces the exact round.
+- **Near miss**: An authoring branch or uncommitted file edit: it is not an immutable revision recorded with a content hash.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-architecture agreed design 2026-12-20 (immutable DB-backed templates).
+- **History**: 2026-12-20 added as candidate (learning-architecture phase 1).
+
+### template input (`template-input`)
+
+- **Definition**: A template input is a declared data reference that supplies words, pictures, audio sequences or procedural values to an item generator.
+- **Scope**: Includes bindings to taxonomy `word-list` tables, `pictures:picture` or `pictures:picture-spec` assets by descriptive name, phonics sequences and procedural spaces, pinned as snapshots at round generation. Excludes generator code (`item-generator`) and inline wording lines.
+- **Related**: `item-template`, `word-list`
+- **Example**: A binding selecting `picture-words` from `learning/wordlists/` paired with an illustration look from Etch.
+- **Near miss**: A hardcoded word array buried inside a Python builder: it is not a declared, snapshot-pinned input binding.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-architecture agreed design 2026-12-20.
+- **History**: 2026-12-20 added as candidate (learning-architecture phase 1).
+
+### word list (`word-list`)
+
+- **Definition**: A word list is a product-neutral controlled table of words with lexical attributes, aliases and confusable pairs.
+- **Scope**: Includes tabular lists maintained under `domains/learning/wordlists/` (such as `picture-words.csv`) governed by uniqueness rules and `term-request` disputes. Excludes curriculum or programme provenance (kept in `learning-research`), example sentences, audio recordings and picture SVG files (`pictures:picture`).
+- **Related**: `template-input`
+- **Example**: `domains/learning/wordlists/picture-words.csv`, holding preferred word, aliases, category, symmetric confusables, plural, article, general tier and descriptive picture reference.
+- **Near miss**: A phonics programme's phase sequence or spelling appendix: that is curriculum provenance, not a product-neutral word list.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-architecture agreed design 2026-12-20 (superseding `domains/flashtap-words`).
+- **History**: 2026-12-20 added as candidate (learning-architecture phase 1).
+
+### scaffolding stage (`scaffolding-stage`)
+
+- **Definition**: A scaffolding stage is a support level on a difficulty step indicating whether a learner watches a worked example, receives aids, answers independently or tackles a stretch.
+- **Scope**: Covers `worked-example`, `supported`, `independent` and `stretch` so supported turns are logged separately from independent mastery evidence. Excludes numerical difficulty levers such as number range or choice count (`difficulty-step`) and curriculum bands (`progression-level`).
+- **Related**: `difficulty-step`, `transfer-form`
+- **Example**: Marking step 0 of a round as `supported` with hover audio enabled and step 2 as `independent` with cues removed.
+- **Near miss**: A progression band such as `L0.3`: that places a skill on the curriculum graph, not how much support a round gives.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-research `exercises/difficulty.md` three-stage progression and learning-architecture agreed design 2026-12-20.
+- **History**: 2026-12-20 added as candidate (learning-architecture phase 1).
+
+### template role (`template-role`)
+
+- **Definition**: A template role is a scheduling assignment marking whether an item template serves practice, transfer, placement or diagnostic probing.
+- **Scope**: Covers `practice`, `transfer`, `placement` and `diagnostic` so held-out checks stay separate from normal practice pools and transfer links remain explicit N:M mappings. Excludes the learner's state (`learner-state`) and the task's `pedagogical-purpose` facet.
+- **Related**: `item-template`, `probe`, `transfer-form`
+- **Example**: Marking a second representation template as `transfer` for a skill so the scheduler holds it out until mastery evidence warrants a check.
+- **Near miss**: An exercise's `pedagogical-purpose`: that describes why a curriculum blueprint exists across apps, not how one template is scheduled.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: learning-architecture agreed design 2026-12-20.
+- **History**: 2026-12-20 added as candidate (learning-architecture phase 1).
+
+### template overlay (`template-overlay`)
+
+- **Definition**: A template overlay is a content unit such as a story or spoken lesson combined with an item template to supply scripts, pictures, skills and eligible mechanics.
+- **Scope**: Reserved seam letting one reusable round template operate over many `read-aloud-text` units (`story` or `spoken-lesson`) without cloning one template mode per skill. Excludes standalone fixed-skill templates (`item-template`).
+- **Related**: `item-template`, `read-aloud-text`, `story`, `spoken-lesson`
+- **Example**: Combining a spoken science lesson about plant parts with a reusable `detail` template so the lesson supplies narration, diagram and target skill.
+- **Near miss**: Cloning a separate `lesson_detail_<skill>` mode for every lesson skill: that duplicates the template instead of overlaying content onto it.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-architecture agreed design 2026-12-20 (deferred seam for stories and lessons).
+- **History**: 2026-12-20 added as candidate (learning-architecture phase 1).
+
+### parametric manipulative (`parametric-manipulative`)
+
+- **Definition**: A parametric manipulative is a representation rendered dynamically from structured numeric or state parameters rather than stored as a fixed drawing.
+- **Scope**: Includes interactive or drawn UI widgets such as clocks, ten-frames, fraction shapes, number lines, bar models, base-ten blocks, grids and step sequencers built in `strata-react` (which may embed `pictures:picture` illustrations in sub-slots). Excludes static or spec-authored illustrations, diagrams and maps stored as SVGs (`pictures:picture`).
+- **Broader**: `representation`
+- **Example**: A ten-frame widget rendered for `count = 7` or an interactive analogue clock snapped to 15-minute steps.
+- **Near miss**: An SVG diagram of plant parts or a UK countries map: its artwork and hit-regions are fixed in `strata-etch`, so it is a `pictures:picture`, not a parametric manipulative.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-architecture agreed design 2026-12-20 (three-way visual boundary).
+- **History**: 2026-12-20 added as candidate (learning-architecture phase 1).

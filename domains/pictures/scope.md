@@ -22,6 +22,10 @@
 
 The method wants a sample, a facet chosen by Jonathan and rounds with independent raters before entries are approved. The catalogue names are already unique in English (`bat` is the animal, `computer mouse` is the device), so most concepts need no decision. The first batch is therefore the words the design uses and the names that clearly need one.
 
+## Illustrations, diagrams and maps
+
+Etch owns **all non-parametric pictures** across apps: concept illustrations use plain descriptive names (`cow`, `bat (animal)`), while complex spec-backed assets carry an explicit prefix (`map:uk-countries`, `diagram:plant-parts`, and reserved `scene:...`) because they carry a structured `picture-spec` and optional normalised `picture-region` hit-areas beyond a single noun. Dynamic widgets drawn from numeric or state parameters live in `strata-react` (`learning:parametric-manipulative`), not here.
+
 ## Competency questions (stage 1)
 
 1. Which broad kind of thing does a concept show: a living thing, a food, a place or vehicle, an object or an activity?

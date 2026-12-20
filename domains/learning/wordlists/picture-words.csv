@@ -1,0 +1,193 @@
+id,word,aliases,category,related_confusables,differs,plural,article,colour,shape,ipa,syllables,tier,picture_ref,status
+sheep,sheep,,animal,,,sheep,,,,,,0,ewe,approved
+cow,cow,,animal,,,,,,,,,0,cow,approved
+pig,pig,,animal,,,,,,,,,0,pig,approved
+horse,horse,,animal,,,,,,,,,0,horse,approved
+chicken,chicken,rooster,animal,,,,,,,,,0,rooster,approved
+dog,dog,,animal,,,,,,,,,0,dog,approved
+cat,cat,,animal,,,,,,,,,0,cat,approved
+duck,duck,,animal,,,,,,,,,0,duck,approved
+lion,lion,,animal,,,,,,,,,0,lion,approved
+tiger,tiger,,animal,,,,,,,,,0,tiger,approved
+elephant,elephant,,animal,,,,,,,,,0,elephant,approved
+monkey,monkey,,animal,,,,,,,,,0,monkey,approved
+apple,apple,,food,,,,,,,,,0,red apple,approved
+banana,banana,,food,,,,,,,,,0,banana,approved
+grapes,grapes,,food,,,grapes,some,,,,,0,grapes,approved
+watermelon,watermelon,,food,,,,,,,,,0,watermelon,approved
+carrot,carrot,,food,,,,,,,,,0,carrot,approved
+corn,corn,,food,,,corn cobs,some,,,,,0,ear of corn,approved
+pepper,pepper,chilli,food,,,,,,,,,0,hot pepper,approved
+cheese,cheese,,food,,,cheeses,some,,,,,0,cheese wedge,approved
+car,car,,vehicle,,,,,,,,,0,automobile,approved
+taxi,taxi,,vehicle,,,,,,,,,0,taxi,approved
+bus,bus,,vehicle,,,buses,,,,,,0,bus,approved
+police,police car,,vehicle,,,,,,,,,0,police car,approved
+ambulance,ambulance,,vehicle,,,,,,,,,0,ambulance,approved
+fire,fire engine,,vehicle,,,,,,,,,0,fire engine,approved
+bicycle,bicycle,,vehicle,,,,,,,,,0,bicycle,approved
+aeroplane,aeroplane,,vehicle,,,,,,,,,0,airplane,approved
+rocket,rocket,,vehicle,,,,,,,,,0,rocket,approved
+red-circle,red circle,,shape,,,,,red,circle,,,0,red circle,approved
+blue-circle,blue circle,,shape,,,,,blue,circle,,,0,blue circle,approved
+green-circle,green circle,,shape,,,,,green,circle,,,0,green circle,approved
+yellow-circle,yellow circle,,shape,,,,,yellow,circle,,,0,yellow circle,approved
+red-square,red square,,shape,,,,,red,square,,,0,red square,approved
+blue-square,blue square,,shape,,,,,blue,square,,,0,blue square,approved
+green-square,green square,,shape,,,,,green,square,,,0,green square,approved
+orange-square,orange square,,shape,,,,,orange,square,,,0,orange square,approved
+white-square,white square,,shape,,,,,white,square,,,0,white square,approved
+black-square,black square,,shape,,,,,black,square,,,0,black square,approved
+orange-diamond,orange diamond,,shape,,,,,orange,diamond,,,0,orange diamond,approved
+sun,sun,,everyday-thing,,,,,,,,,0,sun,approved
+hat,hat,,everyday-thing,,,,,,,,,0,top hat,approved
+pen,pen,,everyday-thing,,,,,,,,,0,pen (writing),approved
+bed,bed,,everyday-thing,,,,,,,,,0,bed,approved
+map,map,,everyday-thing,,,,,,,,,0,world map,approved
+cap,cap,,everyday-thing,,,,,,,,,0,billed cap,approved
+bat,bat,,animal,,,,,,,,,0,bat (animal),approved
+rat,rat,,animal,mouse,"the larger rodent, with a long bare tail",,,,,,,0,rat,approved
+ten,ten,,everyday-thing,,,,,,,,,0,keycap 10,approved
+nut,nut,peanut,food,,,,,,,,,0,peanuts,approved
+sock,sock,,everyday-thing,,,,,,,,,0,socks,approved
+bell,bell,,everyday-thing,,,,,,,,,0,bell,approved
+log,log,,everyday-thing,,,,,,,,,0,wood,approved
+fox,fox,,animal,,,foxes,,,,,,0,fox,approved
+box,box,,everyday-thing,,,boxes,,,,,,0,package,approved
+web,web,,everyday-thing,,,,,,,,,0,spider web,approved
+van,van,,vehicle,,,,,,,,,0,minibus,approved
+fish,fish,,animal,,,fish,,,,,,0,fish,approved
+ship,ship,,vehicle,boat,"a large vessel for many people or goods, shown as a liner",,,,,,,0,ship,approved
+chips,chips,,food,,,chips,some,,,,,0,french fries,approved
+ring,ring,,everyday-thing,,,,,,,,,0,ring (jewellery),approved
+moon,moon,,everyday-thing,,,,,,,,,0,crescent moon,approved
+book,book,,everyday-thing,,,,,,,,,0,open book,approved
+tree,tree,,everyday-thing,,,,,,,,,0,deciduous tree,approved
+bee,bee,,animal,,,,,,,,,0,honeybee,approved
+rain,rain,,everyday-thing,,,rain,some,,,,,0,cloud with rain,approved
+star,star,,everyday-thing,,,,,,,,,0,star (sky),approved
+coin,coin,,everyday-thing,,,,,,,,,0,coin,approved
+light,light,,everyday-thing,,,,,,,,,0,light bulb,approved
+boat,boat,,vehicle,ship,"a small vessel for a few people, shown as a sailboat",,,,,,,0,sailboat,approved
+fork,fork,,everyday-thing,,,,,,,,,0,fork and knife,approved
+bear,bear,,animal,,,,,,,,,1,bear,approved
+frog,frog,,animal,,,,,,,,,1,frog,approved
+snake,snake,,animal,,,,,,,,,1,snake,approved
+spider,spider,,animal,,,,,,,,,1,spider,approved
+mouse,mouse,,animal,rat,"the smaller rodent, with round ears and a thin tail",mice,,,,,,1,mouse (animal),approved
+rabbit,rabbit,,animal,,,,,,,,,1,rabbit,approved
+donkey,donkey,,animal,,,,,,,,,1,donkey,approved
+wolf,wolf,,animal,,,wolves,,,,,,1,wolf,approved
+panda,panda,,animal,,,,,,,,,1,panda,approved
+parrot,parrot,,animal,,,,,,,,,1,parrot,approved
+lizard,lizard,,animal,,,,,,,,,1,lizard,approved
+leopard,leopard,,animal,,,,,,,,,1,leopard,approved
+lobster,lobster,,animal,,,lobsters,,,,,,1,lobster,approved
+goat,goat,,animal,,,,,,,,,2,goat,approved
+owl,owl,,animal,,,,,,,,,2,owl,approved
+zebra,zebra,,animal,,,,,,,,,2,zebra,approved
+camel,camel,,animal,,,,,,,,,2,camel,approved
+snail,snail,,animal,,,,,,,,,2,snail,approved
+crab,crab,,animal,,,,,,,,,2,crab,approved
+chick,chick,,animal,,,,,,,,,2,front-facing baby chick,approved
+crocodile,crocodile,,animal,,,,,,,,,3,crocodile,approved
+dolphin,dolphin,,animal,,,,,,,,,3,dolphin,approved
+badger,badger,,animal,,,,,,,,,3,badger,approved
+turkey,turkey,,animal,,,,,,,,,3,turkey (bird),approved
+worm,worm,,animal,,,,,,,,,3,worm,approved
+deer,deer,,animal,,,deer,,,,,,3,deer,approved
+ant,ant,,animal,,,,,,,,,3,ant,approved
+coat,coat,,clothing-item,,,,,,,,,1,coat,approved
+shoe,shoe,,clothing-item,,,shoes,,,,,,1,man’s shoe,approved
+boot,boot,,clothing-item,,,,,,,,,2,woman’s boot,approved
+scarf,scarf,,clothing-item,,,scarves,,,,,,2,scarf,approved
+shorts,shorts,,clothing-item,,,shorts,some,,,,,2,shorts,approved
+dress,dress,,clothing-item,,,dresses,,,,,,1,dress,approved
+shirt,shirt,,clothing-item,,,shirts,,,,,,3,t-shirt,approved
+bread,bread,,food,,,bread,some,,,,,1,bread,approved
+egg,egg,,food,,,,,,,,,1,egg,approved
+cake,cake,,food,,,,,,,,,1,shortcake,approved
+milk,milk,,food,,,milk,some,,,,,1,glass of milk,approved
+pie,pie,,food,,,,,,,,,1,pie,approved
+lemon,lemon,,food,,,,,,,,,2,lemon,approved
+sandwich,sandwich,,food,,,sandwiches,,,,,,2,sandwich,approved
+butter,butter,,food,,,butter,some,,,,,2,butter,approved
+pear,pear,,food,,,,,,,,,3,pear,approved
+bagel,bagel,,food,,,bagels,,,,,,3,bagel,approved
+honey,honey,,food,,,honey,some,,,,,3,honey pot,approved
+chair,chair,,home-item,,,,,,,,,1,chair,approved
+door,door,,home-item,,,,,,,,,1,door,approved
+window,window,,home-item,,,,,,,,,1,window (building),approved
+bucket,bucket,,home-item,,,,,,,,,1,bucket,approved
+basket,basket,,home-item,,,,,,,,,1,basket,approved
+candle,candle,,home-item,,,,,,,,,1,candle,approved
+mirror,mirror,,home-item,,,,,,,,,1,mirror,approved
+soap,soap,,home-item,,,soap,some,,,,,1,soap,approved
+telephone,telephone,,home-item,,,,,,,,,1,telephone,approved
+laptop,laptop,,home-item,,,,,,,,,1,laptop,approved
+camera,camera,,home-item,,,,,,,,,1,camera,approved
+key,key,,home-item,,,,,,,,,1,key (lock),approved
+broom,broom,,home-item,,,,,,,,,1,broom,approved
+hook,hook,,home-item,,,,,,,,,1,hook,approved
+spoon,spoon,,home-item,,,,,,,,,1,spoon,approved
+bowl,bowl,,home-item,,,,,,,,,1,bowl with spoon,approved
+clock,clock,,home-item,,,,,,,,,1,alarm clock,approved
+umbrella,umbrella,,home-item,,,,,,,,,1,umbrella,approved
+jar,jar,,home-item,,,jars,,,,,,2,jar,approved
+ladder,ladder,,home-item,,,,,,,,,2,ladder,approved
+hammer,hammer,,home-item,,,hammers,,,,,,2,hammer,approved
+television,television,,home-item,,,,,,,,,1,television,approved
+bottle,bottle,,home-item,,,,,,,,,1,bottle with popping cork,approved
+scissors,scissors,,home-item,,,scissors,some,,,,,2,scissors,approved
+leaf,leaf,,nature-item,,,leaves,,,,,,1,fallen leaf,approved
+nest,nest,,nature-item,,,,,,,,,1,empty nest,approved
+rock,rock,,nature-item,,,,,,,,,1,rock,approved
+sunset,sunset,,nature-item,,,,,,,,,1,sunset,approved
+flower,flower,,nature-item,,,,,,,,,1,white flower,approved
+fog,fog,,nature-item,,,fog,some,,,,,1,fog,approved
+shell,shell,,nature-item,,,,,,,,,2,spiral shell,approved
+feather,feather,,nature-item,,,,,,,,,3,feather,approved
+weather,weather,,nature-item,,,weather,some,,,,,3,sun behind cloud,approved
+sloth,sloth,,animal,,,,,,,,,2,sloth,approved
+tooth,tooth,,home-item,,,teeth,,,,,,2,tooth,approved
+thumb,thumb,,home-item,,,,,,,,,2,thumbs up,approved
+thread,thread,,home-item,,,thread,some,,,,,2,thread,approved
+mother,mother,,home-item,,,,,,,,,3,woman,approved
+father,father,,home-item,,,,,,,,,3,man,approved
+brother,brother,,home-item,,,,,,,,,3,boy,approved
+cloud,cloud,,nature-item,,,,,,,,,3,cloud,approved
+rainbow,rainbow,,nature-item,,,,,,,,,3,rainbow,approved
+mountain,mountain,,nature-item,,,,,,,,,3,mountain,approved
+cactus,cactus,,nature-item,,,cacti,,,,,,3,cactus,approved
+desert,desert,,nature-item,,,,,,,,,3,desert (landscape),approved
+house,house,,place,,,,,,,,,1,house,approved
+school,school,,place,,,,,,,,,1,school,approved
+hospital,hospital,,place,,,,,,,,,1,hospital,approved
+bank,bank,,place,,,,,,,,,1,bank (building),approved
+bridge,bridge,,place,,,,,,,,,1,bridge at night,approved
+station,station,,place,,,,,,,,,1,station,approved
+hut,hut,,place,,,,,,,,,1,hut,approved
+church,church,,place,,,churches,,,,,,2,church,approved
+tent,tent,,place,,,,,,,,,2,tent,approved
+castle,castle,,place,,,,,,,,,3,castle,approved
+kite,kite,,play-item,,,,,,,,,1,kite (toy),approved
+drum,drum,,play-item,,,,,,,,,1,drum,approved
+trumpet,trumpet,,play-item,,,,,,,,,1,trumpet,approved
+crown,crown,,play-item,,,,,,,,,1,crown,approved
+pencil,pencil,,play-item,,,,,,,,,1,pencil,approved
+teddy,teddy,,play-item,,,,,,,,,1,teddy bear,approved
+ball,ball,,play-item,,,,,,,,,1,soccer ball,approved
+flute,flute,,play-item,,,,,,,,,3,flute (instrument),approved
+ribbon,ribbon,,play-item,,,,,,,,,3,ribbon,approved
+crayon,crayon,,play-item,,,,,,,,,3,crayon,approved
+envelope,envelope,,play-item,,,,,,,,,3,envelope,approved
+train,train,,vehicle,,,,,,,,,1,train,approved
+truck,truck,,vehicle,,,,,,,,,2,articulated lorry,approved
+hamster,hamster,,animal,,,,,,,,,2,hamster,approved
+scooter,scooter,,vehicle,,,,,,,,,2,kick scooter,approved
+chipmunk,chipmunk,,animal,,,,,,,,,2,chipmunk,approved
+shrimp,shrimp,,animal,,,,,,,,,2,shrimp,approved
+tractor,tractor,,vehicle,,,,,,,,,2,tractor,approved
+handbag,handbag,,clothing-item,,,,,,,,,2,handbag,approved
+printer,printer,,home-item,,,,,,,,,2,printer,approved
+ticket,ticket,,play-item,,,,,,,,,2,ticket,approved

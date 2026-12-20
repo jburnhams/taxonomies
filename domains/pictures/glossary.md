@@ -220,3 +220,27 @@ has been run. Examples link to flashtap `cbc683c` and strata-etch `2aed94b`.
 - **Status**: candidate
 - **Warrant**: flashtap catalogue.json `noto:bank`; a name with more than one common sense (design.md §4 step 1b).
 - **History**: 2026-12-20 added (stage 1 started; Jonathan chose to start the domain).
+
+### picture spec (`picture-spec`)
+
+- **Definition**: A picture spec is a look-independent structured brief describing the elements, layout relations, labels, constraints and alt text of a complex diagram, map or scene.
+- **Scope**: Used in Etch for prefixed non-parametric assets (`map:`, `diagram:`, reserved `scene:`) drawn and checked through `strata-agent`. Excludes plain single-concept illustrations that need no layout brief (`concept`) and visual styling rules (`look`).
+- **Related**: `picture`, `concept`, `look`
+- **Example**: A brief for `diagram:plant-parts` listing root, stem, leaf and flower elements, labels, forbidden text and alt description.
+- **Near miss**: A `learning:diagram-brief` inside a lesson draft: that is the lesson's request before Etch stores its own versioned picture spec.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-architecture agreed design 2026-12-20 (`strata-etch` contract for diagrams and maps).
+- **History**: 2026-12-20 added as candidate (learning-architecture phase 1).
+
+### picture region (`picture-region`)
+
+- **Definition**: A picture region is a named interactive area defined in normalised coordinates on a picture so tapping or labelling stays aligned with the drawing.
+- **Scope**: Covers `polygon`, `rect` and `circle` outlines stored with a `picture` (coordinates `0` to `1` across and down) for maps and labelled diagrams rendered by `Hotspots`. Excludes decorative shapes inside the SVG artwork itself.
+- **Related**: `picture`, `picture-spec`
+- **Example**: The polygon outline labelled `Wales` stored alongside `map:uk-countries` in Etch.
+- **Near miss**: A polygon hard-coded inside a consumer app's content pack: that splits hit-testing geometry away from its SVG master.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: learning-architecture agreed design 2026-12-20 (`strata-etch` contract for diagrams and maps).
+- **History**: 2026-12-20 added as candidate (learning-architecture phase 1).

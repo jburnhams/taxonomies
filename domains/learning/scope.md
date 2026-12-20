@@ -21,8 +21,10 @@ domains are.
 - **Context**: [`jburnhams/learning-research`](https://github.com/jburnhams/learning-research) (private): the
   agenda, the topic docs at the root (`curriculum-*.md`, `learning-*.md`), the designs in `design/`, and the
   READMEs of the source folders (`curricula/`, `guidance/`, `reviews/`, `papers/`, `specs/`, `repos/`). Also
-  read by [`jburnhams/flashtap`](https://github.com/jburnhams/flashtap) (public), whose content packs and
-  engine use the same words. Short context name: `learning`.
+  read by [`jburnhams/flashtap`](https://github.com/jburnhams/flashtap) (public) and future learning apps,
+  whose content, templates and engines use the same words. Product-neutral controlled word lists live under
+  [`wordlists/`](./wordlists/README.md) (superseding the separate `domains/flashtap-words/` draft). Short
+  context name: `learning`.
 - **Purpose**: to name the concepts of early learning and adaptive learning once, and sort every source and
   finding the repo holds by the questions a research pass or a Flashtap design asks of it: which part of the
   work it is about, which subject, and what kind of evidence it is.
@@ -106,6 +108,7 @@ Answered from `facets.md` and `glossary.md` alone (T10).
 - **agents**: language model, eval, benchmark (when research uses models to write content or judge it).
 - **voice**: Flashtap's spoken lines are made by the same voice service; possible shared words: recording,
   clip.
+- **pictures** (`domains/pictures/`): Etch owns illustrations, diagrams and maps referenced by `template-input` and `word-list` rows; parametric widgets stay in `strata-react` (`parametric-manipulative`). See [`map.md`](./map.md).
 
 ## Ending conditions (each stage)
 

@@ -4,6 +4,10 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-20
 
+**Learning architecture phase 1: template concepts, product-neutral word lists, and Etch diagram/map terms (branch `claude/learning-architecture-phase1`).** Nothing breaking.
+- `domains/learning/`: added 8 `candidate` terms (`item-generator`, `template-revision`, `template-input`, `word-list`, `scaffolding-stage`, `template-role`, `template-overlay`, `parametric-manipulative`), clarified `item-template` scope, added `wordlists/README.md` + `wordlists/picture-words.csv` (192 words, superseding `domains/flashtap-words/`), updated `scope.md` and `map.md`.
+- `domains/pictures/`: documented prefixed `map:`/`diagram:` complex specs in `scope.md`, appended `candidate` terms `picture-spec` and `picture-region` in `glossary.md`, added `learning` `relatedMatch` links in `map.md`.
+
 **New domain `pictures` for the Etch app (branch `claude/project-thread-88mw7a`).** Jonathan chose to start a pictures domain (strata-etch design Q4), seeded from flashtap's words. Nothing breaking.
 - `domains/pictures/` **new**: `scope.md`, `facets.md` (one proposed facet, `subject-group`), `glossary.md` (16 `candidate` terms: the design's five words, the catalogue's five subject groups, six concepts with more than one sense), `requests.md`, `changelog.md`. `tools/check_domain.py` is clean; no rounds have been run.
 - `.github/ISSUE_TEMPLATE/term-request.yml`: `pictures` added to the domain options.

@@ -1,5 +1,12 @@
 # Pictures taxonomy: changelog
 
+## 2026-12-20 (learning architecture phase 1)
+
+**Diagrams, maps and cross-links to `learning` (branch `claude/learning-architecture-phase1`).** Implements the agreed Etch ownership contract (`docs` repo `tech/code/learning-architecture/`). Nothing breaking.
+- `scope.md`: noted that Etch owns all non-parametric pictures, using plain descriptive names for illustrations and explicit prefixes (`map:`, `diagram:`, reserved `scene:`) for complex spec-backed assets.
+- `glossary.md`: appended `candidate` terms `picture-spec` and `picture-region` at the end of the file (clean rebase over `origin/pictures-first-round`).
+- `map.md`: added `relatedMatch` links to `learning:representation`, `learning:parametric-manipulative`, `learning:diagram-brief` and `learning:word-list`.
+
 ## 2026-12-20
 
 **Domain started: scope, one facet and a first batch of 16 candidate entries (branch `claude/project-thread-88mw7a`).** Jonathan chose to start a `pictures` domain (Etch design Q4: a scope note and a first batch seeded from flashtap's words).
