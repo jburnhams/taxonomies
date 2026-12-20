@@ -2,6 +2,8 @@
 
 **In one line**: flashtap's five picture groups were split into eleven `subject-group` values, all 902 concepts were labelled by two model families (96% agreement before any decision), and a fresh sample of 66 names was labelled by three families with Fleiss' kappa 0.94; nine of the eleven labels read clearly to two fresh readers, two need a better name.
 
+> **Update 2026-12-20, same day**: `household-office` and `play-celebration` were split in [`stage2-round-2`](../stage2-round-2/results.md) (Jonathan's request); the sixteen-value result is there. This report is left as the record of round 1.
+
 ## What was done
 
 1. **Draft** (2026-12-20): the 902 concept names (read from the live Etch database after `etch import flashtap`; `../../concepts-snapshot.csv`) went in batches of 150 to two model families, Claude (`claude-sonnet-5-5` through the Claude CLI) and Gemini (`gemini-3.8-flash` through the API), each asked for a subject group, another common sense of the name and any other listed name that is the same thing. The two agreed on 864 of 902 groups; the drafting agent decided the other 38 (`build.py`, `ADJ`).

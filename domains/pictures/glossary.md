@@ -1,7 +1,7 @@
 # Pictures taxonomy: glossary
 
 **In one line**: one entry per concept in the Etch design, with the word to use, a definition, an example and a near
-miss: five words of the design, the eleven subject groups that split flashtap's five, and thirty concepts whose names have
+miss: five words of the design, the sixteen subject groups that split flashtap's five, and thirty concepts whose names have
 more than one sense.
 
 **In plain words**: Etch gives every picture a concept and asks callers for pictures by name. This file fixes the
@@ -16,7 +16,7 @@ that is not obvious). Everything is `candidate` until stage 1 passes its rounds 
 
 1. **`subject group`, not "category"**: T3 refuses "category" as a label word (a claim word). "Category" is kept as an
    alias, since it is flashtap's field name.
-2. **Eleven subject groups replace flashtap's (Noto's) five** (stage 2, round 1): `animal`, `plant`, `sky-weather`, `food`, `place`, `vehicle`, `clothing`, `tool-device`, `household-office`, `play-celebration`, `time`. Two labels, `household-office` and `play-celebration`, read only partly clearly to fresh readers and are marked for a rename Jonathan can choose.
+2. **Sixteen subject groups replace flashtap's (Noto's) five** (stage 2, rounds 1 and 2): `animal`, `plant`, `sky-weather`, `food`, `place`, `vehicle`, `clothing`, `tool-device`, `home`, `office`, `money`, `sport`, `toy-game`, `award`, `party-festival`, `time`. Round 1 had `household-office` and `play-celebration`; Jonathan asked for them to be split (home is not office, toys are not medals).
 3. **A concept entry exists only where a name has more than one sense**, so there are thirty, not 902. The full list of 902 is `concepts.csv`.
 
 ## Core terms
@@ -74,7 +74,7 @@ that is not obvious). Everything is `candidate` until stage 1 passes its rounds 
 ### subject group (`subject-group`)
 
 - **Definition**: A subject group is a sorting question for a concept: which broad kind of thing does the picture show.
-- **Scope**: Facet. Eleven values, a split of the five groups of the Noto emoji set that flashtap's catalogue uses. Excludes tags, which are free words.
+- **Scope**: Facet. Sixteen values, a split of the five groups of the Noto emoji set that flashtap's catalogue uses. Excludes tags, which are free words.
 - **Aliases**: category
 - **Example**: [catalogue.json: category field](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
 - **Near miss**: A look: a group says what is shown, a look says how it is drawn.
@@ -88,7 +88,7 @@ that is not obvious). Everything is `candidate` until stage 1 passes its rounds 
 ### animal (`animal`)
 
 - **Definition**: An animal is a subject group of concepts that are creatures.
-- **Scope**: Includes mammals, birds, fish, insects, reptiles and imagined animals such as a dragon, with their faces and paw prints. Excludes the meat or eggs of an animal (`food`) and a toy copy of one (`play-celebration`). (135 of 902 pictures)
+- **Scope**: Includes mammals, birds, fish, insects, reptiles and imagined animals such as a dragon, with their faces and paw prints. Excludes the meat or eggs of an animal (`food`) and a toy copy of one (`toy-game`). (135 of 902 pictures)
 - **Example**: [catalogue.json: cow](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
 - **Near miss**: A roast chicken: it is `food`.
 - **Kind**: property
@@ -100,7 +100,7 @@ that is not obvious). Everything is `candidate` until stage 1 passes its rounds 
 ### plant (`plant`)
 
 - **Definition**: A plant is a subject group of concepts that are plants or parts of plants.
-- **Scope**: Includes trees, flowers, leaves, mushrooms and coral. Excludes a fruit or vegetable meant to be eaten (`food`) and a christmas tree used as a decoration (`play-celebration`). (33 of 902 pictures)
+- **Scope**: Includes trees, flowers, leaves, mushrooms and coral. Excludes a fruit or vegetable meant to be eaten (`food`) and a christmas tree used as a decoration (`party-festival`). (33 of 902 pictures)
 - **Example**: [catalogue.json: sunflower](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
 - **Near miss**: An apple: it is `food`.
 - **Kind**: property
@@ -112,7 +112,7 @@ that is not obvious). Everything is `candidate` until stage 1 passes its rounds 
 ### sky weather (`sky-weather`)
 
 - **Definition**: Sky weather is a subject group of concepts that are the sky, the weather or a natural element.
-- **Scope**: Includes the sun, moon phases, stars, clouds, rain, snow, fire, water and mountains. Excludes a place built by people (`place`) and an umbrella (`household-office`). (60 of 902 pictures)
+- **Scope**: Includes the sun, moon phases, stars, clouds, rain, snow, fire, water and mountains. Excludes a place built by people (`place`) and an umbrella (`home`). (60 of 902 pictures)
 - **Example**: [catalogue.json: rainbow](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
 - **Near miss**: A weather vane on a roof: a `tool-device`.
 - **Kind**: property
@@ -124,7 +124,7 @@ that is not obvious). Everything is `candidate` until stage 1 passes its rounds 
 ### food (`food`)
 
 - **Definition**: Food is a subject group of concepts that are things people eat or drink, or the dishes used to serve them.
-- **Scope**: Includes fruit, vegetables, meals, sweets, drinks, plates and chopsticks. Excludes the plant it grows on (`plant`) and a jar or bottle that only holds it (`household-office`). (139 of 902 pictures)
+- **Scope**: Includes fruit, vegetables, meals, sweets, drinks, plates and chopsticks. Excludes the plant it grows on (`plant`) and a jar or bottle that only holds it (`home`). (139 of 902 pictures)
 - **Example**: [catalogue.json: pizza](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
 - **Near miss**: An apple tree: it is a `plant`.
 - **Kind**: property
@@ -160,9 +160,9 @@ that is not obvious). Everything is `candidate` until stage 1 passes its rounds 
 ### clothing (`clothing`)
 
 - **Definition**: Clothing is a subject group of concepts that are worn on the body.
-- **Scope**: Includes shirts, shoes, hats, bags, jewellery and glasses. Excludes a tool kept in a pocket (`tool-device`). (52 of 902 pictures)
+- **Scope**: Includes shirts, shoes, hats, bags, jewellery and glasses. Excludes a tool kept in a pocket (`tool-device`). (54 of 902 pictures)
 - **Example**: [catalogue.json: shirt](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
-- **Near miss**: A suitcase: it is a `household-office` thing carried, not worn.
+- **Near miss**: A suitcase: it is a `home` thing carried, not worn.
 - **Kind**: property
 - **Facet**: `subject-group`
 - **Status**: candidate
@@ -172,45 +172,117 @@ that is not obvious). Everything is `candidate` until stage 1 passes its rounds 
 ### tool device (`tool-device`)
 
 - **Definition**: A tool device is a subject group of concepts that are tools, instruments or electronic devices.
-- **Scope**: Includes hammers, phones, laptops, cameras, microscopes, musical instruments, medical items and keys. Excludes furniture and stationery (`household-office`). (124 of 902 pictures)
+- **Scope**: Includes hammers, phones, laptops, cameras, microscopes, musical instruments, medical items and keys. Excludes furniture (`home`) and stationery (`office`). (127 of 902 pictures)
 - **Example**: [catalogue.json: hammer](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
-- **Near miss**: A desk: it is `household-office`.
+- **Near miss**: A desk: it is a `home` thing.
 - **Kind**: property
 - **Facet**: `subject-group`
 - **Status**: candidate
 - **Warrant**: round `stage2-round-1`: two drafting families agreed on 864 of the 902 labels and the drafting agent decided the rest; flashtap catalogue.json category field (objects (part)).
 - **History**: 2026-12-20 added (stage 2, round 1: the five catalogue groups split into eleven).
 
-### household office (`household-office`)
+### household item (`home`)
 
-- **Definition**: A household office is a subject group of concepts that are everyday things of a home or an office.
-- **Scope**: Includes furniture, books, stationery, mail, money, bath items and cleaning items. Excludes a tool or electronic device (`tool-device`) and a toy (`play-celebration`). (119 of 902 pictures)
+- **Definition**: A household item is a subject group of concepts that are everyday things of a house.
+- **Scope**: Includes furniture, beds, baths, toilets, cleaning and washing items, lamps, doors, windows, mirrors, wall clocks, candles and umbrellas. Excludes paper and stationery (`office`), money (`money`) and a tool or device (`tool-device`). (40 of 902 pictures)
+- **Example**: [catalogue.json: sofa](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
+- **Near miss**: A pencil: it is an `office` thing.
+- **Kind**: property
+- **Facet**: `subject-group`
+- **Status**: candidate
+- **Warrant**: round `stage2-round-2`: two drafting families agreed on 188 of the 207 labels of the split groups and the drafting agent decided the rest; flashtap catalogue.json category field.
+- **History**: 2026-12-20 added (stage 2, round 2: `household-office` split into `home`, `office` and `money`; `play-celebration` into `sport`, `toy-game`, `award` and `party-festival`, Jonathan's request).
+
+### office item (`office`)
+
+- **Definition**: An office item is a subject group of concepts that are paper and the things used with it.
+- **Scope**: Includes books, notebooks, pens and pencils, files, mail, envelopes, calendars, charts, labels, pins and clips. Excludes a laptop or phone (`tool-device`) and money (`money`). (61 of 902 pictures)
 - **Example**: [catalogue.json: closed book](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
-- **Near miss**: A laptop: it is a `tool-device`.
+- **Near miss**: A sofa: it is a `home` thing.
 - **Kind**: property
 - **Facet**: `subject-group`
 - **Status**: candidate
-- **Warrant**: round `stage2-round-1`: two drafting families agreed on 864 of the 902 labels and the drafting agent decided the rest; flashtap catalogue.json category field (objects (part)).
-- **History**: 2026-12-20 added (stage 2, round 1: the five catalogue groups split into eleven).
+- **Warrant**: round `stage2-round-2`: two drafting families agreed on 188 of the 207 labels of the split groups and the drafting agent decided the rest; flashtap catalogue.json category field.
+- **History**: 2026-12-20 added (stage 2, round 2: `household-office` split into `home`, `office` and `money`; `play-celebration` into `sport`, `toy-game`, `award` and `party-festival`, Jonathan's request).
 
-### play celebration (`play-celebration`)
+### money (`money`)
 
-- **Definition**: A play celebration is a subject group of concepts that are used for games, sport, parties and festivals.
-- **Scope**: Includes balls, medals, trophies, toys, playing cards, party items and festival decorations. Excludes a musical instrument (`tool-device`). (88 of 902 pictures)
+- **Definition**: Money is a subject group of concepts that are used to pay.
+- **Scope**: Includes coins, banknotes, payment cards and bags of money. Excludes the building where it is kept (`place`). (9 of 902 pictures)
+- **Example**: [catalogue.json: euro banknote](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
+- **Near miss**: A bank: it is a `place`.
+- **Kind**: property
+- **Facet**: `subject-group`
+- **Status**: candidate
+- **Warrant**: round `stage2-round-2`: two drafting families agreed on 188 of the 207 labels of the split groups and the drafting agent decided the rest; flashtap catalogue.json category field.
+- **History**: 2026-12-20 added (stage 2, round 2: `household-office` split into `home`, `office` and `money`; `play-celebration` into `sport`, `toy-game`, `award` and `party-festival`, Jonathan's request).
+
+### sport (`sport`)
+
+- **Definition**: Sport is a subject group of concepts that are gear for ball games, racket games, snow and ice, or exercise.
+- **Scope**: Includes balls, nets, rackets, skis, skates, gloves, weights and fishing and archery gear. Excludes a prize won at a sport (`award`) and a toy ball for play (`toy-game`). (29 of 902 pictures)
+- **Example**: [catalogue.json: soccer ball](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
+- **Near miss**: A trophy: it is an `award`.
+- **Kind**: property
+- **Facet**: `subject-group`
+- **Status**: candidate
+- **Warrant**: round `stage2-round-2`: two drafting families agreed on 188 of the 207 labels of the split groups and the drafting agent decided the rest; flashtap catalogue.json category field.
+- **History**: 2026-12-20 added (stage 2, round 2: `household-office` split into `home`, `office` and `money`; `play-celebration` into `sport`, `toy-game`, `award` and `party-festival`, Jonathan's request).
+
+### toy game (`toy-game`)
+
+- **Definition**: A toy game is a subject group of concepts that are toys, games or rides for play.
+- **Scope**: Includes dolls, teddy bears, playing cards, dice, puzzles, video games, kites, yo-yos, slides and carousels. Excludes the equipment of a sport (`sport`) and party items (`party-festival`). (27 of 902 pictures)
+- **Example**: [catalogue.json: teddy bear](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
+- **Near miss**: A football: it is `sport` equipment.
+- **Kind**: property
+- **Facet**: `subject-group`
+- **Status**: candidate
+- **Warrant**: round `stage2-round-2`: two drafting families agreed on 188 of the 207 labels of the split groups and the drafting agent decided the rest; flashtap catalogue.json category field.
+- **History**: 2026-12-20 added (stage 2, round 2: `household-office` split into `home`, `office` and `money`; `play-celebration` into `sport`, `toy-game`, `award` and `party-festival`, Jonathan's request).
+
+### award (`award`)
+
+- **Definition**: An award is a subject group of concepts that are prizes.
+- **Scope**: Includes medals, trophies, ribbons and rosettes. Excludes the sport or contest itself (`sport`). (10 of 902 pictures)
+- **Example**: [catalogue.json: trophy](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
+- **Near miss**: A football: it is `sport` equipment.
+- **Kind**: property
+- **Facet**: `subject-group`
+- **Status**: candidate
+- **Warrant**: round `stage2-round-2`: two drafting families agreed on 188 of the 207 labels of the split groups and the drafting agent decided the rest; flashtap catalogue.json category field.
+- **History**: 2026-12-20 added (stage 2, round 2: `household-office` split into `home`, `office` and `money`; `play-celebration` into `sport`, `toy-game`, `award` and `party-festival`, Jonathan's request).
+
+### party festival (`party-festival`)
+
+- **Definition**: A party festival is a subject group of concepts that belong to parties, festivals and ceremonies.
+- **Scope**: Includes balloons, fireworks, gifts, lanterns, decorations, tickets and a wedding. Excludes toys (`toy-game`) and prizes (`award`). (26 of 902 pictures)
 - **Example**: [catalogue.json: party popper](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
-- **Near miss**: A trumpet: it is a `tool-device`.
+- **Near miss**: A teddy bear: it is a `toy-game` item.
 - **Kind**: property
 - **Facet**: `subject-group`
 - **Status**: candidate
-- **Warrant**: round `stage2-round-1`: two drafting families agreed on 864 of the 902 labels and the drafting agent decided the rest; flashtap catalogue.json category field (activities, objects (part)).
-- **History**: 2026-12-20 added (stage 2, round 1: the five catalogue groups split into eleven).
+- **Warrant**: round `stage2-round-2`: two drafting families agreed on 188 of the 207 labels of the split groups and the drafting agent decided the rest; flashtap catalogue.json category field.
+- **History**: 2026-12-20 added (stage 2, round 2: `household-office` split into `home`, `office` and `money`; `play-celebration` into `sport`, `toy-game`, `award` and `party-festival`, Jonathan's request).
+
+### made thing (`made-thing`)
+
+- **Definition**: A made thing is a subject group of concepts that are objects people make and use, and the parents of nine narrower groups.
+- **Scope**: Parent only: no picture is sorted into it, only into one of its nine children (`clothing`, `tool-device`, `home`, `office`, `money`, `sport`, `toy-game`, `award`, `party-festival`). Excludes food (`food`), vehicles (`vehicle`) and buildings (`place`).
+- **Example**: [catalogue.json: hammer](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
+- **Near miss**: A taxi: a `vehicle`.
+- **Kind**: property
+- **Facet**: `subject-group`
+- **Status**: candidate
+- **Warrant**: stage2-round-2: the facet had sixteen values and spec T6 allows about a dozen; a missing level, so the nine kinds of made object got a parent (spec S5).
+- **History**: 2026-12-20 added (stage 2, round 2).
 
 ### time (`time`)
 
 - **Definition**: Time is a subject group of concepts that show a clock reading or a timer.
-- **Scope**: Includes the clock faces for each hour and half hour, and the hourglass and timer. Excludes a wall clock as furniture (`household-office`). (28 of 902 pictures)
+- **Scope**: Includes the clock faces for each hour and half hour, and the hourglass and timer. Excludes a wall clock as furniture (`home`). (28 of 902 pictures)
 - **Example**: [catalogue.json: six o’clock](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
-- **Near miss**: A calendar: it is a `household-office` thing.
+- **Near miss**: A calendar: it is an `office` thing.
 - **Kind**: property
 - **Facet**: `subject-group`
 - **Status**: candidate

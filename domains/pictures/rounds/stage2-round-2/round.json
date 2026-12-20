@@ -1,0 +1,302 @@
+{
+  "schema": 1,
+  "round": "stage2-round-2",
+  "domain": "pictures",
+  "terms": [
+    "home",
+    "office",
+    "money",
+    "sport",
+    "toy-game",
+    "award",
+    "party-festival"
+  ],
+  "revised_terms": [],
+  "claims": {
+    "t8": false
+  },
+  "checks": [
+    {
+      "id": "subject-group",
+      "kind": "supplementary",
+      "items": "items-subject-group.csv",
+      "gold_column": "intended",
+      "values": [
+        "animal",
+        "plant",
+        "sky-weather",
+        "food",
+        "place",
+        "vehicle",
+        "clothing",
+        "tool-device",
+        "home",
+        "office",
+        "money",
+        "sport",
+        "toy-game",
+        "award",
+        "party-festival",
+        "time"
+      ],
+      "min_per_value": 5,
+      "definitions": "definitions-snapshot.json",
+      "raters": [
+        {
+          "run": "runs/claude.json",
+          "prompt": "prompt-claude.md",
+          "answers": "answers/claude.csv"
+        },
+        {
+          "run": "runs/openai.json",
+          "prompt": "prompt-openai.md",
+          "answers": "answers/openai.csv"
+        }
+      ]
+    }
+  ],
+  "t9": [
+    {
+      "label": "home",
+      "term": "home",
+      "key_idea": "everyday things found in a house (furniture, bathroom, cleaning)",
+      "readers": [
+        {
+          "run": "runs/t9-claude-home.json",
+          "prompt": "name-test/prompt-home.md",
+          "answers": "name-test/claude-home.md",
+          "guess": "Most likely a category of illustrations depicting houses or dwellings: a building where people live, such as a house, cottage, or apartment. It could also cover home-related scenes or the \"home\" icon, but the core idea is residential buildings and domestic life.",
+          "score": "partial",
+          "why": "read as a dwelling",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-home.json",
+          "prompt": "name-test/prompt-home.md",
+          "answers": "name-test/openai-home.md",
+          "guess": "A house or other place where someone lives.",
+          "score": "partial",
+          "why": "read as a dwelling",
+          "rubric_blind": true
+        }
+      ],
+      "disposition": "renamed",
+      "disposition_note": "Both readers took `home` for a place, not the things in it. Relabelled `household item` (the id stays, spec G4) after the readings below, which are clear."
+    },
+    {
+      "label": "household item",
+      "term": "home",
+      "key_idea": "everyday things found in a house (furniture, bathroom, cleaning)",
+      "readers": [
+        {
+          "run": "runs/t9-claude-home-item.json",
+          "prompt": "name-test/prompt-home-item.md",
+          "answers": "name-test/claude-home-item.md",
+          "guess": "A category of illustrations depicting everyday objects found in a home, such as furniture, appliances, kitchenware, or tools (e.g., a lamp, chair, kettle, or broom).",
+          "score": "clear",
+          "why": "names everyday things found in a house",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-home-item.json",
+          "prompt": "name-test/prompt-home-item.md",
+          "answers": "name-test/openai-home-item.md",
+          "guess": "An everyday object used in the home, such as a lamp, broom, kettle, or chair.",
+          "score": "clear",
+          "why": "names everyday things found in a house",
+          "rubric_blind": true
+        }
+      ]
+    },
+    {
+      "label": "office",
+      "term": "office",
+      "key_idea": "paper, stationery and things used in an office (books, files, pens, mail)",
+      "readers": [
+        {
+          "run": "runs/t9-claude-office.json",
+          "prompt": "name-test/prompt-office.md",
+          "answers": "name-test/claude-office.md",
+          "guess": "A category of illustrations depicting workplace scenes or objects, such as desks, computers, meeting rooms, and office supplies, or people doing typical office work.",
+          "score": "partial",
+          "why": "read as a workplace",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-office.json",
+          "prompt": "name-test/prompt-office.md",
+          "answers": "name-test/openai-office.md",
+          "guess": "A workplace where people do desk-based work, typically with desks, computers, chairs and office supplies.",
+          "score": "partial",
+          "why": "read as a workplace",
+          "rubric_blind": true
+        }
+      ],
+      "disposition": "renamed",
+      "disposition_note": "Both readers took `office` for a place, not the things in it. Relabelled `office item` (the id stays, spec G4) after the readings below, which are clear."
+    },
+    {
+      "label": "office item",
+      "term": "office",
+      "key_idea": "paper, stationery and things used in an office (books, files, pens, mail)",
+      "readers": [
+        {
+          "run": "runs/t9-claude-office-item.json",
+          "prompt": "name-test/prompt-office-item.md",
+          "answers": "name-test/claude-office-item.md",
+          "guess": "An illustration category for pictures of everyday objects found in a workplace office, such as a stapler, desk, pen, paper, computer, or filing folder. It covers individual items used for office work rather than people or scenes.",
+          "score": "clear",
+          "why": "names paper, stationery and things used in an office",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-office-item.json",
+          "prompt": "name-test/prompt-office-item.md",
+          "answers": "name-test/openai-office-item.md",
+          "guess": "An object commonly found or used in an office, such as a stapler, desk, filing cabinet, or printer.",
+          "score": "clear",
+          "why": "names paper, stationery and things used in an office",
+          "rubric_blind": true
+        }
+      ]
+    },
+    {
+      "label": "money",
+      "term": "money",
+      "key_idea": "money: coins, banknotes, payment",
+      "readers": [
+        {
+          "run": "runs/t9-claude-money.json",
+          "prompt": "name-test/prompt-money.md",
+          "answers": "name-test/claude-money.md",
+          "guess": "A category of illustrations depicting currency and finance-related items, such as coins, banknotes, piggy banks, or cash and payment symbols.",
+          "score": "clear",
+          "why": "names money: coins",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-money.json",
+          "prompt": "name-test/prompt-money.md",
+          "answers": "name-test/openai-money.md",
+          "guess": "Pictures of currency, such as coins, banknotes, or stacks of cash.",
+          "score": "clear",
+          "why": "names money: coins",
+          "rubric_blind": true
+        }
+      ]
+    },
+    {
+      "label": "sport",
+      "term": "sport",
+      "key_idea": "sports and sports equipment",
+      "readers": [
+        {
+          "run": "runs/t9-claude-sport.json",
+          "prompt": "name-test/prompt-sport.md",
+          "answers": "name-test/claude-sport.md",
+          "guess": "A category of illustrations depicting athletic activities or games, such as people playing soccer, basketball, or running, along with related equipment like balls, rackets, or medals.",
+          "score": "clear",
+          "why": "names sports and sports equipment",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-sport.json",
+          "prompt": "name-test/prompt-sport.md",
+          "answers": "name-test/openai-sport.md",
+          "guess": "A picture of a sport or someone playing one, such as football, tennis, or swimming.",
+          "score": "clear",
+          "why": "names sports and sports equipment",
+          "rubric_blind": true
+        }
+      ]
+    },
+    {
+      "label": "toy game",
+      "term": "toy-game",
+      "key_idea": "toys and games",
+      "readers": [
+        {
+          "run": "runs/t9-claude-toy-game.json",
+          "prompt": "name-test/prompt-toy-game.md",
+          "answers": "name-test/claude-toy-game.md",
+          "guess": "A category of illustrations depicting playthings or recreational items, like a ball, building blocks, a teddy bear, a puzzle, or a board game piece. These are pictures of objects used for children's play or fun.",
+          "score": "clear",
+          "why": "names toys and games",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-toy-game.json",
+          "prompt": "name-test/prompt-toy-game.md",
+          "answers": "name-test/openai-toy-game.md",
+          "guess": "A physical toy or game used for play, such as a doll, building blocks, or a board game.",
+          "score": "clear",
+          "why": "names toys and games",
+          "rubric_blind": true
+        }
+      ]
+    },
+    {
+      "label": "award",
+      "term": "award",
+      "key_idea": "prizes: medals, trophies",
+      "readers": [
+        {
+          "run": "runs/t9-claude-award.json",
+          "prompt": "name-test/prompt-award.md",
+          "answers": "name-test/claude-award.md",
+          "guess": "An illustration of a prize or recognition symbol, such as a trophy, medal, ribbon, or star badge, representing winning or achievement.",
+          "score": "clear",
+          "why": "names prizes: medals",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-award.json",
+          "prompt": "name-test/prompt-award.md",
+          "answers": "name-test/openai-award.md",
+          "guess": "A prize or symbol of achievement, such as a trophy, medal, or ribbon.",
+          "score": "clear",
+          "why": "names prizes: medals",
+          "rubric_blind": true
+        }
+      ]
+    },
+    {
+      "label": "party festival",
+      "term": "party-festival",
+      "key_idea": "parties, festivals and celebrations",
+      "readers": [
+        {
+          "run": "runs/t9-claude-party-festival.json",
+          "prompt": "name-test/prompt-party-festival.md",
+          "answers": "name-test/claude-party-festival.md",
+          "guess": "Illustrations depicting celebrations and festive occasions, such as birthday parties, carnivals, fairs, and holiday festivals. Typical pictures would show things like balloons, confetti, streamers, crowds celebrating, music, and decorations.",
+          "score": "clear",
+          "why": "names parties",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-party-festival.json",
+          "prompt": "name-test/prompt-party-festival.md",
+          "answers": "name-test/openai-party-festival.md",
+          "guess": "Pictures of parties and festivals, such as people celebrating, dancing, or enjoying festive decorations and entertainment.",
+          "score": "clear",
+          "why": "names parties",
+          "rubric_blind": true
+        }
+      ]
+    }
+  ],
+  "t9_meta": {
+    "scored_by": "the drafting agent (Claude), against the key ideas in name-test/PREREGISTRATION.md, written before any reader saw a label (the two relabel candidates were added to it before their readings)",
+    "note": "Two families (Claude CLI, OpenAI Codex CLI) read each label, one per fresh session. Gemini was not available: its free quota was spent, and the OpenCode routes timed out or had no credit."
+  },
+  "term_versions": {
+    "award": "d133432b39b6190e",
+    "home": "29086f62c34f73e9",
+    "money": "4219e029bfb0e0ab",
+    "office": "43dda9f8a01d7be2",
+    "party-festival": "7f06acd5efad21ec",
+    "sport": "0b966f77b410cf32",
+    "toy-game": "e73cff0514adf34c"
+  }
+}

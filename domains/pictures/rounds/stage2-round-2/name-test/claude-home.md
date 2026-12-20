@@ -1,0 +1,1 @@
+Most likely a category of illustrations depicting houses or dwellings: a building where people live, such as a house, cottage, or apartment. It could also cover home-related scenes or the "home" icon, but the core idea is residential buildings and domestic life.

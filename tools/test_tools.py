@@ -228,7 +228,7 @@ class StrataModelsTests(unittest.TestCase):
                 record = json.loads((tmp / "run.json").read_text())
                 self.assertEqual(code, 0)
                 self.assertEqual((tmp / "answer.csv").read_text(), "id,v\na,x\n")
-                self.assertEqual((record["family"], record["route"], record["model"]), ("zhipu", "api", "glm-5.3-opencode-go (job 7)"))
+                self.assertEqual((record["family"], record["route"], record["model"]), ("zhipu", "api", "glm-5.3-opencode-go (job 7)"))  # gitleaks:allow (a model name, not a key)
                 self.assertTrue(any("strata-models" in d for d in record["deviations"]))
                 body = json.loads(seen[0][2])
                 self.assertEqual((body["role"], body["model"], body["params"]["prompt"]), ("text", "glm-5.3-opencode-go", "sort these"))
@@ -343,6 +343,15 @@ class RoundTests(unittest.TestCase):
             w.writerows(rows)
         self.fx.manifest["checks"][0].update(kind="facet-agreement", min_per_value=1)
         self.assertTrue(self.has("fewer than 5 items"))
+
+    def test_unsorted_is_an_answer_but_another_label_is_not(self) -> None:
+        path = self.fx.rd / "answers" / "claude.csv"
+        lines = path.read_text(encoding="utf-8").splitlines()
+        first = lines[1].split(",")[0]
+        path.write_text("\n".join([lines[0], f"{first},Unsorted", *lines[2:]]) + "\n", encoding="utf-8")
+        self.assertFalse(self.has("outside `values`"))
+        path.write_text("\n".join([lines[0], f"{first},nonsense", *lines[2:]]) + "\n", encoding="utf-8")
+        self.assertTrue(self.has("outside `values`"))
 
     def test_t8_claim_without_a_formal_check(self) -> None:
         self.fx.manifest["claims"]["t8"] = True

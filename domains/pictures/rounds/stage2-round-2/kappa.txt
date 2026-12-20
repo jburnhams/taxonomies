@@ -1,0 +1,16 @@
+raters: claude, openai; items compared: 96
+
+| Facet | Agreement | Cohen's kappa |
+|---|---|---|
+| subject-group | 91% | 0.90 |
+
+Disagreements (claude / openai):
+- `p05` subject-group: home / party-festival
+- `p27` subject-group: money / home
+- `p33` subject-group: animal / unsorted
+- `p39` subject-group: office / tool-device
+- `p41` subject-group: time / home
+- `p53` subject-group: place / unsorted
+- `p57` subject-group: place / unsorted
+- `p71` subject-group: party-festival / award
+- `p88` subject-group: vehicle / tool-device
