@@ -1,5 +1,15 @@
 # Pictures taxonomy: changelog
 
+## 2026-12-20 (stage 2, round 2)
+
+**`household-office` and `play-celebration` split, on Jonathan's request ("household is different from office, and toys are very different from medals")** (branch `pictures-first-round`).
+- `facets.md`: sixteen values. **Split**: `household-office` into `home`, `office`, `money`; `play-celebration` into `sport`, `toy-game`, `award`, `party-festival`. `made-thing` added as the parent of nine of them so the top level stays within spec T6 (about a dozen).
+- `glossary.md`: the two entries removed, seven added plus `made-thing`; `home` and `office` relabelled **`household item`** and **`office item`** (ids stay, spec G4) after both fresh readers read the bare labels as a dwelling and a workplace and read the new ones clearly. References in other entries updated.
+- `concepts.csv`: 207 concepts relabelled (two families agreed on 188, the drafting agent decided 19).
+- Round `stage2-round-2`: Fleiss' kappa 0.92 on 96 fresh names across three families (T7 and T8 pass); T9 clear 14/14 for the labels in use. Gemini ran on the paid key (one call, allowed by Jonathan).
+- `tools/check_round.py`: `Unsorted` is accepted as an answer (S6) instead of an error; one test added.
+- Not done: T10 and T11; an agreement test of `made-thing`.
+
 ## 2026-12-20 (stage 2, round 1)
 
 **The subject groups split from five to eleven, all 902 concepts labelled, 24 more multi-sense names recorded** (branch `pictures-first-round`; Etch had just imported flashtap's 902 pictures on omarchy).
