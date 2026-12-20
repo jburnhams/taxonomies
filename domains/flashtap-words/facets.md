@@ -14,6 +14,6 @@ round of the method may refine them (owner's decision, 2026-12-20).
 - **Principle**: the kind of thing the picture shows.
 - **Kind**: thing
 - **Values**: `animal`, `food`, `vehicle`, `home-item`, `clothing-item`, `nature-item`, `play-item`, `place`, `everyday-thing`, `shape`
-- **Order**: by the number of words in the word pack, largest first at the seed.
+- **Order**: no meaningful order; listed as the seed script lists them.
 - **Unsorted**: none.
 - **Agreement**: not measured; the categories come from the word pack, not from a rating round.
