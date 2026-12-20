@@ -73,6 +73,7 @@ Changes for large domains are proposed in
   facet set A (area, use, evidence), 61 approved terms.
 - [`domains/visual/`](./domains/visual/scope.md): `jburnhams/visual-research` (visual AI: longitudinal faces
   first, then photo restoration and video generation), stage 1 (kernel) in use since 2026-12-07: facet set A (task, grounding, evidence), 54 approved terms.
+- [`domains/pictures/`](./domains/pictures/scope.md): `jburnhams/strata-etch` (the pictures the strata apps show: the design's words and what a picture shows), stage 1 started 2026-12-20: one proposed facet (`subject-group`), 16 candidate terms, no rounds yet.
 
 ## Domains and the explorer site
 

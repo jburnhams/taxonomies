@@ -6,6 +6,10 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 **New domain `flashtap-words` (branch `claude/flashtap-words`).** Jonathan asked for Flashtap's word list to live here, with disputes going through the term-request process (plan: flashtap `docs/words-taxonomy.md`, PR 221). Words only; pictures get their own repo later; `level` stays in Flashtap for now, `source` is kept.
 - `domains/flashtap-words/`: `scope.md`, `facets.md` (one facet, `category`, 10 values), `glossary.md` (192 words seeded by `seed.py` from `packs/words.toml`, all `approved`), `requests.md`, `changelog.md`. Overlapping aliases are a red flag (Jonathan): confusable pairs (boat/ship, rat/mouse) are `Related` both ways with the differentiator in the Scope; real aliases (peanut, chilli, rooster) are `Aliases`.
+**New domain `pictures` for the Etch app (branch `claude/project-thread-88mw7a`).** Jonathan chose to start a pictures domain (strata-etch design Q4), seeded from flashtap's words. Nothing breaking.
+- `domains/pictures/` **new**: `scope.md`, `facets.md` (one proposed facet, `subject-group`), `glossary.md` (16 `candidate` terms: the design's five words, the catalogue's five subject groups, six concepts with more than one sense), `requests.md`, `changelog.md`. `tools/check_domain.py` is clean; no rounds have been run.
+- `.github/ISSUE_TEMPLATE/term-request.yml`: `pictures` added to the domain options.
+- `README.md`: the domain is listed.
 
 ## 2026-12-18
 
