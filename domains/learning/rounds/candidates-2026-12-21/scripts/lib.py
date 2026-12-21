@@ -64,7 +64,7 @@ def run_gemini_api(prompt, model, attempts=6):
     return txt.strip(), d.get("modelVersion", model), raw
 
 def call(reader, prompt, attempts=3):
-    """reader: claude | claude-opus | openai | carbon | neon. Returns (answer, record_fields)."""
+    """reader: claude | claude-opus | openai | opencode | free | gneon | gcarbon (Gemini API) | carbon | neon | neon-x (agy). Returns (answer, record_fields)."""
     last = None
     for n in range(attempts):
         try:

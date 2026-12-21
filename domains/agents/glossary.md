@@ -357,6 +357,19 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Warrant**: model 3,759 in 210 files; LLM 308 (Jonathan's words: "llm")
 - **History**: 2026-11-26 added.
 
+### effort level (`effort-level`)
+
+- **Definition**: An effort level is a setting of a model call, from a short ordered list from low to maximum, that sets how much reasoning and how many tokens the model spends on a request.
+- **Scope**: Chosen separately from which model runs. Includes a CLI `/effort` setting, a provider's reasoning effort and the effort field of a deployment tier. Excludes a `run-budget`, a limit on what a whole run may spend, and a `risk-tier`, which sets scrutiny of an action.
+- **Aliases**: reasoning effort
+- **Example**: Keel's deployment schema has `tiers[].effort`; a new model is re-tested at each effort level and the lowest that meets the bar is chosen (asker, not re-read here).
+- **Near miss**: A `risk-tier`: sets how closely a change is checked, not how hard the model thinks.
+- **Kind**: thing
+- **Related**: `language-model`, `model-capability`, `run-budget`
+- **Status**: candidate
+- **Warrant**: 4 sources (Anthropic's model-evaluation post, Claude Code `/effort`, Codex reasoning effort, Keel's schema), asker's count, 2026-12-21
+- **History**: 2026-12-21 added (request [`issue-204`](./requests.md)). "Reasoning effort" was already named in the model-calling area's scope and is now an alias. Name test (T9): clear for all three readers.
+
 ### model capability (`model-capability`)
 
 - **Definition**: A model capability is a property of a model that a task can depend on, such as replying as JSON that follows a schema, taking images or audio, calling tools, or accepting a context window of a given size.
@@ -460,6 +473,43 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Status**: approved
 - **Warrant**: "tool surface" 143 in 67 files
 - **History**: 2026-11-26 added.
+
+### artifact (`artifact`)
+
+- **Definition**: An artifact is a piece of durable content that a run produces or is handed, with an identity, a media type and a record of where it came from.
+- **Scope**: Includes drafts, renders and other derived forms as well as final documents. Excludes a `tool-result`, the transient message returned to the model, which may point to an artifact; a reference to an artifact is only a pointer to it. Excludes a Claude Artifact, which is one product's page, not the general thing. It is one thing a run produces; the `output` area sorts such products by what they are for, and its alias "artefact" names that area, not this term.
+- **Example**: [strata-agent `artifacts.py`](https://github.com/jburnhams/strata-agent/blob/ee49a131a7c043344ce4af260a0398620bdd83ea/src/strataagent/artifacts.py): stored content with a digest and provenance (not re-read here).
+- **Near miss**: A tool result that carries a render's text back to the model: the message is transient; the stored render is the artifact.
+- **Kind**: thing
+- **Related**: `tool-result`, `recording`, `mcp-app`, `artifact-revision`
+- **Status**: candidate
+- **Warrant**: 482 uses of "artifact" or "artifacts" in agent-design `spec/*.md` on 2026-12-20 (asker's mechanical count, not checked here); output 967 and artifact 573 in the stage-1 harvest
+- **History**: 2026-12-21 added (request [`issue-195`](./requests.md)). Name test (T9, Claude, Gemini Neon, OpenCode): clear, clear, partial.
+
+### artifact revision (`artifact-revision`)
+
+- **Definition**: An artifact revision is a recorded operation that derives a new version of an artifact from a known parent version, or creates the first version.
+- **Scope**: Includes whole-artifact replacement, a text patch, structured edits and a deterministic proposal. Records the operation, the parent, the resulting digest and any state needed to replay it. A revert can be another revision. Excludes the checks on the new version and the decision to accept it, which are separate (`acceptance-policy`).
+- **Example**: [strata-agent `session.py`](https://github.com/jburnhams/strata-agent/blob/ee49a131a7c043344ce4af260a0398620bdd83ea/src/strataagent/authoring/session.py#L77-L115): each edit becomes a version with a parent (not re-read here).
+- **Near miss**: A `replay`: a framework running a step again to rebuild state, not the change that step recorded.
+- **Kind**: happening
+- **Related**: `artifact`, `artifact-starter`, `acceptance-policy`, `replay`, `content-bound-approval`
+- **Status**: candidate
+- **Warrant**: four artifact loops in strata-agent duplicate this transition (asker's count, 2026-12-20, not checked here)
+- **History**: 2026-12-21 added (request [`issue-197`](./requests.md)). Name test (T9): clear, partial, partial.
+
+### artifact starter (`artifact-starter`)
+
+- **Definition**: An artifact starter is a mechanism that supplies the first artifact for an authoring run.
+- **Scope**: Includes an empty artifact, a draft from a model or a specialist, a deterministic fit and an existing document being edited. The first artifact then goes through the same revision, checking and acceptance as any other. Excludes the prompt or input that tells the agent what to make without supplying an artifact.
+- **Aliases**: starter
+- **Example**: [strata-agent `agent_harness.py`](https://github.com/jburnhams/strata-agent/blob/ee49a131a7c043344ce4af260a0398620bdd83ea/src/strataagent/vectorise/agent_harness.py#L148-L175): vectorisation starts from deterministic region proposals and a baseline (not re-read here).
+- **Near miss**: A `trigger`: decides that work starts, not what the first artifact is.
+- **Kind**: thing
+- **Related**: `artifact`, `artifact-revision`
+- **Status**: candidate
+- **Warrant**: asker's reading of three kinds that start differently (SVG vectorisation, SVG authoring, whole-draft kinds), 2026-12-20; no count
+- **History**: 2026-12-21 added (request [`issue-196`](./requests.md)). The asker's bare "starter" is an alias (a starter is also a template or a kit). Name test: "starter", "artifact starter", "starting artifact" and "first-draft source" were each partial for all three readers except "first-draft source" (clear for one, read as source material by the others); `artifact starter` kept because every reader took the right sense (the initial artifact), where "first-draft source" and bare "starter" drifted to source material or a prompt template.
 
 ### tool result (`tool-result`)
 
@@ -1546,43 +1596,6 @@ Drafted 2026-11-27 from [`backlog.md`](./backlog.md) and [`stage-3/harvest.md`](
 - **Warrant**: completion gate 43 in all
 - **History**: 2026-11-27 added (stage 3). 2026-11-27 approved (stage 3 adopted). 2026-12-07 redefine (request #101, non-breaking): alias "completion check" added (agent-design's prose word since 2026-10-23, 22 uses in 12 files; Keel renamed because its `gate` identifier is a human wait) and the scope says a gate in this sense is never a wait for a person; label unchanged.
 
-### artifact (`artifact`)
-
-- **Definition**: An artifact is a piece of durable content that a run produces or is handed, with an identity, a media type and a record of where it came from.
-- **Scope**: Includes drafts, renders and other derived forms as well as final documents. Excludes a `tool-result`, the transient message returned to the model, which may point to an artifact; a reference to an artifact is only a pointer to it. Excludes a Claude Artifact, which is one product's page, not the general thing.
-- **Example**: [strata-agent `artifacts.py`](https://github.com/jburnhams/strata-agent/blob/ee49a131a7c043344ce4af260a0398620bdd83ea/src/strataagent/artifacts.py): stored content with a digest and provenance (not re-read here).
-- **Near miss**: A tool result that carries a render's text back to the model: the message is transient; the stored render is the artifact.
-- **Kind**: thing
-- **Related**: `tool-result`, `recording`, `mcp-app`, `artifact-revision`
-- **Status**: candidate
-- **Warrant**: 482 uses of "artifact" or "artifacts" in agent-design `spec/*.md` on 2026-12-20 (asker's mechanical count, not checked here); output 967 and artifact 573 in the stage-1 harvest
-- **History**: 2026-12-21 added (request [`issue-195`](./requests.md)). Name test (T9, Claude, Gemini Neon, OpenCode): clear, clear, partial.
-
-### artifact revision (`artifact-revision`)
-
-- **Definition**: An artifact revision is a recorded operation that derives a new version of an artifact from a known parent version, or creates the first version.
-- **Scope**: Includes whole-artifact replacement, a text patch, structured edits and a deterministic proposal. Records the operation, the parent, the resulting digest and any state needed to replay it. A revert can be another revision. Excludes the checks on the new version and the decision to accept it, which are separate (`acceptance-policy`).
-- **Example**: [strata-agent `session.py`](https://github.com/jburnhams/strata-agent/blob/ee49a131a7c043344ce4af260a0398620bdd83ea/src/strataagent/authoring/session.py#L77-L115): each edit becomes a version with a parent (not re-read here).
-- **Near miss**: A `replay`: a framework running a step again to rebuild state, not the change that step recorded.
-- **Kind**: happening
-- **Related**: `artifact`, `artifact-starter`, `acceptance-policy`, `replay`, `content-bound-approval`
-- **Status**: candidate
-- **Warrant**: four artifact loops in strata-agent duplicate this transition (asker's count, 2026-12-20, not checked here)
-- **History**: 2026-12-21 added (request [`issue-197`](./requests.md)). Name test (T9): clear, partial, partial.
-
-### artifact starter (`artifact-starter`)
-
-- **Definition**: An artifact starter is a mechanism that supplies the first artifact for an authoring run.
-- **Scope**: Includes an empty artifact, a draft from a model or a specialist, a deterministic fit and an existing document being edited. The first artifact then goes through the same revision, checking and acceptance as any other. Excludes the prompt or input that tells the agent what to make without supplying an artifact.
-- **Aliases**: starter
-- **Example**: [strata-agent `agent_harness.py`](https://github.com/jburnhams/strata-agent/blob/ee49a131a7c043344ce4af260a0398620bdd83ea/src/strataagent/vectorise/agent_harness.py#L148-L175): vectorisation starts from deterministic region proposals and a baseline (not re-read here).
-- **Near miss**: A `trigger`: decides that work starts, not what the first artifact is.
-- **Kind**: thing
-- **Related**: `artifact`, `artifact-revision`
-- **Status**: candidate
-- **Warrant**: asker's reading of three kinds that start differently (SVG vectorisation, SVG authoring, whole-draft kinds), 2026-12-20; no count
-- **History**: 2026-12-21 added (request [`issue-196`](./requests.md)). The asker's bare "starter" is an alias (a starter is also a template or a kit). Name test: "starter", "artifact starter", "starting artifact" and "first-draft source" were each partial for all three readers except "first-draft source" (clear for one, read as source material by the others); `artifact starter` kept because every reader took the right sense (the initial artifact), where "first-draft source" and bare "starter" drifted to source material or a prompt template.
-
 ### acceptance policy (`acceptance-policy`)
 
 - **Definition**: An acceptance policy is a rule that selects which candidate artifact a kind may expose as its outcome, and under which evidence status.
@@ -1607,19 +1620,6 @@ Drafted 2026-11-27 from [`backlog.md`](./backlog.md) and [`stage-3/harvest.md`](
 - **Status**: candidate
 - **Warrant**: 2 sources (Roblox's post; agent-design's risk gate), asker's count, 2026-12-21
 - **History**: 2026-12-21 added (request [`issue-203`](./requests.md)). Name test (T9): partial 3 of 3 (all read it as halting an agent; the entry's scope says the switch is over a decision path).
-
-### effort level (`effort-level`)
-
-- **Definition**: An effort level is a setting of a model call, from a short ordered list from low to maximum, that sets how much reasoning and how many tokens the model spends on a request.
-- **Scope**: Chosen separately from which model runs. Includes a CLI `/effort` setting, a provider's reasoning effort and the effort field of a deployment tier. Excludes a `run-budget`, a limit on what a whole run may spend, and a `risk-tier`, which sets scrutiny of an action.
-- **Aliases**: reasoning effort
-- **Example**: Keel's deployment schema has `tiers[].effort`; a new model is re-tested at each effort level and the lowest that meets the bar is chosen (asker, not re-read here).
-- **Near miss**: A `risk-tier`: sets how closely a change is checked, not how hard the model thinks.
-- **Kind**: thing
-- **Related**: `language-model`, `model-capability`, `run-budget`
-- **Status**: candidate
-- **Warrant**: 4 sources (Anthropic's model-evaluation post, Claude Code `/effort`, Codex reasoning effort, Keel's schema), asker's count, 2026-12-21
-- **History**: 2026-12-21 added (request [`issue-204`](./requests.md)). "Reasoning effort" was already named in the model-calling area's scope and is now an alias. Name test (T9): clear for all three readers.
 
 ### prompt injection (`prompt-injection`)
 
