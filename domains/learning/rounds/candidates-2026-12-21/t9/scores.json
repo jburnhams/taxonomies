@@ -1,0 +1,408 @@
+{
+ "quadrilateral|a": {
+  "opencode": {
+   "score": "clear",
+   "why": "Four-sided polygon conveys the idea"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Four-sided polygons, framed as a curriculum topic"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "States four-sided polygon with examples"
+  }
+ },
+ "quadrilateral|b": {
+  "claude": {
+   "score": "clear",
+   "why": "Flat shape with four straight sides"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Flat shape with four straight sides"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Flat shape with four straight sides"
+  }
+ },
+ "pentagon|a": {
+  "claude": {
+   "score": "partial",
+   "why": "Prefers five-part framework; five-sided shape only as an alternative"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Five-sided polygon is the main reading"
+  },
+  "opencode": {
+   "score": "clear",
+   "why": "Five-sided geometric shape"
+  }
+ },
+ "pentagon|b": {
+  "opencode": {
+   "score": "clear",
+   "why": "Flat shape with five straight sides"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Flat shape with five straight sides"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Flat polygon with five straight sides"
+  }
+ },
+ "item generator|a": {
+  "opencode": {
+   "score": "partial",
+   "why": "Automatic question creation; no template or answer checking"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Template-based question creation, but no answer checking"
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Template-based question creation, but no answer checking"
+  }
+ },
+ "item generator|b": {
+  "neon": {
+   "score": "partial",
+   "why": "Generates questions from rules; no answer checking"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Generates questions; no template or checking, and hedges to game objects"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Generates practice questions; no template or answer checking"
+  }
+ },
+ "template revision|a": {
+  "neon": {
+   "score": "partial",
+   "why": "Specific version with history, but not an unchangeable snapshot"
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Describes the act of updating, not a saved version"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Updated version of a template; no fixed snapshot"
+  }
+ },
+ "template revision|b": {
+  "claude": {
+   "score": "missed",
+   "why": "Act of improving a layout, not a saved version"
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Act of editing a template, not a snapshot"
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Act of modifying a template, or revisiting learned material"
+  }
+ },
+ "template input|a": {
+  "neon": {
+   "score": "clear",
+   "why": "Data supplied to an exercise template to generate items"
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Describes the form itself, not data supplied to it"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Data supplied to a predefined format to generate items"
+  }
+ },
+ "template input|b": {
+  "neon": {
+   "score": "missed",
+   "why": "A form pupils fill in, not data feeding a template"
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "A ready-made format for children, not supplied data"
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Describes the fill-in frame, not data feeding a generator"
+  }
+ },
+ "word list|a": {
+  "neon": {
+   "score": "partial",
+   "why": "Study vocabulary collection; no attributes or exercise building"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Word set for drilling; no attributes or controlled table"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Curated study vocabulary; no attributes or exercise building"
+  }
+ },
+ "word list|b": {
+  "claude": {
+   "score": "partial",
+   "why": "Words grouped for learning; no attribute table for exercises"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Words for practice; no attribute table for exercises"
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Curated words for practice; no attributes or exercise building"
+  }
+ },
+ "scaffolding stage|a": {
+  "claude": {
+   "score": "partial",
+   "why": "Only the heavy-support phase, not the range of levels"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Level of support, from worked examples to independent practice"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "A supported phase, not a level across the range"
+  }
+ },
+ "scaffolding stage|b": {
+  "opencode": {
+   "score": "partial",
+   "why": "Single supported phase with fading, not support levels"
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Only the supported phase, before independence"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Only the temporary support stage, not the range of levels"
+  }
+ },
+ "template role|a": {
+  "claude": {
+   "score": "missed",
+   "why": "User permissions role, a different meaning"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Pedagogical function a question template serves, such as practice or checking"
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "User permissions role, a different meaning"
+  }
+ },
+ "template role|b": {
+  "neon": {
+   "score": "missed",
+   "why": "Function of an element within a layout, not template's purpose"
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Role-play part, a different meaning"
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Role-play model, a different meaning"
+  }
+ },
+ "template overlay|a": {
+  "claude": {
+   "score": "partial",
+   "why": "Layer over a lesson, but not content filling an exercise template"
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Combines template and content, but as structure or formatting layer"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Template applied to lesson content; supplying exercise content is absent"
+  }
+ },
+ "template overlay|b": {
+  "neon": {
+   "score": "missed",
+   "why": "Physical tracing or alignment guide"
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "See-through tracing guide"
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Transparent sheet or layout guide"
+  }
+ },
+ "parametric manipulative|a": {
+  "neon": {
+   "score": "partial",
+   "why": "Parameter-driven model, but stresses learner adjustment over drawn representation"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Parameter-adjustable tool, focused on learner exploration"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Parameter-adjustable tool, focused on learner exploration"
+  }
+ },
+ "parametric manipulative|b": {
+  "neon": {
+   "score": "partial",
+   "why": "Parameter-driven maths model, but focused on pupils adjusting sliders"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Adjustable learning tool; not drawn from numeric parameters"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Adjustable physical tool; not a generated representation"
+  }
+ },
+ "artifact|c": {
+  "opencode": {
+   "score": "partial",
+   "why": "Agent output file, but no durability or provenance"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Saved agent output that persists beyond the conversation"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Persisted run output, independent of the conversation"
+  }
+ },
+ "artifact revision|c": {
+  "claude": {
+   "score": "clear",
+   "why": "New tracked version of an artifact, or the editing step"
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Mainly iterative editing; tracked version secondary, no parent link"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "General improving activity, not a recorded version step"
+  }
+ },
+ "starter|c": {
+  "claude": {
+   "score": "partial",
+   "why": "Seed input or scaffold for a task, not an artifact's first version"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Starting template for building an agent, not an artifact"
+  },
+  "neon": {
+   "score": "partial",
+   "why": "Baseline for bootstrapping an agent, not an artifact"
+  }
+ },
+ "acceptance policy|c": {
+  "neon": {
+   "score": "clear",
+   "why": "Rules and checks deciding whether output is accepted and delivered"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Approval criteria, but broadened to actions; no evidence"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Criteria and checks output must pass to be accepted"
+  }
+ },
+ "kill switch|c": {
+  "neon": {
+   "score": "partial",
+   "why": "Halts the whole agent; no return to a stricter path"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Emergency agent stop; no fallback to stricter path"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Disables the agent; no fallback to stricter path"
+  }
+ },
+ "effort level|c": {
+  "opencode": {
+   "score": "clear",
+   "why": "Setting for how much reasoning and resources are spent"
+  },
+  "claude": {
+   "score": "clear",
+   "why": "Setting for model thinking, with higher and lower levels"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Setting for reasoning depth and tokens, by level"
+  }
+ },
+ "artifact starter|c": {
+  "neon": {
+   "score": "partial",
+   "why": "Template or seed file only, not the supplying mechanism"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Template scaffold only; narrower than any first-version mechanism"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Supplies the initial artifact, but excludes blank and model drafts"
+  }
+ },
+ "starting artifact|c": {
+  "neon": {
+   "score": "partial",
+   "why": "The initial input itself, not the mechanism supplying it"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "The initial content itself, not the mechanism supplying it"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "The initial draft itself, not the mechanism supplying it"
+  }
+ },
+ "first-draft source|c": {
+  "opencode": {
+   "score": "partial",
+   "why": "Reference material behind a draft, not what supplies it"
+  },
+  "neon": {
+   "score": "clear",
+   "why": "Origin, such as model or human, that supplies the initial version"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Raw material for the draft, though notes first version's origin"
+  }
+ }
+}

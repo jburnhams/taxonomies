@@ -1,0 +1,29 @@
+quadrilateral|a {'opencode': 'clear', 'neon': 'clear', 'claude': 'clear'}
+quadrilateral|b {'claude': 'clear', 'neon': 'clear', 'opencode': 'clear'}
+pentagon|a {'claude': 'partial', 'neon': 'clear', 'opencode': 'clear'}
+pentagon|b {'opencode': 'clear', 'claude': 'clear', 'neon': 'clear'}
+item generator|a {'opencode': 'partial', 'claude': 'partial', 'neon': 'partial'}
+item generator|b {'neon': 'partial', 'claude': 'partial', 'opencode': 'partial'}
+template revision|a {'neon': 'partial', 'opencode': 'missed', 'claude': 'partial'}
+template revision|b {'claude': 'missed', 'opencode': 'missed', 'neon': 'missed'}
+template input|a {'neon': 'clear', 'opencode': 'missed', 'claude': 'clear'}
+template input|b {'neon': 'missed', 'opencode': 'missed', 'claude': 'missed'}
+word list|a {'neon': 'partial', 'claude': 'partial', 'opencode': 'partial'}
+word list|b {'claude': 'partial', 'opencode': 'partial', 'neon': 'partial'}
+scaffolding stage|a {'claude': 'partial', 'neon': 'clear', 'opencode': 'partial'}
+scaffolding stage|b {'opencode': 'partial', 'neon': 'partial', 'claude': 'partial'}
+template role|a {'claude': 'missed', 'neon': 'clear', 'opencode': 'missed'}
+template role|b {'neon': 'missed', 'claude': 'missed', 'opencode': 'missed'}
+template overlay|a {'claude': 'partial', 'neon': 'partial', 'opencode': 'partial'}
+template overlay|b {'neon': 'missed', 'opencode': 'missed', 'claude': 'missed'}
+parametric manipulative|a {'neon': 'partial', 'claude': 'partial', 'opencode': 'partial'}
+parametric manipulative|b {'neon': 'partial', 'opencode': 'partial', 'claude': 'partial'}
+artifact|c {'opencode': 'partial', 'claude': 'clear', 'neon': 'clear'}
+artifact revision|c {'claude': 'clear', 'neon': 'partial', 'opencode': 'partial'}
+starter|c {'claude': 'partial', 'opencode': 'partial', 'neon': 'partial'}
+acceptance policy|c {'neon': 'clear', 'opencode': 'partial', 'claude': 'clear'}
+kill switch|c {'neon': 'partial', 'claude': 'partial', 'opencode': 'partial'}
+effort level|c {'opencode': 'clear', 'claude': 'clear', 'neon': 'clear'}
+artifact starter|c {'neon': 'partial', 'opencode': 'partial', 'claude': 'partial'}
+starting artifact|c {'neon': 'partial', 'opencode': 'partial', 'claude': 'partial'}
+first-draft source|c {'opencode': 'partial', 'neon': 'clear', 'claude': 'partial'}

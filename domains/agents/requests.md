@@ -330,3 +330,75 @@ answers back to the asker. Nothing here is deleted.
 - **From**: [#193](https://github.com/jburnhams/taxonomies/issues/193)
 - **Outcome**: candidate, `sleep-time-compute` (context area, next to `consolidation`). The paper's phrase is the established word. Kept apart from `consolidation` (cleaning a store) by the entry's scope and near miss; "dreaming" stays an alias of `consolidation`, since it names both uses loosely.
 - **Answered**: 2026-12-18, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### effort level (`issue-204`)
+
+- **Ask**: new
+- **Concept**: An effort level is a setting of a model call, from a short ordered list (low to max), that sets how much reasoning and how many tokens the model spends on a request, chosen separately from which model runs.
+- **Looked at**: `term.py lookup agents "effort level reasoning effort"`: closest were `grade` (set a level), `risk-tier` and `conversation-scope`. None covers the model setting; `risk-tier` is about scrutiny of an action, not the model's spend.
+- **Example**: "How to evaluate new models" (claude.com, 2026-12-17): re-test every effort level when a model lands, and take the lowest that meets the bar. Keel's deployment schema already has `tiers[].effort`; adopted as spec/eval.md rule 7 in jburnhams/agent-design on branch claude/project-thread-8go41l.
+- **Warrant**: 4+ (Anthropic's post with six teams; Claude Code's `/effort`; Codex's reasoning effort; Keel's deployment schema).
+- **Asked**: Weekly research pass 2026-12-21, branch claude/project-thread-8go41l (jburnhams/prompts and jburnhams/agent-design).
+- **From**: [#204](https://github.com/jburnhams/taxonomies/issues/204)
+- **Outcome**: candidate, `effort-level`. The asker's phrase is the established word and was clear for all three name-test readers; "reasoning effort" (already named in the model-calling area's scope) is an alias. Kept apart from `run-budget` (a cap on a run's spend) and `risk-tier` (scrutiny of an action) in the scope.
+- **Answered**: 2026-12-21, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### kill switch (`issue-203`)
+
+- **Ask**: new
+- **Concept**: A kill switch is a control that a person or an automatic trip can throw to turn off an automated decision path at once (for example an agent approving pull requests without a person), returning every case to the stricter path until it is turned back on.
+- **Looked at**: `term.py lookup agents "kill switch that turns off autonomous approval"`: closest were `content-bound-approval`, `approval` and `attendance`. None names a switch that disables an automated path as a whole; `approval` is one happening, not the switch over a class of them.
+- **Example**: Roblox's review agent: "instant kill switches that narrow scope or disable autonomy immediately" (https://about.roblox.com/newsroom/2026/12/how-roblox-uses-ai-to-review-30000-code-changes-a-week); adopted in jburnhams/agent-design spec/risk.md §6 on branch claude/project-thread-8go41l.
+- **Warrant**: 2 (Roblox's post; Forge's risk gate). Codex's Guardian and Claude Code auto mode both have off settings that may fit too.
+- **Asked**: Weekly research pass 2026-12-21, branch claude/project-thread-8go41l (jburnhams/prompts and jburnhams/agent-design).
+- **From**: [#203](https://github.com/jburnhams/taxonomies/issues/203)
+- **Outcome**: candidate, `kill-switch`. The established word. All three name-test readers took it for halting an agent, so the scope separates it from `halt` (stops one run) and says it turns off a whole decision path and returns cases to the stricter one. The asker's note that Codex's Guardian and Claude Code auto mode have off settings that may fit is not checked here; add them to the example when a pass has read them.
+- **Answered**: 2026-12-21, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### acceptance policy (`issue-198`)
+
+- **Ask**: new
+- **Concept**: An acceptance policy is the rule that selects which artifact candidate a kind may expose as an outcome and under which evidence status. Examples are every required reader passing the exact hash, a keep-or-revert comparison approving an otherwise valid candidate, or retaining a clearly labelled metric-best candidate for a benchmark. It is distinct from the eventual completion gate deciding whether the run may finish and from the human approval that may authorise adopting or publishing the result.
+- **Looked at**: `completion-gate` decides whether a run may end, not which candidate exists as its output. `approval` names a person's decision or a counterpart machine decision in some systems, not a kind's general candidate-selection semantics. `second-model` is one possible decider; a useful policy need not have one. `acceptance criteria` (request #102, backlog) is the frozen list against which an output is checked, not the selection rule itself.
+- **Example**: https://github.com/jburnhams/strata-agent/blob/ee49a131a7c043344ce4af260a0398620bdd83ea/src/strataagent/vectorise/agent_harness.py#L134-L145
+- **Warrant**: The existing gate and keep-or-revert modes produce different evidence-backed results. Metric-best vectorisation output and direct deterministic checks must not be misrepresented as second-model-approved. Reusing a single lifecycle across SVG tasks requires this distinction; existing pragmatism work also requires that kinds need not all have the same readers or completion behaviour.
+- **Asked**: agent-design authoring-pragmatism pass, 2026-12-20, alongside the artifact-revision and starter requests.
+- **From**: [#198](https://github.com/jburnhams/taxonomies/issues/198)
+- **Outcome**: candidate, `acceptance-policy`. Clear or mostly clear for the readers. Kept apart from `completion-gate` (whether the run may end), `approval` (a person's decision) and the backlog row for acceptance criteria (#102, the list a candidate is checked against) by its scope and near miss.
+- **Answered**: 2026-12-21, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### artifact revision (`issue-197`)
+
+- **Ask**: new
+- **Concept**: An artifact revision is an atomic operation that derives one recorded candidate artifact from a known parent, or creates the first candidate. It may use whole-artifact replacement, a text patch, structured edits or a deterministic proposal, and records the operation, parent, resulting digest and any state needed to replay it. A candidate is the resulting version; a revert can be another revision. Acceptance criteria and acceptance by a reader or person are separate decisions about that candidate.
+- **Looked at**: Exact lookup found no term. `replay` is a later framework re-execution to rebuild state, not the change being represented. `content-bound-approval` binds a human or harness decision to a digest, but does not define an atomic derivation or its parent. `recording` keeps material for later use; it does not make a transition all-or-nothing.
+- **Example**: https://github.com/jburnhams/strata-agent/blob/ee49a131a7c043344ce4af260a0398620bdd83ea/src/strataagent/authoring/session.py#L77-L115
+- **Warrant**: Four previously separate artifact loops now duplicate candidate/version transitions. §4j currently limits a revision to exact textual replacement, but SVG source patches, structured SVG shapes and region-candidate vectorisation all need the same lineage, replay and completion guarantees without the same edit language. Requested when amending §4j on 2026-12-20.
+- **Asked**: agent-design authoring-pragmatism pass, 2026-12-20, with implementation of the agreed design to follow.
+- **From**: [#197](https://github.com/jburnhams/taxonomies/issues/197)
+- **Outcome**: candidate, `artifact-revision`. Clear for Claude, partial for the others. The word "candidate" is not an alias because it is also this glossary's status word. A `replay` is the framework re-running a step and is kept apart by the near miss.
+- **Answered**: 2026-12-21, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### starter (`issue-196`)
+
+- **Ask**: new
+- **Concept**: A starter is the mechanism a kind chooses to supply the first artifact for an authoring run: an empty artifact, a draft from a model or specialist, a deterministic fit, or an existing document being edited. The first artifact then follows the same revision, checking and acceptance lifecycle regardless of how it was produced.
+- **Looked at**: Exact lookup found no term. `trigger` decides that work starts, not what initial artifact it has. `input builder` is not a glossary heading; prompt/input preparation can tell the agent what to make without supplying the artifact itself. `content-bound-approval` covers approval of known content, not construction of an initial draft.
+- **Example**: https://github.com/jburnhams/strata-agent/blob/ee49a131a7c043344ce4af260a0398620bdd83ea/src/strataagent/vectorise/agent_harness.py#L148-L175
+- **Warrant**: SVG-vectorisation begins with deterministic region proposals and a baseline; SVG authoring can start blank or with a specialist's supplied XML; other kinds begin by writing a whole draft. These have different setup costs and evidence but no reason to need different revision loops. Requested as §4j adds composable starters and avoids making specialist starts the default, which existing SVG evals rejected.
+- **Asked**: agent-design authoring-pragmatism pass, 2026-12-20, extending §4j from practical SVG implementations.
+- **From**: [#196](https://github.com/jburnhams/taxonomies/issues/196)
+- **Outcome**: candidate, `artifact-starter`, with "starter" as an alias (J35). The three name-test readers took bare "starter" for a template or a prompt, and "first-draft source" for source material; "artifact starter" kept the right sense (the initial artifact). Keep writing "starter" meanwhile; `lookup` finds it.
+- **Answered**: 2026-12-21, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### artifact (`issue-195`)
+
+- **Ask**: new
+- **Concept**: An artifact is durable content produced by, or handed to, a run, with an identity, media type and provenance, rather than a transient tool-result message. It includes drafts and derived representations such as renders as well as final documents. A reference to an artifact is only a pointer to it.
+- **Looked at**: Exact lookup found no term. `tool-result` is the message returned to the model, not necessarily the stored content it references. `MCP App` names an interactive MCP-supplied view and excludes a model's generated HTML. `recording` is an operation that keeps context, not the resulting general-purpose artifact.
+- **Example**: https://github.com/jburnhams/strata-agent/blob/ee49a131a7c043344ce4af260a0398620bdd83ea/src/strataagent/artifacts.py
+- **Warrant**: 482 uses of "artifact" or "artifacts" in agent-design spec/*.md on 2026-12-20 (mechanical count). §4j gives whole artifacts to readers, versions them and stores accepted drafts, while existing tool-result and MCP App terms cover neither all of those roles nor the provenance-bearing object itself.
+- **Asked**: agent-design authoring-pragmatism pass, 2026-12-20, after the discussion in jburnhams/strata-agent and the pitfall of preserving artifact lineage across new kinds.
+- **From**: [#195](https://github.com/jburnhams/taxonomies/issues/195)
+- **Outcome**: candidate, `artifact`. Clear for two readers and partial for the third. Kept apart from `tool-result` (the transient message), `mcp-app` and a Claude Artifact (one product's page) by its scope and near miss. Several of the asker's other requests (#196-#198) build on it.
+- **Answered**: 2026-12-21, Claude (intake in the Taxonomies project, asked by Jonathan)

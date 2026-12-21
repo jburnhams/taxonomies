@@ -1,0 +1,611 @@
+[
+ {
+  "reader": "claude",
+  "label": "quadrilateral",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: quadrilateral\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "quadrilateral",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: quadrilateral\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "pentagon",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: pentagon\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "pentagon",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: pentagon\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "item generator",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: item generator\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "item generator",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: item generator\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "template revision",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template revision\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "template revision",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template revision\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "template input",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template input\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "template input",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template input\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "word list",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: word list\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "word list",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: word list\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "scaffolding stage",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: scaffolding stage\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "scaffolding stage",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: scaffolding stage\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "template role",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template role\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "template role",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template role\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "template overlay",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template overlay\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "template overlay",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template overlay\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "parametric manipulative",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: parametric manipulative\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "parametric manipulative",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: parametric manipulative\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "artifact",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: artifact\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "artifact revision",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: artifact revision\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "starter",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: starter\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "acceptance policy",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: acceptance policy\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "kill switch",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: kill switch\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "effort level",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: effort level\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "artifact starter",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: artifact starter\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "starting artifact",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: starting artifact\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "claude",
+  "label": "first-draft source",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: first-draft source\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "quadrilateral",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: quadrilateral\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "quadrilateral",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: quadrilateral\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "pentagon",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: pentagon\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "pentagon",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: pentagon\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "item generator",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: item generator\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "item generator",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: item generator\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "template revision",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template revision\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "template revision",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template revision\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "template input",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template input\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "template input",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template input\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "word list",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: word list\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "word list",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: word list\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "scaffolding stage",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: scaffolding stage\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "scaffolding stage",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: scaffolding stage\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "template role",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template role\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "template role",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template role\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "template overlay",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template overlay\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "template overlay",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template overlay\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "parametric manipulative",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: parametric manipulative\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "parametric manipulative",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: parametric manipulative\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "artifact",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: artifact\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "artifact revision",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: artifact revision\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "starter",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: starter\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "acceptance policy",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: acceptance policy\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "kill switch",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: kill switch\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "effort level",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: effort level\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "artifact starter",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: artifact starter\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "starting artifact",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: starting artifact\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "neon",
+  "label": "first-draft source",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: first-draft source\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "quadrilateral",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: quadrilateral\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "quadrilateral",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: quadrilateral\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "pentagon",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: pentagon\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "pentagon",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: pentagon\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "item generator",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: item generator\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "item generator",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: item generator\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "template revision",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template revision\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "template revision",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template revision\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "template input",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template input\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "template input",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template input\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "word list",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: word list\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "word list",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: word list\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "scaffolding stage",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: scaffolding stage\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "scaffolding stage",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: scaffolding stage\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "template role",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template role\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "template role",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template role\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "template overlay",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template overlay\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "template overlay",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: template overlay\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "parametric manipulative",
+  "frame": "a",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about learning and education: curricula, skills, and adaptive learning apps. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: parametric manipulative\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "parametric manipulative",
+  "frame": "b",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The label below is a term used in teaching primary-school children (ages 4 to 11): phonics and early reading, maths, science, geography, art, music or computing. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: parametric manipulative\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "artifact",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: artifact\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "artifact revision",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: artifact revision\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "starter",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: starter\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "acceptance policy",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: acceptance policy\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "kill switch",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: kill switch\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "effort level",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: effort level\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "artifact starter",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: artifact starter\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "starting artifact",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: starting artifact\n\nReply with only your guess.",
+  "sha256_matches": true
+ },
+ {
+  "reader": "opencode",
+  "label": "first-draft source",
+  "frame": "c",
+  "prompt": "You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about AI agents: models that act with tools, the harnesses that run them, prompts, and the checks and controls around them. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.\n\nLabel: first-draft source\n\nReply with only your guess.",
+  "sha256_matches": true
+ }
+]

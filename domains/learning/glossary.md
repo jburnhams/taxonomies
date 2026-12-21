@@ -31,6 +31,7 @@ learning-research (private) at `d6e1959`.
 14. **Phonics terms** (2026-12-14, issues 172-174). `onset` keeps the phonics word, paired with `rime`; its scope says it is not a musical note's start, and "syllable onset" is an alias. `schwa` and `minimal pair` are the linguistics words every phonics source uses, with no clearer plain term.
 15. **Relabelled after the name test** (2026-12-14, rounds/candidates-2026-12-14). Read alone in a learning-app taxonomy, 33 of 181 candidate labels were missed by two or more of three reader families, because the bare word has another sense there (a `face` is a flashcard side, a `vertex` a graph node, `area` and `length` are a facet and a lesson length, a `turn` a tutoring exchange, `pulse`, `loop` and `product` meanings in apps). Read as a primary-school term, 95% were clear, so the concepts are fine and the words collide. For 23 of them a qualified label read clearly (by Claude and Gemini, and two of three readers) where the bare one did not, and each took it, with the old label as an alias (the principle: the clear label that needs no context, ambiguous ones become aliases). `left-right direction` is the label because "left and right" read best (clear 3/3) but a label may not contain "and" (T3); "left-right direction" read partial and the bare "lateral direction" was missed 3/3; `segmenting into sounds`, `congruence of shapes`, `similarity of shapes` and `product of numbers` are singular in head (T3 plural flag). Kept despite a miss in the taxonomy framing, because they have one dominant meaning: `omnivore`, `herbivore`, `carnivore`, `deciduous`, `evergreen`, `equator`, `ocean`. Kept with no better label found: `parameter scale`, `block diagram` (no alternative beat it), `direction`, `array`, `temperature`.
 16. **Content units** (2026-12-14, issues 179 to 183). "lesson" reads as a class period (missed by all three readers) so the label is `spoken lesson`, with "lesson" an alias; "claim" read as a legal or insurance claim, so `key claim` (it pairs with a story's key fact), "claim" an alias. `story`, `read-aloud text` and `diagram brief` keep the asked words; all three read as partly or fully clear.
+17. **Name test of the 2026-12-20 template terms** (2026-12-21, `rounds/candidates-2026-12-21`). The eight terms added with the learning architecture were read alone by Claude, Gemini Neon and OpenCode. Read in the taxonomy's own framing, `template revision` (partial, partial, missed) and `template overlay` (partial 3 of 3) and `template role` (missed by Claude and OpenCode, who took a person's role) read only roughly; `item generator`, `word list`, `parametric manipulative` and `scaffolding stage` were partial to clear; `template input` was clear for two. In the primary-school framing the four `template-` labels were missed by all three, which is expected: they name the app's own parts and no child-facing word applies. Three alternatives for `template role` (`template scheduling role`, `template use`, `template purpose`) read no better (none clear for both Claude and Gemini), so no label changed; the architecture's field names keep matching the labels. Left for Jonathan's veto if he would rather rename.
 
 ## Area values (`area`)
 
@@ -4035,6 +4036,30 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Warrant**: learning-research, MEP lesson headings and exercise families
 - **History**: 2026-12-12 added as a primary maths candidate.
 
+### quadrilateral (`quadrilateral`)
+
+- **Definition**: A quadrilateral is a polygon with exactly four sides.
+- **Scope**: Includes squares, rectangles, parallelograms, trapeziums, rhombuses and kites, convex or concave. Excludes a figure with a curved side.
+- **Example**: A kite with sides 2, 2, 3 and 3.
+- **Near miss**: A triangle has three sides; a pentagon has five.
+- **Kind**: thing
+- **Related**: `polygon`, `triangle`, `rectangle`, `pentagon`
+- **Status**: candidate
+- **Warrant**: 85 candidate records (asker's count, not checked here)
+- **History**: 2026-12-21 added (request [`issue-208`](./requests.md)). Name test (T9, frames a and b, Claude, Gemini Neon, OpenCode): clear for all three readers in both frames.
+
+### pentagon (`pentagon`)
+
+- **Definition**: A pentagon is a polygon with exactly five sides.
+- **Scope**: Includes regular and irregular, convex or concave. Excludes a figure with a curved side.
+- **Example**: A regular pentagon with five equal sides and five equal angles.
+- **Near miss**: A hexagon has six sides; a quadrilateral has four.
+- **Kind**: thing
+- **Related**: `polygon`, `triangle`, `quadrilateral`
+- **Status**: candidate
+- **Warrant**: 56 candidate records (asker's count, not checked here)
+- **History**: 2026-12-21 added (request [`issue-207`](./requests.md)). Name test (T9): clear for all three readers in frame b; in frame a Claude read it as a five-part framework (partial), the other two clear.
+
 ### circle (`circle`)
 
 - **Definition**: A circle is a plane curve consisting of all points a fixed positive distance from a centre.
@@ -4386,7 +4411,7 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: learning-architecture agreed design 2026-12-20 ("code in code, data in templates").
-- **History**: 2026-12-20 added as candidate (learning-architecture phase 1).
+- **History**: 2026-12-20 added as candidate (learning-architecture phase 1). 2026-12-21 name test (T9, Claude/Gemini/OpenCode; frame a: partial, partial, partial; frame b: partial, partial, partial); label kept, see J8 item 17.
 
 ### template revision (`template-revision`)
 
@@ -4398,7 +4423,7 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: learning-architecture agreed design 2026-12-20 (immutable DB-backed templates).
-- **History**: 2026-12-20 added as candidate (learning-architecture phase 1).
+- **History**: 2026-12-20 added as candidate (learning-architecture phase 1). 2026-12-21 name test (T9, Claude/Gemini/OpenCode; frame a: partial, partial, missed; frame b: missed, missed, missed); label kept, see J8 item 17.
 
 ### template input (`template-input`)
 
@@ -4410,7 +4435,7 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: learning-architecture agreed design 2026-12-20.
-- **History**: 2026-12-20 added as candidate (learning-architecture phase 1).
+- **History**: 2026-12-20 added as candidate (learning-architecture phase 1). 2026-12-21 name test (T9, Claude/Gemini/OpenCode; frame a: clear, clear, missed; frame b: missed, missed, missed); label kept, see J8 item 17.
 
 ### word list (`word-list`)
 
@@ -4422,7 +4447,7 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: learning-architecture agreed design 2026-12-20 (superseding `domains/flashtap-words`).
-- **History**: 2026-12-20 added as candidate (learning-architecture phase 1).
+- **History**: 2026-12-20 added as candidate (learning-architecture phase 1). 2026-12-21 name test (T9, Claude/Gemini/OpenCode; frame a: partial, partial, partial; frame b: partial, partial, partial); label kept, see J8 item 17.
 
 ### scaffolding stage (`scaffolding-stage`)
 
@@ -4434,7 +4459,7 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: learning-research `exercises/difficulty.md` three-stage progression and learning-architecture agreed design 2026-12-20.
-- **History**: 2026-12-20 added as candidate (learning-architecture phase 1).
+- **History**: 2026-12-20 added as candidate (learning-architecture phase 1). 2026-12-21 name test (T9, Claude/Gemini/OpenCode; frame a: partial, clear, partial; frame b: partial, partial, partial); label kept, see J8 item 17.
 
 ### template role (`template-role`)
 
@@ -4446,7 +4471,7 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Kind**: property
 - **Status**: candidate
 - **Warrant**: learning-architecture agreed design 2026-12-20.
-- **History**: 2026-12-20 added as candidate (learning-architecture phase 1).
+- **History**: 2026-12-20 added as candidate (learning-architecture phase 1). 2026-12-21 name test (T9, Claude/Gemini/OpenCode; frame a: missed, clear, missed; frame b: missed, missed, missed); label kept, see J8 item 17.
 
 ### template overlay (`template-overlay`)
 
@@ -4458,7 +4483,7 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: learning-architecture agreed design 2026-12-20 (deferred seam for stories and lessons).
-- **History**: 2026-12-20 added as candidate (learning-architecture phase 1).
+- **History**: 2026-12-20 added as candidate (learning-architecture phase 1). 2026-12-21 name test (T9, Claude/Gemini/OpenCode; frame a: partial, partial, partial; frame b: missed, missed, missed); label kept, see J8 item 17.
 
 ### parametric manipulative (`parametric-manipulative`)
 
@@ -4470,4 +4495,4 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: learning-architecture agreed design 2026-12-20 (three-way visual boundary).
-- **History**: 2026-12-20 added as candidate (learning-architecture phase 1).
+- **History**: 2026-12-20 added as candidate (learning-architecture phase 1). 2026-12-21 name test (T9, Claude/Gemini/OpenCode; frame a: partial, partial, partial; frame b: partial, partial, partial); label kept, see J8 item 17.

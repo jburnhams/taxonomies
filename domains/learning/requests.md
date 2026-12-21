@@ -868,3 +868,27 @@ outcome, so the asker can look the answer up.
 - **From**: [#179](https://github.com/jburnhams/taxonomies/issues/179)
 - **Outcome**: candidate, `spoken-lesson`
 - **Answered**: 2026-12-14, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### quadrilateral (`issue-208`)
+
+- **Ask**: new
+- **Concept**: A quadrilateral is a polygon with exactly four sides.
+- **Looked at**: `term.py lookup learning "quadrilateral"`: No term found. Closest related: `polygon`, `triangle`, `concave-polygon`; none names this figure.
+- **Example**: Squares, rectangles and kites are quadrilaterals. A triangle has three sides and is not one.
+- **Warrant**: 85 candidate records
+- **Asked**: learning-research MEP 2026-12-21 (diagram models batch)
+- **From**: [#208](https://github.com/jburnhams/taxonomies/issues/208)
+- **Outcome**: candidate, `quadrilateral`. Clear for all three name-test readers in both framings. `rectangle` already uses the word in its definition. Added next to `triangle`.
+- **Answered**: 2026-12-21, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### pentagon (`issue-207`)
+
+- **Ask**: new
+- **Concept**: A pentagon is a polygon with exactly five sides.
+- **Looked at**: `term.py lookup learning "pentagon"`: No term found. Closest related: `polygon`, `triangle`, `concave-polygon`; none names this figure.
+- **Example**: A composite figure's reduced outlines are sorted by side count: 5 sides is a pentagon. 6 sides is a hexagon.
+- **Warrant**: 56 candidate records
+- **Asked**: learning-research MEP 2026-12-21 (diagram models batch)
+- **From**: [#207](https://github.com/jburnhams/taxonomies/issues/207)
+- **Outcome**: candidate, `pentagon`. Clear in the primary-school framing; one reader took it for a five-part framework in the learning-app framing, the other two for the shape. `polygon`'s example already uses it. Not asked: `hexagon` and the other counted polygons, which the asker's sorting by side count will need next; file a request for any that come up.
+- **Answered**: 2026-12-21, Claude (intake in the Taxonomies project, asked by Jonathan)

@@ -1,0 +1,65 @@
+[
+ {
+  "reader": "claude",
+  "label": "template scheduling role",
+  "guess": "A reusable, predefined pattern that assigns a person (such as a teacher, tutor, or instructor) to specific recurring time slots in a schedule, e.g., a standard weekly timetable role that defines who covers which class or session. It's likely a role in a scheduling system that is applied from a template rather than set up individually each time.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:45Z"
+ },
+ {
+  "reader": "claude",
+  "label": "template use",
+  "guess": "Most likely it refers to how often or in what ways teachers, authors, or learners use pre-built templates (such as lesson plan, activity, or course templates) to create or structure learning content, rather than building from scratch. It could also mean tracking adoption of those templates within a learning app or curriculum-design tool.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:45Z"
+ },
+ {
+  "reader": "claude",
+  "label": "template purpose",
+  "guess": "The intended goal or use case a reusable template (such as a lesson plan, activity, or assessment template) is designed to serve, for example whether it's meant for introducing a concept, practicing a skill, or reviewing material.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:45Z"
+ },
+ {
+  "reader": "neon",
+  "label": "template scheduling role",
+  "guess": "The function or purpose that a reusable lesson or exercise template serves within an adaptive learning system's scheduler—such as whether it is used for initial instruction, spaced-repetition review, remediation, or mastery checks. It guides when and why the scheduler should present items generated from that template in a learner's sequence.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:45Z"
+ },
+ {
+  "reader": "neon",
+  "label": "template use",
+  "guess": "Template use likely refers to applying pre-structured formats, scaffolds, or reusable patterns—either by learners to guide their work on tasks and problems, or by educators and adaptive learning apps to generate standardized lessons, exercises, or assessments.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:45Z"
+ },
+ {
+  "reader": "neon",
+  "label": "template purpose",
+  "guess": "The intended pedagogical goal or instructional role of a reusable lesson, activity, or question template within an adaptive learning system. For example, it likely classifies whether a template is meant to introduce a new concept, provide practice, assess mastery, or remediate a skill gap.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:45Z"
+ },
+ {
+  "reader": "opencode",
+  "label": "template scheduling role",
+  "guess": "A predefined user role that grants permission to create, manage, or apply reusable scheduling templates for lessons or learning activities.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:45Z"
+ },
+ {
+  "reader": "opencode",
+  "label": "template use",
+  "guess": "The ability to use pre-designed formats or structures as a starting point to create or complete learning tasks, assignments, or projects.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:45Z"
+ },
+ {
+  "reader": "opencode",
+  "label": "template purpose",
+  "guess": "The intended goal or use case that a reusable template—such as for a lesson plan, activity, or assessment—is designed to support.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:45Z"
+ }
+]

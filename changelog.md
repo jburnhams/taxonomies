@@ -2,6 +2,12 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-21 (term intake)
+
+**Term intake (branch `claude/intake-2026-12-21`).** Jonathan asked for new issues and candidates. Eight new requests: six agents (#195-#198 from the authoring-pragmatism pass, #203 and #204 from the weekly research pass) and two learning (#207, #208 from the MEP diagram batch). Nothing breaking.
+- `domains/agents/`: `artifact`, `artifact-revision`, `artifact-starter`, `acceptance-policy`, `kill-switch`, `effort-level` as candidates.
+- `domains/learning/`: `quadrilateral`, `pentagon` as candidates; name test of the eight 2026-12-20 template terms (no relabel).
+
 ## 2026-12-21
 
 **Phase 5C: reconciled 17 missing early-learning pictures, registered prefixed maps, and populated UK IPA/syllables (branch `claude/pictures-missing-17-and-maps`).** Nothing breaking.
