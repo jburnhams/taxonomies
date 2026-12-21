@@ -1,5 +1,12 @@
 # Pictures taxonomy: changelog
 
+## 2026-12-21 (phase 5C: 17 early-learning concepts and prefixed maps)
+
+**Closed the 17 missing early-learning concepts for `picture-words.csv` and registered Flashtap's two prefixed interactive maps (branch `claude/pictures-missing-17-and-maps`).** Nothing breaking.
+- `concepts.csv`: appended rows `903`-`919` (11 coloured shapes, `keycap 10`, `tooth`, `thumbs up`, `woman`, `man`, `boy`) with `subject_group=unsorted` and `flashtap_category` matching `strata-etch`'s `missing-word-concepts.json` seed (`shapes`, `symbols`, `body`, `gestures`, `people`); appended rows `920` (`map:uk`, `subject_group=place`, alias `map:uk-countries`) and `921` (`map:world`, `subject_group=place`, alias `map:world-continents`, distinct from flat illustration `world map` at row `902`). Existing rows `1`-`902` unchanged (`concepts.csv` CRLF preserved).
+- `facets.md`: recorded the 17 `unsorted` additions under `Unsorted` (S6, awaiting a future facet round) and noted `map:uk` and `map:world` under `place`.
+- `scope.md`: documented the 921-row `concepts.csv` count and the prefixed map names (`map:uk` / `map:uk-countries`, `map:world` / `map:world-continents`).
+
 ## 2026-12-20 (learning architecture phase 1)
 
 **Diagrams, maps and cross-links to `learning` (branch `claude/learning-architecture-phase1`).** Implements the agreed Etch ownership contract (`docs` repo `tech/code/learning-architecture/`). Nothing breaking.

@@ -8,7 +8,7 @@ Following `domains/pictures/concepts.csv`, leaf vocabulary items live in compact
 
 ## Ownership boundary
 
-- **Here (`taxonomies/domains/learning/wordlists/`)**: immutable `id`, preferred `word`, `aliases`, `category`, symmetric `related_confusables`, `differs`, `plural`, `article`, `colour`, `shape`, general UK lexical `ipa` and `syllables` (blank until verified), coarse familiarity `tier`, descriptive `picture_ref` and `status` (`candidate`, `approved`, `deprecated`).
+- **Here (`taxonomies/domains/learning/wordlists/`)**: immutable `id`, preferred `word`, `aliases`, `category`, symmetric `related_confusables`, `differs`, `plural`, `article`, `colour`, `shape`, general UK lexical `ipa` and `syllables`, coarse familiarity `tier`, descriptive `picture_ref` and `status` (`candidate`, `approved`, `deprecated`).
 - **In `learning-research`**: curriculum and programme provenance (`L&S` phase, `NC App 1`, `CDI`, `Dolch`, `NHS`), programme-specific GPC segmentations (`segments`, `onset`) and skill links, keyed by canonical word `id`.
 - **In `strata-etch` / `domains/pictures/`**: picture SVGs, looks, complex `map:`/`diagram:` specs and hit-regions. Rows here hold a descriptive concept name only, never a raw icon-set ID (`noto:*`, `lucide:*`).
 - **In learning apps (for example `flashtap`)**: example sentences, generated voice clips and recorded phonemes.
@@ -28,14 +28,14 @@ Seeded 2026-12-20 from `jburnhams/flashtap` branch `claude/word-confusable` (`sr
 | `related_confusables` | `\|`-separated sorted symmetric IDs of words a learner could confuse |
 | `differs` | Short cue telling confusable pairs apart (required when `related_confusables` is non-empty) |
 | `plural`, `article`, `colour`, `shape` | General linguistic or visual attributes (empty when inapplicable) |
-| `ipa`, `syllables` | General UK pronunciation and syllable count (blank until verified) |
+| `ipa`, `syllables` | General UK (RP/Southern Standard British) phonemic citation form in `/…/` and integer syllable count (cross-checked with `espeak-ng -v en-gb --ipa`; dictionary corrections applied for `scissors` `/ˈsɪzəz/`, `castle` `/ˈkɑːsəl/`, `basket` `/ˈbɑːskɪt/`, `sloth` `/sləʊθ/`, `sandwich` `/ˈsænwɪtʃ/`, `banana` `/bəˈnɑːnə/`, `handbag` `/ˈhændbæɡ/`, and `/ə/` before syllabic `l`; triphthongs counted as two syllables in `lion`, `flower`, `fire engine` and `orange diamond`; not yet teacher/phonetician-reviewed) |
 | `tier` | Coarse general familiarity tier (`0`-`3`; curriculum citations live in `learning-research`) |
 | `picture_ref` | Descriptive `domains/pictures/` concept name (never `noto:*` or `lucide:*`) |
 | `status` | `candidate`, `approved` or `deprecated` (seeded rows start `candidate` until reviewed; deprecate, never delete) |
 
-### Pending `domains/pictures/` concept entries (17 of 192)
+### `domains/pictures/` reconciliation (192 of 192)
 
-175 of 192 rows match existing headings in `domains/pictures/concepts.csv`. The 17 rows below were absent from Flashtap's `catalogue.json` (and therefore Etch) at seed time and carry provisional descriptive `picture_ref` values pending addition to `domains/pictures/` and `strata-etch`:
+All 192 rows match headings in [`../../pictures/concepts.csv`](../../pictures/concepts.csv). The 17 rows that were absent from Flashtap's original `catalogue.json` were added as concepts `903`-`919` on 2026-12-21 with `subject_group=unsorted` (pending a future facet round covering shapes, symbols, body parts, gestures and people):
 
-- Shapes (11): `red-circle`, `blue-circle`, `green-circle`, `yellow-circle`, `red-square`, `blue-square`, `green-square`, `orange-square`, `white-square`, `black-square`, `orange-diamond`
-- Other (6): `ten` (`keycap 10`), `tooth` (`tooth`), `thumb` (`thumbs up`), `mother` (`woman`), `father` (`man`), `brother` (`boy`)
+- Shapes (`903`-`913`, `flashtap_category=shapes`): `red circle`, `blue circle`, `green circle`, `yellow circle`, `red square`, `blue square`, `green square`, `orange square`, `white square`, `black square`, `orange diamond`
+- Other (`914`-`919`): `ten` (`keycap 10`, `symbols`), `tooth` (`tooth`, `body`), `thumb` (`thumbs up`, `gestures`), `mother` (`woman`, `people`), `father` (`man`, `people`), `brother` (`boy`, `people`)
