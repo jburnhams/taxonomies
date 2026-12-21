@@ -8,6 +8,7 @@
 - `concepts.csv`: 207 concepts relabelled (two families agreed on 188, the drafting agent decided 19).
 - Round `stage2-round-2`: Fleiss' kappa 0.92 on 96 fresh names across three families (T7 and T8 pass); T9 clear 14/14 for the labels in use. Gemini ran on the paid key (one call, allowed by Jonathan).
 - `tools/check_round.py`: `Unsorted` is accepted as an answer (S6) instead of an error; one test added.
+- Review fixes (strata-agent, 2026-12-21): the `home`, `clothing` and `sky-weather` scopes now say what the data does with umbrellas (`clothing`, an umbrella on the ground `home`, rain drops `sky-weather`); this edits Scope text the round-2 raters saw, so those three entries are **revised after their test** and want a retest before approval. `fuel pump` and the two traffic lights moved from `vehicle` to `place` to match the published definition. `same_as_ids` is now symmetric. Round 1's report records that its gold labels came from the drafters, that the drafters used looser descriptions, and that draft transcripts are not committed; `rounds/README.md` says the scripts are a record, not a pipeline.
 - Not done: T10 and T11; an agreement test of `made-thing`.
 
 ## 2026-12-20 (stage 2, round 1)

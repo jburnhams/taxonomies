@@ -74,7 +74,7 @@ that is not obvious). Everything is `candidate` until stage 1 passes its rounds 
 ### subject group (`subject-group`)
 
 - **Definition**: A subject group is a sorting question for a concept: which broad kind of thing does the picture show.
-- **Scope**: Facet. Sixteen values, a split of the five groups of the Noto emoji set that flashtap's catalogue uses. Excludes tags, which are free words.
+- **Scope**: Facet. Sixteen values (the leaves; `made-thing` is the parent of nine of them), a split of the five groups of the Noto emoji set that flashtap's catalogue uses. Excludes tags, which are free words.
 - **Aliases**: category
 - **Example**: [catalogue.json: category field](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
 - **Near miss**: A look: a group says what is shown, a look says how it is drawn.
@@ -112,7 +112,7 @@ that is not obvious). Everything is `candidate` until stage 1 passes its rounds 
 ### sky weather (`sky-weather`)
 
 - **Definition**: Sky weather is a subject group of concepts that are the sky, the weather or a natural element.
-- **Scope**: Includes the sun, moon phases, stars, clouds, rain, snow, fire, water and mountains. Excludes a place built by people (`place`) and an umbrella (`home`). (60 of 902 pictures)
+- **Scope**: Includes the sun, moon phases, stars, clouds, rain, snow, fire, water and mountains. Excludes a place built by people (`place`) and an umbrella, which is `clothing` (rain drops falling on one is `sky-weather`). (60 of 902 pictures)
 - **Example**: [catalogue.json: rainbow](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
 - **Near miss**: A weather vane on a roof: a `tool-device`.
 - **Kind**: property
@@ -160,7 +160,7 @@ that is not obvious). Everything is `candidate` until stage 1 passes its rounds 
 ### clothing (`clothing`)
 
 - **Definition**: Clothing is a subject group of concepts that are worn on the body.
-- **Scope**: Includes shirts, shoes, hats, bags, jewellery and glasses. Excludes a tool kept in a pocket (`tool-device`). (54 of 902 pictures)
+- **Scope**: Includes shirts, shoes, hats, bags, jewellery, glasses and umbrellas held or carried. Excludes a tool kept in a pocket (`tool-device`). (54 of 902 pictures)
 - **Example**: [catalogue.json: shirt](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
 - **Near miss**: A suitcase: it is a `home` thing carried, not worn.
 - **Kind**: property
@@ -184,7 +184,7 @@ that is not obvious). Everything is `candidate` until stage 1 passes its rounds 
 ### household item (`home`)
 
 - **Definition**: A household item is a subject group of concepts that are everyday things of a house.
-- **Scope**: Includes furniture, beds, baths, toilets, cleaning and washing items, lamps, doors, windows, mirrors, wall clocks, candles and umbrellas. Excludes paper and stationery (`office`), money (`money`) and a tool or device (`tool-device`). (40 of 902 pictures)
+- **Scope**: Includes furniture, beds, baths, toilets, cleaning and washing items, lamps, doors, windows, mirrors, wall clocks, candles and an umbrella lying on the ground. Excludes paper and stationery (`office`), money (`money`) and a tool or device (`tool-device`). (40 of 902 pictures)
 - **Example**: [catalogue.json: sofa](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
 - **Near miss**: A pencil: it is an `office` thing.
 - **Kind**: property
@@ -268,7 +268,7 @@ that is not obvious). Everything is `candidate` until stage 1 passes its rounds 
 ### made thing (`made-thing`)
 
 - **Definition**: A made thing is a subject group of concepts that are objects people make and use, and the parents of nine narrower groups.
-- **Scope**: Parent only: no picture is sorted into it, only into one of its nine children (`clothing`, `tool-device`, `home`, `office`, `money`, `sport`, `toy-game`, `award`, `party-festival`). Excludes food (`food`), vehicles (`vehicle`) and buildings (`place`).
+- **Scope**: A parent that stays empty by design (spec T6's "no empty value" is about leaves, and this value exists only to keep the top level near a dozen, S5): no picture is sorted into it, only into one of its nine children (`clothing`, `tool-device`, `home`, `office`, `money`, `sport`, `toy-game`, `award`, `party-festival`). Excludes food (`food`), vehicles (`vehicle`) and buildings (`place`).
 - **Example**: [catalogue.json: hammer](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
 - **Near miss**: A taxi: a `vehicle`.
 - **Kind**: property

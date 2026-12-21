@@ -14,7 +14,7 @@
 | `subject-group` | 66 fresh items, 6 per value | 61/66 (92%) | **0.94** | 0.93 | 0.97 | 0.92 | 0 | 63 / 62 / 61 |
 
    Raters: Claude CLI `2.1.353 (Claude Code)` (`claude-sonnet-5-5`), OpenAI Codex CLI `codex-cli 0.179.0` (`gpt-6.3-astra`), Gemini API (`gemini-3.8-flash`), each through `tools/run_rater.py` with its run record in `runs/`. The CLI's own built-in system prompt cannot be removed (M6). The Codex CLI cannot turn tools off and still loads the user's `~/.codex/AGENTS.md` (recorded as a deviation in its run record).
-   The five disagreements are `folding hand fan` (clothing or household-office), `fuel pump` (place or tool-device), `shopping cart` (vehicle or household-office), `musical score`, `brick`, `skateboard`. They sit on the `tool-device` / `household-office` edge, or on things that are both a place and a machine. A first run on a different 66-name sample, with definitions typed in the prompt before they were written into the glossary, gave kappa 0.98; it was discarded because the raters had not seen the glossary's own wording, and the sample was redrawn.
+   The five items the raters did not agree on are `folding hand fan` and `musical score` (household-office against another value), `fuel pump` (place or tool-device), `brick` and `skateboard` (play-celebration or vehicle). All three raters also put `shopping cart` in `household-office` against the intended `vehicle`: a shared miss, not a disagreement. A first run on a different 66-name sample, with definitions typed in the prompt before they were written into the glossary, gave kappa 0.98; it was discarded because the raters had not seen the glossary's own wording, and the sample was redrawn.
 3. **Name test (T9)**: each of the eleven new labels was read, with no definition and one label per fresh session, by Claude and OpenAI (Gemini's free API timed out on most labels, so its readings were dropped). Scored against the key ideas in `name-test/PREREGISTRATION.md`, written before any guess:
 
 | Label | Score |
@@ -26,6 +26,13 @@
    **T9 clear: 18/22.** Both partial labels are marked `rename-recommended` in `round.json` (try `home and office item` and `game and party item`); the ids stay (spec G4) and a rename is Jonathan's choice after a retest.
 4. **Multi-sense names**: both families flagged 39 of the 902 names as having another common sense; 30 are written up as concept entries in `glossary.md` (six from stage 1, 24 new) with the Etch heading in each entry's Warrant and in `concepts.csv` (for example `bat (animal)`, `kite (toy)`). A further 61 were flagged by one family only and are not entries yet (they are mostly weak senses such as `turkey` the country); they are listed in `drafts.json` for a later pass.
 5. **Near-duplicate pairs**: the two families named 37 pairs, 8 of them both times, of names that are the same thing with a different picture or spelling (`aeroplane` and `airplane`, `grape` and `grapes`, `seedling` and `sprout`). They are recorded in `concepts.csv` (`same_as_ids`) and **not merged**: whether a concept has one picture or two is Etch's decision, not the taxonomy's.
+
+## Caveats found in review
+
+- **Gold labels are not independent.** The `intended` value of each sampled item is the label from the two drafting families (Claude, Gemini), so for items they did not disagree on, their "matching intended" counts a model agreeing with its own earlier answer, and the Claude-Gemini kappa is flattered. OpenAI is the only rater independent of the drafts. The agreement figure is still evidence about the definitions, but it is not a score of correctness.
+- **The drafters worked from looser descriptions than the frozen definitions** (`draft-prompt-*.md` against `definitions-snapshot.json`): the draft text put road furniture such as traffic lights under `vehicle`, listed seaweed and bamboo under `plant` and cutlery under `food`. After review, `fuel pump`, `horizontal traffic light` and `vertical traffic light` were moved from `vehicle` to `place` to match the published definition; no other label was changed.
+- **Draft raw transcripts are not committed.** They held session metadata; `drafts.json` is the committed record of what the drafters answered, and the draft run records' `raw_file` and `answer_file` entries point at files that are not in the repository.
+- **The scripts in this folder are a record, not a pipeline.** Later rounds changed the glossary and `concepts.csv`, so they cannot be rerun to reproduce round 1 (see `README.md` here).
 
 ## What this does not claim
 

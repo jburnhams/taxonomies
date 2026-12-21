@@ -15,7 +15,7 @@
 | Stage | Covers | Status |
 |---|---|---|
 | 1. Kernel | the design's own words (picture, concept, look, audience, subject group), the five subject groups of the catalogue, and the concepts whose names have more than one sense | started 2026-12-20 (first batch, 16 entries) |
-| 2. Concepts | a heading word, plural and aliases for each of the 902 catalogue pictures, and a finer subject-group set | rounds 1 and 2 done 2026-12-20: finer set (16 values) and a group, heading and aliases for all 902 in [`concepts.csv`](./concepts.csv); two labels to retest; no approvals |
+| 2. Concepts | a heading word, plural and aliases for each of the 902 catalogue pictures, and a finer subject-group set | rounds 1 and 2 done 2026-12-20: finer set (16 values) and a group, heading and aliases for all 902 in [`concepts.csv`](./concepts.csv); `home` and `office` relabelled after a name test; Jonathan's choice between old and new labels (G4) and T10/T11 remain; no approvals |
 | 3. Requests | names callers ask for that no concept covers, answered through `term-request` issues | not started (needs Etch serving) |
 
 ## Why not all 902 now
