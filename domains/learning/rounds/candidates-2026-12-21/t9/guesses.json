@@ -1,0 +1,785 @@
+[
+ {
+  "reader": "claude",
+  "label": "quadrilateral",
+  "frame": "a",
+  "guess": "A quadrilateral is a four-sided polygon, so in a learning taxonomy it most likely names a geometry topic or skill: identifying, classifying, and working with shapes like squares, rectangles, parallelograms, and trapezoids, usually in elementary or middle-school math.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "33f1f3eee334edb9a9d548cddfd753a116ee3a331bf90cf6723b099449ba9d52"
+ },
+ {
+  "reader": "claude",
+  "label": "quadrilateral",
+  "frame": "b",
+  "guess": "A quadrilateral is a flat (2D) shape with four straight sides and four corners, such as a square, rectangle, rhombus, or trapezium.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "9c0fbec4ed39fd26e21cd3b374500a3c21697819a681c3312076f3dbcdd293b1"
+ },
+ {
+  "reader": "claude",
+  "label": "pentagon",
+  "frame": "a",
+  "guess": "Most likely a five-part model or framework in the curriculum, such as a five-sided diagram of five linked skills, competencies, or stages that learners move through. It could also be a geometry topic about five-sided shapes, but in a taxonomy it more likely names a five-component structure.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "fea1619da7d5a38664519e60d51102d9d25cae68f5294f797aa1c86568a5c5e7"
+ },
+ {
+  "reader": "claude",
+  "label": "pentagon",
+  "frame": "b",
+  "guess": "A pentagon is a flat (2D) shape with five straight sides and five angles. In maths lessons, children learn to recognise and name it alongside other polygons like triangles, squares and hexagons.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "20f0984061cc7e5fbc338387985fed519fdfc35115efc55743c667a82ed491fd"
+ },
+ {
+  "reader": "claude",
+  "label": "item generator",
+  "frame": "a",
+  "guess": "A tool or system that automatically creates practice questions, exercises, or test items (e.g., math problems or quiz questions) for learners, often by varying templates or drawing on a skill or content model so the app can supply fresh material for practice or assessment.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "1523f87f8cbe3709fe68a94fde9197041929cfe050a445d48b77ee12bd3fd3ee"
+ },
+ {
+  "reader": "claude",
+  "label": "item generator",
+  "frame": "b",
+  "guess": "Most likely a tool (often a computing or maths worksheet/program) that automatically produces questions, problems or examples, such as random sums or practice items, for pupils to answer. It may also mean something that creates objects or words for a game or exercise.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "3519d0e9fd866a0de4fc5184766351061e9264a045c5e77748d59a6bb7e1065a"
+ },
+ {
+  "reader": "claude",
+  "label": "template revision",
+  "frame": "a",
+  "guess": "A \"template revision\" most likely means an updated version of a reusable lesson, activity, or assessment template, such as a standard layout for lesson plans, quiz items, or curriculum units. It refers to a change or new iteration of that template, which may then be applied to the content built from it.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "5fdedd5fc45208642e2de4534d978c973e68732257f5ea026c45588282b8d3ee"
+ },
+ {
+  "reader": "claude",
+  "label": "template revision",
+  "frame": "b",
+  "guess": "Most likely a computing or design term: going back over a pre-made layout or pattern (such as a worksheet, document, or sentence frame) and changing or improving it, so it works better for a purpose. Alternatively, in maths or art, it could mean checking and refining a reusable shape or stencil.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "8af48ccebd03e0241b2dd06fe92a26e41c2641317d5513bf27960f652017e39b"
+ },
+ {
+  "reader": "claude",
+  "label": "template input",
+  "frame": "a",
+  "guess": "A \"template input\" most likely means the structured pieces of content an educator or content author fills in to populate a reusable lesson or exercise template, such as the question text, answer options, or hints. It's the data supplied to a predefined format so the app can generate many similar learning items.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "215f65799f0266da4a7324050ea42432d0c8c8ba08080b9d443745285e3fb995"
+ },
+ {
+  "reader": "claude",
+  "label": "template input",
+  "frame": "b",
+  "guess": "In computing, a \"template input\" most likely means a ready-made frame or pattern a child fills in with their own values, such as a program or worksheet with blanks where they type in their own numbers, words or commands. It gives the structure so the child only supplies the missing input.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "b45839bec16c8c8e4c15b535906aa83e4cbb3aea6ff4a90f6aee269f836b3c04"
+ },
+ {
+  "reader": "claude",
+  "label": "word list",
+  "frame": "a",
+  "guess": "A curated set of vocabulary words that learners study or practice, such as a spelling list, a set of foreign-language terms, or key terms for a subject. In an adaptive learning app, it would be the collection of items the learner is drilled on.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "b76fb2ed8d82e62b8bbc1e779f6d418c43530611b533bd324ee64fb0205f1209"
+ },
+ {
+  "reader": "claude",
+  "label": "word list",
+  "frame": "b",
+  "guess": "A \"word list\" is a list of words grouped for children to read, spell, or learn, such as a set of words sharing a phonics pattern (e.g. words with \"ai\") or common/high-frequency words for spelling practice.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "f88bcd1041e344f08f9c3ca14de5c7b6851b055b5b8966bf1b683aede7eeed27"
+ },
+ {
+  "reader": "claude",
+  "label": "scaffolding stage",
+  "frame": "a",
+  "guess": "A phase in a learning sequence where the learner receives heavy support, such as hints, worked examples, or guided prompts, to help them complete tasks they couldn't yet do alone. The support is typically reduced in later stages as the learner gains competence.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "bb67c55220117246f1079a7d3b86e33252350d541d7e896b3de535b074a97113"
+ },
+ {
+  "reader": "claude",
+  "label": "scaffolding stage",
+  "frame": "b",
+  "guess": "A stage in learning where the teacher gives children temporary support, such as prompts, modelled examples, sentence starters or guided steps, to help them complete a task they can't yet do alone. The support is gradually reduced as their confidence and skill grow.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "510ea74d399c5fcbad49b122cd2653a1ce87e6971ebc1e19456bc5cbab78107b"
+ },
+ {
+  "reader": "claude",
+  "label": "template role",
+  "frame": "a",
+  "guess": "A predefined, reusable role definition (e.g., \"learner,\" \"instructor,\" \"reviewer\") that sets a pattern of permissions or responsibilities, which can be applied to users or activities within a course or learning app. It likely serves as a blueprint from which specific role assignments are created.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "34ea005c695456c04dd9b437d55448f49b29c42b34b7c36ffc11181437e90efd"
+ },
+ {
+  "reader": "claude",
+  "label": "template role",
+  "frame": "b",
+  "guess": "Most likely a role-play or drama/computing-style term where a child takes on a set part following a pre-set pattern, such as in a class activity where pupils each act out a defined job (e.g. a \"template\" character or function in a group task or algorithm game). It may also mean a defined role a pupil follows from a ready-made model or outline.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "ee2028e669a7bd5d88e7df9c9acbb8893322aced0fb52aea94f495a4cc9e7581"
+ },
+ {
+  "reader": "claude",
+  "label": "template overlay",
+  "frame": "a",
+  "guess": "A \"template overlay\" most likely refers to a reusable layer of structure or content (such as a standard lesson framework, scaffold, or set of prompts) that is placed on top of an existing curriculum or learning activity to customize or standardize it without rebuilding the underlying material. It could also mean a visual or guidance layer applied over a base learning template, like a rubric or annotation layer.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "3f7e4dbb4b2793759f2e2769c01624596ed69302fd3d8f10d1ac2c187f4f0345"
+ },
+ {
+  "reader": "claude",
+  "label": "template overlay",
+  "frame": "b",
+  "guess": "A \"template overlay\" is most likely a transparent sheet or guide (physical or on-screen) placed over a picture, worksheet, or workspace to help children trace, line up, or fill in shapes, letters, or patterns. In computing or art, it might be a ready-made layout laid on top of their work to guide where things go.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "bf6f3d0737f54022a4789ab453dd043e6853995877af184a03b545b5e1ed41ef"
+ },
+ {
+  "reader": "claude",
+  "label": "parametric manipulative",
+  "frame": "a",
+  "guess": "A digital, interactive learning object (like a virtual manipulative) whose behavior or properties can be adjusted through parameters, such as sliders or inputs, so learners can explore how changing values affects a concept (e.g., changing coefficients in a graph or ratio model).",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "85a256d9d7425def19bdd6fc3a437c9703172f65d463d205ad9cffeb4e7b01d4"
+ },
+ {
+  "reader": "claude",
+  "label": "parametric manipulative",
+  "frame": "b",
+  "guess": "A hands-on classroom tool or physical object whose features can be adjusted or varied (e.g. sliders, adjustable-size blocks, or settings) so children can explore how changing one value affects the outcome, such as in maths or computing.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "3a1965780c1fb8d79df8ecec5343c6acdc2681ae20198f8dfe67f495286f6367"
+ },
+ {
+  "reader": "claude",
+  "label": "artifact",
+  "frame": "c",
+  "guess": "An output produced by an agent during its work, such as a file, document, code, report, or other saved product, that persists beyond the conversation and can be inspected, reviewed, or reused.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "4a27fb41fd97dd1448248d348a48a69749e12d147bb600032fcaf656c8555b5c"
+ },
+ {
+  "reader": "claude",
+  "label": "artifact revision",
+  "frame": "c",
+  "guess": "An \"artifact revision\" most likely means an updated or modified version of something an agent produced (such as a document, code file, or plan), either a new iteration after feedback or a tracked version in the history of that output. It could also refer to the step where the agent edits its own prior output in response to critique or failed checks.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "490ae253031c4b875995057063b7b98f881474baaf9a7140b653f66a06b3d64d"
+ },
+ {
+  "reader": "claude",
+  "label": "starter",
+  "frame": "c",
+  "guess": "A \"starter\" most likely refers to an initial prompt, template, or seed input that kicks off an agent's task or conversation, such as a conversation starter or starter prompt that gets the model going. It could also mean a starter project or scaffold used to bootstrap an agent setup.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "2007a755f5b377882d5858ce4ef9561c90d137771c9b47c7c835d719ed70081f"
+ },
+ {
+  "reader": "claude",
+  "label": "acceptance policy",
+  "frame": "c",
+  "guess": "A rule set that defines the criteria an agent's output or action must meet to be accepted, such as passing checks or reviews, before it is allowed to proceed or be treated as done. It likely governs what gets approved automatically versus rejected or escalated for human review.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "66fe1587047e8472b21a94c91889ad43c6d32332bdc92f27952f8b72f55feed2"
+ },
+ {
+  "reader": "claude",
+  "label": "kill switch",
+  "frame": "c",
+  "guess": "A control that lets a human or automated monitor immediately halt a running agent or its actions, such as stopping all tool calls or shutting down the session, when it behaves unsafely or unexpectedly. It's an emergency stop mechanism for shutting the agent down quickly and reliably.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "aa752db47d7ee630d7b066ddcdd7fc0569ae1374b63b7fce68bb6dca91f06f9c"
+ },
+ {
+  "reader": "claude",
+  "label": "effort level",
+  "frame": "c",
+  "guess": "A setting that controls how much thinking or computation the model spends on a task, such as how long it reasons or how many steps and tool calls it takes before answering. Higher levels trade more time and cost for potentially better results, and lower levels favor speed and cheapness.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "53dc16b611a2acab25c4096e5fc6b3e24b83d27d89f88137a1b07579a216e31f"
+ },
+ {
+  "reader": "claude",
+  "label": "artifact starter",
+  "frame": "c",
+  "guess": "A seed or template that bootstraps an agent task by supplying the initial artifact (such as a starter file, code skeleton, or document) the agent begins working from and modifies, rather than starting from a blank slate.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "1e4c6ec2f1c04970dee5f7caca49b47b2c6609defbe3f721ddf3bb78374a8826"
+ },
+ {
+  "reader": "claude",
+  "label": "starting artifact",
+  "frame": "c",
+  "guess": "The initial input or seed material an agent begins a task with, such as a starter file, draft, code skeleton, or document that the agent then modifies, builds on, or refines. It's the baseline state of the work product before the agent's actions change it.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "79ea83170b461c55a3bd455bedbd2f351ffe28520b607b55c34af93f526ff64f"
+ },
+ {
+  "reader": "claude",
+  "label": "first-draft source",
+  "frame": "c",
+  "guess": "The original raw material an agent uses to produce its initial draft output, such as the documents, data, or reference text it drew on before any revision or review. It identifies where the first version of a response or artifact came from, so later edits and checks can be traced back to it.",
+  "model": "claude-sonnet-5-5",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "297db5d520e0683f61f3a2fd5d5e50b339e65ee54c68f846847b8b230aae5742"
+ },
+ {
+  "reader": "neon",
+  "label": "quadrilateral",
+  "frame": "a",
+  "guess": "A geometry curriculum topic or skill focused on four-sided polygons—such as squares, rectangles, parallelograms, rhombuses, and trapezoids—including identifying, classifying, and reasoning about their properties and measurements.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "33f1f3eee334edb9a9d548cddfd753a116ee3a331bf90cf6723b099449ba9d52"
+ },
+ {
+  "reader": "neon",
+  "label": "quadrilateral",
+  "frame": "b",
+  "guess": "A quadrilateral is a flat, two-dimensional (2D) shape that has four straight sides and four angles, such as a square, rectangle, rhombus, or trapezium.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "9c0fbec4ed39fd26e21cd3b374500a3c21697819a681c3312076f3dbcdd293b1"
+ },
+ {
+  "reader": "neon",
+  "label": "pentagon",
+  "frame": "a",
+  "guess": "In a learning and education taxonomy, \"pentagon\" most likely refers to the geometric concept of a five-sided polygon taught in mathematics curricula. Alternatively, if used metaphorically as a framework label, it could denote a five-part pedagogical model or skill structure with five interconnected components.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "fea1619da7d5a38664519e60d51102d9d25cae68f5294f797aa1c86568a5c5e7"
+ },
+ {
+  "reader": "neon",
+  "label": "pentagon",
+  "frame": "b",
+  "guess": "A pentagon is a flat (2D) polygon with five straight sides and five corners (vertices), taught in primary maths as part of shape recognition and geometry. A regular pentagon has all five sides and angles equal, while an irregular pentagon has sides or angles of different sizes.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "20f0984061cc7e5fbc338387985fed519fdfc35115efc55743c667a82ed491fd"
+ },
+ {
+  "reader": "neon",
+  "label": "item generator",
+  "frame": "a",
+  "guess": "A tool, algorithm, or template-based system that automatically creates assessment questions, practice problems, or exercises (\"items\"). In adaptive learning, it typically generates varied items on demand to target specific skills, learning objectives, or difficulty levels.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "1523f87f8cbe3709fe68a94fde9197041929cfe050a445d48b77ee12bd3fd3ee"
+ },
+ {
+  "reader": "neon",
+  "label": "item generator",
+  "frame": "b",
+  "guess": "A tool, program, or template that automatically creates practice questions, problems, or learning prompts—such as maths sums, phonics words, or quiz items—from a set of rules or parameters. It allows teachers or learning software to produce many varied exercises for pupils without writing each one individually.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "3519d0e9fd866a0de4fc5184766351061e9264a045c5e77748d59a6bb7e1065a"
+ },
+ {
+  "reader": "neon",
+  "label": "template revision",
+  "frame": "a",
+  "guess": "A template revision is a specific version or update of a reusable blueprint—such as a problem generator, question format, or lesson layout—used to create learning activities or curriculum content. Tracking revisions allows adaptive learning apps and educators to improve or fix templates over time while preserving consistency and history for previously generated items.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "5fdedd5fc45208642e2de4534d978c973e68732257f5ea026c45588282b8d3ee"
+ },
+ {
+  "reader": "neon",
+  "label": "template revision",
+  "frame": "b",
+  "guess": "Template revision most likely means reviewing and modifying an existing starter template—such as a digital document, coding scaffold, or design pattern—to improve it or adapt it for a specific task. In a primary-school context, it could also refer to revisiting and consolidating previously learned material using a structured, reusable template.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "8af48ccebd03e0241b2dd06fe92a26e41c2641317d5513bf27960f652017e39b"
+ },
+ {
+  "reader": "neon",
+  "label": "template input",
+  "frame": "a",
+  "guess": "A parameter, variable, or piece of data supplied to a reusable question, exercise, or lesson template to generate a specific learning item. In an adaptive learning app, these inputs let the system dynamically vary content, values, or context while keeping the underlying instructional structure the same.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "215f65799f0266da4a7324050ea42432d0c8c8ba08080b9d443745285e3fb995"
+ },
+ {
+  "reader": "neon",
+  "label": "template input",
+  "frame": "b",
+  "guess": "A pre-structured form, fill-in-the-blank field, or starter framework—most likely in computing or guided digital activities—where pupils enter their own data, words, or values into a fixed format. It helps young learners provide structured information without having to design the layout or syntax from scratch.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "b45839bec16c8c8e4c15b535906aa83e4cbb3aea6ff4a90f6aee269f836b3c04"
+ },
+ {
+  "reader": "neon",
+  "label": "word list",
+  "frame": "a",
+  "guess": "A curated collection of vocabulary words or key terms grouped together for study, practice, or assessment, such as for a specific lesson, grade level, or language-learning unit.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "b76fb2ed8d82e62b8bbc1e779f6d418c43530611b533bd324ee64fb0205f1209"
+ },
+ {
+  "reader": "neon",
+  "label": "word list",
+  "frame": "b",
+  "guess": "A curated set of words given to children to practise reading, spelling, or learning—such as high-frequency sight words, topic vocabulary, words sharing a phonics pattern, or statutory spelling words for a particular year group.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "f88bcd1041e344f08f9c3ca14de5c7b6851b055b5b8966bf1b683aede7eeed27"
+ },
+ {
+  "reader": "neon",
+  "label": "scaffolding stage",
+  "frame": "a",
+  "guess": "The current phase or level of instructional support provided to a learner as they develop a skill or complete a task. It typically tracks progression along a spectrum from heavy guidance (such as worked examples, cues, or step-by-step hints) through gradually faded assistance to independent practice.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "bb67c55220117246f1079a7d3b86e33252350d541d7e896b3de535b074a97113"
+ },
+ {
+  "reader": "neon",
+  "label": "scaffolding stage",
+  "frame": "b",
+  "guess": "The phase of a lesson or learning sequence in which the teacher provides temporary, structured support—such as modelling, prompts, or guided steps—to help pupils complete a task they cannot yet do on their own, before gradually removing that support so they can work independently.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "510ea74d399c5fcbad49b122cd2653a1ce87e6971ebc1e19456bc5cbab78107b"
+ },
+ {
+  "reader": "neon",
+  "label": "template role",
+  "frame": "a",
+  "guess": "In an educational or adaptive learning taxonomy, a \"template role\" most likely refers to the specific pedagogical function that a reusable lesson, activity, or question template serves within a learning sequence—such as introducing a new concept, providing scaffolded practice, or checking mastery. It could alternatively describe a designated slot or function that a piece of content fills inside a structured learning template.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "34ea005c695456c04dd9b437d55448f49b29c42b34b7c36ffc11181437e90efd"
+ },
+ {
+  "reader": "neon",
+  "label": "template role",
+  "frame": "b",
+  "guess": "\"Template role\" most likely refers to the specific function or job that an element or placeholder performs within a reusable pattern or layout—for example, acting as a standard heading, label, or content slot in a computing document or structured activity. It defines how that part is meant to be filled in or used each time the template is applied.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "ee2028e669a7bd5d88e7df9c9acbb8893322aced0fb52aea94f495a4cc9e7581"
+ },
+ {
+  "reader": "neon",
+  "label": "template overlay",
+  "frame": "a",
+  "guess": "A template overlay is a reusable structural or visual layer applied on top of a base curriculum, skill map, or learning activity to add standardized scaffolding, formatting, or context-specific customizations without modifying the underlying foundation. In an adaptive learning app, it likely lets educators or the system superimpose a predefined pedagogical pattern or interface guide onto existing content to tailor the learning experience.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:41Z",
+  "prompt_sha256": "3f7e4dbb4b2793759f2e2769c01624596ed69302fd3d8f10d1ac2c187f4f0345"
+ },
+ {
+  "reader": "neon",
+  "label": "template overlay",
+  "frame": "b",
+  "guess": "A transparent or cut-out guide placed over a page, map, drawing, or screen so pupils can trace, align, measure, or structure their work against a fixed pattern. For example, children might lay a grid or shape guide over a picture or map to copy proportions, check symmetry, or locate features.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "bf6f3d0737f54022a4789ab453dd043e6853995877af184a03b545b5e1ed41ef"
+ },
+ {
+  "reader": "neon",
+  "label": "parametric manipulative",
+  "frame": "a",
+  "guess": "An interactive digital learning object (like a virtual model, diagram, or set of blocks) whose properties or behaviors are driven by adjustable parameters, such as sliders or variable inputs. Learners—or an adaptive system—can change those parameters to explore cause-and-effect relationships, observe how concepts generalize across cases, or dynamically generate varied problem configurations.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "85a256d9d7425def19bdd6fc3a437c9703172f65d463d205ad9cffeb4e7b01d4"
+ },
+ {
+  "reader": "neon",
+  "label": "parametric manipulative",
+  "frame": "b",
+  "guess": "A parametric manipulative is an interactive—usually digital—hands-on learning tool, most likely used in maths, whose properties (such as size, shape, quantity, or number of parts) can be dynamically changed by adjusting parameters or sliders. It allows pupils to explore mathematical or structural relationships by seeing how altering specific input values transforms the model in real time.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "3a1965780c1fb8d79df8ecec5343c6acdc2681ae20198f8dfe67f495286f6367"
+ },
+ {
+  "reader": "neon",
+  "label": "artifact",
+  "frame": "c",
+  "guess": "An artifact is a concrete, persisted output produced by an agent during a run—such as a generated file, document, code patch, report, or trace—that exists independently of the raw conversation thread. It serves as a tangible deliverable or record that users, downstream tools, or evaluation checks can inspect and reuse.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "4a27fb41fd97dd1448248d348a48a69749e12d147bb600032fcaf656c8555b5c"
+ },
+ {
+  "reader": "neon",
+  "label": "artifact revision",
+  "frame": "c",
+  "guess": "Artifact revision likely refers to an agent iteratively editing or refining a previously produced output—such as code, a document, or a plan—in response to new tool results, verification checks, or user feedback. It can also refer to a specific tracked version or snapshot of that output as it evolves across steps.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "490ae253031c4b875995057063b7b98f881474baaf9a7140b653f66a06b3d64d"
+ },
+ {
+  "reader": "neon",
+  "label": "starter",
+  "frame": "c",
+  "guess": "A pre-built template, boilerplate configuration, or initial prompt used to bootstrap a new AI agent or kick off a task with minimal setup. It provides a ready-made baseline of instructions, tools, or harness settings that can be customized rather than built from scratch.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "2007a755f5b377882d5858ce4ef9561c90d137771c9b47c7c835d719ed70081f"
+ },
+ {
+  "reader": "neon",
+  "label": "acceptance policy",
+  "frame": "c",
+  "guess": "A set of rules or criteria used to decide whether an agent's output, proposed action, or completed work should be approved and accepted rather than rejected or retried. It defines the checks, quality thresholds, or sign-offs that must pass before the harness commits or delivers the result.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "66fe1587047e8472b21a94c91889ad43c6d32332bdc92f27952f8b72f55feed2"
+ },
+ {
+  "reader": "neon",
+  "label": "kill switch",
+  "frame": "c",
+  "guess": "A kill switch is an emergency control mechanism that immediately halts an AI agent's execution and cuts off its ability to take further actions or call tools. Enforced outside the model's own control loop—typically by the harness or an external operator—it ensures the agent can be stopped reliably even if it behaves unexpectedly or refuses to stop on its own.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "aa752db47d7ee630d7b066ddcdd7fc0569ae1374b63b7fce68bb6dca91f06f9c"
+ },
+ {
+  "reader": "neon",
+  "label": "effort level",
+  "frame": "c",
+  "guess": "A configurable setting that controls how much reasoning depth, compute, or deliberation an AI model or agent invests before responding or acting. Higher effort levels typically allow more thinking steps or tokens for complex tasks, while lower levels prioritize speed and lower cost.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "53dc16b611a2acab25c4096e5fc6b3e24b83d27d89f88137a1b07579a216e31f"
+ },
+ {
+  "reader": "neon",
+  "label": "artifact starter",
+  "frame": "c",
+  "guess": "A pre-built template, scaffold, or seed file used to initialize a structured output or workspace artifact (such as a document, plan, or code file) for an AI agent to populate or build upon. It gives the agent a standard format and baseline structure rather than having it create the artifact from scratch.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "1e4c6ec2f1c04970dee5f7caca49b47b2c6609defbe3f721ddf3bb78374a8826"
+ },
+ {
+  "reader": "neon",
+  "label": "starting artifact",
+  "frame": "c",
+  "guess": "A starting artifact is an initial file, codebase, document, or data object placed in an agent's environment at the beginning of a run to serve as the baseline input for its task. The agent reads, transforms, or builds upon this pre-existing material to produce its final output.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "79ea83170b461c55a3bd455bedbd2f351ffe28520b607b55c34af93f526ff64f"
+ },
+ {
+  "reader": "neon",
+  "label": "first-draft source",
+  "frame": "c",
+  "guess": "The origin—such as a model, agent, human, or reference material—that produces or supplies the initial, unrefined version of an output before subsequent revision or verification. It likely identifies where an artifact's starting draft came from so downstream review and control steps can handle it appropriately.",
+  "model": "Gemini Neon (High)",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "297db5d520e0683f61f3a2fd5d5e50b339e65ee54c68f846847b8b230aae5742"
+ },
+ {
+  "reader": "opencode",
+  "label": "quadrilateral",
+  "frame": "a",
+  "guess": "It most likely refers to a four-sided polygon, a basic geometry concept taught in mathematics curricula.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "33f1f3eee334edb9a9d548cddfd753a116ee3a331bf90cf6723b099449ba9d52"
+ },
+ {
+  "reader": "opencode",
+  "label": "quadrilateral",
+  "frame": "b",
+  "guess": "A quadrilateral is a flat shape with four straight sides and four corners, like a square or a rectangle.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "9c0fbec4ed39fd26e21cd3b374500a3c21697819a681c3312076f3dbcdd293b1"
+ },
+ {
+  "reader": "opencode",
+  "label": "pentagon",
+  "frame": "a",
+  "guess": "It most likely refers to the five-sided geometric shape taught in math or geometry lessons, including its properties like sides, angles, and symmetry.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "fea1619da7d5a38664519e60d51102d9d25cae68f5294f797aa1c86568a5c5e7"
+ },
+ {
+  "reader": "opencode",
+  "label": "pentagon",
+  "frame": "b",
+  "guess": "A pentagon is a flat (2D) shape with five straight sides and five corners.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "20f0984061cc7e5fbc338387985fed519fdfc35115efc55743c667a82ed491fd"
+ },
+ {
+  "reader": "opencode",
+  "label": "item generator",
+  "frame": "a",
+  "guess": "An item generator is a tool or system that automatically creates assessment questions or practice exercises for use in curricula and learning apps.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "1523f87f8cbe3709fe68a94fde9197041929cfe050a445d48b77ee12bd3fd3ee"
+ },
+ {
+  "reader": "opencode",
+  "label": "item generator",
+  "frame": "b",
+  "guess": "An item generator is most likely a tool that automatically creates practice questions or tasks for children, such as maths problems or quiz questions to work on.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "3519d0e9fd866a0de4fc5184766351061e9264a045c5e77748d59a6bb7e1065a"
+ },
+ {
+  "reader": "opencode",
+  "label": "template revision",
+  "frame": "a",
+  "guess": "Template revision most likely refers to updating or modifying a reusable format or structure used to create educational materials, such as lesson plans, assessments, or learning activities.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "5fdedd5fc45208642e2de4534d978c973e68732257f5ea026c45588282b8d3ee"
+ },
+ {
+  "reader": "opencode",
+  "label": "template revision",
+  "frame": "b",
+  "guess": "It most likely means reviewing and making changes to a pre-made structure or layout, such as editing a ready-made document or design template to improve it.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "8af48ccebd03e0241b2dd06fe92a26e41c2641317d5513bf27960f652017e39b"
+ },
+ {
+  "reader": "opencode",
+  "label": "template input",
+  "frame": "a",
+  "guess": "A predefined form or structure that users fill in with specific information to create or customize standardized educational content, such as lesson plans, activities, or assessments.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "215f65799f0266da4a7324050ea42432d0c8c8ba08080b9d443745285e3fb995"
+ },
+ {
+  "reader": "opencode",
+  "label": "template input",
+  "frame": "b",
+  "guess": "It most likely refers to a ready-made format or structure that children can use as a starting point, filling in their own words, numbers, or ideas in the provided spaces.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "b45839bec16c8c8e4c15b535906aa83e4cbb3aea6ff4a90f6aee269f836b3c04"
+ },
+ {
+  "reader": "opencode",
+  "label": "word list",
+  "frame": "a",
+  "guess": "A curated collection of vocabulary words selected for learners to study, practice, or assess as part of language or literacy instruction.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "b76fb2ed8d82e62b8bbc1e779f6d418c43530611b533bd324ee64fb0205f1209"
+ },
+ {
+  "reader": "opencode",
+  "label": "word list",
+  "frame": "b",
+  "guess": "A word list is a collection of words that children are given to practice reading, spelling, or recognizing, often grouped by a spelling pattern, topic, or reading level.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "f88bcd1041e344f08f9c3ca14de5c7b6851b055b5b8966bf1b683aede7eeed27"
+ },
+ {
+  "reader": "opencode",
+  "label": "scaffolding stage",
+  "frame": "a",
+  "guess": "A scaffolding stage is a phase in the learning process where learners receive temporary, structured support or guidance to help them master a new skill or concept, with that support gradually reduced as they gain independence.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "bb67c55220117246f1079a7d3b86e33252350d541d7e896b3de535b074a97113"
+ },
+ {
+  "reader": "opencode",
+  "label": "scaffolding stage",
+  "frame": "b",
+  "guess": "The scaffolding stage most likely refers to a phase in learning where a teacher provides structured support and guidance to help children grasp a new skill or concept, gradually reducing that help as they become more confident and independent.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "510ea74d399c5fcbad49b122cd2653a1ce87e6971ebc1e19456bc5cbab78107b"
+ },
+ {
+  "reader": "opencode",
+  "label": "template role",
+  "frame": "a",
+  "guess": "A template role is a predefined, reusable model of a user's responsibilities and permissions (such as teacher, student, or administrator) that can be applied when setting up roles in a learning or educational platform.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "34ea005c695456c04dd9b437d55448f49b29c42b34b7c36ffc11181437e90efd"
+ },
+ {
+  "reader": "opencode",
+  "label": "template role",
+  "frame": "b",
+  "guess": "A template role most likely refers to a preset model or example of a part someone plays, which children can follow as a guide when taking on roles in an activity or task.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "ee2028e669a7bd5d88e7df9c9acbb8893322aced0fb52aea94f495a4cc9e7581"
+ },
+ {
+  "reader": "opencode",
+  "label": "template overlay",
+  "frame": "a",
+  "guess": "A template overlay is a reusable framework or layout that can be applied over existing educational content or lesson plans to add a consistent structure, such as learning objectives, activities, or assessment criteria.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "3f7e4dbb4b2793759f2e2769c01624596ed69302fd3d8f10d1ac2c187f4f0345"
+ },
+ {
+  "reader": "opencode",
+  "label": "template overlay",
+  "frame": "b",
+  "guess": "A template overlay is most likely a see-through or cut-out guide that can be placed on top of a page to help children trace, position, or check shapes, patterns, or information in their work.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "bf6f3d0737f54022a4789ab453dd043e6853995877af184a03b545b5e1ed41ef"
+ },
+ {
+  "reader": "opencode",
+  "label": "parametric manipulative",
+  "frame": "a",
+  "guess": "A parametric manipulative is likely an interactive learning tool whose properties, such as size, shape, or quantity, can be adjusted through parameters, allowing learners to explore concepts by changing variables and observing the results.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "85a256d9d7425def19bdd6fc3a437c9703172f65d463d205ad9cffeb4e7b01d4"
+ },
+ {
+  "reader": "opencode",
+  "label": "parametric manipulative",
+  "frame": "b",
+  "guess": "A parametric manipulative is likely a hands-on or digital learning tool whose properties, such as size, shape, or number, can be adjusted to help children explore and understand concepts like patterns, measurement, or geometry.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "3a1965780c1fb8d79df8ecec5343c6acdc2681ae20198f8dfe67f495286f6367"
+ },
+ {
+  "reader": "opencode",
+  "label": "artifact",
+  "frame": "c",
+  "guess": "An artifact is likely a tangible output produced by an AI agent during a task, such as a file, document, code, or other generated content.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "4a27fb41fd97dd1448248d348a48a69749e12d147bb600032fcaf656c8555b5c"
+ },
+ {
+  "reader": "opencode",
+  "label": "artifact revision",
+  "frame": "c",
+  "guess": "Artifact revision most likely means updating or improving a work product created by an AI agent, such as code, text, or a plan, based on feedback or identified issues.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "490ae253031c4b875995057063b7b98f881474baaf9a7140b653f66a06b3d64d"
+ },
+ {
+  "reader": "opencode",
+  "label": "starter",
+  "frame": "c",
+  "guess": "A starter is likely a pre-configured template or example setup that provides the basic components needed to quickly begin building or running an AI agent.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "2007a755f5b377882d5858ce4ef9561c90d137771c9b47c7c835d719ed70081f"
+ },
+ {
+  "reader": "opencode",
+  "label": "acceptance policy",
+  "frame": "c",
+  "guess": "An acceptance policy is a set of rules or criteria that determine whether an AI agent’s proposed actions, outputs, or results are satisfactory and should be approved or allowed to proceed.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:42Z",
+  "prompt_sha256": "66fe1587047e8472b21a94c91889ad43c6d32332bdc92f27952f8b72f55feed2"
+ },
+ {
+  "reader": "opencode",
+  "label": "kill switch",
+  "frame": "c",
+  "guess": "A kill switch is an emergency control that immediately stops or disables an AI agent to prevent it from taking further actions when something goes wrong or becomes unsafe.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:43Z",
+  "prompt_sha256": "aa752db47d7ee630d7b066ddcdd7fc0569ae1374b63b7fce68bb6dca91f06f9c"
+ },
+ {
+  "reader": "opencode",
+  "label": "effort level",
+  "frame": "c",
+  "guess": "A configurable setting that controls how much reasoning depth, time, or computational resources an AI agent should devote to completing a task.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:43Z",
+  "prompt_sha256": "53dc16b611a2acab25c4096e5fc6b3e24b83d27d89f88137a1b07579a216e31f"
+ },
+ {
+  "reader": "opencode",
+  "label": "artifact starter",
+  "frame": "c",
+  "guess": "A template or pre-built scaffold that gives an AI agent a ready-made starting point for creating a specific output artifact, such as a document, code file, or other structured deliverable.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:43Z",
+  "prompt_sha256": "1e4c6ec2f1c04970dee5f7caca49b47b2c6609defbe3f721ddf3bb78374a8826"
+ },
+ {
+  "reader": "opencode",
+  "label": "starting artifact",
+  "frame": "c",
+  "guess": "A starting artifact is an initial piece of content—such as a document, code file, or prompt—provided to an AI agent at the beginning of a task to serve as the basis for its work.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:43Z",
+  "prompt_sha256": "79ea83170b461c55a3bd455bedbd2f351ffe28520b607b55c34af93f526ff64f"
+ },
+ {
+  "reader": "opencode",
+  "label": "first-draft source",
+  "frame": "c",
+  "guess": "The original input or reference material an AI agent uses as the basis for generating an initial draft of an output.",
+  "model": "strata-models free group: iceman-contributor-free-opencode-api",
+  "date_utc": "2026-12-21T18:43Z",
+  "prompt_sha256": "297db5d520e0683f61f3a2fd5d5e50b339e65ee54c68f846847b8b230aae5742"
+ }
+]

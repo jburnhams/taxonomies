@@ -1,0 +1,44 @@
+{
+ "template scheduling role": {
+  "neon": {
+   "score": "clear",
+   "why": "Function a template serves for the scheduler: instruction, review, remediation, mastery checks"
+  },
+  "opencode": {
+   "score": "missed",
+   "why": "Reads role as user permissions for managing templates"
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Reads role as staff assignment to timetable slots"
+  }
+ },
+ "template use": {
+  "opencode": {
+   "score": "missed",
+   "why": "Ability to use pre-made formats, not what a template is scheduled for"
+  },
+  "neon": {
+   "score": "missed",
+   "why": "Applying scaffolds or patterns generally, no scheduled purpose conveyed"
+  },
+  "claude": {
+   "score": "missed",
+   "why": "Frequency or adoption of templates, not their scheduled purpose"
+  }
+ },
+ "template purpose": {
+  "neon": {
+   "score": "clear",
+   "why": "Instructional role of template: introduce, practice, assess mastery, remediate"
+  },
+  "opencode": {
+   "score": "partial",
+   "why": "Intended goal of template, but generic; no practice or diagnostic roles"
+  },
+  "claude": {
+   "score": "partial",
+   "why": "Purpose includes practice and review, but broader, covering lesson plans and activities"
+  }
+ }
+}

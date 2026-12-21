@@ -1,5 +1,11 @@
 # Learning taxonomy: changelog
 
+## 2026-12-21 (term intake and name test)
+
+**Term intake (branch `claude/intake-2026-12-21`).** Jonathan asked for new issues and candidates. Nothing breaking.
+- **add** `quadrilateral` and `pentagon` as `candidate` (requests #208, #207). Proposed by: Claude. Approved by: Claude (R3).
+- **name test** (T9) of the eight template terms added 2026-12-20 and the two new ones, by Claude, Gemini Neon and OpenCode readers, with alternatives for `template-role`: no label changed (J8 item 17). Round files: [`rounds/candidates-2026-12-21`](./rounds/candidates-2026-12-21/results.md).
+
 ## 2026-12-21 (phase 5C: `picture-words.csv` reconciled and UK IPA/syllables populated)
 
 **Reconciled `wordlists/picture-words.csv` to 192/192 `domains/pictures/concepts.csv` headings and populated UK lexical IPA and syllable counts (branch `claude/pictures-missing-17-and-maps`).** Nothing breaking; all 192 rows remain `status=candidate`.

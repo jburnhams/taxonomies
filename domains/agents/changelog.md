@@ -4,6 +4,15 @@ Every change as a named operation (spec G4), newest day first. The approving age
 named on each line (G1); Jonathan can reverse any of them.
 
 
+## 2026-12-21
+
+- **add** `effort-level` as `candidate` (request #204, model calling). "reasoning effort" is an alias. Proposed by: Claude. Approved by: Claude (R3). Non-breaking.
+- **add** `kill-switch` as `candidate` (request #203, control). Proposed by: Claude. Approved by: Claude (R3). Non-breaking.
+- **add** `acceptance-policy` as `candidate` (request #198, verification). Proposed by: Claude. Approved by: Claude (R3). Non-breaking.
+- **add** `artifact-revision` as `candidate` (request #197). Proposed by: Claude. Approved by: Claude (R3). Non-breaking.
+- **add** `artifact-starter` as `candidate`, with "starter" as an alias (request #196). Label on J8 item 14 for Jonathan's veto. Proposed by: Claude. Approved by: Claude (R3). Non-breaking.
+- **add** `artifact` as `candidate` (request #195). Proposed by: Claude. Approved by: Claude (R3). Non-breaking.
+
 ## 2026-12-18
 
 - **add** `sleep-time-compute` as `candidate` (request #193, context area). Label on J8 item 13 for Jonathan's veto. Proposed by: Claude. Approved by: Claude (R3). Non-breaking.
