@@ -23,7 +23,7 @@ domains are.
   READMEs of the source folders (`curricula/`, `guidance/`, `reviews/`, `papers/`, `specs/`, `repos/`). Also
   read by [`jburnhams/flashtap`](https://github.com/jburnhams/flashtap) (public) and future learning apps,
   whose content, templates and engines use the same words. Product-neutral controlled word lists live under
-  [`wordlists/`](./wordlists/README.md) (superseding the separate `domains/flashtap-words/` draft). Short
+  [`wordlists/`](./wordlists/README.md) (superseding the retired `domains/flashtap-words/` domain). Short
   context name: `learning`.
 - **Purpose**: to name the concepts of early learning and adaptive learning once, and sort every source and
   finding the repo holds by the questions a research pass or a Flashtap design asks of it: which part of the
