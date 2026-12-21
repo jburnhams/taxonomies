@@ -1,0 +1,1 @@
+Illustrations depicting atmospheric conditions and things seen in the sky, such as sun, clouds, rain, snow, lightning, wind, and rainbows. It's the category for pictures that show the weather or what the sky looks like.

@@ -1,0 +1,29 @@
+A physical toy or game used for play, such as a doll, building blocks, or a board game.
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.179.0
+--------
+workdir: /tmp/rater-f43oppat
+model: gpt-6.3-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a29507-0975-78c0-8da1-628987e77070
+--------
+user
+You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about pictures: a library of simple illustrations, and the kind of thing each picture shows. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.
+
+Label: toy game
+
+Reply with only your guess.
+
+codex
+A physical toy or game used for play, such as a doll, building blocks, or a board game.
+tokens used
+4,478
+
+[effort none]

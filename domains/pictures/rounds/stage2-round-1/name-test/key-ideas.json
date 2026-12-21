@@ -1,0 +1,46 @@
+{
+ "animal": {
+  "label": "animal",
+  "key_idea": "a creature: an animal (living, not a plant)"
+ },
+ "plant": {
+  "label": "plant",
+  "key_idea": "a plant, such as a tree, flower or leaf"
+ },
+ "sky-weather": {
+  "label": "sky weather",
+  "key_idea": "the sky and the weather (sun, clouds, rain, moon)"
+ },
+ "food": {
+  "label": "food",
+  "key_idea": "things people eat or drink"
+ },
+ "place": {
+  "label": "place",
+  "key_idea": "a building, landmark or location"
+ },
+ "vehicle": {
+  "label": "vehicle",
+  "key_idea": "a machine for travelling, a means of transport"
+ },
+ "clothing": {
+  "label": "clothing",
+  "key_idea": "things worn on the body"
+ },
+ "tool-device": {
+  "label": "tool device",
+  "key_idea": "tools and devices or gadgets, things used to do a job"
+ },
+ "household-office": {
+  "label": "household office",
+  "key_idea": "everyday things found in a home or an office"
+ },
+ "play-celebration": {
+  "label": "play celebration",
+  "key_idea": "games, play, parties or festivals"
+ },
+ "time": {
+  "label": "time",
+  "key_idea": "the time of day, clocks or timing"
+ }
+}

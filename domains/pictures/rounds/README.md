@@ -1,0 +1,5 @@
+# Pictures rounds: what the scripts are
+
+The scripts in `stage2-round-1/` and `stage2-round-2/` (`build.py`, `apply.py`, `apply_glossary.py`, `make_draft.py`, `make_prompts.py`, `parse_drafts.py`, `groups.py`, `senses.py`) are the record of how each step was made, run once in the order below. They are **not a pipeline**: round 2 changed the glossary, `concepts.csv` and the value list that round 1's scripts read, so re-running a round-1 script now fails or undoes round 2. The frozen inputs the raters saw (`definitions-snapshot.json`, `items-subject-group.csv`, `prompt-*.md`) and their answers are what `tools/check_round.py` verifies.
+
+Order: round 1 `parse_drafts.py` (needs raw draft transcripts that are not committed; `drafts.json` is its output) -> `build.py` -> `apply_glossary.py` -> `make_prompts.py`; round 2 `make_draft.py` -> `apply.py` -> `apply_glossary.py` -> `make_prompts.py`. `apply_glossary.py` of round 2 also predates the relabelling of `home` and `office` (to `household item` and `office item`) and the later `sport` wording: the glossary is the source of truth.

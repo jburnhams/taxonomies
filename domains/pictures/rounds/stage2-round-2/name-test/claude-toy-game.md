@@ -1,0 +1,1 @@
+A category of illustrations depicting playthings or recreational items, like a ball, building blocks, a teddy bear, a puzzle, or a board game piece. These are pictures of objects used for children's play or fun.

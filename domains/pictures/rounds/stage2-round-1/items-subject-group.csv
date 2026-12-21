@@ -1,0 +1,67 @@
+id,text,intended
+p01,construction,place
+p02,trombone,tool-device
+p03,bikini,clothing
+p04,hourglass done,time
+p05,grape,food
+p06,jellyfish,animal
+p07,pig face,animal
+p08,drum,tool-device
+p09,rain cloud,sky-weather
+p10,loudspeaker,tool-device
+p11,folding hand fan,clothing
+p12,skateboard,play-celebration
+p13,ballet shoes,clothing
+p14,lighthouse,place
+p15,giraffe,animal
+p16,sport utility vehicle,vehicle
+p17,candle,household-office
+p18,fire engine,vehicle
+p19,tamale,food
+p20,woman’s clothes,clothing
+p21,landslide,sky-weather
+p22,honey pot,food
+p23,sun with face,sky-weather
+p24,clutch bag,clothing
+p25,adhesive bandage,tool-device
+p26,musical score,household-office
+p27,five-thirty,time
+p28,euro banknote,household-office
+p29,knot,household-office
+p30,hotel,place
+p31,droplet,sky-weather
+p32,hourglass not done,time
+p33,hibiscus,plant
+p34,ear of corn,food
+p35,auto rickshaw,vehicle
+p36,rose,plant
+p37,fuel pump,vehicle
+p38,package,household-office
+p39,seven o’clock,time
+p40,eleven-thirty,time
+p41,flashlight,tool-device
+p42,doughnut,food
+p43,bug,animal
+p44,sparkles,sky-weather
+p45,sun behind cloud,sky-weather
+p46,brick,household-office
+p47,floppy disk,tool-device
+p48,orca,animal
+p49,potted plant,plant
+p50,safety vest,clothing
+p51,bow and arrow,play-celebration
+p52,carp streamer,play-celebration
+p53,heart suit,play-celebration
+p54,pine tree,plant
+p55,two-thirty,time
+p56,leaf,plant
+p57,aerial tramway,vehicle
+p58,statue of liberty,place
+p59,sparkler,play-celebration
+p60,ginger root,food
+p61,shopping cart,vehicle
+p62,four leaf clover,plant
+p63,beach with umbrella,place
+p64,classical building,place
+p65,butterfly,animal
+p66,club suit,play-celebration

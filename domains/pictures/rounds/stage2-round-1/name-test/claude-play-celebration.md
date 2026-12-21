@@ -1,0 +1,1 @@
+Most likely a picture showing children or people at play in a joyful, celebratory way, such as kids cheering, jumping, or having fun at a party. It could alternatively mean a picture of a celebration of a theatrical play, but the more likely reading is festive, playful happiness.

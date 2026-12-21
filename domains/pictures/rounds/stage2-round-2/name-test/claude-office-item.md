@@ -1,0 +1,1 @@
+An illustration category for pictures of everyday objects found in a workplace office, such as a stapler, desk, pen, paper, computer, or filing folder. It covers individual items used for office work rather than people or scenes.

@@ -17,7 +17,7 @@ This folder supersedes the unmerged `domains/flashtap-words/` proposal (2026-12-
 
 ## `picture-words.csv`
 
-Seeded 2026-12-20 from `jburnhams/flashtap` branch `claude/word-confusable` (`src/flashtap/packs/words.toml`, 192 words), with `picture_ref` mapped to `domains/pictures/concepts.csv` headings (branch `origin/pictures-first-round`) via `src/flashtap/pictures/catalogue.json`.
+Seeded 2026-12-20 from `jburnhams/flashtap` branch `claude/word-confusable` (`src/flashtap/packs/words.toml`, 192 words), with `picture_ref` mapped to `domains/pictures/concepts.csv` headings (merged in PR #201) via `src/flashtap/pictures/catalogue.json`.
 
 | Column | Rule |
 | --- | --- |
@@ -35,7 +35,7 @@ Seeded 2026-12-20 from `jburnhams/flashtap` branch `claude/word-confusable` (`sr
 
 ### Pending `domains/pictures/` concept entries (17 of 192)
 
-175 of 192 rows match existing headings in `origin/pictures-first-round:domains/pictures/concepts.csv`. The 17 rows below were absent from Flashtap's `catalogue.json` (and therefore Etch) at seed time and carry provisional descriptive `picture_ref` values pending addition to `domains/pictures/` and `strata-etch`:
+175 of 192 rows match existing headings in `domains/pictures/concepts.csv`. The 17 rows below were absent from Flashtap's `catalogue.json` (and therefore Etch) at seed time and carry provisional descriptive `picture_ref` values pending addition to `domains/pictures/` and `strata-etch`:
 
 - Shapes (11): `red-circle`, `blue-circle`, `green-circle`, `yellow-circle`, `red-square`, `blue-square`, `green-square`, `orange-square`, `white-square`, `black-square`, `orange-diamond`
 - Other (6): `ten` (`keycap 10`), `tooth` (`tooth`), `thumb` (`thumbs up`), `mother` (`woman`), `father` (`man`), `brother` (`boy`)
