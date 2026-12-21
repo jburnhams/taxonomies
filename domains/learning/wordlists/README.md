@@ -13,7 +13,7 @@ Following `domains/pictures/concepts.csv`, leaf vocabulary items live in compact
 - **In `strata-etch` / `domains/pictures/`**: picture SVGs, looks, complex `map:`/`diagram:` specs and hit-regions. Rows here hold a descriptive concept name only, never a raw icon-set ID (`noto:*`, `lucide:*`).
 - **In learning apps (for example `flashtap`)**: example sentences, generated voice clips and recorded phonemes.
 
-This folder supersedes the unmerged `domains/flashtap-words/` proposal (2026-12-20).
+This folder supersedes the retired `domains/flashtap-words/` domain (PR #199, retired 2026-12-21).
 
 ## `picture-words.csv`
 

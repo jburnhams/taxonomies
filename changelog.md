@@ -2,6 +2,13 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-21
+
+**Retired `domains/flashtap-words/` (branch `claude/retire-flashtap-words`).** Breaking: removed `domains/flashtap-words/` (from PR #199), superseded by `domains/learning/wordlists/picture-words.csv` (from PR #202).
+- `domains/flashtap-words/`: removed `scope.md`, `facets.md`, `glossary.md`, `requests.md`, `changelog.md` and `seed.py` (no open `requests.md` rows or `term-request` issues).
+- `README.md`: removed the `domains/flashtap-words/` bullet from `## Domains`.
+- `domains/learning/wordlists/README.md`, `domains/learning/scope.md`, `domains/learning/changelog.md`: updated wording to describe `domains/flashtap-words/` as retired.
+
 ## 2026-12-20
 
 **Learning architecture phase 1: template concepts, product-neutral word lists, and Etch diagram/map terms (branch `claude/learning-architecture-phase1`).** Nothing breaking.

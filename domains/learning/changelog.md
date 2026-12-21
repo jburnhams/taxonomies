@@ -1,5 +1,10 @@
 # Learning taxonomy: changelog
 
+## 2026-12-21
+
+**Retirement of `domains/flashtap-words/` (branch `claude/retire-flashtap-words`).** Nothing breaking in `domains/learning/`.
+- `scope.md`, `wordlists/README.md`: updated wording to note that `domains/learning/wordlists/` supersedes the retired `domains/flashtap-words/` domain (PR #199, retired 2026-12-21).
+
 ## 2026-12-20
 
 **Learning architecture phase 1: template concepts and product-neutral word lists (branch `claude/learning-architecture-phase1`).** Implements the agreed cross-app ownership model (`docs` repo `tech/code/learning-architecture/`). Nothing breaking.
