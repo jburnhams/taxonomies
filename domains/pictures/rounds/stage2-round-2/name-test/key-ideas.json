@@ -1,0 +1,30 @@
+{
+ "home": {
+  "label": "home",
+  "key_idea": "everyday things found in a house (furniture, bathroom, cleaning)"
+ },
+ "office": {
+  "label": "office",
+  "key_idea": "paper, stationery and things used in an office (books, files, pens, mail)"
+ },
+ "money": {
+  "label": "money",
+  "key_idea": "money: coins, banknotes, payment"
+ },
+ "sport": {
+  "label": "sport",
+  "key_idea": "sports and sports equipment"
+ },
+ "toy-game": {
+  "label": "toy game",
+  "key_idea": "toys and games"
+ },
+ "award": {
+  "label": "award",
+  "key_idea": "prizes: medals, trophies"
+ },
+ "party-festival": {
+  "label": "party festival",
+  "key_idea": "parties, festivals and celebrations"
+ }
+}

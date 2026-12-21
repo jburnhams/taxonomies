@@ -1,0 +1,360 @@
+{
+  "schema": 1,
+  "round": "stage2-round-1",
+  "domain": "pictures",
+  "terms": [
+    "animal",
+    "plant",
+    "sky-weather",
+    "food",
+    "place",
+    "vehicle",
+    "clothing",
+    "tool-device",
+    "household-office",
+    "play-celebration",
+    "time"
+  ],
+  "revised_terms": [],
+  "claims": {
+    "t8": true
+  },
+  "checks": [
+    {
+      "id": "subject-group",
+      "kind": "facet-agreement",
+      "items": "items-subject-group.csv",
+      "gold_column": "intended",
+      "values": [
+        "animal",
+        "plant",
+        "sky-weather",
+        "food",
+        "place",
+        "vehicle",
+        "clothing",
+        "tool-device",
+        "household-office",
+        "play-celebration",
+        "time"
+      ],
+      "min_per_value": 5,
+      "definitions": "definitions-snapshot.json",
+      "raters": [
+        {
+          "run": "runs/claude.json",
+          "prompt": "prompt-claude.md",
+          "answers": "answers/claude.csv"
+        },
+        {
+          "run": "runs/openai.json",
+          "prompt": "prompt-openai.md",
+          "answers": "answers/openai.csv"
+        },
+        {
+          "run": "runs/gemini.json",
+          "prompt": "prompt-gemini.md",
+          "answers": "answers/gemini.csv"
+        }
+      ]
+    }
+  ],
+  "t9": [
+    {
+      "label": "animal",
+      "term": "animal",
+      "key_idea": "a creature: an animal (living, not a plant)",
+      "readers": [
+        {
+          "run": "runs/t9-claude-animal.json",
+          "prompt": "name-test/prompt-animal.md",
+          "answers": "name-test/claude-animal.md",
+          "guess": "A category of illustrations depicting animals, such as pets, wildlife, birds, or fish. Each picture in this group shows a creature as its main subject.",
+          "score": "clear",
+          "why": "names a creature: an animal (living",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-animal.json",
+          "prompt": "name-test/prompt-animal.md",
+          "answers": "name-test/openai-animal.md",
+          "guess": "A picture of a non-human animal, such as a dog, bird, fish, or insect.",
+          "score": "clear",
+          "why": "names a creature: an animal (living",
+          "rubric_blind": true
+        }
+      ]
+    },
+    {
+      "label": "plant",
+      "term": "plant",
+      "key_idea": "a plant, such as a tree, flower or leaf",
+      "readers": [
+        {
+          "run": "runs/t9-claude-plant.json",
+          "prompt": "name-test/prompt-plant.md",
+          "answers": "name-test/claude-plant.md",
+          "guess": "A category for illustrations depicting plants: vegetation such as flowers, trees, houseplants, leaves, or other greenery, as opposed to animals, objects, or people.",
+          "score": "clear",
+          "why": "names a plant",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-plant.json",
+          "prompt": "name-test/prompt-plant.md",
+          "answers": "name-test/openai-plant.md",
+          "guess": "A living thing that grows in soil, such as a flower, tree, bush, or houseplant.",
+          "score": "clear",
+          "why": "names a plant",
+          "rubric_blind": true
+        }
+      ]
+    },
+    {
+      "label": "sky weather",
+      "term": "sky-weather",
+      "key_idea": "the sky and the weather (sun, clouds, rain, moon)",
+      "readers": [
+        {
+          "run": "runs/t9-claude-sky-weather.json",
+          "prompt": "name-test/prompt-sky-weather.md",
+          "answers": "name-test/claude-sky-weather.md",
+          "guess": "Illustrations depicting atmospheric conditions and things seen in the sky, such as sun, clouds, rain, snow, lightning, wind, and rainbows. It's the category for pictures that show the weather or what the sky looks like.",
+          "score": "clear",
+          "why": "names the sky and the weather (sun",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-sky-weather.json",
+          "prompt": "name-test/prompt-sky-weather.md",
+          "answers": "name-test/openai-sky-weather.md",
+          "guess": "Pictures of weather conditions visible in the sky, such as sunshine, clouds, rain, snow, and lightning.",
+          "score": "clear",
+          "why": "names the sky and the weather (sun",
+          "rubric_blind": true
+        }
+      ]
+    },
+    {
+      "label": "food",
+      "term": "food",
+      "key_idea": "things people eat or drink",
+      "readers": [
+        {
+          "run": "runs/t9-claude-food.json",
+          "prompt": "name-test/prompt-food.md",
+          "answers": "name-test/claude-food.md",
+          "guess": "Illustrations depicting edible items, such as fruits, vegetables, meals, snacks, and drinks. It's a category for pictures where the main subject is something people eat or drink.",
+          "score": "clear",
+          "why": "names things people eat or drink",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-food.json",
+          "prompt": "name-test/prompt-food.md",
+          "answers": "name-test/openai-food.md",
+          "guess": "Pictures of things people eat, such as fruits, vegetables, snacks, and prepared meals.",
+          "score": "clear",
+          "why": "names things people eat or drink",
+          "rubric_blind": true
+        }
+      ]
+    },
+    {
+      "label": "place",
+      "term": "place",
+      "key_idea": "a building, landmark or location",
+      "readers": [
+        {
+          "run": "runs/t9-claude-place.json",
+          "prompt": "name-test/prompt-place.md",
+          "answers": "name-test/claude-place.md",
+          "guess": "A picture category showing a location or setting, such as a building, landmark, landscape, or outdoor scene (e.g., a house, beach, city, or park), rather than a person, object, or action.",
+          "score": "clear",
+          "why": "names a building",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-place.json",
+          "prompt": "name-test/prompt-place.md",
+          "answers": "name-test/openai-place.md",
+          "guess": "A picture of a location or setting, such as a park, beach, classroom, or city street.",
+          "score": "clear",
+          "why": "names a building",
+          "rubric_blind": true
+        }
+      ]
+    },
+    {
+      "label": "vehicle",
+      "term": "vehicle",
+      "key_idea": "a machine for travelling, a means of transport",
+      "readers": [
+        {
+          "run": "runs/t9-claude-vehicle.json",
+          "prompt": "name-test/prompt-vehicle.md",
+          "answers": "name-test/claude-vehicle.md",
+          "guess": "A category for illustrations depicting things used for transporting people or goods, such as cars, trucks, bikes, boats, trains, or airplanes.",
+          "score": "clear",
+          "why": "names a machine for travelling",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-vehicle.json",
+          "prompt": "name-test/prompt-vehicle.md",
+          "answers": "name-test/openai-vehicle.md",
+          "guess": "A means of transporting people or goods, such as a car, bus, bicycle, boat, or airplane.",
+          "score": "clear",
+          "why": "names a machine for travelling",
+          "rubric_blind": true
+        }
+      ]
+    },
+    {
+      "label": "clothing",
+      "term": "clothing",
+      "key_idea": "things worn on the body",
+      "readers": [
+        {
+          "run": "runs/t9-claude-clothing.json",
+          "prompt": "name-test/prompt-clothing.md",
+          "answers": "name-test/claude-clothing.md",
+          "guess": "A category of illustrations depicting garments and wearable items, such as shirts, pants, dresses, jackets, hats, and shoes.",
+          "score": "clear",
+          "why": "names things worn on the body",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-clothing.json",
+          "prompt": "name-test/prompt-clothing.md",
+          "answers": "name-test/openai-clothing.md",
+          "guess": "Pictures of garments people wear, such as shirts, trousers, dresses, and coats.",
+          "score": "clear",
+          "why": "names things worn on the body",
+          "rubric_blind": true
+        }
+      ]
+    },
+    {
+      "label": "tool device",
+      "term": "tool-device",
+      "key_idea": "tools and devices or gadgets, things used to do a job",
+      "readers": [
+        {
+          "run": "runs/t9-claude-tool-device.json",
+          "prompt": "name-test/prompt-tool-device.md",
+          "answers": "name-test/claude-tool-device.md",
+          "guess": "A category for illustrations of handheld implements and mechanical or electronic equipment, such as hammers, wrenches, scissors, phones, or gadgets. It likely covers pictures of man-made objects used to perform a task, as opposed to animals, plants, or scenery.",
+          "score": "clear",
+          "why": "names tools and devices or gadgets",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-tool-device.json",
+          "prompt": "name-test/prompt-tool-device.md",
+          "answers": "name-test/openai-tool-device.md",
+          "guess": "A physical object used to perform a specific task, such as a hammer, drill, or measuring device.",
+          "score": "clear",
+          "why": "names tools and devices or gadgets",
+          "rubric_blind": true
+        }
+      ]
+    },
+    {
+      "label": "household office",
+      "term": "household-office",
+      "key_idea": "everyday things found in a home or an office",
+      "readers": [
+        {
+          "run": "runs/t9-claude-household-office.json",
+          "prompt": "name-test/prompt-household-office.md",
+          "answers": "name-test/claude-household-office.md",
+          "guess": "Illustrations of home-office or work-from-home scenes and items, such as a desk, computer, lamp, and chair set up in a home, or the paperwork and supplies used for running household administration (bills, files, and so on).",
+          "score": "partial",
+          "why": "a home office with a desk and paperwork, not everyday things of a home",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-household-office.json",
+          "prompt": "name-test/prompt-household-office.md",
+          "answers": "name-test/openai-household-office.md",
+          "guess": "A home office or workspace, including things like a desk, computer, chair, and office supplies.",
+          "score": "partial",
+          "why": "a home office or workspace, not everyday things of a home",
+          "rubric_blind": true
+        }
+      ],
+      "disposition": "rename-recommended",
+      "disposition_note": "Both readers took it as a home-office workspace. Try `home and office item` in a retest before Jonathan chooses (spec G4: the id stays, the label changes)."
+    },
+    {
+      "label": "play celebration",
+      "term": "play-celebration",
+      "key_idea": "games, play, parties or festivals",
+      "readers": [
+        {
+          "run": "runs/t9-claude-play-celebration.json",
+          "prompt": "name-test/prompt-play-celebration.md",
+          "answers": "name-test/claude-play-celebration.md",
+          "guess": "Most likely a picture showing children or people at play in a joyful, celebratory way, such as kids cheering, jumping, or having fun at a party. It could alternatively mean a picture of a celebration of a theatrical play, but the more likely reading is festive, playful happiness.",
+          "score": "partial",
+          "why": "children cheering at a party, not games or festival things",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-play-celebration.json",
+          "prompt": "name-test/prompt-play-celebration.md",
+          "answers": "name-test/openai-play-celebration.md",
+          "guess": "A player or team celebrating a successful play, such as scoring a goal or making a great catch.",
+          "score": "partial",
+          "why": "a player celebrating a goal, not games or parties in general",
+          "rubric_blind": true
+        }
+      ],
+      "disposition": "rename-recommended",
+      "disposition_note": "Both readers took it as people playing or celebrating, not the things used for games and parties. Try `game and party item` in a retest before Jonathan chooses."
+    },
+    {
+      "label": "time",
+      "term": "time",
+      "key_idea": "the time of day, clocks or timing",
+      "readers": [
+        {
+          "run": "runs/t9-claude-time.json",
+          "prompt": "name-test/prompt-time.md",
+          "answers": "name-test/claude-time.md",
+          "guess": "Illustrations depicting the concept of time or timekeeping, such as clocks, watches, hourglasses, calendars, or stopwatches. It's a category for pictures where time is the subject.",
+          "score": "clear",
+          "why": "names the time of day",
+          "rubric_blind": true
+        },
+        {
+          "run": "runs/t9-openai-time.json",
+          "prompt": "name-test/prompt-time.md",
+          "answers": "name-test/openai-time.md",
+          "guess": "Pictures representing time or its passage, such as clocks, watches, hourglasses, or calendars.",
+          "score": "clear",
+          "why": "names the time of day",
+          "rubric_blind": true
+        }
+      ]
+    }
+  ],
+  "t9_meta": {
+    "scored_by": "the drafting agent (Claude), against the key ideas in name-test/PREREGISTRATION.md, written before any reader saw a label",
+    "note": "Two families read each label (Claude CLI and OpenAI Codex CLI, one label per fresh session). Gemini was also tried, but its free-tier API timed out on most labels, so those readings were discarded rather than kept half-complete."
+  },
+  "term_versions": {
+    "animal": "650a93f733180816",
+    "clothing": "63937389b63ae79e",
+    "food": "08d855dba4b70232",
+    "household-office": "59e1da3074f89e03",
+    "place": "30302e7f286432a0",
+    "plant": "87fa2af3b7a9d8cd",
+    "play-celebration": "8fdbf73576ff0b4a",
+    "sky-weather": "32f8e1435b4bf8ff",
+    "time": "5a8aa942746ec132",
+    "tool-device": "9f90554b68e2f10f",
+    "vehicle": "06103bd52f8e6728"
+  }
+}

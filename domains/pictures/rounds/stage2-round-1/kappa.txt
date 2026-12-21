@@ -1,0 +1,12 @@
+raters: claude, openai, gemini; items compared: 66
+
+| Facet | Unanimous | Fleiss' kappa | claude-openai | claude-gemini | openai-gemini |
+|---|---|---|---|---|---|
+| subject-group | 92% | 0.94 | 0.93 | 0.97 | 0.92 |
+
+Not unanimous (claude / openai / gemini); majority value, or SPLIT when none (M5):
+- `p11` subject-group: household-office / clothing / household-office -> household-office
+- `p12` subject-group: play-celebration / play-celebration / vehicle -> play-celebration
+- `p26` subject-group: household-office / tool-device / household-office -> household-office
+- `p37` subject-group: place / tool-device / place -> place
+- `p46` subject-group: household-office / place / tool-device -> SPLIT

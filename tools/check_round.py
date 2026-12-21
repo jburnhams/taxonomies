@@ -235,7 +235,9 @@ def check_agreement(rd: Path, chk: dict, res: Result, runs: list[dict], claims_t
         ans = read_answers(rd / rt["answers"], res, what)
         if set(ans) != set(ids):
             res.err(f"{what}: {rt['answers']} does not answer exactly the items (missing {sorted(set(ids) - set(ans))[:3]}, extra {sorted(set(ans) - set(ids))[:3]})")
-        bad = sorted({a for a in ans.values() if a not in values})
+        # `Unsorted` is a legitimate answer (S6: nothing is forced into a value); it is counted as disagreement with the
+        # intended value, but is not an error. Items are never intended to be Unsorted, so it is not a value to be sampled.
+        bad = sorted({a for a in ans.values() if a not in values and a != "Unsorted"})
         if bad:
             res.err(f"{what}: {rt['answers']} uses labels outside `values`: {', '.join(bad)}")
         h = run.get("answer_sha256")

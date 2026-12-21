@@ -1,0 +1,29 @@
+A picture of a sport or someone playing one, such as football, tennis, or swimming.
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.179.0
+--------
+workdir: /tmp/rater-fsekf906
+model: gpt-6.3-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a29507-0988-7b23-835a-f57770b5df25
+--------
+user
+You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about pictures: a library of simple illustrations, and the kind of thing each picture shows. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.
+
+Label: sport
+
+Reply with only your guess.
+
+codex
+A picture of a sport or someone playing one, such as football, tennis, or swimming.
+tokens used
+4,474
+
+[effort none]

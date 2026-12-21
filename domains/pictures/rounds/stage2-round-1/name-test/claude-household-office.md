@@ -1,0 +1,1 @@
+Illustrations of home-office or work-from-home scenes and items, such as a desk, computer, lamp, and chair set up in a home, or the paperwork and supplies used for running household administration (bills, files, and so on).
