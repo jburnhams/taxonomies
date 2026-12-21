@@ -901,3 +901,22 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category
 900,wind face,wind face,wind faces,sky-weather,blow cloud face wind,,travel-places
 901,wood,wood,woods,plant,log lumber timber,,travel-places
 902,world map,world map,world maps,place,map world,,travel-places
+903,red circle,red circle,red circles,unsorted,,,shapes
+904,blue circle,blue circle,blue circles,unsorted,,,shapes
+905,green circle,green circle,green circles,unsorted,,,shapes
+906,yellow circle,yellow circle,yellow circles,unsorted,,,shapes
+907,red square,red square,red squares,unsorted,,,shapes
+908,blue square,blue square,blue squares,unsorted,,,shapes
+909,green square,green square,green squares,unsorted,,,shapes
+910,orange square,orange square,orange squares,unsorted,,,shapes
+911,white square,white square,white squares,unsorted,,,shapes
+912,black square,black square,black squares,unsorted,,,shapes
+913,orange diamond,orange diamond,orange diamonds,unsorted,,,shapes
+914,keycap 10,keycap 10,keycap 10s,unsorted,,,symbols
+915,tooth,tooth,teeth,unsorted,,,body
+916,thumbs up,thumbs up,thumbs up,unsorted,,,gestures
+917,woman,woman,women,unsorted,,,people
+918,man,man,men,unsorted,,,people
+919,boy,boy,boys,unsorted,,,people
+920,map:uk,map:uk,,place,map:uk-countries,,
+921,map:world,map:world,,place,map:world-continents,,

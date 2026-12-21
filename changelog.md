@@ -4,6 +4,10 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-21
 
+**Phase 5C: reconciled 17 missing early-learning pictures, registered prefixed maps, and populated UK IPA/syllables (branch `claude/pictures-missing-17-and-maps`).** Nothing breaking.
+- `domains/pictures/`: appended rows `903`-`919` (11 coloured shapes, `keycap 10`, `tooth`, `thumbs up`, `woman`, `man`, `boy`, `subject_group=unsorted` per S6) and rows `920`-`921` (`map:uk` with alias `map:uk-countries`, `map:world` with alias `map:world-continents`, `subject_group=place`) to `concepts.csv` (902 -> 921 rows); updated `facets.md`, `scope.md` and `changelog.md`.
+- `domains/learning/wordlists/`: populated UK lexical `ipa` and `syllables` for all 192 rows of `picture-words.csv` (cross-checked with `espeak-ng -v en-gb --ipa` and manual RP/SSB citation corrections); updated `README.md` (192/192 heading parity with `domains/pictures/concepts.csv`) and `domains/learning/changelog.md`.
+
 **Retired `domains/flashtap-words/` (branch `claude/retire-flashtap-words`).** Breaking: removed `domains/flashtap-words/` (from PR #199), superseded by `domains/learning/wordlists/picture-words.csv` (from PR #202).
 - `domains/flashtap-words/`: removed `scope.md`, `facets.md`, `glossary.md`, `requests.md`, `changelog.md` and `seed.py` (no open `requests.md` rows or `term-request` issues).
 - `README.md`: removed the `domains/flashtap-words/` bullet from `## Domains`.

@@ -1,5 +1,11 @@
 # Learning taxonomy: changelog
 
+## 2026-12-21 (phase 5C: `picture-words.csv` reconciled and UK IPA/syllables populated)
+
+**Reconciled `wordlists/picture-words.csv` to 192/192 `domains/pictures/concepts.csv` headings and populated UK lexical IPA and syllable counts (branch `claude/pictures-missing-17-and-maps`).** Nothing breaking; all 192 rows remain `status=candidate`.
+- `wordlists/picture-words.csv`: populated `ipa` (British English RP/Southern Standard British citation forms in `/…/`) and `syllables` for all 192 rows, cross-checked with `espeak-ng -v en-gb --ipa` plus manual dictionary corrections (`scissors`, `castle`, `basket`, `sloth`, `sandwich`, `banana`, `handbag`, syllabic `l`, triphthongs).
+- `wordlists/README.md`: documented the UK IPA and syllable convention (including pending teacher/phonetician review) and updated the `domains/pictures/` reconciliation note from 175/192 to 192/192 (rows `903`-`919` added to `domains/pictures/concepts.csv`).
+
 ## 2026-12-21
 
 **Retirement of `domains/flashtap-words/` (branch `claude/retire-flashtap-words`).** Nothing breaking in `domains/learning/`.

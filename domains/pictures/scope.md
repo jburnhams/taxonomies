@@ -24,7 +24,9 @@ The method wants a sample, a facet chosen by Jonathan and rounds with independen
 
 ## Illustrations, diagrams and maps
 
-Etch owns **all non-parametric pictures** across apps: concept illustrations use plain descriptive names (`cow`, `bat (animal)`), while complex spec-backed assets carry an explicit prefix (`map:uk-countries`, `diagram:plant-parts`, and reserved `scene:...`) because they carry a structured `picture-spec` and optional normalised `picture-region` hit-areas beyond a single noun. Dynamic widgets drawn from numeric or state parameters live in `strata-react` (`learning:parametric-manipulative`), not here.
+Etch owns **all non-parametric pictures** across apps: concept illustrations use plain descriptive names (`cow`, `bat (animal)`), while complex spec-backed assets carry an explicit prefix (`map:uk`, `map:world`, `diagram:plant-parts`, and reserved `scene:...`) because they carry a structured `picture-spec` and optional normalised `picture-region` hit-areas beyond a single noun. Dynamic widgets drawn from numeric or state parameters live in `strata-react` (`learning:parametric-manipulative`), not here.
+
+Current `concepts.csv` holds **921 rows**: the 902 original Flashtap catalogue pictures (`1`-`902`), the 17 early-learning concepts needed to close `domains/learning/wordlists/picture-words.csv` (`903`-`919`, `subject_group=unsorted` pending a future facet round), and the two prefixed interactive maps Flashtap references (`920` `map:uk` with alias `map:uk-countries`; `921` `map:world` with alias `map:world-continents`, kept distinct from the flat `world map` illustration at row `902`).
 
 ## Competency questions (stage 1)
 
