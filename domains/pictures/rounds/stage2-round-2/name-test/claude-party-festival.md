@@ -1,0 +1,1 @@
+Illustrations depicting celebrations and festive occasions, such as birthday parties, carnivals, fairs, and holiday festivals. Typical pictures would show things like balloons, confetti, streamers, crowds celebrating, music, and decorations.

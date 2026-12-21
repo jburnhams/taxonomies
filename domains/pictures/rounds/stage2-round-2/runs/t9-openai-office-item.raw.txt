@@ -1,0 +1,29 @@
+An object commonly found or used in an office, such as a stapler, desk, filing cabinet, or printer.
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.179.0
+--------
+workdir: /tmp/rater-_uhabr8h
+model: gpt-6.3-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a2950a-086e-75b1-b46c-4935383e1327
+--------
+user
+You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about pictures: a library of simple illustrations, and the kind of thing each picture shows. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.
+
+Label: office item
+
+Reply with only your guess.
+
+codex
+An object commonly found or used in an office, such as a stapler, desk, filing cabinet, or printer.
+tokens used
+4,482
+
+[effort none]

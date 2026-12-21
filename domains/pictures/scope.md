@@ -8,14 +8,14 @@
 - **Purpose**: to name the concepts pictures show once, so a request resolves to one concept, and to sort them by the question Etch asks of every concept.
 - **Readers**, in priority order: Jonathan; then the agents that build Etch and the apps that ask it for pictures. Where they conflict, Jonathan's reading wins.
 - **Owner**: Jonathan. Agents approve changes that pass T1-T6 with a logged reason; Jonathan reviews [`changelog.md`](./changelog.md) and can veto (J8, spec G1).
-- **Status**: `draft`, 2026-12-20 (stage 1 started on Jonathan's choice, Etch design Q4). Nothing is `approved`: no sample, no rounds, no name test yet.
+- **Status**: `draft`, 2026-12-20 (stage 1 started on Jonathan's choice, Etch design Q4). Nothing is `approved`. Stage 2 ran on 2026-12-20: round 1 ([results](./rounds/stage2-round-1/results.md)) made eleven `subject-group` values (kappa 0.94, three families); round 2 ([results](./rounds/stage2-round-2/results.md)) split two of them on Jonathan's request into sixteen (kappa 0.92, three families).
 
 ## Stages (proposal M1)
 
 | Stage | Covers | Status |
 |---|---|---|
 | 1. Kernel | the design's own words (picture, concept, look, audience, subject group), the five subject groups of the catalogue, and the concepts whose names have more than one sense | started 2026-12-20 (first batch, 16 entries) |
-| 2. Concepts | a heading word, plural and aliases for each of the 902 catalogue pictures, in batches by subject group, and a finer subject-group set | not started |
+| 2. Concepts | a heading word, plural and aliases for each of the 902 catalogue pictures, and a finer subject-group set | rounds 1 and 2 done 2026-12-20: finer set (16 values) and a group, heading and aliases for all 902 in [`concepts.csv`](./concepts.csv); `home` and `office` relabelled after a name test; Jonathan's choice between old and new labels (G4) and T10/T11 remain; no approvals |
 | 3. Requests | names callers ask for that no concept covers, answered through `term-request` issues | not started (needs Etch serving) |
 
 ## Why not all 902 now
