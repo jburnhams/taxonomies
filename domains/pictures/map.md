@@ -1,6 +1,6 @@
 # Pictures taxonomy: map to other contexts
 
-**In one line**: which pictures terms look like terms of the `visual` and `ux` contexts but mean something else, so a word keeps one meaning in each context (spec C1, C3).
+**In one line**: which pictures terms look like terms of the `visual`, `ux` and `learning` contexts but mean something else, so a word keeps one meaning in each context (spec C1, C3).
 
 **In plain words**: Etch's pictures are drawings it stores and serves, not photographs, and a look styles pictures the way a theme styles screens. Where a word could be confused across contexts, the link says so. `closeMatch` is the default (C3); only `relatedMatch` is used here, because no pictures term has the same definition as a term elsewhere.
 

@@ -10,7 +10,7 @@ words the design uses and starts the list of concepts those names resolve to. It
 that is not obvious). Everything is `candidate` until stage 1 passes its rounds (spec G3), and the entry format is
 [`design/spec.md` §4](../../design/spec.md#4-glossarymd).
 
-**Status**: started 2026-12-20 (Jonathan chose to start the domain, Etch design Q4); 16 `candidate` entries; no round
+**Status**: started 2026-12-20 (Jonathan chose to start the domain, Etch design Q4); 18 `candidate` entries; no round
 has been run. Examples link to flashtap `cbc683c` and strata-etch `2aed94b`.
 
 ## Label choices for Jonathan's veto (J8)
@@ -27,14 +27,14 @@ has been run. Examples link to flashtap `cbc683c` and strata-etch `2aed94b`.
 ### picture (`picture`)
 
 - **Definition**: A picture is an image of one concept that Etch stores as SVG and serves as a bitmap.
-- **Scope**: Includes imported icons and drawn illustrations in any look. Excludes charts, maps and measures, which apps draw from data.
+- **Scope**: Includes imported icons, drawn illustrations and spec-backed `map:` / `diagram:` assets in any look. Excludes data-driven charts, maps and interactive widgets drawn from numeric or state parameters (`learning:parametric-manipulative`).
 - **Example**: [catalogue.json: 902 pictures](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
 - **Near miss**: A photograph: Etch holds drawings, and a photograph is a `capture` in `visual`.
 - **Kind**: thing
 - **Related**: `concept`, `look`
 - **Status**: candidate
 - **Warrant**: docs/design.md §1, §5 (`pictures` table); flashtap catalogue.json.
-- **History**: 2026-12-20 added (stage 1 started; Jonathan chose to start the domain).
+- **History**: 2026-12-20 added (stage 1 started; Jonathan chose to start the domain). 2026-12-20 scope clarified for spec-backed diagrams and maps.
 
 ### concept (`concept`)
 
@@ -220,6 +220,8 @@ has been run. Examples link to flashtap `cbc683c` and strata-etch `2aed94b`.
 - **Status**: candidate
 - **Warrant**: flashtap catalogue.json `noto:bank`; a name with more than one common sense (design.md §4 step 1b).
 - **History**: 2026-12-20 added (stage 1 started; Jonathan chose to start the domain).
+
+## Diagram and map assets (2026-12-20)
 
 ### picture spec (`picture-spec`)
 

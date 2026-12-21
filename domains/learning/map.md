@@ -1,7 +1,7 @@
 # Learning taxonomy: map to other contexts
 
-**In one line**: which learning terms are the same as, or only look like, terms of the `agents`, `voice` and
-`ux` contexts (spec C1, C3); filled in when the glossary has entries.
+**In one line**: which learning terms are the same as, or only look like, terms of the `agents`, `voice`, `ux` and
+`pictures` contexts (spec C1, C3); filled in when the glossary has entries.
 
 ## Links (spec §5)
 

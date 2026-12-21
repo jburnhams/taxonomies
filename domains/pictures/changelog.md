@@ -6,6 +6,7 @@
 - `scope.md`: noted that Etch owns all non-parametric pictures, using plain descriptive names for illustrations and explicit prefixes (`map:`, `diagram:`, reserved `scene:`) for complex spec-backed assets.
 - `glossary.md`: appended `candidate` terms `picture-spec` and `picture-region` at the end of the file (clean rebase over `origin/pictures-first-round`).
 - `map.md`: added `relatedMatch` links to `learning:representation`, `learning:parametric-manipulative`, `learning:diagram-brief` and `learning:word-list`.
+- Review fixes (PR #202): added `## Diagram and map assets (2026-12-20)` heading before `picture-spec` in `glossary.md` and updated the candidate count from 16 to 18; narrowed `picture`'s exclusion to data-driven charts/maps/widgets so spec-backed `map:` and `diagram:` assets are consistently inside scope; added `learning` to `map.md`'s summary line.
 
 ## 2026-12-20
 

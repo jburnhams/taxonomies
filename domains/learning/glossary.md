@@ -4374,6 +4374,8 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Warrant**: asked by learning-research 2026-12-14 (taxonomies#183): the lesson gives a detailed description of the diagram it wants
 - **History**: 2026-12-14 added as candidate (issue-183).
 
+## Template, word-list and representation terms (2026-12-20)
+
 ### item generator (`item-generator`)
 
 - **Definition**: An item generator is a software module that builds an item from a template revision, its inputs and a seed, and verifies a learner's response.
@@ -4425,7 +4427,7 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 ### scaffolding stage (`scaffolding-stage`)
 
 - **Definition**: A scaffolding stage is a support level on a difficulty step indicating whether a learner watches a worked example, receives aids, answers independently or tackles a stretch.
-- **Scope**: Covers `worked-example`, `supported`, `independent` and `stretch` so supported turns are logged separately from independent mastery evidence. Excludes numerical difficulty levers such as number range or choice count (`difficulty-step`) and curriculum bands (`progression-level`).
+- **Scope**: Covers `worked-example`, `supported`, `independent` and `stretch` so supported turns are logged separately from independent mastery evidence. Excludes numerical difficulty levers such as number range or choice count (`difficulty-step`) and curriculum bands (`progression-band`).
 - **Related**: `difficulty-step`, `transfer-form`
 - **Example**: Marking step 0 of a round as `supported` with hover audio enabled and step 2 as `independent` with cues removed.
 - **Near miss**: A progression band such as `L0.3`: that places a skill on the curriculum graph, not how much support a round gives.

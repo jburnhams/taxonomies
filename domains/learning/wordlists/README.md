@@ -24,14 +24,14 @@ Seeded 2026-12-20 from `jburnhams/flashtap` branch `claude/word-confusable` (`sr
 | `id` | Lowercase ASCII hyphenated immutable slug |
 | `word` | Preferred label; unique across all `word` and `aliases` values |
 | `aliases` | `\|`-separated alternative names; no overlapping aliases across two words |
-| `category` | One singular slug (`animal`, `food`, `vehicle`, `home-item`, `clothing-item`, `nature-item`, `play-item`, `place`, `everyday-thing`, `shape`) |
+| `category` | One singular slug (`animal`, `body-part`, `clothing-item`, `everyday-thing`, `food`, `home-item`, `nature-item`, `person`, `place`, `play-item`, `shape`, `vehicle`) |
 | `related_confusables` | `\|`-separated sorted symmetric IDs of words a learner could confuse |
 | `differs` | Short cue telling confusable pairs apart (required when `related_confusables` is non-empty) |
 | `plural`, `article`, `colour`, `shape` | General linguistic or visual attributes (empty when inapplicable) |
 | `ipa`, `syllables` | General UK pronunciation and syllable count (blank until verified) |
 | `tier` | Coarse general familiarity tier (`0`-`3`; curriculum citations live in `learning-research`) |
 | `picture_ref` | Descriptive `domains/pictures/` concept name (never `noto:*` or `lucide:*`) |
-| `status` | `candidate`, `approved` or `deprecated` (deprecate, never delete) |
+| `status` | `candidate`, `approved` or `deprecated` (seeded rows start `candidate` until reviewed; deprecate, never delete) |
 
 ### Pending `domains/pictures/` concept entries (17 of 192)
 

@@ -6,6 +6,7 @@
 - `glossary.md`: **new** `candidate` terms `item-generator`, `template-revision`, `template-input`, `word-list`, `scaffolding-stage`, `template-role`, `template-overlay` and `parametric-manipulative` (`Broader: representation`). Clarified `item-template` scope for DB-backed templates across apps.
 - `wordlists/README.md`, `wordlists/picture-words.csv` **new**: product-neutral 192-word table seeded from `jburnhams/flashtap` (`claude/word-confusable:src/flashtap/packs/words.toml`) with descriptive `picture_ref` headings mapped via `catalogue.json` and `origin/pictures-first-round:domains/pictures/concepts.csv` (175 matched, 17 provisional pending Etch/pictures addition). Supersedes `domains/flashtap-words/`. Curriculum provenance (`L&S`, `NC App 1`, `CDI`, `Dolch`, `NHS`, GPC `segments`/`onset`) is intentionally excluded and stays in `learning-research`.
 - `scope.md`, `map.md`: documented multi-app scope, `wordlists/` location and `relatedMatch` links to `pictures`.
+- Review fixes (PR #202): seeded all 192 `picture-words.csv` rows as `candidate` pending review; expanded `category` to 12 singular slugs (adding `body-part` and `person`) and reassigned `mother`/`father`/`brother`, `tooth`/`thumb`, `hat`/`cap`/`sock`, `sun`/`moon`/`star`/`rain`/`tree`/`log`/`web`, and `bed`/`fork`; added `## Template, word-list and representation terms (2026-12-20)` heading in `glossary.md`; fixed `scaffolding-stage` parenthetical from `progression-level` to `progression-band`; added `pictures` to `map.md`'s summary line.
 
 ## 2026-12-14 (second entry)
 
