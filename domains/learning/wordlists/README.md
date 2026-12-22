@@ -2,6 +2,8 @@
 
 **In one line**: product-neutral controlled word lists stored as CSV tables under `domains/learning/wordlists/`, governed by this repo's uniqueness rules and `term-request` dispute process.
 
+**Spelling**: every word is in British English (`colour`, `centre`, `mum`). A word taken or levelled from an American source is matched and stored in its British form; the American spelling is never copied in.
+
 ## Why CSV tables instead of `glossary.md`
 
 Following `domains/pictures/concepts.csv`, leaf vocabulary items live in compact CSV tables rather than hundreds of prose entries in `glossary.md`. Only words that need disambiguation, definition or dispute decisions also receive glossary entries. Disputes and requested edits travel through GitHub `term-request` issues and are logged in [`../changelog.md`](../changelog.md).
