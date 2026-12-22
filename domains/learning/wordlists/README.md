@@ -15,6 +15,20 @@ Following `domains/pictures/concepts.csv`, leaf vocabulary items live in compact
 
 This folder supersedes the retired `domains/flashtap-words/` domain (PR #199, retired 2026-12-21).
 
+## `spelling-words.csv`
+
+248 words for reading and spelling practice, grouped by the sound and how it is spelt in that word (alternative spellings, rarer spellings and endings). Seeded 2026-12-22 from example words in the England English Appendix 1 and Letters and Sounds texts.
+
+| Column | Rule |
+| --- | --- |
+| `id` | Lowercase immutable slug, unique in the file |
+| `word` | The word as written (names of days and months keep their capital) |
+| `sound` | The phoneme (or ending) being spelt, General UK, between slashes |
+| `spelling` | The letters that spell it in this word (`a-e` for a split digraph) |
+| `status` | `candidate`, `approved` or `deprecated`; not yet teacher-reviewed |
+
+Curriculum sources and skill links are in `learning-research` (`curriculum/wordlists/spelling-words-provenance.json`).
+
 ## `picture-words.csv`
 
 Seeded 2026-12-20 from `jburnhams/flashtap` branch `claude/word-confusable` (`src/flashtap/packs/words.toml`, 192 words), with `picture_ref` mapped to `domains/pictures/concepts.csv` headings (merged in PR #201) via `src/flashtap/pictures/catalogue.json`.
