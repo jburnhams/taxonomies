@@ -2,7 +2,7 @@
 
 ## 2026-12-22
 
-**Spelling word list (branch `claude/project-thread-kqgl36`).** Jonathan asked for the new spelling and grammar rounds to use word lists kept here. Nothing breaking.
+**Spelling word list (branch `claude/project-thread-kqgl36`).** Jonathan asked for word lists for new Flashtap rounds to live here. Nothing breaking.
 - **new** `wordlists/spelling-words.csv`: 248 `candidate` words with the sound and the letters that spell it.
 - `wordlists/README.md`: its columns and ownership.
 

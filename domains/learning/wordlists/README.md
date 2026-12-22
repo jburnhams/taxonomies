@@ -23,7 +23,7 @@ This folder supersedes the retired `domains/flashtap-words/` domain (PR #199, re
 | --- | --- |
 | `id` | Lowercase immutable slug, unique in the file |
 | `word` | The word as written (names of days and months keep their capital) |
-| `sound` | The phoneme (or ending) being spelt, General UK, between slashes |
+| `sound` | The phoneme (or ending) being spelt, General UK, between slashes; the unstressed ending of happy and monkey is `/i/`, apart from the `/iː/` of see, and new and tube are `/juː/` |
 | `spelling` | The letters that spell it in this word (`a-e` for a split digraph). It is the pattern as curricula teach it, so it may include a letter that keeps its own sound: the `w` in `wor` (word), the `l` in `al` (ball, though not walk or talk) |
 | `status` | `candidate`, `approved` or `deprecated`; not yet teacher-reviewed |
 
