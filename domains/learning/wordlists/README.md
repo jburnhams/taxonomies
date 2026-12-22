@@ -2,6 +2,8 @@
 
 **In one line**: product-neutral controlled word lists stored as CSV tables under `domains/learning/wordlists/`, governed by this repo's uniqueness rules and `term-request` dispute process.
 
+**Spelling**: every word is in British English (`colour`, `centre`, `mum`). A word taken or levelled from an American source is matched and stored in its British form; the American spelling is never copied in.
+
 ## Why CSV tables instead of `glossary.md`
 
 Following `domains/pictures/concepts.csv`, leaf vocabulary items live in compact CSV tables rather than hundreds of prose entries in `glossary.md`. Only words that need disambiguation, definition or dispute decisions also receive glossary entries. Disputes and requested edits travel through GitHub `term-request` issues and are logged in [`../changelog.md`](../changelog.md).
@@ -14,6 +16,20 @@ Following `domains/pictures/concepts.csv`, leaf vocabulary items live in compact
 - **In learning apps (for example `flashtap`)**: example sentences, generated voice clips and recorded phonemes.
 
 This folder supersedes the retired `domains/flashtap-words/` domain (PR #199, retired 2026-12-21).
+
+## `spelling-words.csv`
+
+248 words for reading and spelling practice, grouped by the sound and how it is spelt in that word (alternative spellings, rarer spellings and endings). Seeded 2026-12-22 from example words in the England English Appendix 1 and Letters and Sounds texts.
+
+| Column | Rule |
+| --- | --- |
+| `id` | Lowercase immutable slug, unique in the file |
+| `word` | The word as written (names of days and months keep their capital) |
+| `sound` | The phoneme (or ending) being spelt, General UK, between slashes; the unstressed ending of happy and monkey is `/i/`, apart from the `/iː/` of see, and new and tube are `/juː/` |
+| `spelling` | The letters that spell it in this word (`a-e` for a split digraph). It is the pattern as curricula teach it, so it may include a letter that keeps its own sound: the `w` in `wor` (word), the `l` in `al` (ball, though not walk or talk) |
+| `status` | `candidate`, `approved` or `deprecated`; not yet teacher-reviewed |
+
+Curriculum sources and skill links are in `learning-research` (`curriculum/wordlists/spelling-words-provenance.json`).
 
 ## `picture-words.csv`
 

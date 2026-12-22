@@ -1,5 +1,11 @@
 # Learning taxonomy: changelog
 
+## 2026-12-22
+
+**Spelling word list (branch `claude/project-thread-kqgl36`).** Jonathan asked for word lists for new Flashtap rounds to live here. Nothing breaking.
+- **new** `wordlists/spelling-words.csv`: 248 `candidate` words with the sound and the letters that spell it.
+- `wordlists/README.md`: its columns and ownership.
+
 ## 2026-12-21 (term intake and name test)
 
 **Term intake (branch `claude/intake-2026-12-21`).** Jonathan asked for new issues and candidates. Nothing breaking.

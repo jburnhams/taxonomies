@@ -2,6 +2,13 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-22
+
+**Word lists are British English** (`claude/project-thread-kqgl36`): Jonathan warned about non-English spellings. `domains/learning/wordlists/README.md` now states the rule.
+
+**Spelling word list (branch `claude/project-thread-kqgl36`).** Jonathan asked for word lists for new Flashtap rounds to live here. Nothing breaking.
+- **new** `domains/learning/wordlists/spelling-words.csv`; `domains/learning/wordlists/README.md` and `domains/learning/changelog.md` updated.
+
 ## 2026-12-21 (term intake)
 
 **Term intake (branch `claude/intake-2026-12-21`).** Jonathan asked for new issues and candidates. Eight new requests: six agents (#195-#198 from the authoring-pragmatism pass, #203 and #204 from the weekly research pass) and two learning (#207, #208 from the MEP diagram batch). Nothing breaking.
