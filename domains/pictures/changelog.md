@@ -1,9 +1,9 @@
 # Pictures taxonomy: changelog
 
-## 2026-12-23 (variant facets proposed)
+## 2026-12-23 (variant facets)
 
-**One concept for two pictures of one thing, with the ways they differ as variant facets** (branch `claude/picture-variants`), proposed by Jonathan. Nothing breaking: rows, ids and names stay.
-- `facets.md`: Set C, eight variant facets (`orientation`, `view`, `part`, `character`, `state`, `cut`, `amount`, `form`), untested. `cut` is from Jonathan's example of ham, whole or sliced; `amount` separates one cherry from a pair.
+**One concept for two pictures of one thing, with the ways they differ as variant facets** (branch `claude/picture-variants`), proposed and agreed by Jonathan. Nothing breaking: rows, ids and names stay.
+- `facets.md`: Set C, eight variant facets (`orientation`, `view`, `part`, `character`, `state`, `cut`, `amount`, `form`), untested. `cut` is from Jonathan's example of ham, whole or sliced; `amount` separates a picture of one cherry from a picture of a pair. Each row's `variant` describes its own catalogue picture, so `cherry` is `pair` too.
 - `concepts.csv`: new columns `variant_of`, `variant` and `facets`, filled for 37 rows that belong to another concept. `vertical traffic light` has the heading `traffic light`.
 - Not done: rounds on the eight facets, and a glossary entry for each value.
 

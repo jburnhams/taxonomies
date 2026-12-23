@@ -25,9 +25,9 @@
 - **Value notes** (counts over the 902 round-2 catalogue pictures; excludes the 17 `unsorted` additions and the 2 prefixed maps in `place`): `animal` (135), `plant` (33), `sky-weather` (60), `food` (139), `place` (60), `vehicle` (64), `clothing` (54), `tool-device` (127), `home` (40), `office` (61), `money` (9), `sport` (29), `toy-game` (27), `award` (10), `party-festival` (26), `time` (28). Prefixed interactive maps `map:uk` and `map:world` (`concepts.csv` rows `920`-`921`) sit in `place`.
 - **Known weak edge**: `tool-device` against `home` and `office` (rulers, toolboxes, videocassettes), and `sport` against `toy-game` (a flying disc, a sled).
 
-## Set C (proposed 2026-12-23): variant facets
+## Set C (adopted 2026-12-23): variant facets
 
-Jonathan (2026-12-23): two pictures of one thing should not be two concepts; the taxonomy could hold the ways they differ, such as orientation, and Etch could have a picture for each. A **variant facet** is asked of a picture, not of a concept: its answer never makes a new concept. The facets below come from the 902 names; no rounds have been run and Jonathan has not chosen them.
+Jonathan (2026-12-23): two pictures of one thing should not be two concepts; the taxonomy could hold the ways they differ, such as orientation, and Etch could have a picture for each. A **variant facet** is asked of a picture, not of a concept: its answer never makes a new concept. The facets below come from the 902 names; Jonathan agreed to them on 2026-12-23, adding `cut` himself. No rounds have been run.
 
 | Facet | Question | Values |
 |---|---|---|
@@ -44,5 +44,6 @@ Jonathan (2026-12-23): two pictures of one thing should not be two concepts; the
 - **In `concepts.csv`**: `variant_of` is the id of the concept a row belongs to, and `variant` the value its picture has; `variant_of` with no `variant` is only another name (airplane). `facets` on a concept's own row lists the variant facets asked of it, so a value with no picture is a known gap, not an error. Rows and ids stay, and every old name stays a name of the concept.
 - **Counts**: 5 other names, 32 variants over 7 facets (`cut` has no row of its own yet). 15 of the 32 were not in `same_as_ids`: asking the facet question of every name found them (`horse face`, `oncoming bus`, `open door`).
 - **One name, two pictures**: a concept can need a facet though no second row exists. Etch has two pictures named ham: the Lucide icon is a whole ham, the one drawn for Etch is slices (Jonathan, 2026-12-23), so `ham` has the facet `cut`. Its `variant` here is that of the catalogue picture. Such cases show only in the pictures, never in the names.
+- **`variant` records the picture, not the word**: the catalogue pictures of `cherry` and `grape` already show a pair and a bunch, so those rows say `pair` and `bunch` like `cherries` and `grapes`. A picture of one cherry is tagged `one` in Etch.
 - **Asked only when needed**: concepts whose pictures differ in shape or type (moon as a crescent or full, a T-shirt or a buttoned shirt, a folded or a treasure map, a suspension or an arch bridge) get no facet until an app has to choose between them (Jonathan, 2026-12-23).
 - **Known weak edges**: `form` gathers what fits no other facet, and `with-bridge` is a setting; a round may split it. `state` has no closed list. The two file folders look almost alike, so `closed` and `open` rest on their names there. The `same_as_ids` pairs that fail the test are kept as separate concepts.
