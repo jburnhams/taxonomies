@@ -77,7 +77,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 76,teddy bear,teddy bear,teddy bears,toy-game,bear plaything plush stuffed teddy toy,,activities,,,
 77,tennis,tennis,tennis rackets,sport,ball racquet sport,,activities,,,
 78,thread,thread,threads,home,needle sewing spool string,,activities,,,
-79,ticket,ticket,tickets,party-festival,admission stub,6,activities,,,form
+79,ticket,ticket,tickets,party-festival,admission stub,6,activities,,plain,form: plain admission
 80,trophy,trophy,trophies,award,champion champs prize slay sport victory win winning,,activities,,,
 81,video game,video game,video games,toy-game,controller entertainment game video,,activities,,,
 82,volleyball,volleyball,volleyballs,sport,ball game,,activities,,,
@@ -88,7 +88,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 87,yo-yo,yo-yo,yo-yos,toy-game,fluctuate toy,,activities,,,
 88,t-rex,t-rex,t-rexes,animal,rex t tyrannosaurus dinosaur,,animals-nature,,,
 89,ant,ant,ants,animal,animal garden insect,,animals-nature,,,
-90,baby chick,baby chick,baby chicks,animal,animal baby bird chick ornithology,148,animals-nature,,side-view,view
+90,baby chick,baby chick,baby chicks,animal,animal baby bird chick ornithology,148,animals-nature,,side-view,view: side-view front-view
 91,badger,badger,badgers,animal,animal honey pester,,animals-nature,,,
 92,bat,bat (animal),bats,animal,animal vampire,,animals-nature,,,
 93,bear,bear,bears,animal,animal face grizzly growl honey,,animals-nature,,,
@@ -107,14 +107,14 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 106,butterfly,butterfly,butterflies,animal,insect pretty,,animals-nature,,,
 107,cactus,cactus,cacti,plant,desert drought nature plant,,animals-nature,,,
 108,camel,camel,camels,animal,animal desert dromedary hump one,,animals-nature,,,
-109,cat,cat,cats,animal,animal animals cats kitten pet,110,animals-nature,,whole,part
+109,cat,cat,cats,animal,animal animals cats kitten pet,110,animals-nature,,whole,part: whole face
 110,cat face,cat face,cat faces,animal,animal cat face kitten kitty pet,109,animals-nature,109,face,
 111,cherry blossom,cherry blossom,cherry blossoms,plant,blossom cherry flower plant spring springtime,,animals-nature,,,
 112,chicken,chicken,chickens,animal,animal bird ornithology,,animals-nature,,,
 113,chipmunk,chipmunk,chipmunks,animal,animal squirrel,,animals-nature,,,
 114,cockroach,cockroach,cockroaches,animal,animal insect pest roach,,animals-nature,,,
 115,coral,coral,corals,plant,change climate ocean reef sea,,animals-nature,,,
-116,cow,cow,cows,animal,animal animals farm milk moo,117,animals-nature,,whole,part
+116,cow,cow,cows,animal,animal animals farm milk moo,117,animals-nature,,whole,part: whole face
 117,cow face,cow face,cow faces,animal,animal cow face farm milk moo,116,animals-nature,116,face,
 118,crab,crab,crabs,animal,cancer zodiac,,animals-nature,,,
 119,cricket,cricket (insect),crickets,animal,orthoptera animal bug grasshopper insect,,animals-nature,,,
@@ -122,12 +122,12 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 121,deciduous tree,deciduous tree,deciduous trees,plant,deciduous forest green habitat shedding tree,,animals-nature,,,
 122,deer,deer,deer,animal,animal,,animals-nature,,,
 123,dodo,dodo,dodos,animal,animal bird extinction large ornithology,,animals-nature,,,
-124,dog,dog,dogs,animal,animal animals dogs pet,125,animals-nature,,whole,part
+124,dog,dog,dogs,animal,animal animals dogs pet,125,animals-nature,,whole,part: whole face
 125,dog face,dog face,dog faces,animal,adorbs animal dog face pet puppies puppy,124,animals-nature,124,face,
 126,dolphin,dolphin,dolphins,animal,animal beach flipper ocean,,animals-nature,,,
 127,donkey,donkey,donkeys,animal,animal ass burro hinny mammal mule stubborn,,animals-nature,,,
 128,dove,dove,doves,animal,bird fly ornithology peace,,animals-nature,,,
-129,dragon,dragon,dragons,animal,animal fairy fairytale knights tale,130,animals-nature,,whole,part
+129,dragon,dragon,dragons,animal,animal fairy fairytale knights tale,130,animals-nature,,whole,part: whole face
 130,dragon face,dragon face,dragons,animal,animal dragon face fairy fairytale tale,129,animals-nature,129,face,
 131,duck,duck,ducks,animal,animal bird ornithology,,animals-nature,,,
 132,eagle,eagle,eagles,animal,animal bird ornithology,,animals-nature,,,
@@ -142,7 +142,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 141,flamingo,flamingo,flamingos,animal,animal bird flamboyant ornithology tropical,,animals-nature,,,
 142,flower,flower,flowers,plant,,,animals-nature,,,
 143,fly,fly,flies,animal,animal disease insect maggot pest rotting,,animals-nature,,,
-144,footprint,footprint,footprints,animal,,,animals-nature,,pair,amount
+144,footprint,footprint,footprints,animal,,,animals-nature,,pair,amount: pair one
 145,four leaf clover,four leaf clover,four leaf clovers,plant,4 clover four four-leaf irish leaf lucky plant,,animals-nature,,,
 146,fox,fox,foxes,animal,animal face,,animals-nature,,,
 147,frog,frog,frogs,animal,animal face,,animals-nature,,,
@@ -159,7 +159,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 158,hibiscus,hibiscus,hibiscuses,plant,flower plant,,animals-nature,,,
 159,hippopotamus,hippopotamus,hippopotamuses,animal,animal hippo,,animals-nature,,,
 160,honeybee,honeybee,honeybees,animal,animal bee bumblebee honey insect nature spring,,animals-nature,,,
-161,horse,horse,horses,animal,animal equestrian farm racehorse racing,,animals-nature,,whole,part
+161,horse,horse,horses,animal,animal equestrian farm racehorse racing,,animals-nature,,whole,part: whole face
 162,horse face,horse face,horse faces,animal,animal dressage equine face farm horse horses,,animals-nature,161,face,
 163,hyacinth,hyacinth,hyacinths,plant,bloom bluebonnet flower indigo lavender lilac lupine plant purple shrub snapdragon spring violet,,animals-nature,,,
 164,jellyfish,jellyfish,jellyfish,animal,animal aquarium burn invertebrate jelly life marine ocean ouch plankton sea sting stinger tentacles,,animals-nature,,,
@@ -179,12 +179,12 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 178,maple leaf,maple leaf,leaves,plant,falling leaf maple,,animals-nature,,,
 179,microbe,microbe,microbes,animal,amoeba bacteria science virus,,animals-nature,,,
 180,monarch butterfly,monarch butterfly,butterflies,animal,caterpillar change fragile hope insect metamorphosis migration transformation,,animals-nature,,,
-181,monkey,monkey,monkeys,animal,animal banana,,animals-nature,,whole,part
+181,monkey,monkey,monkeys,animal,animal banana,,animals-nature,,whole,part: whole face
 182,monkey face,monkey face,monkey faces,animal,animal banana face monkey,,animals-nature,181,face,
 183,moon,moon,moons,sky-weather,,,animals-nature,,,
 184,moose,moose,moose,animal,alces animal antlers elk mammal,,animals-nature,,,
 185,mosquito,mosquito,mosquitoes,animal,bite disease fever insect malaria pest virus,,animals-nature,,,
-186,mouse,mouse (animal),mice,animal,animal animals,,animals-nature,,whole,part
+186,mouse,mouse (animal),mice,animal,animal animals,,animals-nature,,whole,part: whole face
 187,mouse face,mouse face,mouse faces,animal,animal face mouse,,animals-nature,186,face,
 188,mushroom,mushroom,mushrooms,plant,fungus toadstool,,animals-nature,,,
 189,nest with eggs,nest with eggs,nests with eggs,animal,bird branch egg eggs nest nesting,,animals-nature,,,
@@ -198,18 +198,18 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 197,palm tree,palm tree,palm trees,plant,beach palm plant tree tropical,,animals-nature,,,
 198,panda,panda,pandas,animal,animal bamboo face,,animals-nature,,,
 199,parrot,parrot,parrots,animal,animal bird ornithology pirate talk,,animals-nature,,,
-200,paw print,paw print,paw prints,animal,,201,animals-nature,,one,amount
+200,paw print,paw print,paw prints,animal,,201,animals-nature,,one,amount: one pair
 201,paw prints,paw prints,paw prints,animal,feet paw paws print prints,200,animals-nature,200,pair,
 202,peacock,peacock,peacocks,animal,animal bird colorful ornithology ostentatious peahen pretty proud,,animals-nature,,,
 203,penguin,penguin,penguins,animal,animal antarctica bird ornithology,,animals-nature,,,
 204,phoenix,phoenix,phoenixes,animal,ascend ascension emerge fantasy firebird glory immortal rebirth reincarnation reinvent renewal revival revive rise transform,,animals-nature,,,
-205,pig,pig,pigs,animal,animal bacon farm pork sow,,animals-nature,,whole,part
+205,pig,pig,pigs,animal,animal bacon farm pork sow,,animals-nature,,whole,part: whole face
 206,pig face,pig face,pig faces,animal,animal bacon face farm pig pork,,animals-nature,205,face,
 207,pig nose,pig nose,pig noses,animal,animal face farm nose pig smell snout,,animals-nature,,,
 208,pine tree,pine tree,pine trees,plant,,,animals-nature,,,
 209,poodle,poodle,poodles,animal,animal dog fluffy,,animals-nature,,,
 210,potted plant,potted plant,potted plants,plant,decor grow house nurturing plant pot potted,,animals-nature,,,
-211,rabbit,rabbit,rabbits,animal,animal bunny pet,,animals-nature,,whole,part
+211,rabbit,rabbit,rabbits,animal,animal bunny pet,,animals-nature,,whole,part: whole face
 212,rabbit face,rabbit face,rabbit faces,animal,animal bunny face pet rabbit,,animals-nature,211,face,
 213,raccoon,raccoon,raccoons,animal,animal curious sly,,animals-nature,,,
 214,rain cloud,rain cloud,rain clouds,sky-weather,,,animals-nature,,,
@@ -241,7 +241,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 240,squid,squid,squids,animal,animal food mollusk,,animals-nature,,,
 241,sunflower,sunflower,sunflowers,plant,flower outdoors plant sun,,animals-nature,,,
 242,swan,swan,swans,animal,animal bird cygnet duckling ornithology ugly,,animals-nature,,,
-243,tiger,tiger,tigers,animal,animal big cat predator zoo,,animals-nature,,whole,part
+243,tiger,tiger,tigers,animal,animal big cat predator zoo,,animals-nature,,whole,part: whole face
 244,tiger face,tiger face,tigers,animal,animal big cat face predator tiger,,animals-nature,243,face,
 245,tree,tree,trees,plant,,,animals-nature,,,
 246,tropical fish,tropical fish,fish,animal,animal fish fishes tropical,,animals-nature,,,
@@ -251,7 +251,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 250,two-hump camel,two-hump camel,camels,animal,animal bactrian camel desert hump two two-hump,,animals-nature,,,
 251,unicorn,unicorn,unicorns,animal,face,,animals-nature,,,
 252,water buffalo,water buffalo,water buffalo,animal,animal buffalo water zoo,,animals-nature,,,
-253,whale,whale,whales,animal,animal beach ocean,238,animals-nature,,,state
+253,whale,whale,whales,animal,animal beach ocean,238,animals-nature,,plain,state: plain spouting
 254,white flower,white flower,flowers,plant,flower white,,animals-nature,,,
 255,wilted flower,wilted flower,roses,plant,dying flower wilted,,animals-nature,,,
 256,wing,wing (bird),wings,animal,angelic ascend aviation bird fly flying heavenly mythology soar,,animals-nature,,,
@@ -286,7 +286,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 285,carton of milk,carton of milk,cartons of milk,food,,,food-drink,,,
 286,cheese wedge,cheese wedge,cheeses,food,cheese wedge,,food-drink,,,
 287,cherries,cherries,cherries,food,berries cherry fruit red,288,food-drink,288,pair,
-288,cherry,cherry,cherries,food,,287,food-drink,,pair,amount
+288,cherry,cherry,cherries,food,,287,food-drink,,pair,amount: pair one
 289,chestnut,chestnut,chestnuts,food,almond plant,,food-drink,,,
 290,chocolate bar,chocolate bar,chocolate bars,food,bar candy chocolate dessert halloween sweet tooth,,food-drink,,,
 291,chopsticks,chopsticks,chopsticks,food,hashi jeotgarak kuaizi,,food-drink,,,
@@ -323,11 +323,11 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 322,garlic,garlic,garlics,food,flavoring,,food-drink,,,
 323,ginger root,ginger root,ginger roots,food,beer ginger health herb natural root spice,,food-drink,,,
 324,glass of milk,glass of milk,glasses of milk,food,drink glass milk,,food-drink,,,
-325,grape,grape,grapes,food,,326,food-drink,,bunch,amount
+325,grape,grape,grapes,food,,326,food-drink,,bunch,amount: bunch one
 326,grapes,grapes,grapes,food,dionysus fruit grape,325,food-drink,325,bunch,
 327,green apple,green apple,green apples,food,apple fruit green,,food-drink,,,
 328,green salad,green salad,green salads,food,food green salad,375,food-drink,375,,
-329,ham,ham,hams,food,,,food-drink,,whole,cut
+329,ham,ham,hams,food,,,food-drink,,whole,cut: whole sliced
 330,hamburger,hamburger,hamburgers,food,burger eat fast food hungry,,food-drink,,,
 331,honey pot,honey pot,honey pots,food,barrel bear food honey honeypot jar pot sweet,,food-drink,,,
 332,hot beverage,hot beverage,hot beverages,food,beverage cafe caffeine chai coffee drink hot morning steaming tea,,food-drink,,,
@@ -471,7 +471,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 470,diya lamp,diya lamp,diya lamps,party-festival,diya lamp light oil,,objects,,,
 471,dna,dna,dnas,tool-device,biologist evolution gene genetics life,,objects,,,
 472,dollar banknote,dollar banknote,dollar banknotes,money,bank banknote bill currency dollar money note,,objects,,,
-473,door,door,doors,home,back closet front,,objects,,closed,state
+473,door,door,doors,home,back closet front,,objects,,closed,state: closed open
 474,dress,dress,dresses,clothing,clothes clothing dressed fancy shopping,,objects,,,
 475,drop of blood,drop of blood,blood drops,tool-device,bleed blood donation drop injury medicine menstruation,,objects,,,
 476,drum,drum,drums,tool-device,drumsticks music,,objects,,,
@@ -485,7 +485,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 484,euro banknote,euro banknote,euro banknotes,money,100 bank banknote bill currency euro money note rich,,objects,,,
 485,fax machine,fax machine,fax machines,tool-device,communication fax machine,,objects,,,
 486,file cabinet,file cabinet,file cabinets,office,cabinet file filing paper,,objects,,,
-487,file folder,file folder,file folders,office,file folder,,objects,,closed,state
+487,file folder,file folder,file folders,office,file folder,,objects,,closed,state: closed open
 488,film frames,film frames,film frames,tool-device,cinema film frames movie,,objects,,,
 489,film projector,film projector,film projectors,tool-device,cinema film movie projector video,,objects,,,
 490,fire extinguisher,fire extinguisher,fire extinguishers,tool-device,extinguish extinguisher fire quench,,objects,,,
@@ -602,7 +602,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 601,present,present (gift),presents,party-festival,,,objects,,,
 602,printer,printer,printers,tool-device,computer,,objects,,,
 603,purse,purse,purses,clothing,clothes clothing coin dress fancy handbag shopping,,objects,,,
-604,pushpin,pushpin,pushpins,office,collage pin,613,objects,,,form
+604,pushpin,pushpin,pushpins,office,collage pin,613,objects,,plain,form: plain round
 605,radio,radio,radios,tool-device,entertainment tbt video,,objects,,,
 606,razor,razor,razors,tool-device,sharp shave,,objects,,,
 607,receipt,receipt,receipts,office,accounting bookkeeping evidence invoice proof,,objects,,,
@@ -689,7 +689,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 688,anchor,anchor,anchors,tool-device,ship tool,,travel-places,,,
 689,articulated lorry,articulated lorry,trucks,vehicle,articulated car drive lorry move semi truck vehicle,,travel-places,,,
 690,auto rickshaw,auto rickshaw,auto rickshaws,vehicle,auto rickshaw tuk,,travel-places,,,
-691,automobile,automobile,automobiles,vehicle,car driving vehicle,,travel-places,,side-view,view
+691,automobile,automobile,automobiles,vehicle,car driving vehicle,,travel-places,,side-view,view: side-view front-view
 692,bank,bank (building),banks,place,building,,travel-places,,,
 693,barber pole,barber pole,barber poles,place,barber cut fresh haircut pole shave,,travel-places,,,
 694,beach with umbrella,beach with umbrella,umbrellas,place,beach umbrella,,travel-places,,,
@@ -700,7 +700,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 699,bridge at night,bridge at night,bridges,place,at bridge night,,travel-places,,,
 700,building construction,building construction,building constructions,place,building construction crane,,travel-places,,,
 701,bullet train,bullet train,bullet trains,vehicle,bullet high-speed nose railway shinkansen speed train travel,,travel-places,,,
-702,bus,bus,buses,vehicle,school vehicle,,travel-places,,side-view,view
+702,bus,bus,buses,vehicle,school vehicle,,travel-places,,side-view,view: side-view front-view
 703,bus stop,bus stop,bus stops,place,bus busstop stop,,travel-places,,,
 704,camping,camping,tents,place,camping,,travel-places,,,
 705,canoe,canoe,canoes,vehicle,boat,,travel-places,,,
@@ -738,19 +738,19 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 737,ferry,ferry,ships,vehicle,boat passenger,,travel-places,,,
 738,fire,fire (flames),fires,sky-weather,af burn flame hot lit litaf tool,,travel-places,,,
 739,fire engine,fire engine,fire engines,vehicle,engine fire truck,,travel-places,,,
-740,first quarter moon,first quarter moon,first quarter moons,sky-weather,first moon quarter space,,travel-places,,plain,character
+740,first quarter moon,first quarter moon,first quarter moons,sky-weather,first moon quarter space,,travel-places,,plain,character: plain with-face
 741,first quarter moon face,first quarter moon face,first quarter moon faces,sky-weather,face first moon quarter space,,travel-places,740,with-face,
 742,five o’clock,five o’clock,clocks,time,5 5:00 clock five o’clock time,,travel-places,,,
 743,five-thirty,five-thirty,clocks,time,30 5 5:30 clock five thirty time,,travel-places,,,
 744,flag,flag,flags,place,,,travel-places,,,
 745,flying saucer,flying saucer,flying saucers,vehicle,ufo aliens extra flying saucer terrestrial,,travel-places,,,
-746,fog,fog,fogs,sky-weather,cloud weather,747,travel-places,,,form
+746,fog,fog,fogs,sky-weather,cloud weather,747,travel-places,,plain,form: plain with-bridge
 747,foggy,foggy,bridges,sky-weather,fog,746,travel-places,746,with-bridge,
 748,fountain,fountain,fountains,place,fountain,,travel-places,,,
 749,four o’clock,four o’clock,clocks,time,4 4:00 clock four o’clock time,,travel-places,,,
 750,four-thirty,four-thirty,clocks,time,30 4 4:30 clock four thirty time,,travel-places,,,
 751,fuel pump,fuel pump,fuel pumps,place,diesel fuel fuelpump gas gasoline pump station,,travel-places,,,
-752,full moon,full moon,full moons,sky-weather,full moon space,753,travel-places,,plain,character
+752,full moon,full moon,full moons,sky-weather,full moon space,753,travel-places,,plain,character: plain with-face
 753,full moon face,full moon face,full moon faces,sky-weather,bright face full moon,752,travel-places,752,with-face,
 754,globe showing americas,globe showing americas,globes,place,americas earth globe showing world,,travel-places,,,
 755,globe showing asia-australia,globe showing asia-australia,globes,place,asia asia-australia australia earth globe showing world,,travel-places,,,
@@ -774,7 +774,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 773,kaaba,kaaba,kaabas,place,muslim hajj islam religion umrah,,travel-places,,,
 774,kick scooter,kick scooter,kick scooters,vehicle,kick scooter,,travel-places,,,
 775,landslide,landslide,landslides,sky-weather,avalanche danger disaster earthquake mountain mudslide rocks,,travel-places,,,
-776,last quarter moon,last quarter moon,moons,sky-weather,last moon quarter space,777,travel-places,,plain,character
+776,last quarter moon,last quarter moon,moons,sky-weather,last moon quarter space,777,travel-places,,plain,character: plain with-face
 777,last quarter moon face,last quarter moon face,moons,sky-weather,dreams face last moon quarter,776,travel-places,776,with-face,
 778,light rail,light rail,trains,vehicle,arrived light monorail rail railway,,travel-places,,,
 779,lighthouse,lighthouse,lighthouses,place,beacon enlightenment guidance hope light maritime navigation sea signal,,travel-places,,,
@@ -802,7 +802,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 801,mountain cableway,mountain cableway,mountain cableways,vehicle,cable cableway gondola lift mountain ski,,travel-places,,,
 802,mountain railway,mountain railway,mountain railways,vehicle,car mountain railway trip,,travel-places,,,
 803,national park,national park,national parks,place,national park,,travel-places,,,
-804,new moon,new moon,new moons,sky-weather,dark moon new space,805,travel-places,,plain,character
+804,new moon,new moon,new moons,sky-weather,dark moon new space,805,travel-places,,plain,character: plain with-face
 805,new moon face,new moon face,new moon faces,sky-weather,face moon new space,804,travel-places,804,with-face,
 806,night with stars,night with stars,buildings,sky-weather,night star stars,,travel-places,,,
 807,nine o’clock,nine o’clock,clocks,time,9 9:00 clock nine o’clock time,,travel-places,,,
@@ -819,7 +819,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 818,passenger ship,passenger ship,passenger ships,vehicle,passenger ship,841,travel-places,,,
 819,pickup truck,pickup truck,pickup trucks,vehicle,automobile car flatbed pick-up pickup transportation truck,,travel-places,,,
 820,playground slide,playground slide,playground slides,toy-game,amusement park play playground playing slide sliding theme,,travel-places,,,
-821,police car,police car,police cars,vehicle,5–0 car cops patrol police,,travel-places,,side-view,view
+821,police car,police car,police cars,vehicle,5–0 car cops patrol police,,travel-places,,side-view,view: side-view front-view
 822,police car light,police car light,police car lights,vehicle,alarm alert beacon car emergency light police revolving siren,,travel-places,,,
 823,post office,post office,post offices,place,european building office post,,travel-places,,,
 824,racing car,racing car,racing cars,vehicle,car racing zoom,,travel-places,,,
@@ -856,7 +856,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 855,station,station,stations,place,railway train,,travel-places,,,
 856,stop sign,stop sign,stop signs,vehicle,octagonal sign stop,,travel-places,,,
 857,stopwatch,stopwatch,stopwatches,time,clock time,,travel-places,,,
-858,sun,sun,suns,sky-weather,bright rays space sunny weather,,travel-places,,plain,character
+858,sun,sun,suns,sky-weather,bright rays space sunny weather,,travel-places,,plain,character: plain with-face
 859,sun behind cloud,sun behind cloud,suns,sky-weather,behind cloud cloudy sun weather,,travel-places,,,
 860,sun behind large cloud,sun behind large cloud,suns,sky-weather,behind cloud sun weather,,travel-places,,,
 861,sun behind rain cloud,sun behind rain cloud,rain clouds,sky-weather,behind cloud rain sun weather,,travel-places,,,
@@ -867,7 +867,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 866,sunset,sunset,sunsets,sky-weather,building dusk sun,,travel-places,,,
 867,suspension railway,suspension railway,suspension railways,vehicle,railway suspension,,travel-places,,,
 868,synagogue,synagogue,synagogues,place,jew jewish judaism religion temple,,travel-places,,,
-869,taxi,taxi,taxis,vehicle,cab cabbie car drive vehicle yellow,,travel-places,,side-view,view
+869,taxi,taxi,taxis,vehicle,cab cabbie car drive vehicle yellow,,travel-places,,side-view,view: side-view front-view
 870,ten o’clock,ten o’clock,clocks,time,0 10 10:00 clock o’clock ten,,travel-places,,,
 871,ten-thirty,ten-thirty,clocks,time,10 10:30 30 clock ten thirty time,,travel-places,,,
 872,tent,tent,tents,place,camping,,travel-places,,,
@@ -878,17 +878,17 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 877,tornado,tornado,tornadoes,sky-weather,cloud weather whirlwind,,travel-places,,,
 878,tractor,tractor,tractors,vehicle,vehicle,,travel-places,,,
 879,train,train,trains,vehicle,arrived choo railway,,travel-places,,,
-880,tram,tram,trams,vehicle,trolleybus,881,travel-places,,front-view,view
+880,tram,tram,trams,vehicle,trolleybus,881,travel-places,,front-view,view: front-view side-view
 881,tram car,tram car,tram cars,vehicle,bus car tram trolley trolleybus,880,travel-places,880,side-view,
 882,trolleybus,trolleybus,trolleybuses,vehicle,bus tram trolley,,travel-places,,,
 883,twelve o’clock,twelve o’clock,clocks,time,12 12:00 clock o’clock time twelve,,travel-places,,,
 884,twelve-thirty,twelve-thirty,clocks,time,12 12:30 30 clock thirty time twelve,,travel-places,,,
 885,two o’clock,two o’clock,clocks,time,2 2:00 clock o’clock time two,,travel-places,,,
 886,two-thirty,two-thirty,clocks,time,2 2:30 30 clock thirty time two,,travel-places,,,
-887,umbrella,umbrella,umbrellas,clothing,clothing rain,,travel-places,,open,state
+887,umbrella,umbrella,umbrellas,clothing,clothing rain,,travel-places,,open,state: open closed
 888,umbrella on ground,umbrella on ground,umbrellas,home,ground rain sun umbrella,,travel-places,,,
 889,umbrella with rain drops,umbrella with rain drops,umbrellas,sky-weather,clothing drop drops rain umbrella weather,,travel-places,,,
-890,vertical traffic light,traffic light,traffic lights,place,drove intersection light signal stop stoplight traffic vertical,763,travel-places,,vertical,orientation
+890,vertical traffic light,traffic light,traffic lights,place,drove intersection light signal stop stoplight traffic vertical,763,travel-places,,vertical,orientation: vertical horizontal
 891,volcano,volcano,volcanoes,sky-weather,eruption mountain nature,,travel-places,,,
 892,waning crescent moon,waning crescent moon,waning crescent moons,sky-weather,crescent moon space waning,,travel-places,,,
 893,waning gibbous moon,waning gibbous moon,waning gibbous moons,sky-weather,gibbous moon space waning,,travel-places,,,

@@ -4,6 +4,8 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-23
 
+**Pictures: `facets` in `concepts.csv` lists the values wanted for each concept (branch `claude/variant-values`).** Details in `domains/pictures/changelog.md`.
+
 **Pictures: variant facets (branch `claude/picture-variants`).** Two pictures of one thing are one concept, and eight facets such as orientation tell them apart; details in `domains/pictures/changelog.md`. Nothing breaking.
 
 ## 2026-12-22
