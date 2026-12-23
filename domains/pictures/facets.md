@@ -37,10 +37,12 @@ Jonathan (2026-12-23): two pictures of one thing should not be two concepts; the
 | `character` | has a thing without a face been given one? | `plain`, `with-face` |
 | `state` | what is it doing, or how is it set? | `open`, `closed`, `spouting` |
 | `cut` | is the food whole or cut up? | `whole`, `sliced` |
+| `amount` | how many are shown? | `one`, `pair`, `bunch` |
 | `form` | which make of it, or in what setting? | `admission`, `round`, `with-bridge` |
 
 - **Test**: a person would call both pictures by the same plain word (a traffic light either way up). If they would use another word, it is another concept (a chair and an armchair; a keyboard and a musical keyboard).
 - **In `concepts.csv`**: `variant_of` is the id of the concept a row belongs to, and `variant` the value its picture has; `variant_of` with no `variant` is only another name (airplane). `facets` on a concept's own row lists the variant facets asked of it, so a value with no picture is a known gap, not an error. Rows and ids stay, and every old name stays a name of the concept.
-- **Counts**: 8 other names, 29 variants over 6 facets (`cut` has no row of its own yet). 15 of the 29 were not in `same_as_ids`: asking the facet question of every name found them (`horse face`, `oncoming bus`, `open door`).
+- **Counts**: 5 other names, 32 variants over 7 facets (`cut` has no row of its own yet). 15 of the 32 were not in `same_as_ids`: asking the facet question of every name found them (`horse face`, `oncoming bus`, `open door`).
 - **One name, two pictures**: a concept can need a facet though no second row exists. Etch has two pictures named ham: the Lucide icon is a whole ham, the one drawn for Etch is slices (Jonathan, 2026-12-23), so `ham` has the facet `cut`. Its `variant` here is that of the catalogue picture. Such cases show only in the pictures, never in the names.
+- **Asked only when needed**: concepts whose pictures differ in shape or type (moon as a crescent or full, a T-shirt or a buttoned shirt, a folded or a treasure map, a suspension or an arch bridge) get no facet until an app has to choose between them (Jonathan, 2026-12-23).
 - **Known weak edges**: `form` gathers what fits no other facet, and `with-bridge` is a setting; a round may split it. `state` has no closed list. The two file folders look almost alike, so `closed` and `open` rest on their names there. The `same_as_ids` pairs that fail the test are kept as separate concepts.

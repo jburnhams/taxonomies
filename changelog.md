@@ -4,7 +4,7 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-23
 
-**Pictures: variant facets proposed (branch `claude/picture-variants`).** Two pictures of one thing are one concept, and seven facets such as orientation tell them apart; details in `domains/pictures/changelog.md`. Nothing breaking.
+**Pictures: variant facets proposed (branch `claude/picture-variants`).** Two pictures of one thing are one concept, and eight facets such as orientation tell them apart; details in `domains/pictures/changelog.md`. Nothing breaking.
 
 ## 2026-12-22
 

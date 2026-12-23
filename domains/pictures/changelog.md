@@ -3,9 +3,9 @@
 ## 2026-12-23 (variant facets proposed)
 
 **One concept for two pictures of one thing, with the ways they differ as variant facets** (branch `claude/picture-variants`), proposed by Jonathan. Nothing breaking: rows, ids and names stay.
-- `facets.md`: Set C, seven variant facets (`orientation`, `view`, `part`, `character`, `state`, `cut`, `form`), untested. `cut` is from Jonathan's example of ham, whole or sliced.
+- `facets.md`: Set C, eight variant facets (`orientation`, `view`, `part`, `character`, `state`, `cut`, `amount`, `form`), untested. `cut` is from Jonathan's example of ham, whole or sliced; `amount` separates one cherry from a pair.
 - `concepts.csv`: new columns `variant_of`, `variant` and `facets`, filled for 37 rows that belong to another concept. `vertical traffic light` has the heading `traffic light`.
-- Not done: rounds on the seven facets, and a glossary entry for each value.
+- Not done: rounds on the eight facets, and a glossary entry for each value.
 
 ## 2026-12-21 (phase 5C: 17 early-learning concepts and prefixed maps)
 

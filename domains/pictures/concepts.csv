@@ -142,7 +142,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 141,flamingo,flamingo,flamingos,animal,animal bird flamboyant ornithology tropical,,animals-nature,,,
 142,flower,flower,flowers,plant,,,animals-nature,,,
 143,fly,fly,flies,animal,animal disease insect maggot pest rotting,,animals-nature,,,
-144,footprint,footprint,footprints,animal,,,animals-nature,,,
+144,footprint,footprint,footprints,animal,,,animals-nature,,pair,amount
 145,four leaf clover,four leaf clover,four leaf clovers,plant,4 clover four four-leaf irish leaf lucky plant,,animals-nature,,,
 146,fox,fox,foxes,animal,animal face,,animals-nature,,,
 147,frog,frog,frogs,animal,animal face,,animals-nature,,,
@@ -198,8 +198,8 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 197,palm tree,palm tree,palm trees,plant,beach palm plant tree tropical,,animals-nature,,,
 198,panda,panda,pandas,animal,animal bamboo face,,animals-nature,,,
 199,parrot,parrot,parrots,animal,animal bird ornithology pirate talk,,animals-nature,,,
-200,paw print,paw print,paw prints,animal,,201,animals-nature,,,
-201,paw prints,paw prints,paw prints,animal,feet paw paws print prints,200,animals-nature,200,,
+200,paw print,paw print,paw prints,animal,,201,animals-nature,,one,amount
+201,paw prints,paw prints,paw prints,animal,feet paw paws print prints,200,animals-nature,200,pair,
 202,peacock,peacock,peacocks,animal,animal bird colorful ornithology ostentatious peahen pretty proud,,animals-nature,,,
 203,penguin,penguin,penguins,animal,animal antarctica bird ornithology,,animals-nature,,,
 204,phoenix,phoenix,phoenixes,animal,ascend ascension emerge fantasy firebird glory immortal rebirth reincarnation reinvent renewal revival revive rise transform,,animals-nature,,,
@@ -285,8 +285,8 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 284,carrot,carrot,carrots,food,food vegetable,,food-drink,,,
 285,carton of milk,carton of milk,cartons of milk,food,,,food-drink,,,
 286,cheese wedge,cheese wedge,cheeses,food,cheese wedge,,food-drink,,,
-287,cherries,cherries,cherries,food,berries cherry fruit red,288,food-drink,288,,
-288,cherry,cherry,cherries,food,,287,food-drink,,,
+287,cherries,cherries,cherries,food,berries cherry fruit red,288,food-drink,288,pair,
+288,cherry,cherry,cherries,food,,287,food-drink,,pair,amount
 289,chestnut,chestnut,chestnuts,food,almond plant,,food-drink,,,
 290,chocolate bar,chocolate bar,chocolate bars,food,bar candy chocolate dessert halloween sweet tooth,,food-drink,,,
 291,chopsticks,chopsticks,chopsticks,food,hashi jeotgarak kuaizi,,food-drink,,,
@@ -323,8 +323,8 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 322,garlic,garlic,garlics,food,flavoring,,food-drink,,,
 323,ginger root,ginger root,ginger roots,food,beer ginger health herb natural root spice,,food-drink,,,
 324,glass of milk,glass of milk,glasses of milk,food,drink glass milk,,food-drink,,,
-325,grape,grape,grapes,food,,326,food-drink,,,
-326,grapes,grapes,grapes,food,dionysus fruit grape,325,food-drink,325,,
+325,grape,grape,grapes,food,,326,food-drink,,bunch,amount
+326,grapes,grapes,grapes,food,dionysus fruit grape,325,food-drink,325,bunch,
 327,green apple,green apple,green apples,food,apple fruit green,,food-drink,,,
 328,green salad,green salad,green salads,food,food green salad,375,food-drink,375,,
 329,ham,ham,hams,food,,,food-drink,,whole,cut
