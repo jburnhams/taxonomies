@@ -1,5 +1,9 @@
 # Pictures taxonomy: changelog
 
+## 2026-12-23 (the values wanted for each concept)
+
+**`facets` in `concepts.csv` now lists the values, not only the facet** (branch `claude/variant-values`): `cut: whole sliced`. Breaking only for a reader of that column, which was added today and has none. Etch can then tell a missing variant from one that makes no sense, such as a spouting door. `whale`, `ticket`, `pushpin` and `fog` have the variant `plain`.
+
 ## 2026-12-23 (variant facets)
 
 **One concept for two pictures of one thing, with the ways they differ as variant facets** (branch `claude/picture-variants`), proposed and agreed by Jonathan. Nothing breaking: rows, ids and names stay.

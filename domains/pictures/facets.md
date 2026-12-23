@@ -35,13 +35,13 @@ Jonathan (2026-12-23): two pictures of one thing should not be two concepts; the
 | `view` | from which side is it seen? | `side-view`, `front-view` |
 | `part` | how much of the animal is shown? | `whole`, `face` |
 | `character` | has a thing without a face been given one? | `plain`, `with-face` |
-| `state` | what is it doing, or how is it set? | `open`, `closed`, `spouting` |
+| `state` | what is it doing, or how is it set? | `plain`, `open`, `closed`, `spouting` |
 | `cut` | is the food whole or cut up? | `whole`, `sliced` |
 | `amount` | how many are shown? | `one`, `pair`, `bunch` |
-| `form` | which make of it, or in what setting? | `admission`, `round`, `with-bridge` |
+| `form` | which make of it, or in what setting? | `plain`, `admission`, `round`, `with-bridge` |
 
 - **Test**: a person would call both pictures by the same plain word (a traffic light either way up). If they would use another word, it is another concept (a chair and an armchair; a keyboard and a musical keyboard).
-- **In `concepts.csv`**: `variant_of` is the id of the concept a row belongs to, and `variant` the value its picture has; `variant_of` with no `variant` is only another name (airplane). `facets` on a concept's own row lists the variant facets asked of it, so a value with no picture is a known gap, not an error. Rows and ids stay, and every old name stays a name of the concept.
+- **In `concepts.csv`**: `variant_of` is the id of the concept a row belongs to, and `variant` the value its picture has; `variant_of` with no `variant` is only another name (airplane). `facets` on a concept's own row names the variant facet asked of it and the values wanted, as in `cut: whole sliced` (a second facet would follow a `;`). The first value is the row's own `variant` and the one a plain request means. A listed value with no picture is a known gap, not an error. Rows and ids stay, and every old name stays a name of the concept.
 - **Counts**: 5 other names, 32 variants over 7 facets (`cut` has no row of its own yet). 15 of the 32 were not in `same_as_ids`: asking the facet question of every name found them (`horse face`, `oncoming bus`, `open door`).
 - **One name, two pictures**: a concept can need a facet though no second row exists. Etch has two pictures named ham: the Lucide icon is a whole ham, the one drawn for Etch is slices (Jonathan, 2026-12-23), so `ham` has the facet `cut`. Its `variant` here is that of the catalogue picture. Such cases show only in the pictures, never in the names.
 - **`variant` records the picture, not the word**: the catalogue pictures of `cherry` and `grape` already show a pair and a bunch, so those rows say `pair` and `bunch` like `cherries` and `grapes`. A picture of one cherry is tagged `one` in Etch.
