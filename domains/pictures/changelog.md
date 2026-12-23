@@ -1,5 +1,12 @@
 # Pictures taxonomy: changelog
 
+## 2026-12-23 (variant facets proposed)
+
+**One concept for two pictures of one thing, with the ways they differ as variant facets** (branch `claude/picture-variants`), proposed by Jonathan. Nothing breaking: rows, ids and names stay.
+- `facets.md`: Set C, six variant facets (`orientation`, `view`, `part`, `character`, `state`, `form`), untested.
+- `concepts.csv`: new columns `variant_of`, `variant` and `facets`, filled for 37 rows that belong to another concept. `vertical traffic light` has the heading `traffic light`.
+- Not done: rounds on the six facets, and a glossary entry for each value.
+
 ## 2026-12-21 (phase 5C: 17 early-learning concepts and prefixed maps)
 
 **Closed the 17 missing early-learning concepts for `picture-words.csv` and registered Flashtap's two prefixed interactive maps (branch `claude/pictures-missing-17-and-maps`).** Nothing breaking.

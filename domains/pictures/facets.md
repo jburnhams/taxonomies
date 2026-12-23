@@ -24,3 +24,21 @@
 - **Agreement**: round 1 (eleven values): Fleiss' kappa 0.94 across three families on 66 fresh items; round 2 (sixteen values, `rounds/stage2-round-2`): Fleiss' kappa 0.92 across three families on 96 fresh items, 3 Unsorted (T7 and T8 pass). T10 and T11 are not run.
 - **Value notes** (counts over the 902 round-2 catalogue pictures; excludes the 17 `unsorted` additions and the 2 prefixed maps in `place`): `animal` (135), `plant` (33), `sky-weather` (60), `food` (139), `place` (60), `vehicle` (64), `clothing` (54), `tool-device` (127), `home` (40), `office` (61), `money` (9), `sport` (29), `toy-game` (27), `award` (10), `party-festival` (26), `time` (28). Prefixed interactive maps `map:uk` and `map:world` (`concepts.csv` rows `920`-`921`) sit in `place`.
 - **Known weak edge**: `tool-device` against `home` and `office` (rulers, toolboxes, videocassettes), and `sport` against `toy-game` (a flying disc, a sled).
+
+## Set C (proposed 2026-12-23): variant facets
+
+Jonathan (2026-12-23): two pictures of one thing should not be two concepts; the taxonomy could hold the ways they differ, such as orientation, and Etch could have a picture for each. A **variant facet** is asked of a picture, not of a concept: its answer never makes a new concept. The facets below come from the 902 names; no rounds have been run and Jonathan has not chosen them.
+
+| Facet | Question | Values |
+|---|---|---|
+| `orientation` | which way does the thing lie? | `vertical`, `horizontal` |
+| `view` | from which side is it seen? | `side-view`, `front-view` |
+| `part` | how much of the animal is shown? | `whole`, `face` |
+| `character` | has a thing without a face been given one? | `plain`, `with-face` |
+| `state` | what is it doing, or how is it set? | `open`, `closed`, `spouting` |
+| `form` | which make of it, or in what setting? | `admission`, `round`, `with-bridge` |
+
+- **Test**: a person would call both pictures by the same plain word (a traffic light either way up). If they would use another word, it is another concept (a chair and an armchair; a keyboard and a musical keyboard).
+- **In `concepts.csv`**: `variant_of` is the id of the concept a row belongs to, and `variant` the value its picture has; `variant_of` with no `variant` is only another name (airplane). `facets` on a concept's own row lists the variant facets asked of it, so a value with no picture is a known gap, not an error. Rows and ids stay, and every old name stays a name of the concept.
+- **Counts**: 8 other names, 29 variants over 6 facets. 15 of the 29 were not in `same_as_ids`: asking the facet question of every name found them (`horse face`, `oncoming bus`, `open door`).
+- **Known weak edges**: `form` gathers what fits no other facet, and `with-bridge` is a setting; a round may split it. `state` has no closed list. The two file folders look almost alike, so `closed` and `open` rest on their names there. The `same_as_ids` pairs that fail the test are kept as separate concepts.
