@@ -327,7 +327,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 326,grapes,grapes,grapes,food,dionysus fruit grape,325,food-drink,325,,
 327,green apple,green apple,green apples,food,apple fruit green,,food-drink,,,
 328,green salad,green salad,green salads,food,food green salad,375,food-drink,375,,
-329,ham,ham,hams,food,,,food-drink,,,
+329,ham,ham,hams,food,,,food-drink,,whole,cut
 330,hamburger,hamburger,hamburgers,food,burger eat fast food hungry,,food-drink,,,
 331,honey pot,honey pot,honey pots,food,barrel bear food honey honeypot jar pot sweet,,food-drink,,,
 332,hot beverage,hot beverage,hot beverages,food,beverage cafe caffeine chai coffee drink hot morning steaming tea,,food-drink,,,
