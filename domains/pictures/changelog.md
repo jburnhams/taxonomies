@@ -2,7 +2,7 @@
 
 ## 2026-12-23 (container)
 
-**New variant facet `container`: one concept milk, in a glass, a carton or a bottle** (branch `claude/milk-container`), proposed by Jonathan. Nothing breaking: `glass of milk` has the heading `milk`, `carton of milk` belongs to it, and `fizzy drink` lists a cup and a glass. No rounds have been run.
+**New variant facet `container`: one concept milk, in a glass, a carton or a bottle** (branch `claude/milk-container`), proposed by Jonathan. No id or name changes, but a reader of headings sees a new word: `glass of milk` has the heading and plural `milk` (they were `glass of milk` and `glasses of milk`), `carton of milk` belongs to it, and `fizzy drink` lists a cup and a glass. No rounds have been run.
 
 ## 2026-12-23 (the values wanted for each concept)
 
