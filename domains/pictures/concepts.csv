@@ -283,7 +283,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 282,candy,candy,candies,food,cavities dessert halloween restaurant sweet tooth wrapper,,food-drink,,,
 283,canned food,canned food,cans,food,can canned food,,food-drink,,,
 284,carrot,carrot,carrots,food,food vegetable,,food-drink,,,
-285,carton of milk,carton of milk,cartons of milk,food,,,food-drink,,,
+285,carton of milk,carton of milk,cartons of milk,food,,324,food-drink,324,carton,
 286,cheese wedge,cheese wedge,cheeses,food,cheese wedge,,food-drink,,,
 287,cherries,cherries,cherries,food,berries cherry fruit red,288,food-drink,288,pair,
 288,cherry,cherry,cherries,food,,287,food-drink,,pair,amount: pair one
@@ -312,7 +312,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 311,eggplant,eggplant,eggplants,food,aubergine vegetable,,food-drink,,,
 312,falafel,falafel,falafels,food,chickpea meatball,,food-drink,,,
 313,fish cake with swirl,fish cake with swirl,swirls,food,cake fish food pastry restaurant swirl,,food-drink,,,
-314,fizzy drink,fizzy drink,fizzy drinks,food,,,food-drink,,,
+314,fizzy drink,fizzy drink,fizzy drinks,food,,,food-drink,,cup,container: cup glass
 315,flatbread,flatbread,flatbreads,food,arepa bread food gordita lavash naan pita,,food-drink,,,
 316,fondue,fondue,fondues,food,cheese chocolate food melted pot ski,,food-drink,,,
 317,fork and knife,fork and knife,forks and knives,food,breakfast breaky cooking cutlery delicious dinner eat feed food fork hungry knife lunch restaurant yum yummy,,food-drink,,,
@@ -322,7 +322,7 @@ id,name,heading,plural,subject_group,aliases,same_as_ids,flashtap_category,varia
 321,fried shrimp,fried shrimp,fried shrimps,food,fried prawn shrimp tempura,,food-drink,,,
 322,garlic,garlic,garlics,food,flavoring,,food-drink,,,
 323,ginger root,ginger root,ginger roots,food,beer ginger health herb natural root spice,,food-drink,,,
-324,glass of milk,glass of milk,glasses of milk,food,drink glass milk,,food-drink,,,
+324,glass of milk,milk,milk,food,drink glass milk,285,food-drink,,glass,container: glass carton bottle
 325,grape,grape,grapes,food,,326,food-drink,,bunch,amount: bunch one
 326,grapes,grapes,grapes,food,dionysus fruit grape,325,food-drink,325,bunch,
 327,green apple,green apple,green apples,food,apple fruit green,,food-drink,,,
