@@ -480,14 +480,14 @@ that is not obvious). Everything is `candidate` until stage 1 passes its rounds 
 
 ### link (`link`)
 
-- **Definition**: A link is a ring of a chain, or the chain symbol that shows two things are joined.
+- **Definition**: A link is a loop of a chain, or the chain symbol that shows two things are joined.
 - **Scope**: The chain-link picture. A web address a person clicks is a different concept in use, shown with the same picture.
 - **Example**: [catalogue.json: link](https://github.com/jburnhams/flashtap/blob/cbc683c/src/flashtap/pictures/catalogue.json)
 - **Near miss**: A hyperlink on a page: text, not a picture of a thing.
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: flashtap catalogue.json (concept 534, `link`); both drafting families of `stage2-round-1` found another common sense (design.md §4 step 1b). Etch heading: `link (chain)`.
-- **History**: 2026-12-20 added (stage 2, round 1).
+- **History**: 2026-12-20 added (stage 2, round 1). 2026-12-24 redefined (`ring` here is the jewellery).
 
 ### pen (`pen`)
 

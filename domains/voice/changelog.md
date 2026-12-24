@@ -6,6 +6,8 @@ named on each line (G1); Jonathan can reverse any of them.
 
 ## 2026-12-24
 
+- **redefine** (parent recorded) `requested-style` and `observed-style` under `style`, which their definitions already named as the parent (T4).
+  `style` leaves their Related, since a pair is never both (T1). Non-breaking. Proposed by: Claude. Approved by: Claude (J8).
 - **redefine** (corrected, non-breaking) `listening-test`: Kind is `happening`, not `thing`. Its children
   `milestone-test` and `identification-test` were already happenings, so the records contradicted each other;
   the widened T5 check and the reasoner (`tools/check_ontology.py`) both found it. The definition is unchanged.

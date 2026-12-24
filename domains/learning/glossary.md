@@ -697,7 +697,7 @@ learning-research (private) at `d6e1959`.
 
 ### knowledge tracing (`knowledge-tracing`)
 
-- **Definition**: Knowledge tracing is a learner model that updates the chance a learner knows a skill after each attempt.
+- **Definition**: Knowledge tracing is a method that updates the chance a learner knows a skill after each attempt.
 - **Scope**: Includes BKT and its variants and deep knowledge tracing. Excludes item response theory.
 - **Aliases**: BKT, DKT
 - **Example**: [papers/khajah-2016-how-deep-kt](https://github.com/jburnhams/learning-research/blob/d6e1959/papers/khajah-2016-how-deep-kt/).
@@ -705,11 +705,11 @@ learning-research (private) at `d6e1959`.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: BKT 138 / 23; knowledge tracing 24 / 12
-- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt). 2026-12-24 redefined ("learner model" is an area here).
 
 ### item response theory (`item-response-theory`)
 
-- **Definition**: Item response theory is a learner model that gives each learner an ability and each item a difficulty on one scale.
+- **Definition**: Item response theory is a statistical model that gives each learner an ability and each item a difficulty on one scale.
 - **Scope**: Includes 1PL, 2PL, 3PL models and Elo as an online version.
 - **Aliases**: IRT
 - **Example**: [papers/baker-2001-irt-basics](https://github.com/jburnhams/learning-research/blob/d6e1959/papers/baker-2001-irt-basics/).
@@ -717,7 +717,7 @@ learning-research (private) at `d6e1959`.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: IRT 43 / 17; Elo 48 / 11
-- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
+- **History**: 2026-11-29 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt). 2026-12-24 redefined ("learner model" is an area here).
 
 ### misconception (`misconception`)
 
@@ -787,9 +787,10 @@ learning-research (private) at `d6e1959`.
 - **Example**: [learning-assessment-design.md](https://github.com/jburnhams/learning-research/blob/d6e1959/learning-assessment-design.md): claim a misconception only from several probes over time.
 - **Near miss**: A practice item that happens to show a misconception: it is practised and scored, so `item`.
 - **Kind**: thing
+- **Broader**: `item`
 - **Status**: approved
 - **Warrant**: probe 11 / 8; Flashtap's transfer kinds; competency question 7
-- **History**: 2026-11-29 added for T10 (competency question 7). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
+- **History**: 2026-11-29 added for T10 (competency question 7). 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 94%, every value five items after probe rounds 3-4; Jonathan chose to adopt). 2026-12-24 redefined: Broader `item` recorded.
 
 ### affect (`affect`)
 
@@ -2319,9 +2320,10 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: ch in *chip*; oa in *boat*; i-e in *bike*.
 - **Near miss**: st in *stop*: two letters for two phonemes (/s/ /t/), so not a digraph.
 - **Kind**: thing
+- **Broader**: `grapheme`
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#110): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-110).
+- **History**: 2026-12-08 added as candidate (issue-110). 2026-12-24 redefined: Broader `grapheme` recorded.
 
 ### syllable (`syllable`)
 
@@ -2448,9 +2450,10 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: ai in *rain*, ay in *day* and a-e in *cake* all write /ai/.
 - **Near miss**: ow in *cow* and *blow*: one grapheme, two sounds (`alternative-pronunciation`).
 - **Kind**: role
+- **Broader**: `grapheme`
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#121): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-121). 2026-12-14 relabelled from "alternative spelling" after the name test (rounds/candidates-2026-12-14).
+- **History**: 2026-12-08 added as candidate (issue-121). 2026-12-14 relabelled from "alternative spelling" after the name test (rounds/candidates-2026-12-14). 2026-12-24 redefined: Broader `grapheme` recorded.
 
 ### alternative sound of a spelling (`alternative-pronunciation`)
 
@@ -2460,9 +2463,10 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: i in *fin* and *find*; ow in *cow* and *blow*.
 - **Near miss**: ai, ay and a-e for /ai/: one sound, several graphemes (`alternative-spelling`).
 - **Kind**: role
+- **Broader**: `phoneme`
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#122): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-122). 2026-12-14 relabelled from "alternative pronunciation" after the name test (rounds/candidates-2026-12-14).
+- **History**: 2026-12-08 added as candidate (issue-122). 2026-12-14 relabelled from "alternative pronunciation" after the name test (rounds/candidates-2026-12-14). 2026-12-24 redefined: Broader `phoneme` recorded.
 
 ### rhyme (`rhyme`)
 
@@ -2524,15 +2528,16 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 
 ### hundred square (`hundred-square`)
 
-- **Definition**: A hundred square is a representation that sets out the numbers 1 to 100 in ten rows of ten.
+- **Definition**: A hundred square is a number grid that sets out the numbers 1 to 100 in ten rows of ten.
 - **Scope**: Includes counting on and back, finding 10 more or 10 less, and seeing patterns in number on it. Excludes a single row of numbers (number line).
 - **Aliases**: 100 square, hundred chart, hundreds chart
 - **Example**: Moving down one row from 34 to 44 to find 10 more.
 - **Near miss**: A number line to 100: one row, so the tens are not stacked.
 - **Kind**: thing
+- **Broader**: `number-grid`
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#128): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-128).
+- **History**: 2026-12-08 added as candidate (issue-128). 2026-12-24 redefined: Broader `number-grid` recorded, wording clarified (nearer parent).
 
 ### pictogram (`pictogram`)
 
@@ -2565,9 +2570,10 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: 3 rows of 4 counters showing 3 x 4 = 12 = 4 x 3.
 - **Near miss**: Twelve dots in a grid to be counted one by one: an arrangement on a counting task, not a multiplication array.
 - **Kind**: thing
+- **Broader**: `representation`
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#131): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-131).
+- **History**: 2026-12-08 added as candidate (issue-131). 2026-12-24 redefined: Broader `representation` recorded.
 
 ### subitising (`subitising`)
 
@@ -2596,14 +2602,15 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 ### ordinal number (`ordinal-number`)
 
 - **Definition**: An ordinal number is a number word that says position in an order rather than how many.
-- **Scope**: Includes first, second, third and their written forms (1st, 2nd) up to the positions children use. Excludes how many there are (`cardinality`).
+- **Scope**: Includes first, second, third and their short written forms (1st, 2nd), which are read as the word, up to the positions children use. Excludes how many there are (`cardinality`).
 - **Aliases**: ordinal
 - **Example**: Third in the queue.
 - **Near miss**: Three in the queue: how many, so `cardinality`.
 - **Kind**: thing
+- **Broader**: `number-word`
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#134): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-134).
+- **History**: 2026-12-08 added as candidate (issue-134). 2026-12-24 redefined: Broader `number-word` recorded, wording clarified (scope says why 1st counts as a word).
 
 ### place value (`place-value`)
 
@@ -2636,9 +2643,10 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: A bar of 10 over bars of 6 and ?, to find 4.
 - **Near miss**: A number line with jumps: a different `representation`.
 - **Kind**: thing
+- **Broader**: `representation`
 - **Status**: candidate
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#137): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-137).
+- **History**: 2026-12-08 added as candidate (issue-137). 2026-12-24 redefined: Broader `representation` recorded.
 
 ### pre-writing (`pre-writing`)
 
@@ -3121,20 +3129,22 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: 607 = 600 + 7.
 - **Near miss**: 607 = 500 + 107 is a partition that does not separate the place values.
 - **Kind**: thing
+- **Broader**: `representation`
 - **Status**: candidate
 - **Warrant**: learning-research maths skill graph, issue-168
-- **History**: 2026-12-12 added as candidate.
+- **History**: 2026-12-12 added as candidate. 2026-12-24 redefined: Broader `representation` recorded.
 
 ### ten-frame (`ten-frame`)
 
-- **Definition**: A ten-frame is a grid of two rows of five spaces for showing a quantity with counters.
+- **Definition**: A ten-frame is a representation that shows a quantity with counters in two rows of five spaces.
 - **Scope**: Use one counter per space. Empty spaces show the complement to ten.
 - **Example**: Seven counters leave three spaces empty.
 - **Near miss**: A row of ten numbered positions is a number track.
 - **Kind**: thing
+- **Broader**: `representation`
 - **Status**: candidate
 - **Warrant**: learning-research maths skill graph, issue-167
-- **History**: 2026-12-12 added as candidate.
+- **History**: 2026-12-12 added as candidate. 2026-12-24 redefined: Broader `representation` recorded, wording clarified (`representation`'s scope already names it, and a box with ten spaces has no crossing lines).
 
 ### addition (`addition`)
 
@@ -3272,14 +3282,15 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 
 ### concave polygon (`concave-polygon`)
 
-- **Definition**: A concave polygon is a simple polygon with an interior angle exceeding 180 degrees.
+- **Definition**: A concave polygon is a polygon that does not cross itself and has an interior angle exceeding 180 degrees.
 - **Scope**: A segment joining interior points can leave the figure.
 - **Example**: An L-shaped tile.
 - **Near miss**: A rectangle has no inward corner.
 - **Kind**: thing
+- **Broader**: `polygon`
 - **Status**: candidate
 - **Warrant**: learning-research, maths.geometry.shapes.convex
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-24 redefined: Broader `polygon` recorded, wording clarified (genus is the parent's label, "simple" put in words).
 
 ### congruence of shapes (`congruence`)
 
@@ -3306,14 +3317,15 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 
 ### convex polygon (`convex-polygon`)
 
-- **Definition**: A convex polygon is a simple polygon containing each segment joining any two of its points.
+- **Definition**: A convex polygon is a polygon containing each segment joining any two of its points.
 - **Scope**: Include boundary points.
 - **Example**: A rectangle.
 - **Near miss**: An L-shaped region has a notch.
 - **Kind**: thing
+- **Broader**: `polygon`
 - **Status**: candidate
 - **Warrant**: learning-research, maths.geometry.shapes.convex
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-24 redefined: Broader `polygon` recorded, wording clarified (genus is the parent's label; a polygon that contains every such segment cannot cross itself).
 
 ### coordinate (`coordinate`)
 
@@ -3454,9 +3466,10 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: 2/4 and 3/6.
 - **Near miss**: 2/4 and 2/6 share only a numerator.
 - **Kind**: thing
+- **Broader**: `fraction`
 - **Status**: candidate
 - **Warrant**: learning-research, maths.number.fractions.equivalence_half_quarters
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-24 redefined: Broader `fraction` recorded.
 
 ### even number (`even-number`)
 
@@ -3521,9 +3534,10 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: Facing north, east is on the right.
 - **Near miss**: East stays fixed when the observer turns.
 - **Kind**: property
+- **Broader**: `direction`
 - **Status**: candidate
 - **Warrant**: learning-research, maths.geometry.position.left_right_other
-- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-14 relabelled from "lateral direction" (first to "left and right", which fails the no-"and" rule T3, then to "left-right direction") after the name test (rounds/candidates-2026-12-14).
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-14 relabelled from "lateral direction" (first to "left and right", which fails the no-"and" rule T3, then to "left-right direction") after the name test (rounds/candidates-2026-12-14). 2026-12-24 redefined: Broader `direction` recorded.
 
 ### length of an object (`length`)
 
@@ -3776,20 +3790,22 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: A square corner.
 - **Near miss**: A straight angle measures 180 degrees.
 - **Kind**: thing
+- **Broader**: `angle`
 - **Status**: candidate
 - **Warrant**: learning-research, maths.geometry.position.right_angle_turns
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-24 redefined: Broader `angle` recorded.
 
 ### Roman numeral (`roman-numeral`)
 
-- **Definition**: A Roman numeral is a representation of a number using Roman letter symbols and their combination rules.
+- **Definition**: A Roman numeral is a numeral that uses Roman letter symbols and their combination rules.
 - **Scope**: Use conventional subtractive notation where applicable.
 - **Example**: IX represents nine.
 - **Near miss**: 9 uses a decimal digit.
 - **Kind**: thing
+- **Broader**: `numeral`
 - **Status**: candidate
 - **Warrant**: learning-research, maths.number.numerals.roman_to_12
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-24 redefined: Broader `numeral` recorded, wording clarified (nearer parent, whose scope already names Roman forms).
 
 ### rounding (`rounding`)
 
@@ -3910,9 +3926,10 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: 1/6.
 - **Near miss**: 2/6 counts two such shares.
 - **Kind**: thing
+- **Broader**: `fraction`
 - **Status**: candidate
 - **Warrant**: learning-research, maths.number.fractions.unit_and_non_unit
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-24 redefined: Broader `fraction` recorded.
 
 ### Venn diagram (`venn-diagram`)
 
@@ -4010,9 +4027,10 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: A square with side two.
 - **Near miss**: A skew parallelogram lacks right angles.
 - **Kind**: thing
+- **Broader**: `quadrilateral`
 - **Status**: candidate
 - **Warrant**: learning-research, MEP lesson headings and exercise families
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-24 redefined: Broader `quadrilateral` recorded.
 
 ### square shape (`square-shape`)
 
@@ -4021,9 +4039,10 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: A 4 by 4 tile.
 - **Near miss**: A 4 by 6 tile.
 - **Kind**: thing
+- **Broader**: `rectangle`
 - **Status**: candidate
 - **Warrant**: learning-research, MEP lesson headings and exercise families
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-24 redefined: Broader `rectangle` recorded.
 
 ### triangle (`triangle`)
 
@@ -4032,9 +4051,10 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: A shape with sides 3, 4 and 5.
 - **Near miss**: Lengths 1, 2 and 3 cannot enclose a region.
 - **Kind**: thing
+- **Broader**: `polygon`
 - **Status**: candidate
 - **Warrant**: learning-research, MEP lesson headings and exercise families
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-24 redefined: Broader `polygon` recorded.
 
 ### quadrilateral (`quadrilateral`)
 
@@ -4043,10 +4063,11 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: A kite with sides 2, 2, 3 and 3.
 - **Near miss**: A triangle has three sides; a pentagon has five.
 - **Kind**: thing
-- **Related**: `polygon`, `triangle`, `rectangle`, `pentagon`
+- **Broader**: `polygon`
+- **Related**: `triangle`, `pentagon`
 - **Status**: candidate
 - **Warrant**: 85 candidate records (asker's count, not checked here)
-- **History**: 2026-12-21 added (request [`issue-208`](./requests.md)). Name test (T9, frames a and b, Claude, Gemini Neon, OpenCode): clear for all three readers in both frames.
+- **History**: 2026-12-21 added (request [`issue-208`](./requests.md)). Name test (T9, frames a and b, Claude, Gemini Neon, OpenCode): clear for all three readers in both frames. 2026-12-24 redefined: Broader `polygon` recorded.
 
 ### pentagon (`pentagon`)
 
@@ -4055,10 +4076,11 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: A regular pentagon with five equal sides and five equal angles.
 - **Near miss**: A hexagon has six sides; a quadrilateral has four.
 - **Kind**: thing
-- **Related**: `polygon`, `triangle`, `quadrilateral`
+- **Broader**: `polygon`
+- **Related**: `triangle`, `quadrilateral`
 - **Status**: candidate
 - **Warrant**: 56 candidate records (asker's count, not checked here)
-- **History**: 2026-12-21 added (request [`issue-207`](./requests.md)). Name test (T9): clear for all three readers in frame b; in frame a Claude read it as a five-part framework (partial), the other two clear.
+- **History**: 2026-12-21 added (request [`issue-207`](./requests.md)). Name test (T9): clear for all three readers in frame b; in frame a Claude read it as a five-part framework (partial), the other two clear. 2026-12-24 redefined: Broader `polygon` recorded.
 
 ### circle (`circle`)
 
@@ -4078,9 +4100,10 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: Opposite sides of a rectangle lie on such lines.
 - **Near miss**: Two short segments can be disjoint yet converge.
 - **Kind**: thing
+- **Broader**: `straight-line`
 - **Status**: candidate
 - **Warrant**: learning-research, MEP lesson headings and exercise families
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-24 redefined: Broader `straight-line` recorded.
 
 ### perpendicular line (`perpendicular-line`)
 
@@ -4089,9 +4112,10 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: Adjacent sides of a square lie on such lines.
 - **Near miss**: An intersection at 60 degrees.
 - **Kind**: thing
+- **Broader**: `straight-line`
 - **Status**: candidate
 - **Warrant**: learning-research, MEP lesson headings and exercise families
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-24 redefined: Broader `straight-line` recorded.
 
 ### positive number (`positive-number`)
 
@@ -4151,36 +4175,39 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 
 ### polygon (`polygon`)
 
-- **Definition**: A polygon is a closed plane figure bounded by straight segments.
+- **Definition**: A polygon is a two-dimensional shape with a closed boundary of straight segments.
 - **Scope**: Use simple figures in primary geometry.
 - **Example**: A pentagon.
 - **Near miss**: A circle has a curved boundary.
 - **Kind**: thing
+- **Broader**: `two-dimensional-shape`
 - **Status**: candidate
 - **Warrant**: learning-research, MEP lesson headings and exercise families
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-24 redefined: Broader `two-dimensional-shape` recorded, wording clarified (genus is the parent's label).
 
 ### cube (`cube`)
 
-- **Definition**: A cube is a solid bounded by six equal square faces.
+- **Definition**: A cube is a cuboid whose six faces are equal squares.
 - **Scope**: Rotations preserve the solid.
 - **Example**: A unit block with equal edges.
 - **Near miss**: A 1 by 2 by 3 block.
 - **Kind**: thing
+- **Broader**: `cuboid`
 - **Status**: candidate
 - **Warrant**: learning-research, MEP lesson headings and exercise families
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-24 redefined: Broader `cuboid` recorded, wording clarified (`cuboid`'s scope already includes cubes).
 
 ### cuboid (`cuboid`)
 
-- **Definition**: A cuboid is a solid with six rectangular faces meeting at right angles.
+- **Definition**: A cuboid is a three-dimensional shape with six rectangular faces meeting at right angles.
 - **Scope**: Include cubes.
 - **Example**: A 1 by 2 by 3 box.
 - **Near miss**: A cylinder has a curved surface.
 - **Kind**: thing
+- **Broader**: `three-dimensional-shape`
 - **Status**: candidate
 - **Warrant**: learning-research, MEP lesson headings and exercise families
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-24 redefined: Broader `three-dimensional-shape` recorded, wording clarified (genus is the parent's label).
 
 ### set of objects (`set-of-objects`)
 
@@ -4228,14 +4255,15 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 
 ### number grid (`number-grid`)
 
-- **Definition**: A number grid is a rectangular arrangement of numbers in indexed rows and columns.
+- **Definition**: A number grid is a representation that sets out numbers in indexed rows and columns of a rectangle.
 - **Scope**: Specify the traversal and rule.
 - **Example**: A hundred square read across rows.
 - **Near miss**: A single scale on a ruler is a number line.
 - **Kind**: thing
+- **Broader**: `representation`
 - **Status**: candidate
 - **Warrant**: learning-research, MEP lesson headings and exercise families
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-24 redefined: Broader `representation` recorded, wording clarified (so that `hundred-square` keeps its link to `representation`).
 
 ### money owed (`debt`)
 

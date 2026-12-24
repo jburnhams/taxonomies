@@ -1,0 +1,90 @@
+picture,label,relation,to,thing,source,note
+5,japanese dolls,comes from,Q17,Q1317521,wikidata P495,The picture is the Hinamatsuri pair
+7,american football,comes from,Q30,Q41323,wikidata P495,
+11,baseball,comes from,Q30,Q5369,wikidata P495,Developed from English bat-and-ball games
+12,basketball,comes from,Q30,Q5372,wikidata P495,
+16,carp streamer,comes from,Q17,Q779745,wikidata P17,
+20,cricket game,comes from,Q21,Q5375,wikidata P495,
+22,curling stone,comes from,Q22,Q136851,wikidata P495,
+26,field hockey,comes from,Q21,Q1455,wikidata P495,The modern game
+30,flag in hole,comes from,Q22,Q5377,wikidata P495,The thing is golf
+31,flower playing cards,comes from,Q17,Q697641,judgement,"P495 is the Tokugawa shogunate (Q205662), the Japanese state of the time, which has no row in places.csv; described as ""Japanese playing cards"" and P361 is the culture of Japan"
+37,ice hockey,comes from,Q16,Q41466,wikidata P495,The modern game; earlier stick games in Britain
+46,mahjong red dragon,comes from,Q148,Q12263,wikidata P495,"Value is Q29520 (China, the civilisation), taken as Q148"
+51,moon viewing ceremony,comes from,Q17,Q1050292,wikidata P17,"Tsukimi, the Japanese form; the wider Mid-Autumn Festival began in China"
+52,nesting dolls,comes from,Q159,Q17297,wikidata P17,
+55,pine decoration,comes from,Q17,Q2667233,wikidata P17,Kadomatsu
+56,ping pong,comes from,Q21,Q3930,wikidata P495,
+57,piñata,comes from,Q96,Q673051,judgement,"No place statement on the item. General knowledge: closely tied to Mexican festivals, though the custom may have come from China by way of Spain"
+60,red envelope,comes from,Q148,Q716009,judgement,"P17 gives Malaysia, Taiwan and Vietnam, where the custom spread, and leaves out China, which looks wrong. General knowledge: a Chinese New Year custom"
+63,rugby football,comes from,Q21,Q5378,judgement,"P495 is the United Kingdom of Great Britain and Ireland (Q174193), a former state with no row in places.csv. General knowledge: named after Rugby School in England"
+69,soccer ball,comes from,Q21,Q2736,judgement,"P495 is the United Kingdom of Great Britain and Ireland (Q174193), a former state with no row in places.csv. General knowledge: the laws were first agreed in London in 1863"
+70,softball,comes from,Q30,Q171038,wikidata P495,
+75,tanabata tree,comes from,Q17,Q1193996,wikidata P17,The Japanese festival; it derives from the Chinese Qixi
+77,tennis,comes from,Q21,Q847,wikidata P495,Lawn tennis; real tennis is French
+82,volleyball,comes from,Q30,Q1734,wikidata P495,
+123,dodo,comes from,Q1027,Q43502,wikidata P183,"Value is Mauritius Island (Q2656389), whose P17 is Mauritius. Extinct"
+165,kangaroo,comes from,Q408,Q5070208,wikidata P183,"Value is the Australian continent (Q3960), taken as Australia; tree kangaroos also live in New Guinea"
+166,koala,comes from,Q408,Q36101,wikidata P183,Endemic to
+198,panda,comes from,Q148,Q33602,wikidata P183,Endemic to
+226,shamrock,comes from,Q27,Q1247368,judgement,"No place statement; its Wikidata description says ""clover symbol representing Ireland"". An emblem of the whole island, not only the state"
+264,bagel,comes from,Q36,Q272502,wikidata P495,"Also the Grand Duchy of Lithuania, a former state; Jewish communities of Poland"
+265,baguette bread,comes from,Q142,,judgement,"No Wikidata item for the bread was found by label search (the matches are a handbag, a gem cut and a racehorse). General knowledge: a French bread"
+270,bento box,comes from,Q17,Q380532,wikidata P495,
+279,bubble tea,comes from,Q865,Q715858,wikidata P495,
+280,burrito,comes from,Q96,Q390823,wikidata P495,
+299,croissant,comes from,Q142,Q207832,wikidata P495,Developed from the Austrian kipferl
+302,cupcake,comes from,Q30,Q816851,wikidata P495,
+303,curry rice,comes from,Q17,Q701870,wikidata P495,Taken as Japanese curry; the wider dish curry has P495 India
+306,dango,comes from,Q17,Q877913,wikidata P495,
+312,falafel,comes from,Q79,Q188788,wikidata P495,Also claimed across the Levant
+313,fish cake with swirl,comes from,Q17,Q733844,wikidata P495,Narutomaki
+316,fondue,comes from,Q39,Q190531,wikidata P495,
+319,fortune cookie,comes from,Q30,Q782794,wikidata P495,Descends from a Japanese cracker
+330,hamburger,comes from,Q183,Q6663,wikidata P495,Wikidata gives Germany and the United States
+330,hamburger,comes from,Q30,Q6663,wikidata P495,Wikidata gives Germany and the United States
+333,hot dog,comes from,Q183,Q181055,wikidata P495,Wikidata gives Germany (the sausage) and the United States (the bun)
+333,hot dog,comes from,Q30,Q181055,wikidata P495,Wikidata gives Germany (the sausage) and the United States (the bun)
+346,mate,comes from,Q155,Q203540,wikidata P495,One of four countries Wikidata gives
+346,mate,comes from,Q414,Q203540,wikidata P495,One of four countries Wikidata gives
+346,mate,comes from,Q733,Q203540,wikidata P495,One of four countries Wikidata gives
+346,mate,comes from,Q77,Q203540,wikidata P495,One of four countries Wikidata gives
+349,moon cake,comes from,Q148,Q197969,wikidata P495,"Wikidata also gives Taiwan, dropped: the cake came there from China"
+350,oden,comes from,Q17,Q655040,wikidata P495,
+362,pizza,comes from,Q38,Q177,wikidata P495,
+368,pretzel,comes from,Q183,Q160525,wikidata P495,
+370,rice ball,comes from,Q17,Q13393,wikidata P495,Onigiri
+371,rice cracker,comes from,Q17,Q198788,wikidata P495,Senbei; rice crackers in general are made in several countries
+374,sake,comes from,Q17,Q170219,wikidata P495,
+377,sandwich,comes from,Q21,Q28803,wikidata P495,The name and the modern form; filled bread is older
+382,soft ice cream,comes from,Q30,Q1397211,wikidata P495,
+383,spaghetti,comes from,Q38,Q20026,wikidata P495,
+388,sushi,comes from,Q17,Q46383,wikidata P495,
+389,taco,comes from,Q96,Q191655,wikidata P495,
+426,boomerang,comes from,Q408,Q131536,judgement,"No place statement on the item. General knowledge: best known from Aboriginal Australia and the word is from an Aboriginal language, though throwing sticks are found elsewhere"
+472,dollar banknote,shows money,USD,Q4917,the picture itself,
+484,euro banknote,shows money,EUR,Q4916,the picture itself,
+495,folding hand fan,comes from,Q17,Q28873906,wikidata P495,
+525,kimono,comes from,Q17,Q483444,wikidata P495,
+555,moai,shows,Q298,Q20350,wikidata P17,"Stands on Easter Island (P131 Isla de Pascua), a special territory of Chile"
+599,pound banknote,shows money,GBP,Q25224,the picture itself,
+608,red paper lantern,comes from,Q17,Q15992049,wikidata P495,"Chochin, the Japanese form; paper lanterns in general are Chinese in origin"
+618,sari,comes from,Q668,Q172827,wikidata P17,"Also worn in Bangladesh, Sri Lanka and Nepal"
+620,saxophone,comes from,Q31,Q9798,wikidata P495,"Invented by the Belgian Adolphe Sax, who patented it in Paris"
+676,yen banknote,shows money,JPY,Q8146,the picture itself,
+677,japanese castle,comes from,Q17,Q92026,wikidata P17,
+678,japanese post office,comes from,Q17,Q1372543,wikidata P17,"Item is Japan Post, the operator whose postal mark is on the building"
+679,statue of liberty,shows,Q30,Q9202,wikidata P17,"P495 is France (French Third Republic), where it was made; it stands in New York"
+680,tokyo tower,shows,Q17,Q183536,wikidata P17,"Stands in Tokyo (Q1490), but Wikidata places it only in the Shibakoen district"
+701,bullet train,comes from,Q17,Q164338,wikidata P17,Shinkansen; the picture name is general
+754,globe showing americas,shows,Q828,Q828,the picture itself,"Globe turned to Americas, named in the picture name"
+755,globe showing asia-australia,shows,Q408,Q408,the picture itself,"Globe turned to Australia, named in the picture name"
+755,globe showing asia-australia,shows,Q48,Q48,the picture itself,"Globe turned to Asia, named in the picture name"
+756,globe showing europe-africa,shows,Q15,Q15,the picture itself,"Globe turned to Africa, named in the picture name"
+756,globe showing europe-africa,shows,Q46,Q46,the picture itself,"Globe turned to Europe, named in the picture name"
+773,kaaba,shows,Q851,Q29466,wikidata P17,Stands in Mecca
+782,love hotel,comes from,Q17,Q1033548,wikidata P17,Found in other East Asian countries too
+787,map of japan,shows,Q17,Q17,the picture itself,A map of the place itself
+799,mount fuji,shows,Q17,Q39231,wikidata P17,
+840,shinto shrine,comes from,Q17,Q845945,wikidata P17,
+920,map:uk,shows,Q145,Q145,the picture itself,"A map of the place itself (alias map:uk-countries, so the four countries are drawn too)"

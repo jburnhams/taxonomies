@@ -1266,10 +1266,11 @@ glossary ([`map.md`](./map.md)).
 - **Example**: [spoken-style-representation.md](https://github.com/jburnhams/voice-research/blob/d02cddc/spoken-style-representation.md), "requested vs observed".
 - **Near miss**: An observed style: what a listener or Jonathan heard in the take, which may differ.
 - **Kind**: role
-- **Related**: `observed-style`, `style`
+- **Broader**: `style`
+- **Related**: `observed-style`
 - **Status**: approved
 - **Warrant**: requested 30 / 13 (with observed)
-- **History**: 2026-11-27 added. 2026-11-27 approved (stage 1 round 1 and name test passed).
+- **History**: 2026-11-27 added. 2026-11-27 approved (stage 1 round 1 and name test passed). 2026-12-24 redefined: Broader `style` recorded.
 
 ### observed style (`observed-style`)
 
@@ -1279,10 +1280,11 @@ glossary ([`map.md`](./map.md)).
 - **Example**: [papers/expresso/README.md](https://github.com/jburnhams/voice-research/blob/d02cddc/papers/expresso/README.md), a requested label is not the observed one.
 - **Near miss**: A requested style: the label shown before the take.
 - **Kind**: role
-- **Related**: `requested-style`, `style`
+- **Broader**: `style`
+- **Related**: `requested-style`
 - **Status**: approved
 - **Warrant**: observed 30 / 13 (with requested)
-- **History**: 2026-11-27 added. 2026-11-27 approved (stage 1 round 1 and name test passed).
+- **History**: 2026-11-27 added. 2026-11-27 approved (stage 1 round 1 and name test passed). 2026-12-24 redefined: Broader `style` recorded.
 
 ### style label (`style-label`)
 

@@ -45,6 +45,7 @@ Checked on 2026-12-24 by downloading and joining them.
 | `places.csv` | a place | `id` (Wikidata), `type`, `iso2`, `iso3`, `status`, `ne_ids` |
 | `names.csv` | a name of a place | `id`, `lang`, `name`, `use` (preferred, official, short, alias, people), `source` |
 | `relations.csv` | a link | `from`, `relation`, `to`, `note`, `source` |
+| `facts.csv` | a currency or official language | `id`, `fact`, `code`, `name`, `status`, `source` (CLDR) |
 | `overrides.csv` | a choice of ours | `table`, `action` (set, add, remove), `id`, `field`, `value`, `note`, `reason` |
 | `snapshot/wikidata.json` | what Wikidata answered, dated | capitals, aliases, demonyms, region ids |
 
