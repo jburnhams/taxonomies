@@ -8,7 +8,7 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 request (#225, closed unmerged) had them and ours did not. The list is now 715 words. Nothing breaking.
 
 - `domains/pictures/wordlists/key-concepts.csv`: bag, queen, prince, princess, son, daughter, driver, paint, net, wire, fire engine, police car.
-  Left out: words that share a meaning with one already there (carpet and rug, bicycle and bike, stairs) and `bath`, whose main meaning is the washing.
+  `stair`, one step, is now `stairs`. Left out: words that share a meaning with one already there (carpet and rug, bicycle and bike) and `bath`, whose main meaning is the washing.
 - `data/meanings/readings.csv`: queen, prince and princess, in no word list before, read by one model only, so marked `third reader`.
   `links.csv`, `meanings.csv`: rebuilt.
 
