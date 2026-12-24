@@ -1,5 +1,10 @@
 # Learning taxonomy: changelog
 
+## 2026-12-24
+
+**Spelling words for thin groups (branch `spelling-words-thin-groups`).** Jonathan asked for more words where Flashtap's spelling rounds had few. Nothing breaking.
+- `wordlists/spelling-words.csv`: 30 more `candidate` words (oi, oy, ow, ou, a after w and qu, wr, tion, ture), now 278.
+
 ## 2026-12-22
 
 **Spelling word list (branch `claude/project-thread-kqgl36`).** Jonathan asked for word lists for new Flashtap rounds to live here. Nothing breaking.
