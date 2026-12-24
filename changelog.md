@@ -2,6 +2,13 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-24 (dependency age)
+
+**Third-party releases wait 48 hours before we take them** (branch `claude/project-thread-h713dv`)
+Asked: drop the ask-first rule for version updates, and hold third-party releases for 48 hours, enforced in code.
+
+- `.github/dependabot.yml`, `CLAUDE.md`, `site/.npmrc` (**new**): uv `exclude-newer`, npm `min-release-age` and Dependabot `cooldown` where the repo uses them, and the written rule updated to match.
+
 ## 2026-12-24
 
 **30 more spelling words** (`spelling-words-thin-groups`). Details in `domains/learning/changelog.md`.

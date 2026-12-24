@@ -37,3 +37,7 @@ domain. Layout and reading order are in [`README.md`](./README.md).
   `results.md`, and pass [`tools/check_round.py`](./tools/check_round.py), which checks that the
   report's claims match its files. The `Checks` workflow runs it, the domain checks and the tool
   tests on every pull request.
+
+## Dependencies: stay current
+
+**Updating needs no permission: stay current, major versions included.** A third-party release must be 48 hours old before we take it, in case it was hijacked; our own packages are exempt. `[tool.uv]` `exclude-newer`, `.npmrc` `min-release-age` and the Dependabot `cooldown` enforce this where the repo has them. Override it only with the owner's permission, per package, with a comment saying why (`exclude-newer-package` in `pyproject.toml`; `min-release-age-exclude[]` in `.npmrc`). Dependabot security updates skip the cooldown, and one can fail on a fix younger than 48 hours: that needs the same override.
