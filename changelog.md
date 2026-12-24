@@ -2,6 +2,14 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-24 (when an outside definition is the same)
+
+**J44 adopted: what counts as the same, and how wide is too wide** (branch `claude/project-thread-iesqfr`). Jonathan chose
+"Adopt it". Nothing breaking: the 44 agents terms were already settled this way.
+
+- `design/reuse.md` §1: three rules, with examples. `design/decisions.md`: J44 moved to the decided table.
+- `domains/agents/second-reading.md`: points at the rules instead of the proposal.
+
 ## 2026-12-24 (second reading of the agents terms)
 
 **A second model read the 44 agents terms blind, and the 16 differences are settled** (branch

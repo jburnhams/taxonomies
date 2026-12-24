@@ -42,14 +42,7 @@ Each row gives the recommendation, the stored source it rests on (paths are in
 | J41 | What counts as a country in a quiz? | **UN members and the 2 observers, plus the 4 countries of the UK** (2026-12-24, "Agreed to all") | the usual school list | `design/places.md` |
 | J42 | Whose borders do maps draw? | **De facto ones, with disputed places marked** (2026-12-24, "Agreed to all") | what Etch draws | `design/places.md` |
 | J43 | Which flag shapes are drawn against? | **True proportions; 4:3 only for tiles. Etch holds the flags** (2026-12-24, "Agreed to all") | a child should learn the real shape | `design/places.md` |
-
-## Proposed 2026-12-24 (matching outside sources)
-
-Raised by the [second reading](../domains/agents/second-reading.md) of the 44 agents terms.
-
-| # | Decision | Recommended | Rests on | Lands in |
-|---|---|---|---|---|
-| J44 | When does an outside definition count as the same, and how wide is too wide? | **The same** when no example is one and not the other, even if their sentence leaves out a detail of ours. **A wider match** counts only when our definition could be written as theirs plus what differs, so a general word ("capability") does not. **A flag or message about the thing** counts only when it says what the thing is | 12 of 44 outcomes differed between two readers (kappa 0.41), nearly all on these points | `design/reuse.md` §1; the `check-terms` prompt in strata-taxonomy |
+| J44 | When does an outside definition count as the same, and how wide is too wide? | **The same when no example fits one but not the other; a general word is not a wider match** (2026-12-24, "Adopt it") | same | `design/reuse.md` §1; [`second-reading.md`](../domains/agents/second-reading.md); the `check-terms` prompt in strata-taxonomy |
 
 ## Proposed 2026-11-26 (prompts domain, method v1.1)
 
