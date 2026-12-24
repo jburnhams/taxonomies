@@ -2,6 +2,10 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-24
+
+- Pictures: **new** `domains/pictures/wordlists/key-pictures.csv`, the key things apps should have a picture of (417 words, candidate).
+
 ## 2026-12-24 (second reading of the agents terms)
 
 **A second model read the 44 agents terms blind, and the 16 differences are settled** (branch

@@ -1,5 +1,14 @@
 # Pictures taxonomy: changelog
 
+## 2026-12-24 (key pictures)
+
+**A list of key things to have a picture of** (branch `claude/key-pictures`). **add**, nothing breaking.
+Asked (Jonathan): strata-taxonomy should expose a list of key nouns for pictures, so each app can check it has them.
+[`wordlists/key-pictures.csv`](./wordlists/key-pictures.csv) (**new**) holds 417 words: every word of learning's
+`picture-words.csv` and a hand-picked set of concrete children's words (body, people, home, outdoors, animals, food,
+clothes, things). `picture_ref` is the catalogue row where one has that name, and blank where the catalogue has none.
+All `candidate`: the choice was one model's, with no round. Served as `/api/v1/lists/key-pictures`. Proposed by: Claude.
+
 ## 2026-12-24 (things with a 3D model)
 
 **51 concepts added (`922`-`972`) and a list of other names** (branch `claude/project-thread-iesqfr`). **add**, nothing breaking.
