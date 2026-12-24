@@ -132,3 +132,13 @@ Looked in first when defining a term ([`design/reuse.md`](./design/reuse.md)).
 | UK AI Security Institute, *Inspect AI* documentation, "Tasks". | open (MIT) | part |  | [`inspect-ai/`](./sources/inspect-ai/) |
 | *Wikidata*. | open (CC0, not checked on the site) | part |  | [`wikidata/`](./sources/wikidata/) |
 | *Open English WordNet*, 2024 edition. | open (CC BY 4.0) | part |  | [`open-english-wordnet/`](./sources/open-english-wordnet/) |
+
+## Country data
+
+| Source | Access | Read | Stored | Folder |
+|---|---|---|---|---|
+| *Natural Earth* vector data. | open (public domain) | part |  | [`natural-earth/`](./sources/natural-earth/) |
+| *Unicode CLDR*, version 49. | open (Unicode Licence v3) | part |  | [`cldr/`](./sources/cldr/) |
+| *country-flags* (hampusborgos). | open (public domain, its claim) | part |  | [`country-flags/`](./sources/country-flags/) |
+| *flag-icons* (lipis). | open (MIT) | part |  | [`flag-icons/`](./sources/flag-icons/) |
+| *countries* (mledoze). | open (ODbL 1.0) | part |  | [`mledoze-countries/`](./sources/mledoze-countries/) |

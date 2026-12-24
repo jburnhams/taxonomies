@@ -1,0 +1,52 @@
+table,action,id,field,value,note,reason
+ne,set,SHN,,Q192184,,Natural Earth ids the island; the ISO code is the whole territory
+ne,set,PSX,,Q219060,,Natural Earth and the ISO code name different items
+names,set,Q1008,preferred,Ivory Coast,,the plain British name a child hears
+names,set,Q836,preferred,Myanmar,,the plain British name a child hears
+names,set,Q974,preferred,Democratic Republic of the Congo,,the plain British name a child hears
+names,set,Q971,preferred,Republic of the Congo,,the plain British name a child hears
+names,set,Q43,preferred,Turkey,,the plain British name a child hears
+names,set,Q213,preferred,Czech Republic,,the plain British name a child hears
+names,set,Q574,preferred,East Timor,,the plain British name a child hears
+names,set,Q8646,preferred,Hong Kong,,the plain British name a child hears
+names,set,Q14773,preferred,Macau,,the plain British name a child hears
+names,set,Q219060,preferred,Palestine,,the plain British name a child hears
+names,add,Q55,alias,Holland,,said in everyday speech
+names,add,Q30,alias,America,,said in everyday speech
+names,add,Q145,alias,Britain,,said in everyday speech
+names,add,Q25,alias,Cymru,,its Welsh name
+names,remove,Q30,alias,'Murica,,slang or loaded
+names,remove,Q30,alias,Merica,,slang or loaded
+names,remove,Q30,alias,Murica,,slang or loaded
+names,remove,Q148,alias,Red China,,slang or loaded
+names,remove,Q148,alias,Communist China,,slang or loaded
+places,set,Q237,status,un observer,,
+places,set,Q219060,status,un observer,,
+places,set,Q865,status,partly recognised,,
+places,set,Q1246,status,partly recognised,,
+places,set,Q6250,status,partly recognised,,
+places,set,Q237,type,sovereign state,,
+places,set,Q9648,type,dependency,,a British Overseas Territory
+relations,add,Q9648,dependency of,Q145,,
+relations,add,Q826,part of,Q48,school continent,Natural Earth files it under open ocean
+relations,add,Q1027,part of,Q15,school continent,Natural Earth files it under open ocean
+relations,add,Q1042,part of,Q15,school continent,Natural Earth files it under open ocean
+relations,set,Q258,capital,Q3926,executive,several capitals; role from general knowledge
+relations,set,Q258,capital,Q5465,legislative,several capitals; role from general knowledge
+relations,set,Q258,capital,Q37701,judicial,several capitals; role from general knowledge
+relations,set,Q750,capital,Q2907,constitutional,several capitals; role from general knowledge
+relations,set,Q750,capital,Q1491,seat of government,several capitals; role from general knowledge
+relations,set,Q854,capital,Q41963,legislative,several capitals; role from general knowledge
+relations,set,Q854,capital,Q35381,commercial,several capitals; role from general knowledge
+relations,set,Q962,capital,Q3799,official,several capitals; role from general knowledge
+relations,set,Q962,capital,Q43595,seat of government,several capitals; role from general knowledge
+relations,set,Q833,capital,Q1865,official,several capitals; role from general knowledge
+relations,set,Q833,capital,Q182378,administrative,several capitals; role from general knowledge
+relations,set,Q1050,capital,Q3904,administrative,several capitals; role from general knowledge
+relations,set,Q1050,capital,Q101418,royal and legislative,several capitals; role from general knowledge
+relations,set,Q805,capital,Q2471,official,several capitals; role from general knowledge
+relations,set,Q805,capital,Q131694,temporary seat,several capitals; role from general knowledge
+relations,set,Q13353,capital,Q30990,"official, abandoned",several capitals; role from general knowledge
+relations,set,Q13353,capital,Q31006,seat of government,several capitals; role from general knowledge
+relations,set,Q219060,capital,Q212938,claimed,several capitals; role from general knowledge
+relations,set,Q219060,capital,Q158119,seat of government,several capitals; role from general knowledge

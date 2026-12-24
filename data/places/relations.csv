@@ -1,0 +1,1452 @@
+from,relation,to,note,source
+Q16,capital,Q1930,,wikidata
+Q16,land border,Q30,,natural-earth
+Q16,part of,Q49,school continent,natural-earth
+Q16,part of,Q2017699,un m49,cldr
+Q17,capital,Q1490,,wikidata
+Q17,part of,Q48,school continent,natural-earth
+Q17,part of,Q27231,un m49,cldr
+Q18,part of,Q828,un m49,cldr
+Q20,capital,Q585,,wikidata
+Q20,land border,Q33,,natural-earth
+Q20,land border,Q34,,natural-earth
+Q20,land border,Q159,,natural-earth
+Q20,part of,Q46,school continent,natural-earth
+Q20,part of,Q27479,un m49,cldr
+Q21,capital,Q84,,wikidata
+Q21,land border,Q22,,natural-earth
+Q21,land border,Q25,,natural-earth
+Q21,part of,Q46,school continent,natural-earth
+Q21,part of,Q145,,natural-earth
+Q22,capital,Q23436,,wikidata
+Q22,land border,Q21,,natural-earth
+Q22,part of,Q46,school continent,natural-earth
+Q22,part of,Q145,,natural-earth
+Q25,capital,Q10690,,wikidata
+Q25,land border,Q21,,natural-earth
+Q25,part of,Q46,school continent,natural-earth
+Q25,part of,Q145,,natural-earth
+Q26,capital,Q10686,,wikidata
+Q26,land border,Q27,,natural-earth
+Q26,part of,Q46,school continent,natural-earth
+Q26,part of,Q145,,natural-earth
+Q27,capital,Q1761,,wikidata
+Q27,land border,Q26,,natural-earth
+Q27,land border,Q145,,natural-earth
+Q27,part of,Q46,school continent,natural-earth
+Q27,part of,Q27479,un m49,cldr
+Q28,capital,Q1781,,wikidata
+Q28,land border,Q40,,natural-earth
+Q28,land border,Q212,,natural-earth
+Q28,land border,Q214,,natural-earth
+Q28,land border,Q215,,natural-earth
+Q28,land border,Q218,,natural-earth
+Q28,land border,Q224,,natural-earth
+Q28,land border,Q403,,natural-earth
+Q28,part of,Q46,school continent,natural-earth
+Q28,part of,Q27468,un m49,cldr
+Q29,capital,Q2807,,wikidata
+Q29,land border,Q45,,natural-earth
+Q29,land border,Q142,,natural-earth
+Q29,land border,Q228,,natural-earth
+Q29,part of,Q46,school continent,natural-earth
+Q29,part of,Q27449,un m49,cldr
+Q30,capital,Q61,,wikidata
+Q30,land border,Q16,,natural-earth
+Q30,land border,Q96,,natural-earth
+Q30,part of,Q49,school continent,natural-earth
+Q30,part of,Q2017699,un m49,cldr
+Q31,capital,Q239,,wikidata
+Q31,land border,Q32,,natural-earth
+Q31,land border,Q55,,natural-earth
+Q31,land border,Q142,,natural-earth
+Q31,land border,Q183,,natural-earth
+Q31,part of,Q46,school continent,natural-earth
+Q31,part of,Q27496,un m49,cldr
+Q32,capital,Q1842,,wikidata
+Q32,land border,Q31,,natural-earth
+Q32,land border,Q142,,natural-earth
+Q32,land border,Q183,,natural-earth
+Q32,part of,Q46,school continent,natural-earth
+Q32,part of,Q27496,un m49,cldr
+Q33,capital,Q1757,,wikidata
+Q33,land border,Q20,,natural-earth
+Q33,land border,Q34,,natural-earth
+Q33,land border,Q159,,natural-earth
+Q33,part of,Q46,school continent,natural-earth
+Q33,part of,Q27479,un m49,cldr
+Q34,capital,Q1754,,wikidata
+Q34,land border,Q20,,natural-earth
+Q34,land border,Q33,,natural-earth
+Q34,part of,Q46,school continent,natural-earth
+Q34,part of,Q27479,un m49,cldr
+Q35,capital,Q1748,,wikidata
+Q35,land border,Q183,,natural-earth
+Q35,part of,Q46,school continent,natural-earth
+Q35,part of,Q27479,un m49,cldr
+Q36,capital,Q270,,wikidata
+Q36,land border,Q37,,natural-earth
+Q36,land border,Q159,,natural-earth
+Q36,land border,Q183,,natural-earth
+Q36,land border,Q184,,natural-earth
+Q36,land border,Q212,,natural-earth
+Q36,land border,Q213,,natural-earth
+Q36,land border,Q214,,natural-earth
+Q36,part of,Q46,school continent,natural-earth
+Q36,part of,Q27468,un m49,cldr
+Q37,capital,Q216,,wikidata
+Q37,land border,Q36,,natural-earth
+Q37,land border,Q159,,natural-earth
+Q37,land border,Q184,,natural-earth
+Q37,land border,Q211,,natural-earth
+Q37,part of,Q46,school continent,natural-earth
+Q37,part of,Q27479,un m49,cldr
+Q38,capital,Q220,,wikidata
+Q38,land border,Q39,,natural-earth
+Q38,land border,Q40,,natural-earth
+Q38,land border,Q142,,natural-earth
+Q38,land border,Q215,,natural-earth
+Q38,land border,Q237,,natural-earth
+Q38,land border,Q238,,natural-earth
+Q38,part of,Q46,school continent,natural-earth
+Q38,part of,Q27449,un m49,cldr
+Q39,capital,Q70,,wikidata
+Q39,land border,Q38,,natural-earth
+Q39,land border,Q40,,natural-earth
+Q39,land border,Q142,,natural-earth
+Q39,land border,Q183,,natural-earth
+Q39,land border,Q347,,natural-earth
+Q39,part of,Q46,school continent,natural-earth
+Q39,part of,Q27496,un m49,cldr
+Q40,capital,Q1741,,wikidata
+Q40,land border,Q28,,natural-earth
+Q40,land border,Q38,,natural-earth
+Q40,land border,Q39,,natural-earth
+Q40,land border,Q183,,natural-earth
+Q40,land border,Q213,,natural-earth
+Q40,land border,Q214,,natural-earth
+Q40,land border,Q215,,natural-earth
+Q40,land border,Q347,,natural-earth
+Q40,part of,Q46,school continent,natural-earth
+Q40,part of,Q27496,un m49,cldr
+Q41,capital,Q1524,,wikidata
+Q41,land border,Q43,,natural-earth
+Q41,land border,Q219,,natural-earth
+Q41,land border,Q221,,natural-earth
+Q41,land border,Q222,,natural-earth
+Q41,part of,Q46,school continent,natural-earth
+Q41,part of,Q27449,un m49,cldr
+Q43,capital,Q3640,,wikidata
+Q43,land border,Q41,,natural-earth
+Q43,land border,Q219,,natural-earth
+Q43,land border,Q227,,natural-earth
+Q43,land border,Q230,,natural-earth
+Q43,land border,Q399,,natural-earth
+Q43,land border,Q794,,natural-earth
+Q43,land border,Q796,,natural-earth
+Q43,land border,Q858,,natural-earth
+Q43,part of,Q48,school continent,natural-earth
+Q43,part of,Q27293,un m49,cldr
+Q45,capital,Q597,,wikidata
+Q45,land border,Q29,,natural-earth
+Q45,part of,Q46,school continent,natural-earth
+Q45,part of,Q27449,un m49,cldr
+Q51,part of,Q51,school continent,natural-earth
+Q55,capital,Q727,,wikidata
+Q55,land border,Q31,,natural-earth
+Q55,land border,Q183,,natural-earth
+Q55,part of,Q46,school continent,natural-earth
+Q55,part of,Q27496,un m49,cldr
+Q77,capital,Q1335,,wikidata
+Q77,land border,Q155,,natural-earth
+Q77,land border,Q414,,natural-earth
+Q77,part of,Q18,school continent,natural-earth
+Q77,part of,Q18,un m49,cldr
+Q79,capital,Q85,,wikidata
+Q79,land border,Q801,,natural-earth
+Q79,land border,Q1016,,natural-earth
+Q79,land border,Q1049,,natural-earth
+Q79,land border,Q219060,,natural-earth
+Q79,part of,Q15,school continent,natural-earth
+Q79,part of,Q27381,un m49,cldr
+Q96,capital,Q1489,,wikidata
+Q96,land border,Q30,,natural-earth
+Q96,land border,Q242,,natural-earth
+Q96,land border,Q774,,natural-earth
+Q96,part of,Q49,school continent,natural-earth
+Q96,part of,Q27611,un m49,cldr
+Q114,capital,Q3870,,wikidata
+Q114,land border,Q115,,natural-earth
+Q114,land border,Q924,,natural-earth
+Q114,land border,Q958,,natural-earth
+Q114,land border,Q1036,,natural-earth
+Q114,land border,Q1045,,natural-earth
+Q114,part of,Q15,school continent,natural-earth
+Q114,part of,Q27407,un m49,cldr
+Q115,capital,Q3624,,wikidata
+Q115,land border,Q114,,natural-earth
+Q115,land border,Q958,,natural-earth
+Q115,land border,Q977,,natural-earth
+Q115,land border,Q986,,natural-earth
+Q115,land border,Q1045,,natural-earth
+Q115,land border,Q1049,,natural-earth
+Q115,land border,Q34754,,natural-earth
+Q115,part of,Q15,school continent,natural-earth
+Q115,part of,Q27407,un m49,cldr
+Q117,capital,Q3761,,wikidata
+Q117,land border,Q945,,natural-earth
+Q117,land border,Q965,,natural-earth
+Q117,land border,Q1008,,natural-earth
+Q117,part of,Q15,school continent,natural-earth
+Q117,part of,Q4412,un m49,cldr
+Q142,capital,Q90,,wikidata
+Q142,land border,Q29,,natural-earth
+Q142,land border,Q31,,natural-earth
+Q142,land border,Q32,,natural-earth
+Q142,land border,Q38,,natural-earth
+Q142,land border,Q39,,natural-earth
+Q142,land border,Q155,,natural-earth
+Q142,land border,Q183,,natural-earth
+Q142,land border,Q228,,natural-earth
+Q142,land border,Q235,,natural-earth
+Q142,land border,Q730,,natural-earth
+Q142,part of,Q46,school continent,natural-earth
+Q142,part of,Q27496,un m49,cldr
+Q145,capital,Q84,,wikidata
+Q145,land border,Q27,,natural-earth
+Q145,part of,Q46,school continent,natural-earth
+Q145,part of,Q27479,un m49,cldr
+Q148,capital,Q956,,wikidata
+Q148,land border,Q159,,natural-earth
+Q148,land border,Q232,,natural-earth
+Q148,land border,Q423,,natural-earth
+Q148,land border,Q668,,natural-earth
+Q148,land border,Q711,,natural-earth
+Q148,land border,Q813,,natural-earth
+Q148,land border,Q819,,natural-earth
+Q148,land border,Q836,,natural-earth
+Q148,land border,Q837,,natural-earth
+Q148,land border,Q843,,natural-earth
+Q148,land border,Q863,,natural-earth
+Q148,land border,Q881,,natural-earth
+Q148,land border,Q889,,natural-earth
+Q148,land border,Q917,,natural-earth
+Q148,land border,Q8646,,natural-earth
+Q148,land border,Q14773,,natural-earth
+Q148,land border,Q333946,,natural-earth
+Q148,part of,Q48,school continent,natural-earth
+Q148,part of,Q27231,un m49,cldr
+Q155,capital,Q2844,,wikidata
+Q155,land border,Q77,,natural-earth
+Q155,land border,Q142,,natural-earth
+Q155,land border,Q414,,natural-earth
+Q155,land border,Q419,,natural-earth
+Q155,land border,Q717,,natural-earth
+Q155,land border,Q730,,natural-earth
+Q155,land border,Q733,,natural-earth
+Q155,land border,Q734,,natural-earth
+Q155,land border,Q739,,natural-earth
+Q155,land border,Q750,,natural-earth
+Q155,part of,Q18,school continent,natural-earth
+Q155,part of,Q18,un m49,cldr
+Q159,capital,Q649,,wikidata
+Q159,land border,Q20,,natural-earth
+Q159,land border,Q33,,natural-earth
+Q159,land border,Q36,,natural-earth
+Q159,land border,Q37,,natural-earth
+Q159,land border,Q148,,natural-earth
+Q159,land border,Q184,,natural-earth
+Q159,land border,Q191,,natural-earth
+Q159,land border,Q211,,natural-earth
+Q159,land border,Q212,,natural-earth
+Q159,land border,Q227,,natural-earth
+Q159,land border,Q230,,natural-earth
+Q159,land border,Q232,,natural-earth
+Q159,land border,Q423,,natural-earth
+Q159,land border,Q711,,natural-earth
+Q159,part of,Q46,school continent,natural-earth
+Q159,part of,Q27468,un m49,cldr
+Q183,capital,Q64,,wikidata
+Q183,land border,Q31,,natural-earth
+Q183,land border,Q32,,natural-earth
+Q183,land border,Q35,,natural-earth
+Q183,land border,Q36,,natural-earth
+Q183,land border,Q39,,natural-earth
+Q183,land border,Q40,,natural-earth
+Q183,land border,Q55,,natural-earth
+Q183,land border,Q142,,natural-earth
+Q183,land border,Q213,,natural-earth
+Q183,part of,Q46,school continent,natural-earth
+Q183,part of,Q27496,un m49,cldr
+Q184,capital,Q2280,,wikidata
+Q184,land border,Q36,,natural-earth
+Q184,land border,Q37,,natural-earth
+Q184,land border,Q159,,natural-earth
+Q184,land border,Q211,,natural-earth
+Q184,land border,Q212,,natural-earth
+Q184,part of,Q46,school continent,natural-earth
+Q184,part of,Q27468,un m49,cldr
+Q189,capital,Q1764,,wikidata
+Q189,part of,Q46,school continent,natural-earth
+Q189,part of,Q27479,un m49,cldr
+Q191,capital,Q1770,,wikidata
+Q191,land border,Q159,,natural-earth
+Q191,land border,Q211,,natural-earth
+Q191,part of,Q46,school continent,natural-earth
+Q191,part of,Q27479,un m49,cldr
+Q211,capital,Q1773,,wikidata
+Q211,land border,Q37,,natural-earth
+Q211,land border,Q159,,natural-earth
+Q211,land border,Q184,,natural-earth
+Q211,land border,Q191,,natural-earth
+Q211,part of,Q46,school continent,natural-earth
+Q211,part of,Q27479,un m49,cldr
+Q212,capital,Q1899,,wikidata
+Q212,land border,Q28,,natural-earth
+Q212,land border,Q36,,natural-earth
+Q212,land border,Q159,,natural-earth
+Q212,land border,Q184,,natural-earth
+Q212,land border,Q214,,natural-earth
+Q212,land border,Q217,,natural-earth
+Q212,land border,Q218,,natural-earth
+Q212,part of,Q46,school continent,natural-earth
+Q212,part of,Q27468,un m49,cldr
+Q213,capital,Q1085,,wikidata
+Q213,land border,Q36,,natural-earth
+Q213,land border,Q40,,natural-earth
+Q213,land border,Q183,,natural-earth
+Q213,land border,Q214,,natural-earth
+Q213,part of,Q46,school continent,natural-earth
+Q213,part of,Q27468,un m49,cldr
+Q214,capital,Q1780,,wikidata
+Q214,land border,Q28,,natural-earth
+Q214,land border,Q36,,natural-earth
+Q214,land border,Q40,,natural-earth
+Q214,land border,Q212,,natural-earth
+Q214,land border,Q213,,natural-earth
+Q214,part of,Q46,school continent,natural-earth
+Q214,part of,Q27468,un m49,cldr
+Q215,capital,Q437,,wikidata
+Q215,land border,Q28,,natural-earth
+Q215,land border,Q38,,natural-earth
+Q215,land border,Q40,,natural-earth
+Q215,land border,Q224,,natural-earth
+Q215,part of,Q46,school continent,natural-earth
+Q215,part of,Q27449,un m49,cldr
+Q217,capital,Q21197,,wikidata
+Q217,land border,Q212,,natural-earth
+Q217,land border,Q218,,natural-earth
+Q217,part of,Q46,school continent,natural-earth
+Q217,part of,Q27468,un m49,cldr
+Q218,capital,Q19660,,wikidata
+Q218,land border,Q28,,natural-earth
+Q218,land border,Q212,,natural-earth
+Q218,land border,Q217,,natural-earth
+Q218,land border,Q219,,natural-earth
+Q218,land border,Q403,,natural-earth
+Q218,part of,Q46,school continent,natural-earth
+Q218,part of,Q27468,un m49,cldr
+Q219,capital,Q472,,wikidata
+Q219,land border,Q41,,natural-earth
+Q219,land border,Q43,,natural-earth
+Q219,land border,Q218,,natural-earth
+Q219,land border,Q221,,natural-earth
+Q219,land border,Q403,,natural-earth
+Q219,part of,Q46,school continent,natural-earth
+Q219,part of,Q27468,un m49,cldr
+Q221,capital,Q384,,wikidata
+Q221,land border,Q41,,natural-earth
+Q221,land border,Q219,,natural-earth
+Q221,land border,Q222,,natural-earth
+Q221,land border,Q403,,natural-earth
+Q221,land border,Q1246,,natural-earth
+Q221,part of,Q46,school continent,natural-earth
+Q221,part of,Q27449,un m49,cldr
+Q222,capital,Q19689,,wikidata
+Q222,land border,Q41,,natural-earth
+Q222,land border,Q221,,natural-earth
+Q222,land border,Q236,,natural-earth
+Q222,land border,Q1246,,natural-earth
+Q222,part of,Q46,school continent,natural-earth
+Q222,part of,Q27449,un m49,cldr
+Q223,capital,Q226,,wikidata
+Q223,dependency of,Q35,,natural-earth
+Q223,part of,Q49,school continent,natural-earth
+Q223,part of,Q2017699,un m49,cldr
+Q224,capital,Q1435,,wikidata
+Q224,land border,Q28,,natural-earth
+Q224,land border,Q215,,natural-earth
+Q224,land border,Q225,,natural-earth
+Q224,land border,Q236,,natural-earth
+Q224,land border,Q403,,natural-earth
+Q224,part of,Q46,school continent,natural-earth
+Q224,part of,Q27449,un m49,cldr
+Q225,capital,Q11194,,wikidata
+Q225,land border,Q224,,natural-earth
+Q225,land border,Q236,,natural-earth
+Q225,land border,Q403,,natural-earth
+Q225,part of,Q46,school continent,natural-earth
+Q225,part of,Q27449,un m49,cldr
+Q227,capital,Q9248,,wikidata
+Q227,land border,Q43,,natural-earth
+Q227,land border,Q159,,natural-earth
+Q227,land border,Q230,,natural-earth
+Q227,land border,Q399,,natural-earth
+Q227,land border,Q794,,natural-earth
+Q227,part of,Q48,school continent,natural-earth
+Q227,part of,Q27293,un m49,cldr
+Q228,capital,Q1863,,wikidata
+Q228,land border,Q29,,natural-earth
+Q228,land border,Q142,,natural-earth
+Q228,part of,Q46,school continent,natural-earth
+Q228,part of,Q27449,un m49,cldr
+Q229,capital,Q3856,,wikidata
+Q229,land border,Q23681,,natural-earth
+Q229,part of,Q48,school continent,natural-earth
+Q229,part of,Q27293,un m49,cldr
+Q230,capital,Q994,,wikidata
+Q230,land border,Q43,,natural-earth
+Q230,land border,Q159,,natural-earth
+Q230,land border,Q227,,natural-earth
+Q230,land border,Q399,,natural-earth
+Q230,part of,Q48,school continent,natural-earth
+Q230,part of,Q27293,un m49,cldr
+Q232,capital,Q1520,,wikidata
+Q232,land border,Q148,,natural-earth
+Q232,land border,Q159,,natural-earth
+Q232,land border,Q265,,natural-earth
+Q232,land border,Q813,,natural-earth
+Q232,land border,Q874,,natural-earth
+Q232,part of,Q48,school continent,natural-earth
+Q232,part of,Q27275,un m49,cldr
+Q233,capital,Q23800,,wikidata
+Q233,part of,Q46,school continent,natural-earth
+Q233,part of,Q27449,un m49,cldr
+Q235,capital,Q235,,wikidata
+Q235,land border,Q142,,natural-earth
+Q235,part of,Q46,school continent,natural-earth
+Q235,part of,Q27496,un m49,cldr
+Q236,capital,Q23564,,wikidata
+Q236,land border,Q222,,natural-earth
+Q236,land border,Q224,,natural-earth
+Q236,land border,Q225,,natural-earth
+Q236,land border,Q403,,natural-earth
+Q236,land border,Q1246,,natural-earth
+Q236,part of,Q46,school continent,natural-earth
+Q236,part of,Q27449,un m49,cldr
+Q237,capital,Q237,,wikidata
+Q237,land border,Q38,,natural-earth
+Q237,part of,Q46,school continent,natural-earth
+Q237,part of,Q27449,un m49,cldr
+Q238,capital,Q1848,,wikidata
+Q238,land border,Q38,,natural-earth
+Q238,part of,Q46,school continent,natural-earth
+Q238,part of,Q27449,un m49,cldr
+Q241,capital,Q1563,,wikidata
+Q241,part of,Q49,school continent,natural-earth
+Q241,part of,Q664609,un m49,cldr
+Q242,capital,Q3043,,wikidata
+Q242,land border,Q96,,natural-earth
+Q242,land border,Q774,,natural-earth
+Q242,part of,Q49,school continent,natural-earth
+Q242,part of,Q27611,un m49,cldr
+Q244,capital,Q36168,,wikidata
+Q244,part of,Q49,school continent,natural-earth
+Q244,part of,Q664609,un m49,cldr
+Q252,capital,Q3630,,wikidata
+Q252,land border,Q574,,natural-earth
+Q252,land border,Q691,,natural-earth
+Q252,land border,Q833,,natural-earth
+Q252,part of,Q48,school continent,natural-earth
+Q252,part of,Q11708,un m49,cldr
+Q258,capital,Q3926,executive,wikidata
+Q258,capital,Q5465,legislative,wikidata
+Q258,capital,Q37701,judicial,wikidata
+Q258,land border,Q954,,natural-earth
+Q258,land border,Q963,,natural-earth
+Q258,land border,Q1013,,natural-earth
+Q258,land border,Q1029,,natural-earth
+Q258,land border,Q1030,,natural-earth
+Q258,land border,Q1050,,natural-earth
+Q258,part of,Q15,school continent,natural-earth
+Q258,part of,Q27394,un m49,cldr
+Q262,capital,Q3561,,wikidata
+Q262,land border,Q912,,natural-earth
+Q262,land border,Q948,,natural-earth
+Q262,land border,Q1016,,natural-earth
+Q262,land border,Q1025,,natural-earth
+Q262,land border,Q1028,,natural-earth
+Q262,land border,Q1032,,natural-earth
+Q262,land border,Q6250,,natural-earth
+Q262,part of,Q15,school continent,natural-earth
+Q262,part of,Q27381,un m49,cldr
+Q265,capital,Q269,,wikidata
+Q265,land border,Q232,,natural-earth
+Q265,land border,Q813,,natural-earth
+Q265,land border,Q863,,natural-earth
+Q265,land border,Q874,,natural-earth
+Q265,land border,Q889,,natural-earth
+Q265,part of,Q48,school continent,natural-earth
+Q265,part of,Q27275,un m49,cldr
+Q298,capital,Q2887,,wikidata
+Q298,land border,Q414,,natural-earth
+Q298,land border,Q419,,natural-earth
+Q298,land border,Q750,,natural-earth
+Q298,part of,Q18,school continent,natural-earth
+Q298,part of,Q18,un m49,cldr
+Q334,capital,Q334,,wikidata
+Q334,part of,Q48,school continent,natural-earth
+Q334,part of,Q11708,un m49,cldr
+Q347,capital,Q1844,,wikidata
+Q347,land border,Q39,,natural-earth
+Q347,land border,Q40,,natural-earth
+Q347,part of,Q46,school continent,natural-earth
+Q347,part of,Q27496,un m49,cldr
+Q398,capital,Q3882,,wikidata
+Q398,part of,Q48,school continent,natural-earth
+Q398,part of,Q27293,un m49,cldr
+Q399,capital,Q1953,,wikidata
+Q399,land border,Q43,,natural-earth
+Q399,land border,Q227,,natural-earth
+Q399,land border,Q230,,natural-earth
+Q399,land border,Q794,,natural-earth
+Q399,part of,Q48,school continent,natural-earth
+Q399,part of,Q27293,un m49,cldr
+Q403,capital,Q3711,,wikidata
+Q403,land border,Q28,,natural-earth
+Q403,land border,Q218,,natural-earth
+Q403,land border,Q219,,natural-earth
+Q403,land border,Q221,,natural-earth
+Q403,land border,Q224,,natural-earth
+Q403,land border,Q225,,natural-earth
+Q403,land border,Q236,,natural-earth
+Q403,land border,Q1246,,natural-earth
+Q403,part of,Q46,school continent,natural-earth
+Q403,part of,Q27449,un m49,cldr
+Q408,capital,Q3114,,wikidata
+Q408,part of,Q45256,un m49,cldr
+Q408,part of,Q55643,school continent,natural-earth
+Q414,capital,Q1486,,wikidata
+Q414,land border,Q77,,natural-earth
+Q414,land border,Q155,,natural-earth
+Q414,land border,Q298,,natural-earth
+Q414,land border,Q733,,natural-earth
+Q414,land border,Q750,,natural-earth
+Q414,part of,Q18,school continent,natural-earth
+Q414,part of,Q18,un m49,cldr
+Q419,capital,Q2868,,wikidata
+Q419,land border,Q155,,natural-earth
+Q419,land border,Q298,,natural-earth
+Q419,land border,Q736,,natural-earth
+Q419,land border,Q739,,natural-earth
+Q419,land border,Q750,,natural-earth
+Q419,part of,Q18,school continent,natural-earth
+Q419,part of,Q18,un m49,cldr
+Q423,capital,Q18808,,wikidata
+Q423,land border,Q148,,natural-earth
+Q423,land border,Q159,,natural-earth
+Q423,land border,Q884,,natural-earth
+Q423,part of,Q48,school continent,natural-earth
+Q423,part of,Q27231,un m49,cldr
+Q424,capital,Q1850,,wikidata
+Q424,land border,Q819,,natural-earth
+Q424,land border,Q869,,natural-earth
+Q424,land border,Q881,,natural-earth
+Q424,part of,Q48,school continent,natural-earth
+Q424,part of,Q11708,un m49,cldr
+Q574,capital,Q9310,,wikidata
+Q574,land border,Q252,,natural-earth
+Q574,part of,Q48,school continent,natural-earth
+Q574,part of,Q11708,un m49,cldr
+Q657,capital,Q3659,,wikidata
+Q657,land border,Q929,,natural-earth
+Q657,land border,Q1009,,natural-earth
+Q657,land border,Q1016,,natural-earth
+Q657,land border,Q1032,,natural-earth
+Q657,land border,Q1033,,natural-earth
+Q657,land border,Q1049,,natural-earth
+Q657,part of,Q15,school continent,natural-earth
+Q657,part of,Q27433,un m49,cldr
+Q664,capital,Q23661,,wikidata
+Q664,part of,Q45256,un m49,cldr
+Q664,part of,Q55643,school continent,natural-earth
+Q668,capital,Q987,,wikidata
+Q668,land border,Q148,,natural-earth
+Q668,land border,Q836,,natural-earth
+Q668,land border,Q837,,natural-earth
+Q668,land border,Q843,,natural-earth
+Q668,land border,Q902,,natural-earth
+Q668,land border,Q917,,natural-earth
+Q668,land border,Q333946,,natural-earth
+Q668,part of,Q48,school continent,natural-earth
+Q668,part of,Q771405,un m49,cldr
+Q672,capital,Q34126,,wikidata
+Q672,part of,Q35942,un m49,cldr
+Q672,part of,Q55643,school continent,natural-earth
+Q678,capital,Q38834,,wikidata
+Q678,part of,Q35942,un m49,cldr
+Q678,part of,Q55643,school continent,natural-earth
+Q683,capital,Q36260,,wikidata
+Q683,part of,Q35942,un m49,cldr
+Q683,part of,Q55643,school continent,natural-earth
+Q685,capital,Q40921,,wikidata
+Q685,part of,Q37394,un m49,cldr
+Q685,part of,Q55643,school continent,natural-earth
+Q686,capital,Q37806,,wikidata
+Q686,part of,Q37394,un m49,cldr
+Q686,part of,Q55643,school continent,natural-earth
+Q691,capital,Q36526,,wikidata
+Q691,land border,Q252,,natural-earth
+Q691,part of,Q37394,un m49,cldr
+Q691,part of,Q55643,school continent,natural-earth
+Q695,capital,Q515229,,wikidata
+Q695,part of,Q55643,school continent,natural-earth
+Q695,part of,Q3359409,un m49,cldr
+Q697,capital,Q31026,,wikidata
+Q697,part of,Q55643,school continent,natural-earth
+Q697,part of,Q3359409,un m49,cldr
+Q702,capital,Q42751,,wikidata
+Q702,part of,Q55643,school continent,natural-earth
+Q702,part of,Q3359409,un m49,cldr
+Q709,capital,Q12919,,wikidata
+Q709,part of,Q55643,school continent,natural-earth
+Q709,part of,Q3359409,un m49,cldr
+Q710,capital,Q131233,,wikidata
+Q710,part of,Q55643,school continent,natural-earth
+Q710,part of,Q3359409,un m49,cldr
+Q711,capital,Q23430,,wikidata
+Q711,land border,Q148,,natural-earth
+Q711,land border,Q159,,natural-earth
+Q711,part of,Q48,school continent,natural-earth
+Q711,part of,Q27231,un m49,cldr
+Q712,capital,Q38807,,wikidata
+Q712,part of,Q37394,un m49,cldr
+Q712,part of,Q55643,school continent,natural-earth
+Q717,capital,Q1533,,wikidata
+Q717,land border,Q155,,natural-earth
+Q717,land border,Q734,,natural-earth
+Q717,land border,Q739,,natural-earth
+Q717,part of,Q18,school continent,natural-earth
+Q717,part of,Q18,un m49,cldr
+Q730,capital,Q3001,,wikidata
+Q730,land border,Q142,,natural-earth
+Q730,land border,Q155,,natural-earth
+Q730,land border,Q734,,natural-earth
+Q730,part of,Q18,school continent,natural-earth
+Q730,part of,Q18,un m49,cldr
+Q733,capital,Q2933,,wikidata
+Q733,land border,Q155,,natural-earth
+Q733,land border,Q414,,natural-earth
+Q733,land border,Q750,,natural-earth
+Q733,part of,Q18,school continent,natural-earth
+Q733,part of,Q18,un m49,cldr
+Q734,capital,Q10717,,wikidata
+Q734,land border,Q155,,natural-earth
+Q734,land border,Q717,,natural-earth
+Q734,land border,Q730,,natural-earth
+Q734,part of,Q18,school continent,natural-earth
+Q734,part of,Q18,un m49,cldr
+Q736,capital,Q2900,,wikidata
+Q736,land border,Q419,,natural-earth
+Q736,land border,Q739,,natural-earth
+Q736,part of,Q18,school continent,natural-earth
+Q736,part of,Q18,un m49,cldr
+Q739,capital,Q2841,,wikidata
+Q739,land border,Q155,,natural-earth
+Q739,land border,Q419,,natural-earth
+Q739,land border,Q717,,natural-earth
+Q739,land border,Q736,,natural-earth
+Q739,land border,Q804,,natural-earth
+Q739,part of,Q18,school continent,natural-earth
+Q739,part of,Q18,un m49,cldr
+Q750,capital,Q1491,seat of government,wikidata
+Q750,capital,Q2907,constitutional,wikidata
+Q750,land border,Q155,,natural-earth
+Q750,land border,Q298,,natural-earth
+Q750,land border,Q414,,natural-earth
+Q750,land border,Q419,,natural-earth
+Q750,land border,Q733,,natural-earth
+Q750,part of,Q18,school continent,natural-earth
+Q750,part of,Q18,un m49,cldr
+Q754,capital,Q39178,,wikidata
+Q754,part of,Q49,school continent,natural-earth
+Q754,part of,Q664609,un m49,cldr
+Q757,capital,Q41474,,wikidata
+Q757,part of,Q49,school continent,natural-earth
+Q757,part of,Q664609,un m49,cldr
+Q760,capital,Q41699,,wikidata
+Q760,part of,Q49,school continent,natural-earth
+Q760,part of,Q664609,un m49,cldr
+Q763,capital,Q41295,,wikidata
+Q763,part of,Q49,school continent,natural-earth
+Q763,part of,Q664609,un m49,cldr
+Q766,capital,Q34692,,wikidata
+Q766,part of,Q49,school continent,natural-earth
+Q766,part of,Q664609,un m49,cldr
+Q769,capital,Q41547,,wikidata
+Q769,part of,Q49,school continent,natural-earth
+Q769,part of,Q664609,un m49,cldr
+Q774,capital,Q1555,,wikidata
+Q774,land border,Q96,,natural-earth
+Q774,land border,Q242,,natural-earth
+Q774,land border,Q783,,natural-earth
+Q774,land border,Q792,,natural-earth
+Q774,part of,Q49,school continent,natural-earth
+Q774,part of,Q27611,un m49,cldr
+Q778,capital,Q2467,,wikidata
+Q778,part of,Q49,school continent,natural-earth
+Q778,part of,Q664609,un m49,cldr
+Q781,capital,Q36262,,wikidata
+Q781,part of,Q49,school continent,natural-earth
+Q781,part of,Q664609,un m49,cldr
+Q783,capital,Q3238,,wikidata
+Q783,land border,Q774,,natural-earth
+Q783,land border,Q792,,natural-earth
+Q783,land border,Q811,,natural-earth
+Q783,part of,Q49,school continent,natural-earth
+Q783,part of,Q27611,un m49,cldr
+Q784,capital,Q36281,,wikidata
+Q784,part of,Q49,school continent,natural-earth
+Q784,part of,Q664609,un m49,cldr
+Q785,capital,Q147738,,wikidata
+Q785,dependency of,Q145,,natural-earth
+Q785,part of,Q46,school continent,natural-earth
+Q785,part of,Q27479,un m49,cldr
+Q786,capital,Q34820,,wikidata
+Q786,land border,Q790,,natural-earth
+Q786,part of,Q49,school continent,natural-earth
+Q786,part of,Q664609,un m49,cldr
+Q790,capital,Q34261,,wikidata
+Q790,land border,Q786,,natural-earth
+Q790,part of,Q49,school continent,natural-earth
+Q790,part of,Q664609,un m49,cldr
+Q792,capital,Q3110,,wikidata
+Q792,land border,Q774,,natural-earth
+Q792,land border,Q783,,natural-earth
+Q792,part of,Q49,school continent,natural-earth
+Q792,part of,Q27611,un m49,cldr
+Q794,capital,Q3616,,wikidata
+Q794,land border,Q43,,natural-earth
+Q794,land border,Q227,,natural-earth
+Q794,land border,Q399,,natural-earth
+Q794,land border,Q796,,natural-earth
+Q794,land border,Q843,,natural-earth
+Q794,land border,Q874,,natural-earth
+Q794,land border,Q889,,natural-earth
+Q794,part of,Q48,school continent,natural-earth
+Q794,part of,Q771405,un m49,cldr
+Q796,capital,Q1530,,wikidata
+Q796,land border,Q43,,natural-earth
+Q796,land border,Q794,,natural-earth
+Q796,land border,Q810,,natural-earth
+Q796,land border,Q817,,natural-earth
+Q796,land border,Q851,,natural-earth
+Q796,land border,Q858,,natural-earth
+Q796,part of,Q48,school continent,natural-earth
+Q796,part of,Q27293,un m49,cldr
+Q800,capital,Q3070,,wikidata
+Q800,land border,Q804,,natural-earth
+Q800,land border,Q811,,natural-earth
+Q800,part of,Q49,school continent,natural-earth
+Q800,part of,Q27611,un m49,cldr
+Q801,capital,Q1218,,wikidata
+Q801,land border,Q79,,natural-earth
+Q801,land border,Q810,,natural-earth
+Q801,land border,Q822,,natural-earth
+Q801,land border,Q858,,natural-earth
+Q801,land border,Q219060,,natural-earth
+Q801,part of,Q48,school continent,natural-earth
+Q801,part of,Q27293,un m49,cldr
+Q804,capital,Q3306,,wikidata
+Q804,land border,Q739,,natural-earth
+Q804,land border,Q800,,natural-earth
+Q804,part of,Q49,school continent,natural-earth
+Q804,part of,Q27611,un m49,cldr
+Q805,capital,Q2471,official,wikidata
+Q805,capital,Q131694,temporary seat,wikidata
+Q805,land border,Q842,,natural-earth
+Q805,land border,Q851,,natural-earth
+Q805,part of,Q48,school continent,natural-earth
+Q805,part of,Q27293,un m49,cldr
+Q810,capital,Q3805,,wikidata
+Q810,land border,Q796,,natural-earth
+Q810,land border,Q801,,natural-earth
+Q810,land border,Q851,,natural-earth
+Q810,land border,Q858,,natural-earth
+Q810,land border,Q219060,,natural-earth
+Q810,part of,Q48,school continent,natural-earth
+Q810,part of,Q27293,un m49,cldr
+Q811,capital,Q131546626,,wikidata
+Q811,land border,Q783,,natural-earth
+Q811,land border,Q800,,natural-earth
+Q811,part of,Q49,school continent,natural-earth
+Q811,part of,Q27611,un m49,cldr
+Q813,capital,Q9361,,wikidata
+Q813,land border,Q148,,natural-earth
+Q813,land border,Q232,,natural-earth
+Q813,land border,Q265,,natural-earth
+Q813,land border,Q863,,natural-earth
+Q813,part of,Q48,school continent,natural-earth
+Q813,part of,Q27275,un m49,cldr
+Q817,capital,Q35178,,wikidata
+Q817,land border,Q796,,natural-earth
+Q817,land border,Q851,,natural-earth
+Q817,part of,Q48,school continent,natural-earth
+Q817,part of,Q27293,un m49,cldr
+Q819,capital,Q9326,,wikidata
+Q819,land border,Q148,,natural-earth
+Q819,land border,Q424,,natural-earth
+Q819,land border,Q836,,natural-earth
+Q819,land border,Q869,,natural-earth
+Q819,land border,Q881,,natural-earth
+Q819,part of,Q48,school continent,natural-earth
+Q819,part of,Q11708,un m49,cldr
+Q822,capital,Q3820,,wikidata
+Q822,land border,Q801,,natural-earth
+Q822,land border,Q858,,natural-earth
+Q822,part of,Q48,school continent,natural-earth
+Q822,part of,Q27293,un m49,cldr
+Q826,capital,Q9347,,wikidata
+Q826,part of,Q48,school continent,override
+Q826,part of,Q771405,un m49,cldr
+Q833,capital,Q1865,official,wikidata
+Q833,capital,Q182378,administrative,wikidata
+Q833,land border,Q252,,natural-earth
+Q833,land border,Q869,,natural-earth
+Q833,land border,Q921,,natural-earth
+Q833,part of,Q48,school continent,natural-earth
+Q833,part of,Q11708,un m49,cldr
+Q836,capital,Q37400,,wikidata
+Q836,land border,Q148,,natural-earth
+Q836,land border,Q668,,natural-earth
+Q836,land border,Q819,,natural-earth
+Q836,land border,Q869,,natural-earth
+Q836,land border,Q902,,natural-earth
+Q836,part of,Q48,school continent,natural-earth
+Q836,part of,Q11708,un m49,cldr
+Q837,capital,Q3037,,wikidata
+Q837,land border,Q148,,natural-earth
+Q837,land border,Q668,,natural-earth
+Q837,part of,Q48,school continent,natural-earth
+Q837,part of,Q771405,un m49,cldr
+Q842,capital,Q3826,,wikidata
+Q842,land border,Q805,,natural-earth
+Q842,land border,Q851,,natural-earth
+Q842,land border,Q878,,natural-earth
+Q842,part of,Q48,school continent,natural-earth
+Q842,part of,Q27293,un m49,cldr
+Q843,capital,Q1362,,wikidata
+Q843,land border,Q148,,natural-earth
+Q843,land border,Q668,,natural-earth
+Q843,land border,Q794,,natural-earth
+Q843,land border,Q889,,natural-earth
+Q843,land border,Q333946,,natural-earth
+Q843,part of,Q48,school continent,natural-earth
+Q843,part of,Q771405,un m49,cldr
+Q846,capital,Q3861,,wikidata
+Q846,land border,Q851,,natural-earth
+Q846,part of,Q48,school continent,natural-earth
+Q846,part of,Q27293,un m49,cldr
+Q851,capital,Q3692,,wikidata
+Q851,land border,Q796,,natural-earth
+Q851,land border,Q805,,natural-earth
+Q851,land border,Q810,,natural-earth
+Q851,land border,Q817,,natural-earth
+Q851,land border,Q842,,natural-earth
+Q851,land border,Q846,,natural-earth
+Q851,land border,Q878,,natural-earth
+Q851,part of,Q48,school continent,natural-earth
+Q851,part of,Q27293,un m49,cldr
+Q854,capital,Q35381,commercial,wikidata
+Q854,capital,Q41963,legislative,wikidata
+Q854,part of,Q48,school continent,natural-earth
+Q854,part of,Q771405,un m49,cldr
+Q858,capital,Q3766,,wikidata
+Q858,land border,Q43,,natural-earth
+Q858,land border,Q796,,natural-earth
+Q858,land border,Q801,,natural-earth
+Q858,land border,Q810,,natural-earth
+Q858,land border,Q822,,natural-earth
+Q858,part of,Q48,school continent,natural-earth
+Q858,part of,Q27293,un m49,cldr
+Q863,capital,Q9365,,wikidata
+Q863,land border,Q148,,natural-earth
+Q863,land border,Q265,,natural-earth
+Q863,land border,Q813,,natural-earth
+Q863,land border,Q889,,natural-earth
+Q863,part of,Q48,school continent,natural-earth
+Q863,part of,Q27275,un m49,cldr
+Q865,capital,Q1867,,wikidata
+Q865,part of,Q48,school continent,natural-earth
+Q865,part of,Q27231,un m49,cldr
+Q869,capital,Q1861,,wikidata
+Q869,land border,Q424,,natural-earth
+Q869,land border,Q819,,natural-earth
+Q869,land border,Q833,,natural-earth
+Q869,land border,Q836,,natural-earth
+Q869,part of,Q48,school continent,natural-earth
+Q869,part of,Q11708,un m49,cldr
+Q874,capital,Q23438,,wikidata
+Q874,land border,Q232,,natural-earth
+Q874,land border,Q265,,natural-earth
+Q874,land border,Q794,,natural-earth
+Q874,land border,Q889,,natural-earth
+Q874,part of,Q48,school continent,natural-earth
+Q874,part of,Q27275,un m49,cldr
+Q878,capital,Q1519,,wikidata
+Q878,land border,Q842,,natural-earth
+Q878,land border,Q851,,natural-earth
+Q878,part of,Q48,school continent,natural-earth
+Q878,part of,Q27293,un m49,cldr
+Q881,capital,Q1858,,wikidata
+Q881,land border,Q148,,natural-earth
+Q881,land border,Q424,,natural-earth
+Q881,land border,Q819,,natural-earth
+Q881,part of,Q48,school continent,natural-earth
+Q881,part of,Q11708,un m49,cldr
+Q884,capital,Q8684,,wikidata
+Q884,land border,Q423,,natural-earth
+Q884,part of,Q48,school continent,natural-earth
+Q884,part of,Q27231,un m49,cldr
+Q889,capital,Q5838,,wikidata
+Q889,land border,Q148,,natural-earth
+Q889,land border,Q265,,natural-earth
+Q889,land border,Q794,,natural-earth
+Q889,land border,Q843,,natural-earth
+Q889,land border,Q863,,natural-earth
+Q889,land border,Q874,,natural-earth
+Q889,part of,Q48,school continent,natural-earth
+Q889,part of,Q771405,un m49,cldr
+Q902,capital,Q1354,,wikidata
+Q902,land border,Q668,,natural-earth
+Q902,land border,Q836,,natural-earth
+Q902,part of,Q48,school continent,natural-earth
+Q902,part of,Q771405,un m49,cldr
+Q912,capital,Q3703,,wikidata
+Q912,land border,Q262,,natural-earth
+Q912,land border,Q965,,natural-earth
+Q912,land border,Q1006,,natural-earth
+Q912,land border,Q1008,,natural-earth
+Q912,land border,Q1025,,natural-earth
+Q912,land border,Q1032,,natural-earth
+Q912,land border,Q1041,,natural-earth
+Q912,part of,Q15,school continent,natural-earth
+Q912,part of,Q4412,un m49,cldr
+Q916,capital,Q3897,,wikidata
+Q916,land border,Q953,,natural-earth
+Q916,land border,Q971,,natural-earth
+Q916,land border,Q974,,natural-earth
+Q916,land border,Q1030,,natural-earth
+Q916,part of,Q15,school continent,natural-earth
+Q916,part of,Q27433,un m49,cldr
+Q917,capital,Q9270,,wikidata
+Q917,land border,Q148,,natural-earth
+Q917,land border,Q668,,natural-earth
+Q917,part of,Q48,school continent,natural-earth
+Q917,part of,Q771405,un m49,cldr
+Q921,capital,Q9279,,wikidata
+Q921,land border,Q833,,natural-earth
+Q921,part of,Q48,school continent,natural-earth
+Q921,part of,Q11708,un m49,cldr
+Q924,capital,Q3866,,wikidata
+Q924,land border,Q114,,natural-earth
+Q924,land border,Q953,,natural-earth
+Q924,land border,Q967,,natural-earth
+Q924,land border,Q974,,natural-earth
+Q924,land border,Q1020,,natural-earth
+Q924,land border,Q1029,,natural-earth
+Q924,land border,Q1036,,natural-earth
+Q924,land border,Q1037,,natural-earth
+Q924,part of,Q15,school continent,natural-earth
+Q924,part of,Q27407,un m49,cldr
+Q928,capital,Q1461,,wikidata
+Q928,part of,Q48,school continent,natural-earth
+Q928,part of,Q11708,un m49,cldr
+Q929,capital,Q3832,,wikidata
+Q929,land border,Q657,,natural-earth
+Q929,land border,Q958,,natural-earth
+Q929,land border,Q971,,natural-earth
+Q929,land border,Q974,,natural-earth
+Q929,land border,Q1009,,natural-earth
+Q929,land border,Q1049,,natural-earth
+Q929,part of,Q15,school continent,natural-earth
+Q929,part of,Q27433,un m49,cldr
+Q945,capital,Q3792,,wikidata
+Q945,land border,Q117,,natural-earth
+Q945,land border,Q962,,natural-earth
+Q945,land border,Q965,,natural-earth
+Q945,part of,Q15,school continent,natural-earth
+Q945,part of,Q4412,un m49,cldr
+Q948,capital,Q3572,,wikidata
+Q948,land border,Q262,,natural-earth
+Q948,land border,Q1016,,natural-earth
+Q948,part of,Q15,school continent,natural-earth
+Q948,part of,Q27381,un m49,cldr
+Q953,capital,Q3881,,wikidata
+Q953,land border,Q916,,natural-earth
+Q953,land border,Q924,,natural-earth
+Q953,land border,Q954,,natural-earth
+Q953,land border,Q974,,natural-earth
+Q953,land border,Q1020,,natural-earth
+Q953,land border,Q1029,,natural-earth
+Q953,land border,Q1030,,natural-earth
+Q953,part of,Q15,school continent,natural-earth
+Q953,part of,Q27407,un m49,cldr
+Q954,capital,Q3921,,wikidata
+Q954,land border,Q258,,natural-earth
+Q954,land border,Q953,,natural-earth
+Q954,land border,Q963,,natural-earth
+Q954,land border,Q1029,,natural-earth
+Q954,part of,Q15,school continent,natural-earth
+Q954,part of,Q27407,un m49,cldr
+Q958,capital,Q1947,,wikidata
+Q958,land border,Q114,,natural-earth
+Q958,land border,Q115,,natural-earth
+Q958,land border,Q929,,natural-earth
+Q958,land border,Q974,,natural-earth
+Q958,land border,Q1036,,natural-earth
+Q958,land border,Q1049,,natural-earth
+Q958,part of,Q15,school continent,natural-earth
+Q958,part of,Q27407,un m49,cldr
+Q962,capital,Q3799,official,wikidata
+Q962,capital,Q43595,seat of government,wikidata
+Q962,land border,Q945,,natural-earth
+Q962,land border,Q965,,natural-earth
+Q962,land border,Q1032,,natural-earth
+Q962,land border,Q1033,,natural-earth
+Q962,part of,Q15,school continent,natural-earth
+Q962,part of,Q4412,un m49,cldr
+Q963,capital,Q3919,,wikidata
+Q963,land border,Q258,,natural-earth
+Q963,land border,Q954,,natural-earth
+Q963,land border,Q1030,,natural-earth
+Q963,part of,Q15,school continent,natural-earth
+Q963,part of,Q27394,un m49,cldr
+Q965,capital,Q3777,,wikidata
+Q965,land border,Q117,,natural-earth
+Q965,land border,Q912,,natural-earth
+Q965,land border,Q945,,natural-earth
+Q965,land border,Q962,,natural-earth
+Q965,land border,Q1008,,natural-earth
+Q965,land border,Q1032,,natural-earth
+Q965,part of,Q15,school continent,natural-earth
+Q965,part of,Q4412,un m49,cldr
+Q967,capital,Q167551,,wikidata
+Q967,land border,Q924,,natural-earth
+Q967,land border,Q974,,natural-earth
+Q967,land border,Q1037,,natural-earth
+Q967,part of,Q15,school continent,natural-earth
+Q967,part of,Q27407,un m49,cldr
+Q970,capital,Q3901,,wikidata
+Q970,part of,Q15,school continent,natural-earth
+Q970,part of,Q27407,un m49,cldr
+Q971,capital,Q3844,,wikidata
+Q971,land border,Q916,,natural-earth
+Q971,land border,Q929,,natural-earth
+Q971,land border,Q974,,natural-earth
+Q971,land border,Q1000,,natural-earth
+Q971,land border,Q1009,,natural-earth
+Q971,part of,Q15,school continent,natural-earth
+Q971,part of,Q27433,un m49,cldr
+Q974,capital,Q3838,,wikidata
+Q974,land border,Q916,,natural-earth
+Q974,land border,Q924,,natural-earth
+Q974,land border,Q929,,natural-earth
+Q974,land border,Q953,,natural-earth
+Q974,land border,Q958,,natural-earth
+Q974,land border,Q967,,natural-earth
+Q974,land border,Q971,,natural-earth
+Q974,land border,Q1036,,natural-earth
+Q974,land border,Q1037,,natural-earth
+Q974,part of,Q15,school continent,natural-earth
+Q974,part of,Q27433,un m49,cldr
+Q977,capital,Q3604,,wikidata
+Q977,land border,Q115,,natural-earth
+Q977,land border,Q986,,natural-earth
+Q977,land border,Q34754,,natural-earth
+Q977,part of,Q15,school continent,natural-earth
+Q977,part of,Q27407,un m49,cldr
+Q983,capital,Q1140136,,wikidata
+Q983,land border,Q1000,,natural-earth
+Q983,land border,Q1009,,natural-earth
+Q983,part of,Q15,school continent,natural-earth
+Q983,part of,Q27433,un m49,cldr
+Q986,capital,Q3642,,wikidata
+Q986,land border,Q115,,natural-earth
+Q986,land border,Q977,,natural-earth
+Q986,land border,Q1049,,natural-earth
+Q986,part of,Q15,school continent,natural-earth
+Q986,part of,Q27407,un m49,cldr
+Q1000,capital,Q3825,,wikidata
+Q1000,land border,Q971,,natural-earth
+Q1000,land border,Q983,,natural-earth
+Q1000,land border,Q1009,,natural-earth
+Q1000,part of,Q15,school continent,natural-earth
+Q1000,part of,Q27433,un m49,cldr
+Q1005,capital,Q3726,,wikidata
+Q1005,land border,Q1041,,natural-earth
+Q1005,part of,Q15,school continent,natural-earth
+Q1005,part of,Q4412,un m49,cldr
+Q1006,capital,Q3733,,wikidata
+Q1006,land border,Q912,,natural-earth
+Q1006,land border,Q1007,,natural-earth
+Q1006,land border,Q1008,,natural-earth
+Q1006,land border,Q1014,,natural-earth
+Q1006,land border,Q1041,,natural-earth
+Q1006,land border,Q1044,,natural-earth
+Q1006,part of,Q15,school continent,natural-earth
+Q1006,part of,Q4412,un m49,cldr
+Q1007,capital,Q3739,,wikidata
+Q1007,land border,Q1006,,natural-earth
+Q1007,land border,Q1041,,natural-earth
+Q1007,part of,Q15,school continent,natural-earth
+Q1007,part of,Q4412,un m49,cldr
+Q1008,capital,Q3768,,wikidata
+Q1008,land border,Q117,,natural-earth
+Q1008,land border,Q912,,natural-earth
+Q1008,land border,Q965,,natural-earth
+Q1008,land border,Q1006,,natural-earth
+Q1008,land border,Q1014,,natural-earth
+Q1008,part of,Q15,school continent,natural-earth
+Q1008,part of,Q4412,un m49,cldr
+Q1009,capital,Q3808,,wikidata
+Q1009,land border,Q657,,natural-earth
+Q1009,land border,Q929,,natural-earth
+Q1009,land border,Q971,,natural-earth
+Q1009,land border,Q983,,natural-earth
+Q1009,land border,Q1000,,natural-earth
+Q1009,land border,Q1033,,natural-earth
+Q1009,part of,Q15,school continent,natural-earth
+Q1009,part of,Q27433,un m49,cldr
+Q1011,capital,Q3751,,wikidata
+Q1011,part of,Q15,school continent,natural-earth
+Q1011,part of,Q4412,un m49,cldr
+Q1013,capital,Q3909,,wikidata
+Q1013,land border,Q258,,natural-earth
+Q1013,part of,Q15,school continent,natural-earth
+Q1013,part of,Q27394,un m49,cldr
+Q1014,capital,Q3748,,wikidata
+Q1014,land border,Q1006,,natural-earth
+Q1014,land border,Q1008,,natural-earth
+Q1014,land border,Q1044,,natural-earth
+Q1014,part of,Q15,school continent,natural-earth
+Q1014,part of,Q4412,un m49,cldr
+Q1016,capital,Q3579,,wikidata
+Q1016,land border,Q79,,natural-earth
+Q1016,land border,Q262,,natural-earth
+Q1016,land border,Q657,,natural-earth
+Q1016,land border,Q948,,natural-earth
+Q1016,land border,Q1032,,natural-earth
+Q1016,land border,Q1049,,natural-earth
+Q1016,part of,Q15,school continent,natural-earth
+Q1016,part of,Q27381,un m49,cldr
+Q1019,capital,Q3915,,wikidata
+Q1019,part of,Q15,school continent,natural-earth
+Q1019,part of,Q27407,un m49,cldr
+Q1020,capital,Q3876,,wikidata
+Q1020,land border,Q924,,natural-earth
+Q1020,land border,Q953,,natural-earth
+Q1020,land border,Q1029,,natural-earth
+Q1020,part of,Q15,school continent,natural-earth
+Q1020,part of,Q27407,un m49,cldr
+Q1025,capital,Q3688,,wikidata
+Q1025,land border,Q262,,natural-earth
+Q1025,land border,Q912,,natural-earth
+Q1025,land border,Q1041,,natural-earth
+Q1025,land border,Q6250,,natural-earth
+Q1025,part of,Q15,school continent,natural-earth
+Q1025,part of,Q4412,un m49,cldr
+Q1027,capital,Q3929,,wikidata
+Q1027,part of,Q15,school continent,override
+Q1027,part of,Q27407,un m49,cldr
+Q1028,capital,Q3551,,wikidata
+Q1028,land border,Q262,,natural-earth
+Q1028,land border,Q6250,,natural-earth
+Q1028,part of,Q15,school continent,natural-earth
+Q1028,part of,Q27381,un m49,cldr
+Q1029,capital,Q3889,,wikidata
+Q1029,land border,Q258,,natural-earth
+Q1029,land border,Q924,,natural-earth
+Q1029,land border,Q953,,natural-earth
+Q1029,land border,Q954,,natural-earth
+Q1029,land border,Q1020,,natural-earth
+Q1029,land border,Q1050,,natural-earth
+Q1029,part of,Q15,school continent,natural-earth
+Q1029,part of,Q27407,un m49,cldr
+Q1030,capital,Q3935,,wikidata
+Q1030,land border,Q258,,natural-earth
+Q1030,land border,Q916,,natural-earth
+Q1030,land border,Q953,,natural-earth
+Q1030,land border,Q963,,natural-earth
+Q1030,part of,Q15,school continent,natural-earth
+Q1030,part of,Q27394,un m49,cldr
+Q1032,capital,Q3674,,wikidata
+Q1032,land border,Q262,,natural-earth
+Q1032,land border,Q657,,natural-earth
+Q1032,land border,Q912,,natural-earth
+Q1032,land border,Q962,,natural-earth
+Q1032,land border,Q965,,natural-earth
+Q1032,land border,Q1016,,natural-earth
+Q1032,land border,Q1033,,natural-earth
+Q1032,part of,Q15,school continent,natural-earth
+Q1032,part of,Q4412,un m49,cldr
+Q1033,capital,Q3787,,wikidata
+Q1033,land border,Q657,,natural-earth
+Q1033,land border,Q962,,natural-earth
+Q1033,land border,Q1009,,natural-earth
+Q1033,land border,Q1032,,natural-earth
+Q1033,part of,Q15,school continent,natural-earth
+Q1033,part of,Q4412,un m49,cldr
+Q1036,capital,Q3894,,wikidata
+Q1036,land border,Q114,,natural-earth
+Q1036,land border,Q924,,natural-earth
+Q1036,land border,Q958,,natural-earth
+Q1036,land border,Q974,,natural-earth
+Q1036,land border,Q1037,,natural-earth
+Q1036,part of,Q15,school continent,natural-earth
+Q1036,part of,Q27407,un m49,cldr
+Q1037,capital,Q3859,,wikidata
+Q1037,land border,Q924,,natural-earth
+Q1037,land border,Q967,,natural-earth
+Q1037,land border,Q974,,natural-earth
+Q1037,land border,Q1036,,natural-earth
+Q1037,part of,Q15,school continent,natural-earth
+Q1037,part of,Q27407,un m49,cldr
+Q1039,capital,Q3932,,wikidata
+Q1039,part of,Q15,school continent,natural-earth
+Q1039,part of,Q27433,un m49,cldr
+Q1041,capital,Q3718,,wikidata
+Q1041,land border,Q912,,natural-earth
+Q1041,land border,Q1005,,natural-earth
+Q1041,land border,Q1006,,natural-earth
+Q1041,land border,Q1007,,natural-earth
+Q1041,land border,Q1025,,natural-earth
+Q1041,part of,Q15,school continent,natural-earth
+Q1041,part of,Q4412,un m49,cldr
+Q1042,capital,Q3940,,wikidata
+Q1042,part of,Q15,school continent,override
+Q1042,part of,Q27407,un m49,cldr
+Q1044,capital,Q3780,,wikidata
+Q1044,land border,Q1006,,natural-earth
+Q1044,land border,Q1014,,natural-earth
+Q1044,part of,Q15,school continent,natural-earth
+Q1044,part of,Q4412,un m49,cldr
+Q1045,capital,Q2449,,wikidata
+Q1045,land border,Q114,,natural-earth
+Q1045,land border,Q115,,natural-earth
+Q1045,land border,Q34754,,natural-earth
+Q1045,part of,Q15,school continent,natural-earth
+Q1045,part of,Q27407,un m49,cldr
+Q1049,capital,Q1963,,wikidata
+Q1049,land border,Q79,,natural-earth
+Q1049,land border,Q115,,natural-earth
+Q1049,land border,Q657,,natural-earth
+Q1049,land border,Q929,,natural-earth
+Q1049,land border,Q958,,natural-earth
+Q1049,land border,Q986,,natural-earth
+Q1049,land border,Q1016,,natural-earth
+Q1049,part of,Q15,school continent,natural-earth
+Q1049,part of,Q27381,un m49,cldr
+Q1050,capital,Q3904,administrative,wikidata
+Q1050,capital,Q101418,royal and legislative,wikidata
+Q1050,land border,Q258,,natural-earth
+Q1050,land border,Q1029,,natural-earth
+Q1050,part of,Q15,school continent,natural-earth
+Q1050,part of,Q27394,un m49,cldr
+Q1183,capital,Q41211,,wikidata
+Q1183,dependency of,Q30,,natural-earth
+Q1183,part of,Q49,school continent,natural-earth
+Q1183,part of,Q664609,un m49,cldr
+Q1246,capital,Q25270,,wikidata
+Q1246,land border,Q221,,natural-earth
+Q1246,land border,Q222,,natural-earth
+Q1246,land border,Q236,,natural-earth
+Q1246,land border,Q403,,natural-earth
+Q1246,part of,Q46,school continent,natural-earth
+Q1246,part of,Q27449,un m49,cldr
+Q4412,part of,Q15,un m49,cldr
+Q4628,capital,Q10704,,wikidata
+Q4628,dependency of,Q35,,natural-earth
+Q4628,part of,Q46,school continent,natural-earth
+Q4628,part of,Q27479,un m49,cldr
+Q5689,capital,Q48329,,wikidata
+Q5689,dependency of,Q33,,natural-earth
+Q5689,part of,Q46,school continent,natural-earth
+Q5689,part of,Q27479,un m49,cldr
+Q5785,capital,Q172996,,wikidata
+Q5785,dependency of,Q145,,natural-earth
+Q5785,part of,Q49,school continent,natural-earth
+Q5785,part of,Q664609,un m49,cldr
+Q6250,land border,Q262,,natural-earth
+Q6250,land border,Q1025,,natural-earth
+Q6250,land border,Q1028,,natural-earth
+Q6250,part of,Q15,school continent,natural-earth
+Q6250,part of,Q27381,un m49,cldr
+Q8646,dependency of,Q148,,natural-earth
+Q8646,land border,Q148,,natural-earth
+Q8646,part of,Q48,school continent,natural-earth
+Q8646,part of,Q27231,un m49,cldr
+Q9648,capital,Q12245,,wikidata
+Q9648,dependency of,Q145,,override
+Q9648,part of,Q18,school continent,natural-earth
+Q9648,part of,Q18,un m49,cldr
+Q9676,capital,Q18569,,wikidata
+Q9676,dependency of,Q145,,natural-earth
+Q9676,part of,Q46,school continent,natural-earth
+Q9676,part of,Q27479,un m49,cldr
+Q11703,capital,Q51681,,wikidata
+Q11703,dependency of,Q30,,natural-earth
+Q11703,part of,Q49,school continent,natural-earth
+Q11703,part of,Q664609,un m49,cldr
+Q11708,part of,Q48,un m49,cldr
+Q13353,capital,Q30990,"official, abandoned",wikidata
+Q13353,capital,Q31006,seat of government,wikidata
+Q13353,dependency of,Q145,,natural-earth
+Q13353,part of,Q49,school continent,natural-earth
+Q13353,part of,Q664609,un m49,cldr
+Q14773,dependency of,Q148,,natural-earth
+Q14773,land border,Q148,,natural-earth
+Q14773,part of,Q48,school continent,natural-earth
+Q14773,part of,Q27231,un m49,cldr
+Q16635,capital,Q30988,,wikidata
+Q16635,dependency of,Q30,,natural-earth
+Q16635,part of,Q55643,school continent,natural-earth
+Q16635,part of,Q3359409,un m49,cldr
+Q16641,capital,Q51678,,wikidata
+Q16641,dependency of,Q30,,natural-earth
+Q16641,part of,Q35942,un m49,cldr
+Q16641,part of,Q55643,school continent,natural-earth
+Q16644,capital,Q49755159,,wikidata
+Q16644,dependency of,Q30,,natural-earth
+Q16644,part of,Q55643,school continent,natural-earth
+Q16644,part of,Q3359409,un m49,cldr
+Q18221,capital,Q34205,,wikidata
+Q18221,dependency of,Q145,,natural-earth
+Q18221,part of,Q49,school continent,natural-earth
+Q18221,part of,Q664609,un m49,cldr
+Q21203,capital,Q131243,,wikidata
+Q21203,dependency of,Q55,,natural-earth
+Q21203,part of,Q49,school continent,natural-earth
+Q21203,part of,Q664609,un m49,cldr
+Q23635,capital,Q30985,,wikidata
+Q23635,dependency of,Q145,,natural-earth
+Q23635,part of,Q49,school continent,natural-earth
+Q23635,part of,Q2017699,un m49,cldr
+Q23681,capital,Q2762100,,wikidata
+Q23681,land border,Q229,,natural-earth
+Q23681,part of,Q48,school continent,natural-earth
+Q25228,capital,Q30994,,wikidata
+Q25228,dependency of,Q145,,natural-earth
+Q25228,part of,Q49,school continent,natural-earth
+Q25228,part of,Q664609,un m49,cldr
+Q25230,capital,Q174262,,wikidata
+Q25230,dependency of,Q145,,natural-earth
+Q25230,part of,Q46,school continent,natural-earth
+Q25230,part of,Q27479,un m49,cldr
+Q25279,capital,Q132679,,wikidata
+Q25279,dependency of,Q55,,natural-earth
+Q25279,part of,Q49,school continent,natural-earth
+Q25279,part of,Q664609,un m49,cldr
+Q25305,capital,Q179431,,wikidata
+Q25305,dependency of,Q145,,natural-earth
+Q25305,part of,Q49,school continent,natural-earth
+Q25305,part of,Q664609,un m49,cldr
+Q25362,capital,Q34112,,wikidata
+Q25362,dependency of,Q142,,natural-earth
+Q25362,part of,Q49,school continent,natural-earth
+Q25362,part of,Q664609,un m49,cldr
+Q26273,capital,Q30958,,wikidata
+Q26273,dependency of,Q55,,natural-earth
+Q26273,land border,Q126125,,natural-earth
+Q26273,part of,Q49,school continent,natural-earth
+Q26273,part of,Q664609,un m49,cldr
+Q26988,capital,Q170482,,wikidata
+Q26988,dependency of,Q664,,natural-earth
+Q26988,part of,Q35942,un m49,cldr
+Q26988,part of,Q55643,school continent,natural-earth
+Q27231,part of,Q48,un m49,cldr
+Q27275,part of,Q48,un m49,cldr
+Q27293,part of,Q48,un m49,cldr
+Q27381,part of,Q15,un m49,cldr
+Q27394,part of,Q15,un m49,cldr
+Q27407,part of,Q15,un m49,cldr
+Q27433,part of,Q15,un m49,cldr
+Q27449,part of,Q46,un m49,cldr
+Q27468,part of,Q46,un m49,cldr
+Q27479,part of,Q46,un m49,cldr
+Q27496,part of,Q46,un m49,cldr
+Q27611,part of,Q828,un m49,cldr
+Q30971,capital,Q130800,,wikidata
+Q30971,dependency of,Q142,,natural-earth
+Q30971,part of,Q35942,un m49,cldr
+Q30971,part of,Q55643,school continent,natural-earth
+Q31057,capital,Q30963,,wikidata
+Q31057,dependency of,Q408,,natural-earth
+Q31057,part of,Q45256,un m49,cldr
+Q31057,part of,Q55643,school continent,natural-earth
+Q33788,capital,Q9733,,wikidata
+Q33788,dependency of,Q142,,natural-earth
+Q33788,part of,Q37394,un m49,cldr
+Q33788,part of,Q55643,school continent,natural-earth
+Q34020,capital,Q30966,,wikidata
+Q34020,dependency of,Q664,,natural-earth
+Q34020,part of,Q35942,un m49,cldr
+Q34020,part of,Q55643,school continent,natural-earth
+Q34617,capital,Q185678,,wikidata
+Q34617,dependency of,Q142,,natural-earth
+Q34617,part of,Q49,school continent,natural-earth
+Q34617,part of,Q2017699,un m49,cldr
+Q34754,capital,Q168652,,wikidata
+Q34754,land border,Q115,,natural-earth
+Q34754,land border,Q977,,natural-earth
+Q34754,land border,Q1045,,natural-earth
+Q34754,part of,Q15,school continent,natural-earth
+Q35086,capital,Q185672,,wikidata
+Q35086,capital,Q393878,,wikidata
+Q35086,dependency of,Q145,,natural-earth
+Q35086,part of,Q18,un m49,cldr
+Q35555,capital,Q31002,,wikidata
+Q35555,dependency of,Q142,,natural-earth
+Q35555,part of,Q35942,un m49,cldr
+Q35555,part of,Q55643,school continent,natural-earth
+Q35672,capital,Q48273,,wikidata
+Q35672,dependency of,Q145,,natural-earth
+Q35672,part of,Q35942,un m49,cldr
+Q35672,part of,Q55643,school continent,natural-earth
+Q35942,part of,Q55643,un m49,cldr
+Q37394,part of,Q55643,un m49,cldr
+Q43448,capital,Q184851,,wikidata
+Q43448,part of,Q27407,un m49,cldr
+Q45256,part of,Q55643,un m49,cldr
+Q126125,capital,Q200605,,wikidata
+Q126125,dependency of,Q142,,natural-earth
+Q126125,land border,Q26273,,natural-earth
+Q126125,part of,Q49,school continent,natural-earth
+Q126125,part of,Q664609,un m49,cldr
+Q129003,capital,Q839559,,wikidata
+Q129003,dependency of,Q142,,natural-earth
+Q129003,part of,Q27407,un m49,cldr
+Q131198,dependency of,Q408,,natural-earth
+Q131198,part of,Q45256,un m49,cldr
+Q133888,dependency of,Q408,,natural-earth
+Q133888,part of,Q55643,school continent,natural-earth
+Q192184,capital,Q30970,,wikidata
+Q192184,dependency of,Q145,,natural-earth
+Q192184,part of,Q4412,un m49,cldr
+Q219060,capital,Q158119,seat of government,wikidata
+Q219060,capital,Q212938,claimed,wikidata
+Q219060,land border,Q79,,natural-earth
+Q219060,land border,Q801,,natural-earth
+Q219060,land border,Q810,,natural-earth
+Q219060,part of,Q48,school continent,natural-earth
+Q219060,part of,Q27293,un m49,cldr
+Q333946,land border,Q148,,natural-earth
+Q333946,land border,Q668,,natural-earth
+Q333946,land border,Q843,,natural-earth
+Q333946,part of,Q48,school continent,natural-earth
+Q664609,part of,Q828,un m49,cldr
+Q771405,part of,Q48,un m49,cldr
+Q2017699,part of,Q828,un m49,cldr
+Q3359409,part of,Q55643,un m49,cldr
+Q4824275,dependency of,Q408,,natural-earth
+Q4824275,part of,Q48,school continent,natural-earth

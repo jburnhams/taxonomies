@@ -39,6 +39,9 @@ Each row gives the recommendation, the stored source it rests on (paths are in
 | J38 | Do we look for outside definitions before writing our own? | **Yes: adopt, narrow, invent, for every new and existing term** (2026-12-24, "agreed to all"; the aim in his words: "reusing existing datasets and systems so we dont risk reinventing and doing a worse job than experts already have") | same | `design/reuse.md` §1; T14; `domains/agents/matches.sssom.tsv` |
 | J39 | May entries record a category, typed relations and outside matches? | **Yes, tried on the 44 kernel terms of agents first** (2026-12-24) | same | `design/reuse.md` §§1-3; spec §4, T13-T15 |
 | J40 | Technical concepts or everyday words first? | **Technical concepts** (2026-12-24) | same | `design/reuse.md` §6 |
+| J41 | What counts as a country in a quiz? | **UN members and the 2 observers, plus the 4 countries of the UK** (2026-12-24, "Agreed to all") | the usual school list | `design/places.md` |
+| J42 | Whose borders do maps draw? | **De facto ones, with disputed places marked** (2026-12-24, "Agreed to all") | what Etch draws | `design/places.md` |
+| J43 | Which flag shapes are drawn against? | **True proportions; 4:3 only for tiles. Etch holds the flags** (2026-12-24, "Agreed to all") | a child should learn the real shape | `design/places.md` |
 
 ## Proposed 2026-11-26 (prompts domain, method v1.1)
 
