@@ -4,6 +4,13 @@ Every change as a named operation (spec G4), newest day first. The approving age
 named on each line (G1); Jonathan can reverse any of them.
 
 
+## 2026-12-24
+
+- **redefine** (corrected, non-breaking) `listening-test`: Kind is `happening`, not `thing`. Its children
+  `milestone-test` and `identification-test` were already happenings, so the records contradicted each other;
+  the widened T5 check and the reasoner (`tools/check_ontology.py`) both found it. The definition is unchanged.
+  Proposed by: Claude. Approved by: Claude (J8).
+
 ## 2026-12-02
 
 - **rename** `diarization` → `diarisation` (label and ID, before the term reached `main`;

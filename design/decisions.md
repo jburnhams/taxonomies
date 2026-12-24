@@ -36,6 +36,9 @@ Each row gives the recommendation, the stored source it rests on (paths are in
 | J35 | Does warrant (how often docs use a word) decide a label when the word is ambiguous? | **No.** "The taxonomy process shouldn't overweight bad terms just because docs already say it" (2026-11-30, on request #49, where "pin" was proposed over "content-bound approval" while admitting its other senses) | the frequent word, with its other senses in a near miss | spec N2; growth R3; `domains/prompts/glossary.md` J8 item 10 |
 | J32 | The client `CLAUDE.md` lines | **Keep as merged** (look up, request on a miss, clarify or change, catch up each pass), with the request now an issue | same | prompts and ux-research `CLAUDE.md` |
 | J37 | The prompts domain's name, once the design left `jburnhams/prompts` | **Rename it `agents`** (2026-12-03): "prompts should now be called agents"; it covers the research in `jburnhams/prompts` and the design in `jburnhams/agent-design` | not asked; raised by Jonathan | `domains/prompts/` moved to `domains/agents/`; `tools/term.py` maps the old name to the new one; links in other domains' scope and map files; the domain changelog logs the rename as breaking for clients |
+| J38 | Do we look for outside definitions before writing our own? | **Yes: adopt, narrow, invent, for every new and existing term** (2026-12-24, "agreed to all"; the aim in his words: "reusing existing datasets and systems so we dont risk reinventing and doing a worse job than experts already have") | same | `design/reuse.md` §1; T14; `domains/agents/matches.sssom.tsv` |
+| J39 | May entries record a category, typed relations and outside matches? | **Yes, tried on the 44 kernel terms of agents first** (2026-12-24) | same | `design/reuse.md` §§1-3; spec §4, T13-T15 |
+| J40 | Technical concepts or everyday words first? | **Technical concepts** (2026-12-24) | same | `design/reuse.md` §6 |
 
 ## Proposed 2026-11-26 (prompts domain, method v1.1)
 

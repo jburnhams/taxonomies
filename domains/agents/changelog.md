@@ -4,6 +4,25 @@ Every change as a named operation (spec G4), newest day first. The approving age
 named on each line (G1); Jonathan can reverse any of them.
 
 
+## 2026-12-24
+
+First trial of [`design/reuse.md`](../../design/reuse.md) (J38-J40) on the 44 kernel terms. No label, ID, alias or
+definition changed, so nothing breaks for clients.
+
+- **add** matches to outside sources ([`matches.sssom.tsv`](./matches.sssom.tsv)): 6 adopted (`effort-level`, `mcp`,
+  `mcp-server`, `mcp-app`, `skill`, `context-window`), 28 narrowed, 10 with nothing found (`model-capability`, `transcript`,
+  `artifact-starter`, `hook`, `orchestrator`, `steer`, `trigger`, `self-verification`, `attendance`, `harness-richness`).
+  First reader only; a second, independent reader is still to do the same terms. Proposed by: Claude.
+- **add** Category to all 44. `sandbox` and `artifact-starter` are `unsorted`: a sandbox is a place things run in, and
+  "artifact starter" covers an empty file, a draft and a fitting method, which may be more than one concept.
+  `agent-tool`, `model-provider` and `language-model` as `program` are the least certain. Proposed by: Claude.
+- **relate** 39 typed links between terms; 28 mentions in Related fields are replaced by them. 45 mentions stay
+  because no published relation in the list says what they mean. Proposed by: Claude.
+- **redefine** (corrected, non-breaking) `attendance` and `harness-richness`: Kind is `property`, not `thing`, as their
+  definitions already said. Proposed by: Claude. Approved by: Claude (J8).
+- **record** for the next pass: the definition of `agent` starts "a model configured to act", which reads as if an agent were a
+  kind of model. The records say it has a model as a part. T4 now warns of it.
+
 ## 2026-12-21
 
 - **add** `effort-level` as `candidate` (request #204, model calling). "reasoning effort" is an alias. Proposed by: Claude. Approved by: Claude (R3). Non-breaking.

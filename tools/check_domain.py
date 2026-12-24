@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Mechanical checks T1-T6 on one domain's glossary.md and facets.md (spec §10, J19).
+"""Mechanical checks T1-T6, T13 and T14 on one domain's files (spec §10, J19; design/reuse.md).
 
-T1 integrity, T2 labels, T3 name form, T4 definition form, T5 kinds, T6 facets.
+T1 integrity, T2 labels, T3 name form, T4 definition form, T5 kinds, T6 facets,
+T13 categories and typed relations, T14 outside matches (matches.sssom.tsv).
 Prints one line per problem and exits 1 if any. Heuristic where the spec asks for
 judgement (T3's evaluative-word list, plural endings): it flags, a person decides.
 
@@ -13,11 +14,15 @@ possible plural) are printed as warnings and do not fail; every other problem st
 import re, sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import links  # noqa: E402
+
 REQ = ["Definition", "Scope", "Example", "Near miss", "Kind", "Status", "Warrant", "History"]
 KINDS = {"thing", "property", "role", "happening"}
 CLAIM = {"type", "class", "kind", "category", "sort"}
 CATCH = {"other", "misc", "miscellaneous", "unknown", "general"}
 EVAL = {"legacy", "hacky", "minor", "bad", "good", "proper", "best", "nice", "ugly", "modern", "clean"}
+AFTER_GENUS = r"[,:.;]| (?:that|which|who|whose|where|when|in|of|for|with|from|to|by|on|configured|made|used|chosen|given)\b"
 STATUSW = {"new", "old", "deprecated", "draft", "final", "v1", "v2"}
 
 
@@ -96,12 +101,22 @@ def main(domain, ci=False):
         if b and b[0] in G and len(after) == 2:
             gl = G[b[0]]["label"].lower()
             if not after[1].lower().startswith(gl): err.append(f"T4 {rid}: genus is not broader term '{gl}'")
+        # A definition can name another of our terms as its parent with nothing recorded. A facet value's parent
+        # is its facet, so those are left out; the word after the label must show that it ends there.
+        if not b and not r.get("Facet") and len(after) == 2:
+            for gid, g in sorted(G.items(), key=lambda x: -len(x[1]["label"])):
+                if gid != rid and re.match(rf"{re.escape(g['label'].lower())}({AFTER_GENUS})", after[1].lower()):
+                    err.append(f"T4 {rid}: definition names `{gid}` as its parent, but no Broader is recorded (check)")
+                    break
     # T5
     for rid, r in G.items():
         if r.get("Kind") not in KINDS: err.append(f"T5 {rid}: kind '{r.get('Kind')}'")
         for b in ids_in(r.get("Broader")):
             if b in G and G[b].get("Kind") in ("role", "happening") and r.get("Kind") == "thing":
                 err.append(f"T5 {rid}: thing under {G[b].get('Kind')} `{b}`")
+            elif b in G and r.get("Kind") != "role" and G[b].get("Kind") != r.get("Kind"):
+                # only a role may sit under another kind: what plays it is of that kind (a sub-agent is an agent)
+                err.append(f"T5 {rid}: {r.get('Kind')} under {G[b].get('Kind')} `{b}`")
     # T6
     for fm in re.finditer(r"^### (.+?) \(`([\w-]+)`\)\n(.*?)(?=^##|\Z)", F, re.M | re.S):
         fid, body = fm.group(2), fm.group(3)
@@ -114,9 +129,32 @@ def main(domain, ci=False):
         for v in vals:
             if v not in G: err.append(f"T6 facet {fid}: value `{v}` has no glossary entry")
             elif fid not in ids_in(G[v].get("Facet")): err.append(f"T6 `{v}`: Facet field does not name `{fid}`")
+    # T13
+    for rid, r in G.items():
+        c = r.get("Category")
+        if c and c != links.UNSORTED:
+            if c not in links.CATEGORIES: err.append(f"T13 {rid}: category '{c}'")
+            elif links.CATEGORIES[c][0] != r.get("Kind"): err.append(f"T13 {rid}: category {c} is for kind {links.CATEGORIES[c][0]}, not {r.get('Kind')}")
+        for name, targets in links.relations_of(r.get("Relations")):
+            if name not in links.RELATIONS: err.append(f"T13 {rid}: relation '{name}'")
+            if not targets: err.append(f"T13 {rid}: '{name}' names no term")
+            for x in targets:
+                if x not in G: err.append(f"T13 {rid}: {name} missing `{x}`")
+                if x == rid: err.append(f"T13 {rid}: {name} itself")
+                if x in ids_in(r.get("Related")): err.append(f"T13 {rid}: `{x}` is both Related and '{name}'")
+    # T14
+    outcomes = {}
+    if (d / links.MATCHES).exists():
+        bad, outcomes = links.check_matches(d / links.MATCHES, G)
+        err += bad
     hard = [e for e in err if not e.endswith("(check)")] if ci else err
     for e in err: print(("WARN " if ci and e not in hard else "") + e)
     print(f"{len(G)} terms checked; {len(err)} problem(s)" + (f", {len(hard)} hard" if ci else ""))
+    if outcomes:
+        n = {o: list(outcomes.values()).count(o) for o in ("adopt", "narrow", "invent")}
+        print(f"{len(outcomes)} terms matched to outside sources: " + ", ".join(f"{v} {k}" for k, v in n.items()))
+    unsorted = [t for t, r in G.items() if r.get("Category") == links.UNSORTED]
+    if unsorted: print(f"no category fits {len(unsorted)}: {', '.join(unsorted)}")
     return 1 if hard else 0
 
 
