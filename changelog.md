@@ -2,6 +2,10 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-24
+
+**30 more spelling words** (`spelling-words-thin-groups`). Details in `domains/learning/changelog.md`.
+
 ## 2026-12-23
 
 **Pictures: a `container` variant facet, so milk is one concept (branch `claude/milk-container`).** Details in `domains/pictures/changelog.md`.

@@ -19,7 +19,7 @@ This folder supersedes the retired `domains/flashtap-words/` domain (PR #199, re
 
 ## `spelling-words.csv`
 
-248 words for reading and spelling practice, grouped by the sound and how it is spelt in that word (alternative spellings, rarer spellings and endings). Seeded 2026-12-22 from example words in the England English Appendix 1 and Letters and Sounds texts.
+278 words for reading and spelling practice, grouped by the sound and how it is spelt in that word (alternative spellings, rarer spellings and endings). Seeded 2026-12-22 from example words in the England English Appendix 1 and Letters and Sounds texts.
 
 | Column | Rule |
 | --- | --- |
