@@ -1,5 +1,9 @@
 # Pictures taxonomy: changelog
 
+## 2026-12-24 (more key concepts)
+
+**12 words added to the key concepts, now 715** (branch `claude/project-thread-iesqfr`), all `candidate`. No concept is added or changed. Proposed by: Claude.
+
 ## 2026-12-24 (key concepts)
 
 **A list of what a library should cover** (branch `claude/project-thread-iesqfr`). [`wordlists/key-concepts.csv`](./wordlists/key-concepts.csv)

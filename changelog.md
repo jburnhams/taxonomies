@@ -2,6 +2,16 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-24 (more key concepts)
+
+**12 words the key concepts lacked** (branch `claude/project-thread-iesqfr`). A second list made the same evening for the same
+request (#225, closed unmerged) had them and ours did not. The list is now 715 words. Nothing breaking.
+
+- `domains/pictures/wordlists/key-concepts.csv`: bag, queen, prince, princess, son, daughter, driver, paint, net, wire, fire engine, police car.
+  Left out: words that share a meaning with one already there (carpet and rug, bicycle and bike, stairs) and `bath`, whose main meaning is the washing.
+- `data/meanings/readings.csv`: queen, prince and princess, in no word list before, read by one model only, so marked `third reader`.
+  `links.csv`, `meanings.csv`: rebuilt.
+
 ## 2026-12-24 (key concepts)
 
 **703 things a picture or model library should be able to show** (branch `claude/project-thread-iesqfr`). Jonathan asked for
