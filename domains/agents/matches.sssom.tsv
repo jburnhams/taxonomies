@@ -17,7 +17,7 @@
 #mapping_set_id: https://github.com/jburnhams/taxonomies/blob/main/domains/agents/matches.sssom.tsv
 #mapping_set_title: "Agents kernel terms matched to outside sources"
 #mapping_date: "2026-12-24"
-#comment: "First pass by one reader; a second, independent reader has not checked it yet. The rules are in design/reuse.md."
+#comment: "Read by Claude, then by Gemini without seeing the first answers; the 16 terms they differed on are settled in second-reading.md. The rules are in design/reuse.md."
 subject_id	subject_label	predicate_id	object_id	object_label	mapping_justification	object_source	object_source_version	author_label	comment
 agents:agent	agent	skos:broadMatch	wd:Q132451509	AI agent	semapv:ManualMappingCuration	wd:	read 2026-12-24	Claude	Also covers whole products that act for a person, which we call a harness.
 agents:agent	agent	skos:closeMatch	otel:gen_ai.agent.name	GenAI agent	semapv:ManualMappingCuration	otel:	984cd33	Claude	"The convention names the configured agent (for example ""Math Tutor"") but gives no definition; ours adds the loop."
@@ -42,14 +42,7 @@ agents:run	run	skos:broadMatch	prov:Activity	activity	semapv:ManualMappingCurati
 agents:session	session	skos:closeMatch	otel:gen_ai.conversation.id	conversation	semapv:ManualMappingCuration	otel:	984cd33	Claude	"Named there as ""session, thread""; ours is with a person and may span several runs."
 agents:session	session	skos:closeMatch	acp:SessionId	session	semapv:ManualMappingCuration	acp:	3a76634	Claude	"""A conversation session between a client and agent""; a client there may be a program."
 agents:session	session	skos:broadMatch	wd:Q932410	session	semapv:ManualMappingCuration	wd:	read 2026-12-24	Claude	Any temporary context for exchanging information.
-agents:transcript	transcript	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	mcp:	2026-07-28	Claude	
-agents:transcript	transcript	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	otel:	984cd33	Claude	
-agents:transcript	transcript	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	prov:	2013-04-30	Claude	
-agents:transcript	transcript	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	aio:	2026-07-22	Claude	
-agents:transcript	transcript	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	acp:	3a76634	Claude	
-agents:transcript	transcript	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	a2a:	bdd9c9e	Claude	
-agents:transcript	transcript	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	inspect:	72a6aa9	Claude	
-agents:transcript	transcript	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	wd:	read 2026-12-24	Claude	
+agents:transcript	transcript	skos:closeMatch	otel:gen_ai.input.messages	input messages	semapv:ManualMappingCuration	otel:	984cd33	Claude	"""The chat history provided to the model as an input"", in order. One call's input only; ours covers the whole run, the last reply included."
 agents:trace	trace	skos:broadMatch	otelspec:Trace	trace	semapv:ManualMappingCuration	otelspec:	0600e6c	Claude	A graph of spans for any software; ours records an agent run.
 agents:agent-tool	tool	skos:narrowMatch	mcp:Tool	tool	semapv:ManualMappingCuration	mcp:	2026-07-28	Claude	Only tools that an MCP server offers; ours also counts built-in and generated tools. Same three parts: name, description, input schema.
 agents:tool-surface	tool surface	skos:closeMatch	otel:gen_ai.tool.definitions	tool definitions	semapv:ManualMappingCuration	otel:	984cd33	Claude	The list sent; ours also counts deferred tools the agent can still load.
@@ -67,7 +60,7 @@ agents:tool-result	tool result	skos:narrowMatch	mcp:CallToolResult	tool result	s
 agents:tool-result	tool result	skos:closeMatch	otel:gen_ai.tool.call.result	tool call result	semapv:ManualMappingCuration	otel:	984cd33	Claude	What the tool returned; ours is what the model is told, which may be cut.
 agents:mcp	MCP	skos:exactMatch	wd:Q133436854	Model Context Protocol	semapv:ManualMappingCuration	wd:	read 2026-12-24	Claude	The same protocol.
 agents:mcp-server	MCP server	skos:exactMatch	wd:Q140654854	MCP server	semapv:ManualMappingCuration	wd:	read 2026-12-24	Claude	"Identifier adopted; its parent ""web service"" rejected, because a local stdio server is an MCP server and not a web service."
-agents:mcp-app	MCP App	skos:exactMatch	mcpapps:ui-resource	MCP App	semapv:ManualMappingCuration	mcpapps:	2026-01-26	Claude	The specification that defines the `ui://` resource.
+agents:mcp-app	MCP App	skos:closeMatch	mcpapps:ui-resource	UI resource	semapv:ManualMappingCuration	mcpapps:	2026-01-26	Claude	The resource that carries the view; ours is the view itself, once the host renders it.
 agents:skill	skill	skos:exactMatch	agentskills:skill	skill	semapv:ManualMappingCuration	agentskills:	83021e2	Claude	"""A directory containing, at minimum, a SKILL.md file""."
 agents:skill	skill	skos:relatedMatch	a2a:AgentSkill	agent skill	semapv:ManualMappingCuration	a2a:	bdd9c9e	Claude	False friend: there a skill is an ability an agent advertises, not a folder.
 agents:plugin	plugin	skos:broadMatch	wd:Q184148	plug-in	semapv:ManualMappingCuration	wd:	read 2026-12-24	Claude	Any software component that adds a feature; ours extends a harness.
@@ -96,7 +89,8 @@ agents:context-window	context window	skos:exactMatch	wd:Q125619872	context windo
 agents:model-prompt	prompt	skos:closeMatch	wd:Q117217619	AI prompt	semapv:ManualMappingCuration	wd:	read 2026-12-24	Claude	"""Instructions given to a language model""; ours is everything sent on one request."
 agents:model-prompt	prompt	skos:narrowMatch	otel:gen_ai.input.messages	input messages	semapv:ManualMappingCuration	otel:	984cd33	Claude	The chat history only; system instructions and tool definitions are separate there.
 agents:context-file	context file	skos:narrowMatch	wd:Q136229882	AGENTS.md	semapv:ManualMappingCuration	wd:	read 2026-12-24	Claude	One format of context file.
-agents:compaction	compaction	skos:closeMatch	otel:gen_ai.conversation.compacted	compacted conversation	semapv:ManualMappingCuration	otel:	984cd33	Claude	A flag that a compaction took place; ours is the event.
+agents:compaction	compaction	skos:closeMatch	acp:CompactionUpdate	context compaction	semapv:ManualMappingCuration	acp:	3a76634	Claude	"A context compaction with an ID, a status and a summary, as reported to a client. It does not say what is replaced or why; ours does."
+agents:compaction	compaction	skos:relatedMatch	otel:gen_ai.conversation.compacted	compacted conversation	semapv:ManualMappingCuration	otel:	984cd33	Claude	A flag that a compaction took place; it does not say what one is.
 agents:memory	memory	skos:closeMatch	otel:gen_ai.memory.store.id	memory store	semapv:ManualMappingCuration	otel:	984cd33	Claude	Names the store and its records without defining them; ours is what is kept.
 agents:steer	steer	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	mcp:	2026-07-28	Claude	
 agents:steer	steer	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	otel:	984cd33	Claude	

@@ -30,7 +30,7 @@ For every term, new or existing, in this order:
 - **Pin the version**, because sources change. OpenTelemetry's AI conventions are still marked "development".
 - **An adopted term keeps its plain sentence**, so that a reader needs no second page.
 - **Two readers.** One proposes the matches; a second, who has not seen them, does the same terms. Until then
-  the table says it is a first pass.
+  the table says it is a first pass. The agents terms have [had both](../domains/agents/second-reading.md).
 
 ### The match table
 

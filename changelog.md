@@ -2,6 +2,18 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-24 (second reading of the agents terms)
+
+**A second model read the 44 agents terms blind, and the 16 differences are settled** (branch
+`claude/project-thread-iesqfr`). Jonathan approved the run. Nothing breaking.
+
+- **new** `domains/agents/second-reading.md`: how far the two readers agreed, and the answer kept for each difference with its reason.
+- `domains/agents/matches.sssom.tsv`, `glossary.md`, `changelog.md`: three terms rematched and three categories changed.
+- `design/decisions.md`: **J44, proposed**: when an outside definition counts as the same, and how wide is too wide.
+- `design/reuse.md`: says the second reading is done.
+- Correction: the first pass matched `compaction` to a flag that does not say what a compaction is.
+- Not done: the test of old against new entries (J40).
+
 ## 2026-12-24 (things the 3D models show)
 
 **The names strata-threedee and strata-etch share** (branch `claude/project-thread-iesqfr`). Jonathan asked to put the word

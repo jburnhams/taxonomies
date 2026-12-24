@@ -6,6 +6,14 @@ named on each line (G1); Jonathan can reverse any of them.
 
 ## 2026-12-24
 
+Second, blind reading of the 44 kernel terms by another model, and the 16 differences settled
+([`second-reading.md`](./second-reading.md)). No label, ID, alias or definition changed, so nothing breaks for clients.
+
+- **rematch** `mcp-app` from adopted to narrowed, and `transcript` from nothing found to narrowed. `compaction` stays narrowed, on
+  the Agent Client Protocol's compaction instead of OpenTelemetry's flag. Now 5 adopted, 30 narrowed, 9 with nothing found.
+  Proposed by: Claude, from Gemini's reading.
+- **recategorise** `mcp-app` and `hook` as `program`, and `tool-surface` as `unsorted`. Proposed by: Claude, from Gemini's reading.
+
 **Parents recorded for definitions that already named one (T4).** No label, ID or alias changed and no term covers more or less than before, so nothing breaks for clients.
 
 - **redefine** (parent recorded) `retrieval` under `supply`, `blocking-monitor` under `second-model` and `content-bound-approval` under

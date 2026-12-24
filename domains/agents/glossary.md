@@ -486,11 +486,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-tool-surfaces.md](https://github.com/jburnhams/prompts/blob/a531474/agent-tool-surfaces.md)
 - **Near miss**: Keel's tool group: a named, reusable set used to grant tools; a run's tool surface may combine several.
 - **Kind**: thing
-- **Category**: information
+- **Category**: unsorted
 - **Relations**: has member `agent-tool`
 - **Status**: approved
 - **Warrant**: "tool surface" 143 in 67 files
-- **History**: 2026-11-26 added. 2026-12-24 category and typed relations added (J38, J39).
+- **History**: 2026-11-26 added. 2026-12-24 category and typed relations added (J38, J39). 2026-12-24 category changed to `unsorted` after a second reader: a set of tools is a collection, and no category covers one.
 
 ### artifact (`artifact`)
 
@@ -584,10 +584,10 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-interactive-views.md](https://github.com/jburnhams/prompts/blob/a531474/agent-interactive-views.md)
 - **Near miss**: A Claude Artifact: written by the model, not served by an MCP server.
 - **Kind**: thing
-- **Category**: information
+- **Category**: program
 - **Status**: approved
 - **Warrant**: mcp-apps/README.md; MCP App 7
-- **History**: 2026-11-26 added. 2026-12-24 category added (J38, J39).
+- **History**: 2026-11-26 added. 2026-12-24 category added (J38, J39). 2026-12-24 category changed to `program` after a second reader: the host runs the view, which sends it requests.
 
 ### skill (`skill`)
 
@@ -624,10 +624,10 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-permissions-approval.md](https://github.com/jburnhams/prompts/blob/a531474/agent-permissions-approval.md)
 - **Near miss**: Middleware in an SDK: code in the same process, set by the developer rather than the user.
 - **Kind**: thing
-- **Category**: plan
+- **Category**: program
 - **Status**: approved
 - **Warrant**: hook 120 in 44 files
-- **History**: 2026-11-26 added. 2026-12-24 category added (J38, J39).
+- **History**: 2026-11-26 added. 2026-12-24 category added (J38, J39). 2026-12-24 category changed to `program` after a second reader: what is configured is a command that runs.
 
 ### sub-agent (`sub-agent`)
 
