@@ -2,6 +2,17 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-24 (things the 3D models show)
+
+**The names strata-threedee and strata-etch share** (branch `claude/project-thread-iesqfr`). Jonathan asked to put the word
+lists first, so Etch, threedee and Flashtap can switch to them. Nothing breaking.
+
+- `domains/pictures/concepts.csv`: 51 new things (`922`-`972`), from the 112 that threedee's first models show and no picture
+  did: bench, table, fridge, bull, windmill and so on. They are things to draw as well as to model.
+- **new** `domains/pictures/wordlists/other-names.csv`: 30 words for a picture that is called something else (sledge: `sled`,
+  burger: `hamburger`, spanner: `wrench`). `tools/check_meanings.py` checks them, with a test.
+- `data/meanings/`: a meaning for each of the 51 (two readers, the same choice on 49), and a new Wikidata snapshot.
+
 ## 2026-12-24 (meanings of words, pictures and places)
 
 **Link the word lists, pictures and countries by meaning, and fix the glossary parent warnings** (branch

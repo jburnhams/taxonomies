@@ -53,6 +53,16 @@ def check_picture_places(table, pictures, places, currencies):
     return bad
 
 
+def check_other_names(table, pictures):
+    """The words that find a picture called something else. One that is already a picture's name would never be used."""
+    names = {n.lower() for r in pictures for n in (r["name"], r["heading"], r["plural"]) if n}
+    known = {r["name"] for r in pictures}
+    bad = [f"other name {r['word']}: there is no picture {r['picture_ref']!r}" for r in table if r["picture_ref"] not in known]
+    bad += [f"other name {r['word']}: is a picture's own name" for r in table if r["word"].lower() in names]
+    bad += [f"other name {w}: listed {n} times" for w, n in collections.Counter(r["word"] for r in table).items() if n > 1]
+    return bad
+
+
 def main():
     lists, data = ROOT / "domains" / "learning" / "wordlists", ROOT / "data"
     pictures = rows(ROOT / "domains" / "pictures" / "concepts.csv")
@@ -65,6 +75,7 @@ def main():
     bad += check_picture_places(rows(data / "meanings" / "picture-places.csv"), {r["id"]: r["heading"] for r in pictures},
                                 {p["id"] for p in rows(data / "places" / "places.csv")},
                                 {f["code"] for f in rows(data / "places" / "facts.csv") if f["fact"] == "currency"})
+    bad += check_other_names(rows(ROOT / "domains" / "pictures" / "wordlists" / "other-names.csv"), pictures)
     return bad
 
 

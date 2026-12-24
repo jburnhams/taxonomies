@@ -34,6 +34,14 @@ class Tables(unittest.TestCase):
         for problem in ("parent gone", "unknown meaning b", "word dog: not linked"):
             self.assertIn(problem, found)
 
+    def test_another_name_must_lead_to_a_picture_and_not_be_one(self):
+        pictures = [{"name": "sled", "heading": "sled", "plural": "sleds"}]
+        good = {"word": "sledge", "picture_ref": "sled"}
+        self.assertEqual(c.check_other_names([good], pictures), [])
+        bad = c.check_other_names([good, good, {"word": "Sleds", "picture_ref": "sleigh"}], pictures)
+        self.assertEqual(bad, ["other name Sleds: there is no picture 'sleigh'",
+                               "other name Sleds: is a picture's own name", "other name sledge: listed 2 times"])
+
     def test_the_committed_tables_hold_together(self):
         self.assertEqual(c.main(), [])
 

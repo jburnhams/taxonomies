@@ -1977,9 +1977,17 @@ oewn-01699819-n,noun,crocodile,large voracious aquatic reptile having a long sno
 oewn-01700799-s,adjective,dusty|dust-covered,covered with a layer of dust,all,,
 oewn-01702472-n,noun,dinosaur,any of numerous extinct terrestrial reptiles of the Mesozoic era,animal,oewn-01698322-n,Q430
 oewn-01702853-a,adjective,bare,lacking its natural or customary covering,all,,
+oewn-01703111-n,noun,ornithischian|ornithischian dinosaur,herbivorous dinosaur with a pelvis like that of a bird,animal,oewn-01702472-n,
 oewn-01703755-v,verb,spell|write,write or name the letters that comprise the conventionally accepted form of (a word or part of a word),creation,oewn-00995046-v,
+oewn-01704192-n,noun,armored dinosaur,dinosaurs having bony armour,animal,oewn-01703111-n,
+oewn-01704500-n,noun,stegosaur|stegosaurus|Stegosaur stenops,herbivorous ornithischian dinosaur with a row of bony plates along its back and a spiked tail probably used as a weapon,animal,oewn-01704192-n,Q14388
+oewn-01706210-n,noun,ceratopsian|horned dinosaur,any of several four-footed herbivorous dinosaurs with enormous beaked skulls; of the late Cretaceous in North America and Mongolia,animal,oewn-01703111-n,
+oewn-01706964-n,noun,triceratops,huge ceratopsian dinosaur having three horns and the neck heavily armored with a very solid frill,animal,oewn-01706210-n,Q14384
+oewn-01708575-n,noun,hadrosaur|hadrosaurus|duck-billed dinosaur,any of numerous large bipedal ornithischian dinosaurs having a horny duck-like bill and webbed feet; may have been partly aquatic,animal,oewn-01703111-n,Q14511
 oewn-01710747-n,noun,saurischian|saurischian dinosaur,herbivorous or carnivorous dinosaur having a three-pronged pelvis like that of a crocodile,animal,oewn-01702472-n,
 oewn-01711639-n,noun,sauropod|sauropod dinosaur,very large herbivorous dinosaur of the Jurassic and Cretaceous having a small head on a long neck and tail and five-toed limbs; largest known land animal,animal,oewn-01710747-n,Q14416
+oewn-01712125-n,noun,apatosaur|apatosaurus|brontosaur|brontosaurus|thunder lizard|Apatosaurus excelsus,huge quadrupedal herbivorous dinosaur common in North America in the late Jurassic,animal,oewn-01711639-n,Q14326
+oewn-01714649-n,noun,theropod|theropod dinosaur|bird-footed dinosaur,any of numerous carnivorous dinosaurs of the Triassic to Cretaceous with short forelimbs that walked or ran on strong hind legs,animal,oewn-01710747-n,
 oewn-01714713-s,adjective,complimentary|costless|free|gratis|gratuitous,costing nothing,all,,
 oewn-01715524-a,adjective,painful,causing physical or psychological pain,all,,Q140066480
 oewn-01715918-s,adjective,aching|achy,causing a dull and steady pain,all,,
@@ -1988,6 +1996,8 @@ oewn-01716563-v,verb,perform|execute|do,carry out or perform an action,creation,
 oewn-01717206-s,adjective,sensitive|sore|raw|tender,hurting,all,,
 oewn-01717826-a,adjective,painted,coated with paint,all,,
 oewn-01718067-v,verb,perform,give a performance (of something),creation,oewn-01622373-v,
+oewn-01719657-n,noun,maniraptor,advanced carnivorous theropod; regarded as surviving today as living birds,animal,oewn-01714649-n,
+oewn-01720108-n,noun,velociraptor,small active carnivore that probably fed on protoceratops; possibly related more closely to birds than to other dinosaurs,animal,oewn-01719657-n,Q14403
 oewn-01723161-v,verb,act|play|represent,play a role or part,creation,oewn-01622373-v,
 oewn-01728928-v,verb,play,play on an instrument,creation,oewn-01718067-v,
 oewn-01729333-n,noun,snake|serpent|ophidian,limbless scaly elongate reptile; some are venomous,animal,oewn-01664459-n,Q2102
@@ -2747,6 +2757,7 @@ oewn-02439767-n,noun,camel,cud-chewing mammal used as a draft or saddle animal i
 oewn-02439823-v,verb,join|fall in|get together,become part of; become a member of a group or organization,social,oewn-02372362-v,
 oewn-02440247-n,noun,llama,wild or domesticated South American cud-chewing animal related to camels but smaller and lacking a hump,animal,oewn-02397129-n,Q42569
 oewn-02440540-a,adjective,tired,depleted of strength or energy,all,,
+oewn-02440903-n,noun,alpaca|Lama pacos,domesticated llama with long silky fleece; believed to be a domesticated variety of the guanaco,animal,oewn-02440247-n,Q81564
 oewn-02441240-s,adjective,aweary|weary,physically and mentally fatigued,all,,
 oewn-02441664-n,noun,giraffe|camelopard|Giraffa camelopardalis,tallest living quadruped; having a spotted coat and small horns and very long neck and legs; of savannahs of tropical Africa,animal,oewn-02401652-n,
 oewn-02442263-s,adjective,exhausted|dog-tired|fagged|fatigued|played out|spent|washed-out|worn-out|worn out|gone,drained of energy or effectiveness; extremely tired; completely exhausted,all,,
@@ -3079,6 +3090,7 @@ oewn-02927500-n,noun,bus|autobus|coach|charabanc|double-decker|jitney|motorbus|m
 oewn-02931992-n,noun,button,a round fastener sewn to shirts and coats etc. to fit through buttonholes,artifact,oewn-03328648-n,Q160464
 oewn-02934150-n,noun,cab|hack|taxi|taxicab,a car driven by a person whose job is to take passengers where they want to go in exchange for money,artifact,oewn-02961779-n,Q82650
 oewn-02935784-n,noun,cabin,a small house built of wood; usually in a wooded area,artifact,oewn-03549540-n,
+oewn-02936496-n,noun,cabinet,a piece of furniture resembling a cupboard with doors and shelves and drawers; for storage or display,artifact,oewn-03410635-n,Q2741056
 oewn-02938825-a,adjective,American,of or relating to the United States of America or its people or language or culture,pert,,
 oewn-02939042-n,noun,cafe|coffeehouse|coffee shop|coffee bar,a small restaurant where drinks and snacks are sold,artifact,oewn-04088393-n,Q30022
 oewn-02940098-n,noun,cage|coop,an enclosure made or wire or metal bars in which birds or animals can be kept,artifact,oewn-03290823-n,Q129211
@@ -3120,6 +3132,7 @@ oewn-03018094-n,noun,chessman|chess piece,any of 16 white and 16 black pieces us
 oewn-03018359-n,noun,chest,box with a lid; used for storage; usually large and sturdy,artifact,oewn-02886585-n,Q366134
 oewn-03020724-n,noun,child's room,a bedroom for a child,artifact,oewn-02824762-n,
 oewn-03021082-n,noun,chimney,a vertical flue that provides a path through which smoke from a fire is carried away through the wall or roof of a building,artifact,oewn-03373724-n,Q170477
+oewn-03029196-n,noun,chopping board|cutting board,a wooden board where meats or vegetables can be cut,artifact,oewn-02859743-n,Q617239
 oewn-03029438-n,noun,chopstick,one of a pair of slender sticks used as oriental tableware to eat food with,artifact,oewn-04389081-n,Q81980
 oewn-03029569-n,noun,chordophone,"a stringed instrument of the group including harps, lutes, lyres, and zithers",artifact,oewn-04345614-n,
 oewn-03030309-n,noun,Christmas tree,an ornamented evergreen used as a Christmas decoration,artifact,oewn-03174056-n,
@@ -3141,6 +3154,7 @@ oewn-03055525-n,noun,clothing|article of clothing|vesture|wear|wearable|habilime
 oewn-03059403-n,noun,clutch bag|clutch,a woman's strapless purse that is carried in the hand,artifact,oewn-02777157-n,
 oewn-03061006-n,noun,coat,an outer garment that has sleeves and covers the body from shoulder down; worn outdoors,artifact,oewn-03869443-n,Q152574
 oewn-03062092-n,noun,coating|coat,a thin layer covering something,artifact,oewn-03127399-n,
+oewn-03067971-n,noun,coffee table|cocktail table,low table where magazines can be placed and coffee or cocktails are served,artifact,oewn-04386330-n,Q2407432
 oewn-03068762-n,noun,coffin|casket,box in which a corpse is buried or cremated,artifact,oewn-02886585-n,Q184418
 oewn-03072185-n,noun,collar|neckband,a band that fits around the neck and is usually folded over,artifact,oewn-02787241-n,Q497903
 oewn-03072490-n,noun,collar,a band of leather or rope that is placed around an animal's neck as a harness or to identify it,artifact,oewn-02787241-n,
@@ -3175,6 +3189,7 @@ oewn-03124441-n,noun,course,facility consisting of a circumscribed area of land 
 oewn-03125142-n,noun,court,a specially marked horizontal area within which a game is played,artifact,oewn-08588287-n,
 oewn-03127399-n,noun,covering,an artifact that covers something else (usually to protect or shelter or conceal it),artifact,oewn-00022119-n,
 oewn-03130521-n,noun,craft,a vehicle designed for navigation in or on water or air or through outer space,artifact,oewn-04531608-n,
+oewn-03132576-n,noun,crate,a rugged box (usually made of wood); used for shipping,artifact,oewn-02886585-n,Q605384
 oewn-03132899-n,noun,crayon|wax crayon,writing implement consisting of a colored stick of composition wax used for writing and drawing,artifact,oewn-04615925-n,Q69158
 oewn-03133170-n,noun,cream|ointment|emollient,toiletry consisting of any of various substances in the form of a thick liquid that have a soothing and moisturizing effect when applied to the skin,artifact,oewn-04454577-n,Q3006091
 oewn-03133774-n,noun,creation,an artifact that has been brought into existence by someone,artifact,oewn-00022119-n,
@@ -3219,8 +3234,11 @@ oewn-03187746-n,noun,device,an instrumentality invented for a particular purpose
 oewn-03192656-n,noun,diamond,a playing card in the minor suit that has one or more red rhombuses on it,artifact,oewn-03970276-n,Q513847
 oewn-03195713-n,noun,die|dice,a small cube with 1 to 6 spots on the six faces; used in gambling to generate random numbers,artifact,oewn-03149258-n,Q45089
 oewn-03201008-n,noun,digital computer,a computer that represents information by numerical (binary) digits,artifact,oewn-03086983-n,
+oewn-03204585-n,noun,dinghy|dory|rowboat,a small boat of shallow draft with cross thwarts for seats and rowlocks for oars with which it is propelled,artifact,oewn-04252125-n,
+oewn-03210879-n,noun,discharge pipe,a pipe through which fluids can be discharged,artifact,oewn-03950948-n,
 oewn-03211439-n,noun,disguise,any attire that modifies the appearance in order to conceal the wearer's identity,artifact,oewn-02759103-n,Q6497468
 oewn-03211629-n,noun,dish,a piece of dishware normally used as a container for holding or serving food,artifact,oewn-03138189-n|oewn-03099154-n,
+oewn-03212351-n,noun,dish rack,a rack for holding dishes as dishwater drains off of them,artifact,oewn-04044916-n,
 oewn-03214631-n,noun,diskette|floppy|floppy disk,a small plastic magnetic disk enclosed in a stiff envelope with a radial slit; used to store data or programs for a microcomputer,artifact,oewn-03712192-n,Q5293
 oewn-03215404-n,noun,dispenser,a container so designed that the contents can be used in prescribed amounts,artifact,oewn-03099154-n,
 oewn-03215838-n,noun,display|video display,an electronic device that represents information in visual form,artifact,oewn-03282682-n,
@@ -3247,6 +3265,7 @@ oewn-03254272-n,noun,drum|membranophone|tympan,a musical percussion instrument; 
 oewn-03254659-n,noun,drum|metal drum,"a cylindrical metal container, commonly used for shipping or storage of liquids",artifact,oewn-04538393-n,
 oewn-03256767-n,noun,drygoods|soft goods,textiles or clothing and related merchandise,artifact,oewn-03080712-n,
 oewn-03259733-n,noun,dumbbell,an exercising weight; two spheres connected by a short bar that serves as a handle,artifact,oewn-04578578-n,Q465453
+oewn-03260735-n,noun,Dumpster,a container designed to receive and transport and dump waste,artifact,oewn-03099154-n,
 oewn-03262580-n,noun,durables|durable goods|consumer durables,consumer goods that are not destroyed by use,artifact,oewn-03098030-n,
 oewn-03264208-n,noun,dwelling|home|domicile|abode|habitation|dwelling house,housing that someone is living in,artifact,oewn-03551520-n,
 oewn-03266479-n,noun,earphone|earpiece|headphone|phone,electro-acoustic transducer for converting electric signals into sounds; it is held over or inserted into the ear,artifact,oewn-03279472-n,Q186819
@@ -3298,15 +3317,19 @@ oewn-03349961-n,noun,firecracker|cracker|banger,firework consisting of a small e
 oewn-03350333-n,noun,fire engine|fire truck,any of various large trucks that carry firemen and equipment to the site of a fire,artifact,oewn-04497386-n,Q208281
 oewn-03350683-n,noun,fire extinguisher|extinguisher|asphyxiator,a manually operated device for extinguishing small fires,artifact,oewn-03187746-n,Q190672
 oewn-03351301-n,noun,fireplace|hearth|open fireplace,an open recess in a wall at the base of a chimney where a fire can be built,artifact,oewn-04069081-n,
+oewn-03351744-n,noun,fireplug|fire hydrant|plug,an upright hydrant for drawing water to use in fighting a fire,artifact,oewn-03556096-n,Q634299
 oewn-03353300-n,noun,firework|pyrotechnic,(usually plural) a device with an explosive that burns at a low rate and with colored flames; can be used to illuminate areas or send signals etc.,artifact,oewn-14877579-n,Q127933
+oewn-03354315-n,noun,first-aid kit,kit consisting of a set of bandages and medicines for giving first aid,artifact,oewn-03624605-n,Q815867
 oewn-03356825-n,noun,fishing rod|fishing pole,a rod of wood or steel or fiberglass that is used in fishing to extend the fishing line,artifact,oewn-04107268-n,Q37152
 oewn-03359459-n,noun,fixture,an object firmly fixed in place (especially in a household),artifact,oewn-00022119-n,
 oewn-03359749-n,noun,flag,emblem usually consisting of a rectangular piece of cloth of distinctive design,artifact,oewn-03287502-n,Q14660
 oewn-03363983-n,noun,flashlight|torch,a small portable battery-powered electric lamp,artifact,oewn-03277294-n,Q235783
 oewn-03366791-n,noun,flatware,tableware that is relatively flat and fashioned as a single piece,artifact,oewn-04389081-n,
+oewn-03369186-n,noun,float,something that floats on the surface of water,artifact,oewn-00022119-n,
 oewn-03370438-n,noun,floor|flooring,"the inside lower horizontal surface (as of a room, hallway, tent, or other structure)",artifact,oewn-03541528-n,
 oewn-03370837-n,noun,floor|level|storey|story,a structure consisting of a room or set of rooms at a single position along a vertical scale,artifact,oewn-04348764-n,Q831691
 oewn-03371669-n,noun,floor cover|floor covering,a covering for a floor,artifact,oewn-03127399-n,
+oewn-03371905-n,noun,floor lamp,a lamp that stands on the floor,artifact,oewn-03641940-n,
 oewn-03372987-n,noun,flower arrangement|floral arrangement,a decorative arrangement of flowers,artifact,oewn-07955013-n|oewn-03174056-n,
 oewn-03373724-n,noun,flue,a conduit to carry off smoke,artifact,oewn-03093470-n,
 oewn-03376875-n,noun,flute|transverse flute,a high-pitched woodwind instrument; a slender tube closed at one end with finger holes on one end and an opening near the closed end across which the breath is blown,artifact,oewn-04605909-n,Q11405
@@ -3323,12 +3346,14 @@ oewn-03396310-n,noun,frame,"a single one of a series of still transparent pictur
 oewn-03396616-n,noun,framework|frame,a structure supporting or containing something,artifact,oewn-04368182-n,
 oewn-03398178-n,noun,free-reed instrument,a wind instrument with a free reed,artifact,oewn-04594218-n,
 oewn-03402368-n,noun,frill|flounce|ruffle|furbelow,a strip of pleated material used as a decoration or a trim,artifact,oewn-02684372-n,Q7377926
+oewn-03405146-n,noun,frying pan|frypan|skillet,a pan used for frying foods,artifact,oewn-03886228-n,Q127666
 oewn-03410175-n,noun,furnishing,(usually plural) the instrumentalities (furniture and appliances and other movable accessories including curtains and rugs) that make a home (or other area) livable,artifact,oewn-03580409-n,
 oewn-03410635-n,noun,furniture|piece of furniture|article of furniture,furnishings that make a room or other area ready for occupancy,artifact,oewn-03410175-n,Q14745
 oewn-03418738-n,noun,game,the game equipment needed in order to play a particular game,artifact,oewn-03419072-n,
 oewn-03419072-n,noun,game equipment,equipment or apparatus used in playing a game,artifact,oewn-03298959-n,
 oewn-03421239-n,noun,gap|crack,a narrow opening,artifact,oewn-03854249-n,
 oewn-03421399-n,noun,garage,an outbuilding (or part of a building) for housing automobiles,artifact,oewn-03864800-n,Q22733
+oewn-03421952-n,noun,garbage truck|dustcart,a truck for collecting domestic refuse,artifact,oewn-04497386-n,Q20463
 oewn-03422659-n,noun,garden,a yard or lawn adjoining a house,artifact,oewn-04618236-n,
 oewn-03423924-n,noun,garment,an article of clothing,artifact,oewn-03055525-n,
 oewn-03432206-n,noun,gate,a movable barrier in a fence or wall,artifact,oewn-03801102-n,Q53060
@@ -3381,6 +3406,7 @@ oewn-03549540-n,noun,house,a dwelling that serves as living quarters for one or 
 oewn-03551520-n,noun,housing|lodging|living accommodations,structures collectively in which people are housed,artifact,oewn-04348764-n,
 oewn-03552234-n,noun,hovel|hut|hutch|shack|shanty,small crude shelter used as a dwelling,artifact,oewn-04198638-n,Q6502413
 oewn-03555469-n,noun,hutch,a cage (usually made of wood and wire mesh) for small animals,artifact,oewn-02940098-n,
+oewn-03556096-n,noun,hydrant,a discharge pipe with a valve and spout at which water may be drawn from the mains of waterworks,artifact,oewn-03210879-n,
 oewn-03563584-n,noun,ice skate,skate consisting of a boot with a steel blade fitted to the sole,artifact,oewn-04232791-n,Q108640
 oewn-03569147-n,noun,implement,instrumentation (a piece of equipment or tool) used to effect an end,artifact,oewn-03580409-n,
 oewn-03571509-n,noun,inclined plane,a simple machine for elevating objects; consists of plane surface that makes an acute angle with the horizontal,artifact,oewn-03706297-n,
@@ -3418,6 +3444,7 @@ oewn-03623428-n,noun,king,one of the four playing cards in a deck bearing the pi
 oewn-03624605-n,noun,kit|outfit,gear consisting of a set of articles or tools for a specified purpose,artifact,oewn-03435869-n,
 oewn-03625099-n,noun,kitchen,a room equipped for preparing meals,artifact,oewn-04112987-n,Q43164
 oewn-03625261-n,noun,kitchen appliance,a home appliance used in preparing food,artifact,oewn-03533443-n,
+oewn-03626098-n,noun,kitchen sink,a sink in a kitchen,artifact,oewn-04230655-n,
 oewn-03626258-n,noun,kitchen utensil,a utensil used in preparing food,artifact,oewn-04523967-n,
 oewn-03626682-n,noun,kite,plaything consisting of a light frame covered with tissue paper; flown in wind at end of a string,artifact,oewn-03971038-n,Q42861
 oewn-03628765-n,noun,knife,edge tool used as a cutting instrument; has a pointed blade with a sharp edge and a handle,artifact,oewn-03269943-n,Q32489
@@ -3498,6 +3525,7 @@ oewn-03762667-n,noun,metro|tube|underground|subway system|subway,an electric rai
 oewn-03765483-n,noun,microphone|mike|mic,device for converting sound waves into electrical energy,artifact,oewn-03279472-n,Q46384
 oewn-03766206-n,noun,microscope,magnifier of the image of small objects,artifact,oewn-03714745-n,Q196538
 oewn-03769811-n,noun,military vehicle,vehicle used by the armed forces,artifact,oewn-04531608-n,
+oewn-03771096-n,noun,mill|grinder|milling machinery,machinery that processes materials by grinding or crushing,artifact,oewn-03706974-n,
 oewn-03775416-n,noun,minibus,a light bus (4 to 10 passengers),artifact,oewn-02927500-n,Q946479
 oewn-03778568-n,noun,mirror,polished surface that forms images by reflecting light,artifact,oewn-04076388-n,Q35197
 oewn-03781824-n,noun,mobile,sculpture suspended in midair whose delicately balanced parts can be set in motion by air currents,artifact,oewn-04164381-n,
@@ -3559,6 +3587,7 @@ oewn-03886228-n,noun,pan|cooking pan,cooking utensil consisting of a wide metal 
 oewn-03887755-n,noun,panel,sheet that forms a distinct (usually flat and rectangular) section or component of something,artifact,oewn-04195686-n,
 oewn-03892459-n,noun,paper clip|paperclip|gem clip,a wire or plastic clip for holding sheets of paper together,artifact,oewn-03047943-n,Q8353
 oewn-03892882-n,noun,paper fastener,a fastener for holding a sheet of paper in place,artifact,oewn-03328648-n,
+oewn-03893394-n,noun,paper towel,a disposable towel made of absorbent paper,artifact,oewn-04466597-n,Q1151042
 oewn-03893954-n,noun,parachute|chute,rescue equipment consisting of a device that fills with air and retards your fall,artifact,oewn-04084846-n,Q482816
 oewn-03898588-n,noun,part|portion,something less than the whole of a human artifact,artifact,oewn-00002684-n,
 oewn-03900076-n,noun,partition|divider,a vertical structure that divides or separates (as a wall divides one room from another),artifact,oewn-04348764-n,
@@ -3587,6 +3616,7 @@ oewn-03934354-n,noun,piano|pianoforte|forte-piano,a keyboard instrument that is 
 oewn-03935440-n,noun,pick|pickax|pickaxe,a heavy iron tool with a wooden handle and a curved head that is pointed on both ends,artifact,oewn-03269943-n,Q232254
 oewn-03936868-n,noun,pickup|pickup truck,a light truck with an open body and low sides and a tailboard,artifact,oewn-04497386-n,Q215601
 oewn-03937282-n,noun,picture|image|icon|ikon,a visual representation (of an object or scene or person or abstraction) produced on a surface,artifact,oewn-04083958-n,Q478798
+oewn-03938003-n,noun,picture frame,a framework in which a picture is mounted,artifact,oewn-03396616-n,
 oewn-03938441-n,noun,piece,a separate part of a whole,artifact,oewn-03898588-n,
 oewn-03938946-n,noun,piece of cloth|piece of material,a separate part consisting of fabric,artifact,oewn-03938441-n|oewn-03314753-n,
 oewn-03942844-n,noun,pill|lozenge|tablet|tab,a dose of medicine in the form of a small pellet,artifact,oewn-03229941-n,Q206077
@@ -3637,10 +3667,12 @@ oewn-04034791-n,noun,puzzle,a game that tests your ingenuity,artifact,oewn-03418
 oewn-04042312-n,noun,quiver,case for holding arrows,artifact,oewn-02978156-n,Q222560
 oewn-04043919-n,noun,racer|race car|racing car,a fast car that competes in races,artifact,oewn-02961779-n,Q673687
 oewn-04044101-n,noun,racetrack|racecourse|raceway|track,a course over which races are run,artifact,oewn-03124441-n,Q1777138
+oewn-04044916-n,noun,rack|stand,a support for displaying or holding various articles,artifact,oewn-04366676-n,
 oewn-04045857-n,noun,racket|racquet,a sports implement (usually consisting of a handle and an oval frame with a tightly interlaced network of strings) used to strike a ball (or shuttlecock) in various games,artifact,oewn-04292760-n,Q240502
 oewn-04049438-n,noun,radiogram|radiograph|shadowgraph|skiagraph|skiagram,a photographic image produced on a radiosensitive surface by radiation other than visible light (especially by X-rays or gamma rays),artifact,oewn-03931348-n,
 oewn-04050813-n,noun,radio receiver|receiving set|radio set|radio|tuner|wireless,an electronic receiver that detects and demodulates and amplifies transmitted signals,artifact,oewn-04067759-n,
 oewn-04051578-n,noun,radiotelephone|radiophone|wireless telephone,a telephone that communicates by radio waves rather than along cables,artifact,oewn-04408223-n,
+oewn-04052477-n,noun,raft,a flat float (usually made of logs or planks) that can be used for transport or as a platform for swimmers,artifact,oewn-03369186-n,Q200433
 oewn-04053903-n,noun,rail,short for railway,artifact,oewn-04055680-n,
 oewn-04054513-n,noun,railing|rail,a barrier consisting of a horizontal bar and supports,artifact,oewn-02799782-n,
 oewn-04055187-n,noun,railroad track|railroad|railway,a line of track providing a runway for wheels,artifact,oewn-04471218-n,
@@ -3660,6 +3692,7 @@ oewn-04079305-n,noun,regulator,"any of various controls or devices for regulatin
 oewn-04082075-n,noun,remote control|remote,a device that can be used to control a machine or apparatus from a distance,artifact,oewn-03187746-n,Q185091
 oewn-04083958-n,noun,representation,a creation that is a visual or tangible rendering of someone or something,artifact,oewn-03133774-n,
 oewn-04084846-n,noun,rescue equipment,equipment used to rescue passengers in case of emergency,artifact,oewn-03298959-n,
+oewn-04085686-n,noun,reservoir,tank used for collecting and storing a liquid (as water or oil),artifact,oewn-04395830-n,
 oewn-04088393-n,noun,restaurant|eating house|eating place|eatery,a building where people go to eat,artifact,oewn-02916498-n,Q11707
 oewn-04088956-n,noun,restraint|constraint,a device that retards something's motion,artifact,oewn-03187746-n,
 oewn-04090761-n,noun,retort,a vessel where substances are distilled or decomposed by heat,artifact,oewn-04538393-n,
@@ -3681,6 +3714,7 @@ oewn-04115362-n,noun,rope,a strong line,artifact,oewn-03676175-n,Q31029
 oewn-04116429-n,noun,rosary|prayer beads,a string of beads used in counting prayers (especially by Catholics),artifact,oewn-02818735-n,Q132539
 oewn-04116993-n,noun,rosette,an ornament or pattern resembling a rose that is worn as a badge of office or as recognition of having won an honor,artifact,oewn-02684372-n,Q7322255
 oewn-04118049-n,noun,rotating mechanism,a mechanism that rotates,artifact,oewn-03743963-n,
+oewn-04122550-n,noun,rowing boat,a rowboat,artifact,oewn-03204585-n,Q1195684
 oewn-04123606-n,noun,rubber eraser|rubber|pencil eraser,an eraser made of rubber (or of a synthetic material with properties similar to rubber); commonly mounted at one end of a pencil,artifact,oewn-03299762-n,
 oewn-04125115-n,noun,rug|carpet|carpeting,floor covering consisting of a piece of thick heavy fabric (usually with nap or pile),artifact,oewn-03371669-n|oewn-03410175-n,Q163446
 oewn-04125729-n,noun,ruin,a ruined building,artifact,oewn-02916498-n,Q109607
@@ -3696,6 +3730,7 @@ oewn-04135920-n,noun,sailing vessel|sailing ship,a vessel that is powered by the
 oewn-04140872-n,noun,sandal,a shoe consisting of a sole fastened by straps to the foot,artifact,oewn-04206070-n,Q131704
 oewn-04143244-n,noun,sari|saree,a dress worn primarily by Hindu women; consists of several yards of light material that is draped around the body,artifact,oewn-03241438-n,Q172827
 oewn-04144527-n,noun,satellite|artificial satellite|orbiter,man-made equipment that orbits around the earth or the moon,artifact,oewn-03298959-n,Q26540
+oewn-04146060-n,noun,saucepan,a deep pan with a handle; used for stewing or boiling,artifact,oewn-03886228-n,
 oewn-04147147-n,noun,saw,hand tool having a toothed blade for cutting,artifact,oewn-03494245-n,
 oewn-04148141-n,noun,sax|saxophone,a single-reed woodwind with a conical bore,artifact,oewn-04229922-n,Q9798
 oewn-04149040-n,noun,scale|weighing machine,a measuring instrument for weighing; shows amount of mass,artifact,oewn-03739416-n,
@@ -3729,6 +3764,7 @@ oewn-04206070-n,noun,shoe,footwear shaped to fit the foot (below the ankle) with
 oewn-04209460-n,noun,shop|store,a mercantile establishment for the retail sale of goods or services,artifact,oewn-03753653-n,
 oewn-04210932-n,noun,shopping,the commodities purchased from stores,artifact,oewn-03080712-n,
 oewn-04211127-n,noun,shopping bag,a bag made of plastic or strong paper (often with handles); used to transport goods after shopping,artifact,oewn-02776042-n,Q1778351
+oewn-04211284-n,noun,shopping basket,a handbasket used to carry goods while shopping,artifact,oewn-02805104-n,Q1308084
 oewn-04211393-n,noun,shopping cart,a handcart that holds groceries or other goods while shopping,artifact,oewn-03489166-n,Q796894
 oewn-04212364-n,noun,short pants|shorts|trunks,(used in the plural) trousers that end at or above the knee,artifact,oewn-04496264-n,
 oewn-04215277-n,noun,shovel,a hand tool for lifting loose material; consists of a curved container or scoop and a handle,artifact,oewn-03494245-n,Q7220961
@@ -3794,6 +3830,7 @@ oewn-04340267-n,noun,strap,an elongated leather strip (or a strip of similar mat
 oewn-04341370-n,noun,straw|drinking straw,a thin paper or plastic tube used to suck liquids into the mouth,artifact,oewn-04500800-n,Q189211
 oewn-04341737-n,noun,street,a thoroughfare (usually including sidewalks) that is lined with buildings,artifact,oewn-04433753-n,Q79007
 oewn-04342573-n,noun,streetcar|tram|tramcar|trolley|trolley car,a wheeled vehicle that runs on rails and is propelled by electricity,artifact,oewn-04177098-n,Q3407658
+oewn-04343024-n,noun,streetlight|street lamp,a lamp supported on a lamppost; for illuminating a street,artifact,oewn-03641539-n,Q503958
 oewn-04345112-n,noun,string|twine,a lightweight cord,artifact,oewn-03110761-n,
 oewn-04345281-n,noun,string,"a tightly stretched cord of wire or gut, as a part of an instrument or a tennis racket",artifact,oewn-03110761-n,Q326426
 oewn-04345456-n,noun,string,"a collection of things threaded on a single strand, or as if threaded on a single strand",artifact,oewn-07968050-n,
@@ -3823,6 +3860,7 @@ oewn-04383963-n,noun,syringe,a medical instrument used to inject or withdraw flu
 oewn-04384144-n,noun,system,instrumentality that combines interrelated interacting artifacts designed to work as a coherent entity,artifact,oewn-03580409-n,
 oewn-04385210-n,noun,tab,a short strip of material attached to or projecting from something in order to facilitate opening or identifying or handling it,artifact,oewn-04346369-n,
 oewn-04386330-n,noun,table,a piece of furniture having a smooth flat top that is usually supported by one or more vertical legs,artifact,oewn-03410635-n,Q14748
+oewn-04387620-n,noun,table lamp,a lamp that sits on a table,artifact,oewn-03641940-n,Q36641511
 oewn-04389081-n,noun,tableware,articles for use at the table (dishes and silverware and glassware),artifact,oewn-04558126-n,
 oewn-04390217-n,noun,tack,a short nail with a sharp point and a large head,artifact,oewn-03810284-n,
 oewn-04395830-n,noun,tank|storage tank,a large (usually metallic) vessel for holding gases or liquids,artifact,oewn-04538393-n,Q1047832
@@ -3922,6 +3960,7 @@ oewn-04562986-n,noun,wastepaper basket|waste-paper basket|wastebasket|waste bask
 oewn-04563183-n,noun,watch|ticker,a small portable timepiece,artifact,oewn-04445087-n,Q178794
 oewn-04566737-n,noun,water faucet|water tap|tap|hydrant,a faucet for drawing water from a pipe or cask,artifact,oewn-03330033-n|oewn-03975617-n,
 oewn-04568834-n,noun,water pistol|water gun|squirt gun|squirter,plaything consisting of a toy pistol that squirts water,artifact,oewn-03971038-n,Q842870
+oewn-04570221-n,noun,water tower,a large reservoir for water,artifact,oewn-04085686-n,Q274153
 oewn-04571984-n,noun,way,any artifact consisting of a road or path affording passage from one place to another,artifact,oewn-00022119-n,
 oewn-04572661-n,noun,weapon|arm|weapon system,any instrument or instrumentality used in fighting or hunting,artifact,oewn-03579967-n,
 oewn-04573543-n,noun,weaponry|arms|implements of war|weapons system|munition,weapons considered collectively,artifact,oewn-03580409-n,
@@ -3937,6 +3976,7 @@ oewn-04587779-n,noun,white goods,large electrical home appliances (refrigerators
 oewn-04591493-n,noun,wig,hairpiece covering the head and made of real or synthetic hair,artifact,oewn-03481206-n,Q105507
 oewn-04593511-n,noun,wind chime|wind bell,a decorative arrangement of pieces of metal or glass or pottery that hang together loosely so the wind can cause them to tinkle,artifact,oewn-03174056-n,
 oewn-04594218-n,noun,wind instrument|wind,a musical instrument in which the sound is produced by an enclosed column of air that is moved by bellows or the human breath,artifact,oewn-03806455-n,
+oewn-04594862-n,noun,windmill,a mill that is powered by the wind,artifact,oewn-03771096-n,Q38720
 oewn-04594951-n,noun,window,a framework of wood or metal that contains a glass windowpane and is built into a wall or roof to admit light or air,artifact,oewn-03396616-n,Q35473
 oewn-04599402-n,noun,wineglass,a glass that has a stem and in which wine is served,artifact,oewn-03443167-n,Q1531435
 oewn-04600068-n,noun,wing,one of the horizontal airfoils on either side of the fuselage of an airplane,artifact,oewn-02691302-n,Q20078304
@@ -4500,6 +4540,7 @@ oewn-06804229-n,noun,signal|signaling|sign|signalling,any nonverbal action or ge
 oewn-06806088-n,noun,sign,a public display of a message,communication,oewn-00033319-n,
 oewn-06806283-n,noun,poster|posting|placard|notice|bill|card,a sign posted in a public place as an advertisement,communication,oewn-06806088-n,Q429785
 oewn-06806967-n,noun,street sign,a sign visible from the street,communication,oewn-06806088-n,
+oewn-06807231-n,noun,signpost|guidepost,a post bearing a sign that gives directions or shows the way,communication,oewn-06806088-n,
 oewn-06808603-n,noun,token|item,an individual instance of a type of symbol,communication,oewn-06819327-n,
 oewn-06808977-n,noun,postage|postage stamp|stamp,a small adhesive token stuck on a letter or package to indicate that postal fees have been paid,communication,oewn-06808603-n,Q37930
 oewn-06809364-n,noun,animal communication,communication between animals (of the same species),communication,oewn-06804229-n,
@@ -4866,6 +4907,7 @@ oewn-07645597-n,noun,birthday cake,decorated cake served at a birthday party,foo
 oewn-07646632-n,noun,cupcake,small cake baked in a muffin tin,food,oewn-07644479-n,Q816851
 oewn-07650764-n,noun,cookie|cooky|biscuit,any of various small flat sweet cakes,food,oewn-07644479-n,
 oewn-07654048-n,noun,fortune cookie,thin folded wafer containing a maxim on a slip of paper,food,oewn-07650764-n,Q782794
+oewn-07654183-n,noun,gingerbread man,gingerbread cut in the shape of a person,food,oewn-07650764-n,Q2984665
 oewn-07654285-n,noun,friedcake,small cake in the form of a ring or twist or ball or strip fried in deep fat,food,oewn-07644479-n,
 oewn-07654678-n,noun,doughnut|donut|sinker,a small ring-shaped friedcake,food,oewn-07654285-n,Q192783
 oewn-07655812-n,noun,pancake|battercake|flannel cake|flannel-cake|flapcake|flapjack|griddlecake|hotcake|hot cake,a flat cake of thin batter fried on both sides on a griddle,food,oewn-07644479-n,
@@ -4879,6 +4921,7 @@ oewn-07663340-n,noun,turkey,flesh of large domesticated fowl usually roasted,foo
 oewn-07665463-n,noun,meat,the flesh of animals (including fishes and birds and snails) used as food,food,oewn-07571428-n,Q10990
 oewn-07669003-n,noun,cut|cut of meat,a piece of meat that has been cut from an animal carcass,food,oewn-07665463-n,Q139960435
 oewn-07671114-n,noun,leg,the limb of an animal used for food,food,oewn-07669003-n,
+oewn-07673512-n,noun,steak,a slice of meat cut from the fleshy part of an animal or large fish,food,oewn-07669003-n,Q213062
 oewn-07682896-n,noun,lamb,the flesh of a young domestic sheep eaten as food,food,oewn-07665463-n,Q643419
 oewn-07684647-n,noun,cut of pork,cut of meat from a hog or pig,food,oewn-07669003-n,
 oewn-07685636-n,noun,ham|jambon|gammon,meat cut from the thigh of a hog (usually smoked),food,oewn-07684647-n,Q170486
@@ -4924,6 +4967,8 @@ oewn-07736360-n,noun,sweet pepper,large mild crisp thick-walled capsicum peppers
 oewn-07736620-n,noun,bell pepper,large bell-shaped sweet pepper in green or red or yellow or orange or black varieties,food,oewn-07736360-n,
 oewn-07737070-n,noun,hot pepper,any of various pungent capsicum fruits,food,oewn-07736187-n,
 oewn-07737962-n,noun,onion,an aromatic flavorful vegetable,food,oewn-07723196-n,Q3406628
+oewn-07739075-n,noun,salad green|salad greens,greens suitable for eating uncooked as in salads,food,oewn-07725078-n,
+oewn-07739304-n,noun,lettuce,leaves of any of various plants of Lactuca sativa,food,oewn-07739075-n,
 oewn-07740688-n,noun,bean|edible bean,any of various edible seeds of plants of the family Leguminosae used for food,food,oewn-07724543-n,Q379813
 oewn-07741352-n,noun,pea,seed of a pea plant used for food,food,oewn-07724543-n,Q29472543
 oewn-07747928-n,noun,corn|edible corn,ears of corn that can be prepared and served for human food,food,oewn-07818393-n,Q25618328
@@ -4972,6 +5017,8 @@ oewn-07829083-n,noun,salt|table salt|common salt,white crystalline form of espec
 oewn-07830901-n,noun,ginger|gingerroot,pungent rhizome of the common ginger plant; used fresh as a seasoning especially in Asian cookery,food,oewn-07825344-n,Q15046077
 oewn-07831564-n,noun,pepper|peppercorn,pungent seasoning from the berry of the common pepper plant of East India; use whole or ground,food,oewn-07825344-n,
 oewn-07834253-n,noun,garlic|ail,aromatic bulb used as seasoning,food,oewn-07825344-n,Q21546392
+oewn-07835456-n,noun,mustard|table mustard,pungent powder or paste prepared from ground mustard seeds,food,oewn-07826883-n,Q131748
+oewn-07838173-n,noun,catsup|ketchup|cetchup|tomato ketchup,thick spicy sauce made from tomatoes,food,oewn-07826883-n,Q178143
 oewn-07840964-n,noun,pickle,vegetables (especially cucumbers) preserved in brine or vinegar,food,oewn-07598006-n,Q1503784
 oewn-07845388-n,noun,sauce,flavorful relish or dressing or topping served as an accompaniment to food,food,oewn-07826883-n,Q178359
 oewn-07856780-n,noun,egg|eggs,oval reproductive body of a fowl (especially a hen) used as food,food,oewn-07581905-n,Q93189

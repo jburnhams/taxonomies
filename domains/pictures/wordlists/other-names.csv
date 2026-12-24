@@ -1,0 +1,31 @@
+id,word,picture_ref,status
+aubergine,aubergine,eggplant,candidate
+baguette,baguette,baguette bread,candidate
+bedside-lamp,bedside lamp,table lamp,candidate
+bun,bun,bread roll,candidate
+burger,burger,hamburger,candidate
+carpet,carpet,rug,candidate
+cog,cog,gear,candidate
+cupboard,cupboard,cabinet,candidate
+cutting-board,cutting board,chopping board,candidate
+dumpster,dumpster,skip,candidate
+electric-wheelchair,electric wheelchair,motorized wheelchair,candidate
+garbage-truck,garbage truck,bin lorry,candidate
+gingerbread-person,gingerbread person,gingerbread man,candidate
+lamp-post,lamp post,street light,candidate
+motor-car,motor car,automobile,candidate
+paper-towel,paper towel,kitchen roll,candidate
+refrigerator,refrigerator,fridge,candidate
+rowboat,rowboat,rowing boat,candidate
+rubbish-truck,rubbish truck,bin lorry,candidate
+shrub,shrub,bush,candidate
+sink,sink,kitchen sink,candidate
+sledge,sledge,sled,candidate
+spanner,spanner,wrench,candidate
+standard-lamp,standard lamp,floor lamp,candidate
+steam-train,steam train,locomotive,candidate
+store,store,shop,candidate
+stove,stove,cooker,candidate
+streetlight,streetlight,street light,candidate
+tyrannosaurus,tyrannosaurus,t-rex,candidate
+wheelchair,wheelchair,manual wheelchair,candidate

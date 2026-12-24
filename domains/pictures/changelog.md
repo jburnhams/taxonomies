@@ -1,5 +1,13 @@
 # Pictures taxonomy: changelog
 
+## 2026-12-24 (things with a 3D model)
+
+**51 concepts added (`922`-`972`) and a list of other names** (branch `claude/project-thread-iesqfr`). **add**, nothing breaking.
+They are what strata-threedee's first 112 models show and the catalogue lacked; none has a picture yet. Subject groups were
+given by one model, with no round. A kind that differs only in form (oval rug, long table) is threedee's own variant and has
+no row. [`wordlists/other-names.csv`](./wordlists/other-names.csv) (**new**) holds everyday words for a concept under another
+name; the `aliases` column stays an emoji's search keywords, which do not name it. Proposed by: Claude.
+
 ## 2026-12-24 (link)
 
 **`link` is a loop of a chain, not a ring** (T4): `ring` here is the jewellery worn on a finger. **redefine** (clarified), nothing breaking. Proposed by: Claude. Approved by: Claude (J8).

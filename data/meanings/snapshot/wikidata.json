@@ -977,14 +977,39 @@
 "names": "dino|dino|dinosaur|dinosaur|dinosaurs|dinosaurs"
 },
 {
+"synset": "01704500-n",
+"item": "Q14388",
+"names": "Stegosaurus|Stegosaurus"
+},
+{
+"synset": "01706964-n",
+"item": "Q14384",
+"names": "Three horns|Three horns dinosaur|Triceratops|Triceratops|Triceratopses"
+},
+{
+"synset": "01708575-n",
+"item": "Q14511",
+"names": "Hadrosaurus|Hadrosaurus"
+},
+{
 "synset": "01711639-n",
 "item": "Q14416",
 "names": "Sauropod|Sauropoda|Sauropoda|Sauropods|sauropoda"
 },
 {
+"synset": "01712125-n",
+"item": "Q14326",
+"names": "Apatosaurus|Apatosaurus|Atlantosaurus"
+},
+{
 "synset": "01715524-a",
 "item": "Q140066480",
 "names": "painful"
+},
+{
+"synset": "01720108-n",
+"item": "Q14403",
+"names": "Raptor|Velociraptor|Velociraptor|Velociraptors"
 },
 {
 "synset": "01729333-n",
@@ -1595,6 +1620,11 @@
 "synset": "02440247-n",
 "item": "Q42569",
 "names": "Domestic llama|Domesticated llama|Lama glama|Llama|llama|llama"
+},
+{
+"synset": "02440903-n",
+"item": "Q81564",
+"names": "alpaca|alpaca"
 },
 {
 "synset": "02441664-n",
@@ -2237,6 +2267,11 @@
 "names": "log home|log house|log house"
 },
 {
+"synset": "02936496-n",
+"item": "Q2741056",
+"names": "cabinet|cabinetry"
+},
+{
 "synset": "02939042-n",
 "item": "Q30022",
 "names": "cafe|café|café"
@@ -2352,6 +2387,11 @@
 "names": "chimney|chimney|chimney stack|chimneystack|smokestack"
 },
 {
+"synset": "03029196-n",
+"item": "Q617239",
+"names": "chopping board|cutting board|cutting mat"
+},
+{
 "synset": "03029438-n",
 "item": "Q81980",
 "names": "chopstick|chopsticks"
@@ -2410,6 +2450,11 @@
 "synset": "03061006-n",
 "item": "Q152574",
 "names": "coat"
+},
+{
+"synset": "03067971-n",
+"item": "Q2407432",
+"names": "cocktail table|coffee table"
 },
 {
 "synset": "03068762-n",
@@ -2485,6 +2530,11 @@
 "synset": "03121181-n",
 "item": "Q599007",
 "names": "counter|countertop|kitchen island|show table|work table|worktop"
+},
+{
+"synset": "03132576-n",
+"item": "Q605384",
+"names": "crate"
 },
 {
 "synset": "03132899-n",
@@ -2822,9 +2872,19 @@
 "names": "hearth"
 },
 {
+"synset": "03351744-n",
+"item": "Q634299",
+"names": "fire hydrant|fire plug|fire pump|firecock|fireplug|hydrant|hydrant riser|johnny pump"
+},
+{
 "synset": "03353300-n",
 "item": "Q127933",
 "names": "Fireworks & Firecrackers|firework|fireworks"
+},
+{
+"synset": "03354315-n",
+"item": "Q815867",
+"names": "first aid box|first aid kit|medicine kit"
 },
 {
 "synset": "03356825-n",
@@ -2845,6 +2905,11 @@
 "synset": "03370837-n",
 "item": "Q831691",
 "names": "floor|floor|floors|level|level|levels|storey|storey|storeys|storeys|stories|story"
+},
+{
+"synset": "03371905-n",
+"item": "Q1138737",
+"names": "lamp|lamps|light source"
 },
 {
 "synset": "03376875-n",
@@ -2882,6 +2947,11 @@
 "names": "Ruffle|Ruffle"
 },
 {
+"synset": "03405146-n",
+"item": "Q127666",
+"names": "frying pan|frying pan|frypan|skillet"
+},
+{
 "synset": "03410635-n",
 "item": "Q14745",
 "names": "furniture|furniture"
@@ -2890,6 +2960,11 @@
 "synset": "03421399-n",
 "item": "Q22733",
 "names": "car hole|car porch|garage|garage"
+},
+{
+"synset": "03421952-n",
+"item": "Q20463",
+"names": "bin van|bin wagon|dustbin lorry|dustcart|garbage truck|garbage truck|refuse collection vehicle|rubbish truck|trash truck|waste collection vehicle"
 },
 {
 "synset": "03432206-n",
@@ -3532,6 +3607,11 @@
 "names": "paper clip|paper clip|paper clips|paperclip"
 },
 {
+"synset": "03893394-n",
+"item": "Q1151042",
+"names": "Kitchen Towels|kitchen paper|kitchen roll|kitchen roll|kitchen towel|kitchen towel|paper towel|poly roll"
+},
+{
 "synset": "03893954-n",
 "item": "Q482816",
 "names": "Parachutes|chute|parachute"
@@ -3732,6 +3812,11 @@
 "names": "radio reception"
 },
 {
+"synset": "04052477-n",
+"item": "Q200433",
+"names": "raft|raft"
+},
+{
 "synset": "04054513-n",
 "item": "Q3487546",
 "names": "picket fence"
@@ -3812,6 +3897,11 @@
 "names": "award ribbon|prize rosette|ribbon|rosette"
 },
 {
+"synset": "04122550-n",
+"item": "Q1195684",
+"names": "row boat|rowboat|rowing boat|rowing boat"
+},
+{
 "synset": "04125115-n",
 "item": "Q163446",
 "names": "carpet"
@@ -3870,6 +3960,11 @@
 "synset": "04144527-n",
 "item": "Q26540",
 "names": "artificial moon|artificial satellite|satellite|space satellite"
+},
+{
+"synset": "04146060-n",
+"item": "Q15711817",
+"names": "cauldron|cooking pot|stock pot"
 },
 {
 "synset": "04148141-n",
@@ -3970,6 +4065,11 @@
 "synset": "04211127-n",
 "item": "Q1778351",
 "names": "shopping bag"
+},
+{
+"synset": "04211284-n",
+"item": "Q1308084",
+"names": "shopping basket"
 },
 {
 "synset": "04211393-n",
@@ -4182,6 +4282,11 @@
 "names": "streetcar|tram|tram|tramcar|tramcar|trolley|trolley car"
 },
 {
+"synset": "04343024-n",
+"item": "Q503958",
+"names": "lamp post|lamp post|lamp standard|lamp standard|lamp standards|lamppost|lamppost|lampposts|light pole|light pole|light poles|light standard|light standard|light standards|road lamp|road lamps|street lamp|street lamp|street lamps|street light|street light|street lights|streetlamp|streetlamp|streetlamps|streetlight|streetlight|streetlights"
+},
+{
 "synset": "04345112-n",
 "item": "Q11064354",
 "names": "line|string|thread"
@@ -4275,6 +4380,11 @@
 "synset": "04386330-n",
 "item": "Q14748",
 "names": "table|table"
+},
+{
+"synset": "04387620-n",
+"item": "Q36641511",
+"names": "desk lamp|table lamp"
 },
 {
 "synset": "04395830-n",
@@ -4622,6 +4732,11 @@
 "names": "Water gun|squirt gun|water gun|water pistol"
 },
 {
+"synset": "04570221-n",
+"item": "Q274153",
+"names": "water tower|water tower"
+},
+{
 "synset": "04582285-n",
 "item": "Q446",
 "names": "wheel|wheel|wheels"
@@ -4640,6 +4755,11 @@
 "synset": "04591493-n",
 "item": "Q105507",
 "names": "wig"
+},
+{
+"synset": "04594862-n",
+"item": "Q38720",
+"names": "wind mill|windmill|windmill|windmills"
 },
 {
 "synset": "04594951-n",
@@ -5777,11 +5897,6 @@
 "names": "daybreak|rising sun|sun up|sunrise|sunrise|🌄|🌅"
 },
 {
-"synset": "07358615-n",
-"item": "Q166564",
-"names": "setting sun|sundown|sunset"
-},
-{
 "synset": "07359263-n",
 "item": "Q37172",
 "names": "wave|wave|waves"
@@ -6142,6 +6257,11 @@
 "names": "fortune cookie"
 },
 {
+"synset": "07654183-n",
+"item": "Q2984665",
+"names": "gingerbread human|gingerbread man|gingerbread men|gingerbread woman|gingerbread women"
+},
+{
 "synset": "07654678-n",
 "item": "Q192783",
 "names": "donut|donuts|doughnut|doughnut|doughnuts"
@@ -6180,6 +6300,11 @@
 "synset": "07669003-n",
 "item": "Q139960435",
 "names": "cut of meat|meat cut"
+},
+{
+"synset": "07673512-n",
+"item": "Q213062",
+"names": "steak|steak|steaks"
 },
 {
 "synset": "07682896-n",
@@ -6240,11 +6365,6 @@
 "synset": "07709470-n",
 "item": "Q272502",
 "names": "bagel|bagels|beigel|beigels"
-},
-{
-"synset": "07710404-n",
-"item": "Q2706994",
-"names": "shortcake|strawberry shortcake"
 },
 {
 "synset": "07711487-n",
@@ -6520,6 +6640,16 @@
 "synset": "07834253-n",
 "item": "Q21546392",
 "names": "bulb of garlic|garlic|garlic|head of garlic"
+},
+{
+"synset": "07835456-n",
+"item": "Q131748",
+"names": "culinary mustard|mustard|mustard condiment"
+},
+{
+"synset": "07838173-n",
+"item": "Q178143",
+"names": "Catchup|Sos Coch|catsup|ketchup|tomato ketchup|tomato sauce"
 },
 {
 "synset": "07840964-n",
