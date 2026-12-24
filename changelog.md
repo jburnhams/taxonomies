@@ -2,6 +2,24 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-24 (reuse first)
+
+**Look for outside definitions before writing our own, tried on 44 agents terms** (branch `claude/project-thread-iesqfr`).
+Jonathan agreed to three decisions: adopt, narrow or invent for every term; categories, typed relations and outside
+matches in entries, on the agents kernel first; technical concepts before everyday words. Nothing breaking.
+
+- **new** `design/reuse.md`: the rule, the match table, the categories, the relations and when to stop. `design/spec.md`
+  (fields, T4, T5, T13-T15) and `design/decisions.md` (J38-J40) follow it.
+- **new** `domains/agents/matches.sssom.tsv`, and `domains/agents/glossary.md`: details in `domains/agents/changelog.md`.
+- **new** `tools/links.py`, `tools/check_ontology.py` (HermiT, a standard OWL reasoner), `tools/test_links.py`;
+  `tools/check_domain.py` closes two gaps: a happening under a thing passed T5, and a parent named in a definition but
+  not recorded passed T4. The second is a warning, and there are 42 across the domains.
+- `domains/voice/`: `listening-test` corrected from thing to happening, a contradiction both new checks found.
+- **new** 14 source folders and a section in `sources.md`, among them a test of Wikidata against WordNet on 108 of our
+  everyday words. No copies stored.
+- `.github/workflows/checks.yml`: installs `owlready2` 0.51 and runs the new checks.
+- Not done: the second reader, and the test of old against new entries (J40).
+
 ## 2026-12-24 (dependency age)
 
 **Third-party releases wait 48 hours before we take them** (branch `claude/project-thread-h713dv`)

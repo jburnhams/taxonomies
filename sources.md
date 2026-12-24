@@ -111,3 +111,24 @@ Every source read or cited for this repo, grouped by field. Each has a folder in
 | Susan Leigh Star, "Grounded Classification: Grounded Theory and Faceted Classification", *Library Trends* 47(2), 1998, 218-232. | free (IDEALS) | part | yes | [`star-1998-grounded-classification/`](./sources/star-1998-grounded-classification/) |
 | John Wilkins, *An Essay towards a Real Character, and a Philosophical Language* (1668); Jorge Luis Borges, "The Analytical Language of John Wilkins" (1942); Michel Foucault, *The Order of Things* (1966), preface; Umberto Eco, *The Search for the Perfect Language* (1995). | Wilkins public domain (scans online); others paywalled | part | part (Wilkins only) | [`wilkins-1668-real-character-and-borges/`](./sources/wilkins-1668-real-character-and-borges/) |
 | Birger Hjørland, "Classification", *Knowledge Organization* 44(2), 2017, 97-128 (also in IEKO). | free in IEKO | part | part (IEKO version) | [`hjorland-2017-classification/`](./sources/hjorland-2017-classification/) |
+
+## Outside vocabularies we reuse
+
+Looked in first when defining a term ([`design/reuse.md`](./design/reuse.md)).
+
+| Source | Access | Read | Stored | Notes |
+|---|---|---|---|---|
+| Mapping Commons, *SSSOM: Simple Standard for Sharing Ontological Mappings* (schema). | open (BSD 3-Clause) | part |  | [`sssom/`](./sources/sssom/) |
+| Aldo Gangemi, *DOLCE+DnS Ultralite (DUL)*, version 4.5. | open (CC BY 4.0) | part |  | [`dul-ontology/`](./sources/dul-ontology/) |
+| *Information Artifact Ontology (IAO)*, release 2026-03-30. | open (CC BY 4.0) | part |  | [`iao/`](./sources/iao/) |
+| W3C, *PROV-O: The PROV Ontology*, Recommendation, 30 April 2013. | open (W3C document licence) | part |  | [`prov-o/`](./sources/prov-o/) |
+| *Artificial Intelligence Ontology (AIO)*, release 2026-07-22. | open (CC BY 4.0) | part |  | [`aio/`](./sources/aio/) |
+| *Model Context Protocol* schema, version 2026-07-28. | open (moving from MIT to Apache 2.0) | part |  | [`mcp-schema/`](./sources/mcp-schema/) |
+| *MCP Apps: Interactive User Interfaces for MCP* (SEP-1865), stable 2026-01-26. | open (moving from MIT to Apache 2.0) | part |  | [`mcp-apps-spec/`](./sources/mcp-apps-spec/) |
+| *Agent Skills* specification. | open (Apache 2.0) | part |  | [`agent-skills-spec/`](./sources/agent-skills-spec/) |
+| OpenTelemetry, *Semantic Conventions for Generative AI*. | open (Apache 2.0) | part |  | [`opentelemetry-genai/`](./sources/opentelemetry-genai/) |
+| *Agent Client Protocol (ACP)* schema, version 1. | open (Apache 2.0) | part |  | [`agent-client-protocol/`](./sources/agent-client-protocol/) |
+| *Agent2Agent (A2A) Protocol*. | open (Apache 2.0) | part |  | [`a2a-protocol/`](./sources/a2a-protocol/) |
+| UK AI Security Institute, *Inspect AI* documentation, "Tasks". | open (MIT) | part |  | [`inspect-ai/`](./sources/inspect-ai/) |
+| *Wikidata*. | open (CC0, not checked on the site) | part |  | [`wikidata/`](./sources/wikidata/) |
+| *Open English WordNet*, 2024 edition. | open (CC BY 4.0) | part |  | [`open-english-wordnet/`](./sources/open-english-wordnet/) |

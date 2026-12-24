@@ -44,6 +44,7 @@ what shows whether agents in the domain repo actually use it.
 | `domains/<name>/facets.md` | the facets and their values | yes |
 | `domains/<name>/glossary.md` | one entry per concept | yes |
 | `domains/<name>/map.md` | links to other contexts' terms and the shared kernel | once a second context exists |
+| `domains/<name>/matches.sssom.tsv` | what each term matches in outside sources, or where we looked ([`reuse.md`](./reuse.md) §1, J38) | for the terms in the trial |
 | `domains/<name>/changelog.md` | every change as a named operation | yes |
 | `domains/<name>/requests.md` | every term request with its outcome and date ([growth R1](./growth.md#rules-for-an-intake), J27) | yes, once in use |
 | `domains/<name>/patterns/<id>.md` | one pattern per file (design domains only) | no |
@@ -116,8 +117,10 @@ it names.
 | **Example** | yes | `example` | a link to the clearest real case in the repo (D3) |
 | **Near miss** | yes | `scopeNote` | something it looks like but is not, and why (D4) |
 | **Kind** | yes | — | `thing`, `property`, `role`, or `happening` (S4) |
+| **Category** | in trial | — | a finer sort than Kind, from a published ontology ([`reuse.md`](./reuse.md) §2, J39) |
 | **Broader** | if any | `broader` | the ID of the nearest is-a parent (S5) |
 | **Related** | if any | `related` | IDs of associated terms, never also broader (T1) |
+| **Relations** | in trial | — | typed links to other terms, in place of Related where a published relation fits ([`reuse.md`](./reuse.md) §3, J39) |
 | **Facet** | if a value | `inScheme` | the facet it is a value of |
 | **Matches** | if any | mapping properties | see `map.md` (C3) |
 | **Status** | yes | — | `candidate`, `approved`, or `deprecated` (G3) |
@@ -405,14 +408,26 @@ cross-reference rules [§11.4.3, pp. 100-101][z39]) plus SKOS's integrity condit
 - **T4. Definition form.** Starts "A/An <label> is a"; names its genus; does not contain
   its own label after "is a" (circularity); no "usually", "generally", "e.g."
   ([Seppälä et al. guidelines 3, 7, 9.1, 9.2][sep]). The genus matches the **Broader**
-  term where one is given ([OBO Foundry][obo]).
+  term where one is given ([OBO Foundry][obo]); a definition that names another of our
+  terms as its genus with no **Broader** recorded is flagged for a person to decide (2026-12-24).
 - **T5. Kinds.** No `role` or `happening` term is the broader term of a `thing` term
-  ([OntoClean §§8.2-8.3][oc]).
+  ([OntoClean §§8.2-8.3][oc]). Nor does any term sit under a parent of another kind, unless it
+  is a role, whose player is of the parent's kind (2026-12-24; a happening under a thing used to pass).
 - **T6. Facets.** Every facet value has a glossary entry; no value is empty in the
   latest classification (an empty cell asks whether a concept or an axis is wrong,
   [Kwasnik pp. 33-39][kw]); no value has a single child or more than about a dozen
   ([Noy and McGuinness §4.2][noy]); **Unsorted** has no item older than the last review
   (S6).
+
+- **T13. Categories and relations.** **Category** and **Relations** use only the words in
+  [`reuse.md`](./reuse.md) §§2-3, each from a published ontology ([DUL](../sources/dul-ontology/README.md),
+  [PROV-O](../sources/prov-o/README.md), [IAO](../sources/iao/README.md)); the category fits the **Kind**; a pair is
+  not both related and typed.
+- **T14. Outside matches.** Every row of `matches.sssom.tsv` names a real term, a declared source and its
+  version, and says what differs unless it is an exact match; a term with no match says where we looked
+  ([SSSOM](../sources/sssom/README.md); one relation per pair, [SKOS S46][skos]).
+- **T15. No contradictions.** A standard OWL reasoner finds no entry, and no typed relation, that could not
+  exist (`tools/check_ontology.py`; the exclusions come from [DUL](../sources/dul-ontology/README.md)).
 
 ### Judgement (while building, and at each review)
 

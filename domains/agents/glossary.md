@@ -314,9 +314,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-design/keel/taxonomy.md](https://github.com/jburnhams/prompts/blob/a531474/agent-design/keel/taxonomy.md)
 - **Near miss**: Claude Code: it is a harness that runs agents; calling it "an agent" is the product sense.
 - **Kind**: thing
+- **Category**: program
+- **Relations**: has part `language-model`, `system-prompt`, `tool-surface`
 - **Status**: approved
 - **Warrant**: agent 5,598 uses in 227 files; Keel taxonomy §1
-- **History**: 2026-11-26 added; sense decided by Jonathan (J14).
+- **History**: 2026-11-26 added; sense decided by Jonathan (J14). 2026-12-24 category and typed relations added (J38, J39).
 
 ### harness (`harness`)
 
@@ -326,10 +328,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [coding-agent-approaches.md](https://github.com/jburnhams/prompts/blob/a531474/coding-agent-approaches.md)
 - **Near miss**: An agent SDK such as Pydantic AI: it supplies the parts a harness is built from but is not itself a running program.
 - **Kind**: thing
+- **Category**: program
 - **Related**: `agent`
 - **Status**: approved
 - **Warrant**: harness 1,544 in 170 files; scaffold 81 (Jonathan's words: "harnesses")
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category added (J38, J39).
 
 ### agent SDK (`agent-sdk`)
 
@@ -339,10 +342,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agentic-sdks/README.md](https://github.com/jburnhams/prompts/blob/a531474/agentic-sdks/README.md)
 - **Near miss**: The Claude Agent SDK spawns the Claude Code CLI: the SDK is the library, the CLI is the harness.
 - **Kind**: thing
+- **Category**: program
 - **Related**: `harness`
 - **Status**: approved
 - **Warrant**: SDK 452 in 83 files; framework 143
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category added (J38, J39).
 
 ### model (`language-model`)
 
@@ -352,10 +356,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-multi-model.md](https://github.com/jburnhams/prompts/blob/a531474/agent-multi-model.md)
 - **Near miss**: A model provider: the company or service that serves the model.
 - **Kind**: thing
+- **Category**: program
 - **Related**: `model-provider`
 - **Status**: approved
 - **Warrant**: model 3,759 in 210 files; LLM 308 (Jonathan's words: "llm")
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category added (J38, J39).
 
 ### effort level (`effort-level`)
 
@@ -365,10 +370,12 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: Keel's deployment schema has `tiers[].effort`; a new model is re-tested at each effort level and the lowest that meets the bar is chosen (asker, not re-read here).
 - **Near miss**: A `risk-tier`: sets how closely a change is checked, not how hard the model thinks.
 - **Kind**: thing
-- **Related**: `language-model`, `model-capability`, `run-budget`
+- **Category**: parameter
+- **Related**: `model-capability`, `run-budget`
+- **Relations**: is parameter for `language-model`
 - **Status**: candidate
 - **Warrant**: 4 sources (Anthropic's model-evaluation post, Claude Code `/effort`, Codex reasoning effort, Keel's schema), asker's count, 2026-12-21
-- **History**: 2026-12-21 added (request [`issue-204`](./requests.md)). "Reasoning effort" was already named in the model-calling area's scope and is now an alias. Name test (T9): clear for all three readers.
+- **History**: 2026-12-21 added (request [`issue-204`](./requests.md)). "Reasoning effort" was already named in the model-calling area's scope and is now an alias. Name test (T9): clear for all three readers. 2026-12-24 category and typed relations added (J38, J39).
 
 ### model capability (`model-capability`)
 
@@ -378,10 +385,12 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [role-matching.md](https://github.com/jburnhams/strata-models/blob/main/docs/role-matching.md) (strata-models, private; named in request #189, not read here).
 - **Near miss**: A model provider's price or rate limit: a property of the service, not of what the model can do.
 - **Kind**: property
-- **Related**: `language-model`, `context-window`, `model-provider`
+- **Category**: quality
+- **Related**: `context-window`, `model-provider`
+- **Relations**: is quality of `language-model`
 - **Status**: candidate
 - **Warrant**: "capabilities" 40+ in strata-models src and docs (asker's count, 2026-12-15, not checked here: strata-models is outside this project's repositories)
-- **History**: 2026-12-16 added (request [`issue-189`](./requests.md)). Waits for a round and a usage count over prompts and agent-design.
+- **History**: 2026-12-16 added (request [`issue-189`](./requests.md)). Waits for a round and a usage count over prompts and agent-design. 2026-12-24 category and typed relations added (J38, J39).
 
 ### model provider (`model-provider`)
 
@@ -391,10 +400,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-tool-call-dialects.md](https://github.com/jburnhams/prompts/blob/a531474/agent-tool-call-dialects.md)
 - **Near miss**: A model family: Claude or Gemini names models, not the service.
 - **Kind**: thing
+- **Category**: program
 - **Related**: `language-model`
 - **Status**: approved
 - **Warrant**: provider 345; vendor 211
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category added (J38, J39).
 
 ### run (`run`)
 
@@ -404,10 +414,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-design/keel/taxonomy.md](https://github.com/jburnhams/prompts/blob/a531474/agent-design/keel/taxonomy.md)
 - **Near miss**: A session in a chat UI, which may contain many runs.
 - **Kind**: happening
-- **Related**: `session`, `transcript`
+- **Category**: happening
+- **Relations**: was associated with `agent`, `harness`; was started by `trigger`
 - **Status**: approved
 - **Warrant**: run 3,287 in 219 files; Keel taxonomy §9
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category and typed relations added (J38, J39).
 
 ### session (`session`)
 
@@ -417,10 +428,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-run-recovery.md](https://github.com/jburnhams/prompts/blob/a531474/agent-run-recovery.md)
 - **Near miss**: A run: one execution, which a session may contain several of.
 - **Kind**: happening
-- **Related**: `run`
+- **Category**: happening
+- **Relations**: has part `run`
 - **Status**: approved
 - **Warrant**: session 1,019; conversation 440; thread 457
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category and typed relations added (J38, J39).
 
 ### transcript (`transcript`)
 
@@ -430,10 +442,12 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [telemetry/standards.md](https://github.com/jburnhams/prompts/blob/a531474/telemetry/standards.md)
 - **Near miss**: A trace: spans with timings, not the conversation.
 - **Kind**: thing
-- **Related**: `run`, `trace`
+- **Category**: information
+- **Related**: `trace`
+- **Relations**: was generated by `run`; is about `run`
 - **Status**: approved
 - **Warrant**: transcript 410; trajectory 49
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category and typed relations added (J38, J39).
 
 ### trace (`trace`)
 
@@ -443,10 +457,12 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [telemetry/README.md](https://github.com/jburnhams/prompts/blob/a531474/telemetry/README.md)
 - **Near miss**: A transcript: what the model saw, not how long each part took.
 - **Kind**: thing
+- **Category**: information
 - **Related**: `transcript`
+- **Relations**: was generated by `run`; is about `run`
 - **Status**: approved
 - **Warrant**: trace 122; span 119
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category and typed relations added (J38, J39).
 
 ### tool (`agent-tool`)
 
@@ -456,10 +472,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-tool-implementations.md](https://github.com/jburnhams/prompts/blob/a531474/agent-tool-implementations.md)
 - **Near miss**: A skill: instructions and files the agent reads, not a callable function (though a skill may bring tools).
 - **Kind**: thing
-- **Related**: `tool-surface`, `tool-result`
+- **Category**: program
+- **Related**: `tool-result`
 - **Status**: approved
 - **Warrant**: tool call 206; Keel taxonomy §3
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category added (J38, J39).
 
 ### tool surface (`tool-surface`)
 
@@ -469,10 +486,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-tool-surfaces.md](https://github.com/jburnhams/prompts/blob/a531474/agent-tool-surfaces.md)
 - **Near miss**: Keel's tool group: a named, reusable set used to grant tools; a run's tool surface may combine several.
 - **Kind**: thing
-- **Related**: `agent-tool`
+- **Category**: information
+- **Relations**: has member `agent-tool`
 - **Status**: approved
 - **Warrant**: "tool surface" 143 in 67 files
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category and typed relations added (J38, J39).
 
 ### artifact (`artifact`)
 
@@ -481,10 +499,12 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [strata-agent `artifacts.py`](https://github.com/jburnhams/strata-agent/blob/ee49a131a7c043344ce4af260a0398620bdd83ea/src/strataagent/artifacts.py): stored content with a digest and provenance (not re-read here).
 - **Near miss**: A tool result that carries a render's text back to the model: the message is transient; the stored render is the artifact.
 - **Kind**: thing
-- **Related**: `tool-result`, `recording`, `mcp-app`, `artifact-revision`
+- **Category**: information
+- **Related**: `tool-result`, `recording`, `mcp-app`
+- **Relations**: was generated by `run`, `artifact-revision`
 - **Status**: candidate
 - **Warrant**: 482 uses of "artifact" or "artifacts" in agent-design `spec/*.md` on 2026-12-20 (asker's mechanical count, not checked here); output 967 and artifact 573 in the stage-1 harvest
-- **History**: 2026-12-21 added (request [`issue-195`](./requests.md)). Name test (T9, Claude, Gemini Neon, OpenCode): clear, clear, partial.
+- **History**: 2026-12-21 added (request [`issue-195`](./requests.md)). Name test (T9, Claude, Gemini Neon, OpenCode): clear, clear, partial. 2026-12-24 category and typed relations added (J38, J39).
 
 ### artifact revision (`artifact-revision`)
 
@@ -493,10 +513,12 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [strata-agent `session.py`](https://github.com/jburnhams/strata-agent/blob/ee49a131a7c043344ce4af260a0398620bdd83ea/src/strataagent/authoring/session.py#L77-L115): each edit becomes a version with a parent (not re-read here).
 - **Near miss**: A `replay`: a framework running a step again to rebuild state, not the change that step recorded.
 - **Kind**: happening
-- **Related**: `artifact`, `artifact-starter`, `acceptance-policy`, `replay`, `content-bound-approval`
+- **Category**: happening
+- **Related**: `artifact-starter`, `acceptance-policy`, `replay`, `content-bound-approval`
+- **Relations**: used `artifact`
 - **Status**: candidate
 - **Warrant**: four artifact loops in strata-agent duplicate this transition (asker's count, 2026-12-20, not checked here)
-- **History**: 2026-12-21 added (request [`issue-197`](./requests.md)). Name test (T9): clear, partial, partial.
+- **History**: 2026-12-21 added (request [`issue-197`](./requests.md)). Name test (T9): clear, partial, partial. 2026-12-24 category and typed relations added (J38, J39).
 
 ### artifact starter (`artifact-starter`)
 
@@ -506,10 +528,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [strata-agent `agent_harness.py`](https://github.com/jburnhams/strata-agent/blob/ee49a131a7c043344ce4af260a0398620bdd83ea/src/strataagent/vectorise/agent_harness.py#L148-L175): vectorisation starts from deterministic region proposals and a baseline (not re-read here).
 - **Near miss**: A `trigger`: decides that work starts, not what the first artifact is.
 - **Kind**: thing
+- **Category**: unsorted
 - **Related**: `artifact`, `artifact-revision`
 - **Status**: candidate
 - **Warrant**: asker's reading of three kinds that start differently (SVG vectorisation, SVG authoring, whole-draft kinds), 2026-12-20; no count
-- **History**: 2026-12-21 added (request [`issue-196`](./requests.md)). The asker's bare "starter" is an alias (a starter is also a template or a kit). Name test: "starter", "artifact starter", "starting artifact" and "first-draft source" were each partial for all three readers except "first-draft source" (clear for one, read as source material by the others); `artifact starter` kept because every reader took the right sense (the initial artifact), where "first-draft source" and bare "starter" drifted to source material or a prompt template.
+- **History**: 2026-12-21 added (request [`issue-196`](./requests.md)). The asker's bare "starter" is an alias (a starter is also a template or a kit). Name test: "starter", "artifact starter", "starting artifact" and "first-draft source" were each partial for all three readers except "first-draft source" (clear for one, read as source material by the others); `artifact starter` kept because every reader took the right sense (the initial artifact), where "first-draft source" and bare "starter" drifted to source material or a prompt template. 2026-12-24 category added (J38, J39).
 
 ### tool result (`tool-result`)
 
@@ -519,10 +542,12 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-tool-result-transport.md](https://github.com/jburnhams/prompts/blob/a531474/agent-tool-result-transport.md)
 - **Near miss**: The tool's side effect (a file written): the result is only what the model is told.
 - **Kind**: thing
+- **Category**: information
 - **Related**: `agent-tool`
+- **Relations**: was generated by `tool-call`
 - **Status**: approved
 - **Warrant**: tool result 122 in 58 files
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category and typed relations added (J38, J39).
 
 ### MCP (`mcp`)
 
@@ -532,10 +557,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-tool-result-transport.md](https://github.com/jburnhams/prompts/blob/a531474/agent-tool-result-transport.md)
 - **Near miss**: An agent SDK's own tool interface: in-process, not a protocol between programs.
 - **Kind**: thing
-- **Related**: `mcp-server`, `mcp-app`
+- **Category**: plan
+- **Relations**: describes `mcp-server`, `mcp-app`
 - **Status**: approved
 - **Warrant**: MCP server 132; mcp-apps/, mcp-events.md (Jonathan's words: "mcps")
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category and typed relations added (J38, J39).
 
 ### MCP server (`mcp-server`)
 
@@ -545,10 +571,10 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-design/keel/tools-and-agents.md](https://github.com/jburnhams/prompts/blob/a531474/agent-design/keel/tools-and-agents.md)
 - **Near miss**: A plugin: a package that may bundle MCP servers with skills and hooks.
 - **Kind**: thing
-- **Related**: `mcp`, `plugin`
+- **Category**: program
 - **Status**: approved
 - **Warrant**: MCP server 132 in 57 files; connector 47
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category added (J38, J39).
 
 ### MCP App (`mcp-app`)
 
@@ -558,10 +584,10 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-interactive-views.md](https://github.com/jburnhams/prompts/blob/a531474/agent-interactive-views.md)
 - **Near miss**: A Claude Artifact: written by the model, not served by an MCP server.
 - **Kind**: thing
-- **Related**: `mcp`
+- **Category**: information
 - **Status**: approved
 - **Warrant**: mcp-apps/README.md; MCP App 7
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category added (J38, J39).
 
 ### skill (`skill`)
 
@@ -571,10 +597,10 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [skills/](https://github.com/jburnhams/prompts/blob/a531474/skills/)
 - **Near miss**: A slash command: run when a person types it, not chosen by the model from a description.
 - **Kind**: thing
-- **Related**: `plugin`
+- **Category**: information
 - **Status**: approved
 - **Warrant**: skill 685 in 115 files
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category added (J38, J39).
 
 ### plugin (`plugin`)
 
@@ -584,10 +610,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-tool-surfaces.md](https://github.com/jburnhams/prompts/blob/a531474/agent-tool-surfaces.md)
 - **Near miss**: An MCP server: one source of tools, which a plugin may contain.
 - **Kind**: thing
-- **Related**: `skill`, `mcp-server`, `hook`
+- **Category**: program
+- **Relations**: has part `skill`, `mcp-server`, `hook`
 - **Status**: approved
 - **Warrant**: plugin 169; extension 199
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category and typed relations added (J38, J39).
 
 ### hook (`hook`)
 
@@ -597,10 +624,10 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-permissions-approval.md](https://github.com/jburnhams/prompts/blob/a531474/agent-permissions-approval.md)
 - **Near miss**: Middleware in an SDK: code in the same process, set by the developer rather than the user.
 - **Kind**: thing
-- **Related**: `plugin`
+- **Category**: plan
 - **Status**: approved
 - **Warrant**: hook 120 in 44 files
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category added (J38, J39).
 
 ### sub-agent (`sub-agent`)
 
@@ -610,11 +637,12 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-subagent-architectures.md](https://github.com/jburnhams/prompts/blob/a531474/agent-subagent-architectures.md)
 - **Near miss**: A second model that checks an action: it decides rather than does work (`second-model`).
 - **Kind**: role
+- **Category**: role
 - **Broader**: `agent`
-- **Related**: `orchestrator`
+- **Relations**: acted on behalf of `orchestrator`
 - **Status**: approved
 - **Warrant**: sub-agent 481, subagent 269
-- **History**: 2026-11-26 added; role, not kind (J14, OntoClean §8.3).
+- **History**: 2026-11-26 added; role, not kind (J14, OntoClean §8.3). 2026-12-24 category and typed relations added (J38, J39).
 
 ### orchestrator (`orchestrator`)
 
@@ -624,11 +652,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-design/keel/taxonomy.md](https://github.com/jburnhams/prompts/blob/a531474/agent-design/keel/taxonomy.md)
 - **Near miss**: A dispatcher or pipeline: fixed code that routes work, not an agent.
 - **Kind**: role
+- **Category**: role
 - **Broader**: `agent`
-- **Related**: `sub-agent`
 - **Status**: approved
 - **Warrant**: orchestrator 281; coordinator 26
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category added (J38, J39).
 
 ### system prompt (`system-prompt`)
 
@@ -638,10 +666,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-design/system-prompts.md](https://github.com/jburnhams/prompts/blob/a531474/agent-design/system-prompts.md)
 - **Near miss**: A context file: written by a repo's owners and loaded per repo, not part of the harness.
 - **Kind**: thing
+- **Category**: information
 - **Related**: `context-window`
 - **Status**: approved
 - **Warrant**: system prompt 258 in 89 files
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category added (J38, J39).
 
 ### context window (`context-window`)
 
@@ -651,10 +680,12 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-context-compaction.md](https://github.com/jburnhams/prompts/blob/a531474/agent-context-compaction.md)
 - **Near miss**: Memory: kept across runs and loaded into the context window only when retrieved.
 - **Kind**: thing
+- **Category**: parameter
 - **Related**: `system-prompt`, `compaction`, `model-prompt`
+- **Relations**: is parameter for `language-model`
 - **Status**: candidate
 - **Warrant**: context window 69 in 29 files
-- **History**: 2026-11-26 added. 2026-11-26 redefine: the limit, not the contents, after both name-test readers gave the established sense (N6). 2026-11-28 split (request [`issue-20`](./requests.md)): alias "prompt" and "what fills it" moved to the new `model-prompt`, so the limit and the text have one term each.
+- **History**: 2026-11-26 added. 2026-11-26 redefine: the limit, not the contents, after both name-test readers gave the established sense (N6). 2026-11-28 split (request [`issue-20`](./requests.md)): alias "prompt" and "what fills it" moved to the new `model-prompt`, so the limit and the text have one term each. 2026-12-24 category and typed relations added (J38, J39).
 
 ### prompt (`model-prompt`)
 
@@ -664,10 +695,12 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-context-file-loading.md §12a](https://github.com/jburnhams/prompts/blob/4c30cd1/agent-context-file-loading.md), skills: a catalog in the prompt, a body on demand.
 - **Near miss**: A system prompt: one fixed part of it. A context window: the limit it must fit inside, not the text.
 - **Kind**: thing
-- **Related**: `context-window`, `system-prompt`
+- **Category**: information
+- **Related**: `context-window`
+- **Relations**: has part `system-prompt`, `context-file`, `tool-result`, `steer`
 - **Status**: candidate
 - **Warrant**: "the/a/its/each/whole/full prompt" 525 in 128 files (prompts `4c30cd1`, excluding `leaked/` and `skills/`); already used in the definitions of `progressive-disclosure` and `index-file`
-- **History**: 2026-11-28 added, split from `context-window` (request [`issue-20`](./requests.md), from the voice domain). Labelled "prompt", the repo's basic-level word; the ID says "model" because voice-research also has recording prompts. Waits for the next round (J28).
+- **History**: 2026-11-28 added, split from `context-window` (request [`issue-20`](./requests.md), from the voice domain). Labelled "prompt", the repo's basic-level word; the ID says "model" because voice-research also has recording prompts. Waits for the next round (J28). 2026-12-24 category and typed relations added (J38, J39).
 
 ### context file (`context-file`)
 
@@ -677,10 +710,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-context-file-loading.md](https://github.com/jburnhams/prompts/blob/a531474/agent-context-file-loading.md)
 - **Near miss**: A skill: loaded only when its description matches, not whenever the repo is open.
 - **Kind**: thing
+- **Category**: information
 - **Related**: `system-prompt`
 - **Status**: approved
 - **Warrant**: AGENTS.md 425; CLAUDE.md 102; "context file" 18
-- **History**: 2026-11-26 added; label chosen because the repo has no single word (harvest synonym set 5). 2026-11-26 widened in stage 2: user and org files are context files too (stage-2 harvest).
+- **History**: 2026-11-26 added; label chosen because the repo has no single word (harvest synonym set 5). 2026-11-26 widened in stage 2: user and org files are context files too (stage-2 harvest). 2026-12-24 category added (J38, J39).
 
 ### compaction (`compaction`)
 
@@ -690,10 +724,12 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-context-compaction.md](https://github.com/jburnhams/prompts/blob/a531474/agent-context-compaction.md)
 - **Near miss**: Memory consolidation: between runs, for later runs, not to fit this one. A tool result cut to 30,000 characters when it is returned: that is a `truncation` and nothing older is replaced.
 - **Kind**: happening
+- **Category**: happening
 - **Related**: `context-window`, `truncation`
+- **Relations**: was associated with `harness`; used `model-prompt`
 - **Status**: approved
 - **Warrant**: compaction 501 in 63 files
-- **History**: 2026-11-26 added. 2026-11-27 redefine (stage-3 revision pass R1): its scope said "truncation of old tool results" after `truncation` became its own entry in stage 2; scope now says when cutting is part of a compaction and when it is not, and a near miss was added. Back to `candidate` for the stage-3 name test. 2026-11-27 approved (stage 3 adopted).
+- **History**: 2026-11-26 added. 2026-11-27 redefine (stage-3 revision pass R1): its scope said "truncation of old tool results" after `truncation` became its own entry in stage 2; scope now says when cutting is part of a compaction and when it is not, and a near miss was added. Back to `candidate` for the stage-3 name test. 2026-11-27 approved (stage 3 adopted). 2026-12-24 category and typed relations added (J38, J39).
 
 ### memory (`memory`)
 
@@ -703,10 +739,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-memory-learning.md](https://github.com/jburnhams/prompts/blob/a531474/agent-memory-learning.md)
 - **Near miss**: A transcript: a record of one run, which becomes memory only if something extracts from it.
 - **Kind**: thing
+- **Category**: information
 - **Related**: `context-window`
 - **Status**: approved
 - **Warrant**: memory 1,215 in 94 files
-- **History**: 2026-11-26 added. 2026-11-26 alias "learnings" moved to the narrower `learning` (stage 2).
+- **History**: 2026-11-26 added. 2026-11-26 alias "learnings" moved to the narrower `learning` (stage 2). 2026-12-24 category added (J38, J39).
 
 ### steer (`steer`)
 
@@ -716,10 +753,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-run-steering.md](https://github.com/jburnhams/prompts/blob/a531474/agent-run-steering.md)
 - **Near miss**: An approval prompt: asks a person, does not redirect the model. A person's message typed while the agent works (which some harnesses call steering): it is the person's input, `person` deciding, not a steer. A `system-reminder` that only reports a fact, such as which tool calls were lost to a restart: it informs, and the agent decides what to do.
 - **Kind**: thing
+- **Category**: information
 - **Related**: `system-reminder`, `loop-detection`
 - **Status**: approved
 - **Warrant**: steer 103; nudge 108
-- **History**: 2026-11-26 added. 2026-11-26 redefine: near miss added after a name-test reader took steer to be a person's mid-run message. 2026-11-27 split (stage-3 revision pass R2): the aliases "system reminder", "reminder" and "system-reminder" named a channel that also carries notices that redirect nothing ([agent-run-recovery.md](https://github.com/jburnhams/prompts/blob/e7d4fb2/agent-run-recovery.md), "Claude Code: two reminders and a requeue tool"); they moved to the new `system-reminder`. ID and label kept. 2026-11-27 approved (stage 3 adopted).
+- **History**: 2026-11-26 added. 2026-11-26 redefine: near miss added after a name-test reader took steer to be a person's mid-run message. 2026-11-27 split (stage-3 revision pass R2): the aliases "system reminder", "reminder" and "system-reminder" named a channel that also carries notices that redirect nothing ([agent-run-recovery.md](https://github.com/jburnhams/prompts/blob/e7d4fb2/agent-run-recovery.md), "Claude Code: two reminders and a requeue tool"); they moved to the new `system-reminder`. ID and label kept. 2026-11-27 approved (stage 3 adopted). 2026-12-24 category added (J38, J39).
 
 ### approval (`approval`)
 
@@ -729,10 +767,12 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-permissions-approval.md](https://github.com/jburnhams/prompts/blob/a531474/agent-permissions-approval.md)
 - **Near miss**: A review of finished work: after the fact, `code-review`. A reviewer approving a pull request: allows a change to merge, not an action to run.
 - **Kind**: happening
-- **Related**: `permission-mode`, `allow-list`, `blocking-monitor`, `escalation`
+- **Category**: happening
+- **Related**: `allow-list`, `blocking-monitor`, `escalation`
+- **Relations**: was associated with `person`, `rule`, `second-model`
 - **Status**: approved
 - **Warrant**: approval 759 in 113 files
-- **History**: 2026-11-26 added. 2026-11-27 redefine (stage-3 revision pass R4): the definition named only a person or a rule while its scope included a classifier, which is a `second-model`; near miss for a PR approval added. 2026-11-27 approved (stage 3 adopted).
+- **History**: 2026-11-26 added. 2026-11-27 redefine (stage-3 revision pass R4): the definition named only a person or a rule while its scope included a classifier, which is a `second-model`; near miss for a PR approval added. 2026-11-27 approved (stage 3 adopted). 2026-12-24 category and typed relations added (J38, J39).
 
 ### permission mode (`permission-mode`)
 
@@ -742,10 +782,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-permissions-approval.md](https://github.com/jburnhams/prompts/blob/a531474/agent-permissions-approval.md)
 - **Near miss**: Plan mode as a way of working: it also restricts tools, but its point is planning first. An approval policy file such as Cursor's `APPROVAL_POLICY.md`: it sets which pull requests need a person's review, not which of a run's actions need an approval ([agent-design/risk.md §12g](https://github.com/jburnhams/prompts/blob/e7d4fb2/agent-design/risk.md)).
 - **Kind**: thing
-- **Related**: `approval`
+- **Category**: parameter
+- **Relations**: is parameter for `approval`
 - **Status**: approved
 - **Warrant**: approval mode 17; permission mode 11; plan mode 81; auto mode 31
-- **History**: 2026-11-26 added; "mode" alone is a homonym (harvest 2) and gets no entry. 2026-11-27 redefine (stage-3 revision pass R5): alias "approval policy" kept (Codex's `approval_policy` setting is this), near miss added for the review-policy file of the same name. 2026-11-27 approved (stage 3 adopted).
+- **History**: 2026-11-26 added; "mode" alone is a homonym (harvest 2) and gets no entry. 2026-11-27 redefine (stage-3 revision pass R5): alias "approval policy" kept (Codex's `approval_policy` setting is this), near miss added for the review-policy file of the same name. 2026-11-27 approved (stage 3 adopted). 2026-12-24 category and typed relations added (J38, J39).
 
 ### sandbox (`sandbox`)
 
@@ -755,9 +796,10 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-local-compute.md](https://github.com/jburnhams/prompts/blob/a531474/agent-local-compute.md)
 - **Near miss**: A permission mode: decides what is asked, not what can be reached. A git worktree per sub-agent ("worktree isolation"): keeps runs' file changes apart, but each can still reach everything its tools can.
 - **Kind**: thing
+- **Category**: unsorted
 - **Status**: approved
 - **Warrant**: sandbox 457 in 102 files
-- **History**: 2026-11-26 added. 2026-11-27 redefine (stage-3 revision pass R6): near miss added because the alias "isolation" is also used for worktrees, which limit nothing. 2026-11-27 approved (stage 3 adopted).
+- **History**: 2026-11-26 added. 2026-11-27 redefine (stage-3 revision pass R6): near miss added because the alias "isolation" is also used for worktrees, which limit nothing. 2026-11-27 approved (stage 3 adopted). 2026-12-24 category added (J38, J39).
 
 ### handoff (`handoff`)
 
@@ -767,10 +809,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-permissions-approval.md](https://github.com/jburnhams/prompts/blob/a531474/agent-permissions-approval.md)
 - **Near miss**: A sub-agent's report: returned to its spawner, which carries on. An `escalation`: passes one decision to a stricter check and the run carries on once it is answered.
 - **Kind**: happening
+- **Category**: happening
 - **Related**: `escalation`
 - **Status**: approved
 - **Warrant**: handoff 261; hand-off 17; handoff or transfer_to 18 in agent-swarms.md (prompts `4c30cd1`), in the in-run sense
-- **History**: 2026-11-26 added. 2026-11-27 redefine (stage-3 revision pass R3): alias "escalation" removed, because the repo uses it for passing a decision up (a risk tier raised, a command sent to the user for approval: [agent-design/risk.md §3](https://github.com/jburnhams/prompts/blob/e7d4fb2/agent-design/risk.md)), not for passing the work; that sense is the new `escalation`. 2026-11-27 approved (stage 3 adopted). 2026-11-28 redefine (request [`issue-29`](./requests.md)): widened to an agent passing control to another agent inside a run ([agent-swarms.md §4b](https://github.com/jburnhams/prompts/blob/4c30cd1/agent-swarms.md)), which the field calls a handoff, and aliases "transfer" and "agent transfer" added; every earlier use still fits, so not breaking (R4).
+- **History**: 2026-11-26 added. 2026-11-27 redefine (stage-3 revision pass R3): alias "escalation" removed, because the repo uses it for passing a decision up (a risk tier raised, a command sent to the user for approval: [agent-design/risk.md §3](https://github.com/jburnhams/prompts/blob/e7d4fb2/agent-design/risk.md)), not for passing the work; that sense is the new `escalation`. 2026-11-27 approved (stage 3 adopted). 2026-11-28 redefine (request [`issue-29`](./requests.md)): widened to an agent passing control to another agent inside a run ([agent-swarms.md §4b](https://github.com/jburnhams/prompts/blob/4c30cd1/agent-swarms.md)), which the field calls a handoff, and aliases "transfer" and "agent transfer" added; every earlier use still fits, so not breaking (R4). 2026-12-24 category added (J38, J39).
 
 ### trigger (`trigger`)
 
@@ -780,10 +823,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-design/keel/triggers-and-runs.md](https://github.com/jburnhams/prompts/blob/a531474/agent-design/keel/triggers-and-runs.md)
 - **Near miss**: A hook: runs a command inside a run, does not start one.
 - **Kind**: thing
+- **Category**: plan
 - **Related**: `pipeline`
 - **Status**: approved
 - **Warrant**: trigger 306 in 80 files
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category added (J38, J39).
 
 ### pipeline (`pipeline`)
 
@@ -793,10 +837,12 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-design/keel/pipelines.md](https://github.com/jburnhams/prompts/blob/a531474/agent-design/keel/pipelines.md)
 - **Near miss**: An orchestrator: an agent deciding at run time, not a defined graph.
 - **Kind**: thing
+- **Category**: plan
 - **Related**: `trigger`
+- **Relations**: describes `run`
 - **Status**: approved
 - **Warrant**: pipeline 390; workflow 320
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category and typed relations added (J38, J39).
 
 ### eval (`eval`)
 
@@ -806,10 +852,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-design/eval.md](https://github.com/jburnhams/prompts/blob/a531474/agent-design/eval.md)
 - **Near miss**: Self-verification: the agent checking its own work during a run.
 - **Kind**: thing
-- **Related**: `benchmark`, `self-verification`
+- **Category**: plan
+- **Related**: `self-verification`
 - **Status**: approved
 - **Warrant**: eval 182 in 57 files (Jonathan's words: "evals")
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category added (J38, J39).
 
 ### benchmark (`benchmark`)
 
@@ -819,10 +866,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-data-analysis.md](https://github.com/jburnhams/prompts/blob/a531474/agent-data-analysis.md)
 - **Near miss**: A project's own eval suite: not published for comparison.
 - **Kind**: thing
+- **Category**: plan
 - **Broader**: `eval`
 - **Status**: approved
 - **Warrant**: benchmark 129; SWE-bench 90
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category added (J38, J39).
 
 ### self-verification (`self-verification`)
 
@@ -832,10 +880,12 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [agent-self-verification.md](https://github.com/jburnhams/prompts/blob/a531474/agent-self-verification.md)
 - **Near miss**: A completion gate run by code: the check is a rule; self-verification is when the agent itself checks.
 - **Kind**: happening
+- **Category**: happening
 - **Related**: `eval`
+- **Relations**: was associated with `agent`
 - **Status**: approved
 - **Warrant**: self-verification 137 in 42 files
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category and typed relations added (J38, J39).
 
 ### code review (`code-review`)
 
@@ -845,10 +895,11 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Example**: [code-review-approaches.md](https://github.com/jburnhams/prompts/blob/a531474/code-review-approaches.md)
 - **Near miss**: Self-review: the same agent, the same run.
 - **Kind**: happening
+- **Category**: happening
 - **Related**: `self-verification`
 - **Status**: approved
 - **Warrant**: reviewer 445; code-review-approaches.md
-- **History**: 2026-11-26 added.
+- **History**: 2026-11-26 added. 2026-12-24 category added (J38, J39).
 
 ### attendance (`attendance`)
 
@@ -857,11 +908,13 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Aliases**: unattended, attended, interactive run, headless run, hands-off
 - **Example**: [site/src/components/Quadrant.tsx](https://github.com/jburnhams/agent-design/blob/876f469/site/src/components/Quadrant.tsx), harnesses placed by attendance and harness richness; [schemas/harness.schema.json](https://github.com/jburnhams/agent-design/blob/876f469/schemas/harness.schema.json) (`interactive`, `mixed`, `unattended`).
 - **Near miss**: A `permission-mode` such as auto mode: it decides which actions need asking, not whether anyone is there to ask. A background sub-agent: unattended only if no person watches the run that started it.
-- **Kind**: thing
-- **Related**: `run`, `permission-mode`, `approval`, `trigger`
+- **Kind**: property
+- **Category**: quality
+- **Related**: `permission-mode`, `approval`, `trigger`
+- **Relations**: is quality of `run`
 - **Status**: candidate
 - **Warrant**: attendance or unattended 70 in 31 files of agent-design (`876f469`, one field per harness record); request [#81](https://github.com/jburnhams/taxonomies/issues/81)
-- **History**: 2026-12-02 added (candidate) from request `issue-81`; label on J8 item 11 for veto.
+- **History**: 2026-12-02 added (candidate) from request `issue-81`; label on J8 item 11 for veto. 2026-12-24 category and typed relations added; Kind corrected from thing to property (J38, J39).
 
 ### harness richness (`harness-richness`)
 
@@ -870,11 +923,13 @@ round-1 rater prompts (raters sort with the facet values only); tested by the na
 - **Aliases**: richness, scaffold richness, thin harness, thick harness, minimal scaffold
 - **Example**: [site/src/components/Quadrant.tsx](https://github.com/jburnhams/agent-design/blob/876f469/site/src/components/Quadrant.tsx), Keel's aim is unattended and maximal; [schemas/harness.schema.json](https://github.com/jburnhams/agent-design/blob/876f469/schemas/harness.schema.json) (`minimal`, `moderate`, `maximal`).
 - **Near miss**: A `tool-surface`: the tools a model is offered is one part of richness, not the whole. The "minimalist scaffold" archetype of the papers: a harness whose richness is minimal, not a separate concept.
-- **Kind**: thing
-- **Related**: `harness`, `tool-surface`
+- **Kind**: property
+- **Category**: quality
+- **Related**: `tool-surface`
+- **Relations**: is quality of `harness`
 - **Status**: candidate
 - **Warrant**: richness 47 in 26 files of agent-design (`876f469`, one field per harness record); request [#82](https://github.com/jburnhams/taxonomies/issues/82)
-- **History**: 2026-12-02 added (candidate) from request `issue-82`; label on J8 item 11 for veto.
+- **History**: 2026-12-02 added (candidate) from request `issue-82`; label on J8 item 11 for veto. 2026-12-24 category and typed relations added; Kind corrected from thing to property (J38, J39).
 
 ## Stage 2: context area, facet values (proposed)
 

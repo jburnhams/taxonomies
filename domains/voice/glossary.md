@@ -1419,10 +1419,10 @@ glossary ([`map.md`](./map.md)).
 - **Aliases**: MOS test, subjective test, human evaluation, MUSHRA
 - **Example**: [spoken-evaluation.md](https://github.com/jburnhams/voice-research/blob/d02cddc/spoken-evaluation.md), wording and scale move MOS.
 - **Near miss**: DNSMOS: predicts a listening-test score, but no one listens; it is an automatic metric.
-- **Kind**: thing
+- **Kind**: happening
 - **Status**: approved
 - **Warrant**: listener 178; MOS 189; CMOS 44; MUSHRA 39
-- **History**: 2026-11-27 added. 2026-11-27 approved (stage 1 round 1 and name test passed).
+- **History**: 2026-11-27 added. 2026-11-27 approved (stage 1 round 1 and name test passed). 2026-12-24 Kind corrected from thing to happening: it is held, and its two children are happenings (T5).
 
 ### pairwise judgement (`pairwise-judgement`)
 
