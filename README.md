@@ -80,6 +80,9 @@ Changes for large domains are proposed in
 [`data/places/`](./data/places/README.md): countries, territories, continents and capitals with their names and
 relations, for maps. Not a glossary ([`design/places.md`](./design/places.md)).
 
+[`data/meanings/`](./data/meanings/README.md): the WordNet meaning of each word on the word lists, each picture and each
+place, so they can be joined by meaning.
+
 ## Domains and the explorer site
 
 Each domain's taxonomy lives in `domains/<name>/` (spec §1):

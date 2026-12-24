@@ -321,9 +321,10 @@ use for it, a definition, an example and a near miss.
 - **Example**: [rec-architecture.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-architecture.md), providers and ranker.
 - **Near miss**: An activity the domain marks ineligible: never a candidate for exploration or fallback.
 - **Kind**: thing
+- **Broader**: `activity`
 - **Status**: approved
 - **Warrant**: candidate 174 / 50; harvest set 1
-- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt). 2026-12-24 redefined: Broader `activity` recorded.
 
 ### eligible set (`eligible-set`)
 
@@ -675,7 +676,7 @@ use for it, a definition, an example and a near miss.
 
 ### serendipity (`serendipity`)
 
-- **Definition**: Serendipity is an activity that is both unexpected for a person and liked by them.
+- **Definition**: Serendipity is a quality of an activity that is both unexpected for a person and liked by them.
 - **Scope**: Not a reward term until a proxy has been checked against what people report.
 - **Aliases**: pleasant surprise
 - **Example**: [rec-slates.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-slates.md), serendipity.
@@ -683,19 +684,19 @@ use for it, a definition, an example and a near miss.
 - **Kind**: property
 - **Status**: approved
 - **Warrant**: serendipity 41 / 11
-- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt). 2026-12-24 redefined (its Kind is `property`, so it cannot be an activity).
 
 ### policy (`policy`)
 
 - **Definition**: Policy is a rule the engine uses for turning candidates, predictions and desirability into a decision.
-- **Scope**: Includes the fixed scoring rule and an explorer. A privacy or editorial policy is a different sense; RL's policy is the same idea in planning.
+- **Scope**: Includes the fixed scoring rule, an explorer and a fixed order that uses no predictions. A privacy or editorial policy is a different sense; RL's policy is the same idea in planning.
 - **Aliases**: recommendation policy, decision rule
 - **Example**: [design/engine.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/engine.md), D16, D17.
 - **Near miss**: A policy preset: one named configuration of a policy.
 - **Kind**: thing
 - **Status**: approved
 - **Warrant**: policy 445 / 57; harvest homonym 4
-- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt). 2026-12-24 redefined, clarified (scope says a fixed order counts, as `fixed-order-fallback` is one).
 
 ### behaviour policy (`logging-policy`)
 
@@ -705,9 +706,10 @@ use for it, a definition, an example and a near miss.
 - **Example**: [rec-counterfactual-evaluation.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/rec-counterfactual-evaluation.md), estimators.
 - **Near miss**: The target policy: the one being evaluated from those logs.
 - **Kind**: thing
+- **Broader**: `policy`
 - **Status**: approved
 - **Warrant**: logging policy 13 / 5
-- **History**: 2026-11-30 added. 2026-11-30 relabelled from "logging policy" after the round 1 name test: Gemini read it as a rule for what to log. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
+- **History**: 2026-11-30 added. 2026-11-30 relabelled from "logging policy" after the round 1 name test: Gemini read it as a rule for what to log. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt). 2026-12-24 redefined: Broader `policy` recorded.
 
 ### uniform random slice (`uniform-random-slice`)
 
@@ -777,9 +779,10 @@ use for it, a definition, an example and a near miss.
 - **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/1b3f3bd/design/flashtap-next-activity.md), F4.
 - **Near miss**: The none option on a slate: the person declines all; rest is offered as an activity.
 - **Kind**: thing
+- **Broader**: `activity`
 - **Status**: approved
 - **Warrant**: rest 59 / 28
-- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt).
+- **History**: 2026-11-30 added. 2026-11-30 approved (stage 1 adopted: rounds 1-2 passed J23, T9 89%, every value five items after probe rounds 3-4; Jonathan chose to adopt). 2026-12-24 redefined: Broader `activity` recorded.
 
 ## Stage 2 (elearning): whose call (`owner`)
 
@@ -1044,9 +1047,10 @@ use for it, a definition, an example and a near miss.
 - **Example**: [design/flashtap-next-activity.md](https://github.com/jburnhams/recommending-research/blob/682ac3f/design/flashtap-next-activity.md), F5.
 - **Near miss**: Behaviour policy: whatever policy logged the data, adaptive or not.
 - **Kind**: thing
+- **Broader**: `policy`
 - **Status**: approved
 - **Warrant**: fallback 10 / 5; fixed order 4 / 3
-- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto).
+- **History**: 2026-12-07 added (stage 2 started). 2026-12-07 approved (stage 2: rounds 2-3 passed J23, T9 84%; Jonathan can veto). 2026-12-24 redefined: Broader `policy` recorded.
 
 ### learning progress (`learning-progress`)
 
@@ -1285,15 +1289,16 @@ use for it, a definition, an example and a near miss.
 
 ### resumption (`resumption`)
 
-- **Definition**: Resumption is a later play of a work that picks up where an earlier one stopped.
+- **Definition**: Resumption is a play of a work that picks up where an earlier one stopped.
 - **Scope**: Includes continuing a book across days and a video resumed from the continue list.
 - **Aliases**: resume, picking up
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.3: many separate voluntary resumptions are strong sustained-preference evidence.
 - **Near miss**: A repeat play from the start.
 - **Kind**: happening
+- **Broader**: `play`
 - **Status**: approved
 - **Warrant**: resum 47 / 14
-- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto). 2026-12-24 redefined: Broader `play` recorded, wording clarified (genus is the parent's label; "an earlier one" already says it is later).
 
 ### series continuation (`series-continuation`)
 
@@ -1315,9 +1320,10 @@ use for it, a definition, an example and a near miss.
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2: rewatching is not automatically undesirable.
 - **Near miss**: Resumption: picks up, does not restart.
 - **Kind**: happening
+- **Broader**: `play`
 - **Status**: approved
 - **Warrant**: rewatch 6 / 4; repeat 60 / 20
-- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto). 2026-12-24 redefined: Broader `play` recorded.
 
 ### watch time (`watch-time`)
 
@@ -1393,15 +1399,15 @@ use for it, a definition, an example and a near miss.
 
 ### follow (`follow`)
 
-- **Definition**: Follow is a person's choice to keep up with a creator or a series, so that its new works are offered.
+- **Definition**: Follow is an act in which a person asks to keep up with a creator or a series, so that its new works are offered.
 - **Scope**: Includes subscribing to a channel. It is a stated interest, not a play.
 - **Aliases**: subscribe, subscription
 - **Example**: [design/inputs/framework-v0.1.md](https://github.com/jburnhams/recommending-research/blob/main/design/inputs/framework-v0.1.md), §10.2.
-- **Near miss**: A play: one start, not a standing choice.
+- **Near miss**: A play: one start, not a standing request.
 - **Kind**: happening
 - **Status**: approved
 - **Warrant**: follow 114 / 39; subscription 34 / 10
-- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto).
+- **History**: 2026-12-14 added (stage 3 started). 2026-12-14 approved (stage 3: rounds 1-2 passed J23 with Claude, Gemini and OpenAI through OpenCode Go, T9 passed; Jonathan can veto). 2026-12-24 redefined (`choice` here is taking an activity from what was offered).
 
 ### watch history (`watch-history`)
 

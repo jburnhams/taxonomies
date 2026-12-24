@@ -6,7 +6,7 @@
 - **URL**: https://github.com/globalwordnet/english-wordnet
 - **Read**: Read 2026-12-24 in part: the whole database through the Python package `wn`.
 - **Stored**: no copy kept; the version read is fixed by the release or commit above.
-- **Used in**: [`design/reuse.md`](../../design/reuse.md)
+- **Used in**: [`design/reuse.md`](../../design/reuse.md), [`data/meanings/`](../../data/meanings/README.md) (words, definitions and kinds copied there, with credit)
 
 ## What is distinctive
 

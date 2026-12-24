@@ -1338,10 +1338,11 @@ Drafted 2026-11-26 from [`stage-2/harvest.md`](./stage-2/harvest.md), tested by 
 - **Example**: [agent-memory-learning.md §5](https://github.com/jburnhams/prompts/blob/4c30cd1/agent-memory-learning.md), retrieval: pasted in, pointed at, searched, or triggered.
 - **Near miss**: A web search: it brings in outside pages, not items the system keeps, and they arrive as a tool result.
 - **Kind**: happening
-- **Related**: `supply`, `memory`, `progressive-disclosure`, `conditional-loading`
+- **Broader**: `supply`
+- **Related**: `memory`, `progressive-disclosure`, `conditional-loading`
 - **Status**: candidate
 - **Warrant**: retriev- 219 in 81 files (prompts `4c30cd1`, excluding `leaked/` and `skills/`); RAG 14
-- **History**: 2026-11-28 added (request [`issue-21`](./requests.md), from the voice domain). Broader than voice's `retrieval`, which is search only; the repo's own section names five retrieval modes. Waits for the next round (J28).
+- **History**: 2026-11-28 added (request [`issue-21`](./requests.md), from the voice domain). Broader than voice's `retrieval`, which is search only; the repo's own section names five retrieval modes. Waits for the next round (J28). 2026-12-24 redefined: Broader `supply` recorded.
 
 ## Stage 3: control area, facet values
 
@@ -1555,10 +1556,11 @@ Drafted 2026-11-27 from [`backlog.md`](./backlog.md) and [`stage-3/harvest.md`](
 - **Example**: [agent-permissions-approval.md §2d](https://github.com/jburnhams/prompts/blob/e7d4fb2/agent-permissions-approval.md), blocking monitors.
 - **Near miss**: A trajectory judge that runs alongside the agent: comments on the run and blocks nothing (a `steer`).
 - **Kind**: role
-- **Related**: `second-model`, `approval`
+- **Broader**: `second-model`
+- **Related**: `approval`
 - **Status**: approved
 - **Warrant**: guardian 54, classifier 36, monitor 26 in the control docs
-- **History**: 2026-11-27 added (stage 3). 2026-11-27 approved (stage 3 adopted).
+- **History**: 2026-11-27 added (stage 3). 2026-11-27 approved (stage 3 adopted). 2026-12-24 redefined: Broader `second-model` recorded.
 
 ### run budget (`run-budget`)
 
@@ -1665,7 +1667,7 @@ Drafted 2026-11-27 from [`backlog.md`](./backlog.md) and [`stage-3/harvest.md`](
 
 ### kill switch (`kill-switch`)
 
-- **Definition**: A kill switch is a control that a person or an automatic trip can throw to turn off an automated decision path at once, so that every case goes back to the stricter path until it is turned on again.
+- **Definition**: A kill switch is a switch that a person or an automatic trip can throw to turn off an automated decision path at once, so that every case goes back to the stricter path until it is turned on again.
 - **Scope**: Includes turning off an agent's approval of pull requests without a person, narrowing an agent's scope at once, and an automatic trip on a bad signal. Excludes a `halt` of one run, which stops that run and leaves the decision path on.
 - **Aliases**: emergency stop
 - **Example**: Roblox's review agent has "instant kill switches that narrow scope or disable autonomy immediately" ([Roblox, 2026-12](https://about.roblox.com/newsroom/2026/12/how-roblox-uses-ai-to-review-30000-code-changes-a-week), not re-read here).
@@ -1674,7 +1676,7 @@ Drafted 2026-11-27 from [`backlog.md`](./backlog.md) and [`stage-3/harvest.md`](
 - **Related**: `halt`, `approval`, `attendance`, `risk-tier`, `trust-gate`
 - **Status**: candidate
 - **Warrant**: 2 sources (Roblox's post; agent-design's risk gate), asker's count, 2026-12-21
-- **History**: 2026-12-21 added (request [`issue-203`](./requests.md)). Name test (T9): partial 3 of 3 (all read it as halting an agent; the entry's scope says the switch is over a decision path).
+- **History**: 2026-12-21 added (request [`issue-203`](./requests.md)). Name test (T9): partial 3 of 3 (all read it as halting an agent; the entry's scope says the switch is over a decision path). 2026-12-24 redefined ("control" read as the area `control`).
 
 ### prompt injection (`prompt-injection`)
 
@@ -1723,10 +1725,11 @@ Drafted 2026-11-27 from [`backlog.md`](./backlog.md) and [`stage-3/harvest.md`](
 - **Example**: [agent-design/keel/tools-and-agents.md §4a](https://github.com/jburnhams/prompts/blob/f83535a/agent-design/keel/tools-and-agents.md), a template version pins a digest at publish and a changed input schema refuses the run; [mcp-skills.md §2 item 7](https://github.com/jburnhams/prompts/blob/f83535a/mcp-skills.md).
 - **Near miss**: An `allow-list` entry or an approval remembered for the session: approves a pattern of actions, and stays good when the content behind it changes. A pinned image kept in context across turns (area `context`), a sub-agent's model pin (which `language-model` it runs) and a dependency's version pin that nobody approved: other senses of "pin" in the repo, which is why "pin" is only an alias.
 - **Kind**: happening
-- **Related**: `approval`, `trust-gate`, `incoming-text`, `gate`
+- **Broader**: `approval`
+- **Related**: `trust-gate`, `incoming-text`, `gate`
 - **Status**: candidate
 - **Warrant**: content-bound or per-version approval 14 in 11 files; pin(s|ned|ning) 221 in 69 files, not all in this sense (prompts `be0fd92`, from the request). Four systems: Keel, SEP-2640, OpenCode, Codex.
-- **History**: 2026-11-30 added from request [#49](https://github.com/jburnhams/taxonomies/issues/49) (`issue-49`); label named for Jonathan's veto (J8 item 10). 2026-11-30 relabelled from "pin" by Jonathan ("a well known term for approving a specific hash or version"; "pin" has meaning only in context); ID changed with it before merge, since the term had not been published.
+- **History**: 2026-11-30 added from request [#49](https://github.com/jburnhams/taxonomies/issues/49) (`issue-49`); label named for Jonathan's veto (J8 item 10). 2026-11-30 relabelled from "pin" by Jonathan ("a well known term for approving a specific hash or version"; "pin" has meaning only in context); ID changed with it before merge, since the term had not been published. 2026-12-24 redefined: Broader `approval` recorded.
 
 
 ### elicitation responder (`elicitation-responder`)

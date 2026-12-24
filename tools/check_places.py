@@ -37,6 +37,13 @@ def check(folder):
                 bad.append(f"{i}: no school continent")
             if not any(a == i and rel == "capital" for a, rel, _ in links):
                 bad.append(f"{i}: no capital")
+    facts = collections.defaultdict(set)
+    for f in rows("facts"):
+        facts[f["fact"]].add(f["id"])
+        if f["id"] not in places:
+            bad.append(f"{f['fact']} of unknown place {f['id']}")
+    bad += [f"{i}: no {kind}" for kind in ("currency", "language") for i in quiz
+            if places[i]["type"] != "constituent country" and i not in facts[kind]]
     return sorted(bad)
 
 

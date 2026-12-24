@@ -2,6 +2,24 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-24 (meanings of words, pictures and places)
+
+**Link the word lists, pictures and countries by meaning, and fix the glossary parent warnings** (branch
+`claude/project-thread-iesqfr`). Jonathan asked for more of the data to be processed with subagents: fix taxonomy
+issues, start linking the word lists (learning-research's included) and country data. Nothing breaking.
+
+- **new** `data/meanings/`: a WordNet meaning for 3,543 words (from both lists here and learning-research's 5,000) and 794
+  pictures, chosen by two readers and settled by a third; 420 places; 89 links from pictures to places and money.
+- **new** `tools/build_meanings.py`, `tools/check_meanings.py`, `tools/test_meanings.py`; `.github/workflows/checks.yml` runs the last two.
+- **new** `data/places/facts.csv`: currencies and official languages from CLDR, built by `tools/build_places.py` and
+  checked by `tools/check_places.py`. The other place tables are unchanged by the rebuild.
+- `domains/*/glossary.md`: 41 of the 42 T4 parent warnings are settled, with a few wrong or circular definitions fixed on
+  the way; each domain's changelog lists them. Left: `agent`, whose wording is Jonathan's (J14).
+- `README.md`, `design/reuse.md`, `design/places.md`, `domains/learning/wordlists/README.md`, `data/places/README.md` and two
+  source folders point to the new tables.
+- Not done: no person or other model family has checked the meanings. `digraph` also covers three-letter spellings in its
+  scope, so "trigraph" needs its own entry.
+
 ## 2026-12-24 (country data)
 
 **How to structure country data for flags and maps** (branch `claude/project-thread-3cb73d`). Jonathan asked for a way

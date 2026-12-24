@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""Check data/meanings/ holds together and still matches the lists it links. Exit 1 with a line per problem."""
+import collections
+import csv
+import pathlib
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+RELATIONS = ("exact", "close", "broad", "none")
+
+
+def rows(path):
+    with open(path, newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def check(meanings, links, wanted):
+    """`wanted`: for each list, the ids that must have a link row (a word with no meaning still has one saying none)."""
+    bad = []
+    ids = {m["id"] for m in meanings}
+    bad += [f"{i}: {n} rows for one meaning" for i, n in collections.Counter(m["id"] for m in meanings).items() if n > 1]
+    bad += [f"{m['id']}: its parent {p} has no row" for m in meanings for p in m["kind_of"].split("|") if p and p not in ids]
+    items = collections.Counter(m["wikidata"] for m in meanings if m["wikidata"])
+    bad += [f"{i}: {n} meanings share this Wikidata item" for i, n in items.items() if n > 1]
+    first = collections.Counter()
+    for x in links:
+        name = f"{x['list']} {x['id']}"
+        if x["relation"] not in RELATIONS:
+            bad.append(f"{name}: unknown relation {x['relation']!r}")
+        if (x["relation"] == "none") != (x["meaning"] == ""):
+            bad.append(f"{name}: relation {x['relation']} with meaning {x['meaning']!r}")
+        if x["meaning"] and x["meaning"] not in ids:
+            bad.append(f"{name}: unknown meaning {x['meaning']}")
+        if x["use"] != "also":
+            first[(x["list"], x["id"])] += 1
+    bad += [f"{kind} {i}: {n} main meanings" for (kind, i), n in first.items() if n > 1]
+    twice = collections.Counter((x["list"], x["id"], x["meaning"]) for x in links)
+    bad += [f"{kind} {i}: {m} listed {n} times" for (kind, i, m), n in twice.items() if n > 1]
+    for kind, need in wanted.items():
+        bad += [f"{kind} {i}: not linked yet (add it to readings.csv)" for i in need if not first[(kind, i)]]
+    return sorted(bad)
+
+
+def check_picture_places(table, pictures, places, currencies):
+    bad = []
+    for r in table:
+        if pictures.get(r["picture"]) != r["label"]:
+            bad.append(f"picture {r['picture']}: is {pictures.get(r['picture'])!r}, not {r['label']!r}")
+        if r["to"] not in (currencies if r["relation"] == "shows money" else places):
+            bad.append(f"picture {r['picture']}: unknown {r['to']}")
+        if r["relation"] not in ("shows", "shows money", "comes from"):
+            bad.append(f"picture {r['picture']}: unknown relation {r['relation']!r}")
+    return bad
+
+
+def main():
+    lists, data = ROOT / "domains" / "learning" / "wordlists", ROOT / "data"
+    pictures = rows(ROOT / "domains" / "pictures" / "concepts.csv")
+    wanted = {
+        "word": sorted({r["word"] for name in ("picture-words", "spelling-words") for r in rows(lists / f"{name}.csv")}),
+        # A variant is another picture of the same thing, and map: rows are drawn from data/places.
+        "picture": [r["id"] for r in pictures if not r["variant_of"] and not r["name"].startswith("map:")],
+    }
+    bad = check(rows(data / "meanings" / "meanings.csv"), rows(data / "meanings" / "links.csv"), wanted)
+    bad += check_picture_places(rows(data / "meanings" / "picture-places.csv"), {r["id"]: r["heading"] for r in pictures},
+                                {p["id"] for p in rows(data / "places" / "places.csv")},
+                                {f["code"] for f in rows(data / "places" / "facts.csv") if f["fact"] == "currency"})
+    return bad
+
+
+if __name__ == "__main__":
+    problems = main()
+    print("\n".join(problems) or "data/meanings: ok")
+    sys.exit(1 if problems else 0)

@@ -2,6 +2,13 @@
 
 ## 2026-12-24
 
+**Parents recorded for definitions that already named one (T4).** Nothing breaking: no label, ID or alias changed, and no term covers more or less than before.
+- **redefine** (parent recorded, definition unchanged): `probe` under `item`; `digraph` and `alternative-spelling` under `grapheme`; `alternative-pronunciation` under `phoneme`; `array`, `bar-model` and `expanded-form` under `representation`; `ordinal-number` under `number-word`; `lateral-direction` under `direction`; `unit-fraction` and `equivalent-fraction` under `fraction`; `right-angle` under `angle`; `parallel-line` and `perpendicular-line` under `straight-line`; `square-shape` under `rectangle`, `rectangle` under `quadrilateral`, and `quadrilateral`, `triangle` and `pentagon` under `polygon`.
+- **redefine** (parent recorded and wording clarified), so that the definition starts with the parent: `polygon` under `two-dimensional-shape`; `concave-polygon` and `convex-polygon` under `polygon`; `cube` under `cuboid`, and `cuboid` under `three-dimensional-shape`; `ten-frame` under `representation` (it said "a grid"); `roman-numeral` under `numeral` (it said "a representation"); `hundred-square` under `number-grid`, and `number-grid` under `representation`.
+- **redefine** (clarified) `knowledge-tracing` ("a method") and `item-response-theory` ("a statistical model"): both said "a learner model", which here is an area of the work. `ordinal-number`: the scope says 1st and 2nd are read as words, because `number-word` leaves out digits.
+- Related: `quadrilateral` drops `polygon` and `rectangle`, and `pentagon` drops `polygon`, now that they are parent and child (T1).
+- Not changed: `digraph` is defined as two letters, but its scope and aliases also take in the trigraph, which has three. That needs its own term. Proposed by: Claude. Approved by: Claude (J8).
+
 **Spelling words for thin groups (branch `spelling-words-thin-groups`).** Jonathan asked for more words where Flashtap's spelling rounds had few. Nothing breaking.
 - `wordlists/spelling-words.csv`: 30 more `candidate` words (oi, oy, ow, ou, a after w and qu, wr, tion, ture), now 278.
 

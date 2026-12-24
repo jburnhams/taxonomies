@@ -17,6 +17,11 @@ Following `domains/pictures/concepts.csv`, leaf vocabulary items live in compact
 
 This folder supersedes the retired `domains/flashtap-words/` domain (PR #199, retired 2026-12-21).
 
+## Meanings
+
+Each word's meaning, the pictures that share it and what it is a kind of are in
+[`data/meanings/`](../../../data/meanings/README.md), joined by the word. A word added here needs a row there too.
+
 ## `spelling-words.csv`
 
 278 words for reading and spelling practice, grouped by the sound and how it is spelt in that word (alternative spellings, rarer spellings and endings). Seeded 2026-12-22 from example words in the England English Appendix 1 and Letters and Sounds texts.

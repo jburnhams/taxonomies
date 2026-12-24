@@ -32,7 +32,11 @@ FIELDS = {
     "places": ["id", "type", "iso2", "iso3", "status", "ne_ids"],
     "names": ["id", "lang", "name", "use", "source"],
     "relations": ["from", "relation", "to", "note", "source"],
+    "facts": ["id", "fact", "code", "name", "status", "source"],
 }
+# CLDR's word for how a language stands in a territory, in plain words. It lists no others.
+LANGUAGE_STATUS = {"official": "official", "de_facto_official": "official in practice",
+                   "official_regional": "official in part of it"}
 
 
 def fetch(url, cache):
@@ -76,6 +80,23 @@ def fold(name):
     return " ".join(name.casefold().split())
 
 
+def facts(by_iso, currencies, currency_names, territory_info, language_names):
+    """The money and the official languages of each place that has an ISO code, as CLDR records them today."""
+    out = []
+    for iso2, pid in by_iso.items():
+        for row in currencies.get(iso2, []):
+            for code, use in row.items():
+                if "_to" not in use and use.get("_tender") != "false":
+                    out.append({"id": pid, "fact": "currency", "code": code, "name": currency_names[code]["displayName"],
+                                "status": "", "source": "cldr"})
+        for code, use in territory_info.get(iso2, {}).get("languagePopulation", {}).items():
+            if use.get("_officialStatus") in LANGUAGE_STATUS:
+                name = language_names.get(code.replace("_", "-")) or language_names.get(code.split("_")[0], "")
+                out.append({"id": pid, "fact": "language", "code": code.replace("_", "-"), "name": name,
+                            "status": LANGUAGE_STATUS[use["_officialStatus"]], "source": "cldr"})
+    return out
+
+
 def rings(geometry):
     polys = [geometry["coordinates"]] if geometry["type"] == "Polygon" else geometry["coordinates"]
     return [ring for poly in polys for ring in poly]
@@ -110,6 +131,9 @@ def build(cache, refresh):
                    ["main"][lang]["localeDisplayNames"]["territories"] for lang in ("en", "en-GB")}
     contains = fetch(CLDR + "cldr-core/supplemental/territoryContainment.json", cache)["supplemental"]["territoryContainment"]
     codes3 = fetch(CLDR + "cldr-core/supplemental/codeMappings.json", cache)["supplemental"]["codeMappings"]
+    supplemental = lambda key: fetch(f"{CLDR}cldr-core/supplemental/{key}.json", cache)["supplemental"][key]
+    currency_names = fetch(CLDR + "cldr-numbers-full/main/en-GB/currencies.json", cache)["main"]["en-GB"]["numbers"]["currencies"]
+    language_names = fetch(CLDR + "cldr-localenames-full/main/en-GB/languages.json", cache)["main"]["en-GB"]["localeDisplayNames"]["languages"]
     overrides = read_overrides()
     ne_id = {o["id"]: o["value"] for o in overrides if o["table"] == "ne"}  # id column: ADM0_A3; value: Wikidata id
     un = set(contains["UN"]["_contains"])
@@ -264,6 +288,8 @@ def build(cache, refresh):
                     relate(a, o["field"], b, o["note"], "override")
 
     num = lambda i: int(i[1:])
+    found = facts(by_iso, supplemental("currencyData")["region"], currency_names, supplemental("territoryInfo"), language_names)
+    write("facts", sorted(found, key=lambda r: (num(r["id"]), r["fact"], r["code"])))
     write("places", sorted(places.values(), key=lambda r: num(r["id"])))
     write("names", sorted(names, key=lambda r: (num(r["id"]), r["use"] != "preferred", r["use"], r["name"])))
     write("relations", sorted(relations, key=lambda r: (num(r["from"]), r["relation"], num(r["to"]), r["note"])))

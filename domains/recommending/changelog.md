@@ -1,5 +1,14 @@
 # Recommending taxonomy: changelog
 
+## 2026-12-24
+
+**Parents recorded for definitions that already named one (T4).** Nothing breaking: no label, ID or alias changed, and no term covers more or less than before.
+- **redefine** (parent recorded) `candidate` and `rest-option` under `activity`; `logging-policy` and `fixed-order-fallback` under `policy`; `repeat-play` and `resumption` under `play`. `resumption` said "a later play" and now says "a play" (an earlier one is named already).
+- **redefine** (clarified) `policy`: the scope says a fixed order that uses no predictions counts, as `fixed-order-fallback` is one.
+- **redefine** (corrected) `serendipity`: a quality of an activity, not an activity; its Kind was already `property`.
+- **redefine** (clarified) `follow`: an act in which a person asks to keep up, not "a person's choice", which here is taking an activity from what was offered. Its near miss says "standing request" to match.
+- Proposed by: Claude. Approved by: Claude (J8).
+
 ## 2026-12-14
 
 **Adopt stage 3 (media) after rounds 1-2 (branch `claude/recommending-stage-3`).** Jonathan asked for stage 3 while Tubes gathers data. Codex was over its usage limit until 2026-12-19, so the OpenAI rater (`gpt-6-luna`) was reached through OpenCode's Go plan, the route Jonathan asked for the same day (`tools/run_rater.py cli opencode`, method M6).

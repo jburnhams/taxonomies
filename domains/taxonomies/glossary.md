@@ -76,7 +76,7 @@ case-insensitive matches (plurals included) over `design/*.md` and `domains/ux/`
 
 ### owner (`owner`)
 
-- **Definition**: An owner is a role of the person who settles disputes about a taxonomy and can veto any change to it.
+- **Definition**: An owner is a person who settles disputes about a taxonomy and can veto any change to it.
 - **Scope**: Named in `scope.md`; Jonathan for every domain so far (G1). Agents approve changes that pass T1-T6; the owner reviews the changelog.
 - **Example**: [spec §9, G1](../../design/spec.md#9-governance-how-a-taxonomy-changes)
 - **Near miss**: An approving agent: it approves a change under G1 but cannot overrule the owner.
@@ -84,7 +84,7 @@ case-insensitive matches (plurals included) over `design/*.md` and `domains/ux/`
 - **Related**: `veto`
 - **Status**: approved
 - **Warrant**: "owner" 13 (design/ and domains/ux/, 2026-11-26)
-- **History**: 2026-11-26 added (drafted from the spec and process; not yet tested); 2026-11-26 approved (ending conditions met after round 3; approved by Claude, Jonathan can veto)
+- **History**: 2026-11-26 added (drafted from the spec and process; not yet tested); 2026-11-26 approved (ending conditions met after round 3; approved by Claude, Jonathan can veto). 2026-12-24 redefined (its Kind already says role).
 
 ### competency question (`competency-question`)
 
@@ -369,7 +369,7 @@ case-insensitive matches (plurals included) over `design/*.md` and `domains/ux/`
 
 ### revision pass (`revision-pass`)
 
-- **Definition**: A revision pass is a happening in which a stage re-reads the earlier entries its harvest touches and records each change as an operation.
+- **Definition**: A revision pass is a pass in which a stage re-reads the earlier entries its harvest touches and records each change as an operation.
 - **Scope**: Clarifications are redefinitions or new near misses; breaking changes are splits, merges, moves or deprecations (G4, G5). Changed entries go back to `candidate` and are retested in that stage (method v1.1 M8).
 - **Aliases**: revision, review of earlier terms
 - **Example**: [agents stage 3 revision pass](../agents/stage-3/revision.md)
@@ -378,7 +378,7 @@ case-insensitive matches (plurals included) over `design/*.md` and `domains/ux/`
 - **Related**: `operation`, `term-backlog`
 - **Status**: candidate
 - **Warrant**: Z39.19 §11.3.1 ("periodic review of terminology"); Denton §2.3 step 7
-- **History**: 2026-11-27 added with method v1.1 M8 (proposed).
+- **History**: 2026-11-27 added with method v1.1 M8 (proposed). 2026-12-24 redefined (its Kind already says happening).
 
 ### changelog (`changelog`)
 
@@ -394,14 +394,14 @@ case-insensitive matches (plurals included) over `design/*.md` and `domains/ux/`
 
 ### status (`status`)
 
-- **Definition**: A status is a property of a term that says whether it is proposed, agreed or replaced.
+- **Definition**: A status is a state of a term that says whether it is proposed, agreed or replaced.
 - **Scope**: `candidate` (usable, not yet agreed), `approved`, or `deprecated` with a Replaced by field (G3, G5).
 - **Example**: [spec §9, G3](../../design/spec.md#9-governance-how-a-taxonomy-changes)
 - **Near miss**: The status of a domain in `scope.md` (`draft`, `in use`, `retired`), which covers the whole taxonomy.
 - **Kind**: property
 - **Status**: approved
 - **Warrant**: "status" 83 (design/ and domains/ux/, 2026-11-26)
-- **History**: 2026-11-26 added (drafted from the spec and process; not yet tested); 2026-11-26 approved (ending conditions met after round 3; approved by Claude, Jonathan can veto)
+- **History**: 2026-11-26 added (drafted from the spec and process; not yet tested); 2026-11-26 approved (ending conditions met after round 3; approved by Claude, Jonathan can veto). 2026-12-24 redefined (its Kind already says property).
 
 ### round (`round`)
 
@@ -417,7 +417,7 @@ case-insensitive matches (plurals included) over `design/*.md` and `domains/ux/`
 
 ### rater (`rater`)
 
-- **Definition**: A rater is a role of a model or person that sorts items using only the facets and glossary.
+- **Definition**: A rater is a participant, either a model or a person, that sorts items using only the facets and glossary.
 - **Scope**: At least two model families (J6); each answers alone, with the values shuffled.
 - **Aliases**: judge
 - **Example**: [ux round-1 answers](../ux/rounds/round-1/answers/claude.csv)
@@ -426,7 +426,7 @@ case-insensitive matches (plurals included) over `design/*.md` and `domains/ux/`
 - **Related**: `round`, `kappa`
 - **Status**: approved
 - **Warrant**: "rater" 57, "judge" 15 (design/ and domains/ux/, 2026-11-26)
-- **History**: 2026-11-26 added (drafted from the spec and process; not yet tested); 2026-11-26 approved (ending conditions met after round 3; approved by Claude, Jonathan can veto)
+- **History**: 2026-11-26 added (drafted from the spec and process; not yet tested); 2026-11-26 approved (ending conditions met after round 3; approved by Claude, Jonathan can veto). 2026-12-24 redefined (its Kind already says role).
 
 ### agreement test (`agreement-test`)
 
@@ -492,15 +492,16 @@ case-insensitive matches (plurals included) over `design/*.md` and `domains/ux/`
 
 ### adoption (`adoption`)
 
-- **Definition**: An adoption is a change that puts a whole taxonomy into use once its ending conditions hold.
+- **Definition**: An adoption is an operation that puts a whole taxonomy into use once its ending conditions hold.
 - **Scope**: Terms move to `approved` and `scope.md` to `in use` (process step 10); an agent approves, Jonathan can veto.
 - **Example**: [process step 10](../../design/process.md#step-10-adopt)
 - **Near miss**: Approving one term: an operation on one entry, where adoption covers the domain.
 - **Kind**: happening
+- **Broader**: `operation`
 - **Related**: `ending-condition`
 - **Status**: approved
 - **Warrant**: "adoption" 3 (design/ and domains/ux/, 2026-11-26)
-- **History**: 2026-11-26 added (drafted from the spec and process; not yet tested); 2026-11-26 approved (ending conditions met after round 3; approved by Claude, Jonathan can veto)
+- **History**: 2026-11-26 added (drafted from the spec and process; not yet tested); 2026-11-26 approved (ending conditions met after round 3; approved by Claude, Jonathan can veto). 2026-12-24 redefined: Broader `operation` recorded, wording clarified (`change` here is a part of a taxonomy; `operation`'s scope already names adopt).
 
 ### veto (`veto`)
 
@@ -516,14 +517,14 @@ case-insensitive matches (plurals included) over `design/*.md` and `domains/ux/`
 
 ### alias drift (`alias-drift`)
 
-- **Definition**: Alias drift is a property of a domain's writing in which aliases are used where the preferred label belongs.
+- **Definition**: Alias drift is a tendency in a domain's writing to use aliases where the preferred label belongs.
 - **Scope**: T12, counted in new docs after adoption. A rising count means the preferred label is losing.
 - **Example**: [spec §10, in use](../../design/spec.md#in-use-after-adoption)
 - **Near miss**: A new word with no entry (T13): drift is a known word used in place of the agreed one.
 - **Kind**: property
 - **Status**: approved
 - **Warrant**: "alias drift" 2 (design/ and domains/ux/, 2026-11-26)
-- **History**: 2026-11-26 added (drafted from the spec and process; not yet tested); 2026-11-26 approved (ending conditions met after round 3; approved by Claude, Jonathan can veto)
+- **History**: 2026-11-26 added (drafted from the spec and process; not yet tested); 2026-11-26 approved (ending conditions met after round 3; approved by Claude, Jonathan can veto). 2026-12-24 redefined (its Kind already says property).
 
 ### request (`request`)
 

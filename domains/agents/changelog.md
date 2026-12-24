@@ -6,6 +6,15 @@ named on each line (G1); Jonathan can reverse any of them.
 
 ## 2026-12-24
 
+**Parents recorded for definitions that already named one (T4).** No label, ID or alias changed and no term covers more or less than before, so nothing breaks for clients.
+
+- **redefine** (parent recorded) `retrieval` under `supply`, `blocking-monitor` under `second-model` and `content-bound-approval` under
+  `approval`. Each parent leaves the entry's Related, since a pair is never both (T1). For `content-bound-approval` the action
+  allowed is the run's use of the approved content. Proposed by: Claude. Approved by: Claude (J8).
+- **redefine** (clarified, non-breaking) `kill-switch`: "a switch", not "a control", which here is the area `control`. Proposed by: Claude. Approved by: Claude (J8).
+- **record** `agent` still starts "a model configured to act", so T4 still warns. It is not a kind of `language-model`, but the
+  words are Jonathan's own (J14), so the change is his to make.
+
 First trial of [`design/reuse.md`](../../design/reuse.md) (J38-J40) on the 44 kernel terms. No label, ID, alias or
 definition changed, so nothing breaks for clients.
 

@@ -96,7 +96,8 @@ reader. If none of these fits, look for a published relation before naming one.
 | agents | [MCP](../sources/mcp-schema/), [MCP Apps](../sources/mcp-apps-spec/), [Agent Skills](../sources/agent-skills-spec/), [OpenTelemetry](../sources/opentelemetry-genai/), [Agent Client Protocol](../sources/agent-client-protocol/), [A2A](../sources/a2a-protocol/), [Inspect AI](../sources/inspect-ai/), [PROV-O](../sources/prov-o/), [Artificial Intelligence Ontology](../sources/aio/), [Wikidata](../sources/wikidata/) |
 | everyday words | [Wikidata](../sources/wikidata/) for identity, [Open English WordNet](../sources/open-english-wordnet/) for meanings and "is a kind of" |
 
-The other domains' lists are in the plan and get added here, with a source folder each, when their terms are matched.
+Everyday words are matched in [`data/meanings/`](../data/meanings/README.md), where each word and picture has a meaning from
+WordNet. The other domains' lists are in the plan and get added here, with a source folder each, when their terms are matched.
 
 ## 6. When to stop (J40)
 

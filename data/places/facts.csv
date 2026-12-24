@@ -1,0 +1,723 @@
+id,fact,code,name,status,source
+Q16,currency,CAD,Canadian Dollar,,cldr
+Q16,language,chp,Chipewyan,official in part of it,cldr
+Q16,language,crk,Plains Cree,official in part of it,cldr
+Q16,language,den,Slave,official in part of it,cldr
+Q16,language,dgr,Dogrib,official in part of it,cldr
+Q16,language,en,English,official,cldr
+Q16,language,fr,French,official,cldr
+Q16,language,gwi,Gwichʼin,official in part of it,cldr
+Q16,language,iu,Inuktitut,official in part of it,cldr
+Q16,language,iu-Latn,Inuktitut,official in part of it,cldr
+Q17,currency,JPY,Japanese Yen,,cldr
+Q17,language,ja,Japanese,official,cldr
+Q20,currency,NOK,Norwegian Krone,,cldr
+Q20,language,nb,Norwegian Bokmål,official,cldr
+Q20,language,nn,Norwegian Nynorsk,official,cldr
+Q20,language,no,Norwegian,official,cldr
+Q20,language,se,Northern Sami,official in part of it,cldr
+Q27,currency,EUR,Euro,,cldr
+Q27,language,en,English,official,cldr
+Q27,language,ga,Irish,official,cldr
+Q28,currency,HUF,Hungarian Forint,,cldr
+Q28,language,hu,Hungarian,official,cldr
+Q29,currency,EUR,Euro,,cldr
+Q29,language,ast,Asturian,official in part of it,cldr
+Q29,language,ca,Catalan,official in part of it,cldr
+Q29,language,es,Spanish,official,cldr
+Q29,language,eu,Basque,official in part of it,cldr
+Q29,language,gl,Galician,official in part of it,cldr
+Q29,language,oc,Occitan,official in part of it,cldr
+Q30,currency,USD,US Dollar,,cldr
+Q30,language,en,English,official in practice,cldr
+Q30,language,es,Spanish,official in part of it,cldr
+Q30,language,haw,Hawaiian,official in part of it,cldr
+Q31,currency,EUR,Euro,,cldr
+Q31,language,de,German,official,cldr
+Q31,language,fr,French,official,cldr
+Q31,language,nl,Dutch,official,cldr
+Q32,currency,EUR,Euro,,cldr
+Q32,language,de,German,official,cldr
+Q32,language,fr,French,official,cldr
+Q32,language,lb,Luxembourgish,official,cldr
+Q33,currency,EUR,Euro,,cldr
+Q33,language,fi,Finnish,official,cldr
+Q33,language,sms,Skolt Sami,official in part of it,cldr
+Q33,language,sv,Swedish,official,cldr
+Q34,currency,SEK,Swedish Krona,,cldr
+Q34,language,fi,Finnish,official in part of it,cldr
+Q34,language,sv,Swedish,official,cldr
+Q35,currency,DKK,Danish Krone,,cldr
+Q35,language,da,Danish,official,cldr
+Q35,language,de,German,official in part of it,cldr
+Q35,language,kl,Kalaallisut,official in part of it,cldr
+Q36,currency,PLN,Polish Zloty,,cldr
+Q36,language,csb,Kashubian,official in part of it,cldr
+Q36,language,de,German,official in part of it,cldr
+Q36,language,lt,Lithuanian,official in part of it,cldr
+Q36,language,pl,Polish,official,cldr
+Q37,currency,EUR,Euro,,cldr
+Q37,language,lt,Lithuanian,official,cldr
+Q38,currency,EUR,Euro,,cldr
+Q38,language,fr,French,official in part of it,cldr
+Q38,language,it,Italian,official,cldr
+Q38,language,vec,Venetian,official in part of it,cldr
+Q39,currency,CHF,Swiss Franc,,cldr
+Q39,language,de,German,official,cldr
+Q39,language,fr,French,official,cldr
+Q39,language,gsw,Swiss German,official in practice,cldr
+Q39,language,it,Italian,official,cldr
+Q39,language,rm,Romansh,official in part of it,cldr
+Q40,currency,EUR,Euro,,cldr
+Q40,language,de,German,official,cldr
+Q40,language,hr,Croatian,official in part of it,cldr
+Q40,language,hu,Hungarian,official in part of it,cldr
+Q40,language,sl,Slovenian,official in part of it,cldr
+Q41,currency,EUR,Euro,,cldr
+Q41,language,el,Greek,official,cldr
+Q43,currency,TRY,Turkish Lira,,cldr
+Q43,language,tr,Turkish,official,cldr
+Q45,currency,EUR,Euro,,cldr
+Q45,language,pt,Portuguese,official,cldr
+Q55,currency,EUR,Euro,,cldr
+Q55,language,fy,Western Frisian,official in part of it,cldr
+Q55,language,nl,Dutch,official,cldr
+Q77,currency,UYU,Uruguayan Peso,,cldr
+Q77,language,es,Spanish,official,cldr
+Q79,currency,EGP,Egyptian Pound,,cldr
+Q79,language,ar,Arabic,official,cldr
+Q96,currency,MXN,Mexican Peso,,cldr
+Q96,language,es,Spanish,official in practice,cldr
+Q114,currency,KES,Kenyan Shilling,,cldr
+Q114,language,en,English,official,cldr
+Q114,language,sw,Swahili,official,cldr
+Q115,currency,ETB,Ethiopian Birr,,cldr
+Q115,language,am,Amharic,official,cldr
+Q117,currency,GHS,Ghanaian Cedi,,cldr
+Q117,language,ak,Akan,official in part of it,cldr
+Q117,language,ee,Ewe,official in part of it,cldr
+Q117,language,en,English,official,cldr
+Q117,language,gaa,Ga,official in part of it,cldr
+Q142,currency,EUR,Euro,,cldr
+Q142,language,fr,French,official,cldr
+Q145,currency,GBP,British Pound,,cldr
+Q145,language,cy,Welsh,official in part of it,cldr
+Q145,language,en,English,official,cldr
+Q145,language,ga,Irish,official in part of it,cldr
+Q145,language,gd,Scottish Gaelic,official in part of it,cldr
+Q148,currency,CNY,Chinese Yuan,,cldr
+Q148,language,bo,Tibetan,official in part of it,cldr
+Q148,language,ko,Korean,official in part of it,cldr
+Q148,language,mn-Mong,Mongolian,official in part of it,cldr
+Q148,language,ug,Uyghur,official in part of it,cldr
+Q148,language,za,Zhuang,official in part of it,cldr
+Q148,language,zh,Chinese,official,cldr
+Q155,currency,BRL,Brazilian Real,,cldr
+Q155,language,pt,Portuguese,official,cldr
+Q155,language,vec,Venetian,official in part of it,cldr
+Q159,currency,RUB,Russian Rouble,,cldr
+Q159,language,ady,Adyghe,official in part of it,cldr
+Q159,language,av,Avaric,official in part of it,cldr
+Q159,language,az-Cyrl,Azerbaijani,official in part of it,cldr
+Q159,language,ba,Bashkir,official in part of it,cldr
+Q159,language,bua,Buriat,official in part of it,cldr
+Q159,language,ce,Chechen,official in part of it,cldr
+Q159,language,inh,Ingush,official in part of it,cldr
+Q159,language,kbd,Kabardian,official in part of it,cldr
+Q159,language,koi,Komi-Permyak,official in part of it,cldr
+Q159,language,krc,Karachay-Balkar,official in part of it,cldr
+Q159,language,kum,Kumyk,official in part of it,cldr
+Q159,language,kv,Komi,official in part of it,cldr
+Q159,language,lbe,,official in part of it,cldr
+Q159,language,lez,Lezghian,official in part of it,cldr
+Q159,language,mdf,Moksha,official in part of it,cldr
+Q159,language,myv,Erzya,official in part of it,cldr
+Q159,language,ru,Russian,official,cldr
+Q159,language,sah,Yakut,official in part of it,cldr
+Q159,language,tt,Tatar,official in part of it,cldr
+Q159,language,tyv,Tuvinian,official in part of it,cldr
+Q159,language,udm,Udmurt,official in part of it,cldr
+Q183,currency,EUR,Euro,,cldr
+Q183,language,de,German,official,cldr
+Q183,language,frr,Northern Frisian,official in part of it,cldr
+Q184,currency,BYN,Belarusian Rouble,,cldr
+Q184,language,be,Belarusian,official,cldr
+Q184,language,ru,Russian,official,cldr
+Q189,currency,ISK,Icelandic Króna,,cldr
+Q189,language,is,Icelandic,official,cldr
+Q191,currency,EUR,Euro,,cldr
+Q191,language,et,Estonian,official,cldr
+Q211,currency,EUR,Euro,,cldr
+Q211,language,lv,Latvian,official,cldr
+Q212,currency,UAH,Ukrainian Hryvnia,,cldr
+Q212,language,ru,Russian,official in practice,cldr
+Q212,language,uk,Ukrainian,official,cldr
+Q213,currency,CZK,Czech Koruna,,cldr
+Q213,language,cs,Czech,official,cldr
+Q214,currency,EUR,Euro,,cldr
+Q214,language,sk,Slovak,official,cldr
+Q215,currency,EUR,Euro,,cldr
+Q215,language,sl,Slovenian,official,cldr
+Q215,language,vec,Venetian,official in part of it,cldr
+Q217,currency,MDL,Moldovan Leu,,cldr
+Q217,language,ro,Romanian,official,cldr
+Q218,currency,RON,Romanian Leu,,cldr
+Q218,language,ro,Romanian,official,cldr
+Q219,currency,EUR,Euro,,cldr
+Q219,language,bg,Bulgarian,official,cldr
+Q221,currency,MKD,Macedonian Denar,,cldr
+Q221,language,mk,Macedonian,official,cldr
+Q221,language,sq,Albanian,official in part of it,cldr
+Q222,currency,ALL,Albanian Lek,,cldr
+Q222,language,sq,Albanian,official,cldr
+Q223,currency,DKK,Danish Krone,,cldr
+Q223,language,kl,Kalaallisut,official,cldr
+Q224,currency,EUR,Euro,,cldr
+Q224,language,hr,Croatian,official,cldr
+Q224,language,it,Italian,official in part of it,cldr
+Q224,language,vec,Venetian,official in part of it,cldr
+Q225,currency,BAM,Bosnia-Herzegovina Convertible Mark,,cldr
+Q225,language,bs,Bosnian,official,cldr
+Q225,language,bs-Cyrl,Bosnian,official,cldr
+Q225,language,hr,Croatian,official,cldr
+Q225,language,sr,Serbian,official,cldr
+Q225,language,sr-Latn,Serbian,official,cldr
+Q227,currency,AZN,Azerbaijani Manat,,cldr
+Q227,language,az,Azerbaijani,official,cldr
+Q227,language,az-Cyrl,Azerbaijani,official,cldr
+Q228,currency,EUR,Euro,,cldr
+Q228,language,ca,Catalan,official,cldr
+Q229,currency,EUR,Euro,,cldr
+Q229,language,el,Greek,official,cldr
+Q229,language,tr,Turkish,official,cldr
+Q230,currency,GEL,Georgian Lari,,cldr
+Q230,language,ab,Abkhazian,official in part of it,cldr
+Q230,language,ka,Georgian,official,cldr
+Q230,language,os,Ossetic,official in part of it,cldr
+Q232,currency,KZT,Kazakhstani Tenge,,cldr
+Q232,language,kk,Kazakh,official,cldr
+Q232,language,ru,Russian,official,cldr
+Q233,currency,EUR,Euro,,cldr
+Q233,language,en,English,official,cldr
+Q233,language,mt,Maltese,official,cldr
+Q235,currency,EUR,Euro,,cldr
+Q235,language,fr,French,official,cldr
+Q236,currency,EUR,Euro,,cldr
+Q236,language,sr-Latn,Serbian,official,cldr
+Q237,currency,EUR,Euro,,cldr
+Q237,language,it,Italian,official in practice,cldr
+Q238,currency,EUR,Euro,,cldr
+Q238,language,it,Italian,official,cldr
+Q241,currency,CUP,Cuban Peso,,cldr
+Q241,language,es,Spanish,official,cldr
+Q242,currency,BZD,Belize Dollar,,cldr
+Q242,language,en,English,official,cldr
+Q244,currency,BBD,Barbadian Dollar,,cldr
+Q244,language,en,English,official,cldr
+Q252,currency,IDR,Indonesian Rupiah,,cldr
+Q252,language,id,Indonesian,official,cldr
+Q258,currency,ZAR,South African Rand,,cldr
+Q258,language,af,Afrikaans,official in part of it,cldr
+Q258,language,en,English,official,cldr
+Q258,language,nr,South Ndebele,official in part of it,cldr
+Q258,language,nso,Northern Sotho,official in part of it,cldr
+Q258,language,ss,Swati,official in part of it,cldr
+Q258,language,st,Southern Sotho,official in part of it,cldr
+Q258,language,tn,Tswana,official in part of it,cldr
+Q258,language,ts,Tsonga,official in part of it,cldr
+Q258,language,ve,Venda,official in part of it,cldr
+Q258,language,xh,Xhosa,official in part of it,cldr
+Q258,language,zu,Zulu,official in part of it,cldr
+Q262,currency,DZD,Algerian Dinar,,cldr
+Q262,language,ar,Arabic,official,cldr
+Q262,language,fr,French,official,cldr
+Q265,currency,UZS,Uzbekistani Som,,cldr
+Q265,language,uz,Uzbek,official,cldr
+Q265,language,uz-Cyrl,Uzbek,official,cldr
+Q298,currency,CLP,Chilean Peso,,cldr
+Q298,language,es,Spanish,official,cldr
+Q334,currency,SGD,Singapore Dollar,,cldr
+Q334,language,en,English,official,cldr
+Q334,language,ms,Malay,official,cldr
+Q334,language,ta,Tamil,official,cldr
+Q334,language,zh,Chinese,official,cldr
+Q347,currency,CHF,Swiss Franc,,cldr
+Q347,language,de,German,official,cldr
+Q347,language,gsw,Swiss German,official in practice,cldr
+Q398,currency,BHD,Bahraini Dinar,,cldr
+Q398,language,ar,Arabic,official,cldr
+Q399,currency,AMD,Armenian Dram,,cldr
+Q399,language,hy,Armenian,official,cldr
+Q403,currency,RSD,Serbian Dinar,,cldr
+Q403,language,hr,Croatian,official in part of it,cldr
+Q403,language,hu,Hungarian,official in part of it,cldr
+Q403,language,ro,Romanian,official in part of it,cldr
+Q403,language,sk,Slovak,official in part of it,cldr
+Q403,language,sr,Serbian,official,cldr
+Q403,language,sr-Latn,Serbian,official,cldr
+Q403,language,uk,Ukrainian,official in part of it,cldr
+Q408,currency,AUD,Australian Dollar,,cldr
+Q408,language,en,English,official in practice,cldr
+Q414,currency,ARS,Argentine Peso,,cldr
+Q414,language,es,Spanish,official,cldr
+Q419,currency,PEN,Peruvian Sol,,cldr
+Q419,language,es,Spanish,official,cldr
+Q419,language,qu,Quechua,official,cldr
+Q423,currency,KPW,North Korean Won,,cldr
+Q423,language,ko,Korean,official,cldr
+Q424,currency,KHR,Cambodian Riel,,cldr
+Q424,language,km,Khmer,official,cldr
+Q574,currency,USD,US Dollar,,cldr
+Q574,language,pt,Portuguese,official,cldr
+Q574,language,tet,Tetum,official,cldr
+Q657,currency,XAF,Central African CFA Franc,,cldr
+Q657,language,ar,Arabic,official,cldr
+Q657,language,fr,French,official,cldr
+Q664,currency,NZD,New Zealand Dollar,,cldr
+Q664,language,en,English,official in practice,cldr
+Q664,language,mi,Māori,official,cldr
+Q668,currency,INR,Indian Rupee,,cldr
+Q668,language,as,Assamese,official in part of it,cldr
+Q668,language,bn,Bangla,official in part of it,cldr
+Q668,language,en,English,official,cldr
+Q668,language,gu,Gujarati,official in part of it,cldr
+Q668,language,hi,Hindi,official,cldr
+Q668,language,kha,Khasi,official in part of it,cldr
+Q668,language,kn,Kannada,official in part of it,cldr
+Q668,language,kok,Konkani,official in part of it,cldr
+Q668,language,ks,Kashmiri,official in part of it,cldr
+Q668,language,mai,Maithili,official in part of it,cldr
+Q668,language,ml,Malayalam,official in part of it,cldr
+Q668,language,mr,Marathi,official in part of it,cldr
+Q668,language,ne,Nepali,official in part of it,cldr
+Q668,language,or,Odia,official in part of it,cldr
+Q668,language,pa,Punjabi,official in part of it,cldr
+Q668,language,sa,Sanskrit,official in part of it,cldr
+Q668,language,sat,Santali,official in part of it,cldr
+Q668,language,sd,Sindhi,official in part of it,cldr
+Q668,language,sd-Deva,Sindhi,official in part of it,cldr
+Q668,language,ta,Tamil,official in part of it,cldr
+Q668,language,te,Telugu,official in part of it,cldr
+Q668,language,ur,Urdu,official in part of it,cldr
+Q672,currency,AUD,Australian Dollar,,cldr
+Q672,language,en,English,official,cldr
+Q672,language,tvl,Tuvalu,official,cldr
+Q678,currency,TOP,Tongan Paʻanga,,cldr
+Q678,language,en,English,official,cldr
+Q678,language,to,Tongan,official,cldr
+Q683,currency,WST,Samoan Tala,,cldr
+Q683,language,en,English,official,cldr
+Q683,language,sm,Samoan,official,cldr
+Q685,currency,SBD,Solomon Islands Dollar,,cldr
+Q685,language,en,English,official,cldr
+Q686,currency,VUV,Vanuatu Vatu,,cldr
+Q686,language,bi,Bislama,official,cldr
+Q686,language,en,English,official,cldr
+Q686,language,fr,French,official,cldr
+Q691,currency,PGK,Papua New Guinean Kina,,cldr
+Q691,language,en,English,official,cldr
+Q691,language,ho,Hiri Motu,official,cldr
+Q691,language,tpi,Tok Pisin,official,cldr
+Q695,currency,USD,US Dollar,,cldr
+Q695,language,en,English,official,cldr
+Q695,language,pau,Palauan,official,cldr
+Q697,currency,AUD,Australian Dollar,,cldr
+Q697,language,en,English,official,cldr
+Q697,language,na,Nauru,official,cldr
+Q702,currency,USD,US Dollar,,cldr
+Q702,language,en,English,official,cldr
+Q709,currency,USD,US Dollar,,cldr
+Q709,language,en,English,official,cldr
+Q709,language,mh,Marshallese,official,cldr
+Q710,currency,AUD,Australian Dollar,,cldr
+Q710,language,en,English,official,cldr
+Q710,language,gil,Gilbertese,official,cldr
+Q711,currency,MNT,Mongolian Tugrik,,cldr
+Q711,language,mn,Mongolian,official,cldr
+Q712,currency,FJD,Fijian Dollar,,cldr
+Q712,language,en,English,official,cldr
+Q712,language,fj,Fijian,official,cldr
+Q712,language,hif,Fiji Hindi,official,cldr
+Q717,currency,VES,Venezuelan Bolívar,,cldr
+Q717,language,es,Spanish,official,cldr
+Q730,currency,SRD,Surinamese Dollar,,cldr
+Q730,language,nl,Dutch,official,cldr
+Q733,currency,PYG,Paraguayan Guarani,,cldr
+Q733,language,es,Spanish,official,cldr
+Q733,language,gn,Guarani,official,cldr
+Q734,currency,GYD,Guyanaese Dollar,,cldr
+Q734,language,en,English,official,cldr
+Q736,currency,USD,US Dollar,,cldr
+Q736,language,es,Spanish,official,cldr
+Q736,language,qu,Quechua,official,cldr
+Q739,currency,COP,Colombian Peso,,cldr
+Q739,language,es,Spanish,official,cldr
+Q750,currency,BOB,Bolivian Boliviano,,cldr
+Q750,language,ay,Aymara,official,cldr
+Q750,language,es,Spanish,official,cldr
+Q750,language,qu,Quechua,official,cldr
+Q754,currency,TTD,Trinidad & Tobago Dollar,,cldr
+Q754,language,en,English,official,cldr
+Q757,currency,XCD,East Caribbean Dollar,,cldr
+Q757,language,en,English,official,cldr
+Q760,currency,XCD,East Caribbean Dollar,,cldr
+Q760,language,en,English,official,cldr
+Q763,currency,XCD,East Caribbean Dollar,,cldr
+Q763,language,en,English,official,cldr
+Q766,currency,JMD,Jamaican Dollar,,cldr
+Q766,language,en,English,official,cldr
+Q769,currency,XCD,East Caribbean Dollar,,cldr
+Q769,language,en,English,official,cldr
+Q774,currency,GTQ,Guatemalan Quetzal,,cldr
+Q774,language,caa,,official in part of it,cldr
+Q774,language,cak,,official in part of it,cldr
+Q774,language,es,Spanish,official,cldr
+Q774,language,ixl,,official in part of it,cldr
+Q774,language,quc,Kʼicheʼ,official in part of it,cldr
+Q774,language,quv,,official in part of it,cldr
+Q774,language,usp,,official in part of it,cldr
+Q774,language,xin,,official in part of it,cldr
+Q778,currency,BSD,Bahamian Dollar,,cldr
+Q778,language,en,English,official,cldr
+Q781,currency,XCD,East Caribbean Dollar,,cldr
+Q781,language,en,English,official,cldr
+Q783,currency,HNL,Honduran Lempira,,cldr
+Q783,language,es,Spanish,official,cldr
+Q784,currency,XCD,East Caribbean Dollar,,cldr
+Q784,language,en,English,official,cldr
+Q785,currency,GBP,British Pound,,cldr
+Q785,language,en,English,official,cldr
+Q786,currency,DOP,Dominican Peso,,cldr
+Q786,language,es,Spanish,official,cldr
+Q790,currency,HTG,Haitian Gourde,,cldr
+Q790,currency,USD,US Dollar,,cldr
+Q790,language,fr,French,official,cldr
+Q790,language,ht,Haitian Creole,official,cldr
+Q792,currency,USD,US Dollar,,cldr
+Q792,language,es,Spanish,official,cldr
+Q794,currency,IRR,Iranian Rial,,cldr
+Q794,language,fa,Persian,official,cldr
+Q796,currency,IQD,Iraqi Dinar,,cldr
+Q796,language,ar,Arabic,official,cldr
+Q796,language,az-Arab,Azerbaijani,official in part of it,cldr
+Q796,language,ckb,Central Kurdish,official in part of it,cldr
+Q800,currency,CRC,Costa Rican Colón,,cldr
+Q800,language,es,Spanish,official,cldr
+Q801,currency,ILS,Israeli New Shekel,,cldr
+Q801,language,ar,Arabic,official,cldr
+Q801,language,he,Hebrew,official,cldr
+Q804,currency,PAB,Panamanian Balboa,,cldr
+Q804,currency,USD,US Dollar,,cldr
+Q804,language,es,Spanish,official,cldr
+Q805,currency,YER,Yemeni Rial,,cldr
+Q805,language,ar,Arabic,official,cldr
+Q810,currency,JOD,Jordanian Dinar,,cldr
+Q810,language,ar,Arabic,official,cldr
+Q811,currency,NIO,Nicaraguan Córdoba,,cldr
+Q811,language,es,Spanish,official,cldr
+Q813,currency,KGS,Kyrgyz Som,,cldr
+Q813,language,ky,Kyrgyz,official,cldr
+Q813,language,ru,Russian,official,cldr
+Q817,currency,KWD,Kuwaiti Dinar,,cldr
+Q817,language,ar,Arabic,official,cldr
+Q819,currency,LAK,Laotian Kip,,cldr
+Q819,language,lo,Lao,official,cldr
+Q822,currency,LBP,Lebanese Pound,,cldr
+Q822,language,ar,Arabic,official,cldr
+Q826,currency,MVR,Maldivian Rufiyaa,,cldr
+Q826,language,dv,Divehi,official,cldr
+Q833,currency,MYR,Malaysian Ringgit,,cldr
+Q833,language,ms,Malay,official,cldr
+Q836,currency,MMK,Myanmar Kyat,,cldr
+Q836,language,my,Burmese,official,cldr
+Q837,currency,NPR,Nepalese Rupee,,cldr
+Q837,language,ne,Nepali,official,cldr
+Q842,currency,OMR,Omani Rial,,cldr
+Q842,language,ar,Arabic,official,cldr
+Q843,currency,PKR,Pakistani Rupee,,cldr
+Q843,language,en,English,official,cldr
+Q843,language,ur,Urdu,official,cldr
+Q846,currency,QAR,Qatari Riyal,,cldr
+Q846,language,ar,Arabic,official,cldr
+Q851,currency,SAR,Saudi Riyal,,cldr
+Q851,language,ar,Arabic,official,cldr
+Q854,currency,LKR,Sri Lankan Rupee,,cldr
+Q854,language,si,Sinhala,official,cldr
+Q854,language,ta,Tamil,official,cldr
+Q858,currency,SYP,Syrian Pound,,cldr
+Q858,language,ar,Arabic,official,cldr
+Q863,currency,TJS,Tajikistani Somoni,,cldr
+Q863,language,tg,Tajik,official,cldr
+Q865,currency,TWD,New Taiwan Dollar,,cldr
+Q865,language,hak-Hant,Hakka Chinese,official,cldr
+Q865,language,nan-Hant,Min Nan Chinese,official,cldr
+Q865,language,zh-Hant,Traditional Chinese,official,cldr
+Q869,currency,THB,Thai Baht,,cldr
+Q869,language,th,Thai,official,cldr
+Q874,currency,TMT,Turkmenistani Manat,,cldr
+Q874,language,tk,Turkmen,official,cldr
+Q878,currency,AED,United Arab Emirates Dirham,,cldr
+Q878,language,ar,Arabic,official,cldr
+Q881,currency,VND,Vietnamese Dong,,cldr
+Q881,language,vi,Vietnamese,official,cldr
+Q884,currency,KRW,South Korean Won,,cldr
+Q884,language,ko,Korean,official,cldr
+Q889,currency,AFN,Afghan Afghani,,cldr
+Q889,language,fa,Persian,official,cldr
+Q889,language,ps,Pashto,official,cldr
+Q889,language,tk,Turkmen,official in part of it,cldr
+Q889,language,uz-Arab,Uzbek,official in part of it,cldr
+Q902,currency,BDT,Bangladeshi Taka,,cldr
+Q902,language,bn,Bangla,official,cldr
+Q912,currency,XOF,West African CFA Franc,,cldr
+Q912,language,fr,French,official,cldr
+Q916,currency,AOA,Angolan Kwanza,,cldr
+Q916,language,pt,Portuguese,official,cldr
+Q917,currency,BTN,Bhutanese Ngultrum,,cldr
+Q917,currency,INR,Indian Rupee,,cldr
+Q917,language,dz,Dzongkha,official,cldr
+Q921,currency,BND,Brunei Dollar,,cldr
+Q921,language,ms,Malay,official,cldr
+Q921,language,ms-Arab,Malay,official,cldr
+Q924,currency,TZS,Tanzanian Shilling,,cldr
+Q924,language,en,English,official,cldr
+Q924,language,sw,Swahili,official,cldr
+Q928,currency,PHP,Philippine Peso,,cldr
+Q928,language,ceb,Cebuano,official in part of it,cldr
+Q928,language,en,English,official,cldr
+Q928,language,fil,Filipino,official,cldr
+Q928,language,hil,Hiligaynon,official in part of it,cldr
+Q928,language,ilo,Iloko,official in part of it,cldr
+Q928,language,mdh,,official in part of it,cldr
+Q928,language,pag,Pangasinan,official in part of it,cldr
+Q928,language,tsg,,official in part of it,cldr
+Q928,language,war,Waray,official in part of it,cldr
+Q929,currency,XAF,Central African CFA Franc,,cldr
+Q929,language,fr,French,official,cldr
+Q929,language,sg,Sango,official,cldr
+Q945,currency,XOF,West African CFA Franc,,cldr
+Q945,language,fr,French,official,cldr
+Q948,currency,TND,Tunisian Dinar,,cldr
+Q948,language,ar,Arabic,official,cldr
+Q948,language,fr,French,official,cldr
+Q953,currency,ZMW,Zambian Kwacha,,cldr
+Q953,language,en,English,official,cldr
+Q954,currency,USD,US Dollar,,cldr
+Q954,currency,ZWG,Zimbabwean Gold,,cldr
+Q954,language,en,English,official,cldr
+Q954,language,nd,North Ndebele,official,cldr
+Q954,language,sn,Shona,official,cldr
+Q958,currency,SSP,South Sudanese Pound,,cldr
+Q958,language,en,English,official,cldr
+Q962,currency,XOF,West African CFA Franc,,cldr
+Q962,language,fr,French,official,cldr
+Q963,currency,BWP,Botswanan Pula,,cldr
+Q963,language,en,English,official,cldr
+Q963,language,tn,Tswana,official,cldr
+Q965,currency,XOF,West African CFA Franc,,cldr
+Q965,language,fr,French,official,cldr
+Q967,currency,BIF,Burundian Franc,,cldr
+Q967,language,en,English,official,cldr
+Q967,language,fr,French,official,cldr
+Q967,language,rn,Rundi,official,cldr
+Q970,currency,KMF,Comorian Franc,,cldr
+Q970,language,ar,Arabic,official,cldr
+Q970,language,fr,French,official,cldr
+Q970,language,wni,,official,cldr
+Q970,language,zdj,,official,cldr
+Q971,currency,XAF,Central African CFA Franc,,cldr
+Q971,language,fr,French,official,cldr
+Q974,currency,CDF,Congolese Franc,,cldr
+Q974,language,fr,French,official,cldr
+Q974,language,kg,Kongo,official in part of it,cldr
+Q974,language,ln,Lingala,official in part of it,cldr
+Q974,language,lua,Luba-Lulua,official in part of it,cldr
+Q974,language,sw,Swahili,official in part of it,cldr
+Q977,currency,DJF,Djiboutian Franc,,cldr
+Q977,language,ar,Arabic,official,cldr
+Q977,language,fr,French,official,cldr
+Q983,currency,XAF,Central African CFA Franc,,cldr
+Q983,language,es,Spanish,official,cldr
+Q983,language,fr,French,official,cldr
+Q983,language,pt,Portuguese,official,cldr
+Q986,currency,ERN,Eritrean Nakfa,,cldr
+Q986,language,ar,Arabic,official,cldr
+Q986,language,en,English,official,cldr
+Q986,language,ti,Tigrinya,official in practice,cldr
+Q1000,currency,XAF,Central African CFA Franc,,cldr
+Q1000,language,fr,French,official,cldr
+Q1005,currency,GMD,Gambian Dalasi,,cldr
+Q1005,language,en,English,official,cldr
+Q1006,currency,GNF,Guinean Franc,,cldr
+Q1006,language,fr,French,official,cldr
+Q1007,currency,XOF,West African CFA Franc,,cldr
+Q1007,language,pt,Portuguese,official,cldr
+Q1008,currency,XOF,West African CFA Franc,,cldr
+Q1008,language,fr,French,official,cldr
+Q1009,currency,XAF,Central African CFA Franc,,cldr
+Q1009,language,en,English,official,cldr
+Q1009,language,fr,French,official,cldr
+Q1011,currency,CVE,Cape Verdean Escudo,,cldr
+Q1011,language,pt,Portuguese,official,cldr
+Q1013,currency,LSL,Lesotho Loti,,cldr
+Q1013,currency,ZAR,South African Rand,,cldr
+Q1013,language,en,English,official,cldr
+Q1013,language,st,Southern Sotho,official,cldr
+Q1014,currency,LRD,Liberian Dollar,,cldr
+Q1014,language,en,English,official,cldr
+Q1016,currency,LYD,Libyan Dinar,,cldr
+Q1016,language,ar,Arabic,official,cldr
+Q1019,currency,MGA,Malagasy Ariary,,cldr
+Q1019,language,en,English,official,cldr
+Q1019,language,fr,French,official,cldr
+Q1019,language,mg,Malagasy,official,cldr
+Q1020,currency,MWK,Malawian Kwacha,,cldr
+Q1020,language,en,English,official,cldr
+Q1020,language,ny,Nyanja,official,cldr
+Q1025,currency,MRU,Mauritanian Ouguiya,,cldr
+Q1025,language,ar,Arabic,official,cldr
+Q1027,currency,MUR,Mauritian Rupee,,cldr
+Q1027,language,en,English,official,cldr
+Q1027,language,fr,French,official,cldr
+Q1028,currency,MAD,Moroccan Dirham,,cldr
+Q1028,language,ar,Arabic,official,cldr
+Q1028,language,fr,French,official in practice,cldr
+Q1028,language,tzm,Central Atlas Tamazight,official,cldr
+Q1029,currency,MZN,Mozambican Metical,,cldr
+Q1029,language,pt,Portuguese,official,cldr
+Q1030,currency,NAD,Namibian Dollar,,cldr
+Q1030,currency,ZAR,South African Rand,,cldr
+Q1030,language,en,English,official,cldr
+Q1032,currency,XOF,West African CFA Franc,,cldr
+Q1032,language,fr,French,official,cldr
+Q1033,currency,NGN,Nigerian Naira,,cldr
+Q1033,language,en,English,official,cldr
+Q1033,language,yo,Yoruba,official,cldr
+Q1036,currency,UGX,Ugandan Shilling,,cldr
+Q1036,language,en,English,official,cldr
+Q1036,language,sw,Swahili,official,cldr
+Q1037,currency,RWF,Rwandan Franc,,cldr
+Q1037,language,en,English,official,cldr
+Q1037,language,fr,French,official,cldr
+Q1037,language,rw,Kinyarwanda,official,cldr
+Q1039,currency,STN,São Tomé & Príncipe Dobra,,cldr
+Q1039,language,pt,Portuguese,official,cldr
+Q1041,currency,XOF,West African CFA Franc,,cldr
+Q1041,language,bjt,,official in part of it,cldr
+Q1041,language,bsc,,official in part of it,cldr
+Q1041,language,dyo,Jola-Fonyi,official in part of it,cldr
+Q1041,language,ff,Fulah,official in part of it,cldr
+Q1041,language,fr,French,official,cldr
+Q1041,language,knf,,official in part of it,cldr
+Q1041,language,mey-Latn,,official in part of it,cldr
+Q1041,language,mfv,,official in part of it,cldr
+Q1041,language,sav,,official in part of it,cldr
+Q1041,language,snf,,official in part of it,cldr
+Q1041,language,srr,Serer,official in part of it,cldr
+Q1041,language,tnr,,official in part of it,cldr
+Q1041,language,wo,Wolof,official in practice,cldr
+Q1042,currency,SCR,Seychellois Rupee,,cldr
+Q1042,language,en,English,official,cldr
+Q1042,language,fr,French,official,cldr
+Q1044,currency,SLE,Sierra Leonean Leone,,cldr
+Q1044,language,en,English,official,cldr
+Q1045,currency,SOS,Somali Shilling,,cldr
+Q1045,language,ar,Arabic,official,cldr
+Q1045,language,so,Somali,official,cldr
+Q1049,currency,SDG,Sudanese Pound,,cldr
+Q1049,language,ar,Arabic,official,cldr
+Q1049,language,en,English,official,cldr
+Q1050,currency,SZL,Swazi Lilangeni,,cldr
+Q1050,language,en,English,official,cldr
+Q1050,language,ss,Swati,official,cldr
+Q1183,currency,USD,US Dollar,,cldr
+Q1183,language,en,English,official in practice,cldr
+Q1183,language,es,Spanish,official,cldr
+Q1246,currency,EUR,Euro,,cldr
+Q1246,language,sq,Albanian,official,cldr
+Q1246,language,sr,Serbian,official,cldr
+Q1246,language,sr-Latn,Serbian,official,cldr
+Q4628,currency,DKK,Danish Krone,,cldr
+Q4628,language,fo,Faroese,official,cldr
+Q5689,currency,EUR,Euro,,cldr
+Q5689,language,sv,Swedish,official,cldr
+Q5785,currency,KYD,Cayman Islands Dollar,,cldr
+Q5785,language,en,English,official,cldr
+Q6250,currency,MAD,Moroccan Dirham,,cldr
+Q6250,language,ar,Arabic,official,cldr
+Q8646,currency,HKD,Hong Kong Dollar,,cldr
+Q8646,language,en,English,official,cldr
+Q8646,language,zh-Hant,Traditional Chinese,official,cldr
+Q9648,currency,FKP,Falkland Islands Pound,,cldr
+Q9648,language,en,English,official,cldr
+Q9676,currency,GBP,British Pound,,cldr
+Q9676,language,en,English,official,cldr
+Q9676,language,gv,Manx,official,cldr
+Q11703,currency,USD,US Dollar,,cldr
+Q11703,language,en,English,official in practice,cldr
+Q13353,currency,XCD,East Caribbean Dollar,,cldr
+Q13353,language,en,English,official,cldr
+Q14773,currency,MOP,Macanese Pataca,,cldr
+Q14773,language,pt,Portuguese,official,cldr
+Q14773,language,yue,Cantonese,official in practice,cldr
+Q14773,language,zh-Hant,Traditional Chinese,official,cldr
+Q16635,currency,USD,US Dollar,,cldr
+Q16635,language,ch,Chamorro,official,cldr
+Q16635,language,en,English,official in practice,cldr
+Q16641,currency,USD,US Dollar,,cldr
+Q16641,language,en,English,official in practice,cldr
+Q16641,language,sm,Samoan,official,cldr
+Q16644,currency,USD,US Dollar,,cldr
+Q16644,language,en,English,official in practice,cldr
+Q18221,currency,USD,US Dollar,,cldr
+Q18221,language,en,English,official,cldr
+Q21203,currency,AWG,Aruban Florin,,cldr
+Q21203,language,nl,Dutch,official,cldr
+Q21203,language,pap,Papiamento,official,cldr
+Q23635,currency,BMD,Bermudian Dollar,,cldr
+Q23635,language,en,English,official,cldr
+Q25228,currency,XCD,East Caribbean Dollar,,cldr
+Q25228,language,en,English,official,cldr
+Q25230,currency,GBP,British Pound,,cldr
+Q25230,language,en,English,official,cldr
+Q25279,currency,XCG,Caribbean guilder,,cldr
+Q25279,language,nl,Dutch,official,cldr
+Q25279,language,pap,Papiamento,official in practice,cldr
+Q25305,currency,USD,US Dollar,,cldr
+Q25305,language,en,English,official,cldr
+Q25362,currency,EUR,Euro,,cldr
+Q25362,language,fr,French,official,cldr
+Q26273,currency,XCG,Caribbean guilder,,cldr
+Q26273,language,en,English,official,cldr
+Q26273,language,nl,Dutch,official,cldr
+Q26988,currency,NZD,New Zealand Dollar,,cldr
+Q26988,language,en,English,official,cldr
+Q30971,currency,XPF,CFP Franc,,cldr
+Q30971,language,fr,French,official,cldr
+Q30971,language,ty,Tahitian,official,cldr
+Q31057,currency,AUD,Australian Dollar,,cldr
+Q31057,language,en,English,official,cldr
+Q33788,currency,XPF,CFP Franc,,cldr
+Q33788,language,fr,French,official,cldr
+Q34020,currency,NZD,New Zealand Dollar,,cldr
+Q34020,language,en,English,official,cldr
+Q34020,language,niu,Niuean,official,cldr
+Q34617,currency,EUR,Euro,,cldr
+Q34617,language,fr,French,official,cldr
+Q35086,currency,GBP,British Pound,,cldr
+Q35086,language,en,English,official,cldr
+Q35555,currency,XPF,CFP Franc,,cldr
+Q35555,language,fr,French,official,cldr
+Q35672,currency,NZD,New Zealand Dollar,,cldr
+Q35672,language,en,English,official,cldr
+Q43448,currency,USD,US Dollar,,cldr
+Q43448,language,en,English,official,cldr
+Q126125,currency,EUR,Euro,,cldr
+Q126125,language,fr,French,official,cldr
+Q129003,currency,EUR,Euro,,cldr
+Q131198,currency,AUD,Australian Dollar,,cldr
+Q192184,currency,SHP,St Helena Pound,,cldr
+Q192184,language,en,English,official,cldr
+Q219060,currency,ILS,Israeli New Shekel,,cldr
+Q219060,currency,JOD,Jordanian Dinar,,cldr
+Q219060,language,ar,Arabic,official,cldr

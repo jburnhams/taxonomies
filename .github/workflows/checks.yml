@@ -27,9 +27,11 @@ jobs:
       - name: Reasoner (HermiT comes with owlready2; Java is on the runner)
         run: python3 -m pip install --break-system-packages owlready2==0.51
       - name: Tool tests
-        run: python3 -m unittest tools.test_tools tools.test_links tools.test_places
+        run: python3 -m unittest tools.test_tools tools.test_links tools.test_places tools.test_meanings
       - name: Place data
         run: python3 tools/check_places.py
+      - name: Meanings of words and pictures
+        run: python3 tools/check_meanings.py
       - name: Citations
         run: python3 tools/check_citations.py
       - name: Domain checks (T1 to T6, T13, T14)

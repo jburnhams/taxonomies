@@ -3,6 +3,14 @@
 Every change as a named operation (spec G4), newest day first. The approving agent is
 named on each line (G1); Jonathan can reverse any of them.
 
+## 2026-12-24
+
+- **redefine** (clarified, non-breaking) six terms whose definitions named another of our terms in its everyday sense (T4).
+  Five gain no parent, because "an owner is a role" is a statement about its Kind, which the entry already records:
+  `owner` ("a person"), `rater` ("a participant, either a model or a person"), `revision-pass` ("a pass"), `status`
+  ("a state") and `alias-drift` ("a tendency"). `adoption` is now "an operation", with that parent recorded: `operation`
+  already lists adopt, and `change` here is a part of a taxonomy. Proposed by: Claude. Approved by: Claude (J8).
+
 ## 2026-11-27
 
 - **redefine** `request`: a `term-request` issue in this repo, not a record in a domain repo's file (Jonathan chose issues for J27). Approved by: Claude (G1).
