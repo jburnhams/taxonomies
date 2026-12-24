@@ -2,6 +2,24 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-24 (key concepts)
+
+**703 things a picture or model library should be able to show** (branch `claude/project-thread-iesqfr`). Jonathan asked for
+strata-taxonomy to serve a list of key nouns and concepts that each app reads to check it has them. Nothing breaking.
+
+- **new** `domains/pictures/wordlists/key-concepts.csv`: chosen by Claude from the words common in children's books and
+  television, by whether they can be drawn; no person has checked it. Each has a group to filter by and a level, 1 being the most common.
+- `tools/check_meanings.py`, `tools/test_meanings.py`: every key concept has a level, a group and a main meaning no other has.
+- `domains/pictures/scope.md`: what the list is for. `domains/pictures/changelog.md`.
+
+## 2026-12-24 (when an outside definition is the same)
+
+**J44 adopted: what counts as the same, and how wide is too wide** (branch `claude/project-thread-iesqfr`). Jonathan chose
+"Adopt it". Nothing breaking: the 44 agents terms were already settled this way.
+
+- `design/reuse.md` §1: three rules, with examples. `design/decisions.md`: J44 moved to the decided table.
+- `domains/agents/second-reading.md`: points at the rules instead of the proposal.
+
 ## 2026-12-24 (second reading of the agents terms)
 
 **A second model read the 44 agents terms blind, and the 16 differences are settled** (branch

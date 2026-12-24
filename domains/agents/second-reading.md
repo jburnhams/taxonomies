@@ -54,4 +54,4 @@ Nearly all of them come from two things the rule did not say, so each reader gue
    picked out the same things.
 2. **How wide is too wide?** The second reader counted very general words ("capability") as a wider match.
 
-J44 in [`design/decisions.md`](../../design/decisions.md) proposes an answer to both.
+[`design/reuse.md`](../../design/reuse.md) §1 now answers both (J44, adopted 2026-12-24).

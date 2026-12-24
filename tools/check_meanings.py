@@ -63,6 +63,22 @@ def check_other_names(table, pictures):
     return bad
 
 
+def check_key_concepts(table, links):
+    """The things a picture library should cover. An app finds its own by meaning, so each needs one, and no two share it."""
+    bad = [f"key concept {w}: listed {n} times" for w, n in collections.Counter(r["word"] for r in table).items() if n > 1]
+    bad += [f"key concept {r['word']}: level {r['level']!r} is not 1, 2 or 3" for r in table if r["level"] not in ("1", "2", "3")]
+    bad += [f"key concept {r['word']}: has no group" for r in table if not r["group"]]
+    main = {x["id"]: x["meaning"] for x in links if x["list"] == "word" and x["use"] == "main"}
+    first = {}
+    for r in table:
+        meaning = main.get(r["word"])
+        if not meaning:
+            bad.append(f"key concept {r['word']}: has no main meaning in links.csv")
+        elif first.setdefault(meaning, r["word"]) != r["word"]:
+            bad.append(f"key concept {r['word']}: means the same as {first[meaning]}")
+    return bad
+
+
 def main():
     lists, data = ROOT / "domains" / "learning" / "wordlists", ROOT / "data"
     pictures = rows(ROOT / "domains" / "pictures" / "concepts.csv")
@@ -76,6 +92,7 @@ def main():
                                 {p["id"] for p in rows(data / "places" / "places.csv")},
                                 {f["code"] for f in rows(data / "places" / "facts.csv") if f["fact"] == "currency"})
     bad += check_other_names(rows(ROOT / "domains" / "pictures" / "wordlists" / "other-names.csv"), pictures)
+    bad += check_key_concepts(rows(ROOT / "domains" / "pictures" / "wordlists" / "key-concepts.csv"), rows(data / "meanings" / "links.csv"))
     return bad
 
 

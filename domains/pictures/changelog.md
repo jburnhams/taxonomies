@@ -1,5 +1,10 @@
 # Pictures taxonomy: changelog
 
+## 2026-12-24 (key concepts)
+
+**A list of what a library should cover** (branch `claude/project-thread-iesqfr`). [`wordlists/key-concepts.csv`](./wordlists/key-concepts.csv)
+(**new**), 703 `candidate` words joined to pictures by meaning; see [`scope.md`](./scope.md). No concept is added or changed. Proposed by: Claude.
+
 ## 2026-12-24 (things with a 3D model)
 
 **51 concepts added (`922`-`972`) and a list of other names** (branch `claude/project-thread-iesqfr`). **add**, nothing breaking.

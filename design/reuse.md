@@ -3,7 +3,7 @@
 **In one line**: before we define a term we look for it in outside sources, record what we found, and
 say what sort of thing it is and how it relates to other terms in words that already have published definitions.
 
-**Status**: adopted 2026-12-24 (J38-J40) and being tried on the 44 kernel terms of `domains/agents/`.
+**Status**: adopted 2026-12-24 (J38-J40, J44) and being tried on the 44 kernel terms of `domains/agents/`.
 No other domain has to follow the format until that trial is judged.
 
 **In plain words**: people have already worked out what a "tool", a "revision" or a "sandbox" is, and some
@@ -25,6 +25,12 @@ For every term, new or existing, in this order:
   match decides. A `relatedMatch` never counts: it records a link worth knowing, or a false friend.
 - **A matching word is not a match.** Name an example that one definition lets in and the other keeps out. An
   OpenTelemetry "evaluation" is one score for one response; our `eval` is a set of tasks.
+- **The same means the same things** (J44). A source is an exact match when no example fits one definition but not the
+  other, even if its sentence leaves out a detail that ours gives.
+- **A wider match has to say something about our term** (J44). It counts only when our definition could be written as theirs
+  plus what differs: a sandbox for tool calls is a sandbox. Wikidata's "capability" is any ability at all, so it does not
+  count for `model-capability`.
+- **A flag or a message about a thing** counts only when it says what the thing is (J44); otherwise it is a `relatedMatch`.
 - **An outside source can be wrong.** Keep the identifier, reject the claim and say why. Wikidata files every
   MCP server under web services, but a local one is not.
 - **Pin the version**, because sources change. OpenTelemetry's AI conventions are still marked "development".
