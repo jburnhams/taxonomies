@@ -3590,6 +3590,8 @@ word,prey,prey,exact oewn-02155533-n oewn-01206120-v,exact oewn-02155533-n oewn-
 word,price,price,exact oewn-13324337-n,exact oewn-13324337-n,
 word,prick,prick,exact oewn-01443420-v oewn-02127889-v,exact oewn-00946605-n oewn-02127889-v,exact oewn-01443420-v
 word,pride,pride,exact oewn-07546924-n oewn-08011720-n,exact oewn-07523725-n oewn-08011720-n,exact oewn-07546924-n oewn-08011720-n
+word,prince,prince,,,exact oewn-10492384-n
+word,princess,princess,,,exact oewn-10493649-n
 word,print,print,exact oewn-01750523-v oewn-01751753-v oewn-06811608-n,exact oewn-06691047-n oewn-01750523-v,exact oewn-01751753-v oewn-06811608-n
 word,printer,printer,exact oewn-04011143-n,exact oewn-04011143-n,
 word,prison,prison,exact oewn-04012006-n,exact oewn-04012006-n,
@@ -3644,6 +3646,7 @@ word,quality,quality,exact oewn-04735326-n oewn-04731092-n,exact oewn-04735326-n
 word,quantity,quantity,exact oewn-00033914-n,exact oewn-00033914-n,
 word,quarter,quarter,exact oewn-13759620-n oewn-15259739-n,exact oewn-13759620-n oewn-15259739-n,
 word,quarters,quarters,none,none,
+word,queen,queen,,,exact oewn-10518940-n
 word,quest,quest,exact oewn-00948466-n,exact oewn-00948466-n,
 word,question,question,exact oewn-07211342-n,exact oewn-07211342-n oewn-04764777-n oewn-00786670-v,
 word,queue,queue,exact oewn-08449355-n oewn-02040600-v,exact oewn-08449355-n oewn-02040600-v,

@@ -5877,6 +5877,7 @@ oewn-10078970-n,noun,enrollee,a person who enrolls in (or is enrolled in) a clas
 oewn-10097373-n,noun,fan|buff|devotee|lover,an ardent follower and admirer,person,oewn-10119144-n,
 oewn-10098586-n,noun,farmer|granger|sodbuster,a person who operates a farm,person,oewn-09637345-n,Q131512
 oewn-10100638-n,noun,father|male parent|begetter,a male parent (also used as a term of address to your father),person,oewn-10419190-n,Q7565
+oewn-10103592-n,noun,female aristocrat,a woman who is an aristocrat,person,oewn-09827177-n|oewn-10807146-n,
 oewn-10103812-n,noun,female offspring,a child who is female,person,oewn-09937706-n|oewn-09642198-n,
 oewn-10103950-n,noun,female sibling,a person's sister,person,oewn-10256766-n,
 oewn-10104064-n,noun,female child|girl|little girl,a youthful female person,person,oewn-09642198-n,
@@ -5957,9 +5958,12 @@ oewn-10459618-n,noun,player|participant,a person who participates in or is skill
 oewn-10462744-n,noun,plunderer|pillager|looter|spoiler|despoiler|raider|freebooter,someone who takes spoils or plunder (as in war),person,oewn-10727453-n,
 oewn-10468557-n,noun,police officer|officer,a member of a police force,person,oewn-10269156-n,Q384593
 oewn-10486484-n,noun,preserver,someone who keeps safe from harm or danger,person,oewn-09786620-n,
+oewn-10492384-n,noun,prince,a male member of a royal family other than the sovereign (especially the son of a sovereign),person,oewn-09827177-n|oewn-10306910-n,
+oewn-10493649-n,noun,princess,a female member of a royal family other than the queen (especially the daughter of a sovereign),person,oewn-09827177-n|oewn-10807146-n,
 oewn-10494535-n,noun,principal,"(criminal law) any person involved in a criminal offense, regardless of whether the person profits from such involvement",person,oewn-09657157-n,
 oewn-10495671-n,noun,prisoner|captive,a person who is confined; especially a prisoner of war,person,oewn-09653829-n,
 oewn-10499838-n,noun,professional|professional person,a person engaged in one of the learned professions,person,oewn-09786620-n,
+oewn-10518940-n,noun,queen|queen regnant|female monarch,a female sovereign ruler,person,oewn-10103592-n,
 oewn-10541628-n,noun,representative,a person who represents others,person,oewn-10371605-n,
 oewn-10552570-n,noun,rival|challenger|competitor|competition|contender,the contestant you hope to defeat,person,oewn-09636221-n,
 oewn-10560786-n,noun,ruler|swayer,a person who rules or commands,person,oewn-09786620-n,Q1097498

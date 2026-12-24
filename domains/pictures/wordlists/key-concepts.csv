@@ -56,6 +56,7 @@ present,present,home,1,candidate
 seat,seat,home,1,candidate
 bowl,bowl,home,1,candidate
 clock,clock,home,1,candidate
+bag,bag,home,1,candidate
 clothes,clothes,clothes,1,candidate
 hat,hat,clothes,1,candidate
 pocket,pocket,clothes,1,candidate
@@ -180,6 +181,7 @@ uncle,uncle,people,2,candidate
 captain,captain,people,2,candidate
 fairy,fairy,people,2,candidate
 ghost,ghost,people,2,candidate
+queen,queen,people,2,candidate
 fur,fur,animals,2,candidate
 horse,horse,animals,2,candidate
 mouse,mouse,animals,2,candidate
@@ -283,7 +285,7 @@ collar,collar,clothes,2,candidate
 park,park,places,2,candidate
 bedroom,bedroom,places,2,candidate
 roof,roof,places,2,candidate
-stair,stair,places,2,candidate
+stairs,stairs,places,2,candidate
 ceiling,ceiling,places,2,candidate
 city,city,places,2,candidate
 pool,pool,places,2,candidate
@@ -306,8 +308,10 @@ wheel,wheel,transport,2,candidate
 bus,bus,transport,2,candidate
 engine,engine,transport,2,candidate
 ship,ship,transport,2,candidate
+fire engine,fire engine,transport,2,candidate
 machine,machine,tools,2,candidate
 computer,computer,tools,2,candidate
+paint,paint,tools,2,candidate
 slide,slide,toys and music,2,candidate
 swing,swing,toys and music,2,candidate
 toy,toy,toys and music,2,candidate
@@ -413,6 +417,11 @@ policeman,policeman,people,3,candidate
 unicorn,unicorn,people,3,candidate
 knight,knight,people,3,candidate
 gnome,gnome,people,3,candidate
+son,son,people,3,candidate
+daughter,daughter,people,3,candidate
+prince,prince,people,3,candidate
+princess,princess,people,3,candidate
+driver,driver,people,3,candidate
 cow,cow,animals,3,candidate
 rat,rat,animals,3,candidate
 frog,frog,animals,3,candidate
@@ -620,6 +629,7 @@ taxi,taxi,transport,3,candidate
 ambulance,ambulance,transport,3,candidate
 scooter,scooter,transport,3,candidate
 tractor,tractor,transport,3,candidate
+police car,police car,transport,3,candidate
 pipe,pipe,tools,3,candidate
 bolt,bolt,tools,3,candidate
 tool,tool,tools,3,candidate
@@ -632,6 +642,8 @@ lever,lever,tools,3,candidate
 robot,robot,tools,3,candidate
 hinge,hinge,tools,3,candidate
 pedal,pedal,tools,3,candidate
+net,net,tools,3,candidate
+wire,wire,tools,3,candidate
 drum,drum,toys and music,3,candidate
 puzzle,puzzle,toys and music,3,candidate
 sling,sling,toys and music,3,candidate

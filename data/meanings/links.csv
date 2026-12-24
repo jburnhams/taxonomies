@@ -4158,6 +4158,8 @@ word,prick,prick,exact,oewn-01443420-v,main,majority
 word,prick,prick,exact,oewn-02127889-v,also,majority
 word,pride,pride,exact,oewn-07546924-n,main,majority
 word,pride,pride,exact,oewn-08011720-n,also,majority
+word,prince,prince,exact,oewn-10492384-n,main,third reader
+word,princess,princess,exact,oewn-10493649-n,main,third reader
 word,print,print,exact,oewn-01751753-v,main,third reader
 word,print,print,exact,oewn-01750523-v,also,third reader
 word,print,print,exact,oewn-06811608-n,also,third reader
@@ -4223,6 +4225,7 @@ word,quantity,quantity,exact,oewn-00033914-n,main,all
 word,quarter,quarter,exact,oewn-13759620-n,main,all
 word,quarter,quarter,exact,oewn-15259739-n,also,all
 word,quarters,quarters,none,,,all
+word,queen,queen,exact,oewn-10518940-n,main,third reader
 word,quest,quest,exact,oewn-00948466-n,main,all
 word,question,question,exact,oewn-07211342-n,main,all
 word,queue,queue,exact,oewn-08449355-n,main,all
