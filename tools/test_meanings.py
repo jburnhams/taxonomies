@@ -42,6 +42,15 @@ class Tables(unittest.TestCase):
         self.assertEqual(bad, ["other name Sleds: there is no picture 'sleigh'",
                                "other name Sleds: is a picture's own name", "other name sledge: listed 2 times"])
 
+    def test_a_key_concept_needs_a_level_a_group_and_a_meaning_of_its_own(self):
+        links = [{"list": "word", "id": w, "use": "main", "meaning": m} for w, m in (("cup", "a"), ("mug", "b"), ("beaker", "a"))]
+        row = {"group": "home", "level": "1"}
+        good = [{"word": "cup", **row}, {"word": "mug", **row}]
+        self.assertEqual(c.check_key_concepts(good, links), [])
+        bad = c.check_key_concepts([*good, {"word": "beaker", **row}, {"word": "jug", "group": "", "level": "4"}], links)
+        self.assertEqual(bad, ["key concept jug: level '4' is not 1, 2 or 3", "key concept jug: has no group",
+                               "key concept beaker: means the same as cup", "key concept jug: has no main meaning in links.csv"])
+
     def test_the_committed_tables_hold_together(self):
         self.assertEqual(c.main(), [])
 

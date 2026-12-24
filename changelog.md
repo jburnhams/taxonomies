@@ -2,6 +2,16 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-24 (key concepts)
+
+**703 things a picture or model library should be able to show** (branch `claude/project-thread-iesqfr`). Jonathan asked for
+strata-taxonomy to serve a list of key nouns and concepts that each app reads to check it has them. Nothing breaking.
+
+- **new** `domains/pictures/wordlists/key-concepts.csv`: chosen by Claude from the words common in children's books and
+  television, by whether they can be drawn; no person has checked it. Each has a group to filter by and a level, 1 being the most common.
+- `tools/check_meanings.py`, `tools/test_meanings.py`: every key concept has a level, a group and a main meaning no other has.
+- `domains/pictures/scope.md`: what the list is for. `domains/pictures/changelog.md`.
+
 ## 2026-12-24 (when an outside definition is the same)
 
 **J44 adopted: what counts as the same, and how wide is too wide** (branch `claude/project-thread-iesqfr`). Jonathan chose

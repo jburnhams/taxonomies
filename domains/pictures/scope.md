@@ -28,6 +28,14 @@ Etch owns **all non-parametric pictures** across apps: concept illustrations use
 
 Current `concepts.csv` holds **972 rows**: the 902 original Flashtap catalogue pictures (`1`-`902`), the 17 early-learning concepts needed to close `domains/learning/wordlists/picture-words.csv` (`903`-`919`, `subject_group=unsorted` pending a future facet round), and the two prefixed interactive maps Flashtap references (`920` `map:uk` with alias `map:uk-countries`; `921` `map:world` with alias `map:world-continents`, kept distinct from the flat `world map` illustration at row `902`), and 51 things that strata-threedee has a 3D model of (`922`-`972`, no picture yet). Other everyday words for these are in [`wordlists/other-names.csv`](./wordlists/other-names.csv).
 
+## Key concepts: what a library should cover
+
+[`wordlists/key-concepts.csv`](./wordlists/key-concepts.csv) lists the things, places, people, actions and describing words
+that every picture or model library should be able to show, so that each app can check itself for gaps. It says what is
+wanted, never what an app has. `group` is there to filter by (a 3D library has no use for `actions`; it is not a facet and has had no round).
+`level` is how common the word is in children's books and television: 1 first, 3 last. Each word's meaning is in
+[`data/meanings/`](../../data/meanings/README.md). An app has a concept when one of its own has the same meaning, whatever it is called.
+
 ## Competency questions (stage 1)
 
 1. Which broad kind of thing does a concept show: a living thing, a food, a place or vehicle, an object or an activity?
