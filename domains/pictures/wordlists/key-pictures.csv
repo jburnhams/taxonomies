@@ -39,13 +39,12 @@ boy,boy,people,boy,candidate
 girl,girl,people,,candidate
 man,man,people,man,candidate
 woman,woman,people,woman,candidate
-mum,mum,people,,candidate
-dad,dad,people,,candidate
+mum,mum,people,woman,candidate
+dad,dad,people,man,candidate
 brother,brother,people,boy,candidate
 sister,sister,people,,candidate
-son,son,people,,candidate
+son,son,people,boy,candidate
 daughter,daughter,people,,candidate
-parent,parent,people,,candidate
 grandmother,grandmother,people,,candidate
 grandfather,grandfather,people,,candidate
 aunt,aunt,people,,candidate
@@ -90,18 +89,18 @@ blanket,blanket,home,,candidate
 sheet,sheet,home,,candidate
 towel,towel,home,,candidate
 curtain,curtain,home,,candidate
-carpet,carpet,home,,candidate
+carpet,carpet,home,rug,candidate
 table,table,home,table,candidate
 chair,chair,home,chair,candidate
 shelf,shelf,home,shelf,candidate
-cupboard,cupboard,home,,candidate
+cupboard,cupboard,home,cabinet,candidate
 drawer,drawer,home,,candidate
 wardrobe,wardrobe,home,,candidate
 mattress,mattress,home,,candidate
 desk,desk,home,,candidate
 lamp,lamp,home,lamp,candidate
 tap,tap,home,,candidate
-bath,bath,home,,candidate
+bath,bath,home,bathtub,candidate
 toilet,toilet,home,toilet,candidate
 kettle,kettle,home,,candidate
 pan,pan,home,,candidate
@@ -111,7 +110,7 @@ mug,mug,home,,candidate
 dish,dish,home,,candidate
 lid,lid,home,,candidate
 tray,tray,home,,candidate
-bin,bin,home,,candidate
+bin,bin,home,wastebasket,candidate
 mop,mop,home,,candidate
 fireplace,fireplace,home,,candidate
 chimney,chimney,home,,candidate
@@ -121,13 +120,13 @@ switch,switch,home,,candidate
 handle,handle,home,,candidate
 park,park,outdoors,,candidate
 town,town,outdoors,,candidate
-city,city,outdoors,,candidate
+city,city,outdoors,cityscape,candidate
 street,street,outdoors,,candidate
 road,road,outdoors,,candidate
 path,path,outdoors,,candidate
 pavement,pavement,outdoors,,candidate
 sea,sea,outdoors,,candidate
-beach,beach,outdoors,,candidate
+beach,beach,outdoors,beach with umbrella,candidate
 river,river,outdoors,,candidate
 lake,lake,outdoors,,candidate
 pond,pond,outdoors,,candidate
@@ -140,14 +139,13 @@ cave,cave,outdoors,,candidate
 valley,valley,outdoors,,candidate
 field,field,outdoors,,candidate
 farm,farm,outdoors,,candidate
-ground,ground,outdoors,,candidate
 sky,sky,outdoors,,candidate
 grass,grass,outdoors,,candidate
-tree,tree,outdoors,deciduous tree,candidate
+tree,tree,outdoors,tree,candidate
 branch,branch,outdoors,,candidate
-leaf,leaf,outdoors,fallen leaf,candidate
+leaf,leaf,outdoors,leaf,candidate
 twig,twig,outdoors,,candidate
-flower,flower,outdoors,white flower,candidate
+flower,flower,outdoors,flower,candidate
 petal,petal,outdoors,,candidate
 root,root,outdoors,,candidate
 seed,seed,outdoors,,candidate
@@ -157,14 +155,14 @@ sand,sand,outdoors,,candidate
 snow,snow,outdoors,,candidate
 frost,frost,outdoors,,candidate
 mist,mist,outdoors,,candidate
-storm,storm,outdoors,,candidate
+storm,storm,outdoors,cloud with lightning and rain,candidate
 rain,rain,outdoors,cloud with rain,candidate
 sun,sun,outdoors,sun,candidate
-moon,moon,outdoors,crescent moon,candidate
+moon,moon,outdoors,moon,candidate
 star,star,outdoors,star (sky),candidate
 cloud,cloud,outdoors,cloud,candidate
 puppy,puppy,animals,,candidate
-bunny,bunny,animals,,candidate
+bunny,bunny,animals,rabbit,candidate
 squirrel,squirrel,animals,,candidate
 pigeon,pigeon,animals,,candidate
 insect,insect,animals,,candidate
@@ -234,7 +232,7 @@ net,net,things,,candidate
 sail,sail,things,,candidate
 pipe,pipe,things,,candidate
 tube,tube,things,,candidate
-needle,needle,things,,candidate
+needle,needle,things,sewing needle,candidate
 thread,thread,things,thread,candidate
 yarn,yarn,things,yarn,candidate
 screw,screw,things,,candidate
@@ -243,18 +241,18 @@ wallet,wallet,things,,candidate
 stick,stick,things,,candidate
 button,button,things,,candidate
 crown,crown,things,crown,candidate
-sheep,sheep,animal,ewe,candidate
-cow,cow,animal,cow,candidate
-pig,pig,animal,pig,candidate
-horse,horse,animal,horse,candidate
-chicken,chicken,animal,rooster,candidate
-dog,dog,animal,dog,candidate
-cat,cat,animal,cat,candidate
-duck,duck,animal,duck,candidate
-lion,lion,animal,lion,candidate
-tiger,tiger,animal,tiger,candidate
-elephant,elephant,animal,elephant,candidate
-monkey,monkey,animal,monkey,candidate
+sheep,sheep,animals,ewe,candidate
+cow,cow,animals,cow,candidate
+pig,pig,animals,pig,candidate
+horse,horse,animals,horse,candidate
+chicken,chicken,animals,chicken,candidate
+dog,dog,animals,dog,candidate
+cat,cat,animals,cat,candidate
+duck,duck,animals,duck,candidate
+lion,lion,animals,lion,candidate
+tiger,tiger,animals,tiger,candidate
+elephant,elephant,animals,elephant,candidate
+monkey,monkey,animals,monkey,candidate
 apple,apple,food,red apple,candidate
 banana,banana,food,banana,candidate
 grapes,grapes,food,grapes,candidate
@@ -270,7 +268,7 @@ police-car,police car,vehicle,police car,candidate
 ambulance,ambulance,vehicle,ambulance,candidate
 fire-engine,fire engine,vehicle,fire engine,candidate
 bicycle,bicycle,vehicle,bicycle,candidate
-aeroplane,aeroplane,vehicle,airplane,candidate
+aeroplane,aeroplane,vehicle,aeroplane,candidate
 rocket,rocket,vehicle,rocket,candidate
 red-circle,red circle,shape,red circle,candidate
 blue-circle,blue circle,shape,blue circle,candidate
@@ -283,65 +281,65 @@ orange-square,orange square,shape,orange square,candidate
 white-square,white square,shape,white square,candidate
 black-square,black square,shape,black square,candidate
 orange-diamond,orange diamond,shape,orange diamond,candidate
-hat,hat,clothing-item,top hat,candidate
-pen,pen,everyday-thing,pen (writing),candidate
-map,map,everyday-thing,world map,candidate
-cap,cap,clothing-item,billed cap,candidate
-bat,bat,animal,bat (animal),candidate
-rat,rat,animal,rat,candidate
-ten,ten,everyday-thing,keycap 10,candidate
+hat,hat,clothes,top hat,candidate
+pen,pen,things,pen (writing),candidate
+map,map,things,map,candidate
+cap,cap,clothes,billed cap,candidate
+bat,bat,animals,bat (animal),candidate
+rat,rat,animals,rat,candidate
+ten,ten,things,keycap 10,candidate
 nut,nut,food,peanuts,candidate
-sock,sock,clothing-item,socks,candidate
-bell,bell,everyday-thing,bell,candidate
+sock,sock,clothes,socks,candidate
+bell,bell,things,bell,candidate
 log,log,nature-item,wood,candidate
-fox,fox,animal,fox,candidate
-box,box,everyday-thing,package,candidate
+fox,fox,animals,fox,candidate
+box,box,things,package,candidate
 web,web,nature-item,spider web,candidate
 van,van,vehicle,minibus,candidate
-fish,fish,animal,fish,candidate
+fish,fish,animals,fish,candidate
 ship,ship,vehicle,ship,candidate
 chips,chips,food,french fries,candidate
-ring,ring,everyday-thing,ring (jewellery),candidate
-book,book,everyday-thing,open book,candidate
-bee,bee,animal,honeybee,candidate
-coin,coin,everyday-thing,coin,candidate
-light,light,everyday-thing,light bulb,candidate
+ring,ring,things,ring (jewellery),candidate
+book,book,things,open book,candidate
+bee,bee,animals,honeybee,candidate
+coin,coin,things,coin,candidate
+light,light,things,light bulb,candidate
 boat,boat,vehicle,sailboat,candidate
-fork,fork,home-item,fork and knife,candidate
-bear,bear,animal,bear,candidate
-frog,frog,animal,frog,candidate
-snake,snake,animal,snake,candidate
-spider,spider,animal,spider,candidate
-mouse,mouse,animal,mouse (animal),candidate
-rabbit,rabbit,animal,rabbit,candidate
-donkey,donkey,animal,donkey,candidate
-wolf,wolf,animal,wolf,candidate
-panda,panda,animal,panda,candidate
-parrot,parrot,animal,parrot,candidate
-lizard,lizard,animal,lizard,candidate
-leopard,leopard,animal,leopard,candidate
-lobster,lobster,animal,lobster,candidate
-goat,goat,animal,goat,candidate
-owl,owl,animal,owl,candidate
-zebra,zebra,animal,zebra,candidate
-camel,camel,animal,camel,candidate
-snail,snail,animal,snail,candidate
-crab,crab,animal,crab,candidate
-chick,chick,animal,front-facing baby chick,candidate
-crocodile,crocodile,animal,crocodile,candidate
-dolphin,dolphin,animal,dolphin,candidate
-badger,badger,animal,badger,candidate
-turkey,turkey,animal,turkey (bird),candidate
-worm,worm,animal,worm,candidate
-deer,deer,animal,deer,candidate
-ant,ant,animal,ant,candidate
-coat,coat,clothing-item,coat,candidate
-shoe,shoe,clothing-item,man’s shoe,candidate
-boot,boot,clothing-item,woman’s boot,candidate
-scarf,scarf,clothing-item,scarf,candidate
-shorts,shorts,clothing-item,shorts,candidate
-dress,dress,clothing-item,dress,candidate
-shirt,shirt,clothing-item,t-shirt,candidate
+fork,fork,home,fork and knife,candidate
+bear,bear,animals,bear,candidate
+frog,frog,animals,frog,candidate
+snake,snake,animals,snake,candidate
+spider,spider,animals,spider,candidate
+mouse,mouse,animals,mouse (animal),candidate
+rabbit,rabbit,animals,rabbit,candidate
+donkey,donkey,animals,donkey,candidate
+wolf,wolf,animals,wolf,candidate
+panda,panda,animals,panda,candidate
+parrot,parrot,animals,parrot,candidate
+lizard,lizard,animals,lizard,candidate
+leopard,leopard,animals,leopard,candidate
+lobster,lobster,animals,lobster,candidate
+goat,goat,animals,goat,candidate
+owl,owl,animals,owl,candidate
+zebra,zebra,animals,zebra,candidate
+camel,camel,animals,camel,candidate
+snail,snail,animals,snail,candidate
+crab,crab,animals,crab,candidate
+chick,chick,animals,front-facing baby chick,candidate
+crocodile,crocodile,animals,crocodile,candidate
+dolphin,dolphin,animals,dolphin,candidate
+badger,badger,animals,badger,candidate
+turkey,turkey,animals,turkey (bird),candidate
+worm,worm,animals,worm,candidate
+deer,deer,animals,deer,candidate
+ant,ant,animals,ant,candidate
+coat,coat,clothes,coat,candidate
+shoe,shoe,clothes,man’s shoe,candidate
+boot,boot,clothes,woman’s boot,candidate
+scarf,scarf,clothes,scarf,candidate
+shorts,shorts,clothes,shorts,candidate
+dress,dress,clothes,dress,candidate
+shirt,shirt,clothes,shirt,candidate
 bread,bread,food,bread,candidate
 egg,egg,food,egg,candidate
 cake,cake,food,shortcake,candidate
@@ -353,44 +351,44 @@ butter,butter,food,butter,candidate
 pear,pear,food,pear,candidate
 bagel,bagel,food,bagel,candidate
 honey,honey,food,honey pot,candidate
-bucket,bucket,home-item,bucket,candidate
-basket,basket,home-item,basket,candidate
-candle,candle,home-item,candle,candidate
-mirror,mirror,home-item,mirror,candidate
-soap,soap,home-item,soap,candidate
-telephone,telephone,home-item,telephone,candidate
-laptop,laptop,home-item,laptop,candidate
-camera,camera,home-item,camera,candidate
-key,key,home-item,key (lock),candidate
-broom,broom,home-item,broom,candidate
-hook,hook,home-item,hook,candidate
-spoon,spoon,home-item,spoon,candidate
-bowl,bowl,home-item,bowl with spoon,candidate
-clock,clock,home-item,alarm clock,candidate
-umbrella,umbrella,home-item,umbrella,candidate
-jar,jar,home-item,jar,candidate
-ladder,ladder,home-item,ladder,candidate
-hammer,hammer,home-item,hammer,candidate
-television,television,home-item,television,candidate
-bottle,bottle,home-item,bottle with popping cork,candidate
-scissors,scissors,home-item,scissors,candidate
+bucket,bucket,home,bucket,candidate
+basket,basket,home,basket,candidate
+candle,candle,home,candle,candidate
+mirror,mirror,home,mirror,candidate
+soap,soap,home,soap,candidate
+telephone,telephone,home,telephone,candidate
+laptop,laptop,home,laptop,candidate
+camera,camera,home,camera,candidate
+key,key,home,key (lock),candidate
+broom,broom,home,broom,candidate
+hook,hook,home,hook,candidate
+spoon,spoon,home,spoon,candidate
+bowl,bowl,home,bowl with spoon,candidate
+clock,clock,home,clock,candidate
+umbrella,umbrella,home,umbrella,candidate
+jar,jar,home,jar,candidate
+ladder,ladder,home,ladder,candidate
+hammer,hammer,home,hammer,candidate
+television,television,home,television,candidate
+bottle,bottle,home,bottle with popping cork,candidate
+scissors,scissors,home,scissors,candidate
 nest,nest,nature-item,empty nest,candidate
 rock,rock,nature-item,rock,candidate
 sunset,sunset,nature-item,sunset,candidate
 fog,fog,nature-item,fog,candidate
 shell,shell,nature-item,spiral shell,candidate
 weather,weather,nature-item,sun behind cloud,candidate
-sloth,sloth,animal,sloth,candidate
-thumb,thumb,body-part,thumbs up,candidate
-mother,mother,person,woman,candidate
-father,father,person,man,candidate
+sloth,sloth,animals,sloth,candidate
+thumb,thumb,body,thumbs up,candidate
+mother,mother,people,woman,candidate
+father,father,people,man,candidate
 rainbow,rainbow,nature-item,rainbow,candidate
 cactus,cactus,nature-item,cactus,candidate
 desert,desert,nature-item,desert (landscape),candidate
 school,school,place,school,candidate
 hospital,hospital,place,hospital,candidate
 bank,bank,place,bank (building),candidate
-bridge,bridge,place,bridge at night,candidate
+bridge,bridge,place,bridge (structure),candidate
 station,station,place,station,candidate
 hut,hut,place,hut,candidate
 church,church,place,church,candidate
@@ -408,11 +406,11 @@ crayon,crayon,play-item,crayon,candidate
 envelope,envelope,play-item,envelope,candidate
 train,train,vehicle,train,candidate
 truck,truck,vehicle,articulated lorry,candidate
-hamster,hamster,animal,hamster,candidate
+hamster,hamster,animals,hamster,candidate
 scooter,scooter,vehicle,kick scooter,candidate
-chipmunk,chipmunk,animal,chipmunk,candidate
-shrimp,shrimp,animal,shrimp,candidate
+chipmunk,chipmunk,animals,chipmunk,candidate
+shrimp,shrimp,animals,shrimp,candidate
 tractor,tractor,vehicle,tractor,candidate
-handbag,handbag,clothing-item,handbag,candidate
-printer,printer,home-item,printer,candidate
+handbag,handbag,clothes,handbag,candidate
+printer,printer,home,printer,candidate
 ticket,ticket,play-item,ticket,candidate
