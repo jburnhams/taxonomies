@@ -1,0 +1,1810 @@
+id,lang,name,use,source
+Q15,en,Africa,preferred,natural-earth
+Q16,en,Canada,preferred,cldr
+Q16,en,Canadian,people,wikidata
+Q16,en,Canadians,people,wikidata
+Q17,en,Japan,preferred,cldr
+Q17,en,Iapan,alias,wikidata
+Q17,en,Iapon,alias,wikidata
+Q17,en,Land of Rising Sun,alias,wikidata
+Q17,en,Land of the Rising Sun,alias,wikidata
+Q17,en,Nihon-koku,alias,wikidata
+Q17,en,Nippon-koku,alias,wikidata
+Q17,en,State of Japan,alias,wikidata
+Q17,en,Japanese,people,wikidata
+Q18,en,South America,preferred,natural-earth
+Q20,en,Norway,preferred,cldr
+Q20,en,Kingdom of Norway,official,natural-earth
+Q20,en,Norwegian,people,wikidata
+Q21,en,England,preferred,natural-earth
+Q21,en,"England, UK",alias,wikidata
+Q21,en,"England, United Kingdom",alias,wikidata
+Q21,en,English,people,wikidata
+Q22,en,Scotland,preferred,natural-earth
+Q22,en,Alba,alias,wikidata
+Q22,en,Caledonia,alias,wikidata
+Q22,en,Scot,alias,wikidata
+Q22,en,"Scotland, United Kingdom",alias,wikidata
+Q22,en,Scottish,people,wikidata
+Q25,en,Wales,preferred,natural-earth
+Q25,en,Cymru,alias,override
+Q26,en,Northern Ireland,preferred,natural-earth
+Q26,en,N. Ireland,alias,natural-earth
+Q26,en,North Ireland,alias,wikidata
+Q26,en,The North,alias,wikidata
+Q26,en,The Six Counties,alias,wikidata
+Q26,en,Tuaisceart Éireann,alias,wikidata
+Q26,en,Northern Irish,people,wikidata
+Q27,en,Ireland,preferred,cldr
+Q27,en,Irish Republic,alias,wikidata
+Q27,en,Southern Ireland,alias,wikidata
+Q27,en,Irish,people,wikidata
+Q28,en,Hungary,preferred,cldr
+Q28,en,Republic of Hungary,official,natural-earth
+Q28,en,Hungarian,people,wikidata
+Q29,en,Spain,preferred,cldr
+Q29,en,Kingdom of Spain,official,natural-earth
+Q29,en,Spaniard,people,wikidata
+Q29,en,Spanish,people,wikidata
+Q30,en,United States,preferred,cldr
+Q30,en,America,alias,override
+Q30,en,U. S.,alias,wikidata
+Q30,en,U. S. A.,alias,wikidata
+Q30,en,U.S. of America,alias,wikidata
+Q30,en,US of A,alias,wikidata
+Q30,en,US of America,alias,wikidata
+Q30,en,the States,alias,wikidata
+Q30,en,the U.S.,alias,wikidata
+Q30,en,the U.S. of A,alias,wikidata
+Q30,en,the U.S. of America,alias,wikidata
+Q30,en,the U.S.A.,alias,wikidata
+Q30,en,the US,alias,wikidata
+Q30,en,the US of A,alias,wikidata
+Q30,en,the US of America,alias,wikidata
+Q30,en,the USA,alias,wikidata
+Q30,en,the United States,alias,wikidata
+Q30,en,the United States of America,alias,wikidata
+Q30,en,United States of America,official,natural-earth
+Q30,en,American,people,wikidata
+Q30,en,Americans,people,wikidata
+Q30,en,US,short,cldr
+Q31,en,Belgium,preferred,cldr
+Q31,en,Kingdom of Belgium,official,natural-earth
+Q31,en,Belgian,people,wikidata
+Q32,en,Luxembourg,preferred,cldr
+Q32,en,Grand Duchy of Luxembourg,official,natural-earth
+Q32,en,Luxembourgian,people,wikidata
+Q32,en,Luxembourgish,people,wikidata
+Q33,en,Finland,preferred,cldr
+Q33,en,Finnia,alias,wikidata
+Q33,en,Land of Thousand Lakes,alias,wikidata
+Q33,en,Republiken Finland,alias,wikidata
+Q33,en,Suomen tasavalta,alias,wikidata
+Q33,en,Republic of Finland,official,natural-earth
+Q33,en,Finn,people,wikidata
+Q33,en,Finnish,people,wikidata
+Q34,en,Sweden,preferred,cldr
+Q34,en,Swedish Kingdom,alias,wikidata
+Q34,en,Kingdom of Sweden,official,natural-earth
+Q34,en,Swedish,people,wikidata
+Q35,en,Denmark,preferred,cldr
+Q35,en,Danemark,alias,wikidata
+Q35,en,Dania,alias,wikidata
+Q35,en,Danmark,alias,wikidata
+Q35,en,Denmark proper,alias,wikidata
+Q35,en,metropolitan Denmark,alias,wikidata
+Q35,en,Kingdom of Denmark,official,natural-earth
+Q35,en,Dane,people,wikidata
+Q35,en,Danish,people,wikidata
+Q36,en,Poland,preferred,cldr
+Q36,en,Republic of Poland,official,natural-earth
+Q36,en,Polish,people,wikidata
+Q37,en,Lithuania,preferred,cldr
+Q37,en,Republic of Lithuania,official,natural-earth
+Q37,en,Lithuanian,people,wikidata
+Q38,en,Italy,preferred,cldr
+Q38,en,Republic of Italy,alias,wikidata
+Q38,en,Italian Republic,official,natural-earth
+Q38,en,Italian,people,wikidata
+Q39,en,Switzerland,preferred,cldr
+Q39,en,Confoederatio Helvetica,alias,wikidata
+Q39,en,Swiss,alias,wikidata
+Q39,en,Swiss Confederation,official,natural-earth
+Q39,en,Swiss,people,wikidata
+Q40,en,Austria,preferred,cldr
+Q40,en,Republic of Austria,official,natural-earth
+Q40,en,Austrian,people,wikidata
+Q41,en,Greece,preferred,cldr
+Q41,en,Greek Republic,alias,wikidata
+Q41,en,"Hellas, Greece",alias,wikidata
+Q41,en,Hellenic Republic,official,natural-earth
+Q41,en,Greek,people,wikidata
+Q43,en,Turkey,preferred,override
+Q43,en,Republic of Türkiye,alias,wikidata
+Q43,en,Türkiye,alias,cldr
+Q43,en,Republic of Turkey,official,natural-earth
+Q43,en,Turkish,people,wikidata
+Q45,en,Portugal,preferred,cldr
+Q45,en,Portuguese Republic,official,natural-earth
+Q45,en,Portuguese,people,wikidata
+Q46,en,Europe,preferred,natural-earth
+Q48,en,Asia,preferred,natural-earth
+Q49,en,North America,preferred,natural-earth
+Q51,en,Antarctica,preferred,natural-earth
+Q51,en,Antarctican,people,wikidata
+Q55,en,Netherlands,preferred,cldr
+Q55,en,Holland,alias,override
+Q55,en,Nederlanden,alias,wikidata
+Q55,en,de Nederlanden,alias,wikidata
+Q55,en,the Netherlands,alias,wikidata
+Q55,en,Kingdom of the Netherlands,official,natural-earth
+Q55,en,Dutch,people,wikidata
+Q61,en,"Washington, D.C.",preferred,wikidata
+Q64,en,Berlin,preferred,wikidata
+Q70,en,Bern,preferred,wikidata
+Q77,en,Uruguay,preferred,cldr
+Q77,en,Eastern Republic of Uruguay,alias,wikidata
+Q77,en,Oriental Republic of Uruguay,official,natural-earth
+Q77,en,Uruguayan,people,wikidata
+Q79,en,Egypt,preferred,cldr
+Q79,en,Arab Rep. Egypt,alias,wikidata
+Q79,en,Misr,alias,wikidata
+Q79,en,Rep. Egypt,alias,wikidata
+Q79,en,Republic of Egypt,alias,wikidata
+Q79,en,Arab Republic of Egypt,official,natural-earth
+Q79,en,Egyptian,people,wikidata
+Q84,en,London,preferred,wikidata
+Q85,en,Cairo,preferred,wikidata
+Q90,en,Paris,preferred,wikidata
+Q96,en,Mexico,preferred,cldr
+Q96,en,Mexican Republic,alias,wikidata
+Q96,en,Mexican United States,alias,wikidata
+Q96,en,US of M,alias,wikidata
+Q96,en,United States of Mexico,alias,wikidata
+Q96,en,United Mexican States,official,natural-earth
+Q96,en,Mexican,people,wikidata
+Q96,en,Mexicans,people,wikidata
+Q114,en,Kenya,preferred,cldr
+Q114,en,Republic of Kenya,official,natural-earth
+Q114,en,Kenyan,people,wikidata
+Q115,en,Ethiopia,preferred,cldr
+Q115,en,Federal Democratic Republic of Ethiopia,official,natural-earth
+Q115,en,Ethiopian,people,wikidata
+Q117,en,Ghana,preferred,cldr
+Q117,en,Republic of Ghana,official,natural-earth
+Q117,en,Ghanaian,people,wikidata
+Q142,en,France,preferred,cldr
+Q142,en,French Republic,official,natural-earth
+Q142,en,French,people,wikidata
+Q145,en,United Kingdom,preferred,cldr
+Q145,en,Britain,alias,override
+Q145,en,Great Britain,alias,wikidata
+Q145,en,Great Britain and Northern Ireland,alias,wikidata
+Q145,en,the UK,alias,wikidata
+Q145,en,the United Kingdom,alias,wikidata
+Q145,en,the United Kingdom of Great Britain and Northern Ireland,alias,wikidata
+Q145,en,United Kingdom of Great Britain and Northern Ireland,official,natural-earth
+Q145,en,British,people,wikidata
+Q145,en,Briton,people,wikidata
+Q145,en,UK,short,cldr
+Q148,en,China,preferred,cldr
+Q148,en,China PR,alias,wikidata
+Q148,en,Mainland China,alias,wikidata
+Q148,en,PR China,alias,wikidata
+Q148,en,The PRC,alias,wikidata
+Q148,en,The People's Republic of China,alias,wikidata
+Q148,en,People's Republic of China,official,natural-earth
+Q148,en,Chinese,people,wikidata
+Q155,en,Brazil,preferred,cldr
+Q155,en,Federative Republic of Brazil,official,natural-earth
+Q155,en,Brazilian,people,wikidata
+Q155,en,Brazilians,people,wikidata
+Q159,en,Russia,preferred,cldr
+Q159,en,Russian Federation,official,natural-earth
+Q159,en,Russian,people,wikidata
+Q183,en,Germany,preferred,cldr
+Q183,en,Federal Republic of Germany,official,natural-earth
+Q183,en,German,people,wikidata
+Q184,en,Belarus,preferred,cldr
+Q184,en,Belorussia,alias,wikidata
+Q184,en,Bielaruś,alias,wikidata
+Q184,en,Bielorussia,alias,wikidata
+Q184,en,Byeloruss,alias,wikidata
+Q184,en,Byelorussia,alias,wikidata
+Q184,en,Respublika Belarus',alias,wikidata
+Q184,en,Respublika Bielaruś,alias,wikidata
+Q184,en,White Russia,alias,wikidata
+Q184,en,White Ruthenia,alias,wikidata
+Q184,en,Republic of Belarus,official,natural-earth
+Q184,en,Belarusian,people,wikidata
+Q189,en,Iceland,preferred,cldr
+Q189,en,Icelandic republic,alias,wikidata
+Q189,en,Isl.,alias,wikidata
+Q189,en,Ysland,alias,wikidata
+Q189,en,Republic of Iceland,official,natural-earth
+Q191,en,Estonia,preferred,cldr
+Q191,en,Eesti Vabariik,alias,wikidata
+Q191,en,Estland,alias,wikidata
+Q191,en,Republic of Estonia,official,natural-earth
+Q191,en,Estonian,people,wikidata
+Q211,en,Latvia,preferred,cldr
+Q211,en,Latveja,alias,wikidata
+Q211,en,Latvejas Republika,alias,wikidata
+Q211,en,Latvian Republic,alias,wikidata
+Q211,en,Latvija,alias,wikidata
+Q211,en,Latvijas Republika,alias,wikidata
+Q211,en,Leţmо̄,alias,wikidata
+Q211,en,Leţmо̄ Vabāmо̄,alias,wikidata
+Q211,en,Republic of Latvia,official,natural-earth
+Q211,en,Latvian,people,wikidata
+Q211,en,Latvians,people,wikidata
+Q212,en,Ukraine,preferred,cldr
+Q212,en,Ukr.,alias,wikidata
+Q212,en,Ukrainia,alias,wikidata
+Q212,en,Ukraïna,alias,wikidata
+Q213,en,Czech Republic,preferred,override
+Q213,en,Czechia,alias,cldr
+Q213,en,the Czech Republic,alias,wikidata
+Q213,en,Česko,alias,natural-earth
+Q213,en,Czech,people,wikidata
+Q214,en,Slovakia,preferred,cldr
+Q214,en,Slovak Republic,official,natural-earth
+Q214,en,Slovak,people,wikidata
+Q215,en,Slovenia,preferred,cldr
+Q215,en,Slovenija,alias,wikidata
+Q215,en,Republic of Slovenia,official,natural-earth
+Q215,en,Slovene,people,wikidata
+Q215,en,Slovenian,people,wikidata
+Q216,en,Vilnius,preferred,wikidata
+Q217,en,Moldova,preferred,cldr
+Q217,en,Republic of Moldova,official,natural-earth
+Q217,en,Moldavian,people,wikidata
+Q217,en,Moldovan,people,wikidata
+Q218,en,Romania,preferred,cldr
+Q218,en,Roumania,alias,wikidata
+Q218,en,Rumania,alias,wikidata
+Q218,en,Romanian,people,wikidata
+Q219,en,Bulgaria,preferred,cldr
+Q219,en,Bulgarian Republic,alias,wikidata
+Q219,en,Republic of Bulgaria,official,natural-earth
+Q219,en,Bulgarian,people,wikidata
+Q220,en,Rome,preferred,wikidata
+Q221,en,North Macedonia,preferred,cldr
+Q221,en,FYR Macedonia,alias,wikidata
+Q221,en,Former Yugoslav Republic of Macedonia,alias,wikidata
+Q221,en,Macedonia,alias,wikidata
+Q221,en,Makedonia,alias,wikidata
+Q221,en,Republic of Macedonia,alias,wikidata
+Q221,en,Republic of North Macedonia,official,natural-earth
+Q221,en,Macedonian,people,wikidata
+Q222,en,Albania,preferred,cldr
+Q222,en,People's Republic of Albania,alias,wikidata
+Q222,en,People's Socialist Republic of Albania,alias,wikidata
+Q222,en,Republika Popullore Socialiste e Shqiperise,alias,wikidata
+Q222,en,Republika Popullore e Shqiperise,alias,wikidata
+Q222,en,Shqipërisë,alias,wikidata
+Q222,en,Republic of Albania,official,natural-earth
+Q222,en,Albanian,people,wikidata
+Q222,en,Albanians,people,wikidata
+Q223,en,Greenland,preferred,cldr
+Q223,en,Greenlandia,alias,wikidata
+Q223,en,Groenland,alias,wikidata
+Q223,en,Greenlandic,people,wikidata
+Q224,en,Croatia,preferred,cldr
+Q224,en,Republic of Croatia,official,natural-earth
+Q224,en,Croatian,people,wikidata
+Q225,en,Bosnia and Herzegovina,preferred,cldr
+Q225,en,Bosnia & Herzegovina,alias,cldr
+Q225,en,Bosnia and Hercegovina,alias,wikidata
+Q225,en,Bosnia-Herzegovina,alias,wikidata
+Q225,en,Bosnian,people,wikidata
+Q225,en,Herzegovinian,people,wikidata
+Q225,en,Bosnia,short,cldr
+Q226,en,Nuuk,preferred,wikidata
+Q227,en,Azerbaijan,preferred,cldr
+Q227,en,Republic of Azerbaijan,official,natural-earth
+Q227,en,Azerbaijani,people,wikidata
+Q227,en,Azerbaijanis,people,wikidata
+Q227,en,Azeri,people,wikidata
+Q227,en,Azeris,people,wikidata
+Q228,en,Andorra,preferred,cldr
+Q228,en,Principality of the Valleys of Andorra,alias,wikidata
+Q228,en,Principality of Andorra,official,natural-earth
+Q228,en,Andorran,people,wikidata
+Q229,en,Cyprus,preferred,cldr
+Q229,en,Greek Administration of Southern Cyprus,alias,wikidata
+Q229,en,Greek Cypriot State,alias,wikidata
+Q229,en,Republic of Cyprus,official,natural-earth
+Q229,en,Cypriot,people,wikidata
+Q230,en,Georgia,preferred,cldr
+Q230,en,Georgia (Sakartvelo),alias,wikidata
+Q230,en,Georgia (country),alias,wikidata
+Q230,en,Republic of Georgia,alias,wikidata
+Q230,en,Sakartvelo,alias,wikidata
+Q230,en,Georgian,people,wikidata
+Q232,en,Kazakhstan,preferred,cldr
+Q232,en,Republic of Qazaqstan,alias,wikidata
+Q232,en,Republic of Kazakhstan,official,natural-earth
+Q232,en,Kazakh,people,wikidata
+Q232,en,Kazakhstani,people,wikidata
+Q233,en,Malta,preferred,cldr
+Q233,en,Republic of Malta,official,natural-earth
+Q233,en,Maltese,people,wikidata
+Q235,en,Monaco,preferred,cldr
+Q235,en,Fort-Hercule,alias,wikidata
+Q235,en,Mùnegu,alias,wikidata
+Q235,en,Principality and Diocese of Monaco,alias,wikidata
+Q235,en,Principato di Monaco,alias,wikidata
+Q235,en,Principatu de Mu̍negu,alias,wikidata
+Q235,en,Principauté de Monaco,alias,wikidata
+Q235,en,Prinçipatu de Mùnegu,alias,wikidata
+Q235,en,Principality of Monaco,official,natural-earth
+Q235,en,Monacan,people,wikidata
+Q235,en,Monegasque,people,wikidata
+Q235,en,Monégasque,people,wikidata
+Q236,en,Montenegro,preferred,cldr
+Q236,en,Cernogoria,alias,wikidata
+Q236,en,Republic of Montenegro,alias,wikidata
+Q236,en,Montenegrin,people,wikidata
+Q237,en,Vatican City,preferred,cldr
+Q237,en,Città del Vaticano,alias,wikidata
+Q237,en,Holy See,alias,natural-earth
+Q237,en,Papal State,alias,wikidata
+Q237,en,State of Vatican City,alias,wikidata
+Q237,en,Stato della Città del Vaticano,alias,wikidata
+Q237,en,Status Civitatis Vaticanae,alias,wikidata
+Q237,en,The Vatican,alias,wikidata
+Q237,en,Vatican,alias,natural-earth
+Q237,en,Vatican (Holy See),alias,natural-earth
+Q237,en,Vatican City State,alias,wikidata
+Q237,en,State of the Vatican City,official,natural-earth
+Q237,en,Vatican,people,wikidata
+Q238,en,San Marino,preferred,cldr
+Q238,en,Most Serene Republic of San Marino,alias,wikidata
+Q238,en,Republic of San Marino,official,natural-earth
+Q238,en,Sammarinese,people,wikidata
+Q239,en,Brussels,preferred,wikidata
+Q241,en,Cuba,preferred,cldr
+Q241,en,Republic of Cuba,official,natural-earth
+Q241,en,Cuban,people,wikidata
+Q242,en,Belize,preferred,cldr
+Q242,en,Belizean,people,wikidata
+Q244,en,Barbados,preferred,cldr
+Q244,en,Barbadoes,alias,wikidata
+Q244,en,Barbadian,people,wikidata
+Q252,en,Indonesia,preferred,cldr
+Q252,en,Republic of Indonesia,official,natural-earth
+Q252,en,Indonesian,people,wikidata
+Q258,en,South Africa,preferred,cldr
+Q258,en,R.S.A.,alias,wikidata
+Q258,en,Republic of South Africa,official,natural-earth
+Q258,en,South African,people,wikidata
+Q262,en,Algeria,preferred,cldr
+Q262,en,Djazaïr,alias,wikidata
+Q262,en,Dzayer,alias,wikidata
+Q262,en,People's Democratic Republic of Algeria,official,natural-earth
+Q262,en,Algerian,people,wikidata
+Q265,en,Uzbekistan,preferred,cldr
+Q265,en,Republic of Uzbekistan,official,natural-earth
+Q265,en,Uzbek,people,wikidata
+Q265,en,Uzbekistani,people,wikidata
+Q269,en,Tashkent,preferred,wikidata
+Q270,en,Warsaw,preferred,wikidata
+Q298,en,Chile,preferred,cldr
+Q298,en,Republic of Chile,official,natural-earth
+Q298,en,Chilean,people,wikidata
+Q334,en,Singapore,preferred,cldr
+Q334,en,Garden City,alias,wikidata
+Q334,en,Lion City,alias,wikidata
+Q334,en,S'pore,alias,wikidata
+Q334,en,Singapore City,alias,wikidata
+Q334,en,Republic of Singapore,official,natural-earth
+Q334,en,Singaporean,people,wikidata
+Q347,en,Liechtenstein,preferred,cldr
+Q347,en,Principality of Liechtenstein,official,natural-earth
+Q347,en,Liechtensteiner,people,wikidata
+Q384,en,Skopje,preferred,wikidata
+Q398,en,Bahrain,preferred,cldr
+Q398,en,Bahrein Islands,alias,wikidata
+Q398,en,Dawlat al-Bahrain,alias,wikidata
+Q398,en,ISO 3166-1:BH,alias,wikidata
+Q398,en,Mamlakat al-Baḥrayn,alias,wikidata
+Q398,en,Kingdom of Bahrain,official,natural-earth
+Q398,en,Bahraini,people,wikidata
+Q399,en,Armenia,preferred,cldr
+Q399,en,Hayastani Hanrapetut’yun,alias,wikidata
+Q399,en,Հայաստան,alias,wikidata
+Q399,en,Republic of Armenia,official,natural-earth
+Q399,en,Armenian,people,wikidata
+Q403,en,Serbia,preferred,cldr
+Q403,en,Republic of Serbia,official,natural-earth
+Q403,en,Serbian,people,wikidata
+Q408,en,Australia,preferred,cldr
+Q408,en,'Straya,alias,wikidata
+Q408,en,Aussieland,alias,wikidata
+Q408,en,Down Under,alias,wikidata
+Q408,en,New Holland,alias,wikidata
+Q408,en,New Hollandia,alias,wikidata
+Q408,en,Nova Hollandia,alias,wikidata
+Q408,en,Stralia,alias,wikidata
+Q408,en,Straya,alias,wikidata
+Q408,en,Stria,alias,wikidata
+Q408,en,The Commonwealth of Australia,alias,wikidata
+Q408,en,Commonwealth of Australia,official,natural-earth
+Q408,en,Aussie,people,wikidata
+Q408,en,Aussies,people,wikidata
+Q408,en,Australian,people,wikidata
+Q408,en,Australians,people,wikidata
+Q414,en,Argentina,preferred,cldr
+Q414,en,Republic of Argentina,alias,wikidata
+Q414,en,Republica Argentina,alias,wikidata
+Q414,en,Argentine Republic,official,natural-earth
+Q414,en,Argentine,people,wikidata
+Q414,en,Argentinian,people,wikidata
+Q419,en,Peru,preferred,cldr
+Q419,en,Republica del Peru,alias,wikidata
+Q419,en,Republic of Peru,official,natural-earth
+Q419,en,Peruvian,people,wikidata
+Q423,en,North Korea,preferred,cldr
+Q423,en,DPR Korea,alias,wikidata
+Q423,en,DPRK,alias,wikidata
+Q423,en,Dem. Rep. Korea,alias,natural-earth
+Q423,en,N. Korea,alias,wikidata
+Q423,en,Democratic People's Republic of Korea,official,natural-earth
+Q423,en,North Korean,people,wikidata
+Q424,en,Cambodia,preferred,cldr
+Q424,en,Camboya,alias,wikidata
+Q424,en,Campuchia,alias,wikidata
+Q424,en,Kambodzha,alias,wikidata
+Q424,en,Kamboja,alias,wikidata
+Q424,en,Kampuchea,alias,wikidata
+Q424,en,Kingdom of Cambodia,official,natural-earth
+Q424,en,Cambodian,people,wikidata
+Q437,en,Ljubljana,preferred,wikidata
+Q472,en,Sofia,preferred,wikidata
+Q574,en,East Timor,preferred,override
+Q574,en,Timor-Leste,alias,cldr
+Q574,en,Democratic Republic of Timor-Leste,official,natural-earth
+Q574,en,East Timorese,people,wikidata
+Q585,en,Oslo,preferred,wikidata
+Q597,en,Lisbon,preferred,wikidata
+Q649,en,Moscow,preferred,wikidata
+Q657,en,Chad,preferred,cldr
+Q657,en,Republic of Chad,official,natural-earth
+Q657,en,Chadian,people,wikidata
+Q664,en,New Zealand,preferred,cldr
+Q664,en,Aotearoa New Zealand,alias,cldr
+Q664,en,Dominion of New Zealand,alias,wikidata
+Q664,en,New Zealand,people,wikidata
+Q664,en,New Zealander,people,wikidata
+Q668,en,India,preferred,cldr
+Q668,en,Al Hind,alias,wikidata
+Q668,en,Bharat Ganarajya,alias,wikidata
+Q668,en,Bharata,alias,wikidata
+Q668,en,Bharatvarsh,alias,wikidata
+Q668,en,Hindoostan,alias,wikidata
+Q668,en,Hindustan,alias,wikidata
+Q668,en,Indostan,alias,wikidata
+Q668,en,Tenjiku,alias,wikidata
+Q668,en,Tianzhu,alias,wikidata
+Q668,en,Republic of India,official,natural-earth
+Q668,en,Indian,people,wikidata
+Q672,en,Tuvalu,preferred,cldr
+Q672,en,Ellice Islands,alias,wikidata
+Q672,en,Tuvaluan,people,wikidata
+Q678,en,Tonga,preferred,cldr
+Q678,en,Friendly Islands,alias,wikidata
+Q678,en,Tonga Islands,alias,wikidata
+Q678,en,Kingdom of Tonga,official,natural-earth
+Q678,en,Tongan,people,wikidata
+Q683,en,Samoa,preferred,cldr
+Q683,en,Western Samoa,alias,wikidata
+Q683,en,Independent State of Samoa,official,natural-earth
+Q683,en,Samoan,people,wikidata
+Q685,en,Solomon Islands,preferred,cldr
+Q685,en,the Solomon Islands,alias,wikidata
+Q685,en,Solomon Islander,people,wikidata
+Q685,en,Solomon Islands,people,wikidata
+Q686,en,Vanuatu,preferred,cldr
+Q686,en,Republic of Vanuatu,official,natural-earth
+Q686,en,Ni-Vanuatu,people,wikidata
+Q686,en,Vanuatuan,people,wikidata
+Q686,en,Vanuatuans,people,wikidata
+Q691,en,Papua New Guinea,preferred,cldr
+Q691,en,Independent State of Papua New Guinea,official,natural-earth
+Q691,en,Papua New Guinean,people,wikidata
+Q695,en,Palau,preferred,cldr
+Q695,en,Belau,alias,wikidata
+Q695,en,Peeloo,alias,wikidata
+Q695,en,Pelew,alias,wikidata
+Q695,en,Pelew islands,alias,wikidata
+Q695,en,Pellew,alias,wikidata
+Q695,en,Republic of Belau,alias,wikidata
+Q695,en,Republic of Palau,official,natural-earth
+Q695,en,Palauan,people,wikidata
+Q697,en,Nauru,preferred,cldr
+Q697,en,Naoero,alias,cldr
+Q697,en,Pleasant Island,alias,wikidata
+Q697,en,Republic of Naoero,alias,wikidata
+Q697,en,Republic of Nauru,official,natural-earth
+Q697,en,Nauruan,people,wikidata
+Q702,en,Micronesia,preferred,cldr
+Q702,en,Fed. Sts. Micronesia,alias,wikidata
+Q702,en,Fed. Sts. of Micronesia,alias,wikidata
+Q702,en,"Federated States of Micronesia, FSM",alias,wikidata
+Q702,en,"Micronesia, Federated States of",alias,natural-earth
+Q702,en,Federated States of Micronesia,official,natural-earth
+Q702,en,Micronesian,people,wikidata
+Q709,en,Marshall Islands,preferred,cldr
+Q709,en,Republic of the Marshall Islands,official,natural-earth
+Q709,en,Marshallese,people,wikidata
+Q710,en,Kiribati,preferred,cldr
+Q710,en,Republic of Kiribati,official,natural-earth
+Q710,en,I-Kiribati,people,wikidata
+Q711,en,Mongolia,preferred,cldr
+Q711,en,Mongol State,alias,wikidata
+Q711,en,State of Mongolia,alias,wikidata
+Q711,en,Mongol,people,wikidata
+Q711,en,Mongolian,people,wikidata
+Q712,en,Fiji,preferred,cldr
+Q712,en,Fijī,alias,wikidata
+Q712,en,Fijī Gaṇarājya,alias,wikidata
+Q712,en,Matanitu Tugalala o Viti,alias,wikidata
+Q712,en,Republic of the Fiji Islands,alias,wikidata
+Q712,en,Viti,alias,wikidata
+Q712,en,Republic of Fiji,official,natural-earth
+Q712,en,Fijian,people,wikidata
+Q717,en,Venezuela,preferred,cldr
+Q717,en,BR Venezuela,alias,wikidata
+Q717,en,Republic of Venezuela,alias,wikidata
+Q717,en,"Venezuela, RB",alias,natural-earth
+Q717,en,Bolivarian Republic of Venezuela,official,natural-earth
+Q717,en,Venezuelan,people,wikidata
+Q717,en,Venezuelans,people,wikidata
+Q727,en,Amsterdam,preferred,wikidata
+Q730,en,Suriname,preferred,cldr
+Q730,en,Dutch Guiana,alias,wikidata
+Q730,en,Republic of Surinam,alias,wikidata
+Q730,en,Surinam,alias,wikidata
+Q730,en,Surrinam,alias,wikidata
+Q730,en,Republic of Suriname,official,natural-earth
+Q730,en,Surinamese,people,wikidata
+Q733,en,Paraguay,preferred,cldr
+Q733,en,Heart of South America,alias,wikidata
+Q733,en,Republic of Paraguay,official,natural-earth
+Q733,en,Paraguayan,people,wikidata
+Q734,en,Guyana,preferred,cldr
+Q734,en,Republic of Guyana,alias,wikidata
+Q734,en,Co-operative Republic of Guyana,official,natural-earth
+Q734,en,Guyanese,people,wikidata
+Q736,en,Ecuador,preferred,cldr
+Q736,en,Republic of Equator,alias,wikidata
+Q736,en,Republic of the Equator,alias,wikidata
+Q736,en,The Ecuadorian State,alias,wikidata
+Q736,en,Republic of Ecuador,official,natural-earth
+Q736,en,Ecuadoran,people,wikidata
+Q736,en,Ecuadorian,people,wikidata
+Q739,en,Colombia,preferred,cldr
+Q739,en,Colombiá,alias,wikidata
+Q739,en,The Republic of Colombia,alias,wikidata
+Q739,en,Republic of Colombia,official,natural-earth
+Q739,en,Colombian,people,wikidata
+Q750,en,Bolivia,preferred,cldr
+Q750,en,Bolivia (Plurinational State of),alias,wikidata
+Q750,en,Republic of Bolivia,alias,wikidata
+Q750,en,Plurinational State of Bolivia,official,natural-earth
+Q750,en,Bolivian,people,wikidata
+Q754,en,Trinidad and Tobago,preferred,cldr
+Q754,en,Trinidad & Tobago,alias,cldr
+Q754,en,Republic of Trinidad and Tobago,official,natural-earth
+Q754,en,Trinidadian,people,wikidata
+Q757,en,Saint Vincent and the Grenadines,preferred,cldr
+Q757,en,Saint Vincent,alias,wikidata
+Q757,en,Saint Vincent and Grenadines,alias,cldr
+Q757,en,St Vincent,alias,wikidata
+Q757,en,St Vincent & the Grenadines,alias,cldr
+Q757,en,St Vincent and the Grenadines,alias,wikidata
+Q757,en,St. Vincent,alias,wikidata
+Q757,en,St. Vincent & Grenadines,alias,cldr
+Q757,en,St. Vincent and the Grenadines,alias,natural-earth
+Q757,en,Saint Vincentian,people,wikidata
+Q757,en,Saint Vincentians,people,wikidata
+Q757,en,Vincentian,people,wikidata
+Q757,en,Vincentians,people,wikidata
+Q757,en,Vincy,people,wikidata
+Q760,en,Saint Lucia,preferred,cldr
+Q760,en,Hewanorra,alias,wikidata
+Q760,en,Iyonola,alias,wikidata
+Q760,en,St Lucia,alias,cldr
+Q760,en,St. Lucia,alias,cldr
+Q760,en,Saint Lucian,people,wikidata
+Q763,en,Saint Kitts and Nevis,preferred,cldr
+Q763,en,Federation of Saint Christopher and Nevis,alias,wikidata
+Q763,en,Kitts & Nevis,alias,wikidata
+Q763,en,Kitts and Nevis,alias,wikidata
+Q763,en,Saint Christopher and Nevis,alias,wikidata
+Q763,en,St Kitts & Nevis,alias,cldr
+Q763,en,St Kitts and Nevis,alias,wikidata
+Q763,en,St. Kitts & Nevis,alias,cldr
+Q763,en,St. Kitts and Nevis,alias,natural-earth
+Q763,en,Federation of Saint Kitts and Nevis,official,natural-earth
+Q763,en,Kittitian,people,wikidata
+Q763,en,Nevisian,people,wikidata
+Q766,en,Jamaica,preferred,cldr
+Q766,en,Commonwealth of Jamaica,alias,wikidata
+Q766,en,Jamaican,people,wikidata
+Q769,en,Grenada,preferred,cldr
+Q769,en,Grenadian,people,wikidata
+Q774,en,Guatemala,preferred,cldr
+Q774,en,Republic of Guatemala,official,natural-earth
+Q774,en,Guatemalan,people,wikidata
+Q778,en,Bahamas,preferred,cldr
+Q778,en,Bahama Islands,alias,wikidata
+Q778,en,"Bahamas, The",alias,natural-earth
+Q778,en,The Bahamas,alias,natural-earth
+Q778,en,Commonwealth of the Bahamas,official,natural-earth
+Q778,en,Bahamian,people,wikidata
+Q781,en,Antigua and Barbuda,preferred,cldr
+Q781,en,Antigua & Barbuda,alias,cldr
+Q781,en,Antigua-Barbuda,alias,wikidata
+Q781,en,Antigua–Barbuda,alias,wikidata
+Q781,en,Antigua and Barbuda,people,wikidata
+Q781,en,Antiguan,people,wikidata
+Q781,en,Barbudan,people,wikidata
+Q783,en,Honduras,preferred,cldr
+Q783,en,Honduran Republic,alias,wikidata
+Q783,en,Republic of Honduras,official,natural-earth
+Q783,en,Honduran,people,wikidata
+Q784,en,Dominica,preferred,cldr
+Q784,en,Island of Dominica,alias,wikidata
+Q784,en,The Commonwealth of Dominica,alias,wikidata
+Q784,en,Wai'tu kubuli,alias,wikidata
+Q784,en,Wai‘tu kubuli,alias,wikidata
+Q784,en,Commonwealth of Dominica,official,natural-earth
+Q784,en,Dominican,people,wikidata
+Q785,en,Jersey,preferred,cldr
+Q785,en,Bailliage de Jerri,alias,wikidata
+Q785,en,Bailliage de Jersey,alias,wikidata
+Q785,en,Bailliage de Jèrri,alias,wikidata
+Q785,en,Balliwick of Jersey,alias,wikidata
+Q785,en,I. Iersey,alias,wikidata
+Q785,en,I. Jersey,alias,wikidata
+Q785,en,Iersey,alias,wikidata
+Q785,en,Iersey I.,alias,wikidata
+Q785,en,Isle of Jersey,alias,wikidata
+Q785,en,Jerri,alias,wikidata
+Q785,en,Jersey I.,alias,wikidata
+Q785,en,Jersey Island,alias,wikidata
+Q785,en,Jèrri,alias,wikidata
+Q785,en,Bailiwick of Jersey,official,natural-earth
+Q785,en,Islander,people,wikidata
+Q785,en,Jersey bean,people,wikidata
+Q785,en,Jerseyman,people,wikidata
+Q785,en,Jerseywoman,people,wikidata
+Q786,en,Dominican Republic,preferred,cldr
+Q786,en,DomRep,alias,wikidata
+Q786,en,Dominicana,alias,wikidata
+Q786,en,Republica Dominicana,alias,wikidata
+Q786,en,República Dominicana,alias,wikidata
+Q786,en,Dominican,people,wikidata
+Q790,en,Haiti,preferred,cldr
+Q790,en,Ayiti,alias,wikidata
+Q790,en,Haitian Republic,alias,wikidata
+Q790,en,Hayti,alias,wikidata
+Q790,en,Republic of Haiti,official,natural-earth
+Q790,en,Haitian,people,wikidata
+Q792,en,El Salvador,preferred,cldr
+Q792,en,Salvador,alias,wikidata
+Q792,en,Republic of El Salvador,official,natural-earth
+Q792,en,Salvadoran,people,wikidata
+Q794,en,Iran,preferred,cldr
+Q794,en,Islamic Rep. Iran,alias,wikidata
+Q794,en,Islamic Republic of Iran,official,natural-earth
+Q794,en,Iranian,people,wikidata
+Q794,en,Persian,people,wikidata
+Q796,en,Iraq,preferred,cldr
+Q796,en,Republic of Iraq,official,natural-earth
+Q796,en,Iraqi,people,wikidata
+Q800,en,Costa Rica,preferred,cldr
+Q800,en,Republic of Costa Rica,official,natural-earth
+Q800,en,Costa Rican,people,wikidata
+Q800,en,Costa Ricans,people,wikidata
+Q801,en,Israel,preferred,cldr
+Q801,en,Yisrael,alias,wikidata
+Q801,en,State of Israel,official,natural-earth
+Q801,en,Israeli,people,wikidata
+Q801,en,Israelis,people,wikidata
+Q804,en,Panama,preferred,cldr
+Q804,en,Republic of Panama,official,natural-earth
+Q804,en,Panamanian,people,wikidata
+Q805,en,Yemen,preferred,cldr
+Q805,en,Rep. Yemen,alias,wikidata
+Q805,en,Republic of Yemen,official,natural-earth
+Q805,en,Yemeni,people,wikidata
+Q810,en,Jordan,preferred,cldr
+Q810,en,Giordania,alias,wikidata
+Q810,en,ISO 3166-1:JO,alias,wikidata
+Q810,en,Kingdom of Jordan,alias,wikidata
+Q810,en,State of Jordan,alias,wikidata
+Q810,en,Yarden,alias,wikidata
+Q810,en,Hashemite Kingdom of Jordan,official,natural-earth
+Q810,en,Jordanian,people,wikidata
+Q811,en,Nicaragua,preferred,cldr
+Q811,en,Republic of Nicaragua,official,natural-earth
+Q811,en,Nicaraguan,people,wikidata
+Q813,en,Kyrgyzstan,preferred,cldr
+Q813,en,Kyrgyz Republic,official,natural-earth
+Q813,en,Kyrgyz,people,wikidata
+Q813,en,Kyrgyzstani,people,wikidata
+Q817,en,Kuwait,preferred,cldr
+Q817,en,State of Kuwait,official,natural-earth
+Q817,en,Kuwaiti,people,wikidata
+Q819,en,Laos,preferred,cldr
+Q819,en,Lao PDR,alias,natural-earth
+Q819,en,Lao People's Democratic Republic,official,natural-earth
+Q819,en,Laos,people,wikidata
+Q819,en,Laotian,people,wikidata
+Q819,en,Laotians,people,wikidata
+Q822,en,Lebanon,preferred,cldr
+Q822,en,Lubnan,alias,wikidata
+Q822,en,Republic of Lebanon,alias,wikidata
+Q822,en,State of Lebanon,alias,wikidata
+Q822,en,Lebanese Republic,official,natural-earth
+Q822,en,Lebanese,people,wikidata
+Q826,en,Maldives,preferred,cldr
+Q826,en,Republic of Maldives,official,natural-earth
+Q826,en,Maldivian,people,wikidata
+Q828,en,Americas,preferred,cldr
+Q833,en,Malaysia,preferred,cldr
+Q833,en,Federation of Malaysia,alias,wikidata
+Q833,en,Malaysia Federation,alias,wikidata
+Q833,en,Malaysian,people,wikidata
+Q836,en,Myanmar,preferred,override
+Q836,en,Birmania,alias,wikidata
+Q836,en,Myanmar (Burma),alias,cldr
+Q836,en,Union of Burma,alias,wikidata
+Q836,en,Republic of the Union of Myanmar,official,natural-earth
+Q836,en,Burmese,people,wikidata
+Q836,en,Myanma,people,wikidata
+Q837,en,Nepal,preferred,cldr
+Q837,en,Bal-bo,alias,wikidata
+Q837,en,Bal-po'i yul,alias,wikidata
+Q837,en,Bal-yul,alias,wikidata
+Q837,en,Balbo,alias,wikidata
+Q837,en,Balpo,alias,wikidata
+Q837,en,Balpo-yul,alias,wikidata
+Q837,en,Federal Democratic Republic of Nepal,alias,wikidata
+Q837,en,Naipala,alias,wikidata
+Q837,en,Naipál,alias,wikidata
+Q837,en,Naipála,alias,wikidata
+Q837,en,Ne-pel,alias,wikidata
+Q837,en,Necbal,alias,wikidata
+Q837,en,Nehpal,alias,wikidata
+Q837,en,Nei-pal,alias,wikidata
+Q837,en,Nekbal,alias,wikidata
+Q837,en,Nekpal,alias,wikidata
+Q837,en,Nepall,alias,wikidata
+Q837,en,Nepaul,alias,wikidata
+Q837,en,Nepál,alias,wikidata
+Q837,en,Nercerri,alias,wikidata
+Q837,en,Ni-po-lo,alias,wikidata
+Q837,en,Ni-po-louo,alias,wikidata
+Q837,en,Niepal,alias,wikidata
+Q837,en,Nipal,alias,wikidata
+Q837,en,Népaal,alias,wikidata
+Q837,en,Népál,alias,wikidata
+Q837,en,Pa-eul-pou,alias,wikidata
+Q837,en,Pa-le-pou,alias,wikidata
+Q837,en,Pa-lo-pou,alias,wikidata
+Q837,en,Pai-pou,alias,wikidata
+Q837,en,Palpa,alias,wikidata
+Q837,en,Palpou,alias,wikidata
+Q837,en,Paï-pou,alias,wikidata
+Q837,en,Nepalese,people,wikidata
+Q837,en,Nepali,people,wikidata
+Q842,en,Oman,preferred,cldr
+Q842,en,Uman,alias,wikidata
+Q842,en,Sultanate of Oman,official,natural-earth
+Q842,en,Omani,people,wikidata
+Q843,en,Pakistan,preferred,cldr
+Q843,en,Hồi Quốc,alias,wikidata
+Q843,en,Republic of Pakistan,alias,wikidata
+Q843,en,Tây Hồi,alias,wikidata
+Q843,en,Islamic Republic of Pakistan,official,natural-earth
+Q843,en,Pakistani,people,wikidata
+Q846,en,Qatar,preferred,cldr
+Q846,en,State of Qatar,official,natural-earth
+Q846,en,Qatari,people,wikidata
+Q851,en,Saudi Arabia,preferred,cldr
+Q851,en,Saudi,alias,wikidata
+Q851,en,Kingdom of Saudi Arabia,official,natural-earth
+Q854,en,Sri Lanka,preferred,cldr
+Q854,en,Ceylan,alias,wikidata
+Q854,en,"Lanka, Sri",alias,wikidata
+Q854,en,Serendib,alias,wikidata
+Q854,en,Srilanka,alias,wikidata
+Q854,en,Taprobane,alias,wikidata
+Q854,en,Democratic Socialist Republic of Sri Lanka,official,natural-earth
+Q854,en,Sri Lankan,people,wikidata
+Q858,en,Syria,preferred,cldr
+Q858,en,Sūriyā,alias,wikidata
+Q858,en,Syrian Arab Republic,official,natural-earth
+Q858,en,Syrian,people,wikidata
+Q863,en,Tajikistan,preferred,cldr
+Q863,en,Republic of Tajikistan,official,natural-earth
+Q863,en,Tajikistani,people,wikidata
+Q865,en,Taiwan,preferred,cldr
+Q865,en,"China, Republic of",alias,wikidata
+Q865,en,Chinese Republic,alias,wikidata
+Q865,en,Chinese Taipei,alias,wikidata
+Q865,en,Chunghwa Minkuo,alias,wikidata
+Q865,en,Chunghwa Minkwo,alias,wikidata
+Q865,en,Free China,alias,wikidata
+Q865,en,Nationalist China,alias,wikidata
+Q865,en,Republic of China,alias,wikidata
+Q865,en,Republic of China (Taiwan),alias,wikidata
+Q865,en,Taiwan ROC,alias,wikidata
+Q865,en,The ROC,alias,wikidata
+Q865,en,Taiwan,people,wikidata
+Q865,en,Taiwanese,people,wikidata
+Q865,en,taiwanese,people,wikidata
+Q869,en,Thailand,preferred,cldr
+Q869,en,Kingdom of Siam,alias,wikidata
+Q869,en,Prathet Thai,alias,wikidata
+Q869,en,Ratcha-anachak Thai,alias,wikidata
+Q869,en,Thai,alias,wikidata
+Q869,en,The Kingdom of Siam,alias,wikidata
+Q869,en,The Kingdom of Thailand,alias,wikidata
+Q869,en,Kingdom of Thailand,official,natural-earth
+Q869,en,Thai,people,wikidata
+Q874,en,Turkmenistan,preferred,cldr
+Q874,en,Turkmenia,alias,wikidata
+Q874,en,Turkmen,people,wikidata
+Q874,en,Turkmenistani,people,wikidata
+Q878,en,United Arab Emirates,preferred,cldr
+Q878,en,Emirates,alias,wikidata
+Q878,en,U.A.E.,alias,wikidata
+Q878,en,the Emirates,alias,wikidata
+Q878,en,the U.A.E.,alias,wikidata
+Q878,en,the UAE,alias,wikidata
+Q878,en,the United Arab Emirates,alias,wikidata
+Q878,en,Emirati,people,wikidata
+Q878,en,Emiri,people,wikidata
+Q878,en,Emirian,people,wikidata
+Q881,en,Vietnam,preferred,cldr
+Q881,en,Socialist Republic of Viet Nam,alias,wikidata
+Q881,en,Socialist Republic of Vietnam,official,natural-earth
+Q881,en,Vietnamese,people,wikidata
+Q884,en,South Korea,preferred,cldr
+Q884,en,Choson,alias,wikidata
+Q884,en,Daehan Minguk,alias,wikidata
+Q884,en,Daehanminguk,alias,wikidata
+Q884,en,Hanguk,alias,wikidata
+Q884,en,Korea (South),alias,wikidata
+Q884,en,Korea Republic,alias,wikidata
+Q884,en,Rep. Korea,alias,wikidata
+Q884,en,S. Korea,alias,wikidata
+Q884,en,Silla,alias,wikidata
+Q884,en,Republic of Korea,official,natural-earth
+Q884,en,South Korean,people,wikidata
+Q889,en,Afghanistan,preferred,cldr
+Q889,en,Affghanistan,alias,wikidata
+Q889,en,Affghanisthan,alias,wikidata
+Q889,en,Affghaunistan,alias,wikidata
+Q889,en,Afghania,alias,wikidata
+Q889,en,Afghanisthan,alias,wikidata
+Q889,en,Afghaunistan,alias,wikidata
+Q889,en,Afghaunistaun,alias,wikidata
+Q889,en,Islamic State of Afghanistan,official,natural-earth
+Q889,en,Afghan,people,wikidata
+Q902,en,Bangladesh,preferred,cldr
+Q902,en,Bangla Desh,alias,wikidata
+Q902,en,Country of Bengal,alias,wikidata
+Q902,en,Land of Bengal,alias,wikidata
+Q902,en,People's Republic of Bangladesh,official,natural-earth
+Q902,en,Bangladeshi,people,wikidata
+Q912,en,Mali,preferred,cldr
+Q912,en,Republic of Mali,official,natural-earth
+Q912,en,Malian,people,wikidata
+Q916,en,Angola,preferred,cldr
+Q916,en,Ngola,alias,wikidata
+Q916,en,Republic of Angola,alias,wikidata
+Q916,en,People's Republic of Angola,official,natural-earth
+Q916,en,Angolan,people,wikidata
+Q917,en,Bhutan,preferred,cldr
+Q917,en,Kingdom of Bhutan,official,natural-earth
+Q917,en,Bhutanese,people,wikidata
+Q921,en,Brunei,preferred,cldr
+Q921,en,Brunei Darussalam,alias,natural-earth
+Q921,en,"Nation of Brunei, the Abode of Peace",alias,wikidata
+Q921,en,Negara Brunei Darussalam,official,natural-earth
+Q924,en,Tanzania,preferred,cldr
+Q924,en,"Tanzania, United Republic of",alias,wikidata
+Q924,en,United Republic of Tanganyika and Zanzibar,alias,wikidata
+Q924,en,United Republic of Tanzania,official,natural-earth
+Q924,en,Tanzanian,people,wikidata
+Q928,en,Philippines,preferred,cldr
+Q928,en,Philippine Islands,alias,wikidata
+Q928,en,The Philippines,alias,wikidata
+Q928,en,Republic of the Philippines,official,natural-earth
+Q928,en,Filipina,people,wikidata
+Q928,en,Filipino,people,wikidata
+Q928,en,Philippine,people,wikidata
+Q929,en,Central African Republic,preferred,cldr
+Q929,en,Central Africa,alias,wikidata
+Q929,en,Central African,people,wikidata
+Q945,en,Togo,preferred,cldr
+Q945,en,Togolese Republic,official,natural-earth
+Q945,en,Togolese,people,wikidata
+Q948,en,Tunisia,preferred,cldr
+Q948,en,Tunisian Republic,alias,wikidata
+Q948,en,Republic of Tunisia,official,natural-earth
+Q948,en,Tunisian,people,wikidata
+Q953,en,Zambia,preferred,cldr
+Q953,en,Republic of Zambia,official,natural-earth
+Q953,en,Zambian,people,wikidata
+Q953,en,Zambians,people,wikidata
+Q954,en,Zimbabwe,preferred,cldr
+Q954,en,Rhodesia,alias,wikidata
+Q954,en,Southern Rhodesia,alias,wikidata
+Q954,en,Zimbabwe Rhodesia,alias,wikidata
+Q954,en,Republic of Zimbabwe,official,natural-earth
+Q954,en,Zimbabwean,people,wikidata
+Q954,en,Zimbabweans,people,wikidata
+Q956,en,Beijing,preferred,wikidata
+Q958,en,South Sudan,preferred,cldr
+Q958,en,S. Sudan,alias,natural-earth
+Q958,en,Southern Sudan,alias,wikidata
+Q958,en,Republic of South Sudan,official,natural-earth
+Q958,en,South Sudanese,people,wikidata
+Q962,en,Benin,preferred,cldr
+Q962,en,Republic of Benin,official,natural-earth
+Q962,en,Beninese,people,wikidata
+Q963,en,Botswana,preferred,cldr
+Q963,en,Lefatshe la Botswana,alias,wikidata
+Q963,en,Republic of Botswana,official,natural-earth
+Q963,en,Batswana,people,wikidata
+Q963,en,Botswanan,people,wikidata
+Q963,en,Botswanans,people,wikidata
+Q963,en,Motswana,people,wikidata
+Q965,en,Burkina Faso,preferred,cldr
+Q965,en,Republic of Burkina Faso,alias,wikidata
+Q965,en,Republic of Upper Volta (-1984),alias,wikidata
+Q965,en,Burkinabe,people,wikidata
+Q965,en,Burkinabè,people,wikidata
+Q965,en,Burkinabé,people,wikidata
+Q967,en,Burundi,preferred,cldr
+Q967,en,Gouvernement du Burundi,alias,wikidata
+Q967,en,Republika y'Uburundi,alias,wikidata
+Q967,en,Republic of Burundi,official,natural-earth
+Q967,en,Burundian,people,wikidata
+Q970,en,Comoros,preferred,cldr
+Q970,en,Juzur al-Qamar,alias,wikidata
+Q970,en,Juzur al-Qumur,alias,wikidata
+Q970,en,Massiwa ya komori,alias,wikidata
+Q970,en,Udzima wa Komori,alias,wikidata
+Q970,en,Union des Comores,alias,wikidata
+Q970,en,al-Ittiḥād al-Qumurī,alias,wikidata
+Q970,en,ouvoimoja wakomori,alias,wikidata
+Q970,en,the Comoros,alias,wikidata
+Q970,en,Union of the Comoros,official,natural-earth
+Q970,en,Comoran,people,wikidata
+Q970,en,Comorans,people,wikidata
+Q970,en,Comorian,people,wikidata
+Q970,en,Comorians,people,wikidata
+Q971,en,Republic of the Congo,preferred,override
+Q971,en,Congo,alias,natural-earth
+Q971,en,Congo (Brazzaville),alias,wikidata
+Q971,en,Congo (Republic),alias,cldr
+Q971,en,Congo - Brazzaville,alias,cldr
+Q971,en,Congo Republic,alias,wikidata
+Q971,en,Rep. Congo,alias,wikidata
+Q971,en,Republic of Congo,alias,wikidata
+Q971,en,Republique du Congo,alias,wikidata
+Q971,en,République du Congo,alias,wikidata
+Q971,en,Congolese,people,wikidata
+Q974,en,Democratic Republic of the Congo,preferred,override
+Q974,en,Congo (DRC),alias,cldr
+Q974,en,Congo (Kinshasa),alias,wikidata
+Q974,en,Congo - Kinshasa,alias,cldr
+Q974,en,D.R.C.,alias,wikidata
+Q974,en,DR Congo,alias,wikidata
+Q974,en,DRC,alias,wikidata
+Q974,en,Dem. Rep. Congo,alias,natural-earth
+Q974,en,Dem. Republic of Congo,alias,wikidata
+Q974,en,Dem. Republic of the Congo,alias,wikidata
+Q974,en,Democratic Republic of Congo,alias,wikidata
+Q974,en,Congolese,people,wikidata
+Q977,en,Djibouti,preferred,cldr
+Q977,en,Gabuuti,alias,wikidata
+Q977,en,Jabuuti,alias,wikidata
+Q977,en,Jībūtī,alias,wikidata
+Q977,en,Republic of Djibouti,official,natural-earth
+Q977,en,Djiboutian,people,wikidata
+Q983,en,Equatorial Guinea,preferred,cldr
+Q983,en,Eq. Guinea,alias,natural-earth
+Q983,en,Republic of Equatorial Guinea,official,natural-earth
+Q983,en,Equatoguinean,people,wikidata
+Q983,en,Equatorial Guinean,people,wikidata
+Q986,en,Eritrea,preferred,cldr
+Q986,en,Ertrā,alias,wikidata
+Q986,en,Iritriyā,alias,wikidata
+Q986,en,State of Eritrea,official,natural-earth
+Q986,en,Eritrean,people,wikidata
+Q987,en,New Delhi,preferred,wikidata
+Q994,en,Tbilisi,preferred,wikidata
+Q1000,en,Gabon,preferred,cldr
+Q1000,en,Republique Gabonaise,alias,wikidata
+Q1000,en,République Gabonaise,alias,wikidata
+Q1000,en,Gabonese Republic,official,natural-earth
+Q1000,en,Gabonese,people,wikidata
+Q1005,en,Gambia,preferred,cldr
+Q1005,en,"Gambia, The",alias,natural-earth
+Q1005,en,Islamic Republic of the Gambia,alias,wikidata
+Q1005,en,The Gambia,alias,natural-earth
+Q1005,en,Republic of the Gambia,official,natural-earth
+Q1005,en,Gambian,people,wikidata
+Q1006,en,Guinea,preferred,cldr
+Q1006,en,Guinea-Conakry,alias,wikidata
+Q1006,en,Republic of Guinea,official,natural-earth
+Q1006,en,Guinean,people,wikidata
+Q1007,en,Guinea-Bissau,preferred,cldr
+Q1007,en,Republic of Guinea-Bissau,official,natural-earth
+Q1007,en,Bissau-Guinean,people,wikidata
+Q1007,en,Guinea-Bissauan,people,wikidata
+Q1008,en,Ivory Coast,preferred,override
+Q1008,en,Cote Ivoire,alias,wikidata
+Q1008,en,Cote d'Ivoire,alias,wikidata
+Q1008,en,Cote d'lvoire,alias,wikidata
+Q1008,en,Cote-d'Ivoire,alias,wikidata
+Q1008,en,Côte d'Ivoire,alias,natural-earth
+Q1008,en,Côte d’Ivoire,alias,cldr
+Q1008,en,Côte-d'Ivoire,alias,wikidata
+Q1008,en,Republic of Cote d'Ivoire,alias,wikidata
+Q1008,en,Republic of Côte d'Ivoire,alias,wikidata
+Q1008,en,Republic of the Ivory Coast,alias,wikidata
+Q1008,en,The Ivory Coast,alias,wikidata
+Q1008,en,Republic of Ivory Coast,official,natural-earth
+Q1008,en,Ivoirian,people,wikidata
+Q1008,en,Ivorian,people,wikidata
+Q1009,en,Cameroon,preferred,cldr
+Q1009,en,Republic of Cameroon,official,natural-earth
+Q1009,en,Cameroonian,people,wikidata
+Q1011,en,Cape Verde,preferred,cldr
+Q1011,en,Cabo Verde,alias,cldr
+Q1011,en,Cape Verde Islands,alias,wikidata
+Q1011,en,Republic of Cape Verde,alias,wikidata
+Q1011,en,Republic of Cabo Verde,official,natural-earth
+Q1011,en,Cabo Verdean,people,wikidata
+Q1011,en,Cape Verdean,people,wikidata
+Q1013,en,Lesotho,preferred,cldr
+Q1013,en,The Mountain Kingdom,alias,wikidata
+Q1013,en,Kingdom of Lesotho,official,natural-earth
+Q1013,en,Basotho,people,wikidata
+Q1013,en,Mosotho,people,wikidata
+Q1014,en,Liberia,preferred,cldr
+Q1014,en,Liber,alias,wikidata
+Q1014,en,Republic of Liberia,official,natural-earth
+Q1014,en,Liberian,people,wikidata
+Q1016,en,Libya,preferred,cldr
+Q1016,en,State of Libya,alias,wikidata
+Q1016,en,Libyan,people,wikidata
+Q1019,en,Madagascar,preferred,cldr
+Q1019,en,Malagascar,alias,wikidata
+Q1019,en,Malagaskar,alias,wikidata
+Q1019,en,Republic of Madagascar,official,natural-earth
+Q1019,en,Malagasy,people,wikidata
+Q1020,en,Malawi,preferred,cldr
+Q1020,en,Republic of Malawi,official,natural-earth
+Q1020,en,Malawian,people,wikidata
+Q1025,en,Mauritania,preferred,cldr
+Q1025,en,Agawej,alias,wikidata
+Q1025,en,Gannaar,alias,wikidata
+Q1025,en,Gànnaar,alias,wikidata
+Q1025,en,Mauretania,alias,wikidata
+Q1025,en,Moritani,alias,wikidata
+Q1025,en,Muritanya,alias,wikidata
+Q1025,en,Murutaane,alias,wikidata
+Q1025,en,Islamic Republic of Mauritania,official,natural-earth
+Q1025,en,Mauritanian,people,wikidata
+Q1027,en,Mauritius,preferred,cldr
+Q1027,en,Maurice,alias,wikidata
+Q1027,en,Moris,alias,wikidata
+Q1027,en,Republic of Mauritius,official,natural-earth
+Q1027,en,Mauritian,people,wikidata
+Q1028,en,Morocco,preferred,cldr
+Q1028,en,Lmaġrib,alias,wikidata
+Q1028,en,Maroc,alias,wikidata
+Q1028,en,Marocco,alias,wikidata
+Q1028,en,al-Maġrib,alias,wikidata
+Q1028,en,Kingdom of Morocco,official,natural-earth
+Q1028,en,Moroccan,people,wikidata
+Q1029,en,Mozambique,preferred,cldr
+Q1029,en,Moçambique,alias,wikidata
+Q1029,en,República de Moçambique,alias,wikidata
+Q1029,en,Republic of Mozambique,official,natural-earth
+Q1029,en,Mozambican,people,wikidata
+Q1030,en,Namibia,preferred,cldr
+Q1030,en,Republic of Namibia,official,natural-earth
+Q1030,en,Namibian,people,wikidata
+Q1032,en,Niger,preferred,cldr
+Q1032,en,Republic Niger,alias,wikidata
+Q1032,en,Republic of the Niger,alias,wikidata
+Q1032,en,The Niger,alias,wikidata
+Q1032,en,Republic of Niger,official,natural-earth
+Q1032,en,Nigerien,people,wikidata
+Q1033,en,Nigeria,preferred,cldr
+Q1033,en,Naija,alias,wikidata
+Q1033,en,Federal Republic of Nigeria,official,natural-earth
+Q1033,en,Nigerian,people,wikidata
+Q1033,en,Nigerians,people,wikidata
+Q1036,en,Uganda,preferred,cldr
+Q1036,en,Ouganda,alias,wikidata
+Q1036,en,Pearl of Africa,alias,wikidata
+Q1036,en,The Republic of Uganda,alias,wikidata
+Q1036,en,Ugandah,alias,wikidata
+Q1036,en,Republic of Uganda,official,natural-earth
+Q1036,en,Ugandan,people,wikidata
+Q1037,en,Rwanda,preferred,cldr
+Q1037,en,The Land of a Thousand Hills,alias,wikidata
+Q1037,en,Republic of Rwanda,official,natural-earth
+Q1037,en,Rwandan,people,wikidata
+Q1037,en,Rwandese,people,wikidata
+Q1039,en,São Tomé and Príncipe,preferred,cldr
+Q1039,en,Democratic Republic of São Tomé and Príncipe,alias,wikidata
+Q1039,en,Sao Tome & Principe,alias,wikidata
+Q1039,en,Sao Tome and Principe,alias,natural-earth
+Q1039,en,São Tomé & Príncipe,alias,cldr
+Q1039,en,São Tomé and Principe,alias,natural-earth
+Q1039,en,São Tomé og Príncipe,alias,wikidata
+Q1039,en,Democratic Republic of São Tomé and Principe,official,natural-earth
+Q1039,en,Santomean,people,wikidata
+Q1039,en,Sao Tomean,people,wikidata
+Q1039,en,Sao Tomeans,people,wikidata
+Q1039,en,São Toméan,people,wikidata
+Q1039,en,São Toméans,people,wikidata
+Q1041,en,Senegal,preferred,cldr
+Q1041,en,Republic of Senegal,official,natural-earth
+Q1041,en,Senegalese,people,wikidata
+Q1042,en,Seychelles,preferred,cldr
+Q1042,en,Republic of Seychelles,official,natural-earth
+Q1042,en,Seychellois,people,wikidata
+Q1042,en,Seychelloise,people,wikidata
+Q1044,en,Sierra Leone,preferred,cldr
+Q1044,en,Republic of Sierra Leone,official,natural-earth
+Q1044,en,Sierra Leonean,people,wikidata
+Q1045,en,Somalia,preferred,cldr
+Q1045,en,Federal Republic of Somalia,official,natural-earth
+Q1045,en,Somali,people,wikidata
+Q1045,en,Somalian,people,wikidata
+Q1049,en,Sudan,preferred,cldr
+Q1049,en,North Sudan,alias,wikidata
+Q1049,en,Republic of Sudan,alias,wikidata
+Q1049,en,Soudan,alias,wikidata
+Q1049,en,al-Sudan,alias,wikidata
+Q1049,en,as-Sudan,alias,wikidata
+Q1049,en,as-Sūdān,alias,wikidata
+Q1049,en,the Sudan,alias,wikidata
+Q1049,en,Republic of the Sudan,official,natural-earth
+Q1049,en,Sudanese,people,wikidata
+Q1050,en,Eswatini,preferred,cldr
+Q1050,en,Kingdom of Swaziland,alias,wikidata
+Q1050,en,Swaziland,alias,cldr
+Q1050,en,Umbuso weSwatini,alias,wikidata
+Q1050,en,Kingdom of eSwatini,official,natural-earth
+Q1050,en,Swazi,people,wikidata
+Q1050,en,Swazis,people,wikidata
+Q1050,en,emaSwati,people,wikidata
+Q1050,en,liSwati,people,wikidata
+Q1085,en,Prague,preferred,wikidata
+Q1183,en,Puerto Rico,preferred,cldr
+Q1183,en,Borikén,alias,wikidata
+Q1183,en,Borinquen,alias,wikidata
+Q1183,en,Boriquén,alias,wikidata
+Q1183,en,Free Associated State of Puerto Rico,alias,wikidata
+Q1183,en,Island of Enchantment,alias,wikidata
+Q1183,en,Isle of Enchantment,alias,wikidata
+Q1183,en,Porto Rico,alias,wikidata
+Q1183,en,Territory of Porto Rico,alias,wikidata
+Q1183,en,Territory of Puerto Rico,alias,wikidata
+Q1183,en,Commonwealth of Puerto Rico,official,natural-earth
+Q1183,en,Puerto Rican,people,wikidata
+Q1218,en,Jerusalem,preferred,wikidata
+Q1246,en,Kosovo,preferred,cldr
+Q1246,en,Republic of Kosovo,official,natural-earth
+Q1246,en,Kosovan,people,wikidata
+Q1246,en,Kosovar,people,wikidata
+Q1335,en,Montevideo,preferred,wikidata
+Q1354,en,Dhaka,preferred,wikidata
+Q1362,en,Islamabad,preferred,wikidata
+Q1435,en,Zagreb,preferred,wikidata
+Q1461,en,Manila,preferred,wikidata
+Q1486,en,Buenos Aires,preferred,wikidata
+Q1489,en,Mexico City,preferred,wikidata
+Q1490,en,Tokyo,preferred,wikidata
+Q1491,en,La Paz,preferred,wikidata
+Q1519,en,Abu Dhabi,preferred,wikidata
+Q1520,en,Astana,preferred,wikidata
+Q1524,en,Athens,preferred,wikidata
+Q1530,en,Baghdad,preferred,wikidata
+Q1533,en,Caracas,preferred,wikidata
+Q1555,en,Guatemala City,preferred,wikidata
+Q1563,en,Havana,preferred,wikidata
+Q1741,en,Vienna,preferred,wikidata
+Q1748,en,Copenhagen,preferred,wikidata
+Q1754,en,Stockholm,preferred,wikidata
+Q1757,en,Helsinki,preferred,wikidata
+Q1761,en,Dublin,preferred,wikidata
+Q1764,en,Reykjavík,preferred,wikidata
+Q1770,en,Tallinn,preferred,wikidata
+Q1773,en,Riga,preferred,wikidata
+Q1780,en,Bratislava,preferred,wikidata
+Q1781,en,Budapest,preferred,wikidata
+Q1842,en,Luxembourg,preferred,wikidata
+Q1844,en,Vaduz,preferred,wikidata
+Q1848,en,San Marino,preferred,wikidata
+Q1850,en,Phnom Penh,preferred,wikidata
+Q1858,en,Hanoi,preferred,wikidata
+Q1861,en,Bangkok,preferred,wikidata
+Q1863,en,Andorra la Vella,preferred,wikidata
+Q1865,en,Kuala Lumpur,preferred,wikidata
+Q1867,en,Taipei,preferred,wikidata
+Q1899,en,Kyiv,preferred,wikidata
+Q1930,en,Ottawa,preferred,wikidata
+Q1947,en,Juba,preferred,wikidata
+Q1953,en,Yerevan,preferred,wikidata
+Q1963,en,Khartoum,preferred,wikidata
+Q2280,en,Minsk,preferred,wikidata
+Q2449,en,Mogadishu,preferred,wikidata
+Q2467,en,Nassau,preferred,wikidata
+Q2471,en,Sanaa,preferred,wikidata
+Q2807,en,Madrid,preferred,wikidata
+Q2841,en,Bogotá,preferred,wikidata
+Q2844,en,Brasília,preferred,wikidata
+Q2868,en,Lima,preferred,wikidata
+Q2887,en,Santiago,preferred,wikidata
+Q2900,en,Quito,preferred,wikidata
+Q2907,en,Sucre,preferred,wikidata
+Q2933,en,Asunción,preferred,wikidata
+Q3001,en,Paramaribo,preferred,wikidata
+Q3037,en,Kathmandu,preferred,wikidata
+Q3043,en,Belmopan,preferred,wikidata
+Q3070,en,San José,preferred,wikidata
+Q3110,en,San Salvador,preferred,wikidata
+Q3114,en,Canberra,preferred,wikidata
+Q3238,en,Tegucigalpa,preferred,wikidata
+Q3306,en,Panama City,preferred,wikidata
+Q3551,en,Rabat,preferred,wikidata
+Q3561,en,Algiers,preferred,wikidata
+Q3572,en,Tunis,preferred,wikidata
+Q3579,en,Tripoli,preferred,wikidata
+Q3604,en,Djibouti,preferred,wikidata
+Q3616,en,Tehran,preferred,wikidata
+Q3624,en,Addis Ababa,preferred,wikidata
+Q3630,en,Jakarta,preferred,wikidata
+Q3640,en,Ankara,preferred,wikidata
+Q3642,en,Asmara,preferred,wikidata
+Q3659,en,N'Djamena,preferred,wikidata
+Q3674,en,Niamey,preferred,wikidata
+Q3688,en,Nouakchott,preferred,wikidata
+Q3692,en,Riyadh,preferred,wikidata
+Q3703,en,Bamako,preferred,wikidata
+Q3711,en,Belgrade,preferred,wikidata
+Q3718,en,Dakar,preferred,wikidata
+Q3726,en,Banjul,preferred,wikidata
+Q3733,en,Conakry,preferred,wikidata
+Q3739,en,Bissau,preferred,wikidata
+Q3748,en,Monrovia,preferred,wikidata
+Q3751,en,Praia,preferred,wikidata
+Q3761,en,Accra,preferred,wikidata
+Q3766,en,Damascus,preferred,wikidata
+Q3768,en,Yamoussoukro,preferred,wikidata
+Q3777,en,Ouagadougou,preferred,wikidata
+Q3780,en,Freetown,preferred,wikidata
+Q3787,en,Abuja,preferred,wikidata
+Q3792,en,Lomé,preferred,wikidata
+Q3799,en,Porto-Novo,preferred,wikidata
+Q3805,en,Amman,preferred,wikidata
+Q3808,en,Yaoundé,preferred,wikidata
+Q3820,en,Beirut,preferred,wikidata
+Q3825,en,Libreville,preferred,wikidata
+Q3826,en,Muscat,preferred,wikidata
+Q3832,en,Bangui,preferred,wikidata
+Q3838,en,Kinshasa,preferred,wikidata
+Q3844,en,Brazzaville,preferred,wikidata
+Q3856,en,Nicosia,preferred,wikidata
+Q3859,en,Kigali,preferred,wikidata
+Q3861,en,Doha,preferred,wikidata
+Q3866,en,Dodoma,preferred,wikidata
+Q3870,en,Nairobi,preferred,wikidata
+Q3876,en,Lilongwe,preferred,wikidata
+Q3881,en,Lusaka,preferred,wikidata
+Q3882,en,Manama,preferred,wikidata
+Q3889,en,Maputo,preferred,wikidata
+Q3894,en,Kampala,preferred,wikidata
+Q3897,en,Luanda,preferred,wikidata
+Q3901,en,Moroni,preferred,wikidata
+Q3904,en,Mbabane,preferred,wikidata
+Q3909,en,Maseru,preferred,wikidata
+Q3915,en,Antananarivo,preferred,wikidata
+Q3919,en,Gaborone,preferred,wikidata
+Q3921,en,Harare,preferred,wikidata
+Q3926,en,Pretoria,preferred,wikidata
+Q3929,en,Port Louis,preferred,wikidata
+Q3932,en,São Tomé,preferred,wikidata
+Q3935,en,Windhoek,preferred,wikidata
+Q3940,en,Victoria,preferred,wikidata
+Q4412,en,Western Africa,preferred,cldr
+Q4628,en,Faroe Islands,preferred,cldr
+Q4628,en,Atlantic/Faroe,alias,wikidata
+Q4628,en,Faer Oer,alias,wikidata
+Q4628,en,Faeroe Is,alias,wikidata
+Q4628,en,Faeroe Islands,alias,natural-earth
+Q4628,en,Faeroe Isles,alias,wikidata
+Q4628,en,Faeroer,alias,wikidata
+Q4628,en,Faeroerne,alias,wikidata
+Q4628,en,Faeroes,alias,wikidata
+Q4628,en,Faeroyene,alias,wikidata
+Q4628,en,Far Oer,alias,wikidata
+Q4628,en,Fareo islands,alias,wikidata
+Q4628,en,Faroe Island,alias,wikidata
+Q4628,en,Faroe Isles,alias,wikidata
+Q4628,en,Faroer,alias,wikidata
+Q4628,en,Faroes,alias,wikidata
+Q4628,en,Faroese Islands,alias,wikidata
+Q4628,en,Farre,alias,wikidata
+Q4628,en,Farre I.,alias,wikidata
+Q4628,en,Farre Is.,alias,wikidata
+Q4628,en,Farre Isl.,alias,wikidata
+Q4628,en,Farre Islands,alias,wikidata
+Q4628,en,Faröe Islands,alias,wikidata
+Q4628,en,Fær Øer,alias,wikidata
+Q4628,en,Færeyjar,alias,wikidata
+Q4628,en,Færoes,alias,wikidata
+Q4628,en,Færøer,alias,wikidata
+Q4628,en,Færøyene,alias,wikidata
+Q4628,en,Sheep Islands,alias,wikidata
+Q4628,en,the Faeroe Islands,alias,wikidata
+Q4628,en,the Faroe Islands,alias,wikidata
+Q4628,en,Føroyar Is. (Faeroe Is.),official,natural-earth
+Q5465,en,Cape Town,preferred,wikidata
+Q5689,en,Åland Islands,preferred,cldr
+Q5689,en,Aaland,alias,wikidata
+Q5689,en,Aaland Islands,alias,wikidata
+Q5689,en,Aland,alias,natural-earth
+Q5689,en,Aland Islands,alias,wikidata
+Q5689,en,Aland Isles,alias,wikidata
+Q5689,en,Åland,alias,natural-earth
+Q5689,en,Åland region,alias,wikidata
+Q5785,en,Cayman Islands,preferred,cldr
+Q5785,en,Caymans,alias,wikidata
+Q5785,en,Caymanian,people,wikidata
+Q5838,en,Kabul,preferred,wikidata
+Q6250,en,Western Sahara,preferred,cldr
+Q6250,en,Southern Provinces,alias,wikidata
+Q6250,en,Spanish Sahara,alias,wikidata
+Q6250,en,W. Sahara,alias,natural-earth
+Q6250,en,West Sahara,alias,wikidata
+Q6250,en,Sahrawi Arab Democratic Republic,official,natural-earth
+Q8646,en,Hong Kong,preferred,override
+Q8646,en,HKSAR,alias,wikidata
+Q8646,en,Hong Kong SAR,alias,wikidata
+Q8646,en,Hong Kong SAR China,alias,cldr
+Q8646,en,"Hong Kong SAR, China",alias,natural-earth
+Q8646,en,Hong Kong Special Administrative Region,alias,wikidata
+Q8646,en,Hong Kong Special Administrative Region of the People's Republic of China,alias,wikidata
+Q8646,en,"Hong Kong, China",alias,wikidata
+Q8646,en,Hongkong,alias,wikidata
+Q8646,en,"Hong Kong Special Administrative Region, PRC",official,natural-earth
+Q8646,en,Hong Kong,people,wikidata
+Q8646,en,Hong Kong people,people,wikidata
+Q8646,en,Hongkonger,people,wikidata
+Q8684,en,Seoul,preferred,wikidata
+Q9248,en,Baku,preferred,wikidata
+Q9270,en,Thimphu,preferred,wikidata
+Q9279,en,Bandar Seri Begawan,preferred,wikidata
+Q9310,en,Dili,preferred,wikidata
+Q9326,en,Vientiane,preferred,wikidata
+Q9347,en,Malé,preferred,wikidata
+Q9361,en,Bishkek,preferred,wikidata
+Q9365,en,Dushanbe,preferred,wikidata
+Q9648,en,Falkland Islands,preferred,cldr
+Q9648,en,Falkland Islands (Islas Malvinas),alias,cldr
+Q9648,en,Falkland Islands / Malvinas,alias,natural-earth
+Q9648,en,Falklands,alias,wikidata
+Q9648,en,Islas Malvinas,alias,natural-earth
+Q9648,en,Malvinas Islands,alias,wikidata
+Q9676,en,Isle of Man,preferred,cldr
+Q9676,en,I. M.,alias,wikidata
+Q9676,en,I. Man,alias,wikidata
+Q9676,en,I. Mann,alias,wikidata
+Q9676,en,I. Mannin,alias,wikidata
+Q9676,en,Isle of Mann,alias,wikidata
+Q9676,en,Mann,alias,wikidata
+Q9676,en,Manx,alias,wikidata
+Q9676,en,the Isle of Man,alias,wikidata
+Q9676,en,Manx,people,wikidata
+Q9733,en,Nouméa,preferred,wikidata
+Q10686,en,Belfast,preferred,wikidata
+Q10690,en,Cardiff,preferred,wikidata
+Q10704,en,Tórshavn,preferred,wikidata
+Q10717,en,Georgetown,preferred,wikidata
+Q11194,en,Sarajevo,preferred,wikidata
+Q11703,en,US Virgin Islands,preferred,cldr
+Q11703,en,American Virgin Islands,alias,wikidata
+Q11703,en,U.S. Virgin Islands,alias,cldr
+Q11703,en,United States Virgin Islands,alias,natural-earth
+Q11703,en,Virgin Islands (U.S.),alias,natural-earth
+Q11703,en,the United States Virgin Islands,alias,wikidata
+Q11703,en,Virgin Islands of the United States,official,natural-earth
+Q11708,en,Southeast Asia,preferred,cldr
+Q12245,en,Stanley,preferred,wikidata
+Q12919,en,Majuro,preferred,wikidata
+Q13353,en,Montserrat,preferred,cldr
+Q13353,en,Island of Montserrat,alias,wikidata
+Q13353,en,Montserratian,people,wikidata
+Q14773,en,Macau,preferred,override
+Q14773,en,Aomen,alias,wikidata
+Q14773,en,Macao S.A.R.,alias,wikidata
+Q14773,en,Macao SAR,alias,wikidata
+Q14773,en,Macao SAR China,alias,cldr
+Q14773,en,"Macao SAR, China",alias,natural-earth
+Q14773,en,Macao Special Administrative Region,alias,wikidata
+Q14773,en,Macao Special Administrative Region of the People's Republic of China,alias,wikidata
+Q14773,en,Macau SAR,alias,wikidata
+Q14773,en,"Macau SAR, China",alias,wikidata
+Q14773,en,Macau Special Administrative Region,alias,wikidata
+Q14773,en,Macau Special Administrative Region of the People's Republic of China,alias,wikidata
+Q14773,en,"Macao Special Administrative Region, PRC",official,natural-earth
+Q14773,en,Macao,short,cldr
+Q16635,en,Guam,preferred,cldr
+Q16635,en,Guahan,alias,wikidata
+Q16635,en,Guam (USA),alias,wikidata
+Q16635,en,Guåhan,alias,wikidata
+Q16635,en,Guåhån,alias,wikidata
+Q16635,en,ISO 3166-1:GU,alias,wikidata
+Q16635,en,Island of Guam,alias,wikidata
+Q16635,en,Territory of Guam,official,natural-earth
+Q16635,en,Guamanian,people,wikidata
+Q16635,en,Guamanians,people,wikidata
+Q16641,en,American Samoa,preferred,cldr
+Q16641,en,American Sāmoa,alias,wikidata
+Q16641,en,East Samoa,alias,wikidata
+Q16641,en,ISO 3166-1:AS,alias,wikidata
+Q16641,en,Samoa (American),alias,wikidata
+Q16641,en,"Samoa, United States",alias,wikidata
+Q16641,en,Territory of American Samoa,alias,wikidata
+Q16641,en,U.S. Samoa,alias,wikidata
+Q16641,en,US Samoa,alias,wikidata
+Q16641,en,American Samoan,people,wikidata
+Q16644,en,Northern Mariana Islands,preferred,cldr
+Q16644,en,Commonwealth of the Northern Maria Islands,alias,wikidata
+Q16644,en,ISO 3166-1:MP,alias,wikidata
+Q16644,en,Northern Marianas,alias,wikidata
+Q16644,en,the Northern Mariana Islands,alias,wikidata
+Q16644,en,Commonwealth of the Northern Mariana Islands,official,natural-earth
+Q16644,en,Chamorro,people,wikidata
+Q16644,en,Chamorros,people,wikidata
+Q16644,en,Northern Mariana Islander,people,wikidata
+Q16644,en,Northern Mariana Islanders,people,wikidata
+Q16644,en,Northern Marianan,people,wikidata
+Q16644,en,Northern Marianans,people,wikidata
+Q18221,en,Turks and Caicos Islands,preferred,cldr
+Q18221,en,Turks & Caicos,alias,wikidata
+Q18221,en,Turks & Caicos Islands,alias,cldr
+Q18221,en,Turks and Caicos,alias,wikidata
+Q18221,en,Turks and Caicos Islander,people,wikidata
+Q18569,en,Douglas,preferred,wikidata
+Q18808,en,Pyongyang,preferred,wikidata
+Q19660,en,Bucharest,preferred,wikidata
+Q19689,en,Tirana,preferred,wikidata
+Q21197,en,Chișinău,preferred,wikidata
+Q21203,en,Aruba,preferred,cldr
+Q21203,en,Country of Aruba,alias,wikidata
+Q21203,en,Island of Aruba,alias,wikidata
+Q21203,en,Aruban,people,wikidata
+Q23430,en,Ulaanbaatar,preferred,wikidata
+Q23436,en,Edinburgh,preferred,wikidata
+Q23438,en,Ashgabat,preferred,wikidata
+Q23564,en,Podgorica,preferred,wikidata
+Q23635,en,Bermuda,preferred,cldr
+Q23635,en,Atlantic/Bermuda,alias,wikidata
+Q23635,en,Barmuda,alias,wikidata
+Q23635,en,Barmuda I.,alias,wikidata
+Q23635,en,Barmuda Isl.,alias,wikidata
+Q23635,en,Barmuda Islands,alias,wikidata
+Q23635,en,Barmudas,alias,wikidata
+Q23635,en,Bermoothes,alias,wikidata
+Q23635,en,Bermuda Islands,alias,wikidata
+Q23635,en,Bermudian Islands,alias,wikidata
+Q23635,en,Colony of Bermuda,alias,wikidata
+Q23635,en,Devil's Isles,alias,wikidata
+Q23635,en,Isle of Devils,alias,wikidata
+Q23635,en,Somers Islands,alias,wikidata
+Q23635,en,Somers Isles,alias,wikidata
+Q23635,en,Summer's Isles,alias,wikidata
+Q23635,en,Summers' Isles,alias,wikidata
+Q23635,en,Territory of Bermuda,alias,wikidata
+Q23635,en,The Somers Isles,alias,wikidata
+Q23635,en,Virgineola,alias,wikidata
+Q23635,en,The Bermudas or Somers Isles,official,natural-earth
+Q23635,en,Bermudan,people,wikidata
+Q23635,en,Bermudian,people,wikidata
+Q23661,en,Wellington,preferred,wikidata
+Q23681,en,Turkish Republic of Northern Cyprus,preferred,natural-earth
+Q23681,en,"Cyprus, Northern",alias,natural-earth
+Q23681,en,N. Cyprus,alias,natural-earth
+Q23681,en,North Cyprus,alias,wikidata
+Q23681,en,North Cyprus Turkish Republic,alias,wikidata
+Q23681,en,Northern Cyprus,alias,natural-earth
+Q23681,en,Republic of Northern Cyprus,alias,wikidata
+Q23681,en,The Turkish Republic of Northern Cyprus,alias,wikidata
+Q23681,en,Turkish Cypriot constituent state,alias,wikidata
+Q23681,en,Turkish Cypriot state,alias,wikidata
+Q23681,en,Turkish Cyprus,alias,wikidata
+Q23681,en,Turkish Federative State of North Cyprus,alias,wikidata
+Q23681,en,Turkish Republic of Cyprus,alias,wikidata
+Q23681,en,Turkish Republic of North Cyprus,alias,wikidata
+Q23681,en,Turkish occupied Cyprus,alias,wikidata
+Q23681,en,Turkish Cypriot,people,wikidata
+Q23800,en,Valletta,preferred,wikidata
+Q25228,en,Anguilla,preferred,cldr
+Q25228,en,Malliouhana,alias,wikidata
+Q25228,en,Anguillan,people,wikidata
+Q25230,en,Guernsey,preferred,cldr
+Q25230,en,Bailliage de Guernesey,alias,wikidata
+Q25230,en,Bailliage dé Guernési,alias,wikidata
+Q25230,en,GB-GSY,alias,wikidata
+Q25230,en,Giernési,alias,wikidata
+Q25230,en,Great Britain Guernsey,alias,wikidata
+Q25230,en,Lisia,alias,wikidata
+Q25230,en,XA-GG,alias,wikidata
+Q25230,en,Bailiwick of Guernsey,official,natural-earth
+Q25270,en,Pristina,preferred,wikidata
+Q25279,en,Curaçao,preferred,cldr
+Q25279,en,Country of Curaçao,alias,wikidata
+Q25279,en,Curacau,alias,wikidata
+Q25279,en,Curazao,alias,wikidata
+Q25279,en,Curaçoa,alias,wikidata
+Q25279,en,Curaςao,alias,wikidata
+Q25279,en,Curocao,alias,wikidata
+Q25279,en,ISO 3166-1:CW,alias,wikidata
+Q25279,en,Island Territory of Curaçao,alias,wikidata
+Q25279,en,Curaçaoan,people,wikidata
+Q25305,en,British Virgin Islands,preferred,cldr
+Q25305,en,B.V.I.,alias,wikidata
+Q25305,en,Virgin Islands of the United Kingdom,alias,wikidata
+Q25305,en,"Virgin Islands, United Kingdom",alias,wikidata
+Q25362,en,Saint Barthélemy,preferred,cldr
+Q25362,en,Collectivite de Saint-Barthelemy,alias,wikidata
+Q25362,en,Collectivity of Saint Barthelemy,alias,wikidata
+Q25362,en,Collectivity of Saint Barthélemy,alias,wikidata
+Q25362,en,Collectivité de Saint-Barthélemy,alias,wikidata
+Q25362,en,Ile Saint-Barthelemy,alias,wikidata
+Q25362,en,Ile Saint-Barthélemy,alias,wikidata
+Q25362,en,Ouanalao,alias,wikidata
+Q25362,en,Saint Barth,alias,wikidata
+Q25362,en,Saint Barths,alias,wikidata
+Q25362,en,Saint Barthélémy,alias,wikidata
+Q25362,en,Saint Barts,alias,wikidata
+Q25362,en,Saint Bartz,alias,wikidata
+Q25362,en,Saint-Barthélémy,alias,wikidata
+Q25362,en,St Barthélemy,alias,cldr
+Q25362,en,St barthelemy,alias,wikidata
+Q25362,en,St barths,alias,wikidata
+Q25362,en,St barts,alias,wikidata
+Q25362,en,St-Barthélemy,alias,natural-earth
+Q25362,en,St. Barth,alias,wikidata
+Q25362,en,St. Barthelemy,alias,wikidata
+Q25362,en,St. Barths,alias,wikidata
+Q25362,en,St. Barthélemy,alias,cldr
+Q25362,en,St. Barts,alias,wikidata
+Q25362,en,Île Saint-Barthélemy,alias,wikidata
+Q25362,en,Saint-Barthélemy,official,natural-earth
+Q26273,en,Sint Maarten,preferred,cldr
+Q26273,en,NL-SX,alias,wikidata
+Q26273,en,Saint Martin (Dutch part),alias,wikidata
+Q26273,en,Sint Martin,alias,wikidata
+Q26273,en,St Martin,alias,wikidata
+Q26273,en,St. Maarten (Dutch part),alias,natural-earth
+Q26273,en,Sint Maarten (Dutch part),official,natural-earth
+Q26273,en,St. Maartener,people,wikidata
+Q26988,en,Cook Islands,preferred,cldr
+Q26988,en,Cook Group,alias,wikidata
+Q26988,en,Hervey Islands,alias,wikidata
+Q26988,en,Cook Islander,people,wikidata
+Q27231,en,Eastern Asia,preferred,cldr
+Q27275,en,Central Asia,preferred,cldr
+Q27293,en,Western Asia,preferred,cldr
+Q27381,en,Northern Africa,preferred,cldr
+Q27394,en,Southern Africa,preferred,cldr
+Q27407,en,Eastern Africa,preferred,cldr
+Q27433,en,Middle Africa,preferred,cldr
+Q27449,en,Southern Europe,preferred,cldr
+Q27468,en,Eastern Europe,preferred,cldr
+Q27479,en,Northern Europe,preferred,cldr
+Q27496,en,Western Europe,preferred,cldr
+Q27611,en,Central America,preferred,cldr
+Q30958,en,Philipsburg,preferred,wikidata
+Q30963,en,Kingston,preferred,wikidata
+Q30966,en,Alofi,preferred,wikidata
+Q30970,en,Jamestown,preferred,wikidata
+Q30971,en,French Polynesia,preferred,cldr
+Q30971,en,Fr. Polynesia,alias,natural-earth
+Q30971,en,French Establishments in Oceania,alias,wikidata
+Q30971,en,French Oceania,alias,wikidata
+Q30971,en,French Settlements in Oceania,alias,wikidata
+Q30971,en,Territory of French Polynesia,alias,wikidata
+Q30971,en,French Polynesian,people,wikidata
+Q30985,en,Hamilton,preferred,wikidata
+Q30988,en,Hagåtña,preferred,wikidata
+Q30990,en,Plymouth,preferred,wikidata
+Q30994,en,The Valley,preferred,wikidata
+Q31002,en,Mata-Utu,preferred,wikidata
+Q31006,en,Brades,preferred,wikidata
+Q31026,en,Yaren District,preferred,wikidata
+Q31057,en,Norfolk Island,preferred,cldr
+Q31057,en,"Norfolk Island, Australia",alias,wikidata
+Q31057,en,"Norfolk Island, Other Territories",alias,wikidata
+Q31057,en,"Norfolk Island, Other Territories, Australia",alias,wikidata
+Q31057,en,Territory of Norfolk Island,official,natural-earth
+Q31057,en,Norfolk Islander,people,wikidata
+Q31057,en,Norfolk Islanders,people,wikidata
+Q33788,en,New Caledonia,preferred,cldr
+Q33788,en,New Cal,alias,wikidata
+Q33788,en,Territory of New Caledonia and Dependencies,alias,wikidata
+Q33788,en,New Caledonian,people,wikidata
+Q33788,en,New Caledonians,people,wikidata
+Q34020,en,Niue,preferred,cldr
+Q34020,en,Niuean,people,wikidata
+Q34112,en,Gustavia,preferred,wikidata
+Q34126,en,Funafuti,preferred,wikidata
+Q34205,en,Cockburn Town,preferred,wikidata
+Q34261,en,Port-au-Prince,preferred,wikidata
+Q34617,en,Saint Pierre and Miquelon,preferred,cldr
+Q34617,en,FR-PM,alias,wikidata
+Q34617,en,Saint Pierre & Miquelon,alias,wikidata
+Q34617,en,Saint-Pierre & Miquelon,alias,wikidata
+Q34617,en,Saint-Pierre and Miquelon,alias,wikidata
+Q34617,en,St Pierre & Miquelon,alias,cldr
+Q34617,en,St Pierre and Miquelon,alias,wikidata
+Q34617,en,St-Pierre & Miquelon,alias,wikidata
+Q34617,en,St. Pierre & Miquelon,alias,cldr
+Q34617,en,St. Pierre and Miquelon,alias,natural-earth
+Q34617,en,St.-Pierre & Miquelon,alias,wikidata
+Q34617,en,St.-Pierre and Miquelon,alias,wikidata
+Q34617,en,Territorial Collectivity of Saint Pierre and Miquelon,alias,wikidata
+Q34692,en,Kingston,preferred,wikidata
+Q34754,en,Somaliland,preferred,natural-earth
+Q34754,en,Republic of Somaliland,official,natural-earth
+Q34754,en,Somalilander,people,wikidata
+Q34820,en,Santo Domingo,preferred,wikidata
+Q35086,en,South Georgia and South Sandwich Islands,preferred,cldr
+Q35086,en,SGSSI,alias,wikidata
+Q35086,en,South Georgia,alias,wikidata
+Q35086,en,South Georgia & South Sandwich Islands,alias,cldr
+Q35086,en,South Georgia and the South Sandwich Islands,alias,natural-earth
+Q35086,en,South Sandwich Islands,alias,wikidata
+Q35086,en,South Georgia and the Islands,official,natural-earth
+Q35086,en,South Georgian,people,wikidata
+Q35086,en,South Sandwich Islander,people,wikidata
+Q35178,en,Kuwait City,preferred,wikidata
+Q35381,en,Colombo,preferred,wikidata
+Q35555,en,Wallis and Futuna,preferred,cldr
+Q35555,en,Wallis & Futuna,alias,cldr
+Q35555,en,Wallis and Futuna Islands,official,natural-earth
+Q35555,en,Futunan,people,wikidata
+Q35555,en,Wallisian,people,wikidata
+Q35672,en,Pitcairn Islands,preferred,cldr
+Q35672,en,Occas Island,alias,wikidata
+Q35672,en,"Pitcairn, Henderson, Ducie and Oeno Islands",official,natural-earth
+Q35672,en,Pitcairn Islander,people,wikidata
+Q35672,en,Pitcairn,short,cldr
+Q35942,en,Polynesia,preferred,cldr
+Q36168,en,Bridgetown,preferred,wikidata
+Q36260,en,Apia,preferred,wikidata
+Q36262,en,St. John's,preferred,wikidata
+Q36281,en,Roseau,preferred,wikidata
+Q36526,en,Port Moresby,preferred,wikidata
+Q37394,en,Melanesia,preferred,cldr
+Q37400,en,Naypyidaw,preferred,wikidata
+Q37701,en,Bloemfontein,preferred,wikidata
+Q37806,en,Port Vila,preferred,wikidata
+Q38807,en,Suva,preferred,wikidata
+Q38834,en,Nukuʻalofa,preferred,wikidata
+Q39178,en,Port of Spain,preferred,wikidata
+Q40921,en,Honiara,preferred,wikidata
+Q41211,en,San Juan,preferred,wikidata
+Q41295,en,Basseterre,preferred,wikidata
+Q41474,en,Kingstown,preferred,wikidata
+Q41547,en,St. George's,preferred,wikidata
+Q41699,en,Castries,preferred,wikidata
+Q41963,en,Sri Jayawardenepura Kotte,preferred,wikidata
+Q42751,en,Palikir,preferred,wikidata
+Q43448,en,British Indian Ocean Territory,preferred,cldr
+Q43448,en,The British Indian Ocean Territory,alias,wikidata
+Q43448,en,British,people,wikidata
+Q43595,en,Cotonou,preferred,wikidata
+Q45256,en,Australasia,preferred,cldr
+Q48273,en,Adamstown,preferred,wikidata
+Q48329,en,Mariehamn,preferred,wikidata
+Q51678,en,Pago Pago,preferred,wikidata
+Q51681,en,Charlotte Amalie,preferred,wikidata
+Q55643,en,Oceania,preferred,natural-earth
+Q101418,en,Lobamba,preferred,wikidata
+Q126125,en,Saint Martin,preferred,cldr
+Q126125,en,Collectivity of Saint Martin,alias,wikidata
+Q126125,en,FR-MF,alias,wikidata
+Q126125,en,Saint Martin (France),alias,wikidata
+Q126125,en,Saint Martin (French part),alias,wikidata
+Q126125,en,Saint-Martin,alias,natural-earth
+Q126125,en,St Martin,alias,cldr
+Q126125,en,St-Martin,alias,natural-earth
+Q126125,en,St. Martin,alias,cldr
+Q126125,en,St. Martin (French part),alias,natural-earth
+Q126125,en,Saint-Martin (French part),official,natural-earth
+Q126125,en,Saint-Martinois,people,wikidata
+Q129003,en,French Southern and Antarctic Lands,preferred,cldr
+Q129003,en,Fr. S. Antarctic Lands,alias,natural-earth
+Q129003,en,Territory of the French Southern and Antarctic Lands,official,natural-earth
+Q129003,en,French,people,wikidata
+Q129003,en,French Southern Territories,short,cldr
+Q130800,en,Papeete,preferred,wikidata
+Q131198,en,Heard Island and McDonald Islands,preferred,cldr
+Q131198,en,HIMI,alias,wikidata
+Q131198,en,Heard & McDonald Islands,alias,cldr
+Q131198,en,Heard I. and McDonald Islands,alias,natural-earth
+Q131198,en,Heard Island & McDonald Islands,alias,cldr
+Q131198,en,Heard and Macdonald Islands,alias,wikidata
+Q131198,en,Territory of Heard Island and McDonald Islands,official,natural-earth
+Q131198,en,Heard and McDonald Islander,people,wikidata
+Q131198,en,Heard and McDonald Islands,short,cldr
+Q131233,en,South Tarawa,preferred,wikidata
+Q131243,en,Oranjestad,preferred,wikidata
+Q131694,en,Aden,preferred,wikidata
+Q132679,en,Willemstad,preferred,wikidata
+Q133888,en,Ashmore and Cartier Islands,preferred,natural-earth
+Q133888,en,Territory of Ashmore and Cartier Islands,official,natural-earth
+Q147738,en,Saint Helier,preferred,wikidata
+Q158119,en,Ramallah,preferred,wikidata
+Q167551,en,Gitega,preferred,wikidata
+Q168652,en,Hargeisa,preferred,wikidata
+Q170482,en,Avarua,preferred,wikidata
+Q172996,en,George Town,preferred,wikidata
+Q174262,en,Saint Peter Port,preferred,wikidata
+Q179431,en,Road Town,preferred,wikidata
+Q182378,en,Putrajaya,preferred,wikidata
+Q184851,en,Q184851,preferred,wikidata
+Q185672,en,Grytviken,preferred,wikidata
+Q185678,en,Saint-Pierre,preferred,wikidata
+Q192184,en,"Saint Helena, Ascension and Tristan da Cunha",preferred,cldr
+Q192184,en,Saint Helena and Dependencies,alias,wikidata
+Q192184,en,"Saint Helena, Ascension, and Tristan da Cunha",alias,wikidata
+Q192184,en,St Helena,alias,cldr
+Q192184,en,"St Helena, Ascension & Tristan da Cunha",alias,cldr
+Q192184,en,St. Helena,alias,cldr
+Q192184,en,"St. Helena, Ascension & Tristan da Cunha",alias,cldr
+Q192184,en,Saint Helena,short,cldr
+Q200605,en,Marigot,preferred,wikidata
+Q212938,en,East Jerusalem,preferred,wikidata
+Q219060,en,Palestine,preferred,override
+Q219060,en,Palestine (West Bank and Gaza),alias,natural-earth
+Q219060,en,Palestinian Territories,alias,cldr
+Q219060,en,State of Palestine,alias,wikidata
+Q219060,en,West Bank and Gaza,official,natural-earth
+Q219060,en,Palestinian,people,wikidata
+Q333946,en,Siachen Glacier,preferred,natural-earth
+Q333946,en,Kashmir,alias,natural-earth
+Q393878,en,King Edward Point,preferred,wikidata
+Q515229,en,Ngerulmud,preferred,wikidata
+Q664609,en,Caribbean,preferred,cldr
+Q771405,en,Southern Asia,preferred,cldr
+Q839559,en,Port-aux-Français,preferred,wikidata
+Q1140136,en,Ciudad de la Paz,preferred,wikidata
+Q2017699,en,Northern America,preferred,cldr
+Q2762100,en,North Nicosia,preferred,wikidata
+Q3359409,en,Micronesian Region,preferred,cldr
+Q4824275,en,Australian Indian Ocean Territories,preferred,natural-earth
+Q4824275,en,Indian Ocean Territories,alias,natural-earth
+Q49755159,en,Saipan,preferred,wikidata
+Q131546626,en,Managua,preferred,wikidata

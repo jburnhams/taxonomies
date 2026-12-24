@@ -18,3 +18,4 @@ An identifier for almost everything, with links out to other datasets. Anyone ca
 - The three were wrong or odd links: "dolphin" to the fish mahi-mahi, "scooter" to a personal water craft, "police car" to an item about two countries.
 - Its parents run wide: a median of 128 ancestors a word, against 12 in WordNet. Milk is a dairy product and a food there, and also a beauty, a complex emotion and an accomplishment. Several upper ontologies are joined at the top.
 - So we take its identifiers and not its parents. It files MCP servers under web services, which is wrong for local ones.
+- **Country data** (2026-12-24): capitals, English aliases, demonyms and region ids, kept dated in [`data/places/snapshot/`](../../data/places/snapshot/wikidata.json). Used by [`design/places.md`](../../design/places.md).

@@ -1,0 +1,7155 @@
+{
+"date": "2026-12-24",
+"capitals": [
+{
+"a": "Q1000",
+"b": "Q3825",
+"bLabel": "Libreville"
+},
+{
+"a": "Q1005",
+"b": "Q3726",
+"bLabel": "Banjul"
+},
+{
+"a": "Q1006",
+"b": "Q3733",
+"bLabel": "Conakry"
+},
+{
+"a": "Q1007",
+"b": "Q3739",
+"bLabel": "Bissau"
+},
+{
+"a": "Q1008",
+"b": "Q3768",
+"bLabel": "Yamoussoukro"
+},
+{
+"a": "Q1009",
+"b": "Q3808",
+"bLabel": "Yaoundé"
+},
+{
+"a": "Q1011",
+"b": "Q3751",
+"bLabel": "Praia"
+},
+{
+"a": "Q1013",
+"b": "Q3909",
+"bLabel": "Maseru"
+},
+{
+"a": "Q1014",
+"b": "Q3748",
+"bLabel": "Monrovia"
+},
+{
+"a": "Q1016",
+"b": "Q3579",
+"bLabel": "Tripoli"
+},
+{
+"a": "Q1019",
+"b": "Q3915",
+"bLabel": "Antananarivo"
+},
+{
+"a": "Q1020",
+"b": "Q3876",
+"bLabel": "Lilongwe"
+},
+{
+"a": "Q1025",
+"b": "Q3688",
+"bLabel": "Nouakchott"
+},
+{
+"a": "Q1027",
+"b": "Q3929",
+"bLabel": "Port Louis"
+},
+{
+"a": "Q1028",
+"b": "Q3551",
+"bLabel": "Rabat"
+},
+{
+"a": "Q1029",
+"b": "Q3889",
+"bLabel": "Maputo"
+},
+{
+"a": "Q1030",
+"b": "Q3935",
+"bLabel": "Windhoek"
+},
+{
+"a": "Q1032",
+"b": "Q3674",
+"bLabel": "Niamey"
+},
+{
+"a": "Q1033",
+"b": "Q3787",
+"bLabel": "Abuja"
+},
+{
+"a": "Q1036",
+"b": "Q3894",
+"bLabel": "Kampala"
+},
+{
+"a": "Q1037",
+"b": "Q3859",
+"bLabel": "Kigali"
+},
+{
+"a": "Q1039",
+"b": "Q3932",
+"bLabel": "São Tomé"
+},
+{
+"a": "Q1041",
+"b": "Q3718",
+"bLabel": "Dakar"
+},
+{
+"a": "Q1042",
+"b": "Q3940",
+"bLabel": "Victoria"
+},
+{
+"a": "Q1044",
+"b": "Q3780",
+"bLabel": "Freetown"
+},
+{
+"a": "Q1045",
+"b": "Q2449",
+"bLabel": "Mogadishu"
+},
+{
+"a": "Q1049",
+"b": "Q1963",
+"bLabel": "Khartoum"
+},
+{
+"a": "Q1050",
+"b": "Q101418",
+"bLabel": "Lobamba"
+},
+{
+"a": "Q1050",
+"b": "Q3904",
+"bLabel": "Mbabane"
+},
+{
+"a": "Q114",
+"b": "Q3870",
+"bLabel": "Nairobi"
+},
+{
+"a": "Q115",
+"b": "Q3624",
+"bLabel": "Addis Ababa"
+},
+{
+"a": "Q117",
+"b": "Q3761",
+"bLabel": "Accra"
+},
+{
+"a": "Q11703",
+"b": "Q51681",
+"bLabel": "Charlotte Amalie"
+},
+{
+"a": "Q1183",
+"b": "Q41211",
+"bLabel": "San Juan"
+},
+{
+"a": "Q1246",
+"b": "Q25270",
+"bLabel": "Pristina"
+},
+{
+"a": "Q126125",
+"b": "Q200605",
+"bLabel": "Marigot"
+},
+{
+"a": "Q129003",
+"b": "Q839559",
+"bLabel": "Port-aux-Français"
+},
+{
+"a": "Q13353",
+"b": "Q30990",
+"bLabel": "Plymouth"
+},
+{
+"a": "Q13353",
+"b": "Q31006",
+"bLabel": "Brades"
+},
+{
+"a": "Q142",
+"b": "Q90",
+"bLabel": "Paris"
+},
+{
+"a": "Q145",
+"b": "Q84",
+"bLabel": "London"
+},
+{
+"a": "Q148",
+"b": "Q956",
+"bLabel": "Beijing"
+},
+{
+"a": "Q155",
+"b": "Q2844",
+"bLabel": "Brasília"
+},
+{
+"a": "Q159",
+"b": "Q649",
+"bLabel": "Moscow"
+},
+{
+"a": "Q16",
+"b": "Q1930",
+"bLabel": "Ottawa"
+},
+{
+"a": "Q16635",
+"b": "Q30988",
+"bLabel": "Hagåtña"
+},
+{
+"a": "Q16641",
+"b": "Q51678",
+"bLabel": "Pago Pago"
+},
+{
+"a": "Q16644",
+"b": "Q49755159",
+"bLabel": "Saipan"
+},
+{
+"a": "Q17",
+"b": "Q1490",
+"bLabel": "Tokyo"
+},
+{
+"a": "Q18221",
+"b": "Q34205",
+"bLabel": "Cockburn Town"
+},
+{
+"a": "Q183",
+"b": "Q64",
+"bLabel": "Berlin"
+},
+{
+"a": "Q183",
+"b": "Q64",
+"bLabel": "Berlin"
+},
+{
+"a": "Q183",
+"b": "Q64",
+"bLabel": "Berlin"
+},
+{
+"a": "Q184",
+"b": "Q2280",
+"bLabel": "Minsk"
+},
+{
+"a": "Q189",
+"b": "Q1764",
+"bLabel": "Reykjavík"
+},
+{
+"a": "Q191",
+"b": "Q1770",
+"bLabel": "Tallinn"
+},
+{
+"a": "Q192184",
+"b": "Q30970",
+"bLabel": "Jamestown"
+},
+{
+"a": "Q20",
+"b": "Q585",
+"bLabel": "Oslo"
+},
+{
+"a": "Q21",
+"b": "Q84",
+"bLabel": "London"
+},
+{
+"a": "Q211",
+"b": "Q1773",
+"bLabel": "Riga"
+},
+{
+"a": "Q212",
+"b": "Q1899",
+"bLabel": "Kyiv"
+},
+{
+"a": "Q21203",
+"b": "Q131243",
+"bLabel": "Oranjestad"
+},
+{
+"a": "Q213",
+"b": "Q1085",
+"bLabel": "Prague"
+},
+{
+"a": "Q214",
+"b": "Q1780",
+"bLabel": "Bratislava"
+},
+{
+"a": "Q215",
+"b": "Q437",
+"bLabel": "Ljubljana"
+},
+{
+"a": "Q217",
+"b": "Q21197",
+"bLabel": "Chișinău"
+},
+{
+"a": "Q218",
+"b": "Q19660",
+"bLabel": "Bucharest"
+},
+{
+"a": "Q219",
+"b": "Q472",
+"bLabel": "Sofia"
+},
+{
+"a": "Q219060",
+"b": "Q158119",
+"bLabel": "Ramallah"
+},
+{
+"a": "Q219060",
+"b": "Q212938",
+"bLabel": "East Jerusalem"
+},
+{
+"a": "Q22",
+"b": "Q23436",
+"bLabel": "Edinburgh"
+},
+{
+"a": "Q221",
+"b": "Q384",
+"bLabel": "Skopje"
+},
+{
+"a": "Q222",
+"b": "Q19689",
+"bLabel": "Tirana"
+},
+{
+"a": "Q223",
+"b": "Q226",
+"bLabel": "Nuuk"
+},
+{
+"a": "Q224",
+"b": "Q1435",
+"bLabel": "Zagreb"
+},
+{
+"a": "Q225",
+"b": "Q11194",
+"bLabel": "Sarajevo"
+},
+{
+"a": "Q227",
+"b": "Q9248",
+"bLabel": "Baku"
+},
+{
+"a": "Q228",
+"b": "Q1863",
+"bLabel": "Andorra la Vella"
+},
+{
+"a": "Q229",
+"b": "Q3856",
+"bLabel": "Nicosia"
+},
+{
+"a": "Q230",
+"b": "Q994",
+"bLabel": "Tbilisi"
+},
+{
+"a": "Q232",
+"b": "Q1520",
+"bLabel": "Astana"
+},
+{
+"a": "Q233",
+"b": "Q23800",
+"bLabel": "Valletta"
+},
+{
+"a": "Q235",
+"b": "Q235",
+"bLabel": "Monaco"
+},
+{
+"a": "Q236",
+"b": "Q23564",
+"bLabel": "Podgorica"
+},
+{
+"a": "Q23635",
+"b": "Q30985",
+"bLabel": "Hamilton"
+},
+{
+"a": "Q23681",
+"b": "Q2762100",
+"bLabel": "North Nicosia"
+},
+{
+"a": "Q237",
+"b": "Q237",
+"bLabel": "Vatican City"
+},
+{
+"a": "Q238",
+"b": "Q1848",
+"bLabel": "San Marino"
+},
+{
+"a": "Q241",
+"b": "Q1563",
+"bLabel": "Havana"
+},
+{
+"a": "Q242",
+"b": "Q3043",
+"bLabel": "Belmopan"
+},
+{
+"a": "Q244",
+"b": "Q36168",
+"bLabel": "Bridgetown"
+},
+{
+"a": "Q25",
+"b": "Q10690",
+"bLabel": "Cardiff"
+},
+{
+"a": "Q252",
+"b": "Q3630",
+"bLabel": "Jakarta"
+},
+{
+"a": "Q25228",
+"b": "Q30994",
+"bLabel": "The Valley"
+},
+{
+"a": "Q25230",
+"b": "Q174262",
+"bLabel": "Saint Peter Port"
+},
+{
+"a": "Q25279",
+"b": "Q132679",
+"bLabel": "Willemstad"
+},
+{
+"a": "Q25305",
+"b": "Q179431",
+"bLabel": "Road Town"
+},
+{
+"a": "Q25362",
+"b": "Q34112",
+"bLabel": "Gustavia"
+},
+{
+"a": "Q258",
+"b": "Q37701",
+"bLabel": "Bloemfontein"
+},
+{
+"a": "Q258",
+"b": "Q3926",
+"bLabel": "Pretoria"
+},
+{
+"a": "Q258",
+"b": "Q5465",
+"bLabel": "Cape Town"
+},
+{
+"a": "Q26",
+"b": "Q10686",
+"bLabel": "Belfast"
+},
+{
+"a": "Q262",
+"b": "Q3561",
+"bLabel": "Algiers"
+},
+{
+"a": "Q26273",
+"b": "Q30958",
+"bLabel": "Philipsburg"
+},
+{
+"a": "Q265",
+"b": "Q269",
+"bLabel": "Tashkent"
+},
+{
+"a": "Q26988",
+"b": "Q170482",
+"bLabel": "Avarua"
+},
+{
+"a": "Q27",
+"b": "Q1761",
+"bLabel": "Dublin"
+},
+{
+"a": "Q28",
+"b": "Q1781",
+"bLabel": "Budapest"
+},
+{
+"a": "Q29",
+"b": "Q2807",
+"bLabel": "Madrid"
+},
+{
+"a": "Q298",
+"b": "Q2887",
+"bLabel": "Santiago"
+},
+{
+"a": "Q30",
+"b": "Q61",
+"bLabel": "Washington, D.C."
+},
+{
+"a": "Q30971",
+"b": "Q130800",
+"bLabel": "Papeete"
+},
+{
+"a": "Q31",
+"b": "Q239",
+"bLabel": "Brussels"
+},
+{
+"a": "Q31057",
+"b": "Q30963",
+"bLabel": "Kingston"
+},
+{
+"a": "Q32",
+"b": "Q1842",
+"bLabel": "Luxembourg"
+},
+{
+"a": "Q33",
+"b": "Q1757",
+"bLabel": "Helsinki"
+},
+{
+"a": "Q334",
+"b": "Q334",
+"bLabel": "Singapore"
+},
+{
+"a": "Q33788",
+"b": "Q9733",
+"bLabel": "Nouméa"
+},
+{
+"a": "Q34",
+"b": "Q1754",
+"bLabel": "Stockholm"
+},
+{
+"a": "Q34020",
+"b": "Q30966",
+"bLabel": "Alofi"
+},
+{
+"a": "Q34617",
+"b": "Q185678",
+"bLabel": "Saint-Pierre"
+},
+{
+"a": "Q347",
+"b": "Q1844",
+"bLabel": "Vaduz"
+},
+{
+"a": "Q34754",
+"b": "Q168652",
+"bLabel": "Hargeisa"
+},
+{
+"a": "Q35",
+"b": "Q1748",
+"bLabel": "Copenhagen"
+},
+{
+"a": "Q35086",
+"b": "Q185672",
+"bLabel": "Grytviken"
+},
+{
+"a": "Q35086",
+"b": "Q393878",
+"bLabel": "King Edward Point"
+},
+{
+"a": "Q35555",
+"b": "Q31002",
+"bLabel": "Mata-Utu"
+},
+{
+"a": "Q35672",
+"b": "Q48273",
+"bLabel": "Adamstown"
+},
+{
+"a": "Q36",
+"b": "Q270",
+"bLabel": "Warsaw"
+},
+{
+"a": "Q37",
+"b": "Q216",
+"bLabel": "Vilnius"
+},
+{
+"a": "Q38",
+"b": "Q220",
+"bLabel": "Rome"
+},
+{
+"a": "Q39",
+"b": "Q70",
+"bLabel": "Bern"
+},
+{
+"a": "Q398",
+"b": "Q3882",
+"bLabel": "Manama"
+},
+{
+"a": "Q399",
+"b": "Q1953",
+"bLabel": "Yerevan"
+},
+{
+"a": "Q40",
+"b": "Q1741",
+"bLabel": "Vienna"
+},
+{
+"a": "Q403",
+"b": "Q3711",
+"bLabel": "Belgrade"
+},
+{
+"a": "Q408",
+"b": "Q3114",
+"bLabel": "Canberra"
+},
+{
+"a": "Q41",
+"b": "Q1524",
+"bLabel": "Athens"
+},
+{
+"a": "Q41",
+"b": "Q1524",
+"bLabel": "Athens"
+},
+{
+"a": "Q414",
+"b": "Q1486",
+"bLabel": "Buenos Aires"
+},
+{
+"a": "Q419",
+"b": "Q2868",
+"bLabel": "Lima"
+},
+{
+"a": "Q423",
+"b": "Q18808",
+"bLabel": "Pyongyang"
+},
+{
+"a": "Q424",
+"b": "Q1850",
+"bLabel": "Phnom Penh"
+},
+{
+"a": "Q43",
+"b": "Q3640",
+"bLabel": "Ankara"
+},
+{
+"a": "Q43448",
+"b": "Q184851",
+"bLabel": "Q184851"
+},
+{
+"a": "Q45",
+"b": "Q597",
+"bLabel": "Lisbon"
+},
+{
+"a": "Q4628",
+"b": "Q10704",
+"bLabel": "Tórshavn"
+},
+{
+"a": "Q55",
+"b": "Q727",
+"bLabel": "Amsterdam"
+},
+{
+"a": "Q5689",
+"b": "Q48329",
+"bLabel": "Mariehamn"
+},
+{
+"a": "Q574",
+"b": "Q9310",
+"bLabel": "Dili"
+},
+{
+"a": "Q5785",
+"b": "Q172996",
+"bLabel": "George Town"
+},
+{
+"a": "Q657",
+"b": "Q3659",
+"bLabel": "N'Djamena"
+},
+{
+"a": "Q664",
+"b": "Q23661",
+"bLabel": "Wellington"
+},
+{
+"a": "Q668",
+"b": "Q987",
+"bLabel": "New Delhi"
+},
+{
+"a": "Q672",
+"b": "Q34126",
+"bLabel": "Funafuti"
+},
+{
+"a": "Q678",
+"b": "Q38834",
+"bLabel": "Nukuʻalofa"
+},
+{
+"a": "Q683",
+"b": "Q36260",
+"bLabel": "Apia"
+},
+{
+"a": "Q685",
+"b": "Q40921",
+"bLabel": "Honiara"
+},
+{
+"a": "Q686",
+"b": "Q37806",
+"bLabel": "Port Vila"
+},
+{
+"a": "Q691",
+"b": "Q36526",
+"bLabel": "Port Moresby"
+},
+{
+"a": "Q695",
+"b": "Q515229",
+"bLabel": "Ngerulmud"
+},
+{
+"a": "Q697",
+"b": "Q31026",
+"bLabel": "Yaren District"
+},
+{
+"a": "Q702",
+"b": "Q42751",
+"bLabel": "Palikir"
+},
+{
+"a": "Q709",
+"b": "Q12919",
+"bLabel": "Majuro"
+},
+{
+"a": "Q710",
+"b": "Q131233",
+"bLabel": "South Tarawa"
+},
+{
+"a": "Q711",
+"b": "Q23430",
+"bLabel": "Ulaanbaatar"
+},
+{
+"a": "Q712",
+"b": "Q38807",
+"bLabel": "Suva"
+},
+{
+"a": "Q717",
+"b": "Q1533",
+"bLabel": "Caracas"
+},
+{
+"a": "Q730",
+"b": "Q3001",
+"bLabel": "Paramaribo"
+},
+{
+"a": "Q733",
+"b": "Q2933",
+"bLabel": "Asunción"
+},
+{
+"a": "Q734",
+"b": "Q10717",
+"bLabel": "Georgetown"
+},
+{
+"a": "Q736",
+"b": "Q2900",
+"bLabel": "Quito"
+},
+{
+"a": "Q739",
+"b": "Q2841",
+"bLabel": "Bogotá"
+},
+{
+"a": "Q750",
+"b": "Q1491",
+"bLabel": "La Paz"
+},
+{
+"a": "Q750",
+"b": "Q2907",
+"bLabel": "Sucre"
+},
+{
+"a": "Q754",
+"b": "Q39178",
+"bLabel": "Port of Spain"
+},
+{
+"a": "Q757",
+"b": "Q41474",
+"bLabel": "Kingstown"
+},
+{
+"a": "Q760",
+"b": "Q41699",
+"bLabel": "Castries"
+},
+{
+"a": "Q763",
+"b": "Q41295",
+"bLabel": "Basseterre"
+},
+{
+"a": "Q766",
+"b": "Q34692",
+"bLabel": "Kingston"
+},
+{
+"a": "Q769",
+"b": "Q41547",
+"bLabel": "St. George's"
+},
+{
+"a": "Q77",
+"b": "Q1335",
+"bLabel": "Montevideo"
+},
+{
+"a": "Q774",
+"b": "Q1555",
+"bLabel": "Guatemala City"
+},
+{
+"a": "Q778",
+"b": "Q2467",
+"bLabel": "Nassau"
+},
+{
+"a": "Q781",
+"b": "Q36262",
+"bLabel": "St. John's"
+},
+{
+"a": "Q783",
+"b": "Q3238",
+"bLabel": "Tegucigalpa"
+},
+{
+"a": "Q784",
+"b": "Q36281",
+"bLabel": "Roseau"
+},
+{
+"a": "Q785",
+"b": "Q147738",
+"bLabel": "Saint Helier"
+},
+{
+"a": "Q786",
+"b": "Q34820",
+"bLabel": "Santo Domingo"
+},
+{
+"a": "Q79",
+"b": "Q85",
+"bLabel": "Cairo"
+},
+{
+"a": "Q790",
+"b": "Q34261",
+"bLabel": "Port-au-Prince"
+},
+{
+"a": "Q792",
+"b": "Q3110",
+"bLabel": "San Salvador"
+},
+{
+"a": "Q794",
+"b": "Q3616",
+"bLabel": "Tehran"
+},
+{
+"a": "Q796",
+"b": "Q1530",
+"bLabel": "Baghdad"
+},
+{
+"a": "Q800",
+"b": "Q3070",
+"bLabel": "San José"
+},
+{
+"a": "Q801",
+"b": "Q1218",
+"bLabel": "Jerusalem"
+},
+{
+"a": "Q804",
+"b": "Q3306",
+"bLabel": "Panama City"
+},
+{
+"a": "Q805",
+"b": "Q131694",
+"bLabel": "Aden"
+},
+{
+"a": "Q805",
+"b": "Q2471",
+"bLabel": "Sanaa"
+},
+{
+"a": "Q810",
+"b": "Q3805",
+"bLabel": "Amman"
+},
+{
+"a": "Q811",
+"b": "Q131546626",
+"bLabel": "Managua"
+},
+{
+"a": "Q813",
+"b": "Q9361",
+"bLabel": "Bishkek"
+},
+{
+"a": "Q817",
+"b": "Q35178",
+"bLabel": "Kuwait City"
+},
+{
+"a": "Q819",
+"b": "Q9326",
+"bLabel": "Vientiane"
+},
+{
+"a": "Q822",
+"b": "Q3820",
+"bLabel": "Beirut"
+},
+{
+"a": "Q826",
+"b": "Q9347",
+"bLabel": "Malé"
+},
+{
+"a": "Q833",
+"b": "Q182378",
+"bLabel": "Putrajaya"
+},
+{
+"a": "Q833",
+"b": "Q1865",
+"bLabel": "Kuala Lumpur"
+},
+{
+"a": "Q836",
+"b": "Q37400",
+"bLabel": "Naypyidaw"
+},
+{
+"a": "Q837",
+"b": "Q3037",
+"bLabel": "Kathmandu"
+},
+{
+"a": "Q842",
+"b": "Q3826",
+"bLabel": "Muscat"
+},
+{
+"a": "Q843",
+"b": "Q1362",
+"bLabel": "Islamabad"
+},
+{
+"a": "Q846",
+"b": "Q3861",
+"bLabel": "Doha"
+},
+{
+"a": "Q851",
+"b": "Q3692",
+"bLabel": "Riyadh"
+},
+{
+"a": "Q854",
+"b": "Q35381",
+"bLabel": "Colombo"
+},
+{
+"a": "Q854",
+"b": "Q41963",
+"bLabel": "Sri Jayawardenepura Kotte"
+},
+{
+"a": "Q858",
+"b": "Q3766",
+"bLabel": "Damascus"
+},
+{
+"a": "Q863",
+"b": "Q9365",
+"bLabel": "Dushanbe"
+},
+{
+"a": "Q865",
+"b": "Q1867",
+"bLabel": "Taipei"
+},
+{
+"a": "Q869",
+"b": "Q1861",
+"bLabel": "Bangkok"
+},
+{
+"a": "Q874",
+"b": "Q23438",
+"bLabel": "Ashgabat"
+},
+{
+"a": "Q878",
+"b": "Q1519",
+"bLabel": "Abu Dhabi"
+},
+{
+"a": "Q881",
+"b": "Q1858",
+"bLabel": "Hanoi"
+},
+{
+"a": "Q884",
+"b": "Q8684",
+"bLabel": "Seoul"
+},
+{
+"a": "Q889",
+"b": "Q5838",
+"bLabel": "Kabul"
+},
+{
+"a": "Q902",
+"b": "Q1354",
+"bLabel": "Dhaka"
+},
+{
+"a": "Q912",
+"b": "Q3703",
+"bLabel": "Bamako"
+},
+{
+"a": "Q916",
+"b": "Q3897",
+"bLabel": "Luanda"
+},
+{
+"a": "Q917",
+"b": "Q9270",
+"bLabel": "Thimphu"
+},
+{
+"a": "Q921",
+"b": "Q9279",
+"bLabel": "Bandar Seri Begawan"
+},
+{
+"a": "Q924",
+"b": "Q3866",
+"bLabel": "Dodoma"
+},
+{
+"a": "Q928",
+"b": "Q1461",
+"bLabel": "Manila"
+},
+{
+"a": "Q929",
+"b": "Q3832",
+"bLabel": "Bangui"
+},
+{
+"a": "Q945",
+"b": "Q3792",
+"bLabel": "Lomé"
+},
+{
+"a": "Q948",
+"b": "Q3572",
+"bLabel": "Tunis"
+},
+{
+"a": "Q953",
+"b": "Q3881",
+"bLabel": "Lusaka"
+},
+{
+"a": "Q954",
+"b": "Q3921",
+"bLabel": "Harare"
+},
+{
+"a": "Q958",
+"b": "Q1947",
+"bLabel": "Juba"
+},
+{
+"a": "Q96",
+"b": "Q1489",
+"bLabel": "Mexico City"
+},
+{
+"a": "Q962",
+"b": "Q3799",
+"bLabel": "Porto-Novo"
+},
+{
+"a": "Q962",
+"b": "Q43595",
+"bLabel": "Cotonou"
+},
+{
+"a": "Q963",
+"b": "Q3919",
+"bLabel": "Gaborone"
+},
+{
+"a": "Q9648",
+"b": "Q12245",
+"bLabel": "Stanley"
+},
+{
+"a": "Q965",
+"b": "Q3777",
+"bLabel": "Ouagadougou"
+},
+{
+"a": "Q967",
+"b": "Q167551",
+"bLabel": "Gitega"
+},
+{
+"a": "Q9676",
+"b": "Q18569",
+"bLabel": "Douglas"
+},
+{
+"a": "Q970",
+"b": "Q3901",
+"bLabel": "Moroni"
+},
+{
+"a": "Q971",
+"b": "Q3844",
+"bLabel": "Brazzaville"
+},
+{
+"a": "Q974",
+"b": "Q3838",
+"bLabel": "Kinshasa"
+},
+{
+"a": "Q977",
+"b": "Q3604",
+"bLabel": "Djibouti"
+},
+{
+"a": "Q983",
+"b": "Q1140136",
+"bLabel": "Ciudad de la Paz"
+},
+{
+"a": "Q986",
+"b": "Q3642",
+"bLabel": "Asmara"
+}
+],
+"aliases": [
+{
+"a": "Q1000",
+"n": "GAB"
+},
+{
+"a": "Q1000",
+"n": "Gabonese Republic"
+},
+{
+"a": "Q1000",
+"n": "Republique Gabonaise"
+},
+{
+"a": "Q1000",
+"n": "République Gabonaise"
+},
+{
+"a": "Q1000",
+"n": "ga"
+},
+{
+"a": "Q1005",
+"n": "Gambia"
+},
+{
+"a": "Q1005",
+"n": "Islamic Republic of the Gambia"
+},
+{
+"a": "Q1005",
+"n": "Republic of the Gambia"
+},
+{
+"a": "Q1006",
+"n": "GUI"
+},
+{
+"a": "Q1006",
+"n": "Guinea-Conakry"
+},
+{
+"a": "Q1006",
+"n": "Republic of Guinea"
+},
+{
+"a": "Q1006",
+"n": "gn"
+},
+{
+"a": "Q1007",
+"n": "GBS"
+},
+{
+"a": "Q1007",
+"n": "Republic of Guinea-Bissau"
+},
+{
+"a": "Q1007",
+"n": "gw"
+},
+{
+"a": "Q1008",
+"n": "Cote Ivoire"
+},
+{
+"a": "Q1008",
+"n": "Cote d'Ivoire"
+},
+{
+"a": "Q1008",
+"n": "Cote d'lvoire"
+},
+{
+"a": "Q1008",
+"n": "Cote-d'Ivoire"
+},
+{
+"a": "Q1008",
+"n": "Côte-d'Ivoire"
+},
+{
+"a": "Q1008",
+"n": "Republic of Cote d'Ivoire"
+},
+{
+"a": "Q1008",
+"n": "Republic of Côte d'Ivoire"
+},
+{
+"a": "Q1008",
+"n": "Republic of Ivory Coast"
+},
+{
+"a": "Q1008",
+"n": "Republic of the Ivory Coast"
+},
+{
+"a": "Q1008",
+"n": "The Ivory Coast"
+},
+{
+"a": "Q1008",
+"n": "ci"
+},
+{
+"a": "Q1009",
+"n": "Republic of Cameroon"
+},
+{
+"a": "Q1011",
+"n": "Cape Verde Islands"
+},
+{
+"a": "Q1011",
+"n": "Republic of Cabo Verde"
+},
+{
+"a": "Q1011",
+"n": "Republic of Cape Verde"
+},
+{
+"a": "Q1013",
+"n": "Kingdom of Lesotho"
+},
+{
+"a": "Q1013",
+"n": "The Mountain Kingdom"
+},
+{
+"a": "Q1013",
+"n": "ls"
+},
+{
+"a": "Q1014",
+"n": "Liber"
+},
+{
+"a": "Q1014",
+"n": "Republic of Liberia"
+},
+{
+"a": "Q1014",
+"n": "lr"
+},
+{
+"a": "Q1016",
+"n": "LBA"
+},
+{
+"a": "Q1016",
+"n": "State of Libya"
+},
+{
+"a": "Q1016",
+"n": "ly"
+},
+{
+"a": "Q1019",
+"n": "Malagascar"
+},
+{
+"a": "Q1019",
+"n": "Malagaskar"
+},
+{
+"a": "Q1019",
+"n": "Republic of Madagascar"
+},
+{
+"a": "Q1019",
+"n": "mg"
+},
+{
+"a": "Q1020",
+"n": "Republic of Malawi"
+},
+{
+"a": "Q1020",
+"n": "mw"
+},
+{
+"a": "Q1025",
+"n": "Agawej"
+},
+{
+"a": "Q1025",
+"n": "Gannaar"
+},
+{
+"a": "Q1025",
+"n": "Gànnaar"
+},
+{
+"a": "Q1025",
+"n": "Islamic Republic of Mauritania"
+},
+{
+"a": "Q1025",
+"n": "Mauretania"
+},
+{
+"a": "Q1025",
+"n": "Moritani"
+},
+{
+"a": "Q1025",
+"n": "Muritanya"
+},
+{
+"a": "Q1025",
+"n": "Murutaane"
+},
+{
+"a": "Q1025",
+"n": "mr"
+},
+{
+"a": "Q1027",
+"n": "MRI"
+},
+{
+"a": "Q1027",
+"n": "MU"
+},
+{
+"a": "Q1027",
+"n": "Maurice"
+},
+{
+"a": "Q1027",
+"n": "Moris"
+},
+{
+"a": "Q1027",
+"n": "Republic of Mauritius"
+},
+{
+"a": "Q1028",
+"n": "Kingdom of Morocco"
+},
+{
+"a": "Q1028",
+"n": "Lmaġrib"
+},
+{
+"a": "Q1028",
+"n": "Maroc"
+},
+{
+"a": "Q1028",
+"n": "Marocco"
+},
+{
+"a": "Q1028",
+"n": "al-Maġrib"
+},
+{
+"a": "Q1029",
+"n": "Moçambique"
+},
+{
+"a": "Q1029",
+"n": "Republic of Mozambique"
+},
+{
+"a": "Q1029",
+"n": "República de Moçambique"
+},
+{
+"a": "Q1029",
+"n": "mz"
+},
+{
+"a": "Q1030",
+"n": "Republic of Namibia"
+},
+{
+"a": "Q1030",
+"n": "na"
+},
+{
+"a": "Q1032",
+"n": "Republic Niger"
+},
+{
+"a": "Q1032",
+"n": "Republic of Niger"
+},
+{
+"a": "Q1032",
+"n": "Republic of the Niger"
+},
+{
+"a": "Q1032",
+"n": "The Niger"
+},
+{
+"a": "Q1032",
+"n": "ne"
+},
+{
+"a": "Q1033",
+"n": "Federal Republic of Nigeria"
+},
+{
+"a": "Q1033",
+"n": "Naija"
+},
+{
+"a": "Q1036",
+"n": "+256"
+},
+{
+"a": "Q1036",
+"n": "Ouganda"
+},
+{
+"a": "Q1036",
+"n": "Pearl of Africa"
+},
+{
+"a": "Q1036",
+"n": "Republic of Uganda"
+},
+{
+"a": "Q1036",
+"n": "The Republic of Uganda"
+},
+{
+"a": "Q1036",
+"n": "Ugandah"
+},
+{
+"a": "Q1036",
+"n": "ug"
+},
+{
+"a": "Q1037",
+"n": "Republic of Rwanda"
+},
+{
+"a": "Q1037",
+"n": "The Land of a Thousand Hills"
+},
+{
+"a": "Q1039",
+"n": "Democratic Republic of São Tomé and Príncipe"
+},
+{
+"a": "Q1039",
+"n": "Sao Tome & Principe"
+},
+{
+"a": "Q1039",
+"n": "Sao Tome and Principe"
+},
+{
+"a": "Q1039",
+"n": "São Tomé og Príncipe"
+},
+{
+"a": "Q1039",
+"n": "st"
+},
+{
+"a": "Q1041",
+"n": "Republic of Senegal"
+},
+{
+"a": "Q1042",
+"n": "Republic of Seychelles"
+},
+{
+"a": "Q1042",
+"n": "SEY"
+},
+{
+"a": "Q1042",
+"n": "sc"
+},
+{
+"a": "Q1044",
+"n": "Republic of Sierra Leone"
+},
+{
+"a": "Q1044",
+"n": "SLE"
+},
+{
+"a": "Q1044",
+"n": "sl"
+},
+{
+"a": "Q1045",
+"n": "Federal Republic of Somalia"
+},
+{
+"a": "Q1049",
+"n": "North Sudan"
+},
+{
+"a": "Q1049",
+"n": "Republic of Sudan"
+},
+{
+"a": "Q1049",
+"n": "Republic of the Sudan"
+},
+{
+"a": "Q1049",
+"n": "SUD"
+},
+{
+"a": "Q1049",
+"n": "Soudan"
+},
+{
+"a": "Q1049",
+"n": "al-Sudan"
+},
+{
+"a": "Q1049",
+"n": "as-Sudan"
+},
+{
+"a": "Q1049",
+"n": "as-Sūdān"
+},
+{
+"a": "Q1049",
+"n": "sd"
+},
+{
+"a": "Q1049",
+"n": "the Sudan"
+},
+{
+"a": "Q1050",
+"n": "Kingdom of Swaziland"
+},
+{
+"a": "Q1050",
+"n": "Umbuso weSwatini"
+},
+{
+"a": "Q1050",
+"n": "eSwatini"
+},
+{
+"a": "Q1050",
+"n": "sz"
+},
+{
+"a": "Q114",
+"n": "Republic of Kenya"
+},
+{
+"a": "Q114",
+"n": "ke"
+},
+{
+"a": "Q115",
+"n": "Federal Democratic Republic of Ethiopia"
+},
+{
+"a": "Q115",
+"n": "et"
+},
+{
+"a": "Q11703",
+"n": "American Virgin Islands"
+},
+{
+"a": "Q11703",
+"n": "US Virgin Islands"
+},
+{
+"a": "Q11703",
+"n": "Virgin Islands of the United States"
+},
+{
+"a": "Q11703",
+"n": "the United States Virgin Islands"
+},
+{
+"a": "Q1183",
+"n": "Borikén"
+},
+{
+"a": "Q1183",
+"n": "Borinquen"
+},
+{
+"a": "Q1183",
+"n": "Boriquén"
+},
+{
+"a": "Q1183",
+"n": "Commonwealth of Puerto Rico"
+},
+{
+"a": "Q1183",
+"n": "Free Associated State of Puerto Rico"
+},
+{
+"a": "Q1183",
+"n": "Island of Enchantment"
+},
+{
+"a": "Q1183",
+"n": "Isle of Enchantment"
+},
+{
+"a": "Q1183",
+"n": "Porto Rico"
+},
+{
+"a": "Q1183",
+"n": "Territory of Porto Rico"
+},
+{
+"a": "Q1183",
+"n": "Territory of Puerto Rico"
+},
+{
+"a": "Q1246",
+"n": "RKS"
+},
+{
+"a": "Q1246",
+"n": "Republic of Kosovo"
+},
+{
+"a": "Q126125",
+"n": "Collectivity of Saint Martin"
+},
+{
+"a": "Q126125",
+"n": "FR-MF"
+},
+{
+"a": "Q126125",
+"n": "Saint Martin (France)"
+},
+{
+"a": "Q126125",
+"n": "Saint Martin (French part)"
+},
+{
+"a": "Q126125",
+"n": "St Martin"
+},
+{
+"a": "Q126125",
+"n": "St. Martin"
+},
+{
+"a": "Q126125",
+"n": "St. Martin (French part)"
+},
+{
+"a": "Q126125",
+"n": "mf"
+},
+{
+"a": "Q129003",
+"n": "French Southern Territories"
+},
+{
+"a": "Q129003",
+"n": "tf"
+},
+{
+"a": "Q131198",
+"n": "HIMI"
+},
+{
+"a": "Q131198",
+"n": "Heard and Macdonald Islands"
+},
+{
+"a": "Q131198",
+"n": "Heard and McDonald Islands"
+},
+{
+"a": "Q131198",
+"n": "Territory of Heard Island and McDonald Islands"
+},
+{
+"a": "Q131198",
+"n": "hm"
+},
+{
+"a": "Q13353",
+"n": "Island of Montserrat"
+},
+{
+"a": "Q13353",
+"n": "ms"
+},
+{
+"a": "Q142",
+"n": "French Republic"
+},
+{
+"a": "Q145",
+"n": "G B"
+},
+{
+"a": "Q145",
+"n": "Great Britain"
+},
+{
+"a": "Q145",
+"n": "Great Britain and Northern Ireland"
+},
+{
+"a": "Q145",
+"n": "U K"
+},
+{
+"a": "Q145",
+"n": "United Kingdom of Great Britain and Northern Ireland"
+},
+{
+"a": "Q145",
+"n": "the UK"
+},
+{
+"a": "Q145",
+"n": "the United Kingdom"
+},
+{
+"a": "Q145",
+"n": "the United Kingdom of Great Britain and Northern Ireland"
+},
+{
+"a": "Q14773",
+"n": "Aomen"
+},
+{
+"a": "Q14773",
+"n": "Macao S.A.R."
+},
+{
+"a": "Q14773",
+"n": "Macao SAR"
+},
+{
+"a": "Q14773",
+"n": "Macao SAR, China"
+},
+{
+"a": "Q14773",
+"n": "Macao Special Administrative Region"
+},
+{
+"a": "Q14773",
+"n": "Macao Special Administrative Region of the People's Republic of China"
+},
+{
+"a": "Q14773",
+"n": "Macau SAR"
+},
+{
+"a": "Q14773",
+"n": "Macau SAR, China"
+},
+{
+"a": "Q14773",
+"n": "Macau Special Administrative Region"
+},
+{
+"a": "Q14773",
+"n": "Macau Special Administrative Region of the People's Republic of China"
+},
+{
+"a": "Q148",
+"n": "China PR"
+},
+{
+"a": "Q148",
+"n": "Communist China"
+},
+{
+"a": "Q148",
+"n": "Mainland China"
+},
+{
+"a": "Q148",
+"n": "PR China"
+},
+{
+"a": "Q148",
+"n": "PRC"
+},
+{
+"a": "Q148",
+"n": "People's Republic of China"
+},
+{
+"a": "Q148",
+"n": "Red China"
+},
+{
+"a": "Q148",
+"n": "The PRC"
+},
+{
+"a": "Q148",
+"n": "The People's Republic of China"
+},
+{
+"a": "Q148",
+"n": "cn"
+},
+{
+"a": "Q155",
+"n": "Federative Republic of Brazil"
+},
+{
+"a": "Q159",
+"n": "Russian Federation"
+},
+{
+"a": "Q16",
+"n": "CA"
+},
+{
+"a": "Q16",
+"n": "CAN"
+},
+{
+"a": "Q16635",
+"n": "Guahan"
+},
+{
+"a": "Q16635",
+"n": "Guam (USA)"
+},
+{
+"a": "Q16635",
+"n": "Guåhan"
+},
+{
+"a": "Q16635",
+"n": "Guåhån"
+},
+{
+"a": "Q16635",
+"n": "ISO 3166-1:GU"
+},
+{
+"a": "Q16635",
+"n": "Island of Guam"
+},
+{
+"a": "Q16635",
+"n": "Territory of Guam"
+},
+{
+"a": "Q16641",
+"n": "American Sāmoa"
+},
+{
+"a": "Q16641",
+"n": "East Samoa"
+},
+{
+"a": "Q16641",
+"n": "ISO 3166-1:AS"
+},
+{
+"a": "Q16641",
+"n": "Samoa (American)"
+},
+{
+"a": "Q16641",
+"n": "Samoa, United States"
+},
+{
+"a": "Q16641",
+"n": "Territory of American Samoa"
+},
+{
+"a": "Q16641",
+"n": "U.S. Samoa"
+},
+{
+"a": "Q16641",
+"n": "US Samoa"
+},
+{
+"a": "Q16641",
+"n": "as"
+},
+{
+"a": "Q16644",
+"n": "Commonwealth of the Northern Maria Islands"
+},
+{
+"a": "Q16644",
+"n": "Commonwealth of the Northern Mariana Islands"
+},
+{
+"a": "Q16644",
+"n": "ISO 3166-1:MP"
+},
+{
+"a": "Q16644",
+"n": "Northern Marianas"
+},
+{
+"a": "Q16644",
+"n": "mp"
+},
+{
+"a": "Q16644",
+"n": "nmi"
+},
+{
+"a": "Q16644",
+"n": "the Northern Mariana Islands"
+},
+{
+"a": "Q17",
+"n": "Iapan"
+},
+{
+"a": "Q17",
+"n": "Iapon"
+},
+{
+"a": "Q17",
+"n": "Land of Rising Sun"
+},
+{
+"a": "Q17",
+"n": "Land of the Rising Sun"
+},
+{
+"a": "Q17",
+"n": "Nihon-koku"
+},
+{
+"a": "Q17",
+"n": "Nippon-koku"
+},
+{
+"a": "Q17",
+"n": "State of Japan"
+},
+{
+"a": "Q18221",
+"n": "TCI"
+},
+{
+"a": "Q18221",
+"n": "Turks & Caicos"
+},
+{
+"a": "Q18221",
+"n": "Turks and Caicos"
+},
+{
+"a": "Q18221",
+"n": "tc"
+},
+{
+"a": "Q183",
+"n": "BRD"
+},
+{
+"a": "Q183",
+"n": "DE"
+},
+{
+"a": "Q183",
+"n": "DEU"
+},
+{
+"a": "Q183",
+"n": "FRG"
+},
+{
+"a": "Q183",
+"n": "Federal Republic of Germany"
+},
+{
+"a": "Q184",
+"n": "Belorussia"
+},
+{
+"a": "Q184",
+"n": "Bielaruś"
+},
+{
+"a": "Q184",
+"n": "Bielorussia"
+},
+{
+"a": "Q184",
+"n": "Byeloruss"
+},
+{
+"a": "Q184",
+"n": "Byelorussia"
+},
+{
+"a": "Q184",
+"n": "Republic of Belarus"
+},
+{
+"a": "Q184",
+"n": "Respublika Belarus'"
+},
+{
+"a": "Q184",
+"n": "Respublika Bielaruś"
+},
+{
+"a": "Q184",
+"n": "White Russia"
+},
+{
+"a": "Q184",
+"n": "White Ruthenia"
+},
+{
+"a": "Q184",
+"n": "by"
+},
+{
+"a": "Q189",
+"n": "Icelandic republic"
+},
+{
+"a": "Q189",
+"n": "Isl."
+},
+{
+"a": "Q189",
+"n": "Republic of Iceland"
+},
+{
+"a": "Q189",
+"n": "Ysland"
+},
+{
+"a": "Q191",
+"n": "Eesti Vabariik"
+},
+{
+"a": "Q191",
+"n": "Estland"
+},
+{
+"a": "Q191",
+"n": "Republic of Estonia"
+},
+{
+"a": "Q191",
+"n": "ee"
+},
+{
+"a": "Q192184",
+"n": "Saint Helena and Dependencies"
+},
+{
+"a": "Q192184",
+"n": "Saint Helena, Ascension, and Tristan da Cunha"
+},
+{
+"a": "Q20",
+"n": "Kingdom of Norway"
+},
+{
+"a": "Q21",
+"n": "England, UK"
+},
+{
+"a": "Q21",
+"n": "England, United Kingdom"
+},
+{
+"a": "Q211",
+"n": "Latveja"
+},
+{
+"a": "Q211",
+"n": "Latvejas Republika"
+},
+{
+"a": "Q211",
+"n": "Latvian Republic"
+},
+{
+"a": "Q211",
+"n": "Latvija"
+},
+{
+"a": "Q211",
+"n": "Latvijas Republika"
+},
+{
+"a": "Q211",
+"n": "Leţmо̄"
+},
+{
+"a": "Q211",
+"n": "Leţmо̄ Vabāmо̄"
+},
+{
+"a": "Q211",
+"n": "Republic of Latvia"
+},
+{
+"a": "Q211",
+"n": "lv"
+},
+{
+"a": "Q212",
+"n": "Ukr."
+},
+{
+"a": "Q212",
+"n": "Ukrainia"
+},
+{
+"a": "Q212",
+"n": "Ukraïna"
+},
+{
+"a": "Q21203",
+"n": "Country of Aruba"
+},
+{
+"a": "Q21203",
+"n": "Island of Aruba"
+},
+{
+"a": "Q21203",
+"n": "aw"
+},
+{
+"a": "Q213",
+"n": "Czechia"
+},
+{
+"a": "Q213",
+"n": "the Czech Republic"
+},
+{
+"a": "Q214",
+"n": "SK"
+},
+{
+"a": "Q214",
+"n": "SVK"
+},
+{
+"a": "Q214",
+"n": "Slovak Republic"
+},
+{
+"a": "Q215",
+"n": "Republic of Slovenia"
+},
+{
+"a": "Q215",
+"n": "Slovenija"
+},
+{
+"a": "Q215",
+"n": "si"
+},
+{
+"a": "Q215",
+"n": "slo"
+},
+{
+"a": "Q215",
+"n": "svn"
+},
+{
+"a": "Q217",
+"n": "Republic of Moldova"
+},
+{
+"a": "Q218",
+"n": "Roumania"
+},
+{
+"a": "Q218",
+"n": "Rumania"
+},
+{
+"a": "Q219",
+"n": "Bulgarian Republic"
+},
+{
+"a": "Q219",
+"n": "Republic of Bulgaria"
+},
+{
+"a": "Q219060",
+"n": "PSE"
+},
+{
+"a": "Q219060",
+"n": "State of Palestine"
+},
+{
+"a": "Q22",
+"n": "Alba"
+},
+{
+"a": "Q22",
+"n": "Caledonia"
+},
+{
+"a": "Q22",
+"n": "Scot"
+},
+{
+"a": "Q22",
+"n": "Scotland, United Kingdom"
+},
+{
+"a": "Q221",
+"n": "FYR Macedonia"
+},
+{
+"a": "Q221",
+"n": "Former Yugoslav Republic of Macedonia"
+},
+{
+"a": "Q221",
+"n": "MK"
+},
+{
+"a": "Q221",
+"n": "MKD"
+},
+{
+"a": "Q221",
+"n": "Macedonia"
+},
+{
+"a": "Q221",
+"n": "Makedonia"
+},
+{
+"a": "Q221",
+"n": "NM"
+},
+{
+"a": "Q221",
+"n": "Republic of Macedonia"
+},
+{
+"a": "Q221",
+"n": "Republic of North Macedonia"
+},
+{
+"a": "Q222",
+"n": "People's Republic of Albania"
+},
+{
+"a": "Q222",
+"n": "People's Socialist Republic of Albania"
+},
+{
+"a": "Q222",
+"n": "Republic of Albania"
+},
+{
+"a": "Q222",
+"n": "Republika Popullore Socialiste e Shqiperise"
+},
+{
+"a": "Q222",
+"n": "Republika Popullore e Shqiperise"
+},
+{
+"a": "Q222",
+"n": "Shqipërisë"
+},
+{
+"a": "Q223",
+"n": "Greenlandia"
+},
+{
+"a": "Q223",
+"n": "Groenland"
+},
+{
+"a": "Q224",
+"n": "RH"
+},
+{
+"a": "Q224",
+"n": "Republic of Croatia"
+},
+{
+"a": "Q225",
+"n": "B&H"
+},
+{
+"a": "Q225",
+"n": "Bosnia & Herzegovina"
+},
+{
+"a": "Q225",
+"n": "Bosnia and Hercegovina"
+},
+{
+"a": "Q225",
+"n": "Bosnia-Herzegovina"
+},
+{
+"a": "Q225",
+"n": "ba"
+},
+{
+"a": "Q227",
+"n": "Republic of Azerbaijan"
+},
+{
+"a": "Q228",
+"n": "Principality of Andorra"
+},
+{
+"a": "Q228",
+"n": "Principality of the Valleys of Andorra"
+},
+{
+"a": "Q229",
+"n": "Greek Administration of Southern Cyprus"
+},
+{
+"a": "Q229",
+"n": "Greek Cypriot State"
+},
+{
+"a": "Q229",
+"n": "Republic of Cyprus"
+},
+{
+"a": "Q230",
+"n": "Georgia (Sakartvelo)"
+},
+{
+"a": "Q230",
+"n": "Georgia (country)"
+},
+{
+"a": "Q230",
+"n": "Republic of Georgia"
+},
+{
+"a": "Q230",
+"n": "Sakartvelo"
+},
+{
+"a": "Q232",
+"n": "Republic of Kazakhstan"
+},
+{
+"a": "Q232",
+"n": "Republic of Qazaqstan"
+},
+{
+"a": "Q232",
+"n": "kz"
+},
+{
+"a": "Q233",
+"n": "Republic of Malta"
+},
+{
+"a": "Q235",
+"n": "Fort-Hercule"
+},
+{
+"a": "Q235",
+"n": "Mùnegu"
+},
+{
+"a": "Q235",
+"n": "Principality and Diocese of Monaco"
+},
+{
+"a": "Q235",
+"n": "Principality of Monaco"
+},
+{
+"a": "Q235",
+"n": "Principato di Monaco"
+},
+{
+"a": "Q235",
+"n": "Principatu de Mu̍negu"
+},
+{
+"a": "Q235",
+"n": "Principauté de Monaco"
+},
+{
+"a": "Q235",
+"n": "Prinçipatu de Mùnegu"
+},
+{
+"a": "Q235",
+"n": "mc"
+},
+{
+"a": "Q236",
+"n": "Cernogoria"
+},
+{
+"a": "Q236",
+"n": "Republic of Montenegro"
+},
+{
+"a": "Q23635",
+"n": "Atlantic/Bermuda"
+},
+{
+"a": "Q23635",
+"n": "Barmuda"
+},
+{
+"a": "Q23635",
+"n": "Barmuda I."
+},
+{
+"a": "Q23635",
+"n": "Barmuda Isl."
+},
+{
+"a": "Q23635",
+"n": "Barmuda Islands"
+},
+{
+"a": "Q23635",
+"n": "Barmudas"
+},
+{
+"a": "Q23635",
+"n": "Bermoothes"
+},
+{
+"a": "Q23635",
+"n": "Bermuda Islands"
+},
+{
+"a": "Q23635",
+"n": "Bermudian Islands"
+},
+{
+"a": "Q23635",
+"n": "Colony of Bermuda"
+},
+{
+"a": "Q23635",
+"n": "Devil's Isles"
+},
+{
+"a": "Q23635",
+"n": "Isle of Devils"
+},
+{
+"a": "Q23635",
+"n": "Somers Islands"
+},
+{
+"a": "Q23635",
+"n": "Somers Isles"
+},
+{
+"a": "Q23635",
+"n": "Summer's Isles"
+},
+{
+"a": "Q23635",
+"n": "Summers' Isles"
+},
+{
+"a": "Q23635",
+"n": "Territory of Bermuda"
+},
+{
+"a": "Q23635",
+"n": "The Somers Isles"
+},
+{
+"a": "Q23635",
+"n": "Virgineola"
+},
+{
+"a": "Q23635",
+"n": "bm"
+},
+{
+"a": "Q23681",
+"n": "NCY"
+},
+{
+"a": "Q23681",
+"n": "North Cyprus"
+},
+{
+"a": "Q23681",
+"n": "North Cyprus Turkish Republic"
+},
+{
+"a": "Q23681",
+"n": "Republic of Northern Cyprus"
+},
+{
+"a": "Q23681",
+"n": "The Turkish Republic of Northern Cyprus"
+},
+{
+"a": "Q23681",
+"n": "Turkish Cypriot constituent state"
+},
+{
+"a": "Q23681",
+"n": "Turkish Cypriot state"
+},
+{
+"a": "Q23681",
+"n": "Turkish Cyprus"
+},
+{
+"a": "Q23681",
+"n": "Turkish Federative State of North Cyprus"
+},
+{
+"a": "Q23681",
+"n": "Turkish Republic of Cyprus"
+},
+{
+"a": "Q23681",
+"n": "Turkish Republic of North Cyprus"
+},
+{
+"a": "Q23681",
+"n": "Turkish occupied Cyprus"
+},
+{
+"a": "Q237",
+"n": "Città del Vaticano"
+},
+{
+"a": "Q237",
+"n": "Holy See"
+},
+{
+"a": "Q237",
+"n": "Papal State"
+},
+{
+"a": "Q237",
+"n": "State of Vatican City"
+},
+{
+"a": "Q237",
+"n": "Stato della Città del Vaticano"
+},
+{
+"a": "Q237",
+"n": "Status Civitatis Vaticanae"
+},
+{
+"a": "Q237",
+"n": "The Vatican"
+},
+{
+"a": "Q237",
+"n": "Vatican"
+},
+{
+"a": "Q237",
+"n": "Vatican City State"
+},
+{
+"a": "Q238",
+"n": "Most Serene Republic of San Marino"
+},
+{
+"a": "Q238",
+"n": "sm"
+},
+{
+"a": "Q241",
+"n": "Republic of Cuba"
+},
+{
+"a": "Q241",
+"n": "cu"
+},
+{
+"a": "Q242",
+"n": "bz"
+},
+{
+"a": "Q244",
+"n": "BAR"
+},
+{
+"a": "Q244",
+"n": "Barbadoes"
+},
+{
+"a": "Q244",
+"n": "bb"
+},
+{
+"a": "Q252",
+"n": "Republic of Indonesia"
+},
+{
+"a": "Q252",
+"n": "id"
+},
+{
+"a": "Q25228",
+"n": "Malliouhana"
+},
+{
+"a": "Q25228",
+"n": "ai"
+},
+{
+"a": "Q25230",
+"n": "Bailliage de Guernesey"
+},
+{
+"a": "Q25230",
+"n": "Bailliage dé Guernési"
+},
+{
+"a": "Q25230",
+"n": "GB-GSY"
+},
+{
+"a": "Q25230",
+"n": "GBG"
+},
+{
+"a": "Q25230",
+"n": "Giernési"
+},
+{
+"a": "Q25230",
+"n": "Great Britain Guernsey"
+},
+{
+"a": "Q25230",
+"n": "Lisia"
+},
+{
+"a": "Q25230",
+"n": "XA-GG"
+},
+{
+"a": "Q25230",
+"n": "gg"
+},
+{
+"a": "Q25279",
+"n": "Country of Curaçao"
+},
+{
+"a": "Q25279",
+"n": "Curacau"
+},
+{
+"a": "Q25279",
+"n": "Curazao"
+},
+{
+"a": "Q25279",
+"n": "Curaçoa"
+},
+{
+"a": "Q25279",
+"n": "Curaςao"
+},
+{
+"a": "Q25279",
+"n": "Curocao"
+},
+{
+"a": "Q25279",
+"n": "ISO 3166-1:CW"
+},
+{
+"a": "Q25279",
+"n": "Island Territory of Curaçao"
+},
+{
+"a": "Q25305",
+"n": "B.V.I."
+},
+{
+"a": "Q25305",
+"n": "IVB"
+},
+{
+"a": "Q25305",
+"n": "Virgin Islands of the United Kingdom"
+},
+{
+"a": "Q25305",
+"n": "Virgin Islands, United Kingdom"
+},
+{
+"a": "Q25305",
+"n": "vg"
+},
+{
+"a": "Q25362",
+"n": "Collectivite de Saint-Barthelemy"
+},
+{
+"a": "Q25362",
+"n": "Collectivity of Saint Barthelemy"
+},
+{
+"a": "Q25362",
+"n": "Collectivity of Saint Barthélemy"
+},
+{
+"a": "Q25362",
+"n": "Collectivité de Saint-Barthélemy"
+},
+{
+"a": "Q25362",
+"n": "Ile Saint-Barthelemy"
+},
+{
+"a": "Q25362",
+"n": "Ile Saint-Barthélemy"
+},
+{
+"a": "Q25362",
+"n": "Ouanalao"
+},
+{
+"a": "Q25362",
+"n": "Saint Barth"
+},
+{
+"a": "Q25362",
+"n": "Saint Barths"
+},
+{
+"a": "Q25362",
+"n": "Saint Barthélémy"
+},
+{
+"a": "Q25362",
+"n": "Saint Barts"
+},
+{
+"a": "Q25362",
+"n": "Saint Bartz"
+},
+{
+"a": "Q25362",
+"n": "Saint-Barthélémy"
+},
+{
+"a": "Q25362",
+"n": "St barthelemy"
+},
+{
+"a": "Q25362",
+"n": "St barths"
+},
+{
+"a": "Q25362",
+"n": "St barts"
+},
+{
+"a": "Q25362",
+"n": "St. Barth"
+},
+{
+"a": "Q25362",
+"n": "St. Barthelemy"
+},
+{
+"a": "Q25362",
+"n": "St. Barths"
+},
+{
+"a": "Q25362",
+"n": "St. Barthélemy"
+},
+{
+"a": "Q25362",
+"n": "St. Barts"
+},
+{
+"a": "Q25362",
+"n": "Île Saint-Barthélemy"
+},
+{
+"a": "Q258",
+"n": "R.S.A."
+},
+{
+"a": "Q258",
+"n": "RSA"
+},
+{
+"a": "Q258",
+"n": "Republic of South Africa"
+},
+{
+"a": "Q258",
+"n": "SA"
+},
+{
+"a": "Q258",
+"n": "zaf"
+},
+{
+"a": "Q26",
+"n": "N. Ireland"
+},
+{
+"a": "Q26",
+"n": "NI"
+},
+{
+"a": "Q26",
+"n": "NIR"
+},
+{
+"a": "Q26",
+"n": "North Ireland"
+},
+{
+"a": "Q26",
+"n": "The North"
+},
+{
+"a": "Q26",
+"n": "The Six Counties"
+},
+{
+"a": "Q26",
+"n": "Tuaisceart Éireann"
+},
+{
+"a": "Q26",
+"n": "UKN"
+},
+{
+"a": "Q262",
+"n": "Djazaïr"
+},
+{
+"a": "Q262",
+"n": "Dzayer"
+},
+{
+"a": "Q262",
+"n": "People's Democratic Republic of Algeria"
+},
+{
+"a": "Q26273",
+"n": "NL-SX"
+},
+{
+"a": "Q26273",
+"n": "Saint Martin"
+},
+{
+"a": "Q26273",
+"n": "Saint Martin (Dutch part)"
+},
+{
+"a": "Q26273",
+"n": "Sint Maarten (Dutch part)"
+},
+{
+"a": "Q26273",
+"n": "Sint Martin"
+},
+{
+"a": "Q26273",
+"n": "St Martin"
+},
+{
+"a": "Q26273",
+"n": "sxm"
+},
+{
+"a": "Q265",
+"n": "Republic of Uzbekistan"
+},
+{
+"a": "Q26988",
+"n": "Cook Group"
+},
+{
+"a": "Q26988",
+"n": "Hervey Islands"
+},
+{
+"a": "Q26988",
+"n": "ck"
+},
+{
+"a": "Q27",
+"n": "Ireland"
+},
+{
+"a": "Q27",
+"n": "Irish Republic"
+},
+{
+"a": "Q27",
+"n": "Southern Ireland"
+},
+{
+"a": "Q29",
+"n": "Kingdom of Spain"
+},
+{
+"a": "Q298",
+"n": "CHI"
+},
+{
+"a": "Q298",
+"n": "Republic of Chile"
+},
+{
+"a": "Q30",
+"n": "'Murica"
+},
+{
+"a": "Q30",
+"n": "Merica"
+},
+{
+"a": "Q30",
+"n": "Murica"
+},
+{
+"a": "Q30",
+"n": "U. S."
+},
+{
+"a": "Q30",
+"n": "U. S. A."
+},
+{
+"a": "Q30",
+"n": "U.S. of America"
+},
+{
+"a": "Q30",
+"n": "US of A"
+},
+{
+"a": "Q30",
+"n": "US of America"
+},
+{
+"a": "Q30",
+"n": "United States of America"
+},
+{
+"a": "Q30",
+"n": "the States"
+},
+{
+"a": "Q30",
+"n": "the U.S."
+},
+{
+"a": "Q30",
+"n": "the U.S. of A"
+},
+{
+"a": "Q30",
+"n": "the U.S. of America"
+},
+{
+"a": "Q30",
+"n": "the U.S.A."
+},
+{
+"a": "Q30",
+"n": "the US"
+},
+{
+"a": "Q30",
+"n": "the US of A"
+},
+{
+"a": "Q30",
+"n": "the US of America"
+},
+{
+"a": "Q30",
+"n": "the USA"
+},
+{
+"a": "Q30",
+"n": "the United States"
+},
+{
+"a": "Q30",
+"n": "the United States of America"
+},
+{
+"a": "Q30971",
+"n": "French Establishments in Oceania"
+},
+{
+"a": "Q30971",
+"n": "French Oceania"
+},
+{
+"a": "Q30971",
+"n": "French Settlements in Oceania"
+},
+{
+"a": "Q30971",
+"n": "Territory of French Polynesia"
+},
+{
+"a": "Q30971",
+"n": "pf"
+},
+{
+"a": "Q31",
+"n": "Kingdom of Belgium"
+},
+{
+"a": "Q31057",
+"n": "Norfolk Island, Australia"
+},
+{
+"a": "Q31057",
+"n": "Norfolk Island, Other Territories"
+},
+{
+"a": "Q31057",
+"n": "Norfolk Island, Other Territories, Australia"
+},
+{
+"a": "Q31057",
+"n": "Territory of Norfolk Island"
+},
+{
+"a": "Q32",
+"n": "Grand Duchy of Luxembourg"
+},
+{
+"a": "Q33",
+"n": "Finnia"
+},
+{
+"a": "Q33",
+"n": "Land of Thousand Lakes"
+},
+{
+"a": "Q33",
+"n": "Republic of Finland"
+},
+{
+"a": "Q33",
+"n": "Republiken Finland"
+},
+{
+"a": "Q33",
+"n": "Suomen tasavalta"
+},
+{
+"a": "Q33",
+"n": "fi"
+},
+{
+"a": "Q334",
+"n": "Garden City"
+},
+{
+"a": "Q334",
+"n": "Lion City"
+},
+{
+"a": "Q334",
+"n": "Republic of Singapore"
+},
+{
+"a": "Q334",
+"n": "S'pore"
+},
+{
+"a": "Q334",
+"n": "Singapore City"
+},
+{
+"a": "Q334",
+"n": "sg"
+},
+{
+"a": "Q33788",
+"n": "New Cal"
+},
+{
+"a": "Q33788",
+"n": "Territory of New Caledonia and Dependencies"
+},
+{
+"a": "Q34",
+"n": "Kingdom of Sweden"
+},
+{
+"a": "Q34",
+"n": "Swedish Kingdom"
+},
+{
+"a": "Q34",
+"n": "se"
+},
+{
+"a": "Q34020",
+"n": "nu"
+},
+{
+"a": "Q34617",
+"n": "FR-PM"
+},
+{
+"a": "Q34617",
+"n": "Saint Pierre & Miquelon"
+},
+{
+"a": "Q34617",
+"n": "Saint-Pierre & Miquelon"
+},
+{
+"a": "Q34617",
+"n": "Saint-Pierre and Miquelon"
+},
+{
+"a": "Q34617",
+"n": "St Pierre & Miquelon"
+},
+{
+"a": "Q34617",
+"n": "St Pierre and Miquelon"
+},
+{
+"a": "Q34617",
+"n": "St-Pierre & Miquelon"
+},
+{
+"a": "Q34617",
+"n": "St. Pierre & Miquelon"
+},
+{
+"a": "Q34617",
+"n": "St. Pierre and Miquelon"
+},
+{
+"a": "Q34617",
+"n": "St.-Pierre & Miquelon"
+},
+{
+"a": "Q34617",
+"n": "St.-Pierre and Miquelon"
+},
+{
+"a": "Q34617",
+"n": "Territorial Collectivity of Saint Pierre and Miquelon"
+},
+{
+"a": "Q34617",
+"n": "pm"
+},
+{
+"a": "Q347",
+"n": "FL"
+},
+{
+"a": "Q347",
+"n": "Principality of Liechtenstein"
+},
+{
+"a": "Q347",
+"n": "li"
+},
+{
+"a": "Q34754",
+"n": "Republic of Somaliland"
+},
+{
+"a": "Q35",
+"n": "Danemark"
+},
+{
+"a": "Q35",
+"n": "Dania"
+},
+{
+"a": "Q35",
+"n": "Danmark"
+},
+{
+"a": "Q35",
+"n": "Denmark proper"
+},
+{
+"a": "Q35",
+"n": "TAN"
+},
+{
+"a": "Q35",
+"n": "dk"
+},
+{
+"a": "Q35",
+"n": "metropolitan Denmark"
+},
+{
+"a": "Q35086",
+"n": "SGSSI"
+},
+{
+"a": "Q35086",
+"n": "South Georgia"
+},
+{
+"a": "Q35086",
+"n": "South Georgia and South Sandwich Islands"
+},
+{
+"a": "Q35086",
+"n": "South Sandwich Islands"
+},
+{
+"a": "Q35086",
+"n": "gs"
+},
+{
+"a": "Q35555",
+"n": "Wallis & Futuna"
+},
+{
+"a": "Q35555",
+"n": "Wallis and Futuna Islands"
+},
+{
+"a": "Q35672",
+"n": "Occas Island"
+},
+{
+"a": "Q35672",
+"n": "Pitcairn, Henderson, Ducie and Oeno Islands"
+},
+{
+"a": "Q35672",
+"n": "pn"
+},
+{
+"a": "Q36",
+"n": "Republic of Poland"
+},
+{
+"a": "Q37",
+"n": "Republic of Lithuania"
+},
+{
+"a": "Q38",
+"n": "Italian Republic"
+},
+{
+"a": "Q38",
+"n": "Republic of Italy"
+},
+{
+"a": "Q39",
+"n": "Confoederatio Helvetica"
+},
+{
+"a": "Q39",
+"n": "Swiss"
+},
+{
+"a": "Q39",
+"n": "Swiss Confederation"
+},
+{
+"a": "Q398",
+"n": "Bahrein Islands"
+},
+{
+"a": "Q398",
+"n": "Dawlat al-Bahrain"
+},
+{
+"a": "Q398",
+"n": "ISO 3166-1:BH"
+},
+{
+"a": "Q398",
+"n": "Kingdom of Bahrain"
+},
+{
+"a": "Q398",
+"n": "Mamlakat al-Baḥrayn"
+},
+{
+"a": "Q398",
+"n": "bh"
+},
+{
+"a": "Q399",
+"n": "Hayastani Hanrapetut’yun"
+},
+{
+"a": "Q399",
+"n": "Republic of Armenia"
+},
+{
+"a": "Q399",
+"n": "Հայաստան"
+},
+{
+"a": "Q40",
+"n": "Republic of Austria"
+},
+{
+"a": "Q403",
+"n": "RS"
+},
+{
+"a": "Q403",
+"n": "Republic of Serbia"
+},
+{
+"a": "Q408",
+"n": "'Straya"
+},
+{
+"a": "Q408",
+"n": "Aussieland"
+},
+{
+"a": "Q408",
+"n": "Commonwealth of Australia"
+},
+{
+"a": "Q408",
+"n": "Down Under"
+},
+{
+"a": "Q408",
+"n": "New Holland"
+},
+{
+"a": "Q408",
+"n": "New Hollandia"
+},
+{
+"a": "Q408",
+"n": "Nova Hollandia"
+},
+{
+"a": "Q408",
+"n": "Oz"
+},
+{
+"a": "Q408",
+"n": "Stralia"
+},
+{
+"a": "Q408",
+"n": "Straya"
+},
+{
+"a": "Q408",
+"n": "Stria"
+},
+{
+"a": "Q408",
+"n": "The Commonwealth of Australia"
+},
+{
+"a": "Q41",
+"n": "Greek Republic"
+},
+{
+"a": "Q41",
+"n": "Hellas, Greece"
+},
+{
+"a": "Q41",
+"n": "Hellenic Republic"
+},
+{
+"a": "Q41",
+"n": "el"
+},
+{
+"a": "Q41",
+"n": "gr"
+},
+{
+"a": "Q414",
+"n": "Argentine Republic"
+},
+{
+"a": "Q414",
+"n": "Republic of Argentina"
+},
+{
+"a": "Q414",
+"n": "Republica Argentina"
+},
+{
+"a": "Q419",
+"n": "Republic of Peru"
+},
+{
+"a": "Q419",
+"n": "Republica del Peru"
+},
+{
+"a": "Q419",
+"n": "pe"
+},
+{
+"a": "Q419",
+"n": "per"
+},
+{
+"a": "Q423",
+"n": "DPR Korea"
+},
+{
+"a": "Q423",
+"n": "DPRK"
+},
+{
+"a": "Q423",
+"n": "Democratic People's Republic of Korea"
+},
+{
+"a": "Q423",
+"n": "N. Korea"
+},
+{
+"a": "Q423",
+"n": "kp"
+},
+{
+"a": "Q424",
+"n": "Camboya"
+},
+{
+"a": "Q424",
+"n": "Campuchia"
+},
+{
+"a": "Q424",
+"n": "Kambodzha"
+},
+{
+"a": "Q424",
+"n": "Kamboja"
+},
+{
+"a": "Q424",
+"n": "Kampuchea"
+},
+{
+"a": "Q424",
+"n": "Kingdom of Cambodia"
+},
+{
+"a": "Q424",
+"n": "kh"
+},
+{
+"a": "Q43",
+"n": "Republic of Turkey"
+},
+{
+"a": "Q43",
+"n": "Republic of Türkiye"
+},
+{
+"a": "Q43448",
+"n": "The British Indian Ocean Territory"
+},
+{
+"a": "Q43448",
+"n": "io"
+},
+{
+"a": "Q45",
+"n": "POR"
+},
+{
+"a": "Q45",
+"n": "Portuguese Republic"
+},
+{
+"a": "Q4628",
+"n": "Atlantic/Faroe"
+},
+{
+"a": "Q4628",
+"n": "Faer Oer"
+},
+{
+"a": "Q4628",
+"n": "Faeroe Is"
+},
+{
+"a": "Q4628",
+"n": "Faeroe Islands"
+},
+{
+"a": "Q4628",
+"n": "Faeroe Isles"
+},
+{
+"a": "Q4628",
+"n": "Faeroer"
+},
+{
+"a": "Q4628",
+"n": "Faeroerne"
+},
+{
+"a": "Q4628",
+"n": "Faeroes"
+},
+{
+"a": "Q4628",
+"n": "Faeroyene"
+},
+{
+"a": "Q4628",
+"n": "Far Oer"
+},
+{
+"a": "Q4628",
+"n": "Fareo islands"
+},
+{
+"a": "Q4628",
+"n": "Faroe Island"
+},
+{
+"a": "Q4628",
+"n": "Faroe Isles"
+},
+{
+"a": "Q4628",
+"n": "Faroer"
+},
+{
+"a": "Q4628",
+"n": "Faroes"
+},
+{
+"a": "Q4628",
+"n": "Faroese Islands"
+},
+{
+"a": "Q4628",
+"n": "Farre"
+},
+{
+"a": "Q4628",
+"n": "Farre I."
+},
+{
+"a": "Q4628",
+"n": "Farre Is."
+},
+{
+"a": "Q4628",
+"n": "Farre Isl."
+},
+{
+"a": "Q4628",
+"n": "Farre Islands"
+},
+{
+"a": "Q4628",
+"n": "Faröe Islands"
+},
+{
+"a": "Q4628",
+"n": "Fær Øer"
+},
+{
+"a": "Q4628",
+"n": "Færeyjar"
+},
+{
+"a": "Q4628",
+"n": "Færoes"
+},
+{
+"a": "Q4628",
+"n": "Færøer"
+},
+{
+"a": "Q4628",
+"n": "Færøyene"
+},
+{
+"a": "Q4628",
+"n": "Sheep Islands"
+},
+{
+"a": "Q4628",
+"n": "fo"
+},
+{
+"a": "Q4628",
+"n": "the Faeroe Islands"
+},
+{
+"a": "Q4628",
+"n": "the Faroe Islands"
+},
+{
+"a": "Q4628",
+"n": "🇫🇴"
+},
+{
+"a": "Q55",
+"n": "Nederlanden"
+},
+{
+"a": "Q55",
+"n": "de Nederlanden"
+},
+{
+"a": "Q55",
+"n": "the Netherlands"
+},
+{
+"a": "Q5689",
+"n": "Aaland"
+},
+{
+"a": "Q5689",
+"n": "Aaland Islands"
+},
+{
+"a": "Q5689",
+"n": "Aland Islands"
+},
+{
+"a": "Q5689",
+"n": "Aland Isles"
+},
+{
+"a": "Q5689",
+"n": "ax"
+},
+{
+"a": "Q5689",
+"n": "Åland Islands"
+},
+{
+"a": "Q5689",
+"n": "Åland region"
+},
+{
+"a": "Q574",
+"n": "Democratic Republic of Timor-Leste"
+},
+{
+"a": "Q574",
+"n": "East Timor"
+},
+{
+"a": "Q5785",
+"n": "CAY"
+},
+{
+"a": "Q5785",
+"n": "Caymans"
+},
+{
+"a": "Q5785",
+"n": "ky"
+},
+{
+"a": "Q6250",
+"n": "Southern Provinces"
+},
+{
+"a": "Q6250",
+"n": "Spanish Sahara"
+},
+{
+"a": "Q6250",
+"n": "West Sahara"
+},
+{
+"a": "Q657",
+"n": "CHA"
+},
+{
+"a": "Q657",
+"n": "GUM"
+},
+{
+"a": "Q657",
+"n": "Republic of Chad"
+},
+{
+"a": "Q657",
+"n": "td"
+},
+{
+"a": "Q664",
+"n": "Aotearoa New Zealand"
+},
+{
+"a": "Q664",
+"n": "Dominion of New Zealand"
+},
+{
+"a": "Q664",
+"n": "NZ"
+},
+{
+"a": "Q664",
+"n": "NZL"
+},
+{
+"a": "Q668",
+"n": "Al Hind"
+},
+{
+"a": "Q668",
+"n": "Bharat Ganarajya"
+},
+{
+"a": "Q668",
+"n": "Bharata"
+},
+{
+"a": "Q668",
+"n": "Bharatvarsh"
+},
+{
+"a": "Q668",
+"n": "Hindoostan"
+},
+{
+"a": "Q668",
+"n": "Hindustan"
+},
+{
+"a": "Q668",
+"n": "Indostan"
+},
+{
+"a": "Q668",
+"n": "Republic of India"
+},
+{
+"a": "Q668",
+"n": "Tenjiku"
+},
+{
+"a": "Q668",
+"n": "Tianzhu"
+},
+{
+"a": "Q672",
+"n": "Ellice Islands"
+},
+{
+"a": "Q672",
+"n": "TUV"
+},
+{
+"a": "Q672",
+"n": "tv"
+},
+{
+"a": "Q678",
+"n": "Friendly Islands"
+},
+{
+"a": "Q678",
+"n": "Kingdom of Tonga"
+},
+{
+"a": "Q678",
+"n": "Tonga Islands"
+},
+{
+"a": "Q678",
+"n": "to"
+},
+{
+"a": "Q683",
+"n": "Independent State of Samoa"
+},
+{
+"a": "Q683",
+"n": "SAM"
+},
+{
+"a": "Q683",
+"n": "Western Samoa"
+},
+{
+"a": "Q683",
+"n": "ws"
+},
+{
+"a": "Q685",
+"n": "SOL"
+},
+{
+"a": "Q685",
+"n": "sb"
+},
+{
+"a": "Q685",
+"n": "the Solomon Islands"
+},
+{
+"a": "Q686",
+"n": "Republic of Vanuatu"
+},
+{
+"a": "Q686",
+"n": "VAN"
+},
+{
+"a": "Q686",
+"n": "van"
+},
+{
+"a": "Q686",
+"n": "vu"
+},
+{
+"a": "Q686",
+"n": "vut"
+},
+{
+"a": "Q691",
+"n": "Independent State of Papua New Guinea"
+},
+{
+"a": "Q695",
+"n": "Belau"
+},
+{
+"a": "Q695",
+"n": "Peeloo"
+},
+{
+"a": "Q695",
+"n": "Pelew"
+},
+{
+"a": "Q695",
+"n": "Pelew islands"
+},
+{
+"a": "Q695",
+"n": "Pellew"
+},
+{
+"a": "Q695",
+"n": "Republic of Belau"
+},
+{
+"a": "Q695",
+"n": "Republic of Palau"
+},
+{
+"a": "Q695",
+"n": "pw"
+},
+{
+"a": "Q697",
+"n": "Naoero"
+},
+{
+"a": "Q697",
+"n": "Pleasant Island"
+},
+{
+"a": "Q697",
+"n": "Republic of Naoero"
+},
+{
+"a": "Q697",
+"n": "Republic of Nauru"
+},
+{
+"a": "Q702",
+"n": "FSM"
+},
+{
+"a": "Q702",
+"n": "Fed. Sts. Micronesia"
+},
+{
+"a": "Q702",
+"n": "Fed. Sts. of Micronesia"
+},
+{
+"a": "Q702",
+"n": "Federated States of Micronesia, FSM"
+},
+{
+"a": "Q702",
+"n": "Micronesia"
+},
+{
+"a": "Q702",
+"n": "fm"
+},
+{
+"a": "Q709",
+"n": "Republic of the Marshall Islands"
+},
+{
+"a": "Q709",
+"n": "mh"
+},
+{
+"a": "Q710",
+"n": "Republic of Kiribati"
+},
+{
+"a": "Q710",
+"n": "ki"
+},
+{
+"a": "Q711",
+"n": "Mongol State"
+},
+{
+"a": "Q711",
+"n": "State of Mongolia"
+},
+{
+"a": "Q712",
+"n": "Fijī"
+},
+{
+"a": "Q712",
+"n": "Fijī Gaṇarājya"
+},
+{
+"a": "Q712",
+"n": "Matanitu Tugalala o Viti"
+},
+{
+"a": "Q712",
+"n": "Republic of Fiji"
+},
+{
+"a": "Q712",
+"n": "Republic of the Fiji Islands"
+},
+{
+"a": "Q712",
+"n": "Viti"
+},
+{
+"a": "Q712",
+"n": "fj"
+},
+{
+"a": "Q717",
+"n": "BR Venezuela"
+},
+{
+"a": "Q717",
+"n": "Bolivarian Republic of Venezuela"
+},
+{
+"a": "Q717",
+"n": "Republic of Venezuela"
+},
+{
+"a": "Q730",
+"n": "Dutch Guiana"
+},
+{
+"a": "Q730",
+"n": "Republic of Surinam"
+},
+{
+"a": "Q730",
+"n": "Republic of Suriname"
+},
+{
+"a": "Q730",
+"n": "Surinam"
+},
+{
+"a": "Q730",
+"n": "Surrinam"
+},
+{
+"a": "Q730",
+"n": "sr"
+},
+{
+"a": "Q733",
+"n": "Heart of South America"
+},
+{
+"a": "Q733",
+"n": "Republic of Paraguay"
+},
+{
+"a": "Q734",
+"n": "Co-operative Republic of Guyana"
+},
+{
+"a": "Q734",
+"n": "Republic of Guyana"
+},
+{
+"a": "Q734",
+"n": "gy"
+},
+{
+"a": "Q736",
+"n": "Republic of Ecuador"
+},
+{
+"a": "Q736",
+"n": "Republic of Equator"
+},
+{
+"a": "Q736",
+"n": "Republic of the Equator"
+},
+{
+"a": "Q736",
+"n": "The Ecuadorian State"
+},
+{
+"a": "Q739",
+"n": "Colombiá"
+},
+{
+"a": "Q739",
+"n": "Republic of Colombia"
+},
+{
+"a": "Q739",
+"n": "The Republic of Colombia"
+},
+{
+"a": "Q750",
+"n": "Bolivia (Plurinational State of)"
+},
+{
+"a": "Q750",
+"n": "Plurinational State of Bolivia"
+},
+{
+"a": "Q750",
+"n": "Republic of Bolivia"
+},
+{
+"a": "Q754",
+"n": "Republic of Trinidad and Tobago"
+},
+{
+"a": "Q754",
+"n": "Trinidad & Tobago"
+},
+{
+"a": "Q754",
+"n": "tt"
+},
+{
+"a": "Q757",
+"n": "Saint Vincent"
+},
+{
+"a": "Q757",
+"n": "St Vincent"
+},
+{
+"a": "Q757",
+"n": "St Vincent and the Grenadines"
+},
+{
+"a": "Q757",
+"n": "St. Vincent"
+},
+{
+"a": "Q757",
+"n": "St. Vincent and the Grenadines"
+},
+{
+"a": "Q757",
+"n": "vc"
+},
+{
+"a": "Q757",
+"n": "vct"
+},
+{
+"a": "Q760",
+"n": "Hewanorra"
+},
+{
+"a": "Q760",
+"n": "Iyonola"
+},
+{
+"a": "Q760",
+"n": "St Lucia"
+},
+{
+"a": "Q760",
+"n": "St. Lucia"
+},
+{
+"a": "Q760",
+"n": "lc"
+},
+{
+"a": "Q760",
+"n": "lca"
+},
+{
+"a": "Q763",
+"n": "Federation of Saint Christopher and Nevis"
+},
+{
+"a": "Q763",
+"n": "Federation of Saint Kitts and Nevis"
+},
+{
+"a": "Q763",
+"n": "Kitts & Nevis"
+},
+{
+"a": "Q763",
+"n": "Kitts and Nevis"
+},
+{
+"a": "Q763",
+"n": "Saint Christopher and Nevis"
+},
+{
+"a": "Q763",
+"n": "St Kitts & Nevis"
+},
+{
+"a": "Q763",
+"n": "St Kitts and Nevis"
+},
+{
+"a": "Q763",
+"n": "St. Kitts & Nevis"
+},
+{
+"a": "Q763",
+"n": "St. Kitts and Nevis"
+},
+{
+"a": "Q766",
+"n": "Commonwealth of Jamaica"
+},
+{
+"a": "Q766",
+"n": "JA"
+},
+{
+"a": "Q769",
+"n": "GRN"
+},
+{
+"a": "Q769",
+"n": "gd"
+},
+{
+"a": "Q77",
+"n": "Eastern Republic of Uruguay"
+},
+{
+"a": "Q77",
+"n": "Oriental Republic of Uruguay"
+},
+{
+"a": "Q77",
+"n": "URU"
+},
+{
+"a": "Q77",
+"n": "uy"
+},
+{
+"a": "Q774",
+"n": "GT"
+},
+{
+"a": "Q774",
+"n": "GTM"
+},
+{
+"a": "Q774",
+"n": "Republic of Guatemala"
+},
+{
+"a": "Q774",
+"n": "gt"
+},
+{
+"a": "Q778",
+"n": "Bahama Islands"
+},
+{
+"a": "Q778",
+"n": "Bahamas"
+},
+{
+"a": "Q778",
+"n": "Bahamas, The"
+},
+{
+"a": "Q778",
+"n": "Commonwealth of The Bahamas"
+},
+{
+"a": "Q778",
+"n": "Commonwealth of the Bahamas"
+},
+{
+"a": "Q778",
+"n": "bs"
+},
+{
+"a": "Q781",
+"n": "Antigua & Barbuda"
+},
+{
+"a": "Q781",
+"n": "Antigua-Barbuda"
+},
+{
+"a": "Q781",
+"n": "Antigua–Barbuda"
+},
+{
+"a": "Q783",
+"n": "HON"
+},
+{
+"a": "Q783",
+"n": "Honduran Republic"
+},
+{
+"a": "Q783",
+"n": "Republic of Honduras"
+},
+{
+"a": "Q783",
+"n": "hn"
+},
+{
+"a": "Q784",
+"n": "Commonwealth of Dominica"
+},
+{
+"a": "Q784",
+"n": "DOM"
+},
+{
+"a": "Q784",
+"n": "Island of Dominica"
+},
+{
+"a": "Q784",
+"n": "The Commonwealth of Dominica"
+},
+{
+"a": "Q784",
+"n": "Wai'tu kubuli"
+},
+{
+"a": "Q784",
+"n": "Wai‘tu kubuli"
+},
+{
+"a": "Q784",
+"n": "dm"
+},
+{
+"a": "Q785",
+"n": "Bailliage de Jerri"
+},
+{
+"a": "Q785",
+"n": "Bailliage de Jersey"
+},
+{
+"a": "Q785",
+"n": "Bailliage de Jèrri"
+},
+{
+"a": "Q785",
+"n": "Balliwick of Jersey"
+},
+{
+"a": "Q785",
+"n": "I. Iersey"
+},
+{
+"a": "Q785",
+"n": "I. Jersey"
+},
+{
+"a": "Q785",
+"n": "Iersey"
+},
+{
+"a": "Q785",
+"n": "Iersey I."
+},
+{
+"a": "Q785",
+"n": "Isle of Jersey"
+},
+{
+"a": "Q785",
+"n": "Jerri"
+},
+{
+"a": "Q785",
+"n": "Jersey I."
+},
+{
+"a": "Q785",
+"n": "Jersey Island"
+},
+{
+"a": "Q785",
+"n": "Jèrri"
+},
+{
+"a": "Q785",
+"n": "je"
+},
+{
+"a": "Q786",
+"n": "DomRep"
+},
+{
+"a": "Q786",
+"n": "Dominicana"
+},
+{
+"a": "Q786",
+"n": "RD"
+},
+{
+"a": "Q786",
+"n": "Republica Dominicana"
+},
+{
+"a": "Q786",
+"n": "República Dominicana"
+},
+{
+"a": "Q79",
+"n": "Arab Rep. Egypt"
+},
+{
+"a": "Q79",
+"n": "Arab Republic of Egypt"
+},
+{
+"a": "Q79",
+"n": "Misr"
+},
+{
+"a": "Q79",
+"n": "Rep. Egypt"
+},
+{
+"a": "Q79",
+"n": "Republic of Egypt"
+},
+{
+"a": "Q790",
+"n": "Ayiti"
+},
+{
+"a": "Q790",
+"n": "HAI"
+},
+{
+"a": "Q790",
+"n": "Haitian Republic"
+},
+{
+"a": "Q790",
+"n": "Hayti"
+},
+{
+"a": "Q790",
+"n": "Republic of Haiti"
+},
+{
+"a": "Q790",
+"n": "ht"
+},
+{
+"a": "Q792",
+"n": "ESA"
+},
+{
+"a": "Q792",
+"n": "Republic of El Salvador"
+},
+{
+"a": "Q792",
+"n": "Salvador"
+},
+{
+"a": "Q792",
+"n": "sv"
+},
+{
+"a": "Q794",
+"n": "IRI"
+},
+{
+"a": "Q794",
+"n": "Islamic Rep. Iran"
+},
+{
+"a": "Q794",
+"n": "Islamic Republic of Iran"
+},
+{
+"a": "Q794",
+"n": "ir"
+},
+{
+"a": "Q796",
+"n": "Republic of Iraq"
+},
+{
+"a": "Q796",
+"n": "iq"
+},
+{
+"a": "Q800",
+"n": "Republic of Costa Rica"
+},
+{
+"a": "Q800",
+"n": "cr"
+},
+{
+"a": "Q801",
+"n": "State of Israel"
+},
+{
+"a": "Q801",
+"n": "Yisrael"
+},
+{
+"a": "Q801",
+"n": "il"
+},
+{
+"a": "Q804",
+"n": "Republic of Panama"
+},
+{
+"a": "Q804",
+"n": "pa"
+},
+{
+"a": "Q805",
+"n": "Rep. Yemen"
+},
+{
+"a": "Q805",
+"n": "Republic of Yemen"
+},
+{
+"a": "Q805",
+"n": "ye"
+},
+{
+"a": "Q810",
+"n": "Giordania"
+},
+{
+"a": "Q810",
+"n": "HKJ"
+},
+{
+"a": "Q810",
+"n": "Hashemite Kingdom of Jordan"
+},
+{
+"a": "Q810",
+"n": "ISO 3166-1:JO"
+},
+{
+"a": "Q810",
+"n": "Kingdom of Jordan"
+},
+{
+"a": "Q810",
+"n": "State of Jordan"
+},
+{
+"a": "Q810",
+"n": "Yarden"
+},
+{
+"a": "Q811",
+"n": "NCA"
+},
+{
+"a": "Q811",
+"n": "NI"
+},
+{
+"a": "Q811",
+"n": "NIC"
+},
+{
+"a": "Q811",
+"n": "Republic of Nicaragua"
+},
+{
+"a": "Q811",
+"n": "ni"
+},
+{
+"a": "Q813",
+"n": "Kyrgyz Republic"
+},
+{
+"a": "Q813",
+"n": "kg"
+},
+{
+"a": "Q817",
+"n": "State of Kuwait"
+},
+{
+"a": "Q817",
+"n": "kw"
+},
+{
+"a": "Q819",
+"n": "Lao PDR"
+},
+{
+"a": "Q819",
+"n": "Lao People's Democratic Republic"
+},
+{
+"a": "Q819",
+"n": "la"
+},
+{
+"a": "Q822",
+"n": "Lebanese Republic"
+},
+{
+"a": "Q822",
+"n": "Lubnan"
+},
+{
+"a": "Q822",
+"n": "Republic of Lebanon"
+},
+{
+"a": "Q822",
+"n": "State of Lebanon"
+},
+{
+"a": "Q822",
+"n": "lb"
+},
+{
+"a": "Q826",
+"n": "MDV"
+},
+{
+"a": "Q826",
+"n": "Republic of Maldives"
+},
+{
+"a": "Q826",
+"n": "mv"
+},
+{
+"a": "Q833",
+"n": "Federation of Malaysia"
+},
+{
+"a": "Q833",
+"n": "Malaysia Federation"
+},
+{
+"a": "Q836",
+"n": "Birmania"
+},
+{
+"a": "Q836",
+"n": "MM"
+},
+{
+"a": "Q836",
+"n": "MMR"
+},
+{
+"a": "Q836",
+"n": "Republic of the Union of Myanmar"
+},
+{
+"a": "Q836",
+"n": "Union of Burma"
+},
+{
+"a": "Q837",
+"n": "Bal-bo"
+},
+{
+"a": "Q837",
+"n": "Bal-po'i yul"
+},
+{
+"a": "Q837",
+"n": "Bal-yul"
+},
+{
+"a": "Q837",
+"n": "Balbo"
+},
+{
+"a": "Q837",
+"n": "Balpo"
+},
+{
+"a": "Q837",
+"n": "Balpo-yul"
+},
+{
+"a": "Q837",
+"n": "Federal Democratic Republic of Nepal"
+},
+{
+"a": "Q837",
+"n": "Naipala"
+},
+{
+"a": "Q837",
+"n": "Naipál"
+},
+{
+"a": "Q837",
+"n": "Naipála"
+},
+{
+"a": "Q837",
+"n": "Ne-pel"
+},
+{
+"a": "Q837",
+"n": "Necbal"
+},
+{
+"a": "Q837",
+"n": "Nehpal"
+},
+{
+"a": "Q837",
+"n": "Nei-pal"
+},
+{
+"a": "Q837",
+"n": "Nekbal"
+},
+{
+"a": "Q837",
+"n": "Nekpal"
+},
+{
+"a": "Q837",
+"n": "Nepall"
+},
+{
+"a": "Q837",
+"n": "Nepaul"
+},
+{
+"a": "Q837",
+"n": "Nepál"
+},
+{
+"a": "Q837",
+"n": "Nercerri"
+},
+{
+"a": "Q837",
+"n": "Ni-po-lo"
+},
+{
+"a": "Q837",
+"n": "Ni-po-louo"
+},
+{
+"a": "Q837",
+"n": "Niepal"
+},
+{
+"a": "Q837",
+"n": "Nipal"
+},
+{
+"a": "Q837",
+"n": "Népaal"
+},
+{
+"a": "Q837",
+"n": "Népál"
+},
+{
+"a": "Q837",
+"n": "Pa-eul-pou"
+},
+{
+"a": "Q837",
+"n": "Pa-le-pou"
+},
+{
+"a": "Q837",
+"n": "Pa-lo-pou"
+},
+{
+"a": "Q837",
+"n": "Pai-pou"
+},
+{
+"a": "Q837",
+"n": "Palpa"
+},
+{
+"a": "Q837",
+"n": "Palpou"
+},
+{
+"a": "Q837",
+"n": "Paï-pou"
+},
+{
+"a": "Q842",
+"n": "Sultanate of Oman"
+},
+{
+"a": "Q842",
+"n": "Uman"
+},
+{
+"a": "Q842",
+"n": "om"
+},
+{
+"a": "Q842",
+"n": "omn"
+},
+{
+"a": "Q843",
+"n": "Hồi Quốc"
+},
+{
+"a": "Q843",
+"n": "Islamic Republic of Pakistan"
+},
+{
+"a": "Q843",
+"n": "Republic of Pakistan"
+},
+{
+"a": "Q843",
+"n": "Tây Hồi"
+},
+{
+"a": "Q843",
+"n": "pk"
+},
+{
+"a": "Q846",
+"n": "State of Qatar"
+},
+{
+"a": "Q846",
+"n": "qa"
+},
+{
+"a": "Q846",
+"n": "qat"
+},
+{
+"a": "Q851",
+"n": "Kingdom of Saudi Arabia"
+},
+{
+"a": "Q851",
+"n": "Saudi"
+},
+{
+"a": "Q854",
+"n": "Ceylan"
+},
+{
+"a": "Q854",
+"n": "Democratic Socialist Republic of Sri Lanka"
+},
+{
+"a": "Q854",
+"n": "Lanka, Sri"
+},
+{
+"a": "Q854",
+"n": "SRI"
+},
+{
+"a": "Q854",
+"n": "Serendib"
+},
+{
+"a": "Q854",
+"n": "Srilanka"
+},
+{
+"a": "Q854",
+"n": "Taprobane"
+},
+{
+"a": "Q854",
+"n": "ce"
+},
+{
+"a": "Q854",
+"n": "lk"
+},
+{
+"a": "Q854",
+"n": "lke"
+},
+{
+"a": "Q854",
+"n": "sri"
+},
+{
+"a": "Q858",
+"n": "Syrian Arab Republic"
+},
+{
+"a": "Q858",
+"n": "Sūriyā"
+},
+{
+"a": "Q863",
+"n": "Republic of Tajikistan"
+},
+{
+"a": "Q863",
+"n": "tj"
+},
+{
+"a": "Q8646",
+"n": "HKSAR"
+},
+{
+"a": "Q8646",
+"n": "Hong Kong SAR"
+},
+{
+"a": "Q8646",
+"n": "Hong Kong SAR, China"
+},
+{
+"a": "Q8646",
+"n": "Hong Kong Special Administrative Region"
+},
+{
+"a": "Q8646",
+"n": "Hong Kong Special Administrative Region of the People's Republic of China"
+},
+{
+"a": "Q8646",
+"n": "Hong Kong, China"
+},
+{
+"a": "Q8646",
+"n": "Hongkong"
+},
+{
+"a": "Q865",
+"n": "China, Republic of"
+},
+{
+"a": "Q865",
+"n": "Chinese Republic"
+},
+{
+"a": "Q865",
+"n": "Chinese Taipei"
+},
+{
+"a": "Q865",
+"n": "Chunghwa Minkuo"
+},
+{
+"a": "Q865",
+"n": "Chunghwa Minkwo"
+},
+{
+"a": "Q865",
+"n": "Free China"
+},
+{
+"a": "Q865",
+"n": "Nationalist China"
+},
+{
+"a": "Q865",
+"n": "ROC"
+},
+{
+"a": "Q865",
+"n": "Republic of China"
+},
+{
+"a": "Q865",
+"n": "Republic of China (Taiwan)"
+},
+{
+"a": "Q865",
+"n": "TW"
+},
+{
+"a": "Q865",
+"n": "TWN"
+},
+{
+"a": "Q865",
+"n": "Taiwan"
+},
+{
+"a": "Q865",
+"n": "Taiwan ROC"
+},
+{
+"a": "Q865",
+"n": "The ROC"
+},
+{
+"a": "Q869",
+"n": "Kingdom of Siam"
+},
+{
+"a": "Q869",
+"n": "Kingdom of Thailand"
+},
+{
+"a": "Q869",
+"n": "Prathet Thai"
+},
+{
+"a": "Q869",
+"n": "Ratcha-anachak Thai"
+},
+{
+"a": "Q869",
+"n": "Thai"
+},
+{
+"a": "Q869",
+"n": "The Kingdom of Siam"
+},
+{
+"a": "Q869",
+"n": "The Kingdom of Thailand"
+},
+{
+"a": "Q869",
+"n": "th"
+},
+{
+"a": "Q874",
+"n": "Turkmenia"
+},
+{
+"a": "Q874",
+"n": "tm"
+},
+{
+"a": "Q878",
+"n": "Emirates"
+},
+{
+"a": "Q878",
+"n": "U.A.E."
+},
+{
+"a": "Q878",
+"n": "ae"
+},
+{
+"a": "Q878",
+"n": "the Emirates"
+},
+{
+"a": "Q878",
+"n": "the U.A.E."
+},
+{
+"a": "Q878",
+"n": "the UAE"
+},
+{
+"a": "Q878",
+"n": "the United Arab Emirates"
+},
+{
+"a": "Q881",
+"n": "SRV"
+},
+{
+"a": "Q881",
+"n": "Socialist Republic of Viet Nam"
+},
+{
+"a": "Q881",
+"n": "VIE"
+},
+{
+"a": "Q881",
+"n": "VNM"
+},
+{
+"a": "Q884",
+"n": "Choson"
+},
+{
+"a": "Q884",
+"n": "Daehan Minguk"
+},
+{
+"a": "Q884",
+"n": "Daehanminguk"
+},
+{
+"a": "Q884",
+"n": "Hanguk"
+},
+{
+"a": "Q884",
+"n": "Korea (South)"
+},
+{
+"a": "Q884",
+"n": "Korea Republic"
+},
+{
+"a": "Q884",
+"n": "Rep. Korea"
+},
+{
+"a": "Q884",
+"n": "Republic of Korea"
+},
+{
+"a": "Q884",
+"n": "S. Korea"
+},
+{
+"a": "Q884",
+"n": "Silla"
+},
+{
+"a": "Q889",
+"n": "Affghanistan"
+},
+{
+"a": "Q889",
+"n": "Affghanisthan"
+},
+{
+"a": "Q889",
+"n": "Affghaunistan"
+},
+{
+"a": "Q889",
+"n": "Afghania"
+},
+{
+"a": "Q889",
+"n": "Afghanisthan"
+},
+{
+"a": "Q889",
+"n": "Afghaunistan"
+},
+{
+"a": "Q889",
+"n": "Afghaunistaun"
+},
+{
+"a": "Q902",
+"n": "Bangla Desh"
+},
+{
+"a": "Q902",
+"n": "Country of Bengal"
+},
+{
+"a": "Q902",
+"n": "Land of Bengal"
+},
+{
+"a": "Q902",
+"n": "People's Republic of Bangladesh"
+},
+{
+"a": "Q902",
+"n": "bd"
+},
+{
+"a": "Q912",
+"n": "Republic of Mali"
+},
+{
+"a": "Q912",
+"n": "ml"
+},
+{
+"a": "Q916",
+"n": "Ngola"
+},
+{
+"a": "Q916",
+"n": "Republic of Angola"
+},
+{
+"a": "Q916",
+"n": "ao"
+},
+{
+"a": "Q917",
+"n": "BHU"
+},
+{
+"a": "Q917",
+"n": "Kingdom of Bhutan"
+},
+{
+"a": "Q921",
+"n": "Nation of Brunei, the Abode of Peace"
+},
+{
+"a": "Q921",
+"n": "Negara Brunei Darussalam"
+},
+{
+"a": "Q921",
+"n": "bn"
+},
+{
+"a": "Q924",
+"n": "Tanzania, United Republic of"
+},
+{
+"a": "Q924",
+"n": "United Republic of Tanganyika and Zanzibar"
+},
+{
+"a": "Q924",
+"n": "United Republic of Tanzania"
+},
+{
+"a": "Q924",
+"n": "tz"
+},
+{
+"a": "Q924",
+"n": "tza"
+},
+{
+"a": "Q928",
+"n": "Philippine Islands"
+},
+{
+"a": "Q928",
+"n": "RP"
+},
+{
+"a": "Q928",
+"n": "Republic of the Philippines"
+},
+{
+"a": "Q928",
+"n": "The Philippines"
+},
+{
+"a": "Q929",
+"n": "Central Africa"
+},
+{
+"a": "Q929",
+"n": "cf"
+},
+{
+"a": "Q945",
+"n": "Togolese Republic"
+},
+{
+"a": "Q945",
+"n": "tg"
+},
+{
+"a": "Q948",
+"n": "Republic of Tunisia"
+},
+{
+"a": "Q948",
+"n": "Tunisian Republic"
+},
+{
+"a": "Q948",
+"n": "tn"
+},
+{
+"a": "Q953",
+"n": "Republic of Zambia"
+},
+{
+"a": "Q953",
+"n": "Zed"
+},
+{
+"a": "Q954",
+"n": "Republic of Zimbabwe"
+},
+{
+"a": "Q954",
+"n": "Rhodesia"
+},
+{
+"a": "Q954",
+"n": "Southern Rhodesia"
+},
+{
+"a": "Q954",
+"n": "Zimbabwe Rhodesia"
+},
+{
+"a": "Q958",
+"n": "Republic of South Sudan"
+},
+{
+"a": "Q958",
+"n": "Southern Sudan"
+},
+{
+"a": "Q958",
+"n": "ss"
+},
+{
+"a": "Q96",
+"n": "MXN"
+},
+{
+"a": "Q96",
+"n": "Mexican Republic"
+},
+{
+"a": "Q96",
+"n": "Mexican United States"
+},
+{
+"a": "Q96",
+"n": "US of M"
+},
+{
+"a": "Q96",
+"n": "United Mexican States"
+},
+{
+"a": "Q96",
+"n": "United States of Mexico"
+},
+{
+"a": "Q96",
+"n": "mx"
+},
+{
+"a": "Q962",
+"n": "Republic of Benin"
+},
+{
+"a": "Q963",
+"n": "Lefatshe la Botswana"
+},
+{
+"a": "Q963",
+"n": "Republic of Botswana"
+},
+{
+"a": "Q963",
+"n": "bw"
+},
+{
+"a": "Q9648",
+"n": "Falklands"
+},
+{
+"a": "Q9648",
+"n": "Malvinas Islands"
+},
+{
+"a": "Q965",
+"n": "Republic of Burkina Faso"
+},
+{
+"a": "Q965",
+"n": "Republic of Upper Volta (-1984)"
+},
+{
+"a": "Q965",
+"n": "bf"
+},
+{
+"a": "Q967",
+"n": "Gouvernement du Burundi"
+},
+{
+"a": "Q967",
+"n": "Republic of Burundi"
+},
+{
+"a": "Q967",
+"n": "Republika y'Uburundi"
+},
+{
+"a": "Q967",
+"n": "bi"
+},
+{
+"a": "Q9676",
+"n": "I. M."
+},
+{
+"a": "Q9676",
+"n": "I. Man"
+},
+{
+"a": "Q9676",
+"n": "I. Mann"
+},
+{
+"a": "Q9676",
+"n": "I. Mannin"
+},
+{
+"a": "Q9676",
+"n": "Isle of Mann"
+},
+{
+"a": "Q9676",
+"n": "Man"
+},
+{
+"a": "Q9676",
+"n": "Mann"
+},
+{
+"a": "Q9676",
+"n": "Manx"
+},
+{
+"a": "Q9676",
+"n": "the Isle of Man"
+},
+{
+"a": "Q970",
+"n": "Juzur al-Qamar"
+},
+{
+"a": "Q970",
+"n": "Juzur al-Qumur"
+},
+{
+"a": "Q970",
+"n": "Massiwa ya komori"
+},
+{
+"a": "Q970",
+"n": "Udzima wa Komori"
+},
+{
+"a": "Q970",
+"n": "Union des Comores"
+},
+{
+"a": "Q970",
+"n": "Union of the Comoros"
+},
+{
+"a": "Q970",
+"n": "al-Ittiḥād al-Qumurī"
+},
+{
+"a": "Q970",
+"n": "km"
+},
+{
+"a": "Q970",
+"n": "ouvoimoja wakomori"
+},
+{
+"a": "Q970",
+"n": "the Comoros"
+},
+{
+"a": "Q971",
+"n": "Congo (Brazzaville)"
+},
+{
+"a": "Q971",
+"n": "Congo Republic"
+},
+{
+"a": "Q971",
+"n": "Rep. Congo"
+},
+{
+"a": "Q971",
+"n": "Republic of Congo"
+},
+{
+"a": "Q971",
+"n": "Republique du Congo"
+},
+{
+"a": "Q971",
+"n": "République du Congo"
+},
+{
+"a": "Q971",
+"n": "cg"
+},
+{
+"a": "Q974",
+"n": "COD"
+},
+{
+"a": "Q974",
+"n": "Congo (Kinshasa)"
+},
+{
+"a": "Q974",
+"n": "D.R.C."
+},
+{
+"a": "Q974",
+"n": "DR Congo"
+},
+{
+"a": "Q974",
+"n": "DRC"
+},
+{
+"a": "Q974",
+"n": "Dem. Rep. Congo"
+},
+{
+"a": "Q974",
+"n": "Dem. Republic of Congo"
+},
+{
+"a": "Q974",
+"n": "Dem. Republic of the Congo"
+},
+{
+"a": "Q974",
+"n": "Democratic Republic of Congo"
+},
+{
+"a": "Q974",
+"n": "cd"
+},
+{
+"a": "Q977",
+"n": "Gabuuti"
+},
+{
+"a": "Q977",
+"n": "Jabuuti"
+},
+{
+"a": "Q977",
+"n": "Jībūtī"
+},
+{
+"a": "Q977",
+"n": "Republic of Djibouti"
+},
+{
+"a": "Q977",
+"n": "dj"
+},
+{
+"a": "Q983",
+"n": "GEQ"
+},
+{
+"a": "Q983",
+"n": "Republic of Equatorial Guinea"
+},
+{
+"a": "Q983",
+"n": "gq"
+},
+{
+"a": "Q986",
+"n": "Ertrā"
+},
+{
+"a": "Q986",
+"n": "Iritriyā"
+},
+{
+"a": "Q986",
+"n": "State of Eritrea"
+},
+{
+"a": "Q986",
+"n": "er"
+}
+],
+"people": [
+{
+"a": "Q1000",
+"n": "Gabonese"
+},
+{
+"a": "Q1005",
+"n": "Gambian"
+},
+{
+"a": "Q1006",
+"n": "Guinean"
+},
+{
+"a": "Q1007",
+"n": "Bissau-Guinean"
+},
+{
+"a": "Q1007",
+"n": "Guinea-Bissauan"
+},
+{
+"a": "Q1008",
+"n": "Ivoirian"
+},
+{
+"a": "Q1008",
+"n": "Ivorian"
+},
+{
+"a": "Q1009",
+"n": "Cameroonian"
+},
+{
+"a": "Q1011",
+"n": "Cabo Verdean"
+},
+{
+"a": "Q1011",
+"n": "Cape Verdean"
+},
+{
+"a": "Q1013",
+"n": "Basotho"
+},
+{
+"a": "Q1013",
+"n": "Mosotho"
+},
+{
+"a": "Q1014",
+"n": "Liberian"
+},
+{
+"a": "Q1016",
+"n": "Libyan"
+},
+{
+"a": "Q1019",
+"n": "Malagasy"
+},
+{
+"a": "Q1020",
+"n": "Malawian"
+},
+{
+"a": "Q1025",
+"n": "Mauritanian"
+},
+{
+"a": "Q1027",
+"n": "Mauritian"
+},
+{
+"a": "Q1028",
+"n": "Moroccan"
+},
+{
+"a": "Q1029",
+"n": "Mozambican"
+},
+{
+"a": "Q1030",
+"n": "Namibian"
+},
+{
+"a": "Q1032",
+"n": "Nigerien"
+},
+{
+"a": "Q1033",
+"n": "Nigerian"
+},
+{
+"a": "Q1033",
+"n": "Nigerians"
+},
+{
+"a": "Q1036",
+"n": "Ugandan"
+},
+{
+"a": "Q1037",
+"n": "Rwandan"
+},
+{
+"a": "Q1037",
+"n": "Rwandese"
+},
+{
+"a": "Q1039",
+"n": "Santomean"
+},
+{
+"a": "Q1039",
+"n": "Sao Tomean"
+},
+{
+"a": "Q1039",
+"n": "Sao Tomeans"
+},
+{
+"a": "Q1039",
+"n": "São Toméan"
+},
+{
+"a": "Q1039",
+"n": "São Toméans"
+},
+{
+"a": "Q1041",
+"n": "Senegalese"
+},
+{
+"a": "Q1042",
+"n": "Seychellois"
+},
+{
+"a": "Q1042",
+"n": "Seychelloise"
+},
+{
+"a": "Q1044",
+"n": "Sierra Leonean"
+},
+{
+"a": "Q1045",
+"n": "Somali"
+},
+{
+"a": "Q1045",
+"n": "Somalian"
+},
+{
+"a": "Q1049",
+"n": "Sudanese"
+},
+{
+"a": "Q1050",
+"n": "Swazi"
+},
+{
+"a": "Q1050",
+"n": "Swazis"
+},
+{
+"a": "Q1050",
+"n": "emaSwati"
+},
+{
+"a": "Q1050",
+"n": "liSwati"
+},
+{
+"a": "Q114",
+"n": "Kenyan"
+},
+{
+"a": "Q115",
+"n": "Ethiopian"
+},
+{
+"a": "Q117",
+"n": "Ghanaian"
+},
+{
+"a": "Q1183",
+"n": "Puerto Rican"
+},
+{
+"a": "Q1246",
+"n": "Kosovan"
+},
+{
+"a": "Q1246",
+"n": "Kosovar"
+},
+{
+"a": "Q126125",
+"n": "Saint-Martinois"
+},
+{
+"a": "Q129003",
+"n": "French"
+},
+{
+"a": "Q131198",
+"n": "Heard and McDonald Islander"
+},
+{
+"a": "Q13353",
+"n": "Montserratian"
+},
+{
+"a": "Q142",
+"n": "French"
+},
+{
+"a": "Q145",
+"n": "British"
+},
+{
+"a": "Q145",
+"n": "Briton"
+},
+{
+"a": "Q148",
+"n": "Chinese"
+},
+{
+"a": "Q155",
+"n": "Brazilian"
+},
+{
+"a": "Q155",
+"n": "Brazilians"
+},
+{
+"a": "Q159",
+"n": "Russian"
+},
+{
+"a": "Q16",
+"n": "Canadian"
+},
+{
+"a": "Q16",
+"n": "Canadians"
+},
+{
+"a": "Q16635",
+"n": "Guamanian"
+},
+{
+"a": "Q16635",
+"n": "Guamanians"
+},
+{
+"a": "Q16641",
+"n": "American Samoan"
+},
+{
+"a": "Q16644",
+"n": "Chamorro"
+},
+{
+"a": "Q16644",
+"n": "Chamorros"
+},
+{
+"a": "Q16644",
+"n": "Northern Mariana Islander"
+},
+{
+"a": "Q16644",
+"n": "Northern Mariana Islanders"
+},
+{
+"a": "Q16644",
+"n": "Northern Marianan"
+},
+{
+"a": "Q16644",
+"n": "Northern Marianans"
+},
+{
+"a": "Q17",
+"n": "Japanese"
+},
+{
+"a": "Q18221",
+"n": "Turks and Caicos Islander"
+},
+{
+"a": "Q183",
+"n": "German"
+},
+{
+"a": "Q184",
+"n": "Belarusian"
+},
+{
+"a": "Q191",
+"n": "Estonian"
+},
+{
+"a": "Q20",
+"n": "Norwegian"
+},
+{
+"a": "Q21",
+"n": "English"
+},
+{
+"a": "Q211",
+"n": "Latvian"
+},
+{
+"a": "Q211",
+"n": "Latvians"
+},
+{
+"a": "Q21203",
+"n": "Aruban"
+},
+{
+"a": "Q213",
+"n": "Czech"
+},
+{
+"a": "Q214",
+"n": "Slovak"
+},
+{
+"a": "Q215",
+"n": "Slovene"
+},
+{
+"a": "Q215",
+"n": "Slovenian"
+},
+{
+"a": "Q217",
+"n": "Moldavian"
+},
+{
+"a": "Q217",
+"n": "Moldovan"
+},
+{
+"a": "Q218",
+"n": "Romanian"
+},
+{
+"a": "Q219",
+"n": "Bulgarian"
+},
+{
+"a": "Q219060",
+"n": "Palestinian"
+},
+{
+"a": "Q22",
+"n": "Scottish"
+},
+{
+"a": "Q221",
+"n": "Macedonian"
+},
+{
+"a": "Q222",
+"n": "Albanian"
+},
+{
+"a": "Q222",
+"n": "Albanians"
+},
+{
+"a": "Q223",
+"n": "Greenlandic"
+},
+{
+"a": "Q224",
+"n": "Croatian"
+},
+{
+"a": "Q225",
+"n": "Bosnian"
+},
+{
+"a": "Q225",
+"n": "Herzegovinian"
+},
+{
+"a": "Q227",
+"n": "Azerbaijani"
+},
+{
+"a": "Q227",
+"n": "Azerbaijanis"
+},
+{
+"a": "Q227",
+"n": "Azeri"
+},
+{
+"a": "Q227",
+"n": "Azeris"
+},
+{
+"a": "Q228",
+"n": "Andorran"
+},
+{
+"a": "Q229",
+"n": "Cypriot"
+},
+{
+"a": "Q230",
+"n": "Georgian"
+},
+{
+"a": "Q232",
+"n": "Kazakh"
+},
+{
+"a": "Q232",
+"n": "Kazakhstani"
+},
+{
+"a": "Q233",
+"n": "Maltese"
+},
+{
+"a": "Q235",
+"n": "Monacan"
+},
+{
+"a": "Q235",
+"n": "Monegasque"
+},
+{
+"a": "Q235",
+"n": "Monégasque"
+},
+{
+"a": "Q236",
+"n": "Montenegrin"
+},
+{
+"a": "Q23635",
+"n": "Bermudan"
+},
+{
+"a": "Q23635",
+"n": "Bermudian"
+},
+{
+"a": "Q23681",
+"n": "Turkish Cypriot"
+},
+{
+"a": "Q237",
+"n": "Vatican"
+},
+{
+"a": "Q238",
+"n": "Sammarinese"
+},
+{
+"a": "Q241",
+"n": "Cuban"
+},
+{
+"a": "Q242",
+"n": "Belizean"
+},
+{
+"a": "Q244",
+"n": "Barbadian"
+},
+{
+"a": "Q252",
+"n": "Indonesian"
+},
+{
+"a": "Q25228",
+"n": "Anguillan"
+},
+{
+"a": "Q25279",
+"n": "Curaçaoan"
+},
+{
+"a": "Q258",
+"n": "South African"
+},
+{
+"a": "Q26",
+"n": "Northern Irish"
+},
+{
+"a": "Q262",
+"n": "Algerian"
+},
+{
+"a": "Q26273",
+"n": "St. Maartener"
+},
+{
+"a": "Q265",
+"n": "Uzbek"
+},
+{
+"a": "Q265",
+"n": "Uzbekistani"
+},
+{
+"a": "Q26988",
+"n": "Cook Islander"
+},
+{
+"a": "Q27",
+"n": "Irish"
+},
+{
+"a": "Q28",
+"n": "Hungarian"
+},
+{
+"a": "Q29",
+"n": "Spaniard"
+},
+{
+"a": "Q29",
+"n": "Spanish"
+},
+{
+"a": "Q298",
+"n": "Chilean"
+},
+{
+"a": "Q30",
+"n": "American"
+},
+{
+"a": "Q30",
+"n": "Americans"
+},
+{
+"a": "Q30971",
+"n": "French Polynesian"
+},
+{
+"a": "Q31",
+"n": "Belgian"
+},
+{
+"a": "Q31057",
+"n": "Norfolk Islander"
+},
+{
+"a": "Q31057",
+"n": "Norfolk Islanders"
+},
+{
+"a": "Q32",
+"n": "Luxembourgian"
+},
+{
+"a": "Q32",
+"n": "Luxembourgish"
+},
+{
+"a": "Q33",
+"n": "Finn"
+},
+{
+"a": "Q33",
+"n": "Finnish"
+},
+{
+"a": "Q334",
+"n": "Singaporean"
+},
+{
+"a": "Q33788",
+"n": "New Caledonian"
+},
+{
+"a": "Q33788",
+"n": "New Caledonians"
+},
+{
+"a": "Q34",
+"n": "Swedish"
+},
+{
+"a": "Q34020",
+"n": "Niuean"
+},
+{
+"a": "Q347",
+"n": "Liechtensteiner"
+},
+{
+"a": "Q34754",
+"n": "Somalilander"
+},
+{
+"a": "Q35",
+"n": "Dane"
+},
+{
+"a": "Q35",
+"n": "Danish"
+},
+{
+"a": "Q35086",
+"n": "South Georgian"
+},
+{
+"a": "Q35086",
+"n": "South Sandwich Islander"
+},
+{
+"a": "Q35555",
+"n": "Futunan"
+},
+{
+"a": "Q35555",
+"n": "Wallisian"
+},
+{
+"a": "Q35672",
+"n": "Pitcairn Islander"
+},
+{
+"a": "Q36",
+"n": "Polish"
+},
+{
+"a": "Q37",
+"n": "Lithuanian"
+},
+{
+"a": "Q38",
+"n": "Italian"
+},
+{
+"a": "Q39",
+"n": "Swiss"
+},
+{
+"a": "Q398",
+"n": "Bahraini"
+},
+{
+"a": "Q399",
+"n": "Armenian"
+},
+{
+"a": "Q40",
+"n": "Austrian"
+},
+{
+"a": "Q403",
+"n": "Serbian"
+},
+{
+"a": "Q408",
+"n": "Aussie"
+},
+{
+"a": "Q408",
+"n": "Aussies"
+},
+{
+"a": "Q408",
+"n": "Australian"
+},
+{
+"a": "Q408",
+"n": "Australians"
+},
+{
+"a": "Q41",
+"n": "Greek"
+},
+{
+"a": "Q414",
+"n": "Argentine"
+},
+{
+"a": "Q414",
+"n": "Argentinian"
+},
+{
+"a": "Q419",
+"n": "Peruvian"
+},
+{
+"a": "Q423",
+"n": "North Korean"
+},
+{
+"a": "Q424",
+"n": "Cambodian"
+},
+{
+"a": "Q43",
+"n": "Turkish"
+},
+{
+"a": "Q43448",
+"n": "British"
+},
+{
+"a": "Q45",
+"n": "Portuguese"
+},
+{
+"a": "Q51",
+"n": "Antarctican"
+},
+{
+"a": "Q55",
+"n": "Dutch"
+},
+{
+"a": "Q574",
+"n": "East Timorese"
+},
+{
+"a": "Q5785",
+"n": "Caymanian"
+},
+{
+"a": "Q657",
+"n": "Chadian"
+},
+{
+"a": "Q664",
+"n": "New Zealand"
+},
+{
+"a": "Q664",
+"n": "New Zealander"
+},
+{
+"a": "Q668",
+"n": "Indian"
+},
+{
+"a": "Q672",
+"n": "Tuvaluan"
+},
+{
+"a": "Q678",
+"n": "Tongan"
+},
+{
+"a": "Q683",
+"n": "Samoan"
+},
+{
+"a": "Q685",
+"n": "Solomon Islander"
+},
+{
+"a": "Q685",
+"n": "Solomon Islands"
+},
+{
+"a": "Q686",
+"n": "Ni-Vanuatu"
+},
+{
+"a": "Q686",
+"n": "Vanuatuan"
+},
+{
+"a": "Q686",
+"n": "Vanuatuans"
+},
+{
+"a": "Q691",
+"n": "Papua New Guinean"
+},
+{
+"a": "Q695",
+"n": "Palauan"
+},
+{
+"a": "Q697",
+"n": "Nauruan"
+},
+{
+"a": "Q702",
+"n": "Micronesian"
+},
+{
+"a": "Q709",
+"n": "Marshallese"
+},
+{
+"a": "Q710",
+"n": "I-Kiribati"
+},
+{
+"a": "Q711",
+"n": "Mongol"
+},
+{
+"a": "Q711",
+"n": "Mongolian"
+},
+{
+"a": "Q712",
+"n": "Fijian"
+},
+{
+"a": "Q717",
+"n": "Venezuelan"
+},
+{
+"a": "Q717",
+"n": "Venezuelans"
+},
+{
+"a": "Q730",
+"n": "Surinamese"
+},
+{
+"a": "Q733",
+"n": "Paraguayan"
+},
+{
+"a": "Q734",
+"n": "Guyanese"
+},
+{
+"a": "Q736",
+"n": "Ecuadoran"
+},
+{
+"a": "Q736",
+"n": "Ecuadorian"
+},
+{
+"a": "Q739",
+"n": "Colombian"
+},
+{
+"a": "Q750",
+"n": "Bolivian"
+},
+{
+"a": "Q754",
+"n": "Trinidadian"
+},
+{
+"a": "Q757",
+"n": "Saint Vincentian"
+},
+{
+"a": "Q757",
+"n": "Saint Vincentians"
+},
+{
+"a": "Q757",
+"n": "Vincentian"
+},
+{
+"a": "Q757",
+"n": "Vincentians"
+},
+{
+"a": "Q757",
+"n": "Vincy"
+},
+{
+"a": "Q760",
+"n": "Saint Lucian"
+},
+{
+"a": "Q763",
+"n": "Kittitian"
+},
+{
+"a": "Q763",
+"n": "Nevisian"
+},
+{
+"a": "Q766",
+"n": "Jamaican"
+},
+{
+"a": "Q769",
+"n": "Grenadian"
+},
+{
+"a": "Q77",
+"n": "Uruguayan"
+},
+{
+"a": "Q774",
+"n": "Guatemalan"
+},
+{
+"a": "Q778",
+"n": "Bahamian"
+},
+{
+"a": "Q781",
+"n": "Antigua and Barbuda"
+},
+{
+"a": "Q781",
+"n": "Antiguan"
+},
+{
+"a": "Q781",
+"n": "Barbudan"
+},
+{
+"a": "Q783",
+"n": "Honduran"
+},
+{
+"a": "Q784",
+"n": "Dominican"
+},
+{
+"a": "Q785",
+"n": "Islander"
+},
+{
+"a": "Q785",
+"n": "Jersey bean"
+},
+{
+"a": "Q785",
+"n": "Jerseyman"
+},
+{
+"a": "Q785",
+"n": "Jerseywoman"
+},
+{
+"a": "Q786",
+"n": "Dominican"
+},
+{
+"a": "Q79",
+"n": "Egyptian"
+},
+{
+"a": "Q790",
+"n": "Haitian"
+},
+{
+"a": "Q792",
+"n": "Salvadoran"
+},
+{
+"a": "Q794",
+"n": "Iranian"
+},
+{
+"a": "Q794",
+"n": "Persian"
+},
+{
+"a": "Q796",
+"n": "Iraqi"
+},
+{
+"a": "Q800",
+"n": "Costa Rican"
+},
+{
+"a": "Q800",
+"n": "Costa Ricans"
+},
+{
+"a": "Q801",
+"n": "Israeli"
+},
+{
+"a": "Q801",
+"n": "Israelis"
+},
+{
+"a": "Q804",
+"n": "Panamanian"
+},
+{
+"a": "Q805",
+"n": "Yemeni"
+},
+{
+"a": "Q810",
+"n": "Jordanian"
+},
+{
+"a": "Q811",
+"n": "Nicaraguan"
+},
+{
+"a": "Q813",
+"n": "Kyrgyz"
+},
+{
+"a": "Q813",
+"n": "Kyrgyzstani"
+},
+{
+"a": "Q817",
+"n": "Kuwaiti"
+},
+{
+"a": "Q819",
+"n": "Lao"
+},
+{
+"a": "Q819",
+"n": "Laos"
+},
+{
+"a": "Q819",
+"n": "Laotian"
+},
+{
+"a": "Q819",
+"n": "Laotians"
+},
+{
+"a": "Q822",
+"n": "Lebanese"
+},
+{
+"a": "Q826",
+"n": "Maldivian"
+},
+{
+"a": "Q833",
+"n": "Malaysian"
+},
+{
+"a": "Q836",
+"n": "Burmese"
+},
+{
+"a": "Q836",
+"n": "Myanma"
+},
+{
+"a": "Q837",
+"n": "Nepalese"
+},
+{
+"a": "Q837",
+"n": "Nepali"
+},
+{
+"a": "Q842",
+"n": "Omani"
+},
+{
+"a": "Q843",
+"n": "Pakistani"
+},
+{
+"a": "Q846",
+"n": "Qatari"
+},
+{
+"a": "Q854",
+"n": "Sri Lankan"
+},
+{
+"a": "Q858",
+"n": "Syrian"
+},
+{
+"a": "Q863",
+"n": "Tajikistani"
+},
+{
+"a": "Q8646",
+"n": "Hong Kong"
+},
+{
+"a": "Q8646",
+"n": "Hong Kong people"
+},
+{
+"a": "Q8646",
+"n": "Hongkonger"
+},
+{
+"a": "Q865",
+"n": "Taiwan"
+},
+{
+"a": "Q865",
+"n": "Taiwanese"
+},
+{
+"a": "Q865",
+"n": "taiwanese"
+},
+{
+"a": "Q869",
+"n": "Thai"
+},
+{
+"a": "Q874",
+"n": "Turkmen"
+},
+{
+"a": "Q874",
+"n": "Turkmenistani"
+},
+{
+"a": "Q878",
+"n": "Emirati"
+},
+{
+"a": "Q878",
+"n": "Emiri"
+},
+{
+"a": "Q878",
+"n": "Emirian"
+},
+{
+"a": "Q881",
+"n": "Vietnamese"
+},
+{
+"a": "Q884",
+"n": "South Korean"
+},
+{
+"a": "Q889",
+"n": "Afghan"
+},
+{
+"a": "Q902",
+"n": "Bangladeshi"
+},
+{
+"a": "Q912",
+"n": "Malian"
+},
+{
+"a": "Q916",
+"n": "Angolan"
+},
+{
+"a": "Q917",
+"n": "Bhutanese"
+},
+{
+"a": "Q924",
+"n": "Tanzanian"
+},
+{
+"a": "Q928",
+"n": "Filipina"
+},
+{
+"a": "Q928",
+"n": "Filipino"
+},
+{
+"a": "Q928",
+"n": "Philippine"
+},
+{
+"a": "Q929",
+"n": "Central African"
+},
+{
+"a": "Q945",
+"n": "Togolese"
+},
+{
+"a": "Q948",
+"n": "Tunisian"
+},
+{
+"a": "Q953",
+"n": "Zambian"
+},
+{
+"a": "Q953",
+"n": "Zambians"
+},
+{
+"a": "Q954",
+"n": "Zimbabwean"
+},
+{
+"a": "Q954",
+"n": "Zimbabweans"
+},
+{
+"a": "Q958",
+"n": "South Sudanese"
+},
+{
+"a": "Q96",
+"n": "Mexican"
+},
+{
+"a": "Q96",
+"n": "Mexicans"
+},
+{
+"a": "Q962",
+"n": "Beninese"
+},
+{
+"a": "Q963",
+"n": "Batswana"
+},
+{
+"a": "Q963",
+"n": "Botswanan"
+},
+{
+"a": "Q963",
+"n": "Botswanans"
+},
+{
+"a": "Q963",
+"n": "Motswana"
+},
+{
+"a": "Q965",
+"n": "Burkinabe"
+},
+{
+"a": "Q965",
+"n": "Burkinabè"
+},
+{
+"a": "Q965",
+"n": "Burkinabé"
+},
+{
+"a": "Q967",
+"n": "Burundian"
+},
+{
+"a": "Q9676",
+"n": "Manx"
+},
+{
+"a": "Q970",
+"n": "Comoran"
+},
+{
+"a": "Q970",
+"n": "Comorans"
+},
+{
+"a": "Q970",
+"n": "Comorian"
+},
+{
+"a": "Q970",
+"n": "Comorians"
+},
+{
+"a": "Q971",
+"n": "Congolese"
+},
+{
+"a": "Q974",
+"n": "Congolese"
+},
+{
+"a": "Q977",
+"n": "Djiboutian"
+},
+{
+"a": "Q983",
+"n": "Equatoguinean"
+},
+{
+"a": "Q983",
+"n": "Equatorial Guinean"
+},
+{
+"a": "Q986",
+"n": "Eritrean"
+}
+],
+"regions": [
+{
+"c": "035",
+"a": "Q11708"
+},
+{
+"c": "002",
+"a": "Q15"
+},
+{
+"c": "005",
+"a": "Q18"
+},
+{
+"c": "021",
+"a": "Q2017699"
+},
+{
+"c": "030",
+"a": "Q27231"
+},
+{
+"c": "143",
+"a": "Q27275"
+},
+{
+"c": "145",
+"a": "Q27293"
+},
+{
+"c": "015",
+"a": "Q27381"
+},
+{
+"c": "018",
+"a": "Q27394"
+},
+{
+"c": "014",
+"a": "Q27407"
+},
+{
+"c": "017",
+"a": "Q27433"
+},
+{
+"c": "039",
+"a": "Q27449"
+},
+{
+"c": "151",
+"a": "Q27468"
+},
+{
+"c": "154",
+"a": "Q27479"
+},
+{
+"c": "155",
+"a": "Q27496"
+},
+{
+"c": "013",
+"a": "Q27611"
+},
+{
+"c": "057",
+"a": "Q3359409"
+},
+{
+"c": "061",
+"a": "Q35942"
+},
+{
+"c": "054",
+"a": "Q37394"
+},
+{
+"c": "011",
+"a": "Q4412"
+},
+{
+"c": "053",
+"a": "Q45256"
+},
+{
+"c": "150",
+"a": "Q46"
+},
+{
+"c": "142",
+"a": "Q48"
+},
+{
+"c": "009",
+"a": "Q55643"
+},
+{
+"c": "029",
+"a": "Q664609"
+},
+{
+"c": "034",
+"a": "Q771405"
+},
+{
+"c": "019",
+"a": "Q828"
+}
+]
+}

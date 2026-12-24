@@ -7,8 +7,11 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 **How to structure country data for flags and maps** (branch `claude/project-thread-3cb73d`). Jonathan asked for a way
 to hold country data in taxonomies, first for Etch to draw flags and maps against, with relations and alternative names.
 
-- **new** `design/places.md`: a proposal; nothing is built. A `data/places/` dataset keyed by Wikidata id, what each
-  source is used for, and three choices to confirm.
+- **new** `design/places.md` (and J41-J43 in `design/decisions.md`): adopted the same day ("Agreed to all"). Etch is
+  adding flags, so none are held here.
+- **new** `data/places/` (tables, overrides, Wikidata snapshot, README), `tools/build_places.py`,
+  `tools/check_places.py`, `tools/test_places.py`; `.github/workflows/checks.yml` runs them; `README.md` points to them.
+- `sources/wikidata/README.md`: the queries used for places.
 - **new** `sources/natural-earth/`, `sources/cldr/`, `sources/country-flags/`, `sources/flag-icons/`,
   `sources/mledoze-countries/`, and a "Country data" section in `sources.md`. No copies stored.
 - Not checked: CIA World Factbook, GeoNames, ISO 3166 itself and Wikimedia Commons directly.

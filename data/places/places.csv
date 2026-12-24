@@ -1,0 +1,520 @@
+id,type,iso2,iso3,status,ne_ids
+Q15,continent,,,none,
+Q16,sovereign state,CA,CAN,un member,CAN
+Q17,sovereign state,JP,JPN,un member,JPN
+Q18,continent,,,none,
+Q20,sovereign state,NO,NOR,un member,NOR
+Q21,constituent country,,,none,ENG
+Q22,constituent country,,,none,SCT
+Q25,constituent country,,,none,WLS
+Q26,constituent country,,,none,NIR
+Q27,sovereign state,IE,IRL,un member,IRL
+Q28,sovereign state,HU,HUN,un member,HUN
+Q29,sovereign state,ES,ESP,un member,ESP
+Q30,sovereign state,US,USA,un member,USA
+Q31,sovereign state,BE,BEL,un member,BEL
+Q32,sovereign state,LU,LUX,un member,LUX
+Q33,sovereign state,FI,FIN,un member,FIN
+Q34,sovereign state,SE,SWE,un member,SWE
+Q35,sovereign state,DK,DNK,un member,DNK
+Q36,sovereign state,PL,POL,un member,POL
+Q37,sovereign state,LT,LTU,un member,LTU
+Q38,sovereign state,IT,ITA,un member,ITA
+Q39,sovereign state,CH,CHE,un member,CHE
+Q40,sovereign state,AT,AUT,un member,AUT
+Q41,sovereign state,GR,GRC,un member,GRC
+Q43,sovereign state,TR,TUR,un member,TUR
+Q45,sovereign state,PT,PRT,un member,PRT
+Q46,continent,,,none,
+Q48,continent,,,none,
+Q49,continent,,,none,
+Q51,continent,,,none,
+Q55,sovereign state,NL,NLD,un member,NLD
+Q61,city,,,none,
+Q64,city,,,none,
+Q70,city,,,none,
+Q77,sovereign state,UY,URY,un member,URY
+Q79,sovereign state,EG,EGY,un member,EGY
+Q84,city,,,none,
+Q85,city,,,none,
+Q90,city,,,none,
+Q96,sovereign state,MX,MEX,un member,MEX
+Q114,sovereign state,KE,KEN,un member,KEN
+Q115,sovereign state,ET,ETH,un member,ETH
+Q117,sovereign state,GH,GHA,un member,GHA
+Q142,sovereign state,FR,FRA,un member,FRA
+Q145,sovereign state,GB,GBR,un member,GBR
+Q148,sovereign state,CN,CHN,un member,CHN
+Q155,sovereign state,BR,BRA,un member,BRA
+Q159,sovereign state,RU,RUS,un member,RUS
+Q183,sovereign state,DE,DEU,un member,DEU
+Q184,sovereign state,BY,BLR,un member,BLR
+Q189,sovereign state,IS,ISL,un member,ISL
+Q191,sovereign state,EE,EST,un member,EST
+Q211,sovereign state,LV,LVA,un member,LVA
+Q212,sovereign state,UA,UKR,un member,UKR
+Q213,sovereign state,CZ,CZE,un member,CZE
+Q214,sovereign state,SK,SVK,un member,SVK
+Q215,sovereign state,SI,SVN,un member,SVN
+Q216,city,,,none,
+Q217,sovereign state,MD,MDA,un member,MDA
+Q218,sovereign state,RO,ROU,un member,ROU
+Q219,sovereign state,BG,BGR,un member,BGR
+Q220,city,,,none,
+Q221,sovereign state,MK,MKD,un member,MKD
+Q222,sovereign state,AL,ALB,un member,ALB
+Q223,dependency,GL,GRL,none,GRL
+Q224,sovereign state,HR,HRV,un member,HRV
+Q225,sovereign state,BA,BIH,un member,BIH
+Q226,city,,,none,
+Q227,sovereign state,AZ,AZE,un member,AZE
+Q228,sovereign state,AD,AND,un member,AND
+Q229,sovereign state,CY,CYP,un member,CYP
+Q230,sovereign state,GE,GEO,un member,GEO
+Q232,sovereign state,KZ,KAZ,un member,KAZ
+Q233,sovereign state,MT,MLT,un member,MLT
+Q235,sovereign state,MC,MCO,un member,MCO
+Q236,sovereign state,ME,MNE,un member,MNE
+Q237,sovereign state,VA,VAT,un observer,VAT
+Q238,sovereign state,SM,SMR,un member,SMR
+Q239,city,,,none,
+Q241,sovereign state,CU,CUB,un member,CUB
+Q242,sovereign state,BZ,BLZ,un member,BLZ
+Q244,sovereign state,BB,BRB,un member,BRB
+Q252,sovereign state,ID,IDN,un member,IDN
+Q258,sovereign state,ZA,ZAF,un member,ZAF
+Q262,sovereign state,DZ,DZA,un member,DZA
+Q265,sovereign state,UZ,UZB,un member,UZB
+Q269,city,,,none,
+Q270,city,,,none,
+Q298,sovereign state,CL,CHL,un member,CHL
+Q334,sovereign state,SG,SGP,un member,SGP
+Q347,sovereign state,LI,LIE,un member,LIE
+Q384,city,,,none,
+Q398,sovereign state,BH,BHR,un member,BHR
+Q399,sovereign state,AM,ARM,un member,ARM
+Q403,sovereign state,RS,SRB,un member,SRB
+Q408,sovereign state,AU,AUS,un member,AUS
+Q414,sovereign state,AR,ARG,un member,ARG
+Q419,sovereign state,PE,PER,un member,PER
+Q423,sovereign state,KP,PRK,un member,PRK
+Q424,sovereign state,KH,KHM,un member,KHM
+Q437,city,,,none,
+Q472,city,,,none,
+Q574,sovereign state,TL,TLS,un member,TLS
+Q585,city,,,none,
+Q597,city,,,none,
+Q649,city,,,none,
+Q657,sovereign state,TD,TCD,un member,TCD
+Q664,sovereign state,NZ,NZL,un member,NZL
+Q668,sovereign state,IN,IND,un member,IND
+Q672,sovereign state,TV,TUV,un member,TUV
+Q678,sovereign state,TO,TON,un member,TON
+Q683,sovereign state,WS,WSM,un member,WSM
+Q685,sovereign state,SB,SLB,un member,SLB
+Q686,sovereign state,VU,VUT,un member,VUT
+Q691,sovereign state,PG,PNG,un member,PNG
+Q695,sovereign state,PW,PLW,un member,PLW
+Q697,sovereign state,NR,NRU,un member,NRU
+Q702,sovereign state,FM,FSM,un member,FSM
+Q709,sovereign state,MH,MHL,un member,MHL
+Q710,sovereign state,KI,KIR,un member,KIR
+Q711,sovereign state,MN,MNG,un member,MNG
+Q712,sovereign state,FJ,FJI,un member,FJI
+Q717,sovereign state,VE,VEN,un member,VEN
+Q727,city,,,none,
+Q730,sovereign state,SR,SUR,un member,SUR
+Q733,sovereign state,PY,PRY,un member,PRY
+Q734,sovereign state,GY,GUY,un member,GUY
+Q736,sovereign state,EC,ECU,un member,ECU
+Q739,sovereign state,CO,COL,un member,COL
+Q750,sovereign state,BO,BOL,un member,BOL
+Q754,sovereign state,TT,TTO,un member,TTO
+Q757,sovereign state,VC,VCT,un member,VCT
+Q760,sovereign state,LC,LCA,un member,LCA
+Q763,sovereign state,KN,KNA,un member,KNA
+Q766,sovereign state,JM,JAM,un member,JAM
+Q769,sovereign state,GD,GRD,un member,GRD
+Q774,sovereign state,GT,GTM,un member,GTM
+Q778,sovereign state,BS,BHS,un member,BHS
+Q781,sovereign state,AG,ATG,un member,ATG
+Q783,sovereign state,HN,HND,un member,HND
+Q784,sovereign state,DM,DMA,un member,DMA
+Q785,dependency,JE,JEY,none,JEY
+Q786,sovereign state,DO,DOM,un member,DOM
+Q790,sovereign state,HT,HTI,un member,HTI
+Q792,sovereign state,SV,SLV,un member,SLV
+Q794,sovereign state,IR,IRN,un member,IRN
+Q796,sovereign state,IQ,IRQ,un member,IRQ
+Q800,sovereign state,CR,CRI,un member,CRI
+Q801,sovereign state,IL,ISR,un member,ISR
+Q804,sovereign state,PA,PAN,un member,PAN
+Q805,sovereign state,YE,YEM,un member,YEM
+Q810,sovereign state,JO,JOR,un member,JOR
+Q811,sovereign state,NI,NIC,un member,NIC
+Q813,sovereign state,KG,KGZ,un member,KGZ
+Q817,sovereign state,KW,KWT,un member,KWT
+Q819,sovereign state,LA,LAO,un member,LAO
+Q822,sovereign state,LB,LBN,un member,LBN
+Q826,sovereign state,MV,MDV,un member,MDV
+Q828,region,,,none,
+Q833,sovereign state,MY,MYS,un member,MYS
+Q836,sovereign state,MM,MMR,un member,MMR
+Q837,sovereign state,NP,NPL,un member,NPL
+Q842,sovereign state,OM,OMN,un member,OMN
+Q843,sovereign state,PK,PAK,un member,PAK
+Q846,sovereign state,QA,QAT,un member,QAT
+Q851,sovereign state,SA,SAU,un member,SAU
+Q854,sovereign state,LK,LKA,un member,LKA
+Q858,sovereign state,SY,SYR,un member,SYR
+Q863,sovereign state,TJ,TJK,un member,TJK
+Q865,disputed,TW,TWN,partly recognised,TWN
+Q869,sovereign state,TH,THA,un member,THA
+Q874,sovereign state,TM,TKM,un member,TKM
+Q878,sovereign state,AE,ARE,un member,ARE
+Q881,sovereign state,VN,VNM,un member,VNM
+Q884,sovereign state,KR,KOR,un member,KOR
+Q889,sovereign state,AF,AFG,un member,AFG
+Q902,sovereign state,BD,BGD,un member,BGD
+Q912,sovereign state,ML,MLI,un member,MLI
+Q916,sovereign state,AO,AGO,un member,AGO
+Q917,sovereign state,BT,BTN,un member,BTN
+Q921,sovereign state,BN,BRN,un member,BRN
+Q924,sovereign state,TZ,TZA,un member,TZA
+Q928,sovereign state,PH,PHL,un member,PHL
+Q929,sovereign state,CF,CAF,un member,CAF
+Q945,sovereign state,TG,TGO,un member,TGO
+Q948,sovereign state,TN,TUN,un member,TUN
+Q953,sovereign state,ZM,ZMB,un member,ZMB
+Q954,sovereign state,ZW,ZWE,un member,ZWE
+Q956,city,,,none,
+Q958,sovereign state,SS,SSD,un member,SDS
+Q962,sovereign state,BJ,BEN,un member,BEN
+Q963,sovereign state,BW,BWA,un member,BWA
+Q965,sovereign state,BF,BFA,un member,BFA
+Q967,sovereign state,BI,BDI,un member,BDI
+Q970,sovereign state,KM,COM,un member,COM
+Q971,sovereign state,CG,COG,un member,COG
+Q974,sovereign state,CD,COD,un member,COD
+Q977,sovereign state,DJ,DJI,un member,DJI
+Q983,sovereign state,GQ,GNQ,un member,GNQ
+Q986,sovereign state,ER,ERI,un member,ERI
+Q987,city,,,none,
+Q994,city,,,none,
+Q1000,sovereign state,GA,GAB,un member,GAB
+Q1005,sovereign state,GM,GMB,un member,GMB
+Q1006,sovereign state,GN,GIN,un member,GIN
+Q1007,sovereign state,GW,GNB,un member,GNB
+Q1008,sovereign state,CI,CIV,un member,CIV
+Q1009,sovereign state,CM,CMR,un member,CMR
+Q1011,sovereign state,CV,CPV,un member,CPV
+Q1013,sovereign state,LS,LSO,un member,LSO
+Q1014,sovereign state,LR,LBR,un member,LBR
+Q1016,sovereign state,LY,LBY,un member,LBY
+Q1019,sovereign state,MG,MDG,un member,MDG
+Q1020,sovereign state,MW,MWI,un member,MWI
+Q1025,sovereign state,MR,MRT,un member,MRT
+Q1027,sovereign state,MU,MUS,un member,MUS
+Q1028,sovereign state,MA,MAR,un member,MAR
+Q1029,sovereign state,MZ,MOZ,un member,MOZ
+Q1030,sovereign state,NA,NAM,un member,NAM
+Q1032,sovereign state,NE,NER,un member,NER
+Q1033,sovereign state,NG,NGA,un member,NGA
+Q1036,sovereign state,UG,UGA,un member,UGA
+Q1037,sovereign state,RW,RWA,un member,RWA
+Q1039,sovereign state,ST,STP,un member,STP
+Q1041,sovereign state,SN,SEN,un member,SEN
+Q1042,sovereign state,SC,SYC,un member,SYC
+Q1044,sovereign state,SL,SLE,un member,SLE
+Q1045,sovereign state,SO,SOM,un member,SOM
+Q1049,sovereign state,SD,SDN,un member,SDN
+Q1050,sovereign state,SZ,SWZ,un member,SWZ
+Q1085,city,,,none,
+Q1183,dependency,PR,PRI,none,PRI
+Q1218,city,,,none,
+Q1246,disputed,XK,XKK,partly recognised,KOS
+Q1335,city,,,none,
+Q1354,city,,,none,
+Q1362,city,,,none,
+Q1435,city,,,none,
+Q1461,city,,,none,
+Q1486,city,,,none,
+Q1489,city,,,none,
+Q1490,city,,,none,
+Q1491,city,,,none,
+Q1519,city,,,none,
+Q1520,city,,,none,
+Q1524,city,,,none,
+Q1530,city,,,none,
+Q1533,city,,,none,
+Q1555,city,,,none,
+Q1563,city,,,none,
+Q1741,city,,,none,
+Q1748,city,,,none,
+Q1754,city,,,none,
+Q1757,city,,,none,
+Q1761,city,,,none,
+Q1764,city,,,none,
+Q1770,city,,,none,
+Q1773,city,,,none,
+Q1780,city,,,none,
+Q1781,city,,,none,
+Q1842,city,,,none,
+Q1844,city,,,none,
+Q1848,city,,,none,
+Q1850,city,,,none,
+Q1858,city,,,none,
+Q1861,city,,,none,
+Q1863,city,,,none,
+Q1865,city,,,none,
+Q1867,city,,,none,
+Q1899,city,,,none,
+Q1930,city,,,none,
+Q1947,city,,,none,
+Q1953,city,,,none,
+Q1963,city,,,none,
+Q2280,city,,,none,
+Q2449,city,,,none,
+Q2467,city,,,none,
+Q2471,city,,,none,
+Q2807,city,,,none,
+Q2841,city,,,none,
+Q2844,city,,,none,
+Q2868,city,,,none,
+Q2887,city,,,none,
+Q2900,city,,,none,
+Q2907,city,,,none,
+Q2933,city,,,none,
+Q3001,city,,,none,
+Q3037,city,,,none,
+Q3043,city,,,none,
+Q3070,city,,,none,
+Q3110,city,,,none,
+Q3114,city,,,none,
+Q3238,city,,,none,
+Q3306,city,,,none,
+Q3551,city,,,none,
+Q3561,city,,,none,
+Q3572,city,,,none,
+Q3579,city,,,none,
+Q3604,city,,,none,
+Q3616,city,,,none,
+Q3624,city,,,none,
+Q3630,city,,,none,
+Q3640,city,,,none,
+Q3642,city,,,none,
+Q3659,city,,,none,
+Q3674,city,,,none,
+Q3688,city,,,none,
+Q3692,city,,,none,
+Q3703,city,,,none,
+Q3711,city,,,none,
+Q3718,city,,,none,
+Q3726,city,,,none,
+Q3733,city,,,none,
+Q3739,city,,,none,
+Q3748,city,,,none,
+Q3751,city,,,none,
+Q3761,city,,,none,
+Q3766,city,,,none,
+Q3768,city,,,none,
+Q3777,city,,,none,
+Q3780,city,,,none,
+Q3787,city,,,none,
+Q3792,city,,,none,
+Q3799,city,,,none,
+Q3805,city,,,none,
+Q3808,city,,,none,
+Q3820,city,,,none,
+Q3825,city,,,none,
+Q3826,city,,,none,
+Q3832,city,,,none,
+Q3838,city,,,none,
+Q3844,city,,,none,
+Q3856,city,,,none,
+Q3859,city,,,none,
+Q3861,city,,,none,
+Q3866,city,,,none,
+Q3870,city,,,none,
+Q3876,city,,,none,
+Q3881,city,,,none,
+Q3882,city,,,none,
+Q3889,city,,,none,
+Q3894,city,,,none,
+Q3897,city,,,none,
+Q3901,city,,,none,
+Q3904,city,,,none,
+Q3909,city,,,none,
+Q3915,city,,,none,
+Q3919,city,,,none,
+Q3921,city,,,none,
+Q3926,city,,,none,
+Q3929,city,,,none,
+Q3932,city,,,none,
+Q3935,city,,,none,
+Q3940,city,,,none,
+Q4412,region,,,none,
+Q4628,dependency,FO,FRO,none,FRO
+Q5465,city,,,none,
+Q5689,dependency,AX,ALA,none,ALD
+Q5785,dependency,KY,CYM,none,CYM
+Q5838,city,,,none,
+Q6250,disputed,EH,ESH,partly recognised,SAH
+Q8646,dependency,HK,HKG,none,HKG
+Q8684,city,,,none,
+Q9248,city,,,none,
+Q9270,city,,,none,
+Q9279,city,,,none,
+Q9310,city,,,none,
+Q9326,city,,,none,
+Q9347,city,,,none,
+Q9361,city,,,none,
+Q9365,city,,,none,
+Q9648,dependency,FK,FLK,none,FLK
+Q9676,dependency,IM,IMN,none,IMN
+Q9733,city,,,none,
+Q10686,city,,,none,
+Q10690,city,,,none,
+Q10704,city,,,none,
+Q10717,city,,,none,
+Q11194,city,,,none,
+Q11703,dependency,VI,VIR,none,VIR
+Q11708,region,,,none,
+Q12245,city,,,none,
+Q12919,city,,,none,
+Q13353,dependency,MS,MSR,none,MSR
+Q14773,dependency,MO,MAC,none,MAC
+Q16635,dependency,GU,GUM,none,GUM
+Q16641,dependency,AS,ASM,none,ASM
+Q16644,dependency,MP,MNP,none,MNP
+Q18221,dependency,TC,TCA,none,TCA
+Q18569,city,,,none,
+Q18808,city,,,none,
+Q19660,city,,,none,
+Q19689,city,,,none,
+Q21197,city,,,none,
+Q21203,dependency,AW,ABW,none,ABW
+Q23430,city,,,none,
+Q23436,city,,,none,
+Q23438,city,,,none,
+Q23564,city,,,none,
+Q23635,dependency,BM,BMU,none,BMU
+Q23661,city,,,none,
+Q23681,disputed,,,none,CYN
+Q23800,city,,,none,
+Q25228,dependency,AI,AIA,none,AIA
+Q25230,dependency,GG,GGY,none,GGY
+Q25270,city,,,none,
+Q25279,dependency,CW,CUW,none,CUW
+Q25305,dependency,VG,VGB,none,VGB
+Q25362,dependency,BL,BLM,none,BLM
+Q26273,dependency,SX,SXM,none,SXM
+Q26988,dependency,CK,COK,none,COK
+Q27231,region,,,none,
+Q27275,region,,,none,
+Q27293,region,,,none,
+Q27381,region,,,none,
+Q27394,region,,,none,
+Q27407,region,,,none,
+Q27433,region,,,none,
+Q27449,region,,,none,
+Q27468,region,,,none,
+Q27479,region,,,none,
+Q27496,region,,,none,
+Q27611,region,,,none,
+Q30958,city,,,none,
+Q30963,city,,,none,
+Q30966,city,,,none,
+Q30970,city,,,none,
+Q30971,dependency,PF,PYF,none,PYF
+Q30985,city,,,none,
+Q30988,city,,,none,
+Q30990,city,,,none,
+Q30994,city,,,none,
+Q31002,city,,,none,
+Q31006,city,,,none,
+Q31026,city,,,none,
+Q31057,dependency,NF,NFK,none,NFK
+Q33788,dependency,NC,NCL,none,NCL
+Q34020,dependency,NU,NIU,none,NIU
+Q34112,city,,,none,
+Q34126,city,,,none,
+Q34205,city,,,none,
+Q34261,city,,,none,
+Q34617,dependency,PM,SPM,none,SPM
+Q34692,city,,,none,
+Q34754,disputed,,,none,SOL
+Q34820,city,,,none,
+Q35086,dependency,GS,SGS,none,SGS
+Q35178,city,,,none,
+Q35381,city,,,none,
+Q35555,dependency,WF,WLF,none,WLF
+Q35672,dependency,PN,PCN,none,PCN
+Q35942,region,,,none,
+Q36168,city,,,none,
+Q36260,city,,,none,
+Q36262,city,,,none,
+Q36281,city,,,none,
+Q36526,city,,,none,
+Q37394,region,,,none,
+Q37400,city,,,none,
+Q37701,city,,,none,
+Q37806,city,,,none,
+Q38807,city,,,none,
+Q38834,city,,,none,
+Q39178,city,,,none,
+Q40921,city,,,none,
+Q41211,city,,,none,
+Q41295,city,,,none,
+Q41474,city,,,none,
+Q41547,city,,,none,
+Q41699,city,,,none,
+Q41963,city,,,none,
+Q42751,city,,,none,
+Q43448,disputed,IO,IOT,none,IOT
+Q43595,city,,,none,
+Q45256,region,,,none,
+Q48273,city,,,none,
+Q48329,city,,,none,
+Q51678,city,,,none,
+Q51681,city,,,none,
+Q55643,continent,,,none,
+Q101418,city,,,none,
+Q126125,dependency,MF,MAF,none,MAF
+Q129003,dependency,TF,ATF,none,ATF
+Q130800,city,,,none,
+Q131198,dependency,HM,HMD,none,HMD
+Q131233,city,,,none,
+Q131243,city,,,none,
+Q131694,city,,,none,
+Q132679,city,,,none,
+Q133888,dependency,,,none,ATC
+Q147738,city,,,none,
+Q158119,city,,,none,
+Q167551,city,,,none,
+Q168652,city,,,none,
+Q170482,city,,,none,
+Q172996,city,,,none,
+Q174262,city,,,none,
+Q179431,city,,,none,
+Q182378,city,,,none,
+Q184851,city,,,none,
+Q185672,city,,,none,
+Q185678,city,,,none,
+Q192184,dependency,SH,SHN,none,SHN
+Q200605,city,,,none,
+Q212938,city,,,none,
+Q219060,disputed,PS,PSE,un observer,PSX
+Q333946,disputed,,,none,KAS
+Q393878,city,,,none,
+Q515229,city,,,none,
+Q664609,region,,,none,
+Q771405,region,,,none,
+Q839559,city,,,none,
+Q1140136,city,,,none,
+Q2017699,region,,,none,
+Q2762100,city,,,none,
+Q3359409,region,,,none,
+Q4824275,dependency,,,none,IOA
+Q49755159,city,,,none,
+Q131546626,city,,,none,

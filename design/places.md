@@ -1,13 +1,14 @@
-# Country data for flags and maps
+# Country data for maps
 
-**In one line**: keep one small set of place tables here, keyed by Wikidata id, built by a script from public datasets
-with a short hand-written override file; Etch reads a pinned copy and keeps the drawing (outlines, flag files, looks).
+**In one line**: a small set of place tables lives here, keyed by Wikidata id, built by a script from public datasets
+with a short hand-written override file; Etch reads a pinned copy and keeps the drawing (outlines, flags, looks).
 
-**Status**: proposal, 2026-12-24. Nothing is built. Jonathan decides (J-numbers when adopted).
+**Status**: adopted 2026-12-24 (J41-J43); built in [`data/places/`](../data/places/README.md). Flags are Etch's work
+and are not held here.
 
 **In plain words**: an app needs to know that "Holland" means the Netherlands, that Wales is a country inside the United
-Kingdom, what each flag looks like and who borders whom. Experts already publish all of this. No one of them gets all of
-it right for us, so we take each thing from the source that does it best and write down only our own choices.
+Kingdom and who borders whom. Experts already publish all of this. No one of them gets all of it right for us, so we
+take each thing from the source that does it best and write down only our own choices.
 
 ## Not a glossary
 
@@ -21,7 +22,7 @@ Checked on 2026-12-24 by downloading and joining them.
 
 | Source | Licence | Take from it | What is wrong with it alone |
 |---|---|---|---|
-| [Wikidata](../sources/wikidata/) | CC0 | the id, capitals, flag-of links, aliases | 258 current ISO codes but 4 name two items (DK, NL, CY, EH); "borders" mixes sea and land |
+| [Wikidata](../sources/wikidata/) | CC0 (not checked on the site) | the id, capitals, aliases | 258 current ISO codes but 4 name two items (DK, NL, CY, EH); "borders" mixes sea and land |
 | [Natural Earth](../sources/natural-earth/) | public domain | outlines, ISO codes, a Wikidata id on each shape, names in other languages | 3 of 242 shapes have no ISO code and 3 share `AU`; last commit 2022-06-02 |
 | [CLDR](../sources/cldr/) 49 | Unicode | British and other names, short and variant names, UN M49 regions | labels written for menus ("Congo - Kinshasa", "Myanmar (Burma)", "St. Lucia") |
 | [country-flags](../sources/country-flags/) | public domain (its claim) | flags at their true proportions | 255 flags; last commit 2026-03-10 |
@@ -42,36 +43,40 @@ Checked on 2026-12-24 by downloading and joining them.
 | File | One row is | Columns |
 |---|---|---|
 | `places.csv` | a place | `id` (Wikidata), `type`, `iso2`, `iso3`, `status`, `ne_ids` |
-| `names.csv` | a name of a place | `id`, `lang`, `name`, `use` (preferred, official, short, alias, former, adjective, people), `source` |
+| `names.csv` | a name of a place | `id`, `lang`, `name`, `use` (preferred, official, short, alias, people), `source` |
 | `relations.csv` | a link | `from`, `relation`, `to`, `note`, `source` |
-| `flags.csv` | a flag | `id`, `set`, `file`, `aspect`, `source`, `commit` |
-| `overrides.csv` | a choice of ours | `id`, `field`, `value`, `reason` |
+| `overrides.csv` | a choice of ours | `table`, `action` (set, add, remove), `id`, `field`, `value`, `note`, `reason` |
+| `snapshot/wikidata.json` | what Wikidata answered, dated | capitals, aliases, demonyms, region ids |
 
 - **Id**: the Wikidata id, as J38 reuses outside identifiers. ISO codes are columns, not the key, because some places
-  have none and some share one. A former name is a name; a former country is its own place.
-- **`type`**: sovereign state, constituent country (England), dependency, disputed, continent, region. Seas and cities
-  join the same table when a map or question needs them.
-- **`status`**: UN member, UN observer, partly recognised, none. Apps filter on it instead of keeping their own lists.
-- **Relations**: `part of` (with the scheme in `note`: UN M49 or school continent, which differ for Russia),
-  `dependency of`, `land border`, `sea border`, `capital` (with its role in `note`). Land borders are worked out from
-  the outlines, then checked against Wikidata.
-- **Names**: the preferred name is the plain British one a child would hear ("Ivory Coast", not "Côte d'Ivoire" or a
-  menu label). Every other spelling is an alias that finds it.
-- **Outlines** stay in Etch, as now; `ne_ids` joins them. **Flag files** stay with Etch too: this repo records which
-  file at which commit. A model never draws either, which is already Etch's rule for coasts.
+  have none and some share one.
+- **`type`**: sovereign state, constituent country (England), dependency, disputed, continent, region, city (capitals).
+- **`status`**: un member, un observer, partly recognised, none. Apps filter on it instead of keeping their own lists.
+- **Relations**: `part of` (note: `school continent` or `un m49`, which differ for Russia), `dependency of`,
+  `land border` (worked out from the outlines), `capital` (with its role where there are several). Sea borders are left
+  out: Wikidata mixes them in with land ones and states neither which.
+- **Names**: the preferred name is the plain British one a child would hear ("Ivory Coast"). Every other spelling is an
+  alias that finds it. A preferred name is unique per language among countries and territories; a city or region may
+  share one (Luxembourg).
+- **Outlines** stay in Etch; `ne_ids` joins them. A model never draws a coast or a border.
 
 ## Who does what
 
-1. **Here**: `tools/build_places.py` reads pinned commits of the sources plus `overrides.csv` and writes the four
-   tables; a check fails on a duplicate preferred name, a dangling id, a one-way border or a UN member with no flag.
-2. **Etch**: its map build keeps Natural Earth's `WIKIDATAID`; its hand-written `COUNTRY_ALIASES`, `CITY_NAMES` and
-   `UK_NAMES` in `geo.py` are replaced by `names.csv`; flags are served as `flag:<preferred name>`.
+1. **Here**: `tools/build_places.py` reads pinned commits of Natural Earth and CLDR, the dated Wikidata snapshot
+   (Wikidata has no commits, so `--refresh` takes a new one) and `overrides.csv`, and writes the three tables.
+   `tools/check_places.py`, run in CI, fails on a missing or repeated preferred name, a dangling id, a one-way border,
+   or a UN member or observer with no outline, continent or capital (UK countries need only an outline).
+2. **Etch**: its map build keeps Natural Earth's ids; its hand-written `COUNTRY_ALIASES`, `CITY_NAMES` and `UK_NAMES`
+   in `geo.py` are replaced by `names.csv`. It is adding flags itself; to join them to these tables, key them on the
+   Wikidata id or ISO code and treat names only as lookups.
 3. **strata-taxonomy**: imports the same files later. Nothing here waits for it.
 
-## Choices to confirm
+## Choices made
 
-| Question | Proposed | Why |
-|---|---|---|
-| What counts as a country in a quiz? | UN members and the 2 observers; England, Scotland, Wales and Northern Ireland as countries of the UK | the usual school list; everything else stays findable |
-| Whose borders? | keep Etch's de facto ones and mark disputed places | what it draws today; Natural Earth also carries other viewpoints (`FCLASS_GB` and others) |
-| Which flags to draw against? | true proportions; 4:3 only for tiles | a child should learn the real shape |
+Jonathan agreed all three on 2026-12-24.
+
+| Question | Answer |
+|---|---|
+| What counts as a country in a quiz? | UN members and the 2 observers; England, Scotland, Wales and Northern Ireland as countries of the UK |
+| Whose borders? | Etch's de facto ones, with disputed places marked |
+| Which flags to draw against? | True proportions, 4:3 only for tiles (Etch's to apply) |
