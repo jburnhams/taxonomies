@@ -103,6 +103,8 @@ def main():
     words = ROOT / "domains" / "pictures" / "wordlists"
     used = {r["name"] for r in pictures} | {r["word"] for r in rows(words / "key-concepts.csv")}
     used |= {r["word"] for r in rows(lists / "picture-words.csv")}
+    ids = collections.Counter(r["id"] for r in rows(lists / "picture-words.csv"))
+    bad += [f"picture word id {i}: used {n} times" for i, n in ids.items() if n > 1]
     bad += check_american_words(rows(words / "american-words.csv"), used)
     bad += check_key_concepts(rows(ROOT / "domains" / "pictures" / "wordlists" / "key-concepts.csv"), rows(data / "meanings" / "links.csv"))
     return bad
