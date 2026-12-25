@@ -51,7 +51,7 @@ Seeded 2026-12-20 from `jburnhams/flashtap` branch `claude/word-confusable` (`sr
 | `plural`, `article`, `colour`, `shape` | General linguistic or visual attributes (empty when inapplicable) |
 | `ipa`, `syllables` | General UK (RP/Southern Standard British) phonemic citation form in `/…/` and integer syllable count (cross-checked with `espeak-ng -v en-gb --ipa`; dictionary corrections applied for `scissors` `/ˈsɪzəz/`, `castle` `/ˈkɑːsəl/`, `basket` `/ˈbɑːskɪt/`, `sloth` `/sləʊθ/`, `sandwich` `/ˈsænwɪtʃ/`, `banana` `/bəˈnɑːnə/`, `handbag` `/ˈhændbæɡ/`, and `/ə/` before syllabic `l`; triphthongs counted as two syllables in `lion`, `flower`, `fire engine` and `orange diamond`; not yet teacher/phonetician-reviewed) |
 | `tier` | Coarse general familiarity tier (`0`-`3`; curriculum citations live in `learning-research`) |
-| `picture_ref` | Descriptive `domains/pictures/` concept name (never `noto:*` or `lucide:*`) |
+| `picture_ref` | Descriptive `domains/pictures/` concept name, from `concepts.csv` or `wordlists/key-concepts.csv` (never `noto:*` or `lucide:*`) |
 | `status` | `candidate`, `approved` or `deprecated` (seeded rows start `candidate` until reviewed; deprecate, never delete) |
 
 ### `domains/pictures/` reconciliation (192 of 192)

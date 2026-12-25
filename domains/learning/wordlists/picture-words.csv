@@ -101,7 +101,7 @@ coat,coat,,clothing-item,,,,,,,/kəʊt/,1,1,coat,candidate
 shoe,shoe,,clothing-item,,,shoes,,,,/ʃuː/,1,1,man’s shoe,candidate
 boot,boot,,clothing-item,,,,,,,/buːt/,1,2,woman’s boot,candidate
 scarf,scarf,,clothing-item,,,scarves,,,,/skɑːf/,1,2,scarf,candidate
-shorts,shorts,,clothing-item,,,shorts,some,,,/ʃɔːts/,1,2,shorts,candidate
+shorts,shorts,,clothing-item,trousers,stop at the knee,shorts,some,,,/ʃɔːts/,1,2,shorts,candidate
 dress,dress,,clothing-item,,,dresses,,,,/dres/,1,1,dress,candidate
 shirt,shirt,,clothing-item,,,shirts,,,,/ʃɜːt/,1,3,t-shirt,candidate
 bread,bread,,food,,,bread,some,,,/bred/,1,1,bread,candidate
@@ -185,7 +185,7 @@ train,train,,vehicle,,,,,,,/treɪn/,1,1,train,candidate
 truck,truck,,vehicle,,,,,,,/trʌk/,1,2,articulated lorry,candidate
 hamster,hamster,,animal,,,,,,,/ˈhæmstə/,2,2,hamster,candidate
 scooter,scooter,,vehicle,,,,,,,/ˈskuːtə/,2,2,kick scooter,candidate
-chipmunk,chipmunk,,animal,,,,,,,/ˈtʃɪpmʌŋk/,2,2,chipmunk,candidate
+chipmunk,chipmunk,,animal,squirrel,"small, with striped back",,,,,/ˈtʃɪpmʌŋk/,2,2,chipmunk,candidate
 shrimp,shrimp,,animal,,,,,,,/ʃrɪmp/,1,2,shrimp,candidate
 tractor,tractor,,vehicle,,,,,,,/ˈtræktə/,2,2,tractor,candidate
 handbag,handbag,,clothing-item,,,,,,,/ˈhændbæɡ/,2,2,handbag,candidate
@@ -224,20 +224,19 @@ fountain,fountain,,place,,,,,,,/ˈfaʊntɪn/,2,3,fountain,candidate
 wand,wand,,play-item,,,,,,,/wɒnd/,1,3,magic wand,candidate
 volcano,volcano,,nature-item,,,,,,,/vɒlˈkeɪnəʊ/,3,3,volcano,candidate
 brick,brick,,everyday-thing,,,,,,,/brɪk/,1,3,brick,candidate
-squirrel,squirrel,,animal,,,,,,,/ˈskwɪrəl/,2,3,squirrel,candidate
+squirrel,squirrel,,animal,chipmunk,"big bushy tail, no stripes",,,,,/ˈskwɪrəl/,2,3,squirrel,candidate
 goose,goose,,animal,,,geese,,,,/ɡuːs/,1,3,goose,candidate
 dinosaur,dinosaur,,animal,,,,,,,/ˈdaɪnəˌsɔː/,3,3,dinosaur,candidate
 bull,bull,,animal,,,,,,,/bʊl/,1,3,bull,candidate
 beetle,beetle,,animal,,,,,,,/ˈbiːtəl/,2,3,beetle,candidate
-jacket,jacket,,clothing-item,,,,,,,/ˈdʒækɪt/,2,3,jacket,candidate
-trousers,trousers,,clothing-item,,,trousers,some,,,/ˈtraʊzəz/,2,3,trousers,candidate
+trousers,trousers,,clothing-item,shorts,"long, to the ankles",trousers,some,,,/ˈtraʊzəz/,2,2,trousers,candidate
 skirt,skirt,,clothing-item,,,,,,,/skɜːt/,1,3,skirt,candidate
 helmet,helmet,,clothing-item,,,,,,,/ˈhelmɪt/,2,3,helmet,candidate
 jumper,jumper,,clothing-item,,,,,,,/ˈdʒʌmpə/,2,3,jumper,candidate
 necklace,necklace,,clothing-item,,,,,,,/ˈnekləs/,2,3,necklace,candidate
-table,table,,home-item,,,,,,,/ˈteɪbəl/,2,3,table,candidate
-knife,knife,,home-item,,,knives,,,,/naɪf/,1,3,knife,candidate
-lamp,lamp,,home-item,,,,,,,/læmp/,1,3,lamp,candidate
+table,table,,home-item,,,,,,,/ˈteɪbəl/,2,1,table,candidate
+knife,knife,,home-item,,,knives,,,,/naɪf/,1,2,knife,candidate
+lamp,lamp,,home-item,,,,,,,/læmp/,1,2,lamp,candidate
 kettle,kettle,,home-item,,,,,,,/ˈketəl/,2,3,kettle,candidate
 fridge,fridge,,home-item,,,,,,,/frɪdʒ/,1,3,fridge,candidate
 pan,pan,,home-item,,,,,,,/pæn/,1,3,pan,candidate
@@ -252,25 +251,25 @@ puzzle,puzzle,,play-item,,,,,,,/ˈpʌzəl/,2,3,puzzle,candidate
 piano,piano,,play-item,,,,,,,/piˈænəʊ/,3,3,piano,candidate
 doll,doll,,play-item,,,,,,,/dɒl/,1,3,doll,candidate
 medal,medal,,everyday-thing,,,,,,,/ˈmedəl/,2,3,medal,candidate
-bone,bone,,everyday-thing,,,,,,,/bəʊn/,1,3,bone,candidate
-baby,baby,,person,,,babies,,,,/ˈbeɪbi/,2,3,baby,candidate
+bone,bone,,everyday-thing,,,,,,,/bəʊn/,1,2,bone,candidate
+baby,baby,,person,,,babies,,,,/ˈbeɪbi/,2,1,baby,candidate
 king,king,,person,,,,,,,/kɪŋ/,1,3,king,candidate
-queen,queen,,person,princess,a grown woman who rules,,,,,/kwiːn/,1,3,queen,candidate
-doctor,doctor,,person,nurse,wears a stethoscope,,,,,/ˈdɒktə/,2,3,doctor,candidate
+queen,queen,,person,princess,a grown woman who rules,,,,,/kwiːn/,1,2,queen,candidate
+doctor,doctor,,person,nurse,wears a stethoscope,,,,,/ˈdɒktə/,2,2,doctor,candidate
 nurse,nurse,,person,doctor,wears a cap with a cross,,,,,/nɜːs/,1,3,nurse,candidate
 farmer,farmer,,person,,,,,,,/ˈfɑːmə/,2,3,farmer,candidate
 pirate,pirate,,person,,,,,,,/ˈpaɪrət/,2,3,pirate,candidate
 witch,witch,,person,,,witches,,,,/wɪtʃ/,1,3,witch,candidate
 princess,princess,,person,queen,a king or queen’s daughter,princesses,,,,/ˌprɪnˈses/,2,3,princess,candidate
-ghost,ghost,,person,,,,,,,/ɡəʊst/,1,3,ghost,candidate
-eye,eye,,body-part,,,,,,,/aɪ/,1,3,eye,candidate
-nose,nose,,body-part,,,,,,,/nəʊz/,1,3,nose,candidate
-ear,ear,,body-part,,,,,,,/ɪə/,1,3,ear,candidate
-foot,foot,,body-part,,,feet,,,,/fʊt/,1,3,foot,candidate
-leg,leg,,body-part,,,,,,,/leɡ/,1,3,leg,candidate
-tongue,tongue,,body-part,,,,,,,/tʌŋ/,1,3,tongue,candidate
-brain,brain,,body-part,,,,,,,/breɪn/,1,3,brain,candidate
+ghost,ghost,,person,,,,,,,/ɡəʊst/,1,2,ghost,candidate
+eye,eye,,body-part,,,,,,,/aɪ/,1,1,eye,candidate
+nose,nose,,body-part,,,,,,,/nəʊz/,1,1,nose,candidate
+ear,ear,,body-part,,,,,,,/ɪə/,1,1,ear,candidate
+foot,foot,,body-part,,,feet,,,,/fʊt/,1,1,foot,candidate
+leg,leg,,body-part,,,,,,,/leɡ/,1,1,leg,candidate
+tongue,tongue,,body-part,,,,,,,/tʌŋ/,1,2,tongue,candidate
+brain,brain,,body-part,,,,,,,/breɪn/,1,2,brain,candidate
 soup,soup,,food,,,,some,,,/suːp/,1,3,soup,candidate
 salad,salad,,food,,,,,,,/ˈsæləd/,2,3,salad,candidate
-chocolate,chocolate,,food,,,,some,,,/ˈtʃɒklət/,2,3,chocolate,candidate
-juice,juice,,food,,,,some,,,/dʒuːs/,1,3,juice,candidate
+chocolate,chocolate,,food,,,,some,,,/ˈtʃɒklət/,2,2,chocolate,candidate
+juice,juice,,food,,,,some,,,/dʒuːs/,1,2,juice,candidate

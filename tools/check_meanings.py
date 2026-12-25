@@ -63,6 +63,11 @@ def check_other_names(table, pictures):
     return bad
 
 
+def check_picture_refs(table, known):
+    """A picture word's picture is a concept the pictures domain names."""
+    return [f"picture word {r['id']}: there is no concept {r['picture_ref']!r}" for r in table if r["picture_ref"] not in known]
+
+
 def check_american_words(table, used):
     """American words that pictures or lists use, each with the British one. One nothing uses would never be shown."""
     bad = [f"american word {r['word']}: no picture or word list uses it" for r in table if r["word"] not in used]
@@ -105,6 +110,8 @@ def main():
     used |= {r["word"] for r in rows(lists / "picture-words.csv")}
     ids = collections.Counter(r["id"] for r in rows(lists / "picture-words.csv"))
     bad += [f"picture word id {i}: used {n} times" for i, n in ids.items() if n > 1]
+    known = {r[k] for r in pictures for k in ("name", "heading")} | {r["word"] for r in rows(words / "key-concepts.csv")}
+    bad += check_picture_refs(rows(lists / "picture-words.csv"), known)
     bad += check_american_words(rows(words / "american-words.csv"), used)
     bad += check_key_concepts(rows(ROOT / "domains" / "pictures" / "wordlists" / "key-concepts.csv"), rows(data / "meanings" / "links.csv"))
     return bad

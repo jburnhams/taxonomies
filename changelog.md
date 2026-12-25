@@ -2,11 +2,11 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
-## 2026-12-25 (50 more picture words)
+## 2026-12-25 (49 more picture words)
 
-**50 more picture words from the key concepts** (branch `claude/picture-words-batch2`). Nothing breaking.
+**49 more picture words from the key concepts** (branch `claude/picture-words-batch2`). Nothing breaking.
 
-- `domains/learning/wordlists/picture-words.csv`: 225 to 275 words, `candidate`, `tier` 3. `ipa` British, not teacher-checked. Words beside a listed kind or near-twin (bird, shark, pigeon, bag, hand, mouth) are left out. Flashtap draws these from strata-etch.
+- `domains/learning/wordlists/picture-words.csv`: 225 to 274 words, `candidate`, `tier` from the key concept's level. `ipa` British, not teacher-checked. Left out as too generic or near-twins of a listed word: bird, shark, pigeon, bag, hand, mouth, jacket (coat). Squirrel and chipmunk, and trousers and shorts, are marked confusable. Bone stays beside tooth: they look nothing alike. Flashtap draws these from strata-etch.
 
 ## 2026-12-25 (33 more picture words)
 

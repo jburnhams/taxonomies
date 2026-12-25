@@ -11,6 +11,10 @@ class Settle(unittest.TestCase):
         bad = c.check_american_words([good, good, {"word": "faucet", "british": "faucet"}], {"truck"})
         self.assertEqual(len(bad), 3)
 
+    def test_a_picture_word_names_a_concept(self):
+        rows = [{"id": "a", "picture_ref": "cow"}, {"id": "b", "picture_ref": "nothing"}]
+        self.assertEqual(c.check_picture_refs(rows, {"cow"}), ["picture word b: there is no concept 'nothing'"])
+
     def test_two_readers_who_agree_need_no_third(self):
         self.assertEqual(b.settle(["exact a b", "exact a b c", ""]), ("exact", "a", ["b"], "all"))
 
