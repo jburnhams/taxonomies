@@ -10,6 +10,7 @@ HERE = Path(__file__).parent
 FOLDER = HERE / (sys.argv[1] if len(sys.argv) > 1 else "answers")
 gone = (HERE / "dropped.txt").read_text().split() if (HERE / "dropped.txt").exists() else []
 KEY = {r["id"]: r["key"] for t in ("choose", "use") for r in csv.DictReader(open(HERE / f"{t}.csv"), delimiter="|") if r["id"] not in gone}
+TERMS = {r["key"] for r in csv.DictReader(open(HERE / "choose.csv"), delimiter="|")}  # every one of the 44 is a key
 A = defaultdict(dict)  # (version, case) -> {(reader, order): answer}
 for f in sorted(FOLDER.glob("*/*.csv")):
     task, version, order = f.stem.split("-")
@@ -18,7 +19,9 @@ for f in sorted(FOLDER.glob("*/*.csv")):
     if miss := [k for k in want if k not in got]:
         print(f"{f.parent.name}/{f.name}: {len(miss)} unanswered")
     for k in want:
-        A[version, k][f.parent.name, order] = got.get(k, "?")
+        a = got.get(k, "?")
+        # an id that an entry only mentions (`truncation`) is not on offer: it says that none of the 44 fits
+        A[version, k][f.parent.name, order] = "none" if task == "choose" and a not in TERMS and a != "?" else a
 readers = sorted({r for d in A.values() for r, _ in d})
 
 
@@ -41,6 +44,7 @@ def compare(f, v, cases):
 
 
 versions = [v for v in ("old", "new", "matched") if any(x == v for x, _ in A)]
+assert versions, "no answers found"
 sets = {"all": list(KEY), "choose": [k for k in KEY if k[0] == "a"], "use": [k for k in KEY if k[0] == "b"]}
 for name, f in (("mistakes", wrong), ("disagreements", split)):
     for s, cases in sets.items():

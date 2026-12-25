@@ -41,3 +41,12 @@ a different order each time. A reader sees one version only and nothing else.
   before any reader sees `new`.
 
 What it cannot show: whether categories help the reasoner find contradictions (they did: eight, on 2026-12-24), or help other people's tools.
+
+## Settled after the checks and the pilot, before any reader saw `new`
+
+- **Key**: the strong Gemini model (`gemini-4-hydrogen`) passed all 156 cases. OpenAI's (`gpt-6.1-sol`) passed 151 and called 5 sentences
+  arguable, so b05, b07, b57, b61 and b66 are dropped (`dropped.txt`). 151 cases are left.
+- **An id outside the 44 counts as `none`.** Entries mention other terms of the full glossary, and small readers answered with those
+  (`truncation` for a04, `escalation` for a61), which is the right idea in a word that was not on offer.
+- **Hard enough**: the three small models got 92% right with the old entries (85%, 93% and 98%), under the 95% limit but not by much, so a small effect could be missed.
+- The limits of the runs are in the run records: the OpenAI tool cannot be fully cut off from its own settings file.

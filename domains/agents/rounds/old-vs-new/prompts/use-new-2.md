@@ -1,8 +1,8 @@
-Below is a glossary, then 88 cases. Use only the glossary. Do not use any tool.
+Below is a glossary, then 83 cases. Use only the glossary. Do not use any tool.
 
 In each sentence one word is in bold. Answer `right` if the sentence uses it as this glossary means it, or `wrong` if what the sentence says could not be true of the thing the glossary defines, or is true of another term instead.
 
-Reply with CSV and nothing else: a header line `id,answer`, then one line per case, all 88 of them.
+Reply with CSV and nothing else: a header line `id,answer`, then one line per case, all 83 of them.
 
 # Glossary
 
@@ -416,91 +416,86 @@ Reply with CSV and nothing else: a header line `id,answer`, then one line per ca
 
 # Cases
 
-b81: The **tool** is a folder of advice that the agent reads if it fits the job.
-b69: Each project's owners write their own **system prompt** and commit it to their repository.
-b34: I changed the **permission mode**, so edits no longer wait for me.
-b14: **MCP** has gained a way to send views, though no program of ours has changed yet.
+b09: This **skill** went on for three minutes and then gave the model a JSON object.
 b65: The **steer** came from me: halfway through I typed "use Postgres".
-b23: The **trigger** stops a shell command just before it goes ahead.
-b29: The **effort level** is five dollars, so the job stops when it has spent that.
-b72: The **context file** in the `web` folder adds two rules of its own.
-b84: We swapped the **model** and left the harness as it was.
-b61: One **run** went on all week and took in the eleven separate jobs I asked for.
-b12: The **MCP server** on my laptop talks over standard input and output.
 b62: The **run** includes what its three helpers did.
-b50: The **artifact** is stored with its digest and the job it came from.
-b11: Our **MCP server** says in section 4 how every client has to open a connection.
-b37: The biggest language models have a higher **harness richness** than the small ones.
-b70: The **system prompt** is the same whichever project is open.
-b19: When the **handoff** came back with a summary, the first agent went on with its answer.
-b06: The **transcript** has the shell output in the clipped form that the model read.
-b83: The **model** cut itself off after fifty turns and saved the log of its calls.
-b41: Our private set of sixty tickets, which nobody outside has seen, is a **benchmark**.
-b07: The **trace** is read in at the start of the next job so that it remembers what the user likes.
-b20: After the **handoff** the billing agent answered the customer itself.
-b86: The **agent** has six tools and instructions of its own.
-b47: The **tool result** is the new row that the call put into the database.
-b38: Taking out the planner and the notes lowered the **harness richness**.
-b87: The **pipeline** weighed up its options as it went and chose which helper to start next.
-b68: The **memory** left by last week's job told it that the tests need Docker.
-b01: The **compaction** is kept in the repository so that each new checkout starts with it.
-b43: The **self-verification** was done by a separate reviewer model that had not seen the work.
-b10: The **skill** was never opened, because nothing in its description fitted the request.
-b79: A hundred requests a minute is the **model capability** we pay for.
-b22: The **hook** tidies each file just after the edit has been written.
-b46: The bot's **code review** found a missing null check before the change went into main.
-b25: The **context window** was saved to disk, and you can go through it line by line.
-b54: The **artifact starter** gave it a rough fit of the photo as version 1.
-b71: The **context file** is loaded only if its description fits the job.
-b88: The **pipeline** has four steps, and the third starts only if the second succeeds.
-b78: The **MCP App** came from the maps server, and the chat program draws it.
-b64: This **session** has had four runs since Monday.
-b36: Its **attendance** is mixed: I looked in twice and left it alone in between.
-b76: This job's **tool surface** leaves out the shell.
-b49: The **artifact** was the "permission denied" line that the model read after its call.
-b82: The **tool** takes a path and a line number.
-b02: The **compaction** at step 40 dropped the early test output.
 b31: The **sandbox** puts each network call to me and waits for a yes.
-b73: The **plugin** takes a query string and a limit, and the model calls it by name.
-b53: The **artifact starter** was a paragraph describing the drawing we wanted.
-b33: Even once I have said yes, the **permission mode** keeps the command from opening files outside the folder.
-b04: The rule's **approval** of `ls` took no time, since nobody had to be asked.
-b63: The **session** was one helper's work, from another agent starting it to its report.
+b43: The **self-verification** was done by a separate reviewer model that had not seen the work.
+b67: The **memory** is thrown away when the job ends, because no other job may see it.
+b08: The **trace** shows that the second request began while the first call was still going.
+b45: The agent's **code review** was to look over its own diff before it stopped.
+b16: Halfway through, the **orchestrator** decided to start two more helpers.
+b14: **MCP** has gained a way to send views, though no program of ours has changed yet.
+b83: The **model** cut itself off after fifty turns and saved the log of its calls.
+b81: The **tool** is a folder of advice that the agent reads if it fits the job.
+b36: Its **attendance** is mixed: I looked in twice and left it alone in between.
+b40: The **eval** is sixty of our own tickets and a marking scheme.
+b25: The **context window** was saved to disk, and you can go through it line by line.
+b68: The **memory** left by last week's job told it that the tests need Docker.
+b84: We swapped the **model** and left the harness as it was.
+b86: The **agent** has six tools and instructions of its own.
+b87: The **pipeline** weighed up its options as it went and chose which helper to start next.
+b48: The **tool result** said only that a row had been added.
+b74: The **plugin** brought two hooks and a skill with it.
+b41: Our private set of sixty tickets, which nobody outside has seen, is a **benchmark**.
+b12: The **MCP server** on my laptop talks over standard input and output.
+b70: The **system prompt** is the same whichever project is open.
+b13: **MCP** had used up all the memory, so I restarted it.
+b01: The **compaction** is kept in the repository so that each new checkout starts with it.
+b69: Each project's owners write their own **system prompt** and commit it to their repository.
+b21: The **hook** opens a new job each time an issue is filed.
+b49: The **artifact** was the "permission denied" line that the model read after its call.
+b39: Just before it finished, the **eval** made the agent go back and correct its own typo.
 b27: The **prompt** for the last request contains the answer that the model gave to that same request.
+b51: **Artifact revision** 7 is a two-megabyte PDF.
+b77: The model wrote the **MCP App** in its reply, as a page of HTML.
+b88: The **pipeline** has four steps, and the third starts only if the second succeeds.
+b76: This job's **tool surface** leaves out the shell.
+b78: The **MCP App** came from the maps server, and the chat program draws it.
+b38: Taking out the planner and the notes lowered the **harness richness**.
+b46: The bot's **code review** found a missing null check before the change went into main.
+b63: The **session** was one helper's work, from another agent starting it to its report.
+b02: The **compaction** at step 40 dropped the early test output.
+b33: Even once I have said yes, the **permission mode** keeps the command from opening files outside the folder.
+b73: The **plugin** takes a query string and a limit, and the model calls it by name.
+b35: **Attendance** is set to read-only, so writes need a yes.
+b04: The rule's **approval** of `ls` took no time, since nobody had to be asked.
+b79: A hundred requests a minute is the **model capability** we pay for.
+b29: The **effort level** is five dollars, so the job stops when it has spent that.
 b85: The **agent** is Claude Code, which you install with npm.
 b03: We wrote an **approval** into the settings file, so reads are never asked about from now on.
-b09: This **skill** went on for three minutes and then gave the model a JSON object.
-b40: The **eval** is sixty of our own tickets and a marking scheme.
-b35: **Attendance** is set to read-only, so writes need a yes.
-b58: The **harness** carries out the calls and stops after fifty turns.
-b21: The **hook** opens a new job each time an issue is filed.
-b74: The **plugin** brought two hooks and a skill with it.
-b45: The agent's **code review** was to look over its own diff before it stopped.
+b11: Our **MCP server** says in section 4 how every client has to open a connection.
+b42: We print our score on the **benchmark** beside those of four other labs.
+b37: The biggest language models have a higher **harness richness** than the small ones.
+b55: With its spring release the **model provider** became better at long division.
+b23: The **trigger** stops a shell command just before it goes ahead.
+b75: The **tool surface** is the panel on screen where charts are drawn.
+b47: The **tool result** is the new row that the call put into the database.
+b34: I changed the **permission mode**, so edits no longer wait for me.
+b44: In its **self-verification** it found that it had broken a test.
+b17: The **sub-agent** was set off by the nightly schedule, and nothing was waiting for its answer.
+b82: The **tool** takes a path and a line number.
+b56: The **model provider** was down for an hour and every request failed.
+b24: The **trigger** is a subscription to failed builds.
+b52: The **artifact revision** names version 6 as the one it changed.
+b22: The **hook** tidies each file just after the edit has been written.
+b15: The **orchestrator** is a YAML file that lists which step follows which.
+b54: The **artifact starter** gave it a rough fit of the photo as version 1.
+b64: This **session** has had four runs since Monday.
+b26: In this release the **context window** went from 200,000 tokens to a million.
+b50: The **artifact** is stored with its digest and the job it came from.
+b71: The **context file** is loaded only if its description fits the job.
+b28: The **prompt** for request 9 contains what the eight earlier calls returned.
+b18: The **sub-agent** gave back its findings and the one that had started it carried on.
+b72: The **context file** in the `web` folder adds two rules of its own.
+b80: Reading photographs is a **model capability** this job depends on.
+b60: We wrote our own command-line product on top of this **agent SDK**.
 b32: The **sandbox** has no route to the internet, so the download failed.
 b59: The **agent SDK** you open in a terminal wrote the whole change for me.
-b42: We print our score on the **benchmark** beside those of four other labs.
-b77: The model wrote the **MCP App** in its reply, as a page of HTML.
-b15: The **orchestrator** is a YAML file that lists which step follows which.
-b44: In its **self-verification** it found that it had broken a test.
-b39: Just before it finished, the **eval** made the agent go back and correct its own typo.
-b13: **MCP** had used up all the memory, so I restarted it.
-b52: The **artifact revision** names version 6 as the one it changed.
-b60: We wrote our own command-line product on top of this **agent SDK**.
-b24: The **trigger** is a subscription to failed builds.
-b48: The **tool result** said only that a row had been added.
-b66: The **steer** told it that it had opened the same file five times.
-b26: In this release the **context window** went from 200,000 tokens to a million.
-b16: Halfway through, the **orchestrator** decided to start two more helpers.
-b67: The **memory** is thrown away when the job ends, because no other job may see it.
-b80: Reading photographs is a **model capability** this job depends on.
-b75: The **tool surface** is the panel on screen where charts are drawn.
-b57: We import the **harness** in two lines of Python and use its classes to write our own product.
+b10: The **skill** was never opened, because nothing in its description fitted the request.
+b19: When the **handoff** came back with a summary, the first agent went on with its answer.
+b58: The **harness** carries out the calls and stops after fifty turns.
+b20: After the **handoff** the billing agent answered the customer itself.
+b53: The **artifact starter** was a paragraph describing the drawing we wanted.
+b06: The **transcript** has the shell output in the clipped form that the model read.
 b30: With the **effort level** at low, it answers the same question in fewer tokens.
-b56: The **model provider** was down for an hour and every request failed.
-b08: The **trace** shows that the second request began while the first call was still going.
-b17: The **sub-agent** was set off by the nightly schedule, and nothing was waiting for its answer.
-b55: With its spring release the **model provider** became better at long division.
-b18: The **sub-agent** gave back its findings and the one that had started it carried on.
-b51: **Artifact revision** 7 is a two-megabyte PDF.
-b05: The **transcript** shows that step 3 took 2.1 seconds and sat inside step 2.
-b28: The **prompt** for request 9 contains what the eight earlier calls returned.
