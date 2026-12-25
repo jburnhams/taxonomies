@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "id,answer\na14,self-verification\na46,language-model\na59,none\na56,artifact-starter\na44,model-provider\na05,steer\na02,memory\na52,transcript\na41,effort-level\na30,mcp-app\na38,system-prompt\na25,harness-richness\na09,permission-mode\na34,skill\na26,tool-surface\na51,session\na48,harness\na12,context-file\na10,sandbox\na19,orchestrator\na57,eval\na21,trigger\na22,hook\na32,mcp\na61,escalation\na07,system-reminder\na03,memory\na15,none\na62,permission-mode\na54,artifact\na06,none\na08,approval\na37,context-file\na29,none\na50,run\na60,replay\na13,code-review\na23,none\na33,plugin\na04,truncation\na36,context-file\na58,benchmark\na35,none\na66,handoff\na16,approval\na55,artifact-revision\na20,pipeline\na63,attendance\na67,none\na28,tool-result\na27,agent-tool\na24,attendance\na18,sub-agent\na65,trigger\na53,trace\na17,handoff\na39,model-prompt\na68,harness-richness\na45,model-provider\na47,agent-sdk\na31,mcp-server\na64,second-model\na01,compaction\na42,run-budget\na49,agent\na43,model-capability\na40,context-window\na11,none",
+            "thoughtSignature": "EqQBCqEBAVjVB3sxoviBtcI50QS4wtzF52K2g+BbPWi/ML+5ODD2QqPUpVQ+TodMh0bU600b6lxl1tWkjbE64en/06/zXSpEPFx1tDn6kuonVDmyX3vgAZ+4fQnkrjQosfSY1w3Pjqp/oQgy4VxZIt7j3sZLRoMmmGXb9Xke/WkakTzegv342CeBPj7uQkucWY0W/rJR3pw4B0GEdk0ZdOOjqgk1pzg="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 7758,
+    "candidatesTokenCount": 485,
+    "totalTokenCount": 8243,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7758
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "gggua832Lo7skdUP3r_goQY"
+}

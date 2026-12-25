@@ -1,0 +1,23 @@
+{
+  "family": "gemini",
+  "route": "api",
+  "tool": "Google AI Studio generateContent (v1beta)",
+  "tool_version": "v1beta",
+  "model": "gemini-4-hydrogen",
+  "effort": "default (no thinking or sampling settings sent)",
+  "date_utc": "2026-12-25T08:04Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (an API call carries only the prompt)"
+  },
+  "system_prompt_caveat": "No system instruction was sent; the model's own training is the only thing behind the prompt.",
+  "deviations": [],
+  "credential": "GEMINI_FREE_API_KEY (free tier; the paid key was not used)",
+  "prompt_file": "prompts/choose-old-1.md",
+  "prompt_sha256": "e969d65dec2523bbcdf1c4eb00524983bd0d000950ea0888060e7d15fc508bab",
+  "answer_file": "answers/gemini-4-hydrogen/choose-old-1.csv",
+  "answer_sha256": "d15e1f55b9893205e45aee90233bec1f7648363e8fb5e97ace83bb9442b26faa",
+  "raw_file": "choose-old-1.run.raw.txt"
+}

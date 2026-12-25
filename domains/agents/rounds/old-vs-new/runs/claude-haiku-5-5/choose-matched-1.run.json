@@ -1,0 +1,22 @@
+{
+  "family": "claude",
+  "route": "cli",
+  "tool": "claude",
+  "tool_version": "2.1.358 (Claude Code)",
+  "model": "claude-haiku-5-5",
+  "effort": "unset (CLI default)",
+  "date_utc": "2026-12-25T06:05Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (--setting-sources '')"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [],
+  "prompt_file": "prompts/choose-matched-1.md",
+  "prompt_sha256": "c176cfb4b7e56d825dc6ae3442f83ae89e419cd1ef0f055b07113aff2a3140b2",
+  "answer_file": "answers/claude-haiku-5-5/choose-matched-1.csv",
+  "answer_sha256": "7f35ce744682e0c700b0e3047ba288acdfe0743476fe505c44d3df1b60fa5f25",
+  "raw_file": "choose-matched-1.run.raw.txt"
+}
