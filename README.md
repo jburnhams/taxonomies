@@ -80,6 +80,8 @@ Changes for large domains are proposed in
 [`data/places/`](./data/places/README.md): countries, territories, continents and capitals with their names and
 relations, for maps. Not a glossary ([`design/places.md`](./design/places.md)).
 
+[`data/pronunciations/`](./data/pronunciations/README.md): how terms and names are said in British English; those without a known pronunciation are left out.
+
 [`data/meanings/`](./data/meanings/README.md): the WordNet meaning of each word on the word lists, each picture and each
 place, so they can be joined by meaning.
 
