@@ -6,7 +6,7 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 **American words and their British ones** (branch `claude/american-words`). Jonathan: handle American terms through more metadata, since learners need British English. Nothing breaking.
 
-- **new** `domains/pictures/wordlists/american-words.csv`: 23 American words that pictures or word lists use, each with the British word. The names themselves are unchanged.
+- **new** `domains/pictures/wordlists/american-words.csv`: 22 American words that pictures or word lists use, each with the British word. The names themselves are unchanged.
 - `domains/pictures/scope.md`: says what the list is for.
 
 ## 2026-12-25 (do the new entries help, and are the meanings right)

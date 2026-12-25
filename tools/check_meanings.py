@@ -63,6 +63,14 @@ def check_other_names(table, pictures):
     return bad
 
 
+def check_american_words(table, used):
+    """American words that pictures or lists use, each with the British one. One nothing uses would never be shown."""
+    bad = [f"american word {r['word']}: no picture or word list uses it" for r in table if r["word"] not in used]
+    bad += [f"american word {r['word']}: has no other British word" for r in table if r["british"] in ("", r["word"])]
+    bad += [f"american word {w}: listed {n} times" for w, n in collections.Counter(r["word"] for r in table).items() if n > 1]
+    return bad
+
+
 def check_key_concepts(table, links):
     """The things a picture library should cover. An app finds its own by meaning, so each needs one, and no two share it."""
     bad = [f"key concept {w}: listed {n} times" for w, n in collections.Counter(r["word"] for r in table).items() if n > 1]
@@ -92,6 +100,10 @@ def main():
                                 {p["id"] for p in rows(data / "places" / "places.csv")},
                                 {f["code"] for f in rows(data / "places" / "facts.csv") if f["fact"] == "currency"})
     bad += check_other_names(rows(ROOT / "domains" / "pictures" / "wordlists" / "other-names.csv"), pictures)
+    words = ROOT / "domains" / "pictures" / "wordlists"
+    used = {r["name"] for r in pictures} | {r["word"] for r in rows(words / "key-concepts.csv")}
+    used |= {r["word"] for r in rows(lists / "picture-words.csv")}
+    bad += check_american_words(rows(words / "american-words.csv"), used)
     bad += check_key_concepts(rows(ROOT / "domains" / "pictures" / "wordlists" / "key-concepts.csv"), rows(data / "meanings" / "links.csv"))
     return bad
 

@@ -5,6 +5,12 @@ from tools import check_meanings as c
 
 
 class Settle(unittest.TestCase):
+    def test_american_words_are_used_and_have_a_british_one(self):
+        good = {"word": "truck", "british": "lorry"}
+        self.assertEqual(c.check_american_words([good], {"truck"}), [])
+        bad = c.check_american_words([good, good, {"word": "faucet", "british": "faucet"}], {"truck"})
+        self.assertEqual(len(bad), 3)
+
     def test_two_readers_who_agree_need_no_third(self):
         self.assertEqual(b.settle(["exact a b", "exact a b c", ""]), ("exact", "a", ["b"], "all"))
 
