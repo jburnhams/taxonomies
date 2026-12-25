@@ -1,0 +1,246 @@
+n,list,id,label,settled_by,ours,letters
+m001,word,witness,witness,all,oewn-10805709-n,a=oewn-10805709-n b=oewn-10652848-n c=oewn-06747451-n d=oewn-10805946-n e=oewn-10806193-n f=oewn-02132751-v g=oewn-02133338-v
+m002,picture,437,candle,all,oewn-02951508-n,a=oewn-02951508-n b=oewn-13663013-n
+m003,word,lots,lots,all,oewn-13799721-n,a=oewn-13799721-n b=oewn-00059709-r
+m004,word,tile,tile,all,oewn-04442314-n,a=oewn-04442314-n b=oewn-15099135-n c=oewn-04442512-n d=oewn-01341345-v
+m005,word,hurtle,hurtle,all,oewn-02096450-v,a=oewn-02096450-v b=oewn-02066140-v c=oewn-01509775-v
+m006,word,exact,exact,majority,oewn-00634639-s,a=oewn-00917535-a b=oewn-00634639-s c=oewn-00005472-s d=oewn-01019835-v e=oewn-00758121-v
+m007,word,condition,condition,all,oewn-13943868-n,a=oewn-13943868-n b=oewn-06768279-n c=oewn-13943462-n d=oewn-05831106-n e=oewn-14569829-n f=oewn-13946473-n g=oewn-06783666-n h=oewn-05806871-n i=oewn-02577683-v j=oewn-02559394-v k=oewn-01020937-v l=oewn-00207826-v m=oewn-00041418-v
+m008,word,loading,loading,all,oewn-00715204-n,a=oewn-03685312-n b=oewn-13794608-n c=oewn-13848639-n d=oewn-02967841-n e=oewn-00715204-n
+m009,word,design,design,majority,oewn-01644092-v,a=oewn-00929892-n b=oewn-05736623-n c=oewn-05910921-n d=oewn-03183448-n e=oewn-05991037-n f=oewn-03183984-n g=oewn-05641230-n h=oewn-01641910-v i=oewn-00711454-v j=oewn-01644092-v k=oewn-01757404-v l=oewn-01637367-v m=oewn-00700338-v
+m010,word,lighting,lighting,third reader,oewn-14006789-n,a=oewn-14006789-n b=oewn-03672561-n c=oewn-00609913-n d=oewn-00379287-n
+m011,word,job,job,all,oewn-00583425-n,a=oewn-11105392-n b=oewn-00583425-n c=oewn-10242619-n d=oewn-00720957-n e=oewn-06448609-n f=oewn-03604821-n g=oewn-03604953-n h=oewn-00585806-n i=oewn-00577914-n j=oewn-00577754-n k=oewn-14434009-n l=oewn-06584658-n m=oewn-00784446-n n=oewn-02578970-v o=oewn-02466486-v p=oewn-02425889-v q=oewn-02276935-v
+m012,word,bound,bound,majority,oewn-01967949-v,a=oewn-00253820-a b=oewn-01062553-a c=oewn-00257502-a d=oewn-13926085-n e=oewn-08529331-n f=oewn-05131322-n g=oewn-00121022-n h=oewn-00341524-s i=oewn-01962316-s j=oewn-01687482-s k=oewn-02380063-s l=oewn-01068495-s m=oewn-00641418-s n=oewn-01359453-v o=oewn-01967949-v p=oewn-02543752-v q=oewn-02716547-v r=oewn-01305902-v s=oewn-00234091-v t=oewn-01306207-v u=oewn-01896097-v v=oewn-01289516-v w=oewn-00886738-v x=oewn-01338486-v y=oewn-01288043-v z=oewn-00568368-v aa=oewn-00074311-v
+m013,word,hunting,hunting,third reader,oewn-00947217-n,a=oewn-00453279-n b=oewn-00947217-n c=oewn-00623824-n
+m014,word,poisonous,poisonous,majority,oewn-02459585-s,a=oewn-02459585-s b=oewn-00833195-s c=oewn-00227697-s
+m015,word,coach,coach,majority,oewn-02927500-n,a=oewn-09951098-n b=oewn-09950876-n c=oewn-03901563-n d=oewn-03059655-n e=oewn-02927500-n f=oewn-00835381-v g=oewn-01935233-v
+m016,picture,583,package,majority,oewn-03876761-n,a=oewn-08024575-n b=oewn-03876761-n c=oewn-06578068-n
+m017,word,jealous,jealous,majority,oewn-00892058-s,a=oewn-00892058-s b=oewn-02473333-s
+m018,word,loom,loom,majority,oewn-02702803-v,a=oewn-03694483-n b=oewn-02702803-v c=oewn-02702345-v d=oewn-02749936-v e=oewn-01676279-v
+m019,word,closing,closing,third reader,oewn-00344866-n,a=oewn-01013622-a b=oewn-00344866-n c=oewn-06410044-n d=oewn-00282306-n e=oewn-00230127-n f=oewn-00211959-n
+m020,word,role,role,majority,oewn-05937794-n,a=oewn-00721817-n b=oewn-05937794-n c=oewn-05156572-n d=oewn-00723312-n
+m021,picture,675,x-ray,all,oewn-04107714-n,a=oewn-11547628-n b=oewn-04107714-n
+m022,word,harm,harm,majority,oewn-00102340-v,a=oewn-14309164-n b=oewn-07435370-n c=oewn-00403900-n d=oewn-00102340-v
+m023,word,reverse,reverse,all,oewn-00138328-v,a=oewn-00205509-a b=oewn-13880801-n c=oewn-04092129-n d=oewn-07491010-n e=oewn-04092293-n f=oewn-00560953-n g=oewn-00347519-n h=oewn-00203842-s i=oewn-00203687-s j=oewn-00138328-v k=oewn-00387386-v l=oewn-00718035-v m=oewn-00801460-v n=oewn-00387636-v
+m024,word,half,half,all,oewn-13758939-n,a=oewn-00519960-a b=oewn-13758939-n c=oewn-15282640-n d=oewn-00008300-r e=oewn-00519479-s f=oewn-00526673-s
+m025,word,goat,goat,all,oewn-02419165-n,a=oewn-09772829-n b=oewn-02419165-n c=oewn-08705447-n d=oewn-09904118-n
+m026,word,zipped,zipped,all,oewn-01356373-v,a=oewn-01356373-v b=oewn-02059573-v
+m027,word,practice,practice,all,oewn-00896250-n,a=oewn-00411260-n b=oewn-00896250-n c=oewn-00412061-n d=oewn-00632621-n e=oewn-05675040-n f=oewn-02574587-v g=oewn-00607488-v h=oewn-01727101-v i=oewn-02567247-v j=oewn-02380559-v
+m028,word,sparkly,sparkly,all,oewn-00280484-s,a=oewn-00809380-s b=oewn-00280484-s
+m029,word,vehicle,vehicle,all,oewn-04531608-n,a=oewn-04531608-n b=oewn-06265658-n c=oewn-15136653-n d=oewn-09306099-n
+m030,word,nine,nine,all,oewn-13767410-n,a=oewn-13767410-n b=oewn-08096490-n c=oewn-03831088-n d=oewn-02194800-s
+m031,word,reception,reception,all,oewn-08271252-n,a=oewn-06643359-n b=oewn-08271252-n c=oewn-06291693-n d=oewn-00091073-n e=oewn-00140739-n
+m032,picture,151,goose,all,oewn-01858313-n,a=oewn-01858313-n b=oewn-10177319-n c=oewn-07662430-n
+m033,word,society,society,all,oewn-07982754-n,a=oewn-07982754-n b=oewn-08244135-n c=oewn-13952621-n d=oewn-08404661-n
+m034,picture,118,crab,all,oewn-01979598-n,a=oewn-09771988-n b=oewn-01979598-n c=oewn-08704396-n d=oewn-09993584-n e=oewn-07803691-n f=oewn-02187819-n g=oewn-00446514-n
+m035,word,state,state,majority,oewn-00024900-n,a=oewn-08154738-n b=oewn-08671935-n c=oewn-00024900-n d=oewn-08195465-n e=oewn-08185877-n f=oewn-14503199-n g=oewn-14011983-n h=oewn-08562388-n i=oewn-01011267-v j=oewn-00879667-v k=oewn-01063503-v
+m036,word,route,route,all,oewn-08633886-n,a=oewn-08633886-n b=oewn-04103160-n c=oewn-01959223-v d=oewn-01956609-v e=oewn-01956423-v
+m037,word,lack,lack,majority,oewn-02638434-v,a=oewn-14472871-n b=oewn-02638434-v c=oewn-90012531-v
+m038,word,common,common,all,oewn-00487699-a,a=oewn-00494722-a b=oewn-00487699-a c=oewn-08632949-n d=oewn-02159888-s e=oewn-00973799-s f=oewn-01049925-s g=oewn-01597504-s h=oewn-02355096-s i=oewn-01957020-s j=oewn-01678370-s
+m039,word,brilliant,brilliant,all,oewn-02350714-s,a=oewn-02350714-s b=oewn-01338108-s c=oewn-01288468-s d=oewn-00403922-s e=oewn-00282039-s f=oewn-02016784-s
+m040,word,average,average,all,oewn-00488278-s,a=oewn-06031110-n b=oewn-13842867-n c=oewn-05865563-n d=oewn-01598728-s e=oewn-00488278-s f=oewn-01677616-s g=oewn-01536076-s h=oewn-01599393-s i=oewn-01599054-s j=oewn-02651473-v k=oewn-02532960-v l=oewn-00641660-v
+m041,word,grave,grave,all,oewn-03459977-n,a=oewn-15168686-n b=oewn-03459977-n c=oewn-06835587-n d=oewn-02126493-s e=oewn-00654061-s f=oewn-01281533-s g=oewn-01554653-v h=oewn-01324555-v
+m042,picture,531,ledger,majority,oewn-03169877-n,a=oewn-13425421-n b=oewn-03169877-n
+m043,picture,198,panda,all,oewn-02513086-n,a=oewn-02513086-n b=oewn-02512446-n
+m044,word,willing,willing,all,oewn-02575716-a,a=oewn-02575716-a b=oewn-00163868-n c=oewn-02531092-s
+m045,word,assure,assure,majority,oewn-00778313-v,a=oewn-00892111-v b=oewn-01021652-v c=oewn-00778313-v d=oewn-00664507-v e=oewn-00885532-v
+m046,word,floor,floor,all,oewn-03370438-n,a=oewn-03370438-n b=oewn-03370837-n c=oewn-06670863-n d=oewn-09305114-n e=oewn-09304990-n f=oewn-09305269-n g=oewn-07993043-n h=oewn-05183868-n i=oewn-03371310-n j=oewn-03371147-n k=oewn-01813031-v l=oewn-01415000-v
+m047,word,threat,threat,majority,oewn-14566833-n,a=oewn-14566833-n b=oewn-07240675-n c=oewn-06746225-n d=oewn-10722264-n
+m048,word,carve,carve,majority,oewn-01258721-v,a=oewn-01258721-v b=oewn-01259164-v c=oewn-01258531-v
+m049,word,through,through,all,oewn-00480765-r,a=oewn-00480952-r b=oewn-00480765-r c=oewn-00481035-r d=oewn-00480861-r e=oewn-00058164-r f=oewn-01007109-s g=oewn-00765711-s
+m050,word,like,like,majority,oewn-01781131-v,a=oewn-01412553-a b=oewn-01413922-a c=oewn-01413463-a d=oewn-05854415-n e=oewn-05853946-n f=oewn-02070958-s g=oewn-01828678-v h=oewn-01781131-v i=oewn-01780873-v j=oewn-00693431-v k=oewn-01829904-v
+m051,word,challenge,challenge,all,oewn-13955981-n,a=oewn-13955981-n b=oewn-07245954-n c=oewn-07208065-n d=oewn-07223225-n e=oewn-07206229-n f=oewn-00870790-v g=oewn-00870255-v h=oewn-00810005-v i=oewn-00809824-v
+m052,word,figure,figure,third reader,oewn-00591636-v,a=oewn-07012307-n b=oewn-05224424-n c=oewn-13763162-n d=oewn-03340545-n e=oewn-10364174-n f=oewn-13885383-n g=oewn-13352649-n h=oewn-04683003-n i=oewn-05128718-n j=oewn-07120141-n k=oewn-05939172-n l=oewn-03183448-n m=oewn-00558029-n n=oewn-00713964-v o=oewn-02728082-v p=oewn-01638974-v q=oewn-00638921-v r=oewn-00591636-v
+m053,picture,603,purse,majority,oewn-04032893-n,a=oewn-02777157-n b=oewn-13434467-n c=oewn-04032893-n d=oewn-13434332-n
+m054,word,palm,palm,all,oewn-05573329-n,a=oewn-05573329-n b=oewn-13677693-n c=oewn-12602979-n d=oewn-06719615-n e=oewn-01213301-v
+m055,word,minute,minute,all,oewn-15259561-n,a=oewn-15259561-n b=oewn-15271664-n c=oewn-15269461-n d=oewn-13632810-n e=oewn-06518306-n f=oewn-05138288-n g=oewn-01396483-s h=oewn-00311514-s
+m056,word,queen,queen,third reader,oewn-10518940-n,a=oewn-02315660-n b=oewn-10518940-n c=oewn-10519442-n d=oewn-10519802-n e=oewn-10095821-n f=oewn-04039901-n g=oewn-04039763-n h=oewn-02372587-n i=oewn-02125530-n j=oewn-85801071-n k=oewn-02599946-v l=oewn-01974005-v
+m057,word,scratch,scratch,majority,oewn-01311803-v,a=oewn-14310051-n b=oewn-13927849-n c=oewn-13406389-n d=oewn-10583038-n e=oewn-08671448-n f=oewn-07821365-n g=oewn-07407582-n h=oewn-06415790-n i=oewn-05170928-n j=oewn-04701248-n k=oewn-01253472-v l=oewn-01311803-v m=oewn-02124339-v n=oewn-02483178-v o=oewn-01552202-v p=oewn-01387406-v q=oewn-01324555-v
+m058,word,yard,yard,majority,oewn-04618236-n,a=oewn-13672065-n b=oewn-04618236-n c=oewn-08702032-n d=oewn-13772984-n e=oewn-13639357-n f=oewn-08702414-n g=oewn-04618511-n h=oewn-04618033-n i=oewn-04617860-n
+m059,picture,622,scissors,all,oewn-04155119-n,a=oewn-04155119-n b=oewn-00816326-n c=oewn-00439665-n
+m060,word,accident,accident,all,oewn-07315954-n,a=oewn-07315954-n b=oewn-07315578-n
+m061,picture,308,dumpling,all,oewn-07717938-n,a=oewn-07717938-n b=oewn-07626757-n
+m062,word,toilet,toilet,all,oewn-04453655-n,a=oewn-04453410-n b=oewn-04453655-n c=oewn-14499576-n d=oewn-00830365-n
+m063,word,fixing,fixing,all,oewn-00267650-n,a=oewn-00267650-n b=oewn-03328648-n c=oewn-00693759-n d=oewn-00277186-n
+m064,word,wander,wander,all,oewn-01885173-v,a=oewn-01885173-v b=oewn-02582588-v c=oewn-02107118-v d=oewn-01886807-v e=oewn-00782620-v
+m065,word,fascinate,fascinate,all,oewn-02684649-v,a=oewn-02684649-v b=oewn-01825070-v c=oewn-01810472-v
+m066,word,bowl,bowl,majority,oewn-02884182-n,a=oewn-02884435-n b=oewn-13916387-n c=oewn-02884182-n d=oewn-13787671-n e=oewn-04303019-n f=oewn-02885542-n g=oewn-02884787-n h=oewn-02884638-n i=oewn-00105229-n j=oewn-01891317-v k=oewn-01619642-v l=oewn-01148973-v
+m067,word,host,host,all,oewn-10206749-n,a=oewn-07698883-n b=oewn-10206749-n c=oewn-08199880-n d=oewn-01388168-n e=oewn-10318917-n f=oewn-08200720-n g=oewn-08498195-n h=oewn-10206975-n i=oewn-10206393-n j=oewn-04182208-n k=oewn-01196951-v
+m068,word,beginning,beginning,majority,oewn-05876673-n,a=oewn-07305628-n b=oewn-15290329-n c=oewn-05876673-n d=oewn-08524579-n e=oewn-00236302-n f=oewn-01012803-s g=oewn-00346415-v h=oewn-02614382-v i=oewn-00349400-v j=oewn-00749644-v k=oewn-02685037-v l=oewn-02615238-v m=oewn-02614858-v n=oewn-02606945-v o=oewn-02532175-v p=oewn-01072799-v
+m069,word,soothing,soothing,majority,oewn-00198743-s,a=oewn-00479886-s b=oewn-00198743-s
+m070,word,gesture,gesture,all,oewn-00335335-n,a=oewn-00335335-n b=oewn-06889359-n c=oewn-01230869-n d=oewn-00994073-v
+m071,word,pad,pad,majority,oewn-03878173-n,a=oewn-14997692-n b=oewn-13175381-n c=oewn-03878563-n d=oewn-03878173-n e=oewn-03653005-n f=oewn-03200169-n g=oewn-02443154-n h=oewn-00958437-v i=oewn-01925197-v j=oewn-01529744-v k=oewn-00322287-v
+m072,word,grin,grin,majority,oewn-00029018-v,a=oewn-06891121-n b=oewn-00029018-v
+m073,picture,345,mango,all,oewn-07780131-n,a=oewn-12782044-n b=oewn-07780131-n
+m074,word,knife,knife,all,oewn-03628765-n,a=oewn-03628765-n b=oewn-03629343-n c=oewn-13941420-n d=oewn-01234216-v
+m075,word,chopped,chopped,majority,oewn-01260655-v,a=oewn-00664827-s b=oewn-01260655-v c=oewn-01875464-v d=oewn-01762254-v e=oewn-01418108-v f=oewn-01259737-v g=oewn-01126961-v
+m076,word,slip,slip,majority,oewn-01874268-v,a=oewn-00077016-n b=oewn-00074648-n c=oewn-14838465-n d=oewn-13148232-n e=oewn-10631620-n f=oewn-08657686-n g=oewn-07332119-n h=oewn-04954805-n i=oewn-04346369-n j=oewn-04247434-n k=oewn-03017234-n l=oewn-02978871-n m=oewn-00329857-n n=oewn-00171531-n o=oewn-00060196-n p=oewn-01892288-v q=oewn-00190001-v r=oewn-01874268-v s=oewn-00204753-v t=oewn-02080527-v u=oewn-00619438-v v=oewn-02236110-v w=oewn-02109827-v x=oewn-02080748-v y=oewn-00610532-v z=oewn-00466675-v
+m077,word,cheerful,cheerful,all,oewn-00363547-a,a=oewn-00363547-a b=oewn-01668480-s
+m078,word,chunk,chunk,all,oewn-07977630-n,a=oewn-07977630-n b=oewn-13780337-n c=oewn-01388574-v d=oewn-00658687-v
+m079,picture,62,ribbon,majority,oewn-04095011-n,a=oewn-09432081-n b=oewn-06719615-n c=oewn-04095170-n d=oewn-04095011-n
+m080,word,soft,soft,all,oewn-01156249-a,a=oewn-01156249-a b=oewn-01159626-a c=oewn-01457415-a d=oewn-02293817-a e=oewn-01462217-a f=oewn-01461111-a g=oewn-01161394-a h=oewn-01160432-a i=oewn-00149175-r j=oewn-02457397-s k=oewn-02497218-s l=oewn-01921148-s m=oewn-01767671-s n=oewn-01512745-s o=oewn-01195578-s p=oewn-01023329-s q=oewn-00764017-s r=oewn-00753658-s s=oewn-00440072-s t=oewn-00285266-s
+m081,word,notice,notice,majority,oewn-02122959-v,a=oewn-06760383-n b=oewn-05711376-n c=oewn-07200328-n d=oewn-07227272-n e=oewn-06806283-n f=oewn-05711750-n g=oewn-06422419-n h=oewn-02158938-v i=oewn-02122959-v j=oewn-01060446-v k=oewn-01060995-v
+m082,word,captain,captain,third reader,oewn-10318579-n,a=oewn-09912643-n b=oewn-09912283-n c=oewn-09912467-n d=oewn-10318579-n e=oewn-09912796-n f=oewn-09912145-n g=oewn-09911965-n h=oewn-02445351-v
+m083,picture,103,bone,majority,oewn-05277400-n,a=oewn-05277400-n b=oewn-14782027-n c=oewn-04968508-n
+m084,word,link,link,third reader,oewn-14442568-n,a=oewn-13814904-n b=oewn-03679297-n c=oewn-14442568-n d=oewn-13893444-n e=oewn-13676395-n f=oewn-06598647-n g=oewn-06271913-n h=oewn-04049875-n i=oewn-03679596-n j=oewn-00715072-v k=oewn-01357376-v l=oewn-02628315-v m=oewn-01494709-v
+m085,word,actual,actual,all,oewn-02470192-s,a=oewn-00043985-a b=oewn-01939967-s c=oewn-02470192-s d=oewn-01940178-s e=oewn-00669833-s
+m086,word,silk,silk,all,oewn-04226491-n,a=oewn-04226491-n b=oewn-15066478-n
+m087,word,assistant,assistant,all,oewn-09835195-n,a=oewn-09835195-n b=oewn-00796805-s
+m088,word,board,board,third reader,oewn-02859743-n,a=oewn-08339911-n b=oewn-15126421-n c=oewn-02859743-n d=oewn-07580824-n e=oewn-03216337-n f=oewn-03205892-n g=oewn-03102791-n h=oewn-03037971-n i=oewn-02860303-n j=oewn-02021901-v k=oewn-02662859-v l=oewn-01179415-v m=oewn-01179194-v
+m089,picture,877,tornado,all,oewn-11539883-n,a=oewn-11539883-n b=oewn-03129835-n
+m090,word,modern,modern,majority,oewn-01539804-a,a=oewn-01539804-a b=oewn-10346217-n c=oewn-06839776-n d=oewn-00824544-s e=oewn-00976094-s f=oewn-00415873-s g=oewn-01882360-s
+m091,picture,864,sunrise,all,oewn-07358510-n,a=oewn-15193837-n b=oewn-11538089-n c=oewn-07358510-n
+m092,word,separate,separate,majority,oewn-02116958-a,a=oewn-02116958-a b=oewn-06280438-n c=oewn-04179965-n d=oewn-00162033-s e=oewn-01330323-s f=oewn-00570805-s g=oewn-02627934-v h=oewn-01559703-v i=oewn-00652006-v j=oewn-02473085-v k=oewn-01461602-v l=oewn-00656296-v m=oewn-02035003-v n=oewn-02436167-v o=oewn-02034003-v p=oewn-00334996-v q=oewn-02517971-v r=oewn-01560556-v s=oewn-00329612-v
+m093,word,puff,puff,majority,oewn-00006802-v,a=oewn-11518288-n b=oewn-07644079-n c=oewn-06707855-n d=oewn-04040471-n e=oewn-04001232-n f=oewn-03863938-n g=oewn-00839336-n h=oewn-00837162-n i=oewn-01801245-s j=oewn-01201254-v k=oewn-01201647-v l=oewn-00005526-v m=oewn-01816164-v n=oewn-01067294-v o=oewn-00798965-v p=oewn-00264568-v q=oewn-00006802-v
+m094,word,delicious,delicious,all,oewn-02405305-s,a=oewn-07756196-n b=oewn-01813229-s c=oewn-02405305-s
+m095,word,dread,dread,majority,oewn-07536913-n,a=oewn-07536913-n b=oewn-00195400-s c=oewn-01784021-v
+m096,word,touching,touching,third reader,oewn-00047263-n,a=oewn-07424192-n b=oewn-00047263-n c=oewn-01565214-s
+m097,word,let,let,majority,oewn-00803980-v,a=oewn-08047773-n b=oewn-00570110-n c=oewn-02427979-v d=oewn-00773535-v e=oewn-00803980-v f=oewn-00120604-v g=oewn-00497754-v h=oewn-02213685-v
+m098,word,click,click,third reader,oewn-02190110-v,a=oewn-07393823-n b=oewn-07132918-n c=oewn-03907626-n d=oewn-00113648-n e=oewn-01897764-v f=oewn-02190110-v g=oewn-02190307-v h=oewn-01244772-v i=oewn-01057018-v j=oewn-01056721-v k=oewn-00593150-v
+m099,word,tug,tug,third reader,oewn-01456857-v,a=oewn-00116320-n b=oewn-04503138-n c=oewn-01455529-v d=oewn-02412046-v e=oewn-01457247-v f=oewn-01456857-v g=oewn-01455867-v h=oewn-01455720-v i=oewn-01093709-v
+m100,word,base,base,majority,oewn-09238222-n,a=oewn-08030577-n b=oewn-02801449-n c=oewn-03391862-n d=oewn-02801040-n e=oewn-09238222-n f=oewn-08528849-n g=oewn-06670863-n h=oewn-05801562-n i=oewn-02800851-n j=oewn-14988729-n k=oewn-14642431-n l=oewn-13920530-n m=oewn-13831981-n n=oewn-13619037-n o=oewn-08507412-n p=oewn-06311183-n q=oewn-03575144-n r=oewn-02801928-n s=oewn-02801733-n t=oewn-02801276-n u=oewn-01861961-s v=oewn-01597282-s w=oewn-02354354-s x=oewn-02043484-s y=oewn-01594057-s z=oewn-01410788-s aa=oewn-01121104-s ab=oewn-00638550-v ac=oewn-02762071-v ad=oewn-01202706-v
+m101,word,contact,contact,majority,oewn-00745330-v,a=oewn-00040035-n b=oewn-00125700-n c=oewn-14442914-n d=oewn-07353929-n e=oewn-09979596-n f=oewn-06271913-n g=oewn-03098248-n h=oewn-07293990-n i=oewn-03098615-n j=oewn-00745330-v k=oewn-01208316-v
+m102,picture,827,rainbow,all,oewn-09426302-n,a=oewn-09426302-n b=oewn-05959849-n
+m103,word,letter,letter,all,oewn-06841868-n,a=oewn-06636668-n b=oewn-06841868-n c=oewn-10274904-n d=oewn-07188040-n e=oewn-06719443-n f=oewn-02295310-v g=oewn-01696474-v h=oewn-01696338-v
+m104,picture,95,beetle,all,oewn-02167116-n,a=oewn-02167116-n b=oewn-03720925-n
+m105,picture,219,rose,majority,oewn-12640957-n,a=oewn-12640957-n b=oewn-07909228-n c=oewn-04978580-n
+m106,word,fall,fall,majority,oewn-01976312-v,a=oewn-07493671-n b=oewn-15261656-n c=oewn-00077704-n d=oewn-09288526-n e=oewn-00758272-n f=oewn-07442328-n g=oewn-07384870-n h=oewn-00068527-n i=oewn-15194468-n j=oewn-07486511-n k=oewn-07376986-n l=oewn-05119135-n m=oewn-01976312-v n=oewn-01974840-v o=oewn-00147635-v p=oewn-02735838-v q=oewn-02762779-v r=oewn-02534651-v s=oewn-02626293-v t=oewn-02618011-v u=oewn-02309487-v v=oewn-00343098-v w=oewn-00151509-v x=oewn-02571826-v y=oewn-02390295-v z=oewn-02363654-v aa=oewn-02103691-v ab=oewn-02667093-v ac=oewn-02572007-v ad=oewn-02363921-v ae=oewn-02234838-v af=oewn-02234610-v ag=oewn-02234332-v ah=oewn-02041684-v ai=oewn-01988331-v aj=oewn-01988133-v ak=oewn-01545450-v al=oewn-00562452-v am=oewn-00562343-v an=oewn-00531257-v ao=oewn-00361331-v ap=oewn-00347493-v aq=oewn-00342969-v ar=oewn-00342819-v
+m107,word,completed,completed,majority,oewn-00523272-s,a=oewn-00523272-s b=oewn-00554170-s c=oewn-00524304-s
+m108,word,firmly,firmly,third reader,oewn-00092514-r,a=oewn-00051355-r b=oewn-00226317-r c=oewn-00092514-r
+m109,word,pathetic,pathetic,third reader,oewn-00756368-s,a=oewn-01054589-s b=oewn-00908403-s c=oewn-00756368-s
+m110,word,cast,cast,majority,oewn-02983295-n,a=oewn-08254784-n b=oewn-03784903-n c=oewn-13936581-n d=oewn-04684871-n e=oewn-02983295-n f=oewn-02983121-n g=oewn-01248360-n h=oewn-00455648-n i=oewn-00106299-n j=oewn-01636439-v k=oewn-02240805-v l=oewn-01714340-v m=oewn-01509775-v n=oewn-02390955-v o=oewn-01885173-v p=oewn-01666666-v q=oewn-01516062-v r=oewn-01080443-v s=oewn-00983308-v t=oewn-00076153-v
+m111,word,write,write,all,oewn-01694952-v,a=oewn-01702148-v b=oewn-00995046-v c=oewn-01009072-v d=oewn-01709353-v e=oewn-01694952-v f=oewn-01000931-v g=oewn-01703755-v h=oewn-01696729-v
+m112,word,besides,besides,all,oewn-00048072-r,a=oewn-00029433-r b=oewn-00048072-r
+m113,word,whispering,whispering,majority,oewn-07145049-n,a=oewn-07407383-n b=oewn-07145049-n c=oewn-01458817-s
+m114,word,mysterious,mysterious,majority,oewn-00942713-s,a=oewn-00942713-s b=oewn-00903364-s
+m115,word,coffee,coffee,all,oewn-07945759-n,a=oewn-07945759-n b=oewn-12683533-n c=oewn-07945591-n d=oewn-04979718-n
+m116,word,atmosphere,atmosphere,majority,oewn-08516085-n,a=oewn-14548451-n b=oewn-13733165-n c=oewn-08516085-n d=oewn-14543880-n e=oewn-09233511-n f=oewn-04734472-n
+m117,word,agent,agent,majority,oewn-09796794-n,a=oewn-09213796-n b=oewn-09796794-n c=oewn-14802595-n d=oewn-09796453-n e=oewn-10393500-n f=oewn-06343357-n
+m118,word,tired,tired,all,oewn-02440540-a,a=oewn-02440540-a b=oewn-01693210-s
+m119,picture,193,otter,all,oewn-02447450-n,a=oewn-14789964-n b=oewn-02447450-n
+m120,word,vanish,vanish,all,oewn-02160976-v,a=oewn-00427911-v b=oewn-02160976-v c=oewn-02076993-v d=oewn-00428350-v e=oewn-00152881-v
+m121,word,ever,ever,all,oewn-00147423-r,a=oewn-00147423-r b=oewn-00019801-r c=oewn-00213902-r
+m122,word,twirl,twirl,all,oewn-02052840-v,a=oewn-13900557-n b=oewn-00344075-n c=oewn-02052840-v d=oewn-02052000-v
+m123,picture,329,ham,all,oewn-07685636-n,a=oewn-10177815-n b=oewn-07685636-n c=oewn-10177732-n d=oewn-10177603-n
+m124,word,laugh,laugh,all,oewn-00031813-v,a=oewn-07141714-n b=oewn-06891454-n c=oewn-06790941-n d=oewn-00031813-v
+m125,word,preferred,preferred,third reader,oewn-01830440-v,a=oewn-00737286-s b=oewn-01465804-s c=oewn-01830440-v d=oewn-00681308-v e=oewn-02405179-v f=oewn-02405393-v
+m126,word,entirely,entirely,all,oewn-00008423-r,a=oewn-00008423-r b=oewn-00009062-r
+m127,picture,418,bikini,all,oewn-02841003-n,a=oewn-08858288-n b=oewn-02841003-n
+m128,word,creep,creep,majority,oewn-01915881-v,a=oewn-09996447-n b=oewn-07327103-n c=oewn-03134595-n d=oewn-00295712-n e=oewn-01889838-v f=oewn-01915881-v g=oewn-02064516-v h=oewn-02067699-v
+m129,word,pole,pole,all,oewn-03983015-n,a=oewn-09746969-n b=oewn-03983015-n c=oewn-05959426-n d=oewn-13672539-n e=oewn-13635960-n f=oewn-08638674-n g=oewn-08638456-n h=oewn-04420286-n i=oewn-03983516-n j=oewn-03983318-n k=oewn-01374854-v l=oewn-01221216-v m=oewn-00240859-v
+m130,picture,324,milk,all,oewn-07860018-n,a=oewn-09377677-n b=oewn-07860018-n c=oewn-05406377-n d=oewn-07860580-n
+m131,picture,710,cityscape,all,oewn-06219505-n,a=oewn-06219505-n b=oewn-03040134-n
+m132,picture,656,toothbrush,all,oewn-04460427-n,a=oewn-04460427-n b=oewn-05269921-n
+m133,picture,202,peacock,all,oewn-01808784-n,a=oewn-02281909-n b=oewn-01808784-n
+m134,word,streaming,streaming,third reader,oewn-01959729-s,a=oewn-03161489-a b=oewn-11464025-n c=oewn-01959729-s
+m135,picture,422,bomb,all,oewn-02869918-n,a=oewn-02869918-n b=oewn-02870932-n c=oewn-07379793-n
+m136,word,grip,grip,all,oewn-01226565-v,a=oewn-00814187-n b=oewn-03491080-n c=oewn-02776843-n d=oewn-11480680-n e=oewn-10167008-n f=oewn-05202142-n g=oewn-02863980-n h=oewn-01226565-v i=oewn-01577123-v j=oewn-01825070-v
+m137,word,clutch,clutch,all,oewn-01222867-v,a=oewn-00814187-n b=oewn-14056219-n c=oewn-08417827-n d=oewn-08417409-n e=oewn-03059403-n f=oewn-03059144-n g=oewn-03058886-n h=oewn-01215136-v i=oewn-01222867-v j=oewn-00739661-v
+m138,picture,383,spaghetti,majority,oewn-07715748-n,a=oewn-07715748-n b=oewn-07715659-n
+m139,word,fitting,fitting,third reader,oewn-02665841-v,a=oewn-07384204-n b=oewn-03358462-n c=oewn-02733566-n d=oewn-00796669-n e=oewn-01885720-s f=oewn-01373068-s g=oewn-02708690-v h=oewn-02665841-v i=oewn-00301318-v j=oewn-00300894-v k=oewn-02663315-v l=oewn-02741628-v m=oewn-02344409-v n=oewn-01185870-v o=oewn-00457695-v
+m140,word,three,three,all,oewn-13766184-n,a=oewn-13766184-n b=oewn-04487671-n c=oewn-02194219-s
+m141,picture,104,bouquet,all,oewn-02882329-n,a=oewn-02882329-n b=oewn-04987712-n
+m142,word,handwriting,handwriting,majority,oewn-06415036-n,a=oewn-06415036-n b=oewn-00616017-n
+m143,word,stupid,stupid,all,oewn-00441328-a,a=oewn-00441328-a b=oewn-01339540-a c=oewn-10686626-n d=oewn-00438360-s
+m144,word,flag,flag,all,oewn-03359749-n,a=oewn-03359749-n b=oewn-06505149-n c=oewn-12432427-n d=oewn-06888144-n e=oewn-03947170-n f=oewn-03360185-n g=oewn-02161498-n h=oewn-01042422-v i=oewn-00512121-v j=oewn-01989538-v k=oewn-01674067-v l=oewn-00156293-v
+m145,picture,724,cyclone,majority,oewn-11463817-n,a=oewn-14544904-n b=oewn-11463817-n
+m146,word,bulging,bulging,all,oewn-00539559-a,a=oewn-00539559-a b=oewn-01356466-s
+m147,picture,128,dove,all,oewn-01814978-n,a=oewn-09273457-n b=oewn-01814978-n c=oewn-10047848-n d=oewn-07662012-n e=oewn-06894544-n
+m148,word,happiness,happiness,all,oewn-14010908-n,a=oewn-14010908-n b=oewn-07541996-n
+m149,word,effort,effort,majority,oewn-00622867-n,a=oewn-00787849-n b=oewn-00622867-n c=oewn-00037483-n d=oewn-00799906-n
+m150,word,drip,drip,all,oewn-02075070-v,a=oewn-07447159-n b=oewn-07397923-n c=oewn-03246363-n d=oewn-02075070-v e=oewn-01614420-v
+m151,word,globe,globe,all,oewn-03445436-n,a=oewn-09293800-n b=oewn-13922097-n c=oewn-03445436-n
+m152,word,arched,arched,majority,oewn-02323141-s,a=oewn-02649715-a b=oewn-02323141-s
+m153,word,helmet,helmet,all,oewn-03518281-n,a=oewn-03518520-n b=oewn-03518281-n
+m154,word,corn,corn,majority,oewn-07747928-n,a=oewn-12164193-n b=oewn-12165097-n c=oewn-07747928-n d=oewn-14388207-n e=oewn-12164634-n f=oewn-07923117-n g=oewn-04635166-n h=oewn-01181452-v i=oewn-00529305-v
+m155,word,wand,wand,all,oewn-04556915-n,a=oewn-04556915-n b=oewn-13185183-n c=oewn-07282278-n d=oewn-02812499-n
+m156,word,living,living,third reader,oewn-00932115-s,a=oewn-02766901-a b=oewn-05818587-n c=oewn-07962404-n d=oewn-13984978-n e=oewn-13386459-n f=oewn-01947891-s g=oewn-00005838-s h=oewn-00932115-s i=oewn-00932022-s j=oewn-00100425-s
+m157,word,bark,bark,majority,oewn-01049617-v,a=oewn-13183195-n b=oewn-07391331-n c=oewn-02796222-n d=oewn-07391221-n e=oewn-01049468-v f=oewn-01266468-v g=oewn-01266348-v h=oewn-01049617-v i=oewn-00512844-v
+m158,picture,697,brick,all,oewn-02901103-n,a=oewn-02901103-n b=oewn-09893894-n
+m159,picture,226,shamrock,majority,oewn-11773406-n,a=oewn-11774169-n b=oewn-12723950-n c=oewn-11773406-n
+m160,word,plastic,plastic,all,oewn-14616790-n,a=oewn-14616790-n b=oewn-13397185-n c=oewn-00848000-s d=oewn-02373522-s e=oewn-00588059-s
+m161,word,bat,bat,all,oewn-02141851-n,a=oewn-02141851-n b=oewn-00459480-n c=oewn-04299552-n d=oewn-03136727-n e=oewn-02809564-n f=oewn-01415827-v g=oewn-00008195-v h=oewn-01416215-v i=oewn-01416090-v j=oewn-01415566-v
+m162,picture,173,lizard,all,oewn-01677105-n,a=oewn-01677105-n b=oewn-10294171-n
+m163,word,car,car,all,oewn-02961779-n,a=oewn-02961779-n b=oewn-02963378-n c=oewn-02963937-n d=oewn-02963788-n e=oewn-02937835-n
+m164,picture,417,bell,all,oewn-02827590-n,a=oewn-10862171-n b=oewn-02827590-n c=oewn-10861972-n d=oewn-03227219-n e=oewn-10861809-n f=oewn-07391844-n g=oewn-15252389-n h=oewn-13908953-n i=oewn-03020822-n j=oewn-02828000-n
+m165,word,corner,corner,all,oewn-08561994-n,a=oewn-08561994-n b=oewn-08561850-n c=oewn-03114532-n d=oewn-03114137-n e=oewn-08677624-n f=oewn-13895060-n g=oewn-14468538-n h=oewn-14432355-n i=oewn-09279917-n j=oewn-08562168-n k=oewn-03114344-n l=oewn-02447789-v m=oewn-01938064-v n=oewn-01913268-v
+m166,word,stack,stack,all,oewn-07979701-n,a=oewn-07979701-n b=oewn-13796604-n c=oewn-06506637-n d=oewn-04254303-n e=oewn-04033980-n f=oewn-01506584-v g=oewn-01506036-v h=oewn-01467410-v
+m167,word,experience,experience,third reader,oewn-07300108-n,a=oewn-05766056-n b=oewn-05993469-n c=oewn-07300108-n d=oewn-02114674-v e=oewn-00598039-v f=oewn-02112480-v g=oewn-01775456-v h=oewn-00120854-v
+m168,word,engine,engine,all,oewn-03292644-n,a=oewn-03292644-n b=oewn-11437675-n c=oewn-03690149-n d=oewn-03292914-n
+m169,picture,746,fog,all,oewn-11478731-n,a=oewn-11478731-n b=oewn-14545250-n c=oewn-05692366-n
+m170,word,wicked,wicked,all,oewn-02523798-a,a=oewn-02523798-a b=oewn-02044938-s c=oewn-01516947-s d=oewn-02130013-s e=oewn-01630074-s
+m171,picture,591,pencil,all,oewn-03914323-n,a=oewn-03914323-n b=oewn-14820918-n c=oewn-13885623-n d=oewn-03914575-n
+m172,word,beak,beak,all,oewn-01760949-n,a=oewn-01761151-n b=oewn-01760949-n c=oewn-12896354-n d=oewn-05606462-n e=oewn-01246038-v
+m173,word,enthusiasm,enthusiasm,all,oewn-07570579-n,a=oewn-07570579-n b=oewn-04641897-n c=oewn-05678187-n
+m174,word,bolt,bolt,third reader,oewn-02869005-n,a=oewn-11539554-n b=oewn-02869446-n c=oewn-02869271-n d=oewn-00557020-n e=oewn-02869626-n f=oewn-02869005-n g=oewn-00205792-n h=oewn-00196288-r i=oewn-00279015-r j=oewn-01970046-v k=oewn-01351520-v l=oewn-01205271-v m=oewn-02077642-v n=oewn-02014892-v o=oewn-01176230-v p=oewn-00437257-v
+m175,word,careful,careful,all,oewn-00309819-a,a=oewn-00309819-a b=oewn-01984552-s c=oewn-01275071-s d=oewn-02465750-s e=oewn-01901166-s
+m176,word,magic,magic,all,oewn-05976844-n,a=oewn-05976844-n b=oewn-00100771-n c=oewn-01580464-s
+m177,word,mass,mass,third reader,oewn-05031420-n,a=oewn-01044274-n b=oewn-05031420-n c=oewn-07047240-n d=oewn-13796604-n e=oewn-07047100-n f=oewn-07978738-n g=oewn-09370952-n h=oewn-08197108-n i=oewn-05106651-n j=oewn-00469231-s k=oewn-02028014-v
+m178,word,load,load,third reader,oewn-01492646-v,a=oewn-03685312-n b=oewn-13794608-n c=oewn-02967841-n d=oewn-13794453-n e=oewn-11469898-n f=oewn-05841069-n g=oewn-11466163-n h=oewn-04558661-n i=oewn-03685574-n j=oewn-01492646-v k=oewn-01492993-v l=oewn-02236692-v m=oewn-01614988-v n=oewn-00488684-v
+m179,word,wrap,wrap,all,oewn-01285811-v,a=oewn-04612804-n b=oewn-07714527-n c=oewn-04613084-n d=oewn-01285811-v e=oewn-01525056-v f=oewn-01583316-v g=oewn-01565259-v
+m180,word,honour,honour,majority,oewn-14460341-n,a=oewn-14460341-n b=oewn-06709228-n c=oewn-04876319-n d=oewn-04857203-n e=oewn-02551772-v f=oewn-02462665-v g=oewn-02242413-v
+m181,word,lump,lump,third reader,oewn-09330206-n,a=oewn-07977630-n b=oewn-14338619-n c=oewn-10294336-n d=oewn-09330206-n e=oewn-01388574-v f=oewn-00658687-v
+m182,word,matter,matter,third reader,oewn-05696202-n,a=oewn-05679169-n b=oewn-05822417-n c=oewn-00021007-n d=oewn-05696202-n e=oewn-05176769-n f=oewn-06376912-n g=oewn-02651923-v
+m183,picture,337,jar,all,oewn-03598713-n,a=oewn-03598713-n b=oewn-13789962-n c=oewn-07353698-n
+m184,word,crush,crush,all,oewn-01596858-v,a=oewn-14786545-n b=oewn-08200316-n c=oewn-07559739-n d=oewn-00358915-n e=oewn-02429499-v f=oewn-01596858-v g=oewn-01104324-v h=oewn-00339895-v i=oewn-01804206-v j=oewn-01495601-v k=oewn-01106247-v l=oewn-00560467-v
+m185,word,banana,banana,all,oewn-07769568-n,a=oewn-12372804-n b=oewn-07769568-n
+m186,word,rub,rub,all,oewn-01252288-v,a=oewn-05699109-n b=oewn-00125946-n c=oewn-01252288-v d=oewn-01253472-v e=oewn-02124339-v
+m187,word,trade,trade,majority,oewn-02263812-v,a=oewn-01093829-n b=oewn-00607485-n c=oewn-01098359-n d=oewn-01112179-n e=oewn-08453572-n f=oewn-11540382-n g=oewn-01111592-n h=oewn-02265169-v i=oewn-02264892-v j=oewn-02734659-v k=oewn-02263812-v l=oewn-02249738-v
+m188,picture,322,garlic,majority,oewn-07834253-n,a=oewn-12455280-n b=oewn-07834253-n
+m189,word,observe,observe,all,oewn-02173796-v,a=oewn-02158938-v b=oewn-01022014-v c=oewn-02123398-v d=oewn-02173796-v e=oewn-02462665-v f=oewn-02584595-v g=oewn-02460829-v h=oewn-00734575-v i=oewn-02584957-v
+m190,word,bottom,bottom,all,oewn-08529042-n,a=oewn-02449895-a b=oewn-08528313-n c=oewn-08529042-n d=oewn-05566889-n e=oewn-15281056-n f=oewn-09240545-n g=oewn-09250335-n h=oewn-02881464-n i=oewn-00231570-s j=oewn-02342695-v k=oewn-01240922-v l=oewn-00730916-v
+m191,word,sunset,sunset,third reader,oewn-11538209-n,a=oewn-15194295-n b=oewn-11538209-n c=oewn-07358615-n d=oewn-01644845-s e=oewn-01017440-s
+m192,word,dying,dying,third reader,oewn-00003938-a,a=oewn-00003938-a b=oewn-15168437-n c=oewn-00814817-s d=oewn-00359085-v e=oewn-02114272-v f=oewn-01788772-v g=oewn-00435327-v h=oewn-01833417-v i=oewn-01789061-v j=oewn-01557816-v k=oewn-01077307-v l=oewn-00539403-v m=oewn-00355499-v n=oewn-00224721-v
+m193,word,relieve,relieve,majority,oewn-02317976-v,a=oewn-00063866-v b=oewn-02417305-v c=oewn-02570061-v d=oewn-01819152-v e=oewn-02556565-v f=oewn-00938680-v g=oewn-00082316-v h=oewn-02317976-v i=oewn-02317862-v j=oewn-00895399-v k=oewn-00199442-v
+m194,word,tangle,tangle,majority,oewn-01465557-v,a=oewn-09477542-n b=oewn-05693684-n c=oewn-02683607-v d=oewn-01523757-v e=oewn-01476664-v f=oewn-01465557-v
+m195,picture,702,bus,all,oewn-02927500-n,a=oewn-02927500-n b=oewn-05738536-n c=oewn-02928097-n d=oewn-02927938-n
+m196,word,panda,panda,all,oewn-02513086-n,a=oewn-02513086-n b=oewn-02512446-n
+m197,word,suffering,suffering,majority,oewn-07510467-n,a=oewn-14347683-n b=oewn-14472376-n c=oewn-07511603-n d=oewn-07510467-n e=oewn-02468099-s f=oewn-01153708-s
+m198,picture,426,boomerang,all,oewn-02875324-n,a=oewn-02875324-n b=oewn-00073852-n
+m199,picture,277,broccoli,majority,oewn-07730735-n,a=oewn-11897272-n b=oewn-07730735-n
+m200,picture,721,construction,majority,oewn-00912746-n,a=oewn-00912746-n b=oewn-06324641-n c=oewn-05779833-n d=oewn-04348764-n e=oewn-00875059-n f=oewn-07188610-n g=oewn-01106542-n
+m201,picture,188,mushroom,majority,oewn-13018679-n,a=oewn-13021801-n b=oewn-13021651-n c=oewn-13018679-n d=oewn-11462169-n e=oewn-07750720-n
+m202,word,professional,professional,majority,oewn-01874674-a,a=oewn-01874674-a b=oewn-02850580-a c=oewn-01876050-a d=oewn-02850390-a e=oewn-10499838-n f=oewn-10500168-n g=oewn-10318149-n h=oewn-02567172-s
+m203,picture,101,blowfish,all,oewn-02657650-n,a=oewn-07797948-n b=oewn-02657650-n
+m204,word,team,team,all,oewn-08225481-n,a=oewn-08225481-n b=oewn-08001826-n c=oewn-01091696-v
+m205,picture,858,sun,all,oewn-09473312-n,a=oewn-09473312-n b=oewn-15188844-n c=oewn-11505767-n d=oewn-10694335-n e=oewn-09473603-n
+m206,word,western,western,majority,oewn-00828199-s,a=oewn-00828657-a b=oewn-00829509-a c=oewn-06628388-n d=oewn-07714417-n e=oewn-00828199-s f=oewn-00828321-s
+m207,picture,365,potato,all,oewn-07726361-n,a=oewn-07726361-n b=oewn-12918253-n
+m208,picture,230,skunk,all,oewn-02448346-n,a=oewn-10559272-n b=oewn-07491635-n c=oewn-03997192-n d=oewn-02448346-n
+m209,picture,544,magnet,all,oewn-03710918-n,a=oewn-03710918-n b=oewn-05859350-n
+m210,word,mound,mound,majority,oewn-07978094-n,a=oewn-03797867-n b=oewn-09349568-n c=oewn-07978094-n d=oewn-03797581-n e=oewn-00724235-n f=oewn-01664280-v
+m211,word,conditions,conditions,third reader,oewn-13946252-n,a=oewn-13946252-n b=oewn-13946063-n c=oewn-11545095-n
+m212,word,heavily,heavily,majority,oewn-00511190-r,a=oewn-00177869-r b=oewn-00510010-r c=oewn-00511190-r d=oewn-00504667-r e=oewn-00357411-r f=oewn-00178140-r g=oewn-00178004-r
+m213,word,guy,guy,all,oewn-10172934-n,a=oewn-03477097-n b=oewn-10172934-n c=oewn-03476902-n d=oewn-00853615-v e=oewn-00272319-v
+m214,word,kind,kind,all,oewn-01374976-a,a=oewn-01374976-a b=oewn-05847533-n c=oewn-01245155-s d=oewn-01044891-s
+m215,word,impossible,impossible,all,oewn-01828578-a,a=oewn-01828578-a b=oewn-05800454-n c=oewn-02427488-s d=oewn-02445119-s
+m216,word,collapse,collapse,all,oewn-01993067-v,a=oewn-14089685-n b=oewn-07375728-n c=oewn-00328336-n d=oewn-07493085-n e=oewn-01993067-v f=oewn-00030640-v g=oewn-02087744-v h=oewn-02045722-v i=oewn-01993576-v j=oewn-01789398-v k=oewn-00224886-v
+m217,word,smart,smart,majority,oewn-01338411-s,a=oewn-00440447-a b=oewn-14355278-n c=oewn-00978678-s d=oewn-01338411-s e=oewn-00206887-s f=oewn-01517459-s g=oewn-00983335-s h=oewn-00184018-s i=oewn-02126629-v
+m218,word,fight,fight,majority,oewn-01092746-v,a=oewn-00955670-n b=oewn-01173452-n c=oewn-04844656-n d=oewn-07199051-n e=oewn-00447478-n f=oewn-01092746-v g=oewn-01093838-v h=oewn-02412468-v i=oewn-02595732-v
+m219,word,underwater,underwater,all,oewn-02481727-s,a=oewn-02481727-s b=oewn-00125557-s
+m220,picture,401,abacus,all,oewn-02668826-n,a=oewn-02668977-n b=oewn-02668826-n
+m221,word,orange,orange,third reader,oewn-00379954-s,a=oewn-09402617-n b=oewn-07763583-n c=oewn-04972356-n d=oewn-12729053-n e=oewn-15015777-n f=oewn-00379954-s
+m222,word,hurt,hurt,all,oewn-02126629-v,a=oewn-14309164-n b=oewn-07511603-n c=oewn-07510467-n d=oewn-07435138-n e=oewn-00403900-n f=oewn-01321683-s g=oewn-00683799-s h=oewn-02126629-v i=oewn-00064414-v j=oewn-01796596-v k=oewn-00261356-v l=oewn-01797206-v m=oewn-00064841-v
+m223,word,mumble,mumble,all,oewn-01046405-v,a=oewn-07141960-n b=oewn-01046405-v c=oewn-01177521-v
+m224,word,scold,scold,all,oewn-00826456-v,a=oewn-10581289-n b=oewn-00826456-v c=oewn-00911526-v
+m225,word,peanut,peanut,all,oewn-07753721-n,a=oewn-11769280-n b=oewn-11768970-n c=oewn-10430185-n d=oewn-07753721-n e=oewn-01476496-s
+m226,word,grab,grab,all,oewn-01441809-v,a=oewn-03455825-n b=oewn-00139776-n c=oewn-01441809-v d=oewn-02309628-v e=oewn-02103517-v f=oewn-02363216-v g=oewn-01352965-v h=oewn-00739481-v
+m227,picture,835,satellite,all,oewn-04144527-n,a=oewn-04144527-n b=oewn-10572067-n c=oewn-09447148-n
+m228,word,teach,teach,all,oewn-00830768-v,a=oewn-11353998-n b=oewn-00830768-v c=oewn-00274533-v
+m229,word,warmth,warmth,majority,oewn-05023937-n,a=oewn-05733472-n b=oewn-07561649-n c=oewn-05023937-n d=oewn-04635549-n e=oewn-04634357-n
+m230,word,dripping,dripping,third reader,oewn-00463703-r,a=oewn-07422059-n b=oewn-07397923-n c=oewn-00463703-r d=oewn-02075070-v e=oewn-01614420-v
+m231,word,sink,sink,third reader,oewn-01993887-v,a=oewn-04230655-n b=oewn-13577118-n c=oewn-09458643-n d=oewn-03002170-n e=oewn-01989937-v f=oewn-01990883-v g=oewn-01976145-v h=oewn-01993887-v i=oewn-01975943-v j=oewn-02043524-v k=oewn-00433792-v l=oewn-01992900-v m=oewn-01532886-v
+m232,word,giant,giant,majority,oewn-09511841-n,a=oewn-01326422-n b=oewn-09958449-n c=oewn-08073223-n d=oewn-10148670-n e=oewn-10148446-n f=oewn-09511841-n g=oewn-09311675-n h=oewn-01388707-s
+m233,word,none,none,all,oewn-02276797-s,a=oewn-15253583-n b=oewn-01036417-n c=oewn-00025041-r d=oewn-02276797-s
+m234,picture,848,snowflake,all,oewn-11529484-n,a=oewn-11529484-n b=oewn-01541271-n
+m235,picture,569,newspaper,majority,oewn-06277798-n,a=oewn-06277798-n b=oewn-08079806-n c=oewn-03827711-n d=oewn-14985861-n
+m236,picture,229,shrimp,majority,oewn-01989447-n,a=oewn-10563101-n b=oewn-07810135-n c=oewn-01989447-n
+m237,word,scan,scan,third reader,oewn-01321319-v,a=oewn-00645186-n b=oewn-04149614-n c=oewn-02156934-v d=oewn-02156708-v e=oewn-01321319-v f=oewn-02667220-v g=oewn-01859433-v h=oewn-01053700-v i=oewn-00629157-v
+m238,word,terrified,terrified,all,oewn-00080947-s,a=oewn-00080947-s b=oewn-01784760-v
+m239,word,triumphant,triumphant,majority,oewn-00708342-s,a=oewn-00708342-s b=oewn-00698658-s
+m240,word,off,off,majority,oewn-00194904-r,a=oewn-01655911-a b=oewn-01656338-a c=oewn-00234667-r d=oewn-00236984-r e=oewn-00194904-r f=oewn-02090070-s g=oewn-02378437-s h=oewn-00035367-s i=oewn-02488014-v
+m241,word,heavy,heavy,all,oewn-01188475-a,a=oewn-01188475-a b=oewn-01194226-a c=oewn-01196916-a d=oewn-01192305-a e=oewn-01195161-a f=oewn-01194770-a g=oewn-10186954-n h=oewn-05938368-n i=oewn-00357411-r j=oewn-00990957-s k=oewn-00504399-s l=oewn-00464442-s m=oewn-02524297-s n=oewn-02425186-s o=oewn-02420355-s p=oewn-02420243-s q=oewn-02411163-s r=oewn-01460500-s s=oewn-01302121-s t=oewn-01281533-s u=oewn-01196329-s v=oewn-01192034-s w=oewn-01186658-s x=oewn-01149124-s y=oewn-01088956-s z=oewn-00840954-s aa=oewn-00840083-s ab=oewn-00811237-s ac=oewn-00696469-s ad=oewn-00174652-s
+m242,picture,334,hot pepper,all,oewn-07737070-n,a=oewn-12922781-n b=oewn-07737070-n
+m243,picture,13,bowling,all,oewn-00462843-n,a=oewn-00462843-n b=oewn-00105796-n c=oewn-00042478-n
+m244,word,stinging,stinging,all,oewn-14355490-n,a=oewn-14355490-n b=oewn-01376931-s
+m245,word,sloth,sloth,all,oewn-02459593-n,a=oewn-04644801-n b=oewn-02459593-n c=oewn-00760148-n

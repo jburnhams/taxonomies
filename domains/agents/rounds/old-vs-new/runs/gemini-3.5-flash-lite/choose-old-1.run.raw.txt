@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "id,answer\na41,effort-level\na31,mcp-server\na55,artifact-revision\na26,tool-surface\na43,model-capability\na12,context-file\na68,harness-richness\na62,permission-mode\na61,escalation\na36,context-file\na56,artifact-starter\na57,eval\na15,none\na03,memory\na39,model-prompt\na08,approval\na06,none\na04,none\na18,sub-agent\na40,context-window\na66,handoff\na42,run-budget\na34,skill\na32,mcp\na45,model-provider\na65,trigger\na67,sub-agent\na47,agent-sdk\na16,approval\na14,self-verification\na33,plugin\na44,none\na64,blocking-monitor\na28,tool-result\na24,attendance\na20,pipeline\na01,compaction\na21,trigger\na46,language-model\na27,agent-tool\na54,artifact\na37,context-file\na53,trace\na58,benchmark\na11,none\na22,hook\na17,handoff\na51,session\na60,replay\na30,mcp-app\na59,none\na29,none\na02,none\na09,permission-mode\na23,none\na19,orchestrator\na63,attendance\na35,none\na13,code-review\na05,steer\na10,sandbox\na49,agent\na52,transcript\na48,harness\na07,system-reminder\na38,system-prompt\na50,run\na25,harness-richness",
+            "thoughtSignature": "EqQBCqEBAVjVB3swqj2/hLLllv33vrSRpmaZ7q6zwI1Uqa5ik0mFBxaUzt1xbm11NyW8AhgM00dWB3ZJZlLDvkASi1ifyNgxYjbnbr07e+9i1uGa4tc/dFyOgsj5Pf6KJ9wzlJoUlzSu4upzURkKZca89IAnHiDe8/lDJA0ligQUmVDmSnHTZGCuKIjhs2S6f6S3rxygYNUfBaym6EbU0npISo0h1OQ="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 7758,
+    "candidatesTokenCount": 484,
+    "totalTokenCount": 8242,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7758
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "ewgua7XpLauzkdUPvKyykQk"
+}

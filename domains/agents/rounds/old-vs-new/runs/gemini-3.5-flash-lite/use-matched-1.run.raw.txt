@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "id,answer\nb78,right\nb43,wrong\nb36,right\nb01,wrong\nb50,right\nb09,wrong\nb42,right\nb27,wrong\nb41,wrong\nb02,right\nb75,wrong\nb53,wrong\nb83,wrong\nb26,right\nb19,wrong\nb48,right\nb20,right\nb81,wrong\nb14,right\nb73,wrong\nb28,right\nb72,right\nb68,right\nb86,right\nb24,right\nb21,wrong\nb65,wrong\nb54,right\nb30,right\nb18,right\nb16,right\nb67,wrong\nb49,wrong\nb23,wrong\nb58,right\nb25,wrong\nb33,wrong\nb38,wrong\nb79,wrong\nb82,right\nb11,wrong\nb51,right\nb15,wrong\nb63,wrong\nb88,right\nb46,right\nb29,wrong\nb56,wrong\nb60,right\nb32,right\nb76,right\nb13,wrong\nb12,right\nb71,wrong\nb55,wrong\nb45,wrong\nb64,right\nb03,wrong\nb47,wrong\nb84,right\nb80,right\nb44,right\nb22,right\nb74,right\nb87,wrong\nb39,wrong\nb06,right\nb85,wrong\nb17,wrong\nb52,right\nb62,right\nb70,right\nb59,wrong\nb69,wrong\nb34,right\nb10,right\nb77,wrong\nb31,wrong\nb37,wrong\nb08,right\nb40,right\nb35,wrong\nb04,right",
+            "thoughtSignature": "EqMBCqABAVjVB3saDRfSUsvQIU80IZWAYEX8HYzPwRnpeNbLXEK06TuevqIgQC9nlJPZh+HuHX/45h+Q7hwPfBUrBZP5HOMCeA5pTg5iCYaXkH84rF2xlNRsA5kX1fpXSmfCky7XKN+tUMhULgRThTpfdQcST3HTRahoBJCOUbtYIYtNDHcxnlVYdRLdz13v8gSfG5P5YR1AKAXy0VZECPJFcgrKyQ=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 9746,
+    "candidatesTokenCount": 501,
+    "totalTokenCount": 10247,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 9746
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "gAgua4-1Bcu4kdUPxPHbkQY"
+}

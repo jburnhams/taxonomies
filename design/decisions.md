@@ -43,6 +43,7 @@ Each row gives the recommendation, the stored source it rests on (paths are in
 | J42 | Whose borders do maps draw? | **De facto ones, with disputed places marked** (2026-12-24, "Agreed to all") | what Etch draws | `design/places.md` |
 | J43 | Which flag shapes are drawn against? | **True proportions; 4:3 only for tiles. Etch holds the flags** (2026-12-24, "Agreed to all") | a child should learn the real shape | `design/places.md` |
 | J44 | When does an outside definition count as the same, and how wide is too wide? | **The same when no example fits one but not the other; a general word is not a wider match** (2026-12-24, "Adopt it") | same | `design/reuse.md` §1; [`second-reading.md`](../domains/agents/second-reading.md); the `check-terms` prompt in strata-taxonomy |
+| J45 | How far do we cut back Category and Relations, now that they did not help readers? | **They stay on the 44 agents terms and are added nowhere else; other domains get a parent and outside matches** (2026-12-25, "Stop, and merge both") | same | `design/reuse.md` §§2, 3, 6; spec §4; [the test](../domains/agents/rounds/old-vs-new/results.md) |
 
 ## Proposed 2026-11-26 (prompts domain, method v1.1)
 

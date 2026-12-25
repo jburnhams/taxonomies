@@ -1,0 +1,23 @@
+{
+  "family": "gemini",
+  "route": "api",
+  "tool": "Google AI Studio generateContent (v1beta)",
+  "tool_version": "v1beta",
+  "model": "gemini-3.5-flash-lite",
+  "effort": "default (no thinking or sampling settings sent)",
+  "date_utc": "2026-12-25T06:09Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (an API call carries only the prompt)"
+  },
+  "system_prompt_caveat": "No system instruction was sent; the model's own training is the only thing behind the prompt.",
+  "deviations": [],
+  "credential": "GEMINI_FREE_API_KEY (free tier; the paid key was not used)",
+  "prompt_file": "prompts/use-new-2.md",
+  "prompt_sha256": "3383a00c2ff78cd308e6dc715c31384069d6bd4ad104d9b87c35afb4c7eef76b",
+  "answer_file": "answers/gemini-3.5-flash-lite/use-new-2.csv",
+  "answer_sha256": "a9bf815ad5c9586e0e3f10b7765ea31b92c2337f4ea874724248183418035966",
+  "raw_file": "use-new-2.run.raw.txt"
+}

@@ -28,7 +28,7 @@ domain. Layout and reading order are in [`README.md`](./README.md).
   `check` says whether a script, a judgement or Jonathan settles it.
 - **Reuse first** (J38-J40): look in the outside sources in [`design/reuse.md`](./design/reuse.md) before defining a
   term, and record the match, or where you looked, in the domain's `matches.sssom.tsv`. Categories and typed relations
-  are on trial in `domains/agents/` only. `tools/check_ontology.py` needs Java and `pip install owlready2==0.51`.
+  stay on the 44 kernel terms of `domains/agents/` and are added nowhere else (J45). `tools/check_ontology.py` needs Java and `pip install owlready2==0.51`.
 - **Requests**: domain repos ask for terms through [`tools/term.py`](./tools/term.py)
   (`lookup`, `changes`) and `term-request` issues in this repo. When working on a
   domain, run `python3 tools/term.py intake --write` first and answer each `open` record in

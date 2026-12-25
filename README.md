@@ -46,7 +46,7 @@ changing in [`design/source-check-2026-11-25.md`](./design/source-check-2026-11-
 labels to revisit under J35 in [`design/label-audit-2026-11-30.md`](./design/label-audit-2026-11-30.md).
 
 **The method, in full**: [`design/process.md`](./design/process.md) (step by step),
-[`design/reuse.md`](./design/reuse.md) (look for an outside definition first; on trial) and
+[`design/reuse.md`](./design/reuse.md) (look for an outside definition first) and
 [`design/spec.md`](./design/spec.md) (what the files contain, the rules, governance and
 tests), with every rule citing a stored source by path and page.
 [`design/decisions.md`](./design/decisions.md) lists the choices only Jonathan can make.

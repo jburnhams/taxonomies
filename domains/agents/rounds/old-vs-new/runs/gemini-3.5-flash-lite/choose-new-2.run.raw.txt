@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "id,answer\na14,self-verification\na46,language-model\na59,none\na56,artifact-starter\na44,model-provider\na05,steer\na02,none\na52,transcript\na41,effort-level\na30,mcp-app\na38,system-prompt\na25,harness-richness\na09,permission-mode\na34,skill\na26,tool-surface\na51,session\na48,harness\na12,none\na10,sandbox\na19,orchestrator\na57,eval\na21,trigger\na22,hook\na32,mcp\na61,escalation\na07,system-reminder\na03,memory\na15,none\na62,permission-mode\na54,artifact\na06,none\na08,allow-list\na37,none\na29,none\na50,run\na60,replay\na13,code-review\na23,none\na33,plugin\na04,truncation\na36,context-file\na58,benchmark\na35,none\na66,handoff\na16,approval\na55,artifact-revision\na20,pipeline\na63,attendance\na67,none\na28,tool-result\na27,agent-tool\na24,attendance\na18,sub-agent\na65,trigger\na53,trace\na17,handoff\na39,model-prompt\na68,harness-richness\na45,model-provider\na47,agent-sdk\na31,mcp-server\na64,none\na01,compaction\na42,none\na49,agent\na43,model-capability\na40,context-window\na11,none",
+            "thoughtSignature": "EqQBCqEBAVjVB3s+rmmlsGkmEfcjL1klsCpaBbx1qn3PQssNHnC940ZhiAmRgEeHSmfgV8tiCH6mkUl5qrNE4omCuvOHTVF3Mppu7Ux5PdLgcmrSX632lRqs5mDT8rZJnj8oEKf8VVTKkx55axWJ/3NNUoxyUU/+cC5lYiprbTuaicbcoKoeyXgAEiHhWY3N9J12OlsJKTt9A7C2Stg5p1deN/+cm7Q="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 8322,
+    "candidatesTokenCount": 479,
+    "totalTokenCount": 8801,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 8322
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "gwgua4CJIraK7M8P2bjRiQ8"
+}

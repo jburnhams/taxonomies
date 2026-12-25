@@ -1,0 +1,69 @@
+id|item|key
+a01|Just before the next request the program swaps the first forty messages for a two-page digest, as they would no longer fit.|compaction
+a02|Overnight, a job goes through last week's finished logs and rewrites the notes that next week's jobs will open with. The rewriting.|none
+a03|A text file the assistant wrote on Monday, which Tuesday's job opens to see what the user likes.|memory
+a04|A log of 90,000 characters is clipped to its first 30,000 on its way back from the shell. The clipping.|none
+a05|The program slips in a line: "You have opened this file five times. Try something else."|steer
+a06|While it works, its owner types: "Use Postgres instead."|none
+a07|The program adds a line: "The calendar connection dropped and three calls were lost."|none
+a08|A list in the settings lets `git status` go ahead and nobody is asked. The moment it is let through.|approval
+a09|The switch that says writes must be put to somebody first and reads need not be.|permission-mode
+a10|All commands go off inside a box with no network and one visible folder.|sandbox
+a11|Each helper gets its own checkout, so that their edits do not collide.|none
+a12|A file saying that changes to billing code need two people's sign-off before they go into main.|none
+a13|The team lead reads the change, spots a missing null check and sends it back before it goes into main.|code-review
+a14|Having finished the edit, it runs the tests and reads over its diff before saying it is done.|self-verification
+a15|The build server refuses to merge until the linter passes.|none
+a16|A cheap classifier decides a shell command is harmless and lets it go ahead. The letting.|approval
+a17|The triage bot gives the customer to the billing bot, which answers from then on.|handoff
+a18|Five copies each search one folder and send back a paragraph. One of the five.|sub-agent
+a19|The one that sent out the five copies and writes the final answer.|orchestrator
+a20|When planning succeeds, implementing begins; when that succeeds, reviewing begins. All of it is laid down beforehand in a file.|pipeline
+a21|The cron line that sets off the nightly dependency check.|trigger
+a22|A shell line the user set up to tidy each file as soon as the program has saved it.|hook
+a23|A function that the product's own developers wrote inside its code, called ahead of each request.|none
+a24|Nobody will look at it until the morning. Which fact about the job is this?|attendance
+a25|One product is a hundred-line loop and a shell; another adds planning, checking, notes and helpers. What differs between them?|harness-richness
+a26|Twelve functions are offered at the start and forty more can be looked up when wanted. All fifty-two.|tool-surface
+a27|`search_tickets`, which takes a query string and a limit.|agent-tool
+a28|The line "no tickets found", which the model reads after its search.|tool-result
+a29|The customer record that vanished from the live database when the call went through.|none
+a30|A seat map that the airline's connector supplies and the chat program draws in a frame, where you can click a seat.|mcp-app
+a31|A process on a laptop that lets any compatible assistant read the calendar.|mcp-server
+a32|The published rules that such a process and its callers both follow when they exchange messages.|mcp
+a33|One install that brings three sets of guidance, two start-up commands and a calendar connection.|plugin
+a34|A directory with advice on making slides and some templates, opened only if somebody wants slides.|skill
+a35|`/deploy`, typed by whoever wants a release.|none
+a36|Markdown at the top of a repository, always read at the start: "use tabs; run make test".|context-file
+a37|Rules that the IT department put on every laptop, picked up automatically whichever project is open.|context-file
+a38|The vendor's own opening text, the same in every project: "You are a careful engineer..."|system-prompt
+a39|Everything posted in the 17th request: opening text, function descriptions, messages so far.|model-prompt
+a40|200,000 tokens: the most it will take at once.|context-window
+a41|Picking "high" and not "medium" for how hard it thinks.|effort-level
+a42|A cap of five dollars on the whole job.|none
+a43|It accepts photographs; its cheaper sibling does not.|model-capability
+a44|The vendor allows a hundred requests a minute.|none
+a45|An endpoint that answers for forty different sets of weights, some of them other people's.|model-provider
+a46|Seventy billion parameters that turn tokens into more tokens.|language-model
+a47|A pip package with classes for loops and for registering functions.|agent-sdk
+a48|What you install and open in a terminal; it sends the requests and carries out the commands that come back.|harness
+a49|These weights, those instructions and six functions, going round until the job is done.|agent
+a50|One go, from being asked to being finished, helpers' work and all.|run
+a51|A week of back and forth with the same person, taking in eleven such goes.|session
+a52|Each message, command and output, in sequence, as the weights were shown them.|transcript
+a53|A picture in which request 3 took 2.1 seconds and sits inside step 2.|trace
+a54|A saved drawing with a digest, a file type and a note of which job made it.|artifact
+a55|The logged change "replace paragraph 4", which turned version 6 into version 7.|artifact-revision
+a56|What hands over a blank canvas, or a rough fit of the photo, as version 1.|artifact-starter
+a57|Sixty of our own tickets with a marking scheme, gone through whenever we think of changing models.|eval
+a58|Five hundred GitHub issues with a public league table.|benchmark
+a59|One reply is given 0.7 for politeness.|none
+a60|After a crash the framework carries out the first nine steps again to get back to where it was.|none
+a61|It meets a risky command, asks the security team's stricter checker, waits for the answer and carries on.|none
+a62|It is set to "never ask" while its owner watches each line scroll past. The "never ask" part.|permission-mode
+a63|It is set to "never ask" while its owner watches each line scroll past. The owner watching.|attendance
+a64|A model that looks at each proposed command and answers yes or no, and does nothing else.|none
+a65|A subscription that opens a job whenever an issue is given a certain label.|trigger
+a66|It writes up what it has found so far for the help desk, and somebody there finishes the case.|handoff
+a67|The paragraph that a helper sends back to the one that started it.|none
+a68|Whether a program that sends requests has its own notes, checks and recovery, or leaves all that out.|harness-richness
