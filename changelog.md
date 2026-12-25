@@ -2,6 +2,13 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-25 (33 more picture words)
+
+**33 picture words from the key concepts** (branch `claude/picture-words-batch1`). Jonathan agreed to grow the list with things that already have a picture. Nothing breaking.
+
+- `domains/learning/wordlists/picture-words.csv`: 192 to 225 words, `candidate`. `ipa` from `espeak-ng -v en-gb`, not teacher-checked. Generic words whose kinds are already listed (bird, shark beside fish) are left out.
+- They have no sounds or curriculum sources in `learning-research` yet.
+
 ## 2026-12-25 (American words)
 
 **American words and their British ones** (branch `claude/american-words`). Jonathan: handle American terms through more metadata, since learners need British English. Nothing breaking.
