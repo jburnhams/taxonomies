@@ -3,7 +3,8 @@
 **In one line**: which meaning each of our words, pictures and places has, as an id in Open English WordNet, so that a
 word, its picture and a country's name can be joined by what they mean instead of by how they are spelt.
 
-**Status**: first pass, 2026-12-24, by models. No person has checked the rows.
+**Status**: first pass, 2026-12-24, by Claude models; the doubtful rows and a sample of the rest were read again by OpenAI and Gemini on 2026-12-25
+([How often it is wrong](#how-often-it-is-wrong)). No person has checked the rows.
 
 **In plain words**: "bat" is an animal and a thing you hit a ball with. WordNet has already listed the meanings of
 English words, written a definition for each and said what each is a kind of. We pick from its list, and do not write our own.
@@ -44,6 +45,25 @@ wider set ("show me any animal"), follow `kind_of`.
 
 A Wikidata item is kept only if it links to that meaning, shares a name with it and is the only one that does. That
 leaves out wrong links (dolphin to the fish mahi-mahi) and some right ones. Verbs and adjectives rarely have one.
+
+## How often it is wrong
+
+Two readers from other families (`gpt-6.1-sol` and `gemini-helium-high`) were given the word and every meaning WordNet has for it, and not our choice
+([`check/`](check/)). We count a row as wrong when both of them chose the same other meaning.
+
+| Rows | Read again | Both agree with us | Wrong |
+|---|---|---|---|
+| words all our readers agreed on (2,961) | 100 drawn at random | 88 | 3 |
+| words settled by a majority (509) | all 481 with a choice to make | 280 | 18 |
+| words settled by the third reader alone (76) | all 74 with a choice to make | 27 | 14 |
+| pictures (841) | 55 drawn at random | 47 | 2 |
+
+- So the words we were sure of are wrong about 3 times in 100 (the sample allows anything from 1 to 9). That would be some 75 of the 2,413
+  that nobody has read again.
+- In the rest, the readers split or called two meanings equally good. Many are near neighbours, or a noun and its verb.
+- **31 words are corrected** in `overrides.csv`. Six rows were kept: `sunset`, whose picture shows the sky; `make`, `form` and `wedge`, where ours is the
+  commoner sense for a child; and the pictures of a ribbon and of spaghetti with its sauce, which the readers could not see.
+- `check/sample.csv` is the draw as it was made. Running `sample.py` again draws from the corrected rows, so it gives a different one.
 
 ## Rebuild
 

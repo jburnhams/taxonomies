@@ -1,0 +1,81 @@
+list,id,label,settled_by,result,ours,gemini-helium-high,gpt-6.1-sol
+word,bar,bar,majority,"both differ, one calls ours as good",oewn-02791712-n,oewn-02940853-n,oewn-02940853-n
+word,wedge,wedge,third reader,"both differ, same answer",oewn-04576806-n,oewn-13942580-n,oewn-13942580-n
+word,end,end,majority,"both differ, one calls ours as good",oewn-07306517-n,oewn-15291722-n,oewn-15291722-n
+word,difficulty,difficulty,majority,"both differ, same answer",oewn-00625102-n,oewn-04716529-n,oewn-04716529-n
+word,hunt,hunt,majority,"both differ, one calls ours as good",oewn-01146304-v,oewn-05778254-n,oewn-01319061-v
+word,way,way,majority,"both differ, one calls ours as good",oewn-08697710-n,oewn-04936080-n,oewn-04936080-n
+word,sweet,sweet,majority,"both differ, one calls ours as good",oewn-02376904-a,oewn-07612255-n,oewn-07612255-n
+word,gas,gas,majority,"both differ, one calls ours as good",oewn-14504664-n,oewn-14901736-n,oewn-14901736-n
+word,smack,smack,third reader,"both differ, same answer",oewn-00134488-n,oewn-01417570-v,oewn-01417570-v
+word,study,study,majority,"both differ, one calls ours as good",oewn-00608509-v,oewn-04352106-n,oewn-05763880-n
+word,curl,curl,third reader,"both differ, same answer",oewn-02102736-v,oewn-89143529-n,oewn-89143529-n
+word,tying,tying,majority,"both differ, one calls ours as good",oewn-00141452-v,oewn-01288043-v,oewn-01288043-v
+word,force,force,third reader,"both differ, same answer",oewn-01653967-v,oewn-02510211-v,oewn-02510211-v
+word,worried,worried,majority,"both differ, one calls ours as good",oewn-00826475-s,oewn-02466219-s,oewn-01771015-v
+word,rattle,rattle,majority,"both differ, one calls ours as good",oewn-02179501-v,oewn-04063401-n,oewn-04063401-n
+word,awkward,awkward,third reader,"both differ, one calls ours as good",oewn-00482429-s,oewn-00749659-s,oewn-01144030-a
+word,meanwhile,meanwhile,majority,"both differ, one calls ours as good",oewn-00065346-r,oewn-00065584-r,oewn-00065584-r
+word,treat,treat,majority,"both differ, one calls ours as good",oewn-07304081-n,oewn-07572730-n,oewn-07572730-n
+word,perch,perch,majority,"both differ, one calls ours as good",oewn-01546513-v,oewn-03921038-n,oewn-03921038-n
+word,relate,relate,third reader,"both differ, two answers",oewn-02730292-v,oewn-02463535-v,oewn-00715072-v
+word,basic,basic,majority,"both differ, two answers",oewn-02302973-s,oewn-01861659-a,oewn-01015350-s
+word,lead,lead,majority,"both differ, one calls ours as good",oewn-02003455-v,oewn-02003830-v,oewn-03658258-n
+word,beam,beam,third reader,"both differ, one calls ours as good",oewn-00029207-v,oewn-11448137-n,oewn-11448137-n
+word,squeak,squeak,majority,"both differ, one calls ours as good",oewn-02176108-v,oewn-07410223-n,oewn-07410223-n
+word,positive,positive,majority,"both differ, two answers",oewn-01823004-a,oewn-00065384-s,oewn-00338070-s
+word,spare,spare,majority,"both differ, one calls ours as good",oewn-01586714-s,oewn-01585713-s,oewn-01585713-s
+word,copy,copy,majority,"both differ, same answer",oewn-01738810-v,oewn-01746767-v,oewn-01746767-v
+word,mount,mount,majority,"both differ, one calls ours as good",oewn-01927367-v,oewn-09382700-n,oewn-09382700-n
+word,creak,creak,majority,"both differ, one calls ours as good",oewn-07396464-n,oewn-02176108-v,oewn-02176108-v
+word,peel,peel,majority,"both differ, one calls ours as good",oewn-07754329-n,oewn-01265500-v,oewn-01265500-v
+word,upper,upper,majority,"both differ, same answer",oewn-02449821-a,oewn-01208990-s,oewn-01208990-s
+word,polar,polar,majority,"both differ, one calls ours as good",oewn-02453215-a,oewn-02848890-a,oewn-02848890-a
+word,burned,burned,majority,"both differ, one calls ours as good",oewn-00619756-s,oewn-00738880-s,oewn-00738880-s
+word,track,track,third reader,"both differ, one calls ours as good",oewn-04470914-n,oewn-04471218-n,oewn-04471218-n
+word,life,life,third reader,"both differ, one calls ours as good",oewn-13984685-n,oewn-13984978-n,oewn-13984978-n
+word,boo,boo,majority,"both differ, two answers",oewn-07138578-n,oewn-00863889-v,none
+word,encounter,encounter,majority,"both differ, same answer",oewn-00148007-n,oewn-02253273-v,oewn-02253273-v
+word,order,order,third reader,"both differ, same answer",oewn-00748704-v,oewn-08474004-n,oewn-08474004-n
+word,form,form,third reader,"both differ, same answer",oewn-05071206-n,oewn-06485234-n,oewn-06485234-n
+word,excuse,excuse,majority,"both differ, same answer",oewn-00907805-v,oewn-06754000-n,oewn-06754000-n
+word,report,report,majority,"both differ, two answers",oewn-00967067-v,oewn-07233130-n,oewn-07234960-n
+word,invite,invite,majority,"both differ, one calls ours as good",oewn-02389828-v,oewn-01065717-v,oewn-01065717-v
+word,straw,straw,majority,"both differ, one calls ours as good",oewn-14984078-n,oewn-04341370-n,oewn-04341370-n
+word,grumble,grumble,majority,"both differ, same answer",oewn-00911526-v,oewn-00911172-v,oewn-00911172-v
+word,desire,desire,majority,"both differ, same answer",oewn-04952234-n,oewn-01829179-v,oewn-01829179-v
+word,agreement,agreement,majority,"both differ, two answers",oewn-05803052-n,oewn-06783066-n,oewn-13994512-n
+word,passage,passage,third reader,"both differ, one calls ours as good",oewn-05255524-n,oewn-03900990-n,oewn-03900990-n
+word,reflect,reflect,majority,"both differ, one calls ours as good",oewn-02140736-v,oewn-02141219-v,oewn-02141219-v
+word,nail,nail,majority,"both differ, one calls ours as good",oewn-03810284-n,oewn-05589324-n,oewn-05589324-n
+word,possibility,possibility,majority,"both differ, same answer",oewn-05960047-n,oewn-14505513-n,oewn-14505513-n
+word,dense,dense,majority,"both differ, one calls ours as good",oewn-01776384-s,oewn-00541229-s,oewn-00541229-s
+word,rotten,rotten,majority,"both differ, one calls ours as good",oewn-02283641-s,oewn-01074208-s,oewn-01074208-s
+word,lad,lad,majority,"both differ, one calls ours as good",oewn-09890635-n,oewn-09927483-n,oewn-09927483-n
+word,jolt,jolt,majority,"both differ, one calls ours as good",oewn-07353698-n,oewn-01868851-v,oewn-01868851-v
+word,bow,bow,third reader,"both differ, two answers",oewn-02883550-n,oewn-02883431-n,oewn-02882960-n
+word,describe,describe,majority,"both differ, one calls ours as good",oewn-00989103-v,oewn-00967067-v,oewn-00967067-v
+word,prop,prop,majority,"both differ, one calls ours as good",oewn-01221568-v,oewn-04018636-n,oewn-04018636-n
+word,twist,twist,majority,"both differ, two answers",oewn-01225746-v,oewn-00346280-n,oewn-01282617-v
+word,fumble,fumble,majority,"both differ, one calls ours as good",oewn-01317398-v,oewn-01213583-v,oewn-01213583-v
+word,layer,layer,majority,"both differ, one calls ours as good",oewn-08609236-n,oewn-03655499-n,oewn-03655499-n
+word,tough,tough,majority,"both differ, one calls ours as good",oewn-02456417-a,oewn-00751671-s,oewn-00751671-s
+word,begging,begging,third reader,"both differ, one calls ours as good",oewn-00761314-v,oewn-00784104-v,oewn-00784104-v
+word,sheet,sheet,majority,"both differ, one calls ours as good",oewn-04195222-n,oewn-06266354-n,oewn-06266354-n
+word,impact,impact,majority,"both differ, one calls ours as good",oewn-07353152-n,oewn-11434525-n,oewn-11434525-n
+word,tempt,tempt,majority,"both differ, same answer",oewn-00795447-v,oewn-01811496-v,oewn-01811496-v
+word,cracking,cracking,majority,"both differ, two answers",oewn-07396023-n,oewn-01127641-s,oewn-00377802-n
+word,collect,collect,majority,"both differ, same answer",oewn-01383303-v,oewn-02309962-v,oewn-02309962-v
+word,record,record,third reader,"both differ, one calls ours as good",oewn-01000444-v,oewn-00063834-n,oewn-00063834-n
+word,make,make,majority,"both differ, same answer",oewn-01624592-v,oewn-01620211-v,oewn-01620211-v
+word,ride,ride,majority,"both differ, one calls ours as good",oewn-01961388-v,oewn-02106676-v,oewn-02106676-v
+word,serious,serious,majority,"both differ, same answer",oewn-02130695-a,oewn-02125659-a,oewn-02125659-a
+word,individual,individual,majority,"both differ, one calls ours as good",oewn-02160589-s,oewn-00495505-a,oewn-00495505-a
+word,transform,transform,majority,"both differ, one calls ours as good",oewn-00382272-v,oewn-00383306-v,oewn-00383306-v
+word,winning,winning,third reader,"both differ, one calls ours as good",oewn-02341306-s,oewn-01102556-v,oewn-01102556-v
+word,convinced,convinced,majority,"both differ, same answer",oewn-00339319-a,oewn-00338070-s,oewn-00338070-s
+word,shaft,shaft,majority,"both differ, one calls ours as good",oewn-04189557-n,oewn-04189365-n,oewn-04189365-n
+word,instance,instance,majority,"both differ, same answer",oewn-07323507-n,oewn-05828980-n,oewn-05828980-n
+word,post,post,majority,"both differ, one calls ours as good",oewn-01033289-v,oewn-08480074-n,oewn-08480074-n
+word,charge,charge,majority,"both differ, one calls ours as good",oewn-01124145-v,oewn-00518927-v,oewn-00518927-v
+word,fuss,fuss,majority,"both differ, same answer",oewn-14427176-n,oewn-07387165-n,oewn-07387165-n
