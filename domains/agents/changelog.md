@@ -4,6 +4,11 @@ Every change as a named operation (spec G4), newest day first. The approving age
 named on each line (G1); Jonathan can reverse any of them.
 
 
+## 2026-12-25
+
+- **record** the test of old entries against new ([`rounds/old-vs-new/`](./rounds/old-vs-new/results.md)): Category and Relations did not
+  lower mistakes or disagreements. No entry changed. What to do with the fields is J45.
+
 ## 2026-12-24
 
 Second, blind reading of the 44 kernel terms by another model, and the 16 differences settled

@@ -2,6 +2,18 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-25 (do the new entries help, and are the meanings right)
+
+**The new glossary fields did not help readers, and 31 word meanings are corrected** (branch `claude/project-thread-iesqfr`). Jonathan asked
+what the master plan still needed and said yes to testing the new entries against the old (J40). Nothing breaking.
+
+- **new** `domains/agents/rounds/old-vs-new/`: 151 cases, six models, 72 runs, with the pass rule written before the first. `results.md` has the outcome and its limits.
+- `design/reuse.md`, `design/decisions.md`: the trial is judged; **J45, proposed**: Category and Relations are added to no other domain.
+- **new** `data/meanings/check/`: 710 word and picture choices read again, blind, by an OpenAI and a Gemini model.
+- `data/meanings/overrides.csv`: 31 words corrected (sink, board, tug, curl); `links.csv` and `meanings.csv` rebuilt. `README.md`: how often the rows are
+  wrong. About 3 in 100 of the 2,413 words not read again may still be. **Corrects** the status, which said only Claude models had read them.
+- `domains/agents/changelog.md`, `README.md`.
+
 ## 2026-12-24 (more key concepts)
 
 **12 words the key concepts lacked** (branch `claude/project-thread-iesqfr`). A second list made the same evening for the same

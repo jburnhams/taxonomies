@@ -3,8 +3,9 @@
 **In one line**: before we define a term we look for it in outside sources, record what we found, and
 say what sort of thing it is and how it relates to other terms in words that already have published definitions.
 
-**Status**: adopted 2026-12-24 (J38-J40, J44) and being tried on the 44 kernel terms of `domains/agents/`.
-No other domain has to follow the format until that trial is judged.
+**Status**: adopted 2026-12-24 (J38-J40, J44) and tried on the 44 kernel terms of `domains/agents/`.
+**The trial is judged (2026-12-25)**: Category and Relations did not help readers
+([results](../domains/agents/rounds/old-vs-new/results.md)), so they go no further than those 44. What replaces them is J45, waiting for Jonathan.
 
 **In plain words**: people have already worked out what a "tool", a "revision" or a "sandbox" is, and some
 of those definitions are standards. If we write our own without looking, we risk doing it worse, and our words
@@ -110,3 +111,6 @@ WordNet. The other domains' lists are in the plan and get added here, with a sou
 Technical terms go first, starting with these 44. Then the old and new entries are tested on fresh examples: some
 readers get the old entries, others the new. If the new ones do not lead to fewer mistakes or disagreements, cut
 this back.
+
+**Done 2026-12-25**: [they did not](../domains/agents/rounds/old-vs-new/results.md). Six models made as many mistakes with the new entries as with the old, and the
+three strong ones made none with either. How far to cut back is J45 in [`decisions.md`](./decisions.md).
