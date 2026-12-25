@@ -7,7 +7,7 @@ named on each line (G1); Jonathan can reverse any of them.
 ## 2026-12-25
 
 - **record** the test of old entries against new ([`rounds/old-vs-new/`](./rounds/old-vs-new/results.md)): Category and Relations did not
-  lower mistakes or disagreements. No entry changed. What to do with the fields is J45.
+  lower mistakes or disagreements. No entry changed. The fields stay on these 44 terms and are added nowhere else (J45).
 
 ## 2026-12-24
 

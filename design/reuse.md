@@ -5,7 +5,7 @@ say what sort of thing it is and how it relates to other terms in words that alr
 
 **Status**: adopted 2026-12-24 (J38-J40, J44) and tried on the 44 kernel terms of `domains/agents/`.
 **The trial is judged (2026-12-25)**: Category and Relations did not help readers
-([results](../domains/agents/rounds/old-vs-new/results.md)), so they go no further than those 44. What replaces them is J45, waiting for Jonathan.
+([results](../domains/agents/rounds/old-vs-new/results.md)), so they go no further than those 44. Other domains record a parent and outside matches (J45).
 
 **In plain words**: people have already worked out what a "tool", a "revision" or a "sandbox" is, and some
 of those definitions are standards. If we write our own without looking, we risk doing it worse, and our words
@@ -113,4 +113,4 @@ readers get the old entries, others the new. If the new ones do not lead to fewe
 this back.
 
 **Done 2026-12-25**: [they did not](../domains/agents/rounds/old-vs-new/results.md). Six models made as many mistakes with the new entries as with the old, and the
-three strong ones made none with either. How far to cut back is J45 in [`decisions.md`](./decisions.md).
+three strong ones made none with either. So the two fields stay on the 44 agents terms, where the reasoner uses them, and are added nowhere else (J45).

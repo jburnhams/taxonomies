@@ -43,6 +43,7 @@ Each row gives the recommendation, the stored source it rests on (paths are in
 | J42 | Whose borders do maps draw? | **De facto ones, with disputed places marked** (2026-12-24, "Agreed to all") | what Etch draws | `design/places.md` |
 | J43 | Which flag shapes are drawn against? | **True proportions; 4:3 only for tiles. Etch holds the flags** (2026-12-24, "Agreed to all") | a child should learn the real shape | `design/places.md` |
 | J44 | When does an outside definition count as the same, and how wide is too wide? | **The same when no example fits one but not the other; a general word is not a wider match** (2026-12-24, "Adopt it") | same | `design/reuse.md` §1; [`second-reading.md`](../domains/agents/second-reading.md); the `check-terms` prompt in strata-taxonomy |
+| J45 | How far do we cut back Category and Relations, now that they did not help readers? | **They stay on the 44 agents terms and are added nowhere else; other domains get a parent and outside matches** (2026-12-25, "Stop, and merge both") | same | `design/reuse.md` §§2, 3, 6; spec §4; [the test](../domains/agents/rounds/old-vs-new/results.md) |
 
 ## Proposed 2026-11-26 (prompts domain, method v1.1)
 
@@ -61,7 +62,6 @@ while it is open. J14 was decided the same day (table above).
 | J33 | Each stage keeps a term backlog, revises earlier entries by G4 operations, and retests what it changed | Yes (M8), asked for by Jonathan 2026-11-27 | Z39.19 §11.3.1, §11.3.1.1, §11.3.1.3; Denton §2.3 step 7 | process steps 3, 10; spec §1 |
 | J34 | A facet value with fewer than five test items gets probe items: quoted first, then written (half near misses), refined and shortlisted by three LLM judges blind to the facets (two of three must pass a draft), rated as an indicative probe round | **Adopted 2026-11-29** by Jonathan: "should be standard", then on the interview card "Add Claude as a third judge" | spec T8 ("every value used"); M3; reasoning | process step 8; spec T8 |
 | J36 | A round opts in to a `round.json` manifest that `tools/check_round.py` checks (run records, claims against counts, word-overlap leakage, name tests scored against a stated key idea with a disposition, revised terms), and raters run through `tools/run_rater.py` | **Proposed 2026-12-03, awaiting Jonathan** (option A on #89: keep the label, harden the process) | reasoning from reviews of taxonomies #77, #78, #88, #89; Wan et al. §5.2.2, §5.3.2 | process steps 8, 9; spec T9; M6 |
-| J45 | How far do we cut back Category and Relations, now that they did not help readers? | **Proposed 2026-12-25, awaiting Jonathan**: other domains get a parent and outside matches only; the fields stay on the 44 agents terms, where the reasoner uses them, and are added nowhere else. J38 (look outside first) is not affected | [the test](../domains/agents/rounds/old-vs-new/results.md): 4.2% mistakes with them, 3.4% without; J40 says to cut back | `design/reuse.md` §§2, 3, 6; spec §4 |
 
 ## Can wait until it comes up
 

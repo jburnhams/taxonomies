@@ -8,7 +8,7 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 what the master plan still needed and said yes to testing the new entries against the old (J40). Nothing breaking.
 
 - **new** `domains/agents/rounds/old-vs-new/`: 151 cases, six models, 72 runs, with the pass rule written before the first. `results.md` has the outcome and its limits.
-- `design/reuse.md`, `design/decisions.md`: the trial is judged; **J45, proposed**: Category and Relations are added to no other domain.
+- `design/reuse.md`, `design/decisions.md`: the trial is judged; **J45, adopted** ("Stop, and merge both"): Category and Relations are added to no other domain. `design/spec.md` says so.
 - **new** `data/meanings/check/`: 710 word and picture choices read again, blind, by an OpenAI and a Gemini model.
 - `data/meanings/overrides.csv`: 31 words corrected (sink, board, tug, curl); `links.csv` and `meanings.csv` rebuilt. `README.md`: how often the rows are
   wrong. About 3 in 100 of the 2,413 words not read again may still be. **Corrects** the status, which said only Claude models had read them.

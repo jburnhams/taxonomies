@@ -117,10 +117,10 @@ it names.
 | **Example** | yes | `example` | a link to the clearest real case in the repo (D3) |
 | **Near miss** | yes | `scopeNote` | something it looks like but is not, and why (D4) |
 | **Kind** | yes | — | `thing`, `property`, `role`, or `happening` (S4) |
-| **Category** | in trial | — | a finer sort than Kind, from a published ontology ([`reuse.md`](./reuse.md) §2, J39) |
+| **Category** | the 44 agents terms only (J45) | — | a finer sort than Kind, from a published ontology ([`reuse.md`](./reuse.md) §2, J39) |
 | **Broader** | if any | `broader` | the ID of the nearest is-a parent (S5) |
 | **Related** | if any | `related` | IDs of associated terms, never also broader (T1) |
-| **Relations** | in trial | — | typed links to other terms, in place of Related where a published relation fits ([`reuse.md`](./reuse.md) §3, J39) |
+| **Relations** | the 44 agents terms only (J45) | — | typed links to other terms, in place of Related where a published relation fits ([`reuse.md`](./reuse.md) §3, J39) |
 | **Facet** | if a value | `inScheme` | the facet it is a value of |
 | **Matches** | if any | mapping properties | see `map.md` (C3) |
 | **Status** | yes | — | `candidate`, `approved`, or `deprecated` (G3) |
