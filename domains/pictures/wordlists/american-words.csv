@@ -1,0 +1,24 @@
+id,word,british,status
+adhesive-bandage,adhesive bandage,plaster,candidate
+airplane,airplane,aeroplane,candidate
+airplane-arrival,airplane arrival,aeroplane arrival,candidate
+airplane-departure,airplane departure,aeroplane departure,candidate
+candy,candy,sweets,candidate
+closed-mailbox-with-lowered-flag,closed mailbox with lowered flag,closed postbox with lowered flag,candidate
+closed-mailbox-with-raised-flag,closed mailbox with raised flag,closed postbox with raised flag,candidate
+cookie,cookie,biscuit,candidate
+delivery-truck,delivery truck,delivery lorry,candidate
+eggplant,eggplant,aubergine,candidate
+elevator,elevator,lift,candidate
+flashlight,flashlight,torch,candidate
+fortune-cookie,fortune cookie,fortune biscuit,candidate
+french-fries,french fries,chips,candidate
+hammer-and-wrench,hammer and wrench,hammer and spanner,candidate
+open-mailbox-with-lowered-flag,open mailbox with lowered flag,open postbox with lowered flag,candidate
+open-mailbox-with-raised-flag,open mailbox with raised flag,open postbox with raised flag,candidate
+shopping-cart,shopping cart,shopping trolley,candidate
+sled,sled,sledge,candidate
+small-airplane,small airplane,small aeroplane,candidate
+soccer-ball,soccer ball,football,candidate
+truck,truck,lorry,candidate
+wrench,wrench,spanner,candidate
