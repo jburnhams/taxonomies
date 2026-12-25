@@ -1,0 +1,124 @@
+id,word,family,aliases,audioset_id,status
+call,call,vocalisation,cry-call animal-call,audioset:m/0jbk,candidate
+moo,moo,vocalisation,low,audioset:m/07rpkh9,candidate
+quack,quack,vocalisation,,audioset:m/07qdb04,candidate
+bark,bark,vocalisation,woof,audioset:m/05tny_,candidate
+meow,meow,vocalisation,mew,audioset:m/07qrkrw,candidate
+purr,purr,vocalisation,,audioset:m/02yds9,candidate
+roar,roar,vocalisation,bellow,audioset:m/04cvmfc,candidate
+oink,oink,vocalisation,,audioset:t/dd00018,candidate
+bleat,bleat,vocalisation,baa,audioset:m/07q0h5t,candidate
+neigh,neigh,vocalisation,whinny,audioset:m/07q5rw0,candidate
+snort,snort,vocalisation,,audioset:m/07q0yl5,candidate
+cluck,cluck,vocalisation,,audioset:m/07st89h,candidate
+crow,crow,vocalisation,cock-a-doodle-doo,audioset:m/07qn5dc,candidate
+gobble,gobble,vocalisation,,audioset:m/07svc2k,candidate
+honk,honk,vocalisation,,audioset:m/07qwf61,candidate
+chirp,chirp,vocalisation,tweet,audioset:m/07pggtn,candidate
+coo,coo,vocalisation,,audioset:m/07r_25d,candidate
+caw,caw,vocalisation,,audioset:m/07r5c2p,candidate
+hoot,hoot,vocalisation,,audioset:m/07r_80w,candidate
+croak,croak,vocalisation,ribbit,audioset:m/07st88b,candidate
+squeak,squeak,vocalisation,,audioset:m/07q6cd_,candidate
+hiss,hiss,vocalisation,,audioset:m/07rjwbb,candidate
+growl,growl,vocalisation,snarl,audioset:m/0ghcn6,candidate
+howl,howl,vocalisation,,audioset:m/07qf0zm,candidate
+whimper,whimper,vocalisation,whine,audioset:m/07qz6j3,candidate
+grunt,grunt,vocalisation,,audioset:m/07r4k75,candidate
+buzz,buzz,vocalisation,,audioset:m/07pjwq1,candidate
+whale-song,whale song,vocalisation,whale-call,audioset:m/032n05,candidate
+laugh,laugh,vocalisation,laughter,audioset:m/01j3sz,candidate
+giggle,giggle,vocalisation,chuckle,audioset:m/07r660_,candidate
+cheer,cheer,vocalisation,cheering hurray,audioset:m/053hz1,candidate
+applause,applause,vocalisation,clap clapping,audioset:m/028ght,candidate
+cry,cry,vocalisation,sob,audioset:m/0463cq4,candidate
+sigh,sigh,vocalisation,,audioset:m/07plz5l,candidate
+groan,groan,vocalisation,,audioset:m/07s2xch,candidate
+gasp,gasp,vocalisation,,audioset:m/07s0dtb,candidate
+yawn,yawn,vocalisation,,audioset:m/01j423,candidate
+pant,pant,vocalisation,,audioset:m/07pyy8b,candidate
+cough,cough,vocalisation,,audioset:m/01b_21,candidate
+sneeze,sneeze,vocalisation,,audioset:m/01hsr_,candidate
+shout,shout,vocalisation,yell,audioset:m/07p6fty,candidate
+scream,scream,vocalisation,shriek,audioset:m/03qc9zr,candidate
+whistle,whistle,vocalisation,,audioset:m/01w250,candidate
+chew,chew,vocalisation,munch,audioset:m/03cczk,candidate
+bite,bite,vocalisation,chomp,audioset:m/07pdhp0,candidate
+pain,pain,vocalisation,hurt ouch,audioset:m/07s2xch,candidate
+death,death,vocalisation,defeat,,candidate
+idle,idle,locomotion,rest stand,,candidate
+walk,walk,locomotion,step footstep footsteps,audioset:m/07pbtc8,candidate
+run,run,locomotion,sprint gallop,audioset:m/06h7j,candidate
+jump,jump,locomotion,hop leap,,candidate
+land,land,locomotion,touchdown,audioset:m/07qnq_y,candidate
+crouch,crouch,locomotion,duck-down sneak,,candidate
+swim,swim,locomotion,,,candidate
+flap,flap,locomotion,flutter,audioset:m/05_wcq,candidate
+roll,roll,locomotion,,audioset:m/07s8j8t,candidate
+slide,slide,locomotion,glide,,candidate
+bounce,bounce,impact,boing rebound,audioset:m/07pqn27,candidate
+pop,pop,impact,burst bubble-pop,audioset:m/07qsvvw,candidate
+thud,thud,impact,thump bump,audioset:m/07qnq_y,candidate
+tap,tap,impact,,audioset:m/07qcpgn,candidate
+knock,knock,impact,,audioset:m/07r4wb8,candidate
+slap,slap,impact,smack,audioset:m/07ryjzk,candidate
+bang,bang,impact,slam,audioset:m/07pws3f,candidate
+clink,clink,impact,chink,audioset:m/07q7njn,candidate
+clatter,clatter,impact,rattle,audioset:m/07qmpdm,candidate
+crash,crash,impact,smash,audioset:m/07pjjrj,candidate
+shatter,shatter,impact,,audioset:m/07rn7sz,candidate
+break,break,impact,crack,audioset:m/07pc8lb,candidate
+snap,snap,impact,,audioset:m/07pc8l3,candidate
+crunch,crunch,impact,crush,audioset:m/07s12q4,candidate
+squish,squish,impact,splat,audioset:m/07qlwh6,candidate
+splash,splash,impact,splatter,audioset:m/07rrlb6,candidate
+slosh,slosh,impact,,audioset:m/07p6mqd,candidate
+whoosh,whoosh,impact,swoosh swish,audioset:m/07rqsjt,candidate
+explode,explode,impact,explosion boom blast,audioset:m/014zdl,candidate
+merge,merge,interaction,combine fuse,,candidate
+drop,drop,interaction,release,,candidate
+pickup,pickup,interaction,grab collect,,candidate
+throw,throw,interaction,toss fling,,candidate
+open,open,interaction,,audioset:m/0642b4,candidate
+close,close,interaction,shut,audioset:m/0fqfqc,candidate
+creak,creak,interaction,,audioset:m/07qh7jl,candidate
+scratch,scratch,interaction,,audioset:m/07qb_dv,candidate
+scrape,scrape,interaction,,audioset:m/07qv4k0,candidate
+shake,shake,interaction,,,candidate
+spin,spin,interaction,whirl,,candidate
+pour,pour,interaction,,audioset:m/07prgkl,candidate
+stir,stir,interaction,,audioset:m/07ptfmf,candidate
+chop,chop,interaction,slice,audioset:m/07pczhz,candidate
+attack,attack,interaction,strike,,candidate
+hit,hit,interaction,whack,audioset:m/07rdhzs,candidate
+block,block,interaction,parry,,candidate
+fire,fire,interaction,shoot,audioset:m/032s66,candidate
+reload,reload,interaction,,,candidate
+engine,engine,mechanism,motor,audioset:m/02mk9,candidate
+rev,rev,mechanism,vroom accelerate,audioset:m/07q2z82,candidate
+brake,brake,mechanism,skid,audioset:m/0gvgw0,candidate
+horn,horn,mechanism,car-horn,audioset:m/0912c9,candidate
+siren,siren,mechanism,,audioset:m/03kmc9,candidate
+bell,bell,mechanism,doorbell,audioset:m/0395lw,candidate
+beep,beep,mechanism,bleep,audioset:m/02fs_r,candidate
+buzzer,buzzer,mechanism,alarm,audioset:m/030rvx,candidate
+click,click,mechanism,,audioset:m/07qc9xj,candidate
+tick,tick,mechanism,tick-tock,audioset:m/07qjznt,candidate
+ratchet,ratchet,mechanism,,audioset:m/02bm9n,candidate
+whir,whir,mechanism,,audioset:m/07s34ls,candidate
+chime,chime,music,ding,audioset:m/0f8s22,candidate
+ping,ping,music,,audioset:m/07qwdck,candidate
+note,note,music,tone,audioset:m/05jcn,candidate
+drum,drum,music,beat,audioset:m/026t6,candidate
+sing,sing,music,singing,audioset:m/015lz1,candidate
+jingle,jingle,music,tinkle,audioset:m/03r5q_,candidate
+celebrate,celebrate,music,fanfare win,audioset:m/053hz1,candidate
+wind,wind,nature,breeze,audioset:m/03m9d0z,candidate
+rain,rain,nature,,audioset:m/06mb1,candidate
+thunder,thunder,nature,,audioset:m/0ngt1,candidate
+drip,drip,nature,drop-water,audioset:m/07r5v4s,candidate
+sizzle,sizzle,nature,,audioset:m/07p9k1k,candidate
+crackle,crackle,nature,,audioset:m/07pzfmf,candidate
+rustle,rustle,nature,,audioset:m/07qwyj0,candidate
+rumble,rumble,nature,,audioset:m/07phhsh,candidate
+hum,hum,nature,drone,audioset:m/07rcgpl,candidate
