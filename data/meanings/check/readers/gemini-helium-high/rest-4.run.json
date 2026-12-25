@@ -1,0 +1,19 @@
+{
+  "family": "gemini",
+  "route": "cli",
+  "tool": "agy",
+  "tool_version": "1.6.4",
+  "model": "gemini-helium-high",
+  "date_utc": "2026-12-25T08:16Z",
+  "isolation": "empty temporary working directory, new project, --sandbox, slash commands off, toolPermission=request-review for this session; the transcript was checked for tool calls",
+  "deviations": [
+    "agy has no tools-off switch; its built-in system prompt and any user-level settings cannot be removed",
+    "run directly, not through run_rater.py (it has no agy route)"
+  ],
+  "files_left_in_cwd": [],
+  "prompt_file": "prompts/rest-4.md",
+  "prompt_sha256": "aa4335cc54eabdb058ba9556239c413318af55f55f5a179c7200f22ecfdb2be9",
+  "answer_file": "readers/gemini-helium-high/rest-4.csv",
+  "answer_sha256": "b9e6889b8a3c7f653b865ea21d6919808af1f88ccd0c742a75a0bf2222f217d0",
+  "raw_file": "rest-4.run.raw.txt"
+}
