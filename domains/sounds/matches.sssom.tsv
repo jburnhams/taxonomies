@@ -1,0 +1,22 @@
+#curie_map:
+#  audioset: https://github.com/audioset/ontology/blob/d417d32bf59c711abb5910fd2f76a0eb44697991/ontology.json#
+#  semapv: https://w3id.org/semapv/vocab/
+#  skos: http://www.w3.org/2004/02/skos/core#
+#  sounds: https://jburnhams.github.io/taxonomies/#/d/sounds/term/
+#  sssom: https://w3id.org/sssom/
+#mapping_set_id: https://github.com/jburnhams/taxonomies/blob/main/domains/sounds/matches.sssom.tsv
+#mapping_set_title: "Sounds kernel terms matched to Google AudioSet Ontology"
+#mapping_date: "2026-12-25"
+#comment: "Matched against Google AudioSet Ontology commit d417d32. Single-reader first pass pending stage 2 review."
+subject_id	subject_label	predicate_id	object_id	object_label	mapping_justification	object_source	object_source_version	author_label	comment
+sounds:sound	sound	skos:broadMatch	audioset:m/0c1dj	Sound effect	semapv:ManualMappingCuration	audioset:	d417d32	Antigravity	AudioSet covers artificially created sound effects; ours covers any stored WAV linked to a concept.
+sounds:sound-action	sound action	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	audioset:	d417d32	Antigravity	Looked in AudioSet Ontology d417d32; it classifies acoustic events and sources, not trigger names on assets.
+sounds:take	take	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	audioset:	d417d32	Antigravity	Looked in AudioSet Ontology d417d32; it does not model multiple alternative recordings for one slot.
+sounds:clip	clip	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	audioset:	d417d32	Antigravity	Looked in AudioSet Ontology d417d32; animation clip names belong to visual assets rather than acoustic classes.
+sounds:vocalisation	vocalisation	skos:closeMatch	audioset:m/09l8g	Human voice	semapv:ManualMappingCuration	audioset:	d417d32	Antigravity	AudioSet splits human voice (/m/09l8g) from animal vocalisations (/m/0jbk); ours groups both living sources.
+sounds:locomotion	locomotion	skos:broadMatch	audioset:m/0bpl036	Human locomotion	semapv:ManualMappingCuration	audioset:	d417d32	Antigravity	AudioSet limits /m/0bpl036 to humans; ours also covers animal and object travel such as flap, roll and slide.
+sounds:impact	impact	skos:broadMatch	audioset:t/dd00099	Generic impact sounds	semapv:ManualMappingCuration	audioset:	d417d32	Antigravity	Ours also includes liquid splashes, bursts, pops and whooshes alongside AudioSet's generic impacts.
+sounds:interaction	interaction	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	audioset:	d417d32	Antigravity	Looked in AudioSet Ontology d417d32; gameplay and interaction verbs are grouped across domestic, tool and impact branches.
+sounds:mechanism	mechanism	skos:broadMatch	audioset:t/dd00077	Mechanisms	semapv:ManualMappingCuration	audioset:	d417d32	Antigravity	Ours also covers vehicle engines, brakes, horns, sirens and bells alongside AudioSet's mechanical devices.
+sounds:music	music	skos:exactMatch	audioset:m/04rlf	Music	semapv:ManualMappingCuration	audioset:	d417d32	Antigravity	
+sounds:nature	nature	skos:exactMatch	audioset:m/059j3w	Natural sounds	semapv:ManualMappingCuration	audioset:	d417d32	Antigravity	
