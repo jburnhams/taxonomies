@@ -191,7 +191,7 @@ tractor,tractor,,vehicle,,,,,,,/ˈtræktə/,2,2,tractor,candidate
 handbag,handbag,,clothing-item,,,,,,,/ˈhændbæɡ/,2,2,handbag,candidate
 printer,printer,,home-item,,,,,,,/ˈprɪntə/,2,2,printer,candidate
 ticket,ticket,,play-item,,,,,,,/ˈtɪkɪt/,2,2,ticket,candidate
-fire,fire,,nature-item,,,fire,some,,,/ˈfaɪə/,2,1,fire,candidate
+flames,fire,,nature-item,,,fire,some,,,/ˈfaɪə/,2,1,fire,candidate
 ice,ice,,nature-item,,,ice,some,,,/aɪs/,1,1,ice,candidate
 toilet,toilet,,home-item,,,,,,,/ˈtɔɪlɪt/,2,2,toilet,candidate
 shower,shower,,home-item,,,,,,,/ˈʃaʊə/,2,2,shower,candidate
