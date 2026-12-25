@@ -1,0 +1,19 @@
+{
+  "family": "gemini",
+  "route": "cli",
+  "tool": "agy",
+  "tool_version": "1.6.4",
+  "model": "gemini-4-hydrogen-high",
+  "date_utc": "2026-12-25T08:30Z",
+  "isolation": "empty temporary working directory, new project, --sandbox, slash commands off, toolPermission=request-review; transcripts checked for tool calls",
+  "deviations": [
+    "agy has no tools-off switch; its built-in system prompt and user-level settings cannot be removed",
+    "run directly, not through run_rater.py (it has no agy route)"
+  ],
+  "files_left_in_cwd": [],
+  "prompt_file": "prompts/choose-matched-1.md",
+  "prompt_sha256": "c176cfb4b7e56d825dc6ae3442f83ae89e419cd1ef0f055b07113aff2a3140b2",
+  "answer_file": "answers/gemini-4-hydrogen-agy/choose-matched-1.csv",
+  "answer_sha256": "d15e1f55b9893205e45aee90233bec1f7648363e8fb5e97ace83bb9442b26faa",
+  "raw_file": "choose-matched-1.run.raw.txt"
+}

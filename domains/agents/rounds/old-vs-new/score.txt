@@ -1,0 +1,41 @@
+mistakes      all    151 cases  old 3.4%  new 4.2%  matched 2.2%  | new-old +0.9 points (-0.0 to +1.8)  | matched-old -1.2 points (-2.2 to -0.2)
+mistakes      choose 68 cases  old 4.0%  new 2.9%  matched 1.7%  | new-old -1.1 points (-2.5 to +0.0)  | matched-old -2.3 points (-4.2 to -0.6)
+mistakes      use    83 cases  old 2.8%  new 5.3%  matched 2.6%  | new-old +2.5 points (+1.4 to +3.6)  | matched-old -0.2 points (-1.2 to +0.8)
+disagreements all    151 cases  old 6.2%  new 8.1%  matched 4.2%  | new-old +1.9 points (+0.4 to +3.5)  | matched-old -1.9 points (-3.7 to -0.3)
+disagreements choose 68 cases  old 7.1%  new 5.6%  matched 3.3%  | new-old -1.5 points (-3.5 to +0.4)  | matched-old -3.7 points (-6.8 to -0.8)
+disagreements use    83 cases  old 5.5%  new 10.2%  matched 5.0%  | new-old +4.7 points (+2.6 to +6.8)  | matched-old -0.5 points (-2.4 to +1.4)
+
+mistakes by reader
+  claude-haiku-5-5        old 12.6%  new 18.2%  matched 7.0%
+  claude-opus-5-6         old 0.0%  new 0.0%  matched 0.0%
+  gemini-3.5-flash-lite   old 5.0%  new 5.6%  matched 5.0%
+  gemini-4-hydrogen-agy   old 0.0%  new 0.0%  matched 0.0%
+  gpt-6-luna              old 2.6%  new 1.7%  matched 1.3%
+  gpt-6.1-sol             old 0.0%  new 0.0%  matched 0.0%
+
+cases most often missed, or that moved
+  a02 none              old 0.42  new 0.25  matched 0.25
+  a12 none              old 0.33  new 0.08  matched 0.00
+  a67 none              old 0.33  new 0.25  matched 0.17
+  a11 none              old 0.25  new 0.08  matched 0.00
+  a23 none              old 0.25  new 0.17  matched 0.08
+  b11 wrong             old 0.25  new 0.25  matched 0.08
+  b53 wrong             old 0.08  new 0.25  matched 0.17
+  b67 wrong             old 0.17  new 0.25  matched 0.08
+  b69 wrong             old 0.17  new 0.25  matched 0.17
+  a04 none              old 0.00  new 0.08  matched 0.17
+  a07 none              old 0.17  new 0.08  matched 0.00
+  a44 none              old 0.17  new 0.17  matched 0.00
+  a61 none              old 0.08  new 0.17  matched 0.17
+  b03 wrong             old 0.17  new 0.17  matched 0.08
+  b04 right             old 0.00  new 0.17  matched 0.08
+  b17 wrong             old 0.00  new 0.17  matched 0.08
+  b18 right             old 0.17  new 0.08  matched 0.00
+  b19 wrong             old 0.08  new 0.17  matched 0.08
+  b26 right             old 0.00  new 0.17  matched 0.08
+  b28 right             old 0.08  new 0.17  matched 0.00
+  b35 wrong             old 0.08  new 0.17  matched 0.08
+  b41 wrong             old 0.08  new 0.17  matched 0.08
+  b51 wrong             old 0.17  new 0.17  matched 0.17
+  b63 wrong             old 0.08  new 0.17  matched 0.08
+  b70 right             old 0.08  new 0.08  matched 0.17
