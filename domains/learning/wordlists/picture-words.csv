@@ -195,7 +195,7 @@ fire,fire,,nature-item,,,fire,some,,,/ˈfaɪə/,2,1,fire,candidate
 ice,ice,,nature-item,,,ice,some,,,/aɪs/,1,1,ice,candidate
 toilet,toilet,,home-item,,,,,,,/ˈtɔɪlɪt/,2,2,toilet,candidate
 shower,shower,,home-item,,,,,,,/ˈʃaʊə/,2,2,shower,candidate
-newspaper,newspaper,,home-item,,,,,,,/nˈjuːzpeɪpə/,3,2,newspaper,candidate
+newspaper,newspaper,,home-item,,,,,,,/ˈnjuːzpeɪpə/,3,2,newspaper,candidate
 wheel,wheel,,everyday-thing,,,,,,,/wiːl/,1,2,wheel,candidate
 balloon,balloon,,play-item,,,,,,,/bəˈluːn/,2,2,balloon,candidate
 dragon,dragon,,animal,,,,,,,/ˈdræɡən/,2,3,dragon,candidate
