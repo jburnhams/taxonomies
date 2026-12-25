@@ -1364,9 +1364,10 @@ word,blue circle,blue circle,none,,,not in WordNet
 word,blue square,blue square,none,,,not in WordNet
 word,blurt,blurt,exact,oewn-00983976-v,main,all
 word,blush,blush,exact,oewn-00103071-v,main,all
-word,board,board,exact,oewn-02859743-n,main,third reader
-word,board,board,exact,oewn-02860303-n,also,third reader
-word,board,board,exact,oewn-15126421-n,also,third reader
+word,board,board,exact,oewn-03216337-n,main,override
+word,board,board,exact,oewn-02859743-n,also,override
+word,board,board,exact,oewn-02860303-n,also,override
+word,board,board,exact,oewn-15126421-n,also,override
 word,boards,boards,none,,,all
 word,boat,boat,exact,oewn-02861626-n,main,all
 word,bob,bob,exact,oewn-01869369-v,main,all
@@ -1791,7 +1792,8 @@ word,concerned,concerned,exact,oewn-00545823-a,main,all
 word,concrete,concrete,exact,oewn-14844350-n,main,all
 word,condition,condition,exact,oewn-13943868-n,main,all
 word,condition,condition,exact,oewn-14569829-n,also,all
-word,conditions,conditions,exact,oewn-13946252-n,main,third reader
+word,conditions,conditions,exact,oewn-11545095-n,main,override
+word,conditions,conditions,exact,oewn-13946252-n,also,override
 word,confidence,confidence,exact,oewn-05705328-n,main,all
 word,confident,confident,exact,oewn-00339715-a,main,all
 word,confidently,confidently,exact,oewn-00214025-r,main,all
@@ -2204,7 +2206,8 @@ word,drifting,drifting,none,,,all
 word,drink,drink,exact,oewn-01172332-v,main,all
 word,drinking,drinking,exact,oewn-00844789-n,main,all
 word,drip,drip,exact,oewn-02075070-v,main,all
-word,dripping,dripping,exact,oewn-00463703-r,main,third reader
+word,dripping,dripping,exact,oewn-02075070-v,main,override
+word,dripping,dripping,exact,oewn-00463703-r,also,override
 word,drive,drive,exact,oewn-01934845-v,main,all
 word,driven,driven,none,,,majority
 word,driver,driver,exact,oewn-10054631-n,main,all
@@ -2481,8 +2484,8 @@ word,fifth,fifth,exact,oewn-13759970-n,also,all
 word,fifty,fifty,exact,oewn-13771784-n,main,all
 word,fight,fight,exact,oewn-01092746-v,main,majority
 word,fighting,fighting,exact,oewn-01173452-n,main,all
-word,figure,figure,exact,oewn-00591636-v,main,third reader
-word,figure,figure,exact,oewn-03340545-n,also,third reader
+word,figure,figure,exact,oewn-03340545-n,main,override
+word,figure,figure,exact,oewn-00591636-v,also,override
 word,figured,figured,none,,,all
 word,file,file,exact,oewn-06520807-n,main,majority
 word,file,file,exact,oewn-08445713-n,also,majority
@@ -2774,7 +2777,8 @@ word,goose,goose,exact,oewn-01858313-n,main,all
 word,gorgeous,gorgeous,exact,oewn-00221297-s,main,all
 word,government,government,exact,oewn-08067430-n,main,all
 word,gown,gown,exact,oewn-03455174-n,main,all
-word,grab,grab,exact,oewn-01441809-v,main,all
+word,grab,grab,exact,oewn-01352965-v,main,override
+word,grab,grab,exact,oewn-01441809-v,also,override
 word,graceful,graceful,exact,oewn-01142852-a,main,all
 word,grade,grade,exact,oewn-05745098-n,main,all
 word,grade,grade,exact,oewn-08255384-n,also,all
@@ -2927,8 +2931,8 @@ word,heave,heave,exact,oewn-01510424-v,also,all
 word,heaven,heaven,exact,oewn-05635568-n,main,all
 word,heaven,heaven,exact,oewn-08583035-n,also,all
 word,heavens,heavens,exact,oewn-08538450-n,main,majority
-word,heavily,heavily,exact,oewn-00511190-r,main,majority
-word,heavily,heavily,exact,oewn-00177869-r,also,majority
+word,heavily,heavily,exact,oewn-00177869-r,main,override
+word,heavily,heavily,exact,oewn-00511190-r,also,override
 word,heaving,heaving,exact,oewn-07385568-n,main,all
 word,heavy,heavy,exact,oewn-01188475-a,main,all
 word,hedge,hedge,exact,oewn-03516319-n,main,all
@@ -3259,8 +3263,8 @@ word,knuckles,knuckles,none,,,all
 word,lab,lab,exact,oewn-03635277-n,main,all
 word,label,label,exact,oewn-07286877-n,main,all
 word,labelled,labelled,exact,oewn-01382631-a,main,all
-word,lack,lack,exact,oewn-02638434-v,main,majority
-word,lack,lack,exact,oewn-14472871-n,also,majority
+word,lack,lack,exact,oewn-14472871-n,main,override
+word,lack,lack,exact,oewn-02638434-v,also,override
 word,lad,lad,exact,oewn-09890635-n,main,majority
 word,ladder,ladder,exact,oewn-03637568-n,main,all
 word,lady,lady,exact,oewn-10262834-n,main,all
@@ -3377,8 +3381,9 @@ word,line,line,exact,oewn-08447160-n,also,majority
 word,lined,lined,none,,,majority
 word,lining,lining,exact,oewn-03678596-n,main,majority
 word,lining,lining,exact,oewn-03679093-n,also,majority
-word,link,link,exact,oewn-14442568-n,main,third reader
-word,link,link,exact,oewn-13814904-n,also,third reader
+word,link,link,exact,oewn-01357376-v,main,override
+word,link,link,exact,oewn-14442568-n,also,override
+word,link,link,exact,oewn-13814904-n,also,override
 word,linked,linked,none,,,majority
 word,lion,lion,exact,oewn-02131817-n,main,all
 word,lip,lip,exact,oewn-05313305-n,main,all
@@ -4307,7 +4312,8 @@ word,receive,receive,exact,oewn-02214901-v,main,all
 word,received,received,none,,,all
 word,recent,recent,exact,oewn-01734676-s,main,all
 word,recently,recently,exact,oewn-00108184-r,main,all
-word,reception,reception,exact,oewn-08271252-n,main,all
+word,reception,reception,none,,,override
+word,reception,reception,exact,oewn-08271252-n,also,override
 word,recipe,recipe,exact,oewn-06801642-n,main,all
 word,reckon,reckon,exact,oewn-00633399-v,main,all
 word,recognise,recognise,exact,oewn-00611928-v,main,majority
@@ -4340,8 +4346,8 @@ word,relaxed,relaxed,exact,oewn-02416399-a,main,all
 word,relaxing,relaxing,exact,oewn-01928626-a,main,all
 word,release,release,exact,oewn-02426474-v,main,all
 word,relief,relief,exact,oewn-07508420-n,main,all
-word,relieve,relieve,exact,oewn-02317976-v,main,majority
-word,relieve,relieve,exact,oewn-00063866-v,also,majority
+word,relieve,relieve,exact,oewn-00063866-v,main,override
+word,relieve,relieve,exact,oewn-02317976-v,also,override
 word,relieved,relieved,none,,,all
 word,reluctantly,reluctantly,exact,oewn-00091747-r,main,all
 word,remain,remain,exact,oewn-02733337-v,main,third reader
@@ -4403,7 +4409,8 @@ word,reveal,reveal,exact,oewn-02147756-v,main,majority
 word,reveal,reveal,exact,oewn-00935783-v,also,majority
 word,revealing,revealing,none,,,majority
 word,revenge,revenge,exact,oewn-01237823-n,main,all
-word,reverse,reverse,exact,oewn-00138328-v,main,all
+word,reverse,reverse,exact,oewn-00203842-s,main,override
+word,reverse,reverse,exact,oewn-00138328-v,also,override
 word,reward,reward,exact,oewn-07310247-n,main,all
 word,rhythm,rhythm,exact,oewn-07100710-n,main,all
 word,rib,rib,exact,oewn-05286525-n,main,all
@@ -4772,9 +4779,9 @@ word,sing,sing,exact,oewn-01733312-v,main,all
 word,singing,singing,exact,oewn-00546538-n,main,majority
 word,single,single,exact,oewn-02221616-a,main,all
 word,sinister,sinister,exact,oewn-00195958-s,main,all
-word,sink,sink,exact,oewn-01993887-v,main,third reader
-word,sink,sink,exact,oewn-04230655-n,also,third reader
-word,sink,sink,exact,oewn-01989937-v,also,third reader
+word,sink,sink,exact,oewn-04230655-n,main,override
+word,sink,sink,exact,oewn-01993887-v,also,override
+word,sink,sink,exact,oewn-01989937-v,also,override
 word,sinking,sinking,exact,oewn-07378483-n,main,all
 word,sip,sip,exact,oewn-01172967-v,main,all
 word,sip,sip,exact,oewn-00845155-n,also,all
@@ -5578,8 +5585,9 @@ word,tube,tube,exact,oewn-03762667-n,also,all
 word,tuck,tuck,exact,oewn-01392430-v,main,all
 word,tuck,tuck,exact,oewn-07572437-n,also,all
 word,tucked,tucked,none,,,all
-word,tug,tug,exact,oewn-01456857-v,main,third reader
-word,tug,tug,exact,oewn-04503138-n,also,third reader
+word,tug,tug,exact,oewn-01455529-v,main,override
+word,tug,tug,exact,oewn-01456857-v,also,override
+word,tug,tug,exact,oewn-04503138-n,also,override
 word,tumble,tumble,exact,oewn-01980502-v,main,all
 word,tumbling,tumbling,exact,oewn-00435015-n,main,all
 word,tummy,tummy,exact,oewn-05403033-n,main,all
