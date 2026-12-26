@@ -1,5 +1,11 @@
 # Sounds taxonomy: changelog
 
+## 2026-12-26 (add `boo` and `snore`)
+
+**Add `boo` and `snore` to `wordlists/sound-actions.csv`** (branch `feat/sound-actions-boo-snore`). **add**, nothing breaking.
+Both sit in `vocalisation` with pinned Google AudioSet Ontology (`d417d32`) matches: `boo` (`audioset:m/04v5dt`, aliases `booing`, `jeer`)
+and `snore` (`audioset:m/01d3sd`, alias `snoring`).
+
 ## 2026-12-25 (initial sounds domain)
 
 **New `sounds` domain and starter `sound-actions.csv` wordlist** (branch `feat/sounds-domain`). **add**, nothing breaking.
