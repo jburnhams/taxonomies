@@ -31,11 +31,13 @@ laugh,laugh,vocalisation,laughter,audioset:m/01j3sz,candidate
 giggle,giggle,vocalisation,chuckle,audioset:m/07r660_,candidate
 cheer,cheer,vocalisation,cheering hurray,audioset:m/053hz1,candidate
 applause,applause,vocalisation,clap clapping,audioset:m/028ght,candidate
+boo,boo,vocalisation,booing jeer,audioset:m/04v5dt,candidate
 cry,cry,vocalisation,sob,audioset:m/0463cq4,candidate
 sigh,sigh,vocalisation,,audioset:m/07plz5l,candidate
 groan,groan,vocalisation,,audioset:m/07s2xch,candidate
 gasp,gasp,vocalisation,,audioset:m/07s0dtb,candidate
 yawn,yawn,vocalisation,,audioset:m/01j423,candidate
+snore,snore,vocalisation,snoring,audioset:m/01d3sd,candidate
 pant,pant,vocalisation,,audioset:m/07pyy8b,candidate
 cough,cough,vocalisation,,audioset:m/01b_21,candidate
 sneeze,sneeze,vocalisation,,audioset:m/01hsr_,candidate
