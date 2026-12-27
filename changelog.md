@@ -2,6 +2,12 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-27 (one more sound action)
+
+**`burp` is a sound action** (branch `claude/project-thread-jrxoyv`), for a sound in strata-game's Potion Shop. Nothing breaking.
+
+- `domains/sounds/wordlists/sound-actions.csv`, `domains/sounds/changelog.md`.
+
 ## 2026-12-27 (world-model physical facts and parts)
 
 **Seeded `data/world/` physical facts, materials, colours, sizes, and parts** (branch `feat/seed-world-data`). Nothing breaking.
