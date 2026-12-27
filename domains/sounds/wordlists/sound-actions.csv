@@ -41,6 +41,7 @@ snore,snore,vocalisation,snoring,audioset:m/01d3sd,candidate
 pant,pant,vocalisation,,audioset:m/07pyy8b,candidate
 cough,cough,vocalisation,,audioset:m/01b_21,candidate
 sneeze,sneeze,vocalisation,,audioset:m/01hsr_,candidate
+burp,burp,vocalisation,belch,audioset:m/03q5_w,candidate
 shout,shout,vocalisation,yell,audioset:m/07p6fty,candidate
 scream,scream,vocalisation,shriek,audioset:m/03qc9zr,candidate
 whistle,whistle,vocalisation,,audioset:m/01w250,candidate

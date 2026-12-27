@@ -1,5 +1,11 @@
 # Sounds taxonomy: changelog
 
+## 2026-12-27 (add `burp`)
+
+**Add `burp` to `wordlists/sound-actions.csv`** (branch `claude/project-thread-jrxoyv`). **add**, nothing breaking.
+In `vocalisation`, matched to "Burping, eructation" in the pinned Google AudioSet Ontology (`d417d32`, `audioset:m/03q5_w`, read there), alias `belch`.
+Asked for by strata-game's Potion Shop, whose sound for it Etch refused. Its other refused sounds were given words already in the list.
+
 ## 2026-12-26 (add `boo` and `snore`)
 
 **Add `boo` and `snore` to `wordlists/sound-actions.csv`** (branch `feat/sound-actions-boo-snore`). **add**, nothing breaking.
