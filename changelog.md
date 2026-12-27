@@ -2,6 +2,14 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-27 (world-model physical facts and parts)
+
+**Seeded `data/world/` physical facts, materials, colours, sizes, and parts** (branch `feat/seed-world-data`). Nothing breaking.
+
+- **new** `data/world/physical.csv`: 1,392 physical world-fact rows exported by `strata-taxonomy` after importing this checkout, seeding the 23 materials (`category="material"`), canonical colourings, `sizes.txt` (`--create-missing`), and curated basic world facts (`--create-missing`).
+- **new** `data/world/parts.csv`: 79 part links (with `joint` values where known).
+- Round-trips cleanly (0-byte diff) through a fresh `taxonomy import` and `taxonomy world export`.
+
 ## 2026-12-25 (British pronunciations)
 
 **British pronunciations for the terms and names held here** (branch `claude/pronunciations`). Nothing breaking.

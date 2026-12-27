@@ -1,0 +1,1393 @@
+concept,variant,measure,size_m,mass_kg,shape_hint,restitution,friction,material_family,density_kg_m3,typical_materials,usual_colours,affordances,wear_slot,actions,states,sound_actions,basis,source
+1st place medal,,d,0.07,0.05,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+2nd place medal,,d,0.07,0.05,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+3rd place medal,,d,0.07,0.05,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+abacus,,h,0.45,1,,,,,,,,,,,,,typical,sizes.txt
+accordion,,l,0.45,8,,,,,,,,,,,,,typical,sizes.txt
+adhesive bandage,,l,0.07,0.02,,,,,,,,,,,,,typical,sizes.txt
+aerial tramway,,h,3,2000,,,,,,,,,,,,,typical,sizes.txt
+aeroplane,,l,8,1100,,,,,,,,,,,,,typical,sizes.txt
+airplane arrival,,l,37,60000,,,,,,,,,,,,,typical,sizes.txt
+airplane departure,,l,37,60000,,,,,,,,,,,,,typical,sizes.txt
+alarm clock,,h,0.15,0.4,,,,,,,,,,,,,typical,sizes.txt
+alembic,,h,0.2,0.2,,,,,,,,,,,,,typical,sizes.txt
+alpaca,,h,1.6,70,,,,,,,,,,,,,typical,sizes.txt
+aluminium,,,,,,,,metal,2700,,,,,,,,estimate,rounded handbook values
+ambulance,,h,2.5,3500,,,,,,,own,,,,,,typical,sizes.txt
+american football,,l,0.28,0.42,,,,,,,,,,,,,typical,sizes.txt
+amphora,,h,0.6,10,,,,,,,,,,,,,typical,sizes.txt
+anchor,,h,0.9,60,,,,,,,,,,,,,typical,sizes.txt
+angel,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+ankle,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+ant,,l,0.01,0.0005,,,,,,,,,,,,,typical,sizes.txt
+apatosaurus,,h,5,22000,,,,,,,,,,,,,typical,sizes.txt
+apron,,l,0.6,0.5,,,,,,,,,,,,,typical,sizes.txt
+arm,,l,0.6,3.5,,,,,,,,,,,,,typical,sizes.txt
+armchair,,h,0.9,25,,,,,,,,,,,,,typical,sizes.txt
+armchair,with cushions,h,0.9,27,,,,,,,,,,,,,typical,sizes.txt
+arrow,,l,0.75,0.03,,,,,,,,,,,,,typical,sizes.txt
+articulated lorry,,h,3.8,18000,,,,,,,,,,,,,typical,sizes.txt
+artist,,h,1.68,65,,,,,,,,,,,,,typical,sizes.txt
+artist palette,,l,0.4,0.5,,,,,,,,,,,,,typical,sizes.txt
+aunt,,h,1.7,70,,,,,,,,,,,,,typical,sizes.txt
+auto rickshaw,,h,2,400,,,,,,,,,,,,,typical,sizes.txt
+automobile,,h,1.5,1300,box,0.15,,,,glass|metal,,container|openable|rideable|rollable,,,closed|locked|open|unlocked,use=beep,typical,sizes.txt
+automobile,estate,h,1.45,1400,,,,,,,,,,,,,typical,sizes.txt
+automobile,saloon,h,1.45,1400,,,,,,,,,,,,,typical,sizes.txt
+avocado,,l,0.12,0.2,,,,,,,,,,,,,typical,sizes.txt
+axe,,l,0.7,1.2,,,,,,,,,,,,,typical,sizes.txt
+baby,,h,0.7,9,,,,,,,,,,,,,typical,sizes.txt
+baby bottle,,h,0.18,0.25,,,,,,,,,,,,,typical,sizes.txt
+baby chick,,h,0.07,0.04,,,,,,,,,,,,,typical,sizes.txt
+backpack,,h,0.5,0.8,,,,,,,,,,,,,typical,sizes.txt
+bacon,,l,0.25,0.05,,,,,,,,,,,,,typical,sizes.txt
+badge,,d,0.06,0.03,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+badger,,h,0.7,10,,,,,,,,,,,,,typical,sizes.txt
+badminton set,,l,0.7,0.3,,,,,,,,,,,,,typical,sizes.txt
+bag,,h,0.6,0.5,,,,,,fabric,,container|holdable|openable,,,closed|empty|full|open,,typical,sizes.txt
+bagel,,l,0.18,0.15,,,,,,,,,,,,,typical,sizes.txt
+baguette bread,,l,0.6,0.25,,,,,,,,,,,,,typical,sizes.txt
+bake,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+balance scale,,h,0.3,1,,,,,,,,,,,,,typical,sizes.txt
+ballet shoes,,l,0.26,0.5,,,,,,,,,,,,,typical,sizes.txt
+balloon,,h,0.3,0.01,sphere,0.9,,,,rubber,,holdable|rollable,,,,impact=pop,typical,sizes.txt
+ballot box with ballot,,h,0.5,1,,,,,,,,,,,,,typical,sizes.txt
+banana,,l,0.19,0.18,,,,,,,,edible|holdable,,,,impact=squish|use=chew,typical,sizes.txt
+banjo,,l,1,3,,,,,,,,,,,,,typical,sizes.txt
+bank,,h,20,0,,,,,,,,immovable,,,,,typical,sizes.txt
+bar chart,,l,0.3,0.2,,,,,,,,,,,,,typical,sizes.txt
+barber pole,,h,2.5,0,,,,,,,,immovable,,,,,typical,sizes.txt
+barn,,h,8,0,,,,,,,,immovable,,,,,typical,sizes.txt
+barrel,,h,0.9,30,,,,,,,,,,,,,typical,sizes.txt
+baseball,,d,0.073,0.145,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+basement,,h,2.7,0,,,,,,,,immovable,,,,,typical,sizes.txt
+basket,,,,,,,,,,,brown,,,,,,typical,seeded colours
+basketball,,d,0.24,0.62,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+bat,,l,0.25,0.02,,,,,,,,,,,,,typical,sizes.txt
+bathroom,,h,2.7,0,,,,,,,,immovable,,,,,typical,sizes.txt
+bathtub,,h,0.55,40,,,,,,,,,,,,,typical,sizes.txt
+battery,,l,0.15,0.15,,,,,,,,,,,,,typical,sizes.txt
+beach with umbrella,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+beak,,l,0.15,0.3,,,,,,,,,,,,,typical,sizes.txt
+beans,,l,0.07,0.01,,,,,,,,,,,,,typical,sizes.txt
+bear,,h,1.5,130,,,,,,fur,,living,,dance|drop|eat|jump|ride|sit|sleep|walk|wear,,move=walk|vocal=growl,typical,sizes.txt
+beard,,l,0.25,0.05,,,,,,,,,,,,,typical,sizes.txt
+beaver,,h,0.5,8,,,,,,,,,,,,,typical,sizes.txt
+bed,,h,0.6,35,box,,,,,wood,,immovable|support_surface,,,,,typical,sizes.txt
+bed,double,h,0.65,60,,,,,,,,,,,,,typical,sizes.txt
+bedroom,,h,2.7,0,,,,,,,,immovable,,,,,typical,sizes.txt
+beer mug,,h,0.15,0.5,,,,,,,,,,,,,typical,sizes.txt
+beetle,,l,0.04,0.002,,,,,,,,,,,,,typical,sizes.txt
+bell,,h,0.2,0.3,,,,,,,gold|silver,,,,,,typical,sizes.txt
+bell pepper,,h,0.12,0.2,,,,,,,,,,,,,typical,sizes.txt
+bellhop bell,,h,0.2,0.3,,,,,,,,,,,,,typical,sizes.txt
+belt,,l,0.6,0.2,,,,,,,,,,,,,typical,sizes.txt
+bench,,h,0.9,20,,,,,,,,,,,,,typical,sizes.txt
+bento box,,l,0.2,0.3,,,,,,,,,,,,,typical,sizes.txt
+beverage box,,h,0.25,1,,,,,,,,,,,,,typical,sizes.txt
+bicycle,,h,1.05,15,box,,,,,metal|rubber,,rideable|rollable,,,,use=bell,typical,sizes.txt
+bikini,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+billed cap,,l,0.25,0.1,,,,,,,,,,,,,typical,sizes.txt
+bin,,h,0.9,15,,,,,,,,,,,,,typical,sizes.txt
+bin lorry,,h,3.5,26000,,,,,,,,,,,,,typical,sizes.txt
+birch,,,,,,,,wood,650,,,,,,,,estimate,rounded handbook values
+bird,,h,0.15,0.03,,,,,,,,,,,,,typical,sizes.txt
+birthday cake,,h,0.3,1.5,,,,,,,,,,,,,typical,sizes.txt
+bison,,h,1.6,800,,,,,,,,,,,,,typical,sizes.txt
+bite,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+black bird,,h,0.45,2.5,,,,,,,,,,,,,typical,sizes.txt
+black cat,,h,0.35,4.5,,,,,,,,,,,,,typical,sizes.txt
+black nib,,l,0.14,0.02,,,,,,,,,,,,,typical,sizes.txt
+black square,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+blanket,,l,1.5,1.5,,,,,,,,,,,,,typical,sizes.txt
+blossom,,h,0.4,0.05,,,,,,,,,,,,,typical,sizes.txt
+blow,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+blowfish,,l,0.3,0.3,,,,,,,,,,,,,typical,sizes.txt
+blue book,,l,0.24,0.4,,,,,,,,,,,,,typical,sizes.txt
+blue circle,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+blue square,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+blueberries,,l,0.08,0.02,,,,,,,,,,,,,typical,sizes.txt
+boar,,h,0.85,100,,,,,,,,,,,,,typical,sizes.txt
+bolt,,l,0.05,0.008,,,,,,,,,,,,,typical,sizes.txt
+bomb,,l,0.3,1,,,,,,,,,,,,,typical,sizes.txt
+bone,,l,0.25,0.3,,,,,,,,,,,,,typical,sizes.txt
+bookmark,,l,0.12,0.01,,,,,,,,,,,,,typical,sizes.txt
+bookmark tabs,,l,0.12,0.01,,,,,,,,,,,,,typical,sizes.txt
+boomerang,,l,0.4,0.1,,,,,,,,,,,,,typical,sizes.txt
+bottle with popping cork,,h,0.3,1.2,,,,,,,,,,,,,typical,sizes.txt
+bouquet,,l,0.35,0.5,,,,,,,,,,,,,typical,sizes.txt
+bow and arrow,,l,1.5,1,,,,,,,,,,,,,typical,sizes.txt
+bowl with spoon,,h,0.07,0.3,,,,,,,,,,,,,typical,sizes.txt
+bowl with spoon,small,h,0.05,0.2,,,,,,,,,,,,,typical,sizes.txt
+bowling,,h,0.38,1.5,,,,,,,,,,,,,typical,sizes.txt
+boxing glove,,h,0.16,0.6,,,,,,,,,,,,,typical,sizes.txt
+boy,,h,1.2,23,,,,,,,own,,,,,,typical,sizes.txt
+brain,,l,0.2,1.3,,,,,,,,,,,,,typical,sizes.txt
+branch,,h,2,0,,,,,,,,immovable,,,,,typical,sizes.txt
+brass,,,,,,,,metal,8500,,,,,,,,estimate,rounded handbook values
+bread,,l,0.28,0.5,,,,,,,,,,,,,typical,sizes.txt
+bread roll,,l,0.1,0.08,,,,,,,,,,,,,typical,sizes.txt
+bread roll,bottom half,l,0.1,0.04,,,,,,,,,,,,,typical,sizes.txt
+bread roll,crate,h,0.3,8,,,,,,,,,,,,,typical,sizes.txt
+bread roll,top half,l,0.1,0.04,,,,,,,,,,,,,typical,sizes.txt
+breakfast,,l,0.27,0.9,,,,,,,,,,,,,typical,sizes.txt
+brick,,h,0.07,1,,,,,,,,,,,,,typical,sizes.txt
+brick material,,,,,,,,stone,1900,,,,,,,,estimate,rounded handbook values
+bridge,,h,5,0,,,,,,,,immovable,,,,,typical,sizes.txt
+bridge at night,,h,5,0,,,,,,,,immovable,,,,,typical,sizes.txt
+briefcase,,h,0.45,2,,,,,,,,,,,,,typical,sizes.txt
+briefs,,l,0.3,0.05,,,,,,,,,,,,,typical,sizes.txt
+broccoli,,h,0.25,0.4,,,,,,,,,,,,,typical,sizes.txt
+broom,,h,1.3,1,,,,,,,,,,,,,typical,sizes.txt
+brown mushroom,,h,0.1,0.05,,,,,,,,,,,,,typical,sizes.txt
+brush,,l,0.2,0.15,,,,,,,,,,,,,typical,sizes.txt
+bubble tea,,h,0.2,0.4,,,,,,,,,,,,,typical,sizes.txt
+bubbles,,d,0.1,0.001,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+bucket,,h,0.3,0.4,,,,,,plastic,,container|holdable,,,empty|full,,typical,sizes.txt
+bug,,l,0.04,0.002,,,,,,,,,,,,,typical,sizes.txt
+building construction,,h,6,0,,,,,,,,immovable,,,,,typical,sizes.txt
+bull,,h,1.6,800,,,,,,,,,,,,,typical,sizes.txt
+bullseye,,h,0.6,2,,,,,,,,,,,,,typical,sizes.txt
+burnt-out candle,,h,0.1,0.05,,,,,,,,,,,,,typical,sizes.txt
+burrito,,l,0.2,0.3,,,,,,,,,,,,,typical,sizes.txt
+bus,,h,3,12000,,,,,,,,,,,,,typical,sizes.txt
+bus stop,,h,2.5,0,,,,,,,,immovable,,,,,typical,sizes.txt
+bush,,h,1,0,,,,,,,,immovable,,,,,typical,sizes.txt
+butter,,l,0.1,0.2,,,,,,,,,,,,,typical,sizes.txt
+butterfly,,l,0.08,0.003,,,,,,,,,,,,,typical,sizes.txt
+button,,l,0.02,0.003,,,,,,,,,,,,,typical,sizes.txt
+cabin,,h,4,0,,,,,,,,immovable,,,,,typical,sizes.txt
+cabinet,,h,1.8,45,,,,,,,,,,,,,typical,sizes.txt
+cabinet,small,h,0.9,25,,,,,,,,,,,,,typical,sizes.txt
+cactus,,h,0.3,1.5,,,,,,,,,,,,,typical,sizes.txt
+cactus,small,h,0.18,0.6,,,,,,,,,,,,,typical,sizes.txt
+cafe,,h,8,0,,,,,,,,immovable,,,,,typical,sizes.txt
+cage,,h,1.8,0,,,,,,,,immovable,,,,,typical,sizes.txt
+calculator,,h,0.2,0.15,,,,,,,,,,,,,typical,sizes.txt
+calendar,,l,0.3,0.2,,,,,,,,,,,,,typical,sizes.txt
+camel,,h,2.2,500,,,,,,,,,,,,,typical,sizes.txt
+camera,,h,0.12,0.6,,,,,,,,,,,,,typical,sizes.txt
+camera with flash,,h,0.12,0.6,,,,,,,,,,,,,typical,sizes.txt
+camping,,h,1.6,3,,,,,,,,,,,,,typical,sizes.txt
+candle,,h,0.25,0.2,,,,,,,,holdable,,,lit|unlit,,typical,sizes.txt
+candy,,l,0.05,0.01,,,,,,,,,,,,,typical,sizes.txt
+canned food,,h,0.12,0.4,,,,,,,,,,,,,typical,sizes.txt
+canoe,,l,4,40,,,,,,,,,,,,,typical,sizes.txt
+captain,,h,1.75,75,,,,,,,,,,,,,typical,sizes.txt
+card,,l,0.09,0.005,,,,,,,,,,,,,typical,sizes.txt
+card file box,,h,0.15,0.5,,,,,,,,,,,,,typical,sizes.txt
+card index,,l,0.32,0.3,,,,,,,,,,,,,typical,sizes.txt
+card index dividers,,l,0.32,0.3,,,,,,,,,,,,,typical,sizes.txt
+cardboard,,l,0.3,1,,,,paper,700,,,,,,,,typical,sizes.txt
+carousel horse,,h,1.2,30,,,,,,,,,,,,,typical,sizes.txt
+carp streamer,,l,1.5,0.3,,,,,,,,,,,,,typical,sizes.txt
+carpentry saw,,l,0.55,0.7,,,,,,,,,,,,,typical,sizes.txt
+carriage,,h,1.7,500,,,,,,,,,,,,,typical,sizes.txt
+carrot,,l,0.18,0.1,,,,,,,,,,,,,typical,sizes.txt
+carrot,chopped,l,0.12,0.1,,,,,,,,,,,,,typical,sizes.txt
+carrot,crate,h,0.3,8,,,,,,,,,,,,,typical,sizes.txt
+carrot,slices,l,0.12,0.1,,,,,,,,,,,,,typical,sizes.txt
+carry,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+cart,,h,1,30,,,,,,,,,,,,,typical,sizes.txt
+castle,,h,25,0,,,,,,,,immovable,,,,,typical,sizes.txt
+cat,,h,0.35,4.5,,,,,,fur,,holdable|living,,dance|drop|eat|jump|sit|sleep|walk|wear,,move=walk|vocal=meow,typical,sizes.txt
+catch,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+cave,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+ceiling,,l,4,0,,,,,,,,immovable,,,,,typical,sizes.txt
+cereal,,h,0.2,1,,,,,,,,,,,,,typical,sizes.txt
+chains,,l,1,2,,,,,,,,,,,,,typical,sizes.txt
+chair,,h,0.9,6,box,,,,,wood,,support_surface,,,broken|whole,impact=break,typical,sizes.txt
+chair,with cushion,h,0.9,6.5,,,,,,,,,,,,,typical,sizes.txt
+chart decreasing,,h,0.3,0.3,,,,,,,,,,,,,typical,sizes.txt
+chart increasing,,h,0.3,0.3,,,,,,,,,,,,,typical,sizes.txt
+chart increasing with yen,,h,0.3,0.3,,,,,,,,,,,,,typical,sizes.txt
+cheek,,l,0.3,3,,,,,,,,,,,,,typical,sizes.txt
+cheese wedge,,l,0.2,1,,,,,,,,,,,,,typical,sizes.txt
+cheese wedge,chopped,l,0.12,0.1,,,,,,,,,,,,,typical,sizes.txt
+cheese wedge,crate,h,0.3,8,,,,,,,,,,,,,typical,sizes.txt
+cheese wedge,slice,l,0.12,0.1,,,,,,,,,,,,,typical,sizes.txt
+cherry,,l,0.08,0.02,,,,,,,,,,,,,typical,sizes.txt
+cherry blossom,,h,0.4,0.05,,,,,,,,,,,,,typical,sizes.txt
+chess pawn,,h,0.096,0.1,,,,,,,,,,,,,typical,sizes.txt
+chest,,l,0.9,20,box,,,,,wood,,container|openable,,,closed|locked|open|unlocked,,typical,curated basics
+chestnut,,d,0.035,0.015,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+chew,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+chicken,,h,0.45,2.5,,,,,,,,,,,,,typical,sizes.txt
+child,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+chimney,,h,1,0,,,,,,,,immovable,,,,,typical,sizes.txt
+chin,,l,0.3,3,,,,,,,,,,,,,typical,sizes.txt
+chipmunk,,h,0.15,0.1,,,,,,,,,,,,,typical,sizes.txt
+chocolate,,l,0.15,0.25,,,,,,,,,,,,,typical,sizes.txt
+chocolate bar,,l,0.15,0.25,,,,,,,,,,,,,typical,sizes.txt
+chop,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+chopping board,,l,0.4,1,,,,,,,,,,,,,typical,sizes.txt
+chopsticks,,l,0.23,0.02,,,,,,,,,,,,,typical,sizes.txt
+christmas tree,,h,2,25,,,,,,,,,,,,,typical,sizes.txt
+church,,h,30,0,,,,,,,,immovable,,,,,typical,sizes.txt
+cigarette,,l,0.09,0.02,,,,,,,,,,,,,typical,sizes.txt
+circle,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+circus tent,,h,8,0,,,,,,,,immovable,,,,,typical,sizes.txt
+city,,h,30,0,,,,,,,,immovable,,,,,typical,sizes.txt
+cityscape,,h,30,0,,,,,,,,immovable,,,,,typical,sizes.txt
+cityscape at dusk,,h,30,0,,,,,,,,immovable,,,,,typical,sizes.txt
+clamp,,l,0.15,0.3,,,,,,,,,,,,,typical,sizes.txt
+clap,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+clapper board,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+classical building,,h,10,0,,,,,,,,immovable,,,,,typical,sizes.txt
+classroom,,h,2.7,0,,,,,,,,immovable,,,,,typical,sizes.txt
+claw,,l,0.15,0.3,,,,,,,,,,,,,typical,sizes.txt
+cliff,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+climb,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+clinking beer mugs,,h,0.18,1,,,,,,,,,,,,,typical,sizes.txt
+clinking glasses,,h,0.2,0.5,,,,,,,,,,,,,typical,sizes.txt
+clipboard,,l,0.32,0.3,,,,,,,,,,,,,typical,sizes.txt
+cloak,,l,1.2,0.8,,,,,,,,,,,,,typical,sizes.txt
+clock,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+closed book,,l,0.24,0.4,,,,,,,,,,,,,typical,sizes.txt
+closed mailbox with lowered flag,,h,1.2,8,,,,,,,,,,,,,typical,sizes.txt
+closed mailbox with raised flag,,h,1.2,8,,,,,,,,,,,,,typical,sizes.txt
+clothes,,l,0.75,0.25,,,,,,,,,,,,,typical,sizes.txt
+cloud,,l,3,0,,,,,,,white|grey,immovable,,,,,typical,sizes.txt
+cloud with lightning,,l,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+cloud with lightning and rain,,l,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+cloud with rain,,l,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+cloud with snow,,l,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+club suit,,l,0.1,0.02,,,,,,,,,,,,,typical,sizes.txt
+clutch bag,,l,0.25,0.3,,,,,,,,,,,,,typical,sizes.txt
+coal,,l,0.3,1,,,,,,,,,,,,,typical,sizes.txt
+coat,,l,0.9,1,,,,,,,,,,,,,typical,sizes.txt
+cockroach,,l,0.04,0.002,,,,,,,,,,,,,typical,sizes.txt
+cocktail glass,,h,0.17,0.2,,,,,,,,,,,,,typical,sizes.txt
+coconut,,d,0.2,1.5,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+coffee,,h,0.1,0.35,,,,,,,,,,,,,typical,sizes.txt
+coffee table,,h,0.45,15,,,,,,,,,,,,,typical,sizes.txt
+coffin,,l,2,40,,,,,,,,,,,,,typical,sizes.txt
+coin,,d,0.025,0.008,sphere,0.7,,,,,gold|silver,,,,,,typical,sizes.txt
+collar,,l,0.15,0.02,,,,,,,,,,,,,typical,sizes.txt
+comb,,l,0.19,0.05,,,,,,,,,,,,,typical,sizes.txt
+comet,,l,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+compass,,d,0.06,0.05,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+computer,,h,0.45,5,,,,,,,,,,,,,typical,sizes.txt
+computer disk,,l,0.09,0.02,,,,,,,,,,,,,typical,sizes.txt
+computer mouse,,l,0.11,0.1,,,,,,,,,,,,,typical,sizes.txt
+confetti ball,,l,0.25,0.1,,,,,,,,,,,,,typical,sizes.txt
+construction,,h,6,0,,,,,,,,immovable,,,,,typical,sizes.txt
+control knobs,,l,0.08,0.02,,,,,,,,,,,,,typical,sizes.txt
+convenience store,,h,8,0,,,,,,,,immovable,,,,,typical,sizes.txt
+cook,,h,1.68,65,,,,,,,,,,,,,typical,sizes.txt
+cooked rice,,l,0.2,0.6,,,,,,,,,,,,,typical,sizes.txt
+cooker,,h,0.9,70,,,,,,,,,,,,,typical,sizes.txt
+cookie,,l,0.07,0.02,,,,,,,,,,,,,typical,sizes.txt
+cooking,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+copper,,,,,,,,metal,8960,,,,,,,,estimate,rounded handbook values
+coral,,l,0.3,0.5,,,,,,,,,,,,,typical,sizes.txt
+corridor,,h,2.7,0,,,,,,,,immovable,,,,,typical,sizes.txt
+costume,,l,0.75,0.25,,,,,,,,,,,,,typical,sizes.txt
+cottage,,h,8,0,,,,,,,,immovable,,,,,typical,sizes.txt
+cotton,,l,0.25,0.3,,,,fabric,1540,,,,,,,,typical,sizes.txt
+couch and lamp,,h,0.85,45,,,,,,,,,,,,,typical,sizes.txt
+cough,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+cow,,h,1.5,600,,,,,,,,living,,eat|sit|sleep|walk,,move=walk|vocal=moo,typical,sizes.txt
+crab,,l,0.2,0.5,,,,,,,,,,,,,typical,sizes.txt
+crate,,h,0.45,15,,,,,,,,,,,,,typical,sizes.txt
+crawl,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+crayon,,l,0.1,0.01,,,,,,,,,,,,,typical,sizes.txt
+credit card,,l,0.09,0.005,,,,,,,,,,,,,typical,sizes.txt
+crescent moon,,d,1,0,sphere,0.7,,,,,yellow|white|grey,immovable,,,,,typical,sizes.txt
+cricket,,l,0.01,0.0005,,,,,,,,,,,,,typical,sizes.txt
+cricket game,,l,1,0.4,,,,,,,,,,,,,typical,sizes.txt
+crisp,,l,0.1,0.01,,,,,,,,,,,,,typical,sizes.txt
+crocodile,,l,3,400,,,,,,,,,,,,,typical,sizes.txt
+croissant,,l,0.18,0.15,,,,,,,,,,,,,typical,sizes.txt
+crossed swords,,l,1,2.5,,,,,,,,,,,,,typical,sizes.txt
+crouch,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+crown,,l,0.18,0.5,,,,,,metal,gold|silver,holdable|wearable,head,,,impact=clink,typical,sizes.txt
+crumb,,l,0.02,0.001,,,,,,,,,,,,,typical,sizes.txt
+crutch,,l,1.3,0.6,,,,,,,,,,,,,typical,sizes.txt
+cry,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+crystal,,l,0.08,0.2,,,,,,,,,,,,,typical,sizes.txt
+crystal ball,,d,0.15,1.5,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+cube,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+cucumber,,l,0.25,0.3,,,,,,,,,,,,,typical,sizes.txt
+cup,,h,0.1,0.35,,,,,,ceramic,,container|holdable,,,broken|empty|full|whole,,typical,sizes.txt
+cup with straw,,h,0.2,0.4,,,,,,,,,,,,,typical,sizes.txt
+cupcake,,h,0.09,0.08,,,,,,,,,,,,,typical,sizes.txt
+curling stone,,h,0.25,19,,,,,,,,,,,,,typical,sizes.txt
+curry rice,,l,0.2,0.6,,,,,,,,,,,,,typical,sizes.txt
+curtain,,h,2,3,,,,,,,,,,,,,typical,sizes.txt
+cushion,,h,0.45,0.6,,,,,,,,,,,,,typical,sizes.txt
+custard,,l,0.15,0.1,,,,,,,,,,,,,typical,sizes.txt
+cut,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+cyclone,,l,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+dad,,h,1.75,75,,,,,,,,,,,,,typical,sizes.txt
+dagger,,l,0.35,0.4,,,,,,,,,,,,,typical,sizes.txt
+dance,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+dancer,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+dango,,l,0.18,0.1,,,,,,,,,,,,,typical,sizes.txt
+daughter,,h,1.7,70,,,,,,,,,,,,,typical,sizes.txt
+deciduous tree,,h,8,0,,,,,,,green,immovable,,,,,typical,sizes.txt
+deer,,h,1.3,60,,,,,,,,,,,,,typical,sizes.txt
+delivery truck,,h,2.5,3500,,,,,,,,,,,,,typical,sizes.txt
+department store,,h,20,0,,,,,,,,immovable,,,,,typical,sizes.txt
+derelict house,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+desert,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+desert island,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+desk,,h,0.75,30,box,,,,,wood,,immovable|support_surface,,,,impact=knock,typical,sizes.txt
+desktop computer,,h,0.45,5,,,,,,,,,,,,,typical,sizes.txt
+detective,,h,1.68,65,,,,,,,,,,,,,typical,sizes.txt
+diamond suit,,l,0.1,0.02,,,,,,,,,,,,,typical,sizes.txt
+dig,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+dinner,,l,0.27,0.9,,,,,,,,,,,,,typical,sizes.txt
+dinosaur,,h,5,8000,,,,,,,,,,,,,typical,sizes.txt
+dish rack,,h,0.15,0.8,,,,,,,,,,,,,typical,sizes.txt
+dish rack,with plates,h,0.3,2.5,,,,,,,,,,,,,typical,sizes.txt
+dive,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+diving mask,,l,0.3,0.4,,,,,,,,,,,,,typical,sizes.txt
+diya lamp,,h,0.15,0.3,,,,,,,,,,,,,typical,sizes.txt
+dna,,l,0.2,0.05,,,,,,,,,,,,,typical,sizes.txt
+doctor,,h,1.75,75,,,,,,,,,,,,,typical,sizes.txt
+dodo,,h,1,20,,,,,,,,,,,,,typical,sizes.txt
+dog,,h,0.6,25,,,,,,fur,,living,,dance|drop|eat|jump|sit|sleep|swim|walk|wear,,move=walk|vocal=bark,typical,sizes.txt
+dog,husky,h,0.55,22,,,,,,,,,,,,,typical,sizes.txt
+dog,pug,h,0.35,8,,,,,,,,,,,,,typical,sizes.txt
+doll,,h,0.5,4,,,,,,,,,,,,,typical,sizes.txt
+dollar banknote,,l,0.16,0.05,,,,,,,,,,,,,typical,sizes.txt
+dolphin,,l,2.5,200,,,,,,,,,,,,,typical,sizes.txt
+donkey,,h,1.3,200,,,,,,,,,,,,,typical,sizes.txt
+door,,h,2,0,box,,,,,wood,,immovable|openable,,,closed|locked|open|unlocked,impact=knock|use=creak,typical,sizes.txt
+doorbell,,h,0.12,0.2,,,,,,,,,,,,,typical,sizes.txt
+doorstep,,h,0.3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+dot,,d,0.04,0.01,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+doughnut,,l,0.1,0.08,,,,,,,,,,,,,typical,sizes.txt
+dove,,h,0.3,0.35,,,,,,,,,,,,,typical,sizes.txt
+drag,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+dragon,,h,2.5,800,,,,,,,,,,,,,typical,sizes.txt
+draw,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+drawer,,h,0.2,3,box,,,,,wood,,container|openable,,,closed|locked|open|unlocked,impact=thud|move=slide,typical,sizes.txt
+dress,,l,1,0.4,,,,,,,,,,,,,typical,sizes.txt
+drink,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+drip,,h,0.1,0.01,,,,,,,,,,,,,typical,sizes.txt
+driver,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+drop of blood,,h,0.1,0.01,,,,,,,,,,,,,typical,sizes.txt
+droplet,,h,0.1,0.01,,,,,,,,,,,,,typical,sizes.txt
+drum,,h,0.45,6,,,,,,leather|wood,,holdable|tool,,,,impact=drum|use=drum,typical,sizes.txt
+duck,,h,0.45,2.5,,,,,,,,holdable|living,,dance|drop|eat|fly|jump|sit|sleep|swim|walk|wear,,move=flap|vocal=quack,typical,sizes.txt
+dumbbell,,l,0.35,10,,,,,,,,,,,,,typical,sizes.txt
+dumpling,,l,0.06,0.03,,,,,,,,,,,,,typical,sizes.txt
+dvd,,d,0.12,0.016,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+e-mail,,l,0.23,0.02,,,,,,,,,,,,,typical,sizes.txt
+eagle,,h,0.8,4,,,,,,,,,,,,,typical,sizes.txt
+ear,,l,0.07,0.02,,,,,,,,,,,,,typical,sizes.txt
+ear of corn,,l,0.25,0.3,,,,,,,,,,,,,typical,sizes.txt
+eat,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+egg,,d,0.05,0.06,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+eggplant,,l,0.25,0.3,,,,,,,,,,,,,typical,sizes.txt
+eight o’clock,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+eight-thirty,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+elbow,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+electric plug,,h,0.08,0.05,,,,,,,,,,,,,typical,sizes.txt
+elephant,,h,3,5000,,,,,,,,living|rideable,,dance|drop|eat|sit|sleep|walk|wear,,move=thud|vocal=call,typical,sizes.txt
+elevator,,h,6,0,,,,,,,,immovable,,,,,typical,sizes.txt
+eleven o’clock,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+eleven-thirty,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+empty nest,,l,0.25,0.1,,,,,,,,,,,,,typical,sizes.txt
+engine,,h,1.2,40,,,,,,,,,,,,,typical,sizes.txt
+envelope,,l,0.23,0.02,,,,,,,,,,,,,typical,sizes.txt
+envelope with arrow,,l,0.23,0.02,,,,,,,,,,,,,typical,sizes.txt
+eraser,,l,0.05,0.02,,,,,,,,,,,,,typical,sizes.txt
+euro banknote,,l,0.16,0.05,,,,,,,,,,,,,typical,sizes.txt
+evergreen tree,,h,8,0,,,,,,,,immovable,,,,,typical,sizes.txt
+ewe,,h,1,70,,,,,,wool,,living,,eat|jump|sit|sleep|walk,,move=walk|vocal=bleat,typical,sizes.txt
+eye,,l,0.07,0.01,,,,,,,,,,,,,typical,sizes.txt
+eyebrow,,l,0.3,3,,,,,,,,,,,,,typical,sizes.txt
+eyelid,,l,0.3,3,,,,,,,,,,,,,typical,sizes.txt
+factory,,h,20,0,,,,,,,,immovable,,,,,typical,sizes.txt
+fairy,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+falafel,,l,0.18,0.15,,,,,,,,,,,,,typical,sizes.txt
+fall,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+fallen leaf,,l,0.1,0.002,,,,,,,,,,,,,typical,sizes.txt
+family,,h,1.7,70,,,,,,,,,,,,,typical,sizes.txt
+fan,,l,0.4,0.05,,,,,,,,,,,,,typical,sizes.txt
+fang,,l,0.09,0.05,,,,,,,,,,,,,typical,sizes.txt
+farm,,h,6,0,,,,,,,,immovable,,,,,typical,sizes.txt
+farmer,,h,1.68,65,,,,,,,,,,,,,typical,sizes.txt
+fax machine,,l,0.45,6,,,,,,,,,,,,,typical,sizes.txt
+feather,,l,0.3,0.02,,0.05,0.8,,,,,,,,,move=wiggle,typical,sizes.txt
+feed,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+fence,,h,1.2,0,,,,,,,,immovable,,,,,typical,sizes.txt
+ferris wheel,,h,30,0,,,,,,,,immovable,,,,,typical,sizes.txt
+ferry,,l,30,300000,,,,,,,,,,,,,typical,sizes.txt
+field,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+field hockey,,l,1,0.5,,,,,,,,,,,,,typical,sizes.txt
+file cabinet,,h,1.3,30,,,,,,,,,,,,,typical,sizes.txt
+file folder,,l,0.32,0.3,,,,,,,,,,,,,typical,sizes.txt
+film frames,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+film projector,,l,0.45,5,,,,,,,,,,,,,typical,sizes.txt
+finger,,l,0.08,0.01,,,,,,,,,,,,,typical,sizes.txt
+fingernail,,l,0.08,0.01,,,,,,,,,,,,,typical,sizes.txt
+fire,,h,0.6,0,,,,,,,,immovable,,,,,typical,sizes.txt
+fire engine,,h,3,12000,,,,,,,red,,,,,,typical,sizes.txt
+fire extinguisher,,h,0.6,7,,,,,,,,,,,,,typical,sizes.txt
+fire hydrant,,h,0.75,30,,,,,,,,,,,,,typical,sizes.txt
+firecracker,,h,0.15,0.05,,,,,,,,,,,,,typical,sizes.txt
+fireplace,,h,1,0,,,,,,,,immovable,,,,,typical,sizes.txt
+fireworks,,h,4,0,,,,,,,,immovable,,,,,typical,sizes.txt
+first aid kit,,l,0.3,1.2,,,,,,,,,,,,,typical,sizes.txt
+first quarter moon,,d,1,0,sphere,0.7,,,,,,immovable,,,,,typical,sizes.txt
+fish,,l,0.2,0.1,,,,,,,,,,,,,typical,sizes.txt
+fish cake with swirl,,l,0.1,0.05,,,,,,,,,,,,,typical,sizes.txt
+fishing pole,,h,2,0.5,,,,,,,,,,,,,typical,sizes.txt
+fist,,l,0.19,0.4,,,,,,,,,,,,,typical,sizes.txt
+five o’clock,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+five-thirty,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+fizzy drink,,h,0.14,0.4,,,,,,,,,,,,,typical,sizes.txt
+flag,,h,1.2,2,,,,,,,,,,,,,typical,sizes.txt
+flag in hole,,h,1.2,2,,,,,,,,,,,,,typical,sizes.txt
+flame,,h,0.6,0,,,,,,,,immovable,,,,,typical,sizes.txt
+flamingo,,h,1.2,3,,,,,,,,,,,,,typical,sizes.txt
+flashlight,,l,0.18,0.2,,,,,,,,,,,,,typical,sizes.txt
+flat shoe,,l,0.26,0.5,,,,,,,,,,,,,typical,sizes.txt
+flatbread,,l,0.18,0.15,,,,,,,,,,,,,typical,sizes.txt
+float,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+flood,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+floor,,l,4,0,,,,,,,,immovable,,,,,typical,sizes.txt
+floor lamp,,h,1.5,6,,,,,,,,,,,,,typical,sizes.txt
+floppy disk,,l,0.09,0.02,,,,,,,,,,,,,typical,sizes.txt
+flour,,h,0.2,1,,,,,,,,,,,,,typical,sizes.txt
+flower,,h,0.4,0.05,,,,,,,,,,,,,typical,sizes.txt
+flower playing cards,,l,0.09,0.3,,,,,,,,,,,,,typical,sizes.txt
+flute,,l,0.65,0.4,,,,,,,,,,,,,typical,sizes.txt
+fly,,l,0.01,0.0005,,,,,,,,,,,,,typical,sizes.txt
+flying disc,,l,0.4,0.1,,,,,,,,,,,,,typical,sizes.txt
+flying saucer,,l,8,4000,,,,,,,,,,,,,typical,sizes.txt
+fog,,l,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+fold,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+folding hand fan,,h,0.35,0.2,,,,,,,,,,,,,typical,sizes.txt
+fondue,,l,0.2,0.6,,,,,,,,,,,,,typical,sizes.txt
+foot,,l,0.25,1,,,,,,,,,,,,,typical,sizes.txt
+footprint,,l,0.3,0.01,,,,,,,,,,,,,typical,sizes.txt
+forehead,,l,0.3,3,,,,,,,,,,,,,typical,sizes.txt
+forest,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+fork and knife,,l,0.22,0.1,,,,,,,,,,,,,typical,sizes.txt
+fork and knife with plate,,l,0.45,0.8,,,,,,,,,,,,,typical,sizes.txt
+fork and knife with plate,dirty,l,0.27,0.6,,,,,,,,,,,,,typical,sizes.txt
+fork and knife with plate,small,l,0.18,0.3,,,,,,,,,,,,,typical,sizes.txt
+fortune cookie,,l,0.07,0.02,,,,,,,,,,,,,typical,sizes.txt
+fossil,,l,0.3,0.3,,,,,,,,,,,,,typical,sizes.txt
+fountain,,h,4,0,,,,,,,,immovable,,,,,typical,sizes.txt
+fountain pen,,l,0.14,0.02,,,,,,,,,,,,,typical,sizes.txt
+four leaf clover,,l,0.1,0.002,,,,,,,,,,,,,typical,sizes.txt
+four o’clock,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+four-thirty,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+fox,,h,0.5,6,,,,,,,,,,,,,typical,sizes.txt
+framed picture,,h,0.55,1.2,,,,,,,,,,,,,typical,sizes.txt
+french fries,,h,0.15,0.15,,,,,,,,,,,,,typical,sizes.txt
+fridge,,h,1.8,70,,,,,,,,,,,,,typical,sizes.txt
+fried shrimp,,l,0.12,0.04,,,,,,,,,,,,,typical,sizes.txt
+friend,,h,1.7,70,,,,,,,,,,,,,typical,sizes.txt
+frog,,h,0.08,0.05,,0.45,,,,,,holdable|living,,dance|drop|eat|jump|sit|sleep|swim|walk|wear,,move=jump|vocal=croak,typical,sizes.txt
+frost,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+frown,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+frying pan,,l,0.45,1.5,,,,,,,,,,,,,typical,sizes.txt
+fudge,,l,0.15,0.1,,,,,,,,,,,,,typical,sizes.txt
+fuel pump,,h,1.6,100,,,,,,,,,,,,,typical,sizes.txt
+full moon,,d,1,0,sphere,0.7,,,,,,immovable,,,,,typical,sizes.txt
+funeral urn,,l,0.3,2,,,,,,,,,,,,,typical,sizes.txt
+fur,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+game die,,l,0.02,0.008,,,,,,,,,,,,,typical,sizes.txt
+garage,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+garden,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+garlic,,h,0.07,0.05,,,,,,,,,,,,,typical,sizes.txt
+gate,,h,1.2,0,,,,,,,,immovable,,,,,typical,sizes.txt
+gear,,l,0.1,0.2,,,,,,,,,,,,,typical,sizes.txt
+gem stone,,l,0.08,0.2,,,,,,,,,,,,,typical,sizes.txt
+ghost,,h,1.7,40,,,,,,,,,,,,,typical,sizes.txt
+giant,,h,4,500,,,,,,,,,,,,,typical,sizes.txt
+ginger root,,l,0.1,0.1,,,,,,,,,,,,,typical,sizes.txt
+gingerbread man,,l,0.12,0.04,,,,,,,,,,,,,typical,sizes.txt
+giraffe,,h,5,1200,,,,,,,,,,,,,typical,sizes.txt
+girl,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+glass,,,,,,,,glass,2500,,,,,,,,estimate,rounded handbook values
+glass of milk,,h,0.25,1,,,,,,,,,,,,,typical,sizes.txt
+glasses,,l,0.14,0.03,,,,,,glass|plastic,,holdable|wearable,eyes,,,impact=clink,typical,sizes.txt
+globe showing americas,,d,0.3,1,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+globe showing asia-australia,,d,0.3,1,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+globe showing europe-africa,,d,0.3,1,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+globe with meridians,,d,0.3,1,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+gloves,,l,0.25,0.1,,,,,,,,,,,,,typical,sizes.txt
+glowing star,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+glue,,h,0.1,0.1,,,,,,,,,,,,,typical,sizes.txt
+gnat,,l,0.008,0.0001,,,,,,,,,,,,,typical,sizes.txt
+gnome,,h,0.6,8,,,,,,,,,,,,,typical,sizes.txt
+goal net,,h,1.8,0,,,,,,,,immovable,,,,,typical,sizes.txt
+goat,,h,0.9,45,,,,,,,,,,,,,typical,sizes.txt
+goggles,,l,0.18,0.1,,,,,,,,,,,,,typical,sizes.txt
+gold,,l,0.1,1,,,,,,,,,,,,,typical,sizes.txt
+gold metal,,,,,,,,metal,19300,,,,,,,,estimate,rounded handbook values
+goose,,h,0.8,4,,,,,,,,,,,,,typical,sizes.txt
+gorilla,,h,1.4,150,,,,,,,,,,,,,typical,sizes.txt
+graduation cap,,l,0.25,0.1,,,,,,,,,,,,,typical,sizes.txt
+grandfather,,h,1.75,75,,,,,,,,,,,,,typical,sizes.txt
+grandmother,,h,1.65,60,,,,,,,,,,,,,typical,sizes.txt
+granite,,,,,,,,stone,2700,,,,,,,,estimate,rounded handbook values
+grape,,l,0.2,0.5,,,,,,,,,,,,,typical,sizes.txt
+grass,,h,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+green apple,,d,0.075,0.18,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+green book,,l,0.24,0.4,,,,,,,,,,,,,typical,sizes.txt
+green circle,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+green square,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+guide dog,,h,0.6,25,,,,,,,,,,,,,typical,sizes.txt
+guitar,,h,1,2,,,,,,,,,,,,,typical,sizes.txt
+hair,,l,0.3,3,,,,,,,,,,,,,typical,sizes.txt
+hair pick,,l,0.15,0.04,,,,,,,,,,,,,typical,sizes.txt
+ham,,l,0.25,1.5,,,,,,,,,,,,,typical,sizes.txt
+ham,raw,l,0.25,1.5,,,,,,,,,,,,,typical,sizes.txt
+hamburger,,h,0.09,0.25,,,,,,,,,,,,,typical,sizes.txt
+hamburger,vegetable,h,0.09,0.25,,,,,,,,,,,,,typical,sizes.txt
+hammer,,l,0.32,0.6,,,,,,,,,,,,,typical,sizes.txt
+hammer and pick,,l,0.4,2.5,,,,,,,,,,,,,typical,sizes.txt
+hammer and wrench,,l,0.4,2.5,,,,,,,,,,,,,typical,sizes.txt
+hamsa,,l,0.3,0.05,,,,,,,,,,,,,typical,sizes.txt
+hamster,,h,0.12,0.12,,,,,,,,,,,,,typical,sizes.txt
+hand,,l,0.19,0.4,,,,,,,,,,,,,typical,sizes.txt
+handbag,,h,0.3,0.5,,,,,,,,,,,,,typical,sizes.txt
+handkerchief,,l,0.3,0.02,,,,,,,,,,,,,typical,sizes.txt
+harp,,h,1.8,36,,,,,,,,,,,,,typical,sizes.txt
+hatch,,l,0.07,0.05,,,,,,,,,,,,,typical,sizes.txt
+hatching chick,,h,0.07,0.04,,,,,,,,,,,,,typical,sizes.txt
+hay,,l,0.8,8,,,,,,,,,,,,,typical,sizes.txt
+head,,l,0.3,3,,,,,,,,,,,,,typical,sizes.txt
+headphone,,l,0.2,0.3,,,,,,,,,,,,,typical,sizes.txt
+headstone,,h,0.8,0,,,,,,,,immovable,,,,,typical,sizes.txt
+heart,,l,0.13,0.3,,,,,,,,,,,,,typical,sizes.txt
+heart suit,,l,0.1,0.02,,,,,,,,,,,,,typical,sizes.txt
+hedge,,h,1.8,0,,,,,,,,immovable,,,,,typical,sizes.txt
+hedgehog,,h,0.3,1.5,,,,,,,,,,,,,typical,sizes.txt
+heel,,l,0.25,1,,,,,,,,,,,,,typical,sizes.txt
+helicopter,,l,12,2500,,,,,,,,,,,,,typical,sizes.txt
+helmet,,l,0.3,1.2,,,,,,,,,,,,,typical,sizes.txt
+herb,,h,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+hero,,h,1.75,75,,,,,,,,,,,,,typical,sizes.txt
+hibiscus,,h,0.4,0.05,,,,,,,,,,,,,typical,sizes.txt
+high voltage,,l,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+high-heeled shoe,,l,0.26,0.5,,,,,,,,,,,,,typical,sizes.txt
+high-speed train,,h,3.8,70000,,,,,,,,,,,,,typical,sizes.txt
+hiking boot,,l,0.3,0.8,,,,,,,,,,,,,typical,sizes.txt
+hill,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+hindu temple,,h,30,0,,,,,,,,immovable,,,,,typical,sizes.txt
+hinge,,l,0.1,0.08,,,,,,,,,,,,,typical,sizes.txt
+hippopotamus,,h,1.5,1500,,,,,,,,,,,,,typical,sizes.txt
+hole,,h,1.5,0,,,,,,,,immovable,,,,,typical,sizes.txt
+honey pot,,h,0.12,0.4,,,,,,,,,,,,,typical,sizes.txt
+honeybee,,h,0.06,0.001,,,,,,,,,,,,,typical,sizes.txt
+hoof,,l,0.15,0.3,,,,,,,,,,,,,typical,sizes.txt
+hook,,l,0.1,0.02,,,,,,,,,,,,,typical,sizes.txt
+horn,,l,0.15,0.3,,,,,,,,,,,,,typical,sizes.txt
+horse,,h,1.7,450,,,,,,,,,,,,,typical,sizes.txt
+hospital,,h,20,0,,,,,,,,immovable,,,,,typical,sizes.txt
+hot beverage,,h,0.1,0.35,,,,,,,,,,,,,typical,sizes.txt
+hot dog,,l,0.18,0.15,,,,,,,,,,,,,typical,sizes.txt
+hot pepper,,l,0.1,0.02,,,,,,,,,,,,,typical,sizes.txt
+hot springs,,h,1,0,,,,,,,,immovable,,,,,typical,sizes.txt
+hotel,,h,20,0,,,,,,,,immovable,,,,,typical,sizes.txt
+hourglass done,,h,0.2,0.2,,,,,,,,,,,,,typical,sizes.txt
+hourglass not done,,h,0.2,0.2,,,,,,,,,,,,,typical,sizes.txt
+house,,h,8,0,,,,,,,,immovable,,,,,typical,sizes.txt
+house with garden,,h,8,0,,,,,,,,immovable,,,,,typical,sizes.txt
+houses,,h,9,0,,,,,,,,immovable,,,,,typical,sizes.txt
+hug,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+hut,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+hyacinth,,h,0.4,0.05,,,,,,,,,,,,,typical,sizes.txt
+ice,,l,0.3,2,,,,,,,,,,,,,typical,sizes.txt
+ice cream,,h,0.18,0.1,,,,,,,,,,,,,typical,sizes.txt
+ice hockey,,l,1,0.5,,,,,,,,,,,,,typical,sizes.txt
+ice skate,,l,0.3,1,,,,,,,,,,,,,typical,sizes.txt
+identification card,,l,0.09,0.005,,,,,,,,,,,,,typical,sizes.txt
+inbox tray,,h,0.1,0.5,,,,,,,,,,,,,typical,sizes.txt
+incoming envelope,,l,0.23,0.02,,,,,,,,,,,,,typical,sizes.txt
+insect,,l,0.04,0.002,,,,,,,,,,,,,typical,sizes.txt
+iron,,,,,,,,metal,7870,,,,,,,,estimate,rounded handbook values
+island,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+jack-o-lantern,,h,0.35,3,,,,,,,,,,,,,typical,sizes.txt
+jacket,,l,0.9,1,,,,,,,,,,,,,typical,sizes.txt
+jam,,h,0.12,0.4,,,,,,,,,,,,,typical,sizes.txt
+japanese castle,,h,25,0,,,,,,,,immovable,,,,,typical,sizes.txt
+japanese dolls,,h,0.5,4,,,,,,,,,,,,,typical,sizes.txt
+japanese post office,,h,10,0,,,,,,,,immovable,,,,,typical,sizes.txt
+jar,,h,0.18,0.5,,,,,,glass,,container|holdable|openable,,,closed|empty|full|open,,typical,sizes.txt
+jar,large,h,0.28,1.2,,,,,,,,,,,,,typical,sizes.txt
+jar,small,h,0.1,0.25,,,,,,,,,,,,,typical,sizes.txt
+jaw,,l,0.12,0.05,,,,,,,,,,,,,typical,sizes.txt
+jeans,,l,1,0.6,,,,,,,,,,,,,typical,sizes.txt
+jelly,,h,0.08,0.15,,,,,,,,,,,,,typical,sizes.txt
+jellyfish,,l,0.3,0.3,,,,,,,,,,,,,typical,sizes.txt
+jigsaw piece,,l,0.3,0.4,,,,,,,,,,,,,typical,sizes.txt
+joint of meat,,l,0.25,1.5,,,,,,,,,,,,,typical,sizes.txt
+joker,,l,0.09,0.005,,,,,,,,,,,,,typical,sizes.txt
+joystick,,l,0.16,0.25,,,,,,,,,,,,,typical,sizes.txt
+judge,,h,1.68,65,,,,,,,,,,,,,typical,sizes.txt
+juice,,h,0.14,0.4,,,,,,,,,,,,,typical,sizes.txt
+jump,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+jumper,,l,0.75,0.25,,,,,,,,,,,,,typical,sizes.txt
+jungle,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+kaaba,,h,13,0,,,,,,,,immovable,,,,,typical,sizes.txt
+kangaroo,,h,1.4,60,,,,,,,,,,,,,typical,sizes.txt
+ketchup,,h,0.25,0.8,,,,,,,,,,,,,typical,sizes.txt
+kettle,,h,0.25,1.2,,,,,,,,,,,,,typical,sizes.txt
+key,,l,0.09,0.04,,,,,,,gold|silver|grey,,,,,,typical,sizes.txt
+keyboard,,l,0.45,0.8,,,,,,,,,,,,,typical,sizes.txt
+keycap 10,,l,0.3,0.2,,,,,,,,,,,,,typical,sizes.txt
+kick,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+kick scooter,,h,1,5,,,,,,,,,,,,,typical,sizes.txt
+kimono,,l,1,0.4,,,,,,,,,,,,,typical,sizes.txt
+king,,h,1.75,75,,,,,,,,living,,dance|drop|eat|jump|ride|sing|sit|sleep|walk|wear,,move=walk|vocal=laugh,typical,sizes.txt
+kitchen,,h,2.7,0,,,,,,,,immovable,,,,,typical,sizes.txt
+kitchen knife,,l,0.33,0.2,,,,,,,,,,,,,typical,sizes.txt
+kitchen roll,,h,0.26,0.2,,,,,,,,,,,,,typical,sizes.txt
+kitchen sink,,h,1.1,25,,,,,,,,,,,,,typical,sizes.txt
+kite,,l,0.9,0.2,,,,,,,,,,,,,typical,sizes.txt
+kiwi fruit,,l,0.12,0.2,,,,,,,,,,,,,typical,sizes.txt
+knee,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+kneel,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+knife,,l,0.33,0.2,,,,,,,,,,,,,typical,sizes.txt
+knight,,h,1.75,75,,,,,,,,,,,,,typical,sizes.txt
+knit,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+knock,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+knot,,l,0.1,0.02,,,,,,,,,,,,,typical,sizes.txt
+koala,,h,0.7,10,,,,,,,,,,,,,typical,sizes.txt
+lab coat,,l,0.9,1,,,,,,,,,,,,,typical,sizes.txt
+label,,l,0.09,0.005,,,,,,,,,,,,,typical,sizes.txt
+lacrosse,,l,1,0.2,,,,,,,,,,,,,typical,sizes.txt
+ladder,,h,2.5,12,,,,,,,,,,,,,typical,sizes.txt
+lady beetle,,l,0.01,0.0005,,,,,,,,,,,,,typical,sizes.txt
+lake,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+lamb,,h,0.6,15,,,,,,,,,,,,,typical,sizes.txt
+lamp,,h,0.5,2,,,,,,metal,,,,,lit|off|on|unlit,,typical,curated basics
+landslide,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+laptop,,l,0.35,1.8,,,,,,,,,,,,,typical,sizes.txt
+last quarter moon,,d,1,0,sphere,0.7,,,,,,immovable,,,,,typical,sizes.txt
+laugh,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+leaf,,l,0.1,0.002,,,,,,,,,,,,,typical,sizes.txt
+leaf fluttering in wind,,l,0.1,0.002,,,,,,,,,,,,,typical,sizes.txt
+leafless tree,,h,8,0,,,,,,,,immovable,,,,,typical,sizes.txt
+leafy green,,l,0.15,0.1,,,,,,,,,,,,,typical,sizes.txt
+leather,,l,0.3,0.3,,,,leather,860,,,,,,,,typical,sizes.txt
+ledger,,l,0.24,0.4,,,,,,,,,,,,,typical,sizes.txt
+leg,,l,0.9,10,,,,,,,,,,,,,typical,sizes.txt
+lemon,,l,0.09,0.1,,,,,,,,,,,,,typical,sizes.txt
+lemonade,,h,0.14,0.4,,,,,,,,,,,,,typical,sizes.txt
+leopard,,h,0.8,60,,,,,,,,,,,,,typical,sizes.txt
+letter,,l,0.3,0.005,,,,,,,,,,,,,typical,sizes.txt
+lettuce,,d,0.2,0.4,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+lettuce,chopped,l,0.15,0.1,,,,,,,,,,,,,typical,sizes.txt
+lettuce,crate,h,0.3,8,,,,,,,,,,,,,typical,sizes.txt
+lettuce,leaf,l,0.15,0.1,,,,,,,,,,,,,typical,sizes.txt
+level slider,,l,0.08,0.02,,,,,,,,,,,,,typical,sizes.txt
+lever,,l,0.5,1,,,,,,,,,,,,,typical,sizes.txt
+library,,h,10,0,,,,,,,,immovable,,,,,typical,sizes.txt
+lick,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+lid,,l,0.22,0.3,,,,,,,,,,,,,typical,sizes.txt
+light bulb,,h,0.11,0.06,,,,,,,,,,,,,typical,sizes.txt
+light rail,,h,3.8,70000,,,,,,,,,,,,,typical,sizes.txt
+lighthouse,,h,40,0,,,,,,,,immovable,,,,,typical,sizes.txt
+lime,,l,0.09,0.1,,,,,,,,,,,,,typical,sizes.txt
+line,,l,2,0.5,,,,,,,,,,,,,typical,sizes.txt
+link,,l,0.1,0.02,,,,,,,,,,,,,typical,sizes.txt
+linked paperclips,,l,0.08,0.002,,,,,,,,,,,,,typical,sizes.txt
+lion,,h,1.2,190,,,,,,,,living,,eat|jump|sit|sleep|walk,,move=walk|vocal=roar,typical,sizes.txt
+lip,,l,0.12,0.05,,,,,,,,,,,,,typical,sizes.txt
+lipstick,,l,0.08,0.05,,,,,,,,,,,,,typical,sizes.txt
+lizard,,l,0.25,0.05,,,,,,,,,,,,,typical,sizes.txt
+llama,,h,1.8,140,,,,,,,,,,,,,typical,sizes.txt
+lobster,,l,0.4,1,,,,,,,,,,,,,typical,sizes.txt
+locked,,h,0.07,0.1,,,,,,,,,,,,,typical,sizes.txt
+locked with key,,h,0.07,0.1,,,,,,,,,,,,,typical,sizes.txt
+locked with pen,,h,0.07,0.1,,,,,,,,,,,,,typical,sizes.txt
+locomotive,,h,4,80000,,,,,,,,,,,,,typical,sizes.txt
+lollipop,,h,0.2,0.04,,,,,,,,,,,,,typical,sizes.txt
+long drum,,h,0.7,8,,,,,,,,,,,,,typical,sizes.txt
+loop,,l,0.1,0.02,,,,,,,,,,,,,typical,sizes.txt
+lorry,,h,3.8,18000,,,,,,,,,,,,,typical,sizes.txt
+lotion bottle,,h,0.2,0.3,,,,,,,,,,,,,typical,sizes.txt
+lotus,,h,0.4,0.05,,,,,,,,,,,,,typical,sizes.txt
+loudspeaker,,h,0.3,2,,,,,,,,,,,,,typical,sizes.txt
+love hotel,,h,20,0,,,,,,,,immovable,,,,,typical,sizes.txt
+low battery,,l,0.15,0.15,,,,,,,,,,,,,typical,sizes.txt
+luggage,,h,0.7,4,,,,,,,,,,,,,typical,sizes.txt
+lunch,,l,0.27,0.9,,,,,,,,,,,,,typical,sizes.txt
+lung,,l,0.25,0.6,,,,,,,,,,,,,typical,sizes.txt
+machine,,h,0.5,20,,,,,,,,,,,,,typical,sizes.txt
+magazine,,l,0.3,0.2,,,,,,,,,,,,,typical,sizes.txt
+magic wand,,h,0.4,0.1,,,,,,,,,,,,,typical,sizes.txt
+magnet,,l,0.3,0.8,,,,,,,,,,,,,typical,sizes.txt
+magnifying glass tilted left,,l,0.25,0.2,,,,,,,,,,,,,typical,sizes.txt
+magnifying glass tilted right,,l,0.25,0.2,,,,,,,,,,,,,typical,sizes.txt
+mahjong red dragon,,l,0.09,0.005,,,,,,,,,,,,,typical,sizes.txt
+mammoth,,h,3.5,6000,,,,,,,,,,,,,typical,sizes.txt
+man,,h,1.75,75,,,,,,,own,,,,,,typical,sizes.txt
+mane,,l,0.6,0.5,,,,,,,,,,,,,typical,sizes.txt
+mango,,l,0.2,0.3,,,,,,,,,,,,,typical,sizes.txt
+mantelpiece clock,,h,0.25,1.5,,,,,,,,,,,,,typical,sizes.txt
+manual wheelchair,,h,1.1,100,,,,,,,,,,,,,typical,sizes.txt
+man’s shoe,,l,0.3,0.8,,,,,,,,,,,,,typical,sizes.txt
+map,,l,0.3,0.005,,,,,,,,,,,,,typical,sizes.txt
+map of japan,,l,0.3,0.005,,,,,,,,,,,,,typical,sizes.txt
+maple leaf,,l,0.1,0.002,,,,,,,,,,,,,typical,sizes.txt
+maracas,,l,0.28,0.2,,,,,,,,,,,,,typical,sizes.txt
+marble,,l,0.1,0.05,,,,stone,2700,,,,,,,,typical,sizes.txt
+march,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+market,,h,6,0,,,,,,,,immovable,,,,,typical,sizes.txt
+martial arts uniform,,l,0.9,1,,,,,,,,,,,,,typical,sizes.txt
+mate,,h,1.7,70,,,,,,,,,,,,,typical,sizes.txt
+mattress,,l,1.9,15,,,,,,,,,,,,,typical,sizes.txt
+maze,,l,0.5,1,,,,,,,,,,,,,typical,sizes.txt
+medal,,d,0.07,0.05,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+megaphone,,h,0.35,1,,,,,,,,,,,,,typical,sizes.txt
+melon,,d,0.25,2,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+melt,,h,0.2,0.1,,,,,,,,,,,,,typical,sizes.txt
+memo,,l,0.3,0.005,,,,,,,,,,,,,typical,sizes.txt
+menu,,l,0.3,0.2,,,,,,,,,,,,,typical,sizes.txt
+metal,,l,0.3,1,,,,,,,,,,,,,typical,sizes.txt
+meteor,,l,0.2,0.5,,,,,,,,,,,,,typical,sizes.txt
+metro,,h,3.8,70000,,,,,,,,,,,,,typical,sizes.txt
+microbe,,l,0.05,0.002,,,,,,,,,,,,,typical,sizes.txt
+microphone,,h,0.2,0.6,,,,,,,,,,,,,typical,sizes.txt
+microscope,,h,0.35,3,,,,,,,,,,,,,typical,sizes.txt
+military helmet,,l,0.3,1.2,,,,,,,,,,,,,typical,sizes.txt
+military medal,,d,0.07,0.05,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+milky way,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+minibus,,h,2.6,4000,,,,,,,,,,,,,typical,sizes.txt
+mirror,,h,1.2,8,,,,,,,,,,,,,typical,sizes.txt
+mirror ball,,d,0.3,2,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+moai,,h,8,0,,,,,,,,immovable,,,,,typical,sizes.txt
+mobile phone,,l,0.15,0.2,,,,,,,,,,,,,typical,sizes.txt
+mobile phone with arrow,,l,0.15,0.2,,,,,,,,,,,,,typical,sizes.txt
+monarch butterfly,,l,0.08,0.003,,,,,,,,,,,,,typical,sizes.txt
+money,,l,0.16,0.05,,,,,,,,,,,,,typical,sizes.txt
+money bag,,h,0.3,1,,,,,,,,,,,,,typical,sizes.txt
+money with wings,,l,0.2,0.2,,,,,,,,,,,,,typical,sizes.txt
+monkey,,h,0.9,30,,,,,,,,,,,,,typical,sizes.txt
+monorail,,h,3,6000,,,,,,,,,,,,,typical,sizes.txt
+monster,,h,1.7,40,,,,,,,,,,,,,typical,sizes.txt
+moon,,d,1,0,sphere,0.7,,,,,yellow|white|grey,immovable,,,,,typical,sizes.txt
+moon cake,,l,0.15,0.15,,,,,,,,,,,,,typical,sizes.txt
+moon viewing ceremony,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+moose,,h,2.1,450,,,,,,,,,,,,,typical,sizes.txt
+mop,,h,1.3,1,,,,,,,,,,,,,typical,sizes.txt
+mosque,,h,30,0,,,,,,,,immovable,,,,,typical,sizes.txt
+mosquito,,l,0.008,0.0001,,,,,,,,,,,,,typical,sizes.txt
+motor boat,,l,6,1000,,,,,,,,,,,,,typical,sizes.txt
+motor scooter,,h,1.1,110,,,,,,,,,,,,,typical,sizes.txt
+motorcycle,,h,1.1,110,,,,,,,,,,,,,typical,sizes.txt
+motorway,,l,10,0,,,,,,,,immovable,,,,,typical,sizes.txt
+mount fuji,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+mountain,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+mountain cableway,,h,3,2000,,,,,,,,,,,,,typical,sizes.txt
+mountain railway,,h,3.8,70000,,,,,,,,,,,,,typical,sizes.txt
+mouse,,l,0.09,0.02,,,,,,fur,,holdable|living,,eat|jump|sit|sleep|walk,,move=walk|vocal=squeak,typical,sizes.txt
+mouse trap,,l,0.1,0.03,,,,,,,,,,,,,typical,sizes.txt
+moustache,,l,0.12,0.05,,,,,,,,,,,,,typical,sizes.txt
+mouth,,l,0.12,0.05,,,,,,,,,,,,,typical,sizes.txt
+movie camera,,l,0.3,2,,,,,,,,,,,,,typical,sizes.txt
+mud,,l,0.6,0,,,,,,,,immovable,,,,,typical,sizes.txt
+mum,,h,1.65,60,,,,,,,,,,,,,typical,sizes.txt
+muscle,,l,0.3,1,,,,,,,,,,,,,typical,sizes.txt
+museum,,h,10,0,,,,,,,,immovable,,,,,typical,sizes.txt
+mushroom,,h,0.1,0.05,,,,,,,,,,,,,typical,sizes.txt
+musical keyboard,,l,1,7,,,,,,,,,,,,,typical,sizes.txt
+musical note,,l,0.3,0.05,,,,,,,,,,,,,typical,sizes.txt
+musical notes,,l,0.3,0.05,,,,,,,,,,,,,typical,sizes.txt
+musical score,,l,0.3,0.05,,,,,,,,,,,,,typical,sizes.txt
+mustard,,h,0.22,0.5,,,,,,,,,,,,,typical,sizes.txt
+muted speaker,,h,0.3,2,,,,,,,,,,,,,typical,sizes.txt
+nail,,l,0.06,0.015,,,,,,,,,,,,,typical,sizes.txt
+national park,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+neck,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+necklace,,l,0.45,0.05,,,,,,,,,,,,,typical,sizes.txt
+necktie,,l,1.3,0.08,,,,,,,,,,,,,typical,sizes.txt
+nest with eggs,,h,0.3,1,,,,,,,,,,,,,typical,sizes.txt
+nesting dolls,,h,0.5,4,,,,,,,,,,,,,typical,sizes.txt
+net,,l,0.5,1,,,,,,,,,,,,,typical,sizes.txt
+net with handle,,l,0.9,0.4,,,,,,,,,,,,,typical,sizes.txt
+new moon,,d,1,0,sphere,0.7,,,,,,immovable,,,,,typical,sizes.txt
+newspaper,,l,0.3,0.2,,,,,,,,,,,,,typical,sizes.txt
+night with stars,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+nine o’clock,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+nine-thirty,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+nose,,l,0.07,0.02,,,,,,,,,,,,,typical,sizes.txt
+notebook,,l,0.24,0.4,,,,,,,,,,,,,typical,sizes.txt
+notebook with decorative cover,,l,0.24,0.4,,,,,,,,,,,,,typical,sizes.txt
+nurse,,h,1.68,65,,,,,,,,,,,,,typical,sizes.txt
+nut and bolt,,l,0.06,0.015,,,,,,,,,,,,,typical,sizes.txt
+oak,,h,10,0,,,,wood,700,,,immovable,,,,,typical,sizes.txt
+octopus,,l,0.6,5,,,,,,,,,,,,,typical,sizes.txt
+oden,,l,0.2,0.6,,,,,,,,,,,,,typical,sizes.txt
+office building,,h,20,0,,,,,,,,immovable,,,,,typical,sizes.txt
+oil,,h,0.25,1,,,,,,,,,,,,,typical,sizes.txt
+oil drum,,h,0.9,30,,,,,,,,,,,,,typical,sizes.txt
+old key,,l,0.09,0.04,,,,,,,,,,,,,typical,sizes.txt
+olive,,d,0.012,0.001,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+one o’clock,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+one-piece swimsuit,,l,0.7,0.2,,,,,,,,,,,,,typical,sizes.txt
+one-thirty,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+onion,,d,0.08,0.15,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+onion,chopped,l,0.12,0.1,,,,,,,,,,,,,typical,sizes.txt
+onion,crate,h,0.3,8,,,,,,,,,,,,,typical,sizes.txt
+onion,rings,l,0.12,0.1,,,,,,,,,,,,,typical,sizes.txt
+open book,,l,0.24,0.4,box,,0.75,,,cardboard|paper,,holdable|openable|support_surface,,,closed|open,impact=thud|move=rustle,typical,sizes.txt
+open book,set,l,0.25,1.2,,,,,,,,,,,,,typical,sizes.txt
+open mailbox with lowered flag,,h,1.2,8,,,,,,,,,,,,,typical,sizes.txt
+open mailbox with raised flag,,h,1.2,8,,,,,,,,,,,,,typical,sizes.txt
+optical disk,,d,0.12,0.016,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+orange book,,l,0.24,0.4,,,,,,,,,,,,,typical,sizes.txt
+orange diamond,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+orange slice,,l,0.09,0.1,,,,,,,,,,,,,typical,sizes.txt
+orange square,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+orangutan,,h,1.2,70,,,,,,,,,,,,,typical,sizes.txt
+orca,,l,7,5000,,,,,,,,,,,,,typical,sizes.txt
+otter,,h,0.5,8,,,,,,,,,,,,,typical,sizes.txt
+outbox tray,,h,0.1,0.5,,,,,,,,,,,,,typical,sizes.txt
+oven,,h,0.9,70,,,,,,,,,,,,,typical,sizes.txt
+owl,,h,0.45,1,,,,,,,,living,,eat|fly|sing|sit|sleep,,move=flap|vocal=hoot,typical,sizes.txt
+ox,,h,1.5,600,,,,,,,,,,,,,typical,sizes.txt
+oyster,,l,0.1,0.15,,,,,,,,,,,,,typical,sizes.txt
+package,,h,0.45,2,box,,,,,cardboard,brown,container|holdable|openable,,,closed|open,impact=pop,typical,sizes.txt
+page,,l,0.3,0.005,,,,,,,,,,,,,typical,sizes.txt
+page facing up,,l,0.3,0.005,,,,,,,,,,,,,typical,sizes.txt
+page with curl,,l,0.3,0.005,,,,,,,,,,,,,typical,sizes.txt
+pager,,l,0.08,0.1,,,,,,,,,,,,,typical,sizes.txt
+paint,,h,0.2,1,,,,,,,,,,,,,typical,sizes.txt
+paint palette,,l,0.4,0.5,,,,,,,,,,,,,typical,sizes.txt
+paintbrush,,l,0.3,0.05,,,,,,,,,,,,,typical,sizes.txt
+palm,,l,0.19,0.4,,,,,,,,,,,,,typical,sizes.txt
+palm tree,,h,6,0,,,,,,,,immovable,,,,,typical,sizes.txt
+pancakes,,l,0.2,0.2,,,,,,,,,,,,,typical,sizes.txt
+panda,,h,1,100,,,,,,,,,,,,,typical,sizes.txt
+pant,,l,1,0.6,,,,,,,,,,,,,typical,sizes.txt
+paper,,l,0.3,0.005,,,,,,,,,,,,,typical,sizes.txt
+paperclip,,l,0.05,0.001,,,,,,,,,,,,,typical,sizes.txt
+parachute,,l,1.2,2,,,,,,,,,,,,,typical,sizes.txt
+parasaurolophus,,h,3,3000,,,,,,,,,,,,,typical,sizes.txt
+park,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+parrot,,h,0.45,1,,,,,,,,,,,,,typical,sizes.txt
+party popper,,l,0.25,0.1,,,,,,,,,,,,,typical,sizes.txt
+passenger ship,,l,60,2e+06,,,,,,,,,,,,,typical,sizes.txt
+path,,l,10,0,,,,,,,,immovable,,,,,typical,sizes.txt
+pavement,,l,10,0,,,,,,,,immovable,,,,,typical,sizes.txt
+paw print,,l,0.15,0.3,,,,,,,,,,,,,typical,sizes.txt
+pea,,d,0.012,0.001,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+pea pod,,l,0.1,0.01,,,,,,,,,,,,,typical,sizes.txt
+peach,,d,0.08,0.15,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+peacock,,h,1.2,3,,,,,,,,,,,,,typical,sizes.txt
+peanuts,,l,0.05,0.003,,,,,,,,,,,,,typical,sizes.txt
+pear,,l,0.1,0.18,,,,,,,,,,,,,typical,sizes.txt
+pear core,,l,0.08,0.1,,,,,,,,,,,,,typical,sizes.txt
+pedal,,h,0.6,0.3,,,,,,,,,,,,,typical,sizes.txt
+peel,,l,0.2,0.05,,,,,,,,,,,,,typical,sizes.txt
+pen,,l,0.14,0.02,,,,,,,,,,,,,typical,sizes.txt
+pencil,,l,0.19,0.01,box,,,,,graphite|wood,,holdable|tool,,,,impact=pop,typical,sizes.txt
+penguin,,h,1,30,,,,,,,,,,,,,typical,sizes.txt
+penny,,d,0.025,0.008,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+performing arts,,h,0.5,0.3,,,,,,,,,,,,,typical,sizes.txt
+pet,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+petal,,l,0.3,0.02,,,,,,,,,,,,,typical,sizes.txt
+petri dish,,l,0.1,0.02,,,,,,,,,,,,,typical,sizes.txt
+phoenix,,h,0.6,4,,,,,,,,,,,,,typical,sizes.txt
+piano,,h,1.2,250,,,,,,,,,,,,,typical,sizes.txt
+pick,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+pickle,,h,0.15,0.5,,,,,,,,,,,,,typical,sizes.txt
+pickup truck,,h,1.9,2500,,,,,,,,,,,,,typical,sizes.txt
+picnic,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+picture frame,,h,0.55,1,,,,,,,,,,,,,typical,sizes.txt
+picture frame,hanging,h,0.55,1.2,,,,,,,,,,,,,typical,sizes.txt
+pie,,l,0.28,0.5,,,,,,,,,,,,,typical,sizes.txt
+pig,,h,0.75,100,,,,,,,,living,,dance|eat|jump|sit|sleep|walk,,move=walk|vocal=oink,typical,sizes.txt
+pig nose,,l,0.12,0.1,,,,,,,,,,,,,typical,sizes.txt
+pigeon,,h,0.45,2.5,,,,,,,,,,,,,typical,sizes.txt
+pill,,l,0.012,0.001,,,,,,,,,,,,,typical,sizes.txt
+pin,,l,0.05,0.001,,,,,,,,,,,,,typical,sizes.txt
+pine,,,,,,,,wood,500,,,,,,,,estimate,rounded handbook values
+pine decoration,,h,2.5,0,,,,,,,,immovable,,,,,typical,sizes.txt
+pine tree,,h,10,0,,,,,,,,immovable,,,,,typical,sizes.txt
+pineapple,,l,0.3,1.5,,,,,,,,,,,,,typical,sizes.txt
+ping pong,,d,0.04,0.003,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+pipe,,l,0.4,0.3,,,,,,,,,,,,,typical,sizes.txt
+pirate,,h,1.75,75,,,,,,,,living,,dance|drop|eat|jump|ride|sing|sit|sleep|walk|wear,,move=walk|vocal=laugh,typical,sizes.txt
+pizza,,l,0.3,0.7,,,,,,,,,,,,,typical,sizes.txt
+piñata,,h,0.6,1,,,,,,,,,,,,,typical,sizes.txt
+placard,,h,0.9,0.5,,,,,,,,,,,,,typical,sizes.txt
+planet,,d,1,0,sphere,0.7,,,,,,immovable,,,,,typical,sizes.txt
+plastic,,l,0.1,0.05,,,,plastic,950,,,,,,,,typical,sizes.txt
+playground,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+playground slide,,h,2,0,,,,,,,,immovable,,,,,typical,sizes.txt
+plunger,,h,0.5,0.4,,,,,,,,,,,,,typical,sizes.txt
+plywood,,,,,,,,wood,600,,,,,,,,estimate,rounded handbook values
+pocket,,l,0.15,0.02,,,,,,,,,,,,,typical,sizes.txt
+police car,,h,1.55,1600,,,,,,,own,,,,,,typical,sizes.txt
+police car light,,l,0.35,1,,,,,,,,,,,,,typical,sizes.txt
+policeman,,h,1.75,75,,,,,,,,,,,,,typical,sizes.txt
+pond,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+poodle,,h,0.35,8,,,,,,,,,,,,,typical,sizes.txt
+pool,,l,5,0,,,,,,,,immovable,,,,,typical,sizes.txt
+pool 8 ball,,d,0.057,0.17,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+popcorn,,h,0.2,0.1,,,,,,,,,,,,,typical,sizes.txt
+porcelain,,,,,,,,ceramic,2400,,,,,,,,estimate,rounded handbook values
+post office,,h,10,0,,,,,,,,immovable,,,,,typical,sizes.txt
+postal horn,,l,0.4,0.5,,,,,,,,,,,,,typical,sizes.txt
+postbox,,h,1.4,25,,,,,,,,,,,,,typical,sizes.txt
+poster: animals in the forest,,h,0.9,0.5,,,,,,,,,,,,,typical,sizes.txt
+pot of food,,h,0.16,2.5,,,,,,,,,,,,,typical,sizes.txt
+potato,,l,0.1,0.2,,,,,,,,,,,,,typical,sizes.txt
+potato,chopped,l,0.12,0.1,,,,,,,,,,,,,typical,sizes.txt
+potato,crate,h,0.3,8,,,,,,,,,,,,,typical,sizes.txt
+potato,mashed,l,0.16,0.3,,,,,,,,,,,,,typical,sizes.txt
+potted plant,,h,0.3,1,,,,,,,,,,,,,typical,sizes.txt
+poultry leg,,l,0.25,0.4,,,,,,,,,,,,,typical,sizes.txt
+pound banknote,,l,0.16,0.05,,,,,,,,,,,,,typical,sizes.txt
+pour,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+pouring liquid,,h,0.3,0.8,,,,,,,,,,,,,typical,sizes.txt
+prayer beads,,l,0.45,0.05,,,,,,,,,,,,,typical,sizes.txt
+present,,h,0.2,1,,,,,,,,,,,,,typical,sizes.txt
+pretzel,,l,0.18,0.15,,,,,,,,,,,,,typical,sizes.txt
+prince,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+princess,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+printer,,l,0.45,8,,,,,,,,,,,,,typical,sizes.txt
+pudding,,h,0.08,0.15,,,,,,,,,,,,,typical,sizes.txt
+puddle,,l,0.6,0,,,,,,,,immovable,,,,,typical,sizes.txt
+pull,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+purse,,h,0.3,0.5,,,,,,,,,,,,,typical,sizes.txt
+push,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+pushpin,,l,0.05,0.001,,,,,,,,,,,,,typical,sizes.txt
+puzzle,,l,0.3,0.4,,,,,,,,,,,,,typical,sizes.txt
+puzzle piece,,l,0.04,0.003,,,,,,,,,,,,,typical,sizes.txt
+pyjamas,,l,0.9,1,,,,,,,,,,,,,typical,sizes.txt
+queen,,h,1.65,60,,,,,,,,living,,dance|drop|eat|jump|ride|sing|sit|sleep|walk|wear,,move=walk|vocal=sing,typical,sizes.txt
+rabbit,,h,0.3,1.5,,,,,,,,holdable|living,,dance|drop|eat|jump|sit|sleep|walk|wear,,move=jump|vocal=squeak,typical,sizes.txt
+raccoon,,h,0.5,8,,,,,,,,,,,,,typical,sizes.txt
+racing car,,h,1.1,750,,,,,,,,,,,,,typical,sizes.txt
+radio,,h,0.25,1.5,,,,,,,,,,,,,typical,sizes.txt
+raft,,l,3,150,,,,,,,,,,,,,typical,sizes.txt
+railway car,,h,3.5,30000,,,,,,,,,,,,,typical,sizes.txt
+railway track,,l,10,0,,,,,,,,immovable,,,,,typical,sizes.txt
+rain cloud,,l,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+rainbow,,l,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+ram,,h,1,70,,,,,,,,,,,,,typical,sizes.txt
+rat,,l,0.2,0.3,,,,,,,,,,,,,typical,sizes.txt
+razor,,l,0.14,0.05,,,,,,,,,,,,,typical,sizes.txt
+read,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+receipt,,l,0.3,0.005,,,,,,,,,,,,,typical,sizes.txt
+red apple,,d,0.075,0.18,sphere,0.7,,,,,,edible|holdable|rollable,,,,impact=pop|use=crunch,typical,sizes.txt
+red circle,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+red envelope,,l,0.23,0.02,,,,,,,,,,,,,typical,sizes.txt
+red paper lantern,,h,0.5,0.3,,,,,,,,,,,,,typical,sizes.txt
+red square,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+reminder ribbon,,l,0.1,0.05,,,,,,,,,,,,,typical,sizes.txt
+rescue worker’s helmet,,l,0.3,1.2,,,,,,,,,,,,,typical,sizes.txt
+restaurant,,h,8,0,,,,,,,,immovable,,,,,typical,sizes.txt
+rhinoceros,,h,2,1500,,,,,,,,,,,,,typical,sizes.txt
+rib,,l,0.7,2,,,,,,,,,,,,,typical,sizes.txt
+ribbon,,l,2,0.5,,,,,,,,,,,,,typical,sizes.txt
+rice,,h,0.2,1,,,,,,,,,,,,,typical,sizes.txt
+rice ball,,l,0.1,0.12,,,,,,,,,,,,,typical,sizes.txt
+rice cracker,,l,0.1,0.01,,,,,,,,,,,,,typical,sizes.txt
+ring,,l,0.022,0.005,,,,,,,gold|silver,,,,,,typical,sizes.txt
+ring buoy,,d,0.7,2.5,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+ringed planet,,l,1.5,0,,,,,,,,immovable,,,,,typical,sizes.txt
+river,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+road,,l,10,0,,,,,,,,immovable,,,,,typical,sizes.txt
+roasted sweet potato,,l,0.25,0.3,,,,,,,,,,,,,typical,sizes.txt
+robot,,h,1.2,18,,,,,,metal,,,,dance|drop|jump|ride|sing|sit|sleep|walk|wear,,impact=thud|move=whir|vocal=beep,typical,sizes.txt
+rock,,h,1.5,0,,,,,,,,immovable,,,,,typical,sizes.txt
+rocket,,h,30,0,,,,,,,,immovable,,,,,typical,sizes.txt
+roll,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+roll of paper,,d,0.12,0.15,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+rolled-up newspaper,,l,0.3,0.2,,,,,,,,,,,,,typical,sizes.txt
+roller coaster,,h,2.5,500,,,,,,,,,,,,,typical,sizes.txt
+roller skate,,l,0.3,1,,,,,,,,,,,,,typical,sizes.txt
+roof,,l,4,0,,,,,,,,immovable,,,,,typical,sizes.txt
+room,,h,2.7,0,,,,,,,,immovable,,,,,typical,sizes.txt
+rooster,,h,0.5,3,,,,,,,,,,,,,typical,sizes.txt
+root,,l,1,0,,,,,,,,immovable,,,,,typical,sizes.txt
+root vegetable,,l,0.25,0.3,,,,,,,,,,,,,typical,sizes.txt
+rope,,l,3,1,,,,,,,,,,,,,typical,sizes.txt
+rose,,h,0.4,0.05,,,,,,,,,,,,,typical,sizes.txt
+rosette,,l,0.35,0.5,,,,,,,,,,,,,typical,sizes.txt
+round table,,h,0.75,20,,,,,,,,,,,,,typical,sizes.txt
+rowing boat,,l,2.5,40,,,,,,,,,,,,,typical,sizes.txt
+rubber,,l,0.25,0.1,,,,rubber,1100,,,,,,,,typical,sizes.txt
+rug,,l,2,8,,,,,,,,,,,,,typical,sizes.txt
+rug,oval,l,2,7,,,,,,,,,,,,,typical,sizes.txt
+rugby football,,l,0.28,0.42,,,,,,,,,,,,,typical,sizes.txt
+ruler,,l,0.3,0.05,,,,,,,,,,,,,typical,sizes.txt
+run,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+running shirt,,l,0.75,0.25,,,,,,,,,,,,,typical,sizes.txt
+running shoe,,l,0.3,0.8,,,,,,,,,,,,,typical,sizes.txt
+sack,,h,0.6,0.5,,,,,,,,,,,,,typical,sizes.txt
+safety pin,,l,0.05,0.001,,,,,,,,,,,,,typical,sizes.txt
+safety vest,,l,0.6,0.5,,,,,,,,,,,,,typical,sizes.txt
+sail,,h,4,15,,,,,,,,,,,,,typical,sizes.txt
+sailboat,,l,9,3000,,,,,,,,,,,,,typical,sizes.txt
+sake,,h,0.25,0.8,,,,,,,,,,,,,typical,sizes.txt
+salad,,l,0.2,0.6,,,,,,,,,,,,,typical,sizes.txt
+salt,,h,0.1,0.1,,,,,,,,,,,,,typical,sizes.txt
+sand,,l,0.6,0,,,,,,,,immovable,,,,,typical,sizes.txt
+sandwich,,l,0.2,0.3,,,,,,,,,,,,,typical,sizes.txt
+sari,,l,1,0.4,,,,,,,,,,,,,typical,sizes.txt
+satellite,,l,8,1000,,,,,,,,,,,,,typical,sizes.txt
+satellite antenna,,h,1.8,25,,,,,,,,,,,,,typical,sizes.txt
+saucepan,,h,0.15,1.2,,,,,,,,,,,,,typical,sizes.txt
+saucepan,with stew,h,0.16,2.5,,,,,,,,,,,,,typical,sizes.txt
+sausage,,l,0.15,0.08,,,,,,,,,,,,,typical,sizes.txt
+saxophone,,h,0.75,2.5,,,,,,,,,,,,,typical,sizes.txt
+scarf,,l,1.2,0.2,,,,,,wool,,holdable|wearable,neck,,,move=rustle,typical,sizes.txt
+school,,h,10,0,,,,,,,,immovable,,,,,typical,sizes.txt
+scientist,,h,1.68,65,,,,,,,,,,,,,typical,sizes.txt
+scissors,,l,0.2,0.1,,,,,,,,,,,,,typical,sizes.txt
+scorpion,,l,0.1,0.01,,,,,,,,,,,,,typical,sizes.txt
+scratch,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+screw,,l,0.05,0.008,,,,,,,,,,,,,typical,sizes.txt
+screwdriver,,l,0.22,0.1,,,,,,,,,,,,,typical,sizes.txt
+scroll,,l,0.3,0.2,,,,,,,,,,,,,typical,sizes.txt
+sea,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+seal,,h,0.9,90,,,,,,,,,,,,,typical,sizes.txt
+seat,,h,0.9,6.5,,,,,,,,,,,,,typical,sizes.txt
+seaweed,,l,0.3,0.5,,,,,,,,,,,,,typical,sizes.txt
+seed,,l,0.03,0.001,,,,,,,,,,,,,typical,sizes.txt
+service dog,,h,0.6,25,,,,,,,,,,,,,typical,sizes.txt
+seven o’clock,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+seven-thirty,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+sewing needle,,l,0.04,0.001,,,,,,,,,,,,,typical,sizes.txt
+shadow,,l,1.2,0,,,,,,,,immovable,,,,,typical,sizes.txt
+shallow pan of food,,l,0.45,1.5,,,,,,,,,,,,,typical,sizes.txt
+shamrock,,l,0.1,0.002,,,,,,,,,,,,,typical,sizes.txt
+shark,,l,4,300,,,,,,,,,,,,,typical,sizes.txt
+shaved ice,,h,0.15,0.2,,,,,,,,,,,,,typical,sizes.txt
+sheaf of rice,,h,0.6,0.5,,,,,,,,,,,,,typical,sizes.txt
+sheet,,l,1.5,1.5,,,,,,,,,,,,,typical,sizes.txt
+shelf,,h,1.8,30,,,,,,,,,,,,,typical,sizes.txt
+shelf,with books,h,1.8,55,,,,,,,,,,,,,typical,sizes.txt
+shield,,h,0.6,5,,,,,,,,,,,,,typical,sizes.txt
+shinto shrine,,h,7,0,,,,,,,,immovable,,,,,typical,sizes.txt
+ship,,l,60,2e+06,,,,,,,,,,,,,typical,sizes.txt
+shirt,,l,0.75,0.25,,,,,,,,,,,,,typical,sizes.txt
+shooting star,,l,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+shop,,h,8,0,,,,,,,,immovable,,,,,typical,sizes.txt
+shopping bags,,h,0.4,0.2,,,,,,,,,,,,,typical,sizes.txt
+shopping basket,,h,0.35,0.8,,,,,,,,,,,,,typical,sizes.txt
+shopping cart,,h,1,30,,,,,,,,,,,,,typical,sizes.txt
+shortcake,,l,0.15,0.15,,,,,,,,edible|holdable,,,,impact=squish|use=chew,typical,sizes.txt
+shorts,,l,0.45,0.2,,,,,,,,,,,,,typical,sizes.txt
+shoulder,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+shout,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+shovel,,l,1,2,,,,,,,,,,,,,typical,sizes.txt
+shower,,h,2.1,30,,,,,,,,,,,,,typical,sizes.txt
+shrimp,,l,0.12,0.03,,,,,,,,,,,,,typical,sizes.txt
+signpost,,h,2.2,0,,,,,,,,immovable,,,,,typical,sizes.txt
+silver,,l,0.1,1,,,,,,,,,,,,,typical,sizes.txt
+silver metal,,,,,,,,metal,10490,,,,,,,,estimate,rounded handbook values
+sing,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+sister,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+sit,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+six o’clock,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+six-thirty,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+skateboard,,l,0.8,4,,,,,,,,,,,,,typical,sizes.txt
+skeleton,,h,1.7,15,,,,,,,,,,,,,typical,sizes.txt
+skin,,l,0.19,0.4,,,,,,,,,,,,,typical,sizes.txt
+skip,,h,1.6,200,,,,,,,,,,,,,typical,sizes.txt
+skirt,,l,0.45,0.2,,,,,,,,,,,,,typical,sizes.txt
+skis,,l,1.7,4,,,,,,,,,,,,,typical,sizes.txt
+skull,,l,0.25,0.3,,,,,,,,,,,,,typical,sizes.txt
+skunk,,h,0.3,1.5,,,,,,,,,,,,,typical,sizes.txt
+sky,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+sled,,l,0.9,5,,,,,,,,,,,,,typical,sizes.txt
+sleep,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+sleeve,,l,0.6,0.05,,,,,,,,,,,,,typical,sizes.txt
+slice of cake,,l,0.15,0.15,,,,,,,,,,,,,typical,sizes.txt
+sling,,l,0.55,0.2,,,,,,,,,,,,,typical,sizes.txt
+slipper,,l,0.26,0.5,,,,,,,,,,,,,typical,sizes.txt
+slot machine,,h,1.7,100,,,,,,,,,,,,,typical,sizes.txt
+sloth,,h,1.3,90,,,,,,,,,,,,,typical,sizes.txt
+small airplane,,l,8,1100,,,,,,,,,,,,,typical,sizes.txt
+smoke,,l,0.3,0.05,,,,,,,,,,,,,typical,sizes.txt
+snail,,l,0.06,0.01,,,,,,,,,,,,,typical,sizes.txt
+snake,,l,1.2,3,,,,,,,,,,,,,typical,sizes.txt
+sneeze,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+sniff,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+snore,,l,0.35,0,,,,,,,,immovable,,,,,typical,sizes.txt
+snow-capped mountain,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+snowflake,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+snowman,,h,1.6,100,,,,,,,,,,,,,typical,sizes.txt
+snowman without snow,,h,1.6,100,,,,,,,,,,,,,typical,sizes.txt
+snowy mountain,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+soap,,l,0.18,0.1,,,,,,,,,,,,,typical,sizes.txt
+soccer ball,,d,0.22,0.43,sphere,0.7,0.35,,,rubber,,holdable|rollable,,,,impact=bounce,typical,sizes.txt
+socks,,l,0.4,0.08,,,,,,,,,,,,,typical,sizes.txt
+sofa,,h,0.85,45,,,,,,,,,,,,,typical,sizes.txt
+sofa,with cushions,h,0.85,47,,,,,,,,,,,,,typical,sizes.txt
+soft ice cream,,h,0.18,0.1,,,,,,,,,,,,,typical,sizes.txt
+softball,,d,0.097,0.19,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+soil,,l,0.6,0,,,,,,,,immovable,,,,,typical,sizes.txt
+soldier,,h,1.75,75,,,,,,,,,,,,,typical,sizes.txt
+son,,h,1.7,70,,,,,,,,,,,,,typical,sizes.txt
+soup,,l,0.2,0.6,,,,,,,,,,,,,typical,sizes.txt
+spade suit,,l,0.1,0.02,,,,,,,,,,,,,typical,sizes.txt
+spaghetti,,l,0.2,0.6,,,,,,,,,,,,,typical,sizes.txt
+sparkler,,h,0.15,0.05,,,,,,,,,,,,,typical,sizes.txt
+sparkles,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+speaker high volume,,h,0.3,2,,,,,,,,,,,,,typical,sizes.txt
+speaker low volume,,h,0.3,2,,,,,,,,,,,,,typical,sizes.txt
+speaker medium volume,,h,0.3,2,,,,,,,,,,,,,typical,sizes.txt
+speedboat,,l,6,1000,,,,,,,,,,,,,typical,sizes.txt
+spider,,l,0.1,0.005,,,,,,,,,,,,,typical,sizes.txt
+spider web,,l,0.4,0.02,,,,,,,,,,,,,typical,sizes.txt
+spill,,h,0.2,0.1,,,,,,,,,,,,,typical,sizes.txt
+spin,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+spine,,l,0.7,2,,,,,,,,,,,,,typical,sizes.txt
+spiral,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+spiral calendar,,l,0.3,0.2,,,,,,,,,,,,,typical,sizes.txt
+spiral notepad,,l,0.24,0.4,,,,,,,,,,,,,typical,sizes.txt
+spiral shell,,l,0.12,0.2,,,,,,,,,,,,,typical,sizes.txt
+splash,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+sponge,,l,0.18,0.1,,,,,,,,,,,,,typical,sizes.txt
+spoon,,l,0.2,0.05,,,,,,,,,,,,,typical,sizes.txt
+sport utility vehicle,,h,1.8,1800,,,,,,,,,,,,,typical,sizes.txt
+sprout,,l,0.6,0,,,,,,,,immovable,,,,,typical,sizes.txt
+spy,,h,1.68,65,,,,,,,,,,,,,typical,sizes.txt
+square,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+squid,,l,0.4,1,,,,,,,,,,,,,typical,sizes.txt
+squirrel,,h,0.25,0.6,,,,,,,,,,,,,typical,sizes.txt
+stadium,,h,30,0,,,,,,,,immovable,,,,,typical,sizes.txt
+stage,,h,2.7,0,,,,,,,,immovable,,,,,typical,sizes.txt
+stair,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+stairs,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+stalk,,l,0.6,0,,,,,,,,immovable,,,,,typical,sizes.txt
+stamp,,l,0.12,0.01,,,,,,,,,,,,,typical,sizes.txt
+stand,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+star,,l,0.3,0.1,,,,,,,yellow|gold|white,,,,,,typical,sizes.txt
+station,,h,10,0,,,,,,,,immovable,,,,,typical,sizes.txt
+statue of liberty,,h,93,0,,,,,,,,immovable,,,,,typical,sizes.txt
+steak,,l,0.2,0.25,,,,,,,,,,,,,typical,sizes.txt
+steak,chopped,l,0.15,0.2,,,,,,,,,,,,,typical,sizes.txt
+steam,,l,0.3,0.05,,,,,,,,,,,,,typical,sizes.txt
+steaming bowl,,l,0.2,0.6,,,,,,,,,,,,,typical,sizes.txt
+steel,,,,,,,,metal,7850,,,,,,,,estimate,rounded handbook values
+stegosaurus,,h,3.5,4000,,,,,,,,,,,,,typical,sizes.txt
+stethoscope,,l,0.6,0.2,,,,,,,,,,,,,typical,sizes.txt
+stew,,l,0.2,0.6,,,,,,,,,,,,,typical,sizes.txt
+stick,,l,1,0.3,,,,,,,,,,,,,typical,sizes.txt
+stir,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+stool,,h,0.45,3,,,,,,,,,,,,,typical,sizes.txt
+stool,with cushion,h,0.5,3.5,,,,,,,,,,,,,typical,sizes.txt
+stop sign,,h,2.2,0,,,,,,,,immovable,,,,,typical,sizes.txt
+stopwatch,,d,0.07,0.1,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+storm,,l,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+straw,,l,0.2,0.001,,,,,,,,,,,,,typical,sizes.txt
+strawberry,,l,0.08,0.02,,,,,,,,,,,,,typical,sizes.txt
+stream,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+street,,l,10,0,,,,,,,,immovable,,,,,typical,sizes.txt
+street light,,h,5,0,,,,,,,,immovable,,,,,typical,sizes.txt
+string,,l,3,1,,,,,,,,,,,,,typical,sizes.txt
+stripe,,l,1,0.1,,,,,,,,,,,,,typical,sizes.txt
+studio microphone,,h,0.2,0.6,,,,,,,,,,,,,typical,sizes.txt
+stuffed flatbread,,l,0.2,0.3,,,,,,,,,,,,,typical,sizes.txt
+sugar,,h,0.2,1,,,,,,,,,,,,,typical,sizes.txt
+suitcase,,h,0.7,4,,,,,,,,,,,,,typical,sizes.txt
+sun,,d,1,0,sphere,0.7,,,,,yellow,immovable,,,,,typical,sizes.txt
+sun behind cloud,,l,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+sun behind large cloud,,l,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+sun behind rain cloud,,l,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+sun behind small cloud,,l,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+sunflower,,h,1.8,0.5,,,,,,,,,,,,,typical,sizes.txt
+sunglasses,,l,0.14,0.03,,,,,,,,,,,,,typical,sizes.txt
+sunrise,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+sunrise over mountains,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+sunset,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+sushi,,l,0.12,0.04,,,,,,,,,,,,,typical,sizes.txt
+suspension railway,,h,3,6000,,,,,,,,,,,,,typical,sizes.txt
+swan,,h,1,10,,,,,,,,,,,,,typical,sizes.txt
+sweep,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+swim,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+swing,,h,2.5,0,,,,,,,,immovable,,,,,typical,sizes.txt
+synagogue,,h,30,0,,,,,,,,immovable,,,,,typical,sizes.txt
+syringe,,l,0.12,0.02,,,,,,,,,,,,,typical,sizes.txt
+t-rex,,h,5,8000,,,,,,,,,,,,,typical,sizes.txt
+t-shirt,,l,0.75,0.25,,,,,,,,,,,,,typical,sizes.txt
+table,,h,0.75,25,box,,0.7,,,wood,,immovable|support_surface,,,broken|whole,impact=knock,typical,sizes.txt
+table,long,h,0.75,40,,,,,,,,,,,,,typical,sizes.txt
+table lamp,,h,0.45,1.5,,,,,,,,,,,,,typical,sizes.txt
+taco,,l,0.18,0.1,,,,,,,,,,,,,typical,sizes.txt
+tail,,l,0.6,0.5,,,,,,,,,,,,,typical,sizes.txt
+takeout box,,l,0.25,0.3,,,,,,,,,,,,,typical,sizes.txt
+talk,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+tamale,,l,0.2,0.3,,,,,,,,,,,,,typical,sizes.txt
+tanabata tree,,h,2.5,0,,,,,,,,immovable,,,,,typical,sizes.txt
+tangerine,,d,0.08,0.15,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+tap,,h,0.15,0.3,,,,,,,,,,,,,typical,sizes.txt
+tape,,l,0.1,0.05,,,,,,,,,,,,,typical,sizes.txt
+taxi,,h,1.8,1800,,,,,,,yellow|black,,,,,,typical,sizes.txt
+tea,,h,0.1,0.35,,,,,,,,,,,,,typical,sizes.txt
+teacher,,h,1.68,65,,,,,,,,,,,,,typical,sizes.txt
+teacup without handle,,h,0.08,0.2,,,,,,,,,,,,,typical,sizes.txt
+teapot,,h,0.2,0.8,,,,,,,,,,,,,typical,sizes.txt
+tear-off calendar,,l,0.3,0.2,,,,,,,,,,,,,typical,sizes.txt
+teddy bear,,h,0.35,0.5,,,,,,,,,,,,,typical,sizes.txt
+telephone,,h,0.15,0.8,,,,,,,,,,,,,typical,sizes.txt
+telephone receiver,,l,0.22,0.3,,,,,,,,,,,,,typical,sizes.txt
+telescope,,h,1.2,5,,,,,,,,,,,,,typical,sizes.txt
+television,,h,0.6,10,,,,,,,,,,,,,typical,sizes.txt
+ten o’clock,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+ten-thirty,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+tennis,,d,0.057,0.058,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+tent,,h,1.6,3,,,,,,,,,,,,,typical,sizes.txt
+test tube,,l,0.16,0.03,,,,,,,,,,,,,typical,sizes.txt
+thermometer,,l,0.16,0.03,,,,,,,,,,,,,typical,sizes.txt
+thief,,h,1.68,65,,,,,,,,,,,,,typical,sizes.txt
+thong sandal,,l,0.26,0.5,,,,,,,,,,,,,typical,sizes.txt
+thread,,h,0.06,0.05,,,,,,,,,,,,,typical,sizes.txt
+three o’clock,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+three-thirty,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+throw,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+thumbs up,,l,0.08,0.01,,,,,,,own,,,,,,typical,sizes.txt
+ticket,,l,0.09,0.005,,,,,,,,,,,,,typical,sizes.txt
+tiger,,h,1.1,220,,,,,,,,,,,,,typical,sizes.txt
+timer clock,,h,0.12,0.2,,,,,,,,,,,,,typical,sizes.txt
+tin,,h,0.12,0.4,,,,,,,,,,,,,typical,sizes.txt
+toast,,l,0.18,0.1,,,,,,,,,,,,,typical,sizes.txt
+toe,,l,0.25,1,,,,,,,,,,,,,typical,sizes.txt
+toilet,,h,0.5,40,,,,,,,,,,,,,typical,sizes.txt
+tokyo tower,,h,330,0,,,,,,,,immovable,,,,,typical,sizes.txt
+tomato,,d,0.07,0.12,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+tomato,crate,h,0.3,8,,,,,,,,,,,,,typical,sizes.txt
+tomato,slice,l,0.07,0.02,,,,,,,,,,,,,typical,sizes.txt
+tomato,slices,l,0.14,0.1,,,,,,,,,,,,,typical,sizes.txt
+tongue,,l,0.12,0.05,,,,,,,,,,,,,typical,sizes.txt
+tool,,l,0.3,0.5,,,,,,,,,,,,,typical,sizes.txt
+toolbox,,h,0.25,3,,,,,,,,,,,,,typical,sizes.txt
+tooth,,l,0.09,0.05,,,,,,,white,,,,,,typical,sizes.txt
+toothbrush,,l,0.19,0.015,,,,,,,,,,,,,typical,sizes.txt
+top hat,,h,0.18,0.15,,,,,,fabric,,holdable|wearable,head,,,impact=thud,typical,sizes.txt
+tornado,,h,4,0,,,,,,,,immovable,,,,,typical,sizes.txt
+towel,,l,0.7,0.5,,,,,,,,,,,,,typical,sizes.txt
+tower,,h,40,0,,,,,,,,immovable,,,,,typical,sizes.txt
+town,,h,10,0,,,,,,,,immovable,,,,,typical,sizes.txt
+toy,,h,0.3,0.4,,,,,,,,,,,,,typical,sizes.txt
+trackball,,l,0.15,0.3,,,,,,,,,,,,,typical,sizes.txt
+tractor,,h,2.8,4000,,,,,,,,,,,,,typical,sizes.txt
+train,,h,3.8,70000,,,,,,,,,,,,,typical,sizes.txt
+tram,,h,3.4,40000,,,,,,,,,,,,,typical,sizes.txt
+tray,,l,0.4,0.4,,,,,,,,,,,,,typical,sizes.txt
+treasure chest,,h,0.3,15,,,,,,,,,,,,,typical,sizes.txt
+tree,,h,8,0,,,,,,,green,immovable,,,,,typical,sizes.txt
+tree,autumn,h,7,0,,,,,,,,immovable,,,,,typical,sizes.txt
+triangle,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+triangular ruler,,l,0.3,0.05,,,,,,,,,,,,,typical,sizes.txt
+triceratops,,h,3,7000,,,,,,,,,,,,,typical,sizes.txt
+trolleybus,,h,3.4,12000,,,,,,,,,,,,,typical,sizes.txt
+trombone,,l,1.1,2,,,,,,,,,,,,,typical,sizes.txt
+trophy,,h,0.2,1.5,,,,,,,,,,,,,typical,sizes.txt
+tropical drink,,h,0.17,0.2,,,,,,,,,,,,,typical,sizes.txt
+tropical fish,,l,0.2,0.1,,,,,,,,,,,,,typical,sizes.txt
+trousers,,l,1,0.6,,,,,,,,,,,,,typical,sizes.txt
+trumpet,,l,0.5,1.1,,,,,,,gold|silver,,,,,,typical,sizes.txt
+trunk,,l,0.6,0.5,,,,,,,,,,,,,typical,sizes.txt
+tulip,,h,0.4,0.05,,,,,,,,,,,,,typical,sizes.txt
+tumbler glass,,h,0.14,0.4,,,,,,,,,,,,,typical,sizes.txt
+tummy,,l,0.5,8,,,,,,,,,,,,,typical,sizes.txt
+tunnel,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+turkey,,h,1,10,,,,,,,,,,,,,typical,sizes.txt
+turtle,,l,0.9,100,,,,,,,,,,,,,typical,sizes.txt
+twelve o’clock,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+twelve-thirty,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+twig,,l,0.3,0.05,,,,,,,,,,,,,typical,sizes.txt
+twin,,h,1.7,70,,,,,,,,,,,,,typical,sizes.txt
+two o’clock,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+two-hump camel,,h,2.2,500,,,,,,,,,,,,,typical,sizes.txt
+two-thirty,,d,0.3,0.8,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+umbrella,,l,0.9,0.4,,,,,,fabric|metal,,holdable|openable|tool,hands,,closed|open,impact=thud|use=open,typical,sizes.txt
+umbrella on ground,,h,2,4,,,,,,,,,,,,,typical,sizes.txt
+umbrella with rain drops,,l,0.9,0.4,,,,,,,,,,,,,typical,sizes.txt
+uncle,,h,1.75,75,,,,,,,,,,,,,typical,sizes.txt
+underwear,,l,0.3,0.05,,,,,,,,,,,,,typical,sizes.txt
+unicorn,,h,1.6,250,,,,,,,,,,,,,typical,sizes.txt
+uniform,,l,0.9,1,,,,,,,,,,,,,typical,sizes.txt
+unlocked,,h,0.07,0.1,,,,,,,,,,,,,typical,sizes.txt
+vacuum,,h,1.2,6,,,,,,,,,,,,,typical,sizes.txt
+valley,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+vegetable,,l,0.3,0.5,,,,,,,,,,,,,typical,sizes.txt
+velociraptor,,h,0.9,20,,,,,,,,,,,,,typical,sizes.txt
+vertical traffic light,,h,3.5,0,,,,,,,,immovable,,,,,typical,sizes.txt
+video camera,,l,0.3,2,,,,,,,,,,,,,typical,sizes.txt
+video game,,l,0.3,0.4,,,,,,,,,,,,,typical,sizes.txt
+videocassette,,l,0.19,0.2,,,,,,,,,,,,,typical,sizes.txt
+village,,h,10,0,,,,,,,,immovable,,,,,typical,sizes.txt
+violin,,l,0.6,0.5,,,,,,,,,,,,,typical,sizes.txt
+volcano,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+volleyball,,d,0.21,0.27,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+waffle,,l,0.2,0.2,,,,,,,,,,,,,typical,sizes.txt
+walk,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+wall,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+wallet,,l,0.11,0.1,,,,,,,,,,,,,typical,sizes.txt
+walnut,,,,,,,,wood,650,,,,,,,,estimate,rounded handbook values
+waning crescent moon,,d,1,0,sphere,0.7,,,,,,immovable,,,,,typical,sizes.txt
+waning gibbous moon,,d,1,0,sphere,0.7,,,,,,immovable,,,,,typical,sizes.txt
+wardrobe,,h,1.9,60,,,,,,,,,,,,,typical,sizes.txt
+wash,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+wasp,,h,0.06,0.001,,,,,,,,,,,,,typical,sizes.txt
+wastebasket,,h,0.35,1.5,,,,,,,,,,,,,typical,sizes.txt
+watch,,d,0.04,0.02,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+water,,l,0.3,0.05,,,,,,,,,,,,,typical,sizes.txt
+water buffalo,,h,1.6,800,,,,,,,,,,,,,typical,sizes.txt
+water pistol,,h,1,2,,,,,,,,,,,,,typical,sizes.txt
+water tower,,h,12,0,,,,,,,,immovable,,,,,typical,sizes.txt
+water wave,,h,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+watermelon,,l,0.35,4,sphere,0.25,,,,,,edible|rollable,,,,impact=bounce,typical,sizes.txt
+wave,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+waxing crescent moon,,d,1,0,sphere,0.7,,,,,,immovable,,,,,typical,sizes.txt
+waxing gibbous moon,,d,1,0,sphere,0.7,,,,,,immovable,,,,,typical,sizes.txt
+wedding,,h,1.7,70,,,,,,,,,,,,,typical,sizes.txt
+weed,,h,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+whale,,l,20,40000,,,,,,,,,,,,,typical,sizes.txt
+wheel,,h,0.65,9,,,,,,,,,,,,,typical,sizes.txt
+whisker,,l,0.08,0.01,,,,,,,,,,,,,typical,sizes.txt
+whisper,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+whistle,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+white cane,,l,0.9,0.4,,,,,,,,,,,,,typical,sizes.txt
+white flower,,h,0.4,0.05,,,,,,,,,,,,,typical,sizes.txt
+white square,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+whole balloon,,h,0.3,0.01,,,,,,,,,,,,,typical,sizes.txt
+whole flower,,h,0.4,0.05,,,,,,,,,,,,,typical,sizes.txt
+whole pear,,l,0.1,0.18,,,,,,,,,,,,,typical,sizes.txt
+wig,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+wilted flower,,h,0.4,0.05,,,,,,,,,,,,,typical,sizes.txt
+wind chime,,h,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+wind face,,l,3,0,,,,,,,,immovable,,,,,typical,sizes.txt
+windmill,,h,20,0,,,,,,,,immovable,,,,,typical,sizes.txt
+window,,h,1.2,0,,,,,,,,immovable,,,,,typical,sizes.txt
+wine glass,,h,0.2,0.3,,,,,,,,,,,,,typical,sizes.txt
+wing,,l,0.3,0.02,,,,,,,,,,,,,typical,sizes.txt
+wire,,l,2,0.5,,,,,,,,,,,,,typical,sizes.txt
+witch,,h,1.68,65,,,,,,,,,,,,,typical,sizes.txt
+wolf,,h,0.95,45,,,,,,,,,,,,,typical,sizes.txt
+woman,,h,1.68,65,,,,,,,own,,,,,,typical,sizes.txt
+woman’s boot,,h,0.4,1,,,,,,,,,,,,,typical,sizes.txt
+woman’s clothes,,l,0.75,0.25,,,,,,,,,,,,,typical,sizes.txt
+woman’s hat,,l,0.25,0.1,,,,,,,,,,,,,typical,sizes.txt
+woman’s sandal,,l,0.26,0.5,,,,,,,,,,,,,typical,sizes.txt
+wood,,l,0.3,1,,,,,,,brown,,,,,,typical,sizes.txt
+wool,,l,0.25,0.3,,,,fabric,1300,,,,,,,,typical,sizes.txt
+world map,,l,0.3,0.005,,,,,,,,,,,,,typical,sizes.txt
+worm,,l,0.1,0.005,,,,,,,,,,,,,typical,sizes.txt
+wrap,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+wrapped gift,,h,0.2,1,,,,,,,,,,,,,typical,sizes.txt
+wren,,h,0.15,0.03,,,,,,,,,,,,,typical,sizes.txt
+wrench,,l,0.25,0.4,,,,,,,,,,,,,typical,sizes.txt
+wrist,,l,0.19,0.4,,,,,,,,,,,,,typical,sizes.txt
+write,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+x-ray,,l,0.4,0.5,,,,,,,,,,,,,typical,sizes.txt
+yarn,,d,0.12,0.1,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+yawn,,h,1.2,23,,,,,,,,,,,,,typical,sizes.txt
+yellow circle,,l,0.3,0.1,,,,,,,,,,,,,typical,sizes.txt
+yen banknote,,l,0.16,0.05,,,,,,,,,,,,,typical,sizes.txt
+yo-yo,,d,0.1,0.2,sphere,0.7,,,,,,,,,,,typical,sizes.txt
+zebra,,h,1.4,300,,,,,,,,,,,,,typical,sizes.txt
+zoo,,h,6,0,,,,,,,,immovable,,,,,typical,sizes.txt
