@@ -4606,7 +4606,7 @@ Asked for by learning-research (taxonomies#238 to #257). All `candidate`; none i
 ### proportionality (`proportionality`)
 
 - **Definition**: Proportionality is a relationship between two quantities in which one changes by the same factor as the other, or by its reciprocal.
-- **Scope**: Includes direct proportion (`direct-proportion`) and inverse proportion. Excludes the share a part is of a whole, which everyday English also calls a proportion (`fraction`).
+- **Scope**: Includes direct proportion (`direct-proportion`) and inverse proportion. Excludes the share a part is of a whole, which everyday English also calls a proportion (`fraction`). The alias "proportion" means this relationship only, not a share.
 - **Aliases**: proportion, proportional relationship
 - **Example**: Twice as many buns need twice the flour; twice as many bakers take half the time.
 - **Near miss**: A taxi fare with a fixed charge rises with distance but not in proportion to it.
@@ -4679,7 +4679,7 @@ Asked for by learning-research (taxonomies#238 to #257). All `candidate`; none i
 ### translation of a shape (`translation`)
 
 - **Definition**: A translation of a shape is a transformation that moves every point the same distance in the same direction.
-- **Scope**: Includes describing it as squares across and up. Excludes changing the words of a language, and turning or reflecting the shape.
+- **Scope**: Includes describing it as squares across and up. Excludes changing the words of a language, and turning or reflecting the shape. The alias "translation" means this movement of a shape only.
 - **Aliases**: translation
 - **Example**: Slide 3 right and 2 up.
 - **Near miss**: A quarter turn moves different points by different distances.
@@ -4691,7 +4691,7 @@ Asked for by learning-research (taxonomies#238 to #257). All `candidate`; none i
 ### net of a solid (`solid-net`)
 
 - **Definition**: A net of a solid is a flat shape that folds up to make the surface of that solid.
-- **Scope**: Includes nets of cubes, cuboids, prisms and pyramids. Excludes netting, a computer network and money left after costs (`net-balance`).
+- **Scope**: Includes nets of cubes, cuboids, prisms and pyramids. Excludes netting, a computer network and money left after costs (`net-balance`). The alias "net" means the net of a solid only.
 - **Aliases**: net
 - **Example**: Six squares in a cross fold into a cube.
 - **Near miss**: Six squares in one straight row do not fold into a cube.

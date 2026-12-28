@@ -14,7 +14,7 @@ learning:square-number	square number	skos:exactMatch	wd:Q50705	square number	sem
 learning:square-number	square number	skos:broadMatch	oewn:13753131-n	square	semapv:ManualMappingCuration	oewn:	2024	Claude	Any product of two equal terms; ours is of whole numbers.
 learning:cube-number	cube number	skos:exactMatch	wd:Q3006684	cube number	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	
 learning:cube-number	cube number	skos:broadMatch	oewn:13753351-n	cube	semapv:ManualMappingCuration	oewn:	2024	Claude	Any product of three equal terms; ours is of whole numbers.
-learning:distributive-law	distributive law	skos:closeMatch	wd:Q187959	distributive property	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	Stated for any two operations; ours is multiplication over sums.
+learning:distributive-law	distributive law	skos:broadMatch	wd:Q187959	distributive property	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	Stated for any two operations; ours is multiplication over sums.
 learning:scale-factor	scale factor	skos:broadMatch	oewn:13756225-n	scale factor	semapv:ManualMappingCuration	oewn:	2024	Claude	Any multiplier used in scaling; ours is applied to the lengths of a shape.
 learning:percentage	percentage	skos:closeMatch	wd:Q137985650	percentage	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	A ratio expressed in percent; ours is a fraction of a hundred.
 learning:percentage	percentage	skos:closeMatch	oewn:13839738-n	percentage	semapv:ManualMappingCuration	oewn:	2024	Claude	A proportion of a whole; ours may exceed the whole.
