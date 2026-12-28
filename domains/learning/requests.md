@@ -892,3 +892,243 @@ outcome, so the asker can look the answer up.
 - **From**: [#207](https://github.com/jburnhams/taxonomies/issues/207)
 - **Outcome**: candidate, `pentagon`. Clear in the primary-school framing; one reader took it for a five-part framework in the learning-app framing, the other two for the shape. `polygon`'s example already uses it. Not asked: `hexagon` and the other counted polygons, which the asker's sorting by side count will need next; file a request for any that come up.
 - **Answered**: 2026-12-21, Claude (intake in the Taxonomies project, asked by Jonathan)
+
+### outcome of a chance event (`issue-257`)
+
+- **Ask**: new
+- **Concept**: An outcome is one of the possible results of a chance event.
+- **Looked at**: `term.py lookup learning "outcome of a chance event"`: no term has this label.
+- **Example**: Heads is an outcome of tossing a coin.
+- **Warrant**: Used by the draft skill `maths.statistics.chance.list_outcomes`, from MEP Primary exercises.
+- **Asked**: learning-research branch claude/project-thread-td1rma, 2026-12-28
+- **From**: [#257](https://github.com/jburnhams/taxonomies/issues/257)
+- **Outcome**: candidate, `chance-outcome`, labelled "outcome of a chance event" (R3). Aliases: outcome, chance outcome.
+- **Answered**: 2026-12-28, Claude (intake thread, asked by Jonathan)
+
+### line graph (`issue-256`)
+
+- **Ask**: new
+- **Concept**: A line graph is a graph that joins points with lines to show how a quantity changes along a scale.
+- **Looked at**: `term.py lookup learning "line graph"`: no term has this label.
+- **Example**: Temperature through a day.
+- **Warrant**: Used by the draft skill `maths.statistics.data.line_graph`, from MEP Primary exercises.
+- **Asked**: learning-research branch claude/project-thread-td1rma, 2026-12-28
+- **From**: [#256](https://github.com/jburnhams/taxonomies/issues/256)
+- **Outcome**: candidate, `line-graph`, labelled "line graph" (R3). Aliases: line chart.
+- **Answered**: 2026-12-28, Claude (intake thread, asked by Jonathan)
+
+### mode (`issue-255`)
+
+- **Ask**: new
+- **Concept**: The mode is the value that occurs most often in a set of data.
+- **Looked at**: `term.py lookup learning "mode"`: no term has this label.
+- **Example**: The mode of 2, 3, 3, 7 is 3.
+- **Warrant**: Used by the draft skill `maths.statistics.data.mode`, from MEP Primary exercises.
+- **Asked**: learning-research branch claude/project-thread-td1rma, 2026-12-28
+- **From**: [#255](https://github.com/jburnhams/taxonomies/issues/255)
+- **Outcome**: candidate, `statistical-mode`, labelled "mode of a data set" (R3). Aliases: mode, modal value.
+- **Answered**: 2026-12-28, Claude (intake thread, asked by Jonathan)
+
+### mean (`issue-254`)
+
+- **Ask**: new
+- **Concept**: The mean is the average found by adding the values and dividing by how many there are.
+- **Looked at**: `term.py lookup learning "mean"`: no term has this label.
+- **Example**: The mean of 2, 3 and 7 is 4.
+- **Warrant**: Used by the draft skill `maths.statistics.data.mean`, from MEP Primary exercises.
+- **Asked**: learning-research branch claude/project-thread-td1rma, 2026-12-28
+- **From**: [#254](https://github.com/jburnhams/taxonomies/issues/254)
+- **Outcome**: candidate, `arithmetic-mean`, labelled "arithmetic mean" (R3). Aliases: mean, mean value.
+- **Answered**: 2026-12-28, Claude (intake thread, asked by Jonathan)
+
+### net (`issue-253`)
+
+- **Ask**: new
+- **Concept**: A net is a flat shape that folds up to make the surface of a solid.
+- **Looked at**: `term.py lookup learning "net"`: no term has this label.
+- **Example**: Six squares in a cross fold into a cube.
+- **Warrant**: Used by the draft skill `maths.geometry.shapes.cube_nets`, from MEP Primary exercises.
+- **Asked**: learning-research branch claude/project-thread-td1rma, 2026-12-28
+- **From**: [#253](https://github.com/jburnhams/taxonomies/issues/253)
+- **Outcome**: candidate, `solid-net`, labelled "net of a solid" (R3). Aliases: net.
+- **Answered**: 2026-12-28, Claude (intake thread, asked by Jonathan)
+
+### rotation (`issue-252`)
+
+- **Ask**: new
+- **Concept**: A rotation is a movement of a shape that turns every point through the same angle about one fixed point.
+- **Looked at**: `term.py lookup learning "rotation"`: no term has this label.
+- **Example**: A quarter turn about a corner.
+- **Warrant**: Used by the draft skill `maths.geometry.shapes.rotate`, from MEP Primary exercises.
+- **Asked**: learning-research branch claude/project-thread-td1rma, 2026-12-28
+- **From**: [#252](https://github.com/jburnhams/taxonomies/issues/252)
+- **Outcome**: alias, `turn` (R2). "turn of a shape" was already defined as a rotation about a fixed point; "rotation" and "rotation of a shape" now find it.
+- **Answered**: 2026-12-28, Claude (intake thread, asked by Jonathan)
+
+### translation (`issue-251`)
+
+- **Ask**: new
+- **Concept**: A translation is a movement of a shape in which every point moves the same distance in the same direction.
+- **Looked at**: `term.py lookup learning "translation"`: no term has this label.
+- **Example**: Slide 3 right and 2 up.
+- **Warrant**: Used by the draft skill `maths.geometry.shapes.translate`, from MEP Primary exercises.
+- **Asked**: learning-research branch claude/project-thread-td1rma, 2026-12-28
+- **From**: [#251](https://github.com/jburnhams/taxonomies/issues/251)
+- **Outcome**: candidate, `translation`, labelled "translation of a shape" (R3). Aliases: translation.
+- **Answered**: 2026-12-28, Claude (intake thread, asked by Jonathan)
+
+### protractor (`issue-250`)
+
+- **Ask**: new
+- **Concept**: A protractor is a measuring tool marked in degrees, used to measure or draw angles.
+- **Looked at**: `term.py lookup learning "protractor"`: no term has this label.
+- **Example**: Measure a 70 degree angle.
+- **Warrant**: Used by the draft skill `maths.geometry.angles.measure_degrees`, from MEP Primary exercises.
+- **Asked**: learning-research branch claude/project-thread-td1rma, 2026-12-28
+- **From**: [#250](https://github.com/jburnhams/taxonomies/issues/250)
+- **Outcome**: candidate, `protractor`, labelled "protractor" (R3).
+- **Answered**: 2026-12-28, Claude (intake thread, asked by Jonathan)
+
+### reflex angle (`issue-249`)
+
+- **Ask**: new
+- **Concept**: A reflex angle is an angle greater than a half turn and less than a whole turn.
+- **Looked at**: `term.py lookup learning "reflex angle"`: no term has this label.
+- **Example**: 250 degrees.
+- **Warrant**: Used by the draft skill `maths.geometry.angles.name_types`, from MEP Primary exercises.
+- **Asked**: learning-research branch claude/project-thread-td1rma, 2026-12-28
+- **From**: [#249](https://github.com/jburnhams/taxonomies/issues/249)
+- **Outcome**: candidate, `reflex-angle`, labelled "reflex angle" (R3).
+- **Answered**: 2026-12-28, Claude (intake thread, asked by Jonathan)
+
+### acute angle (`issue-248`)
+
+- **Ask**: new
+- **Concept**: An acute angle is an angle smaller than a right angle.
+- **Looked at**: `term.py lookup learning "acute angle"`: no term has this label.
+- **Example**: 60 degrees.
+- **Warrant**: Used by the draft skill `maths.geometry.angles.name_types`, from MEP Primary exercises.
+- **Asked**: learning-research branch claude/project-thread-td1rma, 2026-12-28
+- **From**: [#248](https://github.com/jburnhams/taxonomies/issues/248)
+- **Outcome**: candidate, `acute-angle`, labelled "acute angle" (R3).
+- **Answered**: 2026-12-28, Claude (intake thread, asked by Jonathan)
+
+### lowest terms (`issue-247`)
+
+- **Ask**: new
+- **Concept**: A fraction in lowest terms is a fraction whose numerator and denominator share no whole-number factor above 1.
+- **Looked at**: `term.py lookup learning "lowest terms"`: no term has this label.
+- **Example**: 36/48 is 3/4.
+- **Warrant**: Used by the draft skill `maths.number.fractions.simplify`, from MEP Primary exercises.
+- **Asked**: learning-research branch claude/project-thread-td1rma, 2026-12-28
+- **From**: [#247](https://github.com/jburnhams/taxonomies/issues/247)
+- **Outcome**: candidate, `lowest-terms-fraction`, labelled "fraction in lowest terms" (R3). Aliases: lowest terms, simplest form, irreducible fraction.
+- **Answered**: 2026-12-28, Claude (intake thread, asked by Jonathan)
+
+### recurring decimal (`issue-246`)
+
+- **Ask**: new
+- **Concept**: A recurring decimal is a decimal whose digits after some place repeat for ever.
+- **Looked at**: `term.py lookup learning "recurring decimal"`: no term has this label.
+- **Example**: 1/3 = 0.333...
+- **Warrant**: Used by the draft skill `maths.number.fractions.to_decimal`, from MEP Primary exercises.
+- **Asked**: learning-research branch claude/project-thread-td1rma, 2026-12-28
+- **From**: [#246](https://github.com/jburnhams/taxonomies/issues/246)
+- **Outcome**: candidate, `recurring-decimal`, labelled "recurring decimal" (R3). Aliases: repeating decimal.
+- **Answered**: 2026-12-28, Claude (intake thread, asked by Jonathan)
+
+### decimal (`issue-245`)
+
+- **Ask**: new
+- **Concept**: A decimal is a number written in base ten with digits after a point for tenths, hundredths and smaller parts.
+- **Looked at**: `term.py lookup learning "decimal"`: no term has this label.
+- **Example**: 3.25 is 3 ones, 2 tenths, 5 hundredths.
+- **Warrant**: Used by the draft skill `maths.number.decimals.order`, from MEP Primary exercises.
+- **Asked**: learning-research branch claude/project-thread-td1rma, 2026-12-28
+- **From**: [#245](https://github.com/jburnhams/taxonomies/issues/245)
+- **Outcome**: alias, `decimal-notation` (R2). Write "decimal" or "decimal number"; both now find "decimal notation".
+- **Answered**: 2026-12-28, Claude (intake thread, asked by Jonathan)
+
+### proportion (`issue-244`)
+
+- **Ask**: new
+- **Concept**: Proportion is a relation between two quantities in which one changes by the same factor as the other, or by its reciprocal (inverse proportion).
+- **Looked at**: `term.py lookup learning "proportion"`: no term has this label.
+- **Example**: Twice as many buns need twice the flour.
+- **Warrant**: Used by the draft skill `maths.number.proportion.scale_quantities`, from MEP Primary exercises.
+- **Asked**: learning-research branch claude/project-thread-td1rma, 2026-12-28
+- **From**: [#244](https://github.com/jburnhams/taxonomies/issues/244)
+- **Outcome**: candidate, `proportionality`, labelled "proportionality" (R3). Aliases: proportion, proportional relationship.
+- **Answered**: 2026-12-28, Claude (intake thread, asked by Jonathan)
+
+### ratio (`issue-243`)
+
+- **Ask**: new
+- **Concept**: A ratio is a comparison of two or more quantities of one kind that says how many of one there are for each so many of another.
+- **Looked at**: `term.py lookup learning "ratio"`: no term has this label.
+- **Example**: 2 red to every 3 blue is 2:3.
+- **Warrant**: Used by the draft skill `maths.number.ratio.write_simplify`, from MEP Primary exercises.
+- **Asked**: learning-research branch claude/project-thread-td1rma, 2026-12-28
+- **From**: [#243](https://github.com/jburnhams/taxonomies/issues/243)
+- **Outcome**: candidate, `ratio`, labelled "ratio" (R3).
+- **Answered**: 2026-12-28, Claude (intake thread, asked by Jonathan)
+
+### percentage (`issue-242`)
+
+- **Ask**: new
+- **Concept**: A percentage is a fraction written as a number of parts in every hundred.
+- **Looked at**: `term.py lookup learning "percentage"`: no term has this label.
+- **Example**: 25% of 80 is 20.
+- **Warrant**: Used by the draft skill `maths.number.percentages.of_quantity`, from MEP Primary exercises.
+- **Asked**: learning-research branch claude/project-thread-td1rma, 2026-12-28
+- **From**: [#242](https://github.com/jburnhams/taxonomies/issues/242)
+- **Outcome**: candidate, `percentage`, labelled "percentage" (R3). Aliases: percent, per cent.
+- **Answered**: 2026-12-28, Claude (intake thread, asked by Jonathan)
+
+### scale factor (`issue-241`)
+
+- **Ask**: new
+- **Concept**: A scale factor is the number that every length of a shape is multiplied by to make an enlarged or reduced copy of it.
+- **Looked at**: `term.py lookup learning "scale factor"`: no term has this label; the near match offered was `factor`, a different idea.
+- **Example**: Scale factor 2 makes every side twice as long, the area 4 times and the volume 8 times.
+- **Warrant**: Named in MEP Year 3 (lesson 95) and England's Key Stage 4 programme; used by the skills `enlarge` and `enlarge_area_volume`.
+- **Asked**: learning-research PR 149, 2026-12-28
+- **From**: [#241](https://github.com/jburnhams/taxonomies/issues/241)
+- **Outcome**: candidate, `scale-factor`, labelled "scale factor" (R3).
+- **Answered**: 2026-12-28, Claude (intake thread, asked by Jonathan)
+
+### distributive law (`issue-240`)
+
+- **Ask**: new
+- **Concept**: The distributive law says that multiplying a sum gives the same answer as multiplying each part and adding the results.
+- **Looked at**: `term.py lookup learning "distributive law"`: no term has this label; the only near match offered was `statute`, which is unrelated.
+- **Example**: 14 x 6 = 10 x 6 + 4 x 6
+- **Warrant**: Named in England's Year 4 programme, the DfE's Year 4 guidance (4MD-3) and Common Core 3.OA.5, which say law and property; used by the skill `distributive`.
+- **Asked**: learning-research PR 149, 2026-12-28
+- **From**: [#240](https://github.com/jburnhams/taxonomies/issues/240)
+- **Outcome**: candidate, `distributive-law`, labelled "distributive law" (R3). Aliases: distributive property.
+- **Answered**: 2026-12-28, Claude (intake thread, asked by Jonathan)
+
+### cube number (`issue-239`)
+
+- **Ask**: new
+- **Concept**: A cube number is a whole number made by multiplying a whole number by itself, and by itself again.
+- **Looked at**: `term.py lookup learning "cube number"`: no term found. Closest related: `array`, `prime-number`; neither names this.
+- **Example**: 27 is a cube number, because 3 layers of 3 rows of 3 make 27.
+- **Warrant**: Named in England's Year 5 programme and the Northern Ireland 2028 draft (Primary 5 and 7); used by three skills in the graph.
+- **Asked**: learning-research Cube Cakes spec and the square and cube number skills, 2026-12-28
+- **From**: [#239](https://github.com/jburnhams/taxonomies/issues/239)
+- **Outcome**: candidate, `cube-number`, labelled "cube number" (R3).
+- **Answered**: 2026-12-28, Claude (intake thread, asked by Jonathan)
+
+### square number (`issue-238`)
+
+- **Ask**: new
+- **Concept**: A square number is a whole number made by multiplying a whole number by itself.
+- **Looked at**: `term.py lookup learning "square number"`: no term found. Closest related: `array`, `prime-number`; neither names this.
+- **Example**: 9 is a square number, because 3 rows of 3 make 9.
+- **Warrant**: Named in England's Year 5 programme, the Northern Ireland 2028 draft (Primary 5 and 6) and Beast Academy Level 1; used by three skills in the graph.
+- **Asked**: learning-research Cube Cakes spec and the square and cube number skills, 2026-12-28
+- **From**: [#238](https://github.com/jburnhams/taxonomies/issues/238)
+- **Outcome**: candidate, `square-number`, labelled "square number" (R3).
+- **Answered**: 2026-12-28, Claude (intake thread, asked by Jonathan)

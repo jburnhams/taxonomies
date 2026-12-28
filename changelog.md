@@ -4,6 +4,8 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-28
 
+**Term intake: 20 learning requests** (branch `claude/project-thread-yi72l3`, taxonomies#238 to #257). Jonathan asked for the new issues to be processed. 18 new `candidate` terms and 2 aliases; first `domains/learning/matches.sssom.tsv`. Details in `domains/learning/changelog.md`. Nothing breaking.
+
 **`check_domain.py` checks ID spelling and facet values** (branch `claude/check-domain-ids-facets`), two gaps reviewers had to check by hand. Nothing breaking: every domain passes.
 
 - T3: an ID that is not lower-case words joined by hyphens fails.
