@@ -77,6 +77,7 @@ def main(domain, ci=False):
             err.append(f"T2 {rid}: deprecated without Replaced by")
     # T3
     for rid, r in G.items():
+        if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", rid): err.append(f"T3 {rid}: id is not lower-case words joined by hyphens")
         words = re.findall(r"[a-z0-9]+", r["label"].lower())
         if {"and", "or"} & set(words): err.append(f"T3 {rid}: 'and'/'or' in label")
         if any(w.startswith("non") or w == "not" for w in words): err.append(f"T3 {rid}: negation in label")
@@ -129,6 +130,17 @@ def main(domain, ci=False):
         for v in vals:
             if v not in G: err.append(f"T6 facet {fid}: value `{v}` has no glossary entry")
             elif fid not in ids_in(G[v].get("Facet")): err.append(f"T6 `{v}`: Facet field does not name `{fid}`")
+        # The other way round: a live entry that says it is a value of this facet is listed (parentheses name the leaves of a value).
+        listed = set(re.findall(r"`([\w-]+)`", vm.group(1)))
+        for rid, r in G.items():
+            if r.get("Status") not in ("deprecated", "retired") and fid in ids_in(r.get("Facet")) and rid != fid and rid not in listed:
+                err.append(f"T6 facet {fid}: `{rid}` names it in Facet but is not in Values")
+        order = re.search(r"^- \*\*Order\*\*: (.*)$", body, re.M)
+        if order and "largest first" in order.group(1):
+            n = [sum(v in ids_in(r.get("Broader")) for r in G.values()) for v in vals]
+            if n != sorted(n, reverse=True):
+                got = ", ".join(f"{v} {c}" for v, c in zip(vals, n))
+                err.append(f"T6 facet {fid}: Order says largest first, but the glossary counts are {got}")
     # T13
     for rid, r in G.items():
         c = r.get("Category")
