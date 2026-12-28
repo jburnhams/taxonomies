@@ -402,7 +402,7 @@ cross-reference rules [§11.4.3, pp. 100-101][z39]) plus SKOS's integrity condit
   folding case and hyphens, counting deprecated records too (G5 keeps an old label on
   its deprecated record only); every deprecated record has a **Replaced by** that exists ([SKOS S13-S14][skos]; potential duplicates,
   [Z39.19 §11.4.6][z39]).
-- **T3. Name form.** Flags N4 and N7 breaches: "and"/"or", "non-"/"not", catch-alls,
+- **T3. Name form.** IDs are lower-case words joined by hyphens. Flags N4 and N7 breaches: "and"/"or", "non-"/"not", catch-alls,
   claim words ("type", "class"), plural endings, dates or status words, evaluative words
   from a short list ([Schober Table 1][sch]; [Ranganathan 1937 pp. 62-72][ran37]).
 - **T4. Definition form.** Starts "A/An <label> is a"; names its genus; does not contain
@@ -413,7 +413,9 @@ cross-reference rules [§11.4.3, pp. 100-101][z39]) plus SKOS's integrity condit
 - **T5. Kinds.** No `role` or `happening` term is the broader term of a `thing` term
   ([OntoClean §§8.2-8.3][oc]). Nor does any term sit under a parent of another kind, unless it
   is a role, whose player is of the parent's kind (2026-12-24; a happening under a thing used to pass).
-- **T6. Facets.** Every facet value has a glossary entry; no value is empty in the
+- **T6. Facets.** Every facet value has a glossary entry, every live entry whose
+  **Facet** names a facet is among its **Values**, and an **Order** of "largest first"
+  agrees with the glossary's counts under each value; no value is empty in the
   latest classification (an empty cell asks whether a concept or an axis is wrong,
   [Kwasnik pp. 33-39][kw]); no value has a single child or more than about a dozen
   ([Noy and McGuinness §4.2][noy]); **Unsorted** has no item older than the last review

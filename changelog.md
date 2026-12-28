@@ -2,6 +2,13 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-28
+
+**`check_domain.py` checks ID spelling and facet values** (branch `claude/check-domain-ids-facets`), two gaps reviewers had to check by hand. Nothing breaking: every domain passes.
+
+- T3: an ID that is not lower-case words joined by hyphens fails.
+- T6: a live entry whose **Facet** names a facet must be in its **Values**, and an **Order** of "largest first" must match the number of entries under each value.
+
 ## 2026-12-27 (one more sound action)
 
 **`burp` is a sound action** (branch `claude/project-thread-jrxoyv`), for a sound in strata-game's Potion Shop. Nothing breaking.
