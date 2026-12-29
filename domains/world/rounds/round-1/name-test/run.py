@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Name test (process step 9, spec T9): one label per fresh session, read by OpenAI and Gemini.
+"""Name test (process step 9, spec T9): one label per fresh session, read by OpenAI and a second family.
 
 key-ideas.json was committed before any reader saw a label. `prompts` writes one prompt per label; `read FAMILY` runs every
 label not answered yet, a few at a time, through tools/run_rater.py. A failed label is left for the next `read`.
-Usage: python3 run.py prompts | python3 run.py read openai|gemini [workers]
+Usage: python3 run.py prompts | python3 run.py read openai|gemini|claude [workers]
+Gemini read 11 labels before its free quota ran out (2026-12-29), so Claude reads all 81 as the second family.
 """
 import json, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
@@ -25,8 +26,8 @@ def read(family, tid):
     out = f"answers/{family}-{tid}.md"
     if (HERE / out).exists():
         return None
-    route = ["cli", "codex"] if family == "openai" else ["api", "gemini"]
-    r = subprocess.run([sys.executable, str(ROOT / "tools/run_rater.py"), *route, f"prompt-{tid}.md", "--run-json",
+    route = {"openai": ["cli", "codex"], "gemini": ["api", "gemini"], "claude": ["cli", "claude", "--model", "claude-opus-5-6"]}[family]
+    r = subprocess.run([sys.executable, str(ROOT / "tools/run_rater.py"), *route[:2], f"prompt-{tid}.md", *route[2:], "--run-json",
                         f"runs/{family}-{tid}.json", "--out", out], cwd=HERE, capture_output=True, text=True)
     return None if r.returncode == 0 else f"{family} {tid}: {(r.stderr or r.stdout).strip()[-200:]}"
 

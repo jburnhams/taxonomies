@@ -5,6 +5,9 @@
 **Facet set A chosen; round 1 and the name test prepared** (branch `claude/project-thread-nqvozd`). Jonathan chose
 `level`, `aspect`, `standing`.
 
+- Round 1 read by three families: Fleiss' κ 1.00 (`level`), 0.85 (`aspect`), 0.89 (`standing`); OpenAI read all 81 names.
+- `probes/` **new**: 36 drafts for five thin values, and the judges' prompt. `rounds/round-1/relabel/` **new**: 23 candidate
+  labels for the 12 names OpenAI did not read as meant. `second-reading/` **new**: a blind second reading of the outside matches.
 - After CodeRabbit's review of PR 262: `b54` and `t02` are Unsorted, not `any-level`; `any-level` is a thing, like the rest of its
   facet; `containment` says which links a drawer has; `harvest.md` no longer says CityGML has no loose items; `count.py` reads a
   hyphenated query as a spaced one and counts "entities" and "people" (four counts corrected, no label changes), and both
