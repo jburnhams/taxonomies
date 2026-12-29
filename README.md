@@ -85,6 +85,8 @@ relations, for maps. Not a glossary ([`design/places.md`](./design/places.md)).
 [`data/meanings/`](./data/meanings/README.md): the WordNet meaning of each word on the word lists, each picture and each
 place, so they can be joined by meaning.
 
+[Strataville world model](./design/strataville.md) (proposal). How shared meanings and a logical town plan drive fixed and offline-generated OpenUSD layouts.
+
 ## Domains and the explorer site
 
 Each domain's taxonomy lives in `domains/<name>/` (spec §1):

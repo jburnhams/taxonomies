@@ -2,6 +2,10 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-29
+
+**[Strataville world model](design/strataville.md)** proposes how shared meanings and road connections guide an offline OpenUSD build while preserving hand-authored locations.
+
 ## 2026-12-28
 
 **`check_domain.py` checks ID spelling and facet values** (branch `claude/check-domain-ids-facets`), two gaps reviewers had to check by hand. Nothing breaking: every domain passes.
