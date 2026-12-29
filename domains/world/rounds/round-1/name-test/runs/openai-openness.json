@@ -1,0 +1,25 @@
+{
+  "family": "openai",
+  "route": "cli",
+  "tool": "codex",
+  "tool_version": "codex-cli 0.180.0",
+  "model": "gpt-6.3-astra",
+  "effort": "none (reported by the CLI)",
+  "date_utc": "2026-12-29T22:25Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": false,
+    "read_only": true,
+    "user_settings_and_memory": "user config ignored (--ignore-user-config, --ignore-rules, project_doc_max_bytes=0); ~/.codex/AGENTS.md is still loaded"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [
+    "tools_off: codex exec has no tools-off switch; a read-only sandbox in an empty directory instead",
+    "user_settings_and_memory: no supported switch removes the user's ~/.codex/AGENTS.md (a probe on 2026-12-03 showed the reader answering from it); its content is about repo workflow"
+  ],
+  "prompt_file": "prompt-openness.md",
+  "prompt_sha256": "6e25f3252fd30849c0934f654505a87c1e6c7aa37d8fd0be711a4fecb8e5b182",
+  "answer_file": "answers/openai-openness.md",
+  "answer_sha256": "c51cd677910d034e1b0bb345820789301a8d35a8c8923b725c4e9d9ffa53849c",
+  "raw_file": "openai-openness.raw.txt"
+}

@@ -1,0 +1,25 @@
+{
+  "family": "openai",
+  "route": "cli",
+  "tool": "codex",
+  "tool_version": "codex-cli 0.180.0",
+  "model": "gpt-6.3-astra",
+  "effort": "none (reported by the CLI)",
+  "date_utc": "2026-12-29T22:24Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": false,
+    "read_only": true,
+    "user_settings_and_memory": "user config ignored (--ignore-user-config, --ignore-rules, project_doc_max_bytes=0); ~/.codex/AGENTS.md is still loaded"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [
+    "tools_off: codex exec has no tools-off switch; a read-only sandbox in an empty directory instead",
+    "user_settings_and_memory: no supported switch removes the user's ~/.codex/AGENTS.md (a probe on 2026-12-03 showed the reader answering from it); its content is about repo workflow"
+  ],
+  "prompt_file": "prompt-permitted-movement.md",
+  "prompt_sha256": "544994b24bc80ecd66885bf72712cca471c35a1458dabe97803ae9c32bc86882",
+  "answer_file": "answers/openai-permitted-movement.md",
+  "answer_sha256": "34567b8506777c7233ffbf1589da95b6d034dc9ae601b29e3ff2a5e5e8e534f0",
+  "raw_file": "openai-permitted-movement.raw.txt"
+}

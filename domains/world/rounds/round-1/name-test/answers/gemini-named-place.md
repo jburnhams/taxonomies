@@ -1,0 +1,1 @@
+A specific location, settlement, or landmark in the game world that possesses a distinct proper name rather than just a generic description. This distinguishes notable, identifiable sites like a particular city, tavern, or forest from unnamed, interchangeable spaces.

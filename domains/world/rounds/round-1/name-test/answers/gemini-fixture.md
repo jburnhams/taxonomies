@@ -1,0 +1,1 @@
+An object or piece of equipment securely attached to a building or environment—such as a light, sink, or built-in shelf—that is considered a permanent part of the setting rather than a loose, movable item.

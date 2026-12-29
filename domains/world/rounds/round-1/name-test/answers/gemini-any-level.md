@@ -1,0 +1,1 @@
+This term most likely refers to a property, element, or category that can apply across any scale or level of detail within the world hierarchy, from macro-environments down to individual small objects.

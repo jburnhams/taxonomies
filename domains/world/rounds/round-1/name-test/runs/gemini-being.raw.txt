@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "A living, sentient, or animate entity within the game world, such as a character, creature, animal, or monster.",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 82,
+    "candidatesTokenCount": 25,
+    "totalTokenCount": 423,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 82
+      }
+    ],
+    "thoughtsTokenCount": 316,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "WjM0a-qLCv6AkdUP3suYSQ"
+}

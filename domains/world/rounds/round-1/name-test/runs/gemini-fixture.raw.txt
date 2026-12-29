@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "An object or piece of equipment securely attached to a building or environment—such as a light, sink, or built-in shelf—that is considered a permanent part of the setting rather than a loose, movable item.",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 82,
+    "candidatesTokenCount": 44,
+    "totalTokenCount": 531,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 82
+      }
+    ],
+    "thoughtsTokenCount": 405,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "-TI0a-HiB8btkdUPmd_9uA8"
+}

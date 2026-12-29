@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "An enclosed, distinct interior space within a building or structure, typically bounded by walls, a floor, and a ceiling.",
+            "thoughtSignature": "Et0MCtoMAVjVB3sYG/iGQBpnjkLrmCC2mm0467JynS0z+3hANHpe1bX44e7CGNlyMZK0sERKRafuMbPb+mmxTkHg2tbZWdTYk3iGVcJkFYtMZNI81o+PTUv/Ven9lDZ0r5IZdiLH5d0wyZo5b/CyPtrNejNocirhM8D2SsPh7ZOe6aAQ48bbX+ye/dM5eRRXzrWWxKEL2xsqWt63rQnhF+rOhwhT3nVlBHCQlwg0lbECIJ8Ezye0zlsWiY1G+dH81u0KZeFAiPEArQBE7QoiCFbyXg3S4bsl6iwyjHr+zz7SkpMt8sXKPqHnFEIMVQZKvxkcXLOvfjQrjcmpKPB27X60o3JcVE/Is1c42FiC5kYtO9JQG5IcbU88svCMtsz83y0dN/zKEB3fmIRrQ0ZTq4nXqOXEutimyqFhpXqCiP080dqID2xoJkFG9POvusk+gvegwf78BKk84dYVWIkevbqVWMkDl8WF76sEleJrHq38P9xlVDbDk3jqxQN35xVf7hwwa5uZHKxE8lHr8HSIE23InTc1t3WybkYNXSYTItKVz5nbkqjlsE1+/zS9LqMQxe5zwEUCVyLLICMPdqczDWg0aW/3YUTaeL8Kp8UDWCJ+XiaEeNuJtkifus6ViPnCDvv5/xsj53CJC2KH0dGvvEA/5oSymvOauaGYrcthUB7UTn8qIwZavBmY/h80HbRnomY0HNw9Z3Yy/F1rIbHyBwUCqIwKtW9nNn1wdUEB0qJQmRO9ktdZeNursfKQSxZxvqeHfelos+YoJseKe+VOAr+j52Lfko4ximTOCxRYobHC9eD2HIcxbGHP4nQqv6vi83tcC0YBfMWP/ppoQVo9XjVjngd2YkrOU+mOPlhbOJaVsnY9Tini+xACqZoYwqTU+sOE5nENjtF+N6FuLyRPabIgVZZSbIK27vedxe3ucpEXOxNDFRkcAaQrSmWkzoOXsCSnufQJOZiq+Cgg4y1n6pkbX7eLzCqqoSygjs1DJntIJWkD++QMkYdILu6irukeCemUtQ3OnDlnZfSixqWzWH2Px18kPolVU3t2ooofc9yYda1+S8vtT+bEF2d8xA7XLNaY3iqY8ftc7jWlzxA/SNNbGXyydFLBq+J5wjffWnC0R129Xt7P7dSwxR1F/Amsyhz27qv4CIA8RemJ4PLAT68DsgZwcMz8PnD+4e94Pws1DjLPMx1i9F7FniAydvQ7eKzN+otIOJ9/j/Jv+81rOVyoEt46JrlISFoyVDLg/z3CPhO8JLvEYnk1nndM0vR5M80UAJ5ge3BscjkQdWfQ88XaEB+N3U7LJPpcL2CTYQjq2yqS79b7hVKbKJhY+6/wyG+ioa20PA2bukDTGqunXr/RiG/uuA5SV+B6qkC2u76N7xybpk0g2m0uGnRJrhsN7lcxN9QxMWUM9PwS1kMf1Nc2XAzESX50vMVXCZ3n5gonUekYvMThVvZpeDcKp3bD1xFsZr97e+cIjuyXk8IlooeKYn5Y3jKI9iHLFer8/tyxtHK++gid5bMKvTAZIMs5O8ifY/UBr/fg+8eyVTzOD0InFS9CZPvCItFWJh5L0rkQSxZgbR1fEcNmDfxbbnPbCzp3jbZyixakFOcDwGQgh5Ow6k+4gziqkU5TI8z26uXl9ZPfPX7f4jl8T/nZYsAew+JLBbwLROrnun8uC/4qThPqXX/cWLzSwebyfOzE+9291Yh9dKkgrst4MnSahO/SrfknczMrYLO889p1E8FOn3DxBTqROeGhWq4updb0/CWMa4kr2ZIBj/cur7t8W5oBvNQ9vkafp81XApT2DotF8Rdq14TlxugiHnB4EZjuwO7yK2uOiIByGZUUgqz/OQ5VxvgP6Wgz0FTqVwHBKT0vMhQRzJ7n4AheTGBkp8Fq3WKqE+PAb/Ex/kV3KeRCusbLBYYipUCzIS2XWvXWb5dj5xfGBfzNArtGBL0vvRyZGXSqVDFYo9OeIZlJNOhclUZBi5C2MeDvPomgD1ST4aqEHif991tas7pZ4/8BCUVr/W+mLi98Olg76iLSvjl9qdf1nDXcDyPG+mr6is0YCu5fYulIljmixdoj/Ek3QvGER8fj9G3zmbMbMVeC0PUnoKNP5k82/Rz/lnZRDQko0qXXD+w9T/uQwbhtGT8H8qjR3OO1pmXRYCb1OGXh46dXKjLR"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 82,
+    "candidatesTokenCount": 24,
+    "totalTokenCount": 462,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 82
+      }
+    ],
+    "thoughtsTokenCount": 356,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "AzM0a6C9Asic28oP3M688Ak"
+}

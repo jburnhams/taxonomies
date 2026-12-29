@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "A specific location, settlement, or landmark in the game world that possesses a distinct proper name rather than just a generic description. This distinguishes notable, identifiable sites like a particular city, tavern, or forest from unnamed, interchangeable spaces.",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 83,
+    "candidatesTokenCount": 46,
+    "totalTokenCount": 609,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 83
+      }
+    ],
+    "thoughtsTokenCount": 480,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "Kzc0a8HDDcvrkdUP6euHkAc"
+}

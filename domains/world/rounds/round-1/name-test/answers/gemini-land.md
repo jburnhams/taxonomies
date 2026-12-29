@@ -1,0 +1,1 @@
+This term most likely refers to the solid terrestrial surfaces and natural terrain of a game world, distinguishing ground and landforms from bodies of water or the sky. It may also broadly encompass geographic territories, realms, or regions within that world.

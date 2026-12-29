@@ -1,0 +1,51 @@
+id,level,aspect,standing,note
+r01,land,form,typical-fact,
+r02,item,placement,world-fact,
+r03,any-level,placement,build-rule,
+r04,network,identity,typical-fact,
+r05,item,placement,play-fact,"unsure: also reads as a software test, so could be build-rule"
+r06,building,identity,world-fact,
+r07,building,form,typical-fact,
+r08,fixture,placement,world-fact,
+r09,land,form,typical-fact,unsure: sky or weather has no level
+r10,being,form,typical-fact,
+r11,item,placement,world-fact,
+r12,network,identity,typical-fact,
+r13,network,identity,typical-fact,
+r14,land,form,typical-fact,unsure: weather has no level
+r15,item,placement,build-rule,"unsure: ownership is named first, and standing could be play-fact"
+r16,any-level,placement,build-rule,unsure: definition of a link but says how it is tested
+r17,land,form,typical-fact,unsure: sky or weather has no level
+r18,building,permitted-use,world-fact,
+r19,network,identity,typical-fact,
+r20,fixture,form,typical-fact,
+r21,any-level,identity,build-rule,unsure: object covers both items and fixtures
+r22,any-level,placement,build-rule,unsure: software adapter with no clear level
+r23,building,identity,world-fact,
+r24,any-level,form,typical-fact,unsure: a join could be form or placement
+r25,land,form,typical-fact,
+r26,building,identity,world-fact,
+r27,any-level,placement,build-rule,
+r28,land,form,typical-fact,
+r29,room,form,world-fact,
+r30,building,passage,world-fact,
+r31,network,placement,world-fact,
+r32,network,passage,typical-fact,
+r33,building,identity,typical-fact,
+r34,building,identity,world-fact,
+r35,fixture,permitted-use,typical-fact,
+r36,land,form,world-fact,
+r37,network,passage,build-rule,
+r38,any-level,condition,build-rule,unsure: goal predicates may cover several aspects
+r39,fixture,identity,build-rule,
+r40,being,form,typical-fact,
+r41,room,identity,typical-fact,
+r42,building,identity,typical-fact,
+r43,room,identity,typical-fact,
+r44,any-level,identity,build-rule,
+r45,fixture,form,typical-fact,
+r46,room,identity,typical-fact,
+r47,being,form,typical-fact,
+r48,item,form,typical-fact,
+r49,land,form,world-fact,
+r50,being,form,typical-fact,

@@ -1,0 +1,1 @@
+An "item" most likely refers to a discrete, portable physical object that can be picked up, used, or stored in an inventory, such as a tool, weapon, or piece of cutlery. It distinguishes individual, interactable things from larger static structures and environmental scenery.
