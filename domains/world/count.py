@@ -22,13 +22,13 @@ def corpora(game, python, taxonomy, research):
 
 
 def count(word, texts):
-    pat = re.compile(r"(?<![a-z])" + r"[-\s_]?".join(map(re.escape, word.lower().split())) + r"(?:s|es)?(?![a-z])")
+    pat = re.compile(r"(?<![a-z])" + r"[-\s_]?".join(map(re.escape, re.split(r"[-\s_]+", word.lower().strip()))) + r"(?:s|es)?(?![a-z])")
     n = [len(pat.findall(t)) for t in texts]
     return sum(n), sum(1 for x in n if x)
 
 
 if __name__ == "__main__":
-    sides = [[f.read_text().lower() for f in c] for c in corpora(*map(Path, sys.argv[1:5]))]
+    sides = [[f.read_text(encoding="utf-8").lower() for f in c] for c in corpora(*map(Path, sys.argv[1:5]))]
     print(f"public {len(sides[0])} files, {sum(len(t.split()) for t in sides[0])} words; notes {len(sides[1])} files, {sum(len(t.split()) for t in sides[1])} words")
     for w in sys.argv[5:]:
         (a, fa), (b, fb) = (count(w, s) for s in sides)

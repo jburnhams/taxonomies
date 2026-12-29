@@ -4,7 +4,7 @@
 - **Type**: Standard for 3D city models
 - **Access**: open (licence not checked)
 - **URL**: https://docs.ogc.org/guides/20-066.html
-- **Read**: Read 2026-12-29 in part, through a web tool that summarises the page and quotes little: parts of the user guide and of the conceptual model, and a guideline on roads (https://tum-gis.github.io/road2citygml3/guideline/guideline.html); the data dictionary with the formal definitions was not reached. Check wording against the page before quoting it.
+- **Read**: Read 2026-12-29 in part, through a web tool that summarises the page and quotes little: parts of the user guide and of the conceptual model; the TUM road guideline has [its own folder](../road2citygml3/); the data dictionary with the formal definitions was not reached. Check wording against the page before quoting it.
 - **Stored**: no copy kept; the version read is given above.
 - **Used in**: [`domains/world/standards.csv`](../../domains/world/standards.csv), [`domains/world/matches.sssom.tsv`](../../domains/world/matches.sssom.tsv)
 

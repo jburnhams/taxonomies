@@ -138,6 +138,8 @@ Looked in first when defining a term ([`design/reuse.md`](./design/reuse.md)).
 | Open Geospatial Consortium, *IndoorGML 2.0*, 22-045r5. | open (licence not checked) | part |  | [`indoorgml-2/`](./sources/indoorgml-2/) |
 | OpenStreetMap contributors, *OpenStreetMap Wiki*: Key:highway and Relation:restriction, read 2026-12-29. | open (licence not checked) | part |  | [`openstreetmap-wiki/`](./sources/openstreetmap-wiki/) |
 | Nathan Hughes et al., "Foundations of Spatial Perception for Robotics: Hierarchical Representations and Real-time Systems", arXiv 2305.07154. | open | part |  | [`hughes-2023-spatial-perception/`](./sources/hughes-2023-spatial-perception/) |
+| TUM GIS, *road2citygml3* guideline, version 1.0, updated 2023-05-10. | open (CC BY 4.0) | part |  | [`road2citygml3/`](./sources/road2citygml3/) |
+| *OpenUSD* documentation, "USD Terms and Concepts", read 2026-12-29. | open (licence not checked) | part |  | [`openusd-glossary/`](./sources/openusd-glossary/) |
 | Stanford Vision and Learning Lab, *OmniGibson* documentation, "Object states", read 2026-12-29. | open (licence not checked) | part |  | [`omnigibson-object-states/`](./sources/omnigibson-object-states/) |
 
 ## Country data

@@ -130,7 +130,7 @@ learning-research's private town and driving notes. They take every sense of the
 - **Aliases**: all levels
 - **Example**: `CoordinateFrame`, in strata-python [usd.py](https://github.com/jburnhams/strata-python/blob/8cda177/src/strata_python/model3d/usd.py).
 - **Near miss**: A fork in a drawer: two levels are named, and it is about the fork, so `item`.
-- **Kind**: property
+- **Kind**: thing
 - **Facet**: `level`
 - **Status**: candidate
 - **Warrant**: "frame" 67 / 8, notes 10 / 7; "id" 971 / 10, notes 0 / 0
@@ -969,7 +969,7 @@ learning-research's private town and driving notes. They take every sense of the
 - **Scope**: Goes up in steps: fork, drawer, cabinet, kitchen, house. Excludes being on top of something (`support`).
 - **Aliases**: inside, contained in
 - **Example**: relation inside on fork-7841, in strata-game [world.py](https://github.com/jburnhams/strata-game/blob/facaae0/src/strata_game/world.py).
-- **Near miss**: A drawer in its cabinet, which is a `part`.
+- **Near miss**: A cabinet and its handle: the handle is a `part` and nothing is inside anything. A drawer has both links: it is a part of its cabinet and is inside it.
 - **Kind**: property
 - **Related**: `contents`
 - **Status**: candidate

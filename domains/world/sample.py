@@ -51,7 +51,7 @@ def word(concept):
 
 
 def data():
-    d = json.loads((HERE / "market-world.json").read_text())
+    d = json.loads((HERE / "market-world.json").read_text(encoding="utf-8"))
     s, t, out = d["slice"], d["slice"]["town"], {}
 
     def add(key, text):
@@ -102,13 +102,13 @@ def data():
 
 def kind():
     say = {"h": "high", "l": "long", "w": "wide", "d": "across"}
-    for r in csv.DictReader(open(ROOT / "data/world/physical.csv")):
+    for r in csv.DictReader(open(ROOT / "data/world/physical.csv", encoding="utf-8")):
         if not r["affordances"]:  # the rest is every picture word with a size: badgers, sneezes, black squares
             continue
         name = " ".join(x for x in (r["concept"], f"({r['variant']})" if r["variant"] else "") if x)
         extra = f" and can be used as: {r['affordances'].replace('|', ', ')}" if r["affordances"] not in ("", "immovable") else ""
         yield f"A typical {name} is {r['size_m']} m {say.get(r['measure'], 'in size')}{extra}.", "data/world/physical.csv"
-    for r in csv.DictReader(open(ROOT / "data/world/parts.csv")):
+    for r in csv.DictReader(open(ROOT / "data/world/parts.csv", encoding="utf-8")):
         joint = f", joined by a {r['joint']} joint" if r["joint"] else ""
         yield f"A typical {r['whole']} has {r['count']} {r['part']} ({r['role']}){joint}.", "data/world/parts.csv"
 
@@ -116,7 +116,7 @@ def kind():
 def design(game, python):
     for f, name in ((ROOT / "design/strataville.md", "design/strataville.md"), (game / "docs/world-plan.md", "strata-game docs/world-plan.md")):
         head = fence = ""
-        for ln in f.read_text().splitlines():
+        for ln in f.read_text(encoding="utf-8").splitlines():
             if ln.startswith("```"):
                 fence = not fence
             if fence:
@@ -133,14 +133,14 @@ def design(game, python):
                 yield f"[{head}] {cut(text)}", name
     modules = [(python / f"src/strata_python/model3d/{m}.py", f"strata-python model3d/{m}.py") for m in DOCSTRINGS]
     for path, name in [*modules, (game / "src/strata_game/world.py", "strata-game world.py")]:
-        tree = ast.parse(path.read_text())
+        tree = ast.parse(path.read_text(encoding="utf-8"))
         for n in tree.body:
             if isinstance(n, (ast.ClassDef, ast.FunctionDef)) and not n.name.startswith("_") and (doc := ast.get_docstring(n)):
                 yield f"[{n.name}] {cut(doc.split(chr(10) * 2)[0])}", name
 
 
 def standard():
-    for r in csv.DictReader(open(HERE / "standards.csv")):
+    for r in csv.DictReader(open(HERE / "standards.csv", encoding="utf-8")):
         yield f"{r['term'].capitalize()}: {r['note']}.", r["source"]
 
 

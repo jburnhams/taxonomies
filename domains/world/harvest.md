@@ -49,6 +49,7 @@ people, so a word strong in both is a safe one.
 Read in part on 2026-12-29, through page summaries: BOT, ASAM OpenDRIVE, OGC CityGML and IndoorGML, OpenStreetMap,
 3D scene graphs (Hughes et al.) and OmniGibson's object states. From what was read, none covers
 our range: OpenDRIVE is roads, BOT is buildings, IndoorGML is indoor movement, the robotics ones are rooms and objects,
-and CityGML, the widest, has no drawers or loose items. So joining the levels up is ours to do, and most of the parts
+and CityGML, the widest, has movable tables and chairs, but we found no drawers or small loose things in the
+parts read (its data dictionary was not reached). So joining the levels up is ours to do, and most of the parts
 have an outside neighbour: see [`matches.sssom.tsv`](./matches.sssom.tsv). OpenUSD's glossary could not be read far
 enough to use ([`to-fetch.md`](../../to-fetch.md)).

@@ -47,5 +47,5 @@ These sites refused the container (bot challenges or reset connections), not the
 
 ## Outside vocabularies for the `world` domain
 
-- **OpenUSD, "USD Terms and Concepts"** (https://openusd.org/dev/glossary.html): the web tool cut the page off after the first entries (2026-12-29). Needed for kind, prim, reference, payload and instancing.
+- [`openusd-glossary/`](./sources/openusd-glossary/) (https://openusd.org/dev/glossary.html): the web tool cuts the page off (2026-12-29). Needed for kind, prim, reference, payload and instancing.
 - [`citygml-3/`](./sources/citygml-3/): the data dictionary of the conceptual model (https://docs.ogc.org/is/20-010/20-010.html, clause 8), cut off in the same way. It has the formal definitions behind the `citygml` rows of [`domains/world/matches.sssom.tsv`](./domains/world/matches.sssom.tsv).

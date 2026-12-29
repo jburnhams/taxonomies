@@ -20,7 +20,7 @@ he did not take. Agreement is tested in [`rounds/`](./rounds/).
 
 ## Set A (chosen): level, aspect, standing
 
-One sorter put all 60 build items into it ([`first-sort.csv`](./first-sort.csv)). Counts in brackets.
+One sorter put 59 of the 60 build items into it and left one unsorted ([`first-sort.csv`](./first-sort.csv)). Counts in brackets.
 
 ### Level (`level`)
 
@@ -37,8 +37,8 @@ One sorter put all 60 build items into it ([`first-sort.csv`](./first-sort.csv))
   - `fixture` (4): what stays put, indoors or in the street, with its drawers and doors.
   - `item` (7): what can be carried off, vehicles included.
   - `being` (5): people and animals.
-  - `any-level` (10): frames, IDs, links in general.
-- **Unsorted**: `b54` and `t02` (a shadow, a planet), typical facts of picture words that no world of ours holds. They were put in `any-level`, 2026-12-29.
+  - `any-level` (9): frames, IDs, links in general.
+- **Unsorted**: `b54` and `t02` (a shadow, a planet), typical facts of picture words that no world of ours holds. Neither holds at several levels, so neither is `any-level` (corrected 2026-12-29).
 - **Agreement**: not tested
 
 ### Aspect (`aspect`)
@@ -84,7 +84,7 @@ One sorter put all 60 build items into it ([`first-sort.csv`](./first-sort.csv))
 
 ### Step 5: bare-facet test (12 items, 2026-12-29)
 
-The drafter sorted `t01`-`t12` from the names and notes alone. All took a value of each facet and three hesitated:
+The drafter sorted `t01`-`t12` from the names and notes alone. Eleven took a value of each facet, one has no level, and three made the sorter hesitate:
 
 - `t01` (add a second shop): finding premises you can reach is `passage`, and that nothing else moves is `placement`. First named decides.
 - `t02` (a planet): no level fits; see Unsorted.

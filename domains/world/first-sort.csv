@@ -52,7 +52,7 @@ b50,item,form,typical-fact,
 b51,item,placement,world-fact,
 b52,network,form,typical-fact,
 b53,room,form,build-rule,
-b54,any-level,form,typical-fact,"level: a shadow is at no level, and any-level is a poor home for it"
+b54,Unsorted,form,typical-fact,"level: a shadow is at no level, and any-level is a poor home for it"
 b55,room,passage,typical-fact,level: a doorway is part of the building and a corridor is a room
 b56,being,form,typical-fact,
 b57,building,form,typical-fact,
@@ -60,7 +60,7 @@ b58,item,placement,build-rule,
 b59,fixture,placement,world-fact,
 b60,building,identity,world-fact,
 t01,building,passage,build-rule,aspect: finding accessible premises is passage; that the rest stays put is placement
-t02,any-level,form,typical-fact,level: a planet is at no level of a town
+t02,Unsorted,form,typical-fact,level: a planet is at no level of a town
 t03,fixture,placement,world-fact,
 t04,any-level,identity,typical-fact,
 t05,network,identity,typical-fact,
