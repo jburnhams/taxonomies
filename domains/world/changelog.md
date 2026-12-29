@@ -1,0 +1,15 @@
+# World taxonomy: changelog
+
+## 2026-12-29
+
+**Stage 1 drafted** (branch `claude/project-thread-nqvozd`). Jonathan: "get the world terms right first, at every level".
+
+- `scope.md`, `backlog.md` **new**: purpose, who keeps which facts, stages, 12 competency questions, ending conditions.
+- `sample.py`, `market-world.json`, `standards.csv`, `items-all.csv`, `samples.md` **new**: 172 items from four pools.
+- `count.py`, `harvest.md` **new**: 18 synonym sets and 10 words with two meanings.
+- `facets.md`, `first-sort.csv` **new**: set A (level, aspect, standing) recommended, sets B and C; bare-facet test on 12 items.
+- `glossary.md` **new**: 81 entries, all `candidate`.
+- `matches.sssom.tsv`, `map.md` **new**: first pass by one reader; 29 terms near an outside one, 5 with none found, 47 not looked up.
+
+**Not done**: the choice of facets (Jonathan's), rounds by three model families, name tests, a second reader of the matches,
+probe items for `play-fact`, `condition` and `permitted-use`.

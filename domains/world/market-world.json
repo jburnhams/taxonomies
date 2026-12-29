@@ -1,0 +1,9483 @@
+{
+ "interiors": {
+  "bakery": {
+   "building_id": "bakery",
+   "building_instance_id": "urn:strata:instance:bldg-bakery",
+   "contents_known": true,
+   "depth_m": 6.8,
+   "exit_door_pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "floorplan": {
+    "depth_m": 6.8,
+    "exit_door_pos": [
+     0.0,
+     0.0,
+     3.4
+    ],
+    "height_m": 3.0,
+    "id": "bakery",
+    "name": "Corner Bakery",
+    "rooms": [
+     {
+      "concept_id": "urn:strata:concept:bakery",
+      "depth_m": 6.8,
+      "floor_colour": "#c8a982",
+      "id": "bakery_floor",
+      "name": "Bakery Floor",
+      "wall_colour": "#f3e5cc",
+      "width_m": 7.2,
+      "x": 0.0,
+      "z": 0.0
+     }
+    ],
+    "schema_version": 1,
+    "spawn_pos": [
+     0.0,
+     1.55,
+     2.3
+    ],
+    "spawn_yaw_deg": 0.0,
+    "walls": [
+     {
+      "colour": "#f3e5cc",
+      "end": [
+       3.6,
+       -3.4
+      ],
+      "exterior": true,
+      "height_m": 3.0,
+      "id": "wall_north",
+      "material": null,
+      "openings": [],
+      "room_ids": [
+       "bakery_floor"
+      ],
+      "start": [
+       -3.6,
+       -3.4
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#f3e5cc",
+      "end": [
+       3.6,
+       3.4
+      ],
+      "exterior": true,
+      "height_m": 3.0,
+      "id": "wall_south",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 2.15,
+        "id": "front_door",
+        "kind": "door",
+        "offset_m": 0.0,
+        "sill_m": 0.0,
+        "target_room_id": null,
+        "width_m": 1.2
+       },
+       {
+        "height_m": 1.15,
+        "id": "south_win_0",
+        "kind": "window",
+        "offset_m": -2.0,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       },
+       {
+        "height_m": 1.15,
+        "id": "south_win_1",
+        "kind": "window",
+        "offset_m": 2.0,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       }
+      ],
+      "room_ids": [
+       "bakery_floor"
+      ],
+      "start": [
+       -3.6,
+       3.4
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#f3e5cc",
+      "end": [
+       -3.6,
+       3.4
+      ],
+      "exterior": true,
+      "height_m": 3.0,
+      "id": "wall_west",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 1.15,
+        "id": "west_win_0",
+        "kind": "window",
+        "offset_m": 0.0,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       }
+      ],
+      "room_ids": [
+       "bakery_floor"
+      ],
+      "start": [
+       -3.6,
+       -3.4
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#f3e5cc",
+      "end": [
+       3.6,
+       3.4
+      ],
+      "exterior": true,
+      "height_m": 3.0,
+      "id": "wall_east",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 1.15,
+        "id": "east_win_0",
+        "kind": "window",
+        "offset_m": 0.0,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       }
+      ],
+      "room_ids": [
+       "bakery_floor"
+      ],
+      "start": [
+       3.6,
+       -3.4
+      ],
+      "thickness_m": 0.16
+     }
+    ],
+    "width_m": 7.2
+   },
+   "frame": {
+    "front_axis": "+Z",
+    "handedness": "right",
+    "meters_per_unit": 1.0,
+    "up_axis": "Y"
+   },
+   "furniture": [
+    {
+     "asset": {
+      "etch_name": "shop counter",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 0.82,
+      "supports_lod": false,
+      "yaw_deg": 180.0
+     },
+     "colour": "#b38354",
+     "concept_id": "urn:strata:concept:counter",
+     "contents_known": true,
+     "depth_m": 0.85,
+     "drawer_concept_id": null,
+     "drawer_instance_id": null,
+     "height_m": 0.96,
+     "id": "bakery_counter",
+     "instance_id": "urn:strata:instance:counter-bakery-1",
+     "joint": null,
+     "kind": "counter",
+     "name": "Display Counter",
+     "room_id": "bakery_floor",
+     "tiers": [],
+     "trim_colour": "#f5ede0",
+     "usable_volume": null,
+     "width_m": 3.0,
+     "x": 0.0,
+     "y": 0.48,
+     "z": -0.8
+    },
+    {
+     "asset": null,
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#8c5f3b",
+     "concept_id": "urn:strata:concept:shelf",
+     "contents_known": true,
+     "depth_m": 0.5,
+     "drawer_concept_id": null,
+     "drawer_instance_id": null,
+     "height_m": 1.8,
+     "id": "bakery_shelf",
+     "instance_id": "urn:strata:instance:shelf-bakery-1",
+     "joint": null,
+     "kind": "shelf",
+     "name": "Bread Shelf",
+     "room_id": "bakery_floor",
+     "tiers": [],
+     "trim_colour": "#e5d5bc",
+     "usable_volume": null,
+     "width_m": 2.0,
+     "x": -1.9,
+     "y": 0.9,
+     "z": -2.8
+    },
+    {
+     "asset": {
+      "etch_name": "oven",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.55,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#9b5038",
+     "concept_id": "urn:strata:concept:oven",
+     "contents_known": true,
+     "depth_m": 1.2,
+     "drawer_concept_id": null,
+     "drawer_instance_id": null,
+     "height_m": 1.9,
+     "id": "brick_oven",
+     "instance_id": "urn:strata:instance:oven-bakery-1",
+     "joint": null,
+     "kind": "oven",
+     "name": "Brick Oven",
+     "room_id": "bakery_floor",
+     "tiers": [],
+     "trim_colour": "#423b37",
+     "usable_volume": null,
+     "width_m": 1.8,
+     "x": 1.8,
+     "y": 0.95,
+     "z": -2.65
+    }
+   ],
+   "game_slug": "cube-cakes",
+   "height_m": 3.0,
+   "items": [
+    {
+     "asset": {
+      "etch_name": "bread",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "asset_hint": {
+      "colour": "#c78b46",
+      "material": "",
+      "model_scale": 1.3,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#c78b46",
+     "concept_id": "urn:strata:concept:bread",
+     "instance_id": "urn:strata:instance:loaf-8101",
+     "local_pos": [
+      -0.7,
+      0.56,
+      0.0
+     ],
+     "name": "Country Loaf",
+     "parent_instance_id": "urn:strata:instance:counter-bakery-1",
+     "relation": "ontop",
+     "room_id": "bakery_floor",
+     "shape": "loaf",
+     "size": [
+      0.28,
+      0.14,
+      0.18
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "baguette bread",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "asset_hint": {
+      "colour": "#b97b38",
+      "material": "",
+      "model_scale": 0.95,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#b97b38",
+     "concept_id": "urn:strata:concept:bread",
+     "instance_id": "urn:strata:instance:loaf-8102",
+     "local_pos": [
+      0.45,
+      0.56,
+      0.0
+     ],
+     "name": "Seeded Bloomer",
+     "parent_instance_id": "urn:strata:instance:counter-bakery-1",
+     "relation": "ontop",
+     "room_id": "bakery_floor",
+     "shape": "loaf",
+     "size": [
+      0.3,
+      0.14,
+      0.18
+     ]
+    }
+   ],
+   "name": "Corner Bakery",
+   "notes": "Warm morning bakery across from the Clock Tower, shared with Turn the Day and Cube Cakes.",
+   "openings": [
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 2.15,
+     "id": "wall_south_front_door",
+     "kind": "door",
+     "opening_id": "front_door",
+     "wall_id": "wall_south",
+     "width_m": 1.2,
+     "x": 0.0,
+     "y": 1.075,
+     "yaw_deg": 0.0,
+     "z": 3.4
+    },
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_south_south_win_0",
+     "kind": "window",
+     "opening_id": "south_win_0",
+     "wall_id": "wall_south",
+     "width_m": 1.1,
+     "x": -2.0,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": 3.4
+    },
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_south_south_win_1",
+     "kind": "window",
+     "opening_id": "south_win_1",
+     "wall_id": "wall_south",
+     "width_m": 1.1,
+     "x": 2.0,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": 3.4
+    },
+    {
+     "depth_m": 1.1,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_west_west_win_0",
+     "kind": "window",
+     "opening_id": "west_win_0",
+     "wall_id": "wall_west",
+     "width_m": 0.16,
+     "x": -3.6,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": 0.0
+    },
+    {
+     "depth_m": 1.1,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_east_east_win_0",
+     "kind": "window",
+     "opening_id": "east_win_0",
+     "wall_id": "wall_east",
+     "width_m": 0.16,
+     "x": 3.6,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": 0.0
+    }
+   ],
+   "portals": [
+    {
+     "height_m": 2.15,
+     "id": "portal_wall_south_front_door",
+     "kind": "exterior_door",
+     "local_pos": [
+      0.0,
+      0.0,
+      3.4
+     ],
+     "normal": [
+      -0.0,
+      0.0,
+      1.0
+     ],
+     "opening_id": "front_door",
+     "room_ids": [
+      "bakery_floor"
+     ],
+     "wall_id": "wall_south",
+     "width_m": 1.2
+    }
+   ],
+   "rooms": [
+    {
+     "concept_id": "urn:strata:concept:bakery",
+     "depth_m": 6.8,
+     "floor_colour": "#c8a982",
+     "id": "bakery_floor",
+     "name": "Bakery Floor",
+     "wall_colour": "#f3e5cc",
+     "width_m": 7.2,
+     "x": 0.0,
+     "z": 0.0
+    }
+   ],
+   "spawn_pos": [
+    0.0,
+    1.55,
+    2.3
+   ],
+   "spawn_yaw_deg": 0.0,
+   "walls": [
+    {
+     "colour": "#f3e5cc",
+     "depth_m": 0.16,
+     "height_m": 3.0,
+     "id": "wall_north_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 7.2,
+     "x": 0.0,
+     "y": 1.5,
+     "z": -3.4
+    },
+    {
+     "colour": "#f3e5cc",
+     "depth_m": 0.16,
+     "height_m": 3.0,
+     "id": "wall_south_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 1.05,
+     "x": -3.075,
+     "y": 1.5,
+     "z": 3.4
+    },
+    {
+     "colour": "#f3e5cc",
+     "depth_m": 0.16,
+     "height_m": 0.95,
+     "id": "wall_south_south_win_0_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 1.1,
+     "x": -2.0,
+     "y": 0.475,
+     "z": 3.4
+    },
+    {
+     "colour": "#f3e5cc",
+     "depth_m": 0.16,
+     "height_m": 0.9,
+     "id": "wall_south_south_win_0_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.1,
+     "x": -2.0,
+     "y": 2.55,
+     "z": 3.4
+    },
+    {
+     "colour": "#f3e5cc",
+     "depth_m": 0.16,
+     "height_m": 3.0,
+     "id": "wall_south_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.85,
+     "x": -1.025,
+     "y": 1.5,
+     "z": 3.4
+    },
+    {
+     "colour": "#f3e5cc",
+     "depth_m": 0.16,
+     "height_m": 0.85,
+     "id": "wall_south_front_door_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.2,
+     "x": 0.0,
+     "y": 2.575,
+     "z": 3.4
+    },
+    {
+     "colour": "#f3e5cc",
+     "depth_m": 0.16,
+     "height_m": 3.0,
+     "id": "wall_south_pier_2",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.85,
+     "x": 1.025,
+     "y": 1.5,
+     "z": 3.4
+    },
+    {
+     "colour": "#f3e5cc",
+     "depth_m": 0.16,
+     "height_m": 0.95,
+     "id": "wall_south_south_win_1_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 1.1,
+     "x": 2.0,
+     "y": 0.475,
+     "z": 3.4
+    },
+    {
+     "colour": "#f3e5cc",
+     "depth_m": 0.16,
+     "height_m": 0.9,
+     "id": "wall_south_south_win_1_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.1,
+     "x": 2.0,
+     "y": 2.55,
+     "z": 3.4
+    },
+    {
+     "colour": "#f3e5cc",
+     "depth_m": 0.16,
+     "height_m": 3.0,
+     "id": "wall_south_pier_3",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 1.05,
+     "x": 3.075,
+     "y": 1.5,
+     "z": 3.4
+    },
+    {
+     "colour": "#f3e5cc",
+     "depth_m": 2.85,
+     "height_m": 3.0,
+     "id": "wall_west_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -3.6,
+     "y": 1.5,
+     "z": -1.975
+    },
+    {
+     "colour": "#f3e5cc",
+     "depth_m": 1.1,
+     "height_m": 0.95,
+     "id": "wall_west_west_win_0_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 0.16,
+     "x": -3.6,
+     "y": 0.475,
+     "z": 0.0
+    },
+    {
+     "colour": "#f3e5cc",
+     "depth_m": 1.1,
+     "height_m": 0.9,
+     "id": "wall_west_west_win_0_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -3.6,
+     "y": 2.55,
+     "z": 0.0
+    },
+    {
+     "colour": "#f3e5cc",
+     "depth_m": 2.85,
+     "height_m": 3.0,
+     "id": "wall_west_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -3.6,
+     "y": 1.5,
+     "z": 1.975
+    },
+    {
+     "colour": "#f3e5cc",
+     "depth_m": 2.85,
+     "height_m": 3.0,
+     "id": "wall_east_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 3.6,
+     "y": 1.5,
+     "z": -1.975
+    },
+    {
+     "colour": "#f3e5cc",
+     "depth_m": 1.1,
+     "height_m": 0.95,
+     "id": "wall_east_east_win_0_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 0.16,
+     "x": 3.6,
+     "y": 0.475,
+     "z": 0.0
+    },
+    {
+     "colour": "#f3e5cc",
+     "depth_m": 1.1,
+     "height_m": 0.9,
+     "id": "wall_east_east_win_0_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 3.6,
+     "y": 2.55,
+     "z": 0.0
+    },
+    {
+     "colour": "#f3e5cc",
+     "depth_m": 2.85,
+     "height_m": 3.0,
+     "id": "wall_east_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 3.6,
+     "y": 1.5,
+     "z": 1.975
+    }
+   ],
+   "width_m": 7.2,
+   "world_id": "market-town",
+   "world_revision": "v1"
+  },
+  "cottage_1": {
+   "building_id": "cottage_1",
+   "building_instance_id": "urn:strata:instance:bldg-cottage-1",
+   "contents_known": false,
+   "depth_m": 6.0,
+   "exit_door_pos": [
+    0.0,
+    0.0,
+    3.0
+   ],
+   "floorplan": {
+    "depth_m": 6.0,
+    "exit_door_pos": [
+     0.0,
+     0.0,
+     3.0
+    ],
+    "height_m": 2.8,
+    "id": "cottage_1",
+    "name": "Meadow Cottage",
+    "rooms": [
+     {
+      "concept_id": "urn:strata:concept:hallway",
+      "depth_m": 3.0,
+      "floor_colour": "#b9a98d",
+      "id": "hallway",
+      "name": "Hallway",
+      "wall_colour": "#ebe5d9",
+      "width_m": 6.8,
+      "x": 0.0,
+      "z": 1.5
+     },
+     {
+      "concept_id": "urn:strata:concept:living_room",
+      "depth_m": 3.0,
+      "floor_colour": "#c5b496",
+      "id": "main_room",
+      "name": "Main Room",
+      "wall_colour": "#ebe5d9",
+      "width_m": 6.8,
+      "x": 0.0,
+      "z": -1.5
+     }
+    ],
+    "schema_version": 1,
+    "spawn_pos": [
+     0.0,
+     1.55,
+     2.0
+    ],
+    "spawn_yaw_deg": 0.0,
+    "walls": [
+     {
+      "colour": "#ebe5d9",
+      "end": [
+       3.4,
+       -3.0
+      ],
+      "exterior": true,
+      "height_m": 2.8,
+      "id": "wall_north",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 1.0,
+        "id": "north_win_0",
+        "kind": "window",
+        "offset_m": 0.0,
+        "sill_m": 0.85,
+        "target_room_id": null,
+        "width_m": 1.1
+       }
+      ],
+      "room_ids": [
+       "hallway",
+       "main_room"
+      ],
+      "start": [
+       -3.4,
+       -3.0
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#ebe5d9",
+      "end": [
+       3.4,
+       3.0
+      ],
+      "exterior": true,
+      "height_m": 2.8,
+      "id": "wall_south",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 2.15,
+        "id": "front_door",
+        "kind": "door",
+        "offset_m": 0.0,
+        "sill_m": 0.0,
+        "target_room_id": null,
+        "width_m": 1.2
+       },
+       {
+        "height_m": 1.0,
+        "id": "south_win_0",
+        "kind": "window",
+        "offset_m": -2.0,
+        "sill_m": 0.85,
+        "target_room_id": null,
+        "width_m": 1.1
+       },
+       {
+        "height_m": 1.0,
+        "id": "south_win_1",
+        "kind": "window",
+        "offset_m": 2.0,
+        "sill_m": 0.85,
+        "target_room_id": null,
+        "width_m": 1.1
+       }
+      ],
+      "room_ids": [
+       "hallway",
+       "main_room"
+      ],
+      "start": [
+       -3.4,
+       3.0
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#ebe5d9",
+      "end": [
+       -3.4,
+       3.0
+      ],
+      "exterior": true,
+      "height_m": 2.8,
+      "id": "wall_west",
+      "material": null,
+      "openings": [],
+      "room_ids": [
+       "hallway",
+       "main_room"
+      ],
+      "start": [
+       -3.4,
+       -3.0
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#ebe5d9",
+      "end": [
+       3.4,
+       3.0
+      ],
+      "exterior": true,
+      "height_m": 2.8,
+      "id": "wall_east",
+      "material": null,
+      "openings": [],
+      "room_ids": [
+       "hallway",
+       "main_room"
+      ],
+      "start": [
+       3.4,
+       -3.0
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#ebe5d9",
+      "end": [
+       3.4,
+       0.0
+      ],
+      "exterior": false,
+      "height_m": 2.8,
+      "id": "wall_partition",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 2.15,
+        "id": "partition_door",
+        "kind": "door",
+        "offset_m": 0.0,
+        "sill_m": 0.0,
+        "target_room_id": null,
+        "width_m": 1.2
+       }
+      ],
+      "room_ids": [
+       "hallway",
+       "main_room"
+      ],
+      "start": [
+       -3.4,
+       0.0
+      ],
+      "thickness_m": 0.14
+     }
+    ],
+    "width_m": 6.8
+   },
+   "frame": {
+    "front_axis": "+Z",
+    "handedness": "right",
+    "meters_per_unit": 1.0,
+    "up_axis": "Y"
+   },
+   "furniture": [],
+   "game_slug": null,
+   "height_m": 2.8,
+   "items": [],
+   "name": "Meadow Cottage",
+   "notes": "Unpopulated building shell: contents are unknown (distinct from an empty room).",
+   "openings": [
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 1.0,
+     "id": "wall_north_north_win_0",
+     "kind": "window",
+     "opening_id": "north_win_0",
+     "wall_id": "wall_north",
+     "width_m": 1.1,
+     "x": 0.0,
+     "y": 1.35,
+     "yaw_deg": 0.0,
+     "z": -3.0
+    },
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 2.15,
+     "id": "wall_south_front_door",
+     "kind": "door",
+     "opening_id": "front_door",
+     "wall_id": "wall_south",
+     "width_m": 1.2,
+     "x": 0.0,
+     "y": 1.075,
+     "yaw_deg": 0.0,
+     "z": 3.0
+    },
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 1.0,
+     "id": "wall_south_south_win_0",
+     "kind": "window",
+     "opening_id": "south_win_0",
+     "wall_id": "wall_south",
+     "width_m": 1.1,
+     "x": -2.0,
+     "y": 1.35,
+     "yaw_deg": 0.0,
+     "z": 3.0
+    },
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 1.0,
+     "id": "wall_south_south_win_1",
+     "kind": "window",
+     "opening_id": "south_win_1",
+     "wall_id": "wall_south",
+     "width_m": 1.1,
+     "x": 2.0,
+     "y": 1.35,
+     "yaw_deg": 0.0,
+     "z": 3.0
+    },
+    {
+     "depth_m": 0.14,
+     "exterior": false,
+     "height_m": 2.15,
+     "id": "wall_partition_partition_door",
+     "kind": "door",
+     "opening_id": "partition_door",
+     "wall_id": "wall_partition",
+     "width_m": 1.2,
+     "x": 0.0,
+     "y": 1.075,
+     "yaw_deg": 0.0,
+     "z": 0.0
+    }
+   ],
+   "portals": [
+    {
+     "height_m": 2.15,
+     "id": "portal_wall_south_front_door",
+     "kind": "exterior_door",
+     "local_pos": [
+      0.0,
+      0.0,
+      3.0
+     ],
+     "normal": [
+      -0.0,
+      0.0,
+      1.0
+     ],
+     "opening_id": "front_door",
+     "room_ids": [
+      "hallway",
+      "main_room"
+     ],
+     "wall_id": "wall_south",
+     "width_m": 1.2
+    },
+    {
+     "height_m": 2.15,
+     "id": "portal_wall_partition_partition_door",
+     "kind": "interior_door",
+     "local_pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "normal": [
+      -0.0,
+      0.0,
+      1.0
+     ],
+     "opening_id": "partition_door",
+     "room_ids": [
+      "hallway",
+      "main_room"
+     ],
+     "wall_id": "wall_partition",
+     "width_m": 1.2
+    }
+   ],
+   "rooms": [
+    {
+     "concept_id": "urn:strata:concept:hallway",
+     "depth_m": 3.0,
+     "floor_colour": "#b9a98d",
+     "id": "hallway",
+     "name": "Hallway",
+     "wall_colour": "#ebe5d9",
+     "width_m": 6.8,
+     "x": 0.0,
+     "z": 1.5
+    },
+    {
+     "concept_id": "urn:strata:concept:living_room",
+     "depth_m": 3.0,
+     "floor_colour": "#c5b496",
+     "id": "main_room",
+     "name": "Main Room",
+     "wall_colour": "#ebe5d9",
+     "width_m": 6.8,
+     "x": 0.0,
+     "z": -1.5
+    }
+   ],
+   "spawn_pos": [
+    0.0,
+    1.55,
+    2.0
+   ],
+   "spawn_yaw_deg": 0.0,
+   "walls": [
+    {
+     "colour": "#ebe5d9",
+     "depth_m": 0.16,
+     "height_m": 2.8,
+     "id": "wall_north_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 2.85,
+     "x": -1.975,
+     "y": 1.4,
+     "z": -3.0
+    },
+    {
+     "colour": "#ebe5d9",
+     "depth_m": 0.16,
+     "height_m": 0.85,
+     "id": "wall_north_north_win_0_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 1.1,
+     "x": 0.0,
+     "y": 0.425,
+     "z": -3.0
+    },
+    {
+     "colour": "#ebe5d9",
+     "depth_m": 0.16,
+     "height_m": 0.95,
+     "id": "wall_north_north_win_0_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.1,
+     "x": 0.0,
+     "y": 2.325,
+     "z": -3.0
+    },
+    {
+     "colour": "#ebe5d9",
+     "depth_m": 0.16,
+     "height_m": 2.8,
+     "id": "wall_north_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 2.85,
+     "x": 1.975,
+     "y": 1.4,
+     "z": -3.0
+    },
+    {
+     "colour": "#ebe5d9",
+     "depth_m": 0.16,
+     "height_m": 2.8,
+     "id": "wall_south_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.85,
+     "x": -2.975,
+     "y": 1.4,
+     "z": 3.0
+    },
+    {
+     "colour": "#ebe5d9",
+     "depth_m": 0.16,
+     "height_m": 0.85,
+     "id": "wall_south_south_win_0_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 1.1,
+     "x": -2.0,
+     "y": 0.425,
+     "z": 3.0
+    },
+    {
+     "colour": "#ebe5d9",
+     "depth_m": 0.16,
+     "height_m": 0.95,
+     "id": "wall_south_south_win_0_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.1,
+     "x": -2.0,
+     "y": 2.325,
+     "z": 3.0
+    },
+    {
+     "colour": "#ebe5d9",
+     "depth_m": 0.16,
+     "height_m": 2.8,
+     "id": "wall_south_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.85,
+     "x": -1.025,
+     "y": 1.4,
+     "z": 3.0
+    },
+    {
+     "colour": "#ebe5d9",
+     "depth_m": 0.16,
+     "height_m": 0.65,
+     "id": "wall_south_front_door_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.2,
+     "x": 0.0,
+     "y": 2.475,
+     "z": 3.0
+    },
+    {
+     "colour": "#ebe5d9",
+     "depth_m": 0.16,
+     "height_m": 2.8,
+     "id": "wall_south_pier_2",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.85,
+     "x": 1.025,
+     "y": 1.4,
+     "z": 3.0
+    },
+    {
+     "colour": "#ebe5d9",
+     "depth_m": 0.16,
+     "height_m": 0.85,
+     "id": "wall_south_south_win_1_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 1.1,
+     "x": 2.0,
+     "y": 0.425,
+     "z": 3.0
+    },
+    {
+     "colour": "#ebe5d9",
+     "depth_m": 0.16,
+     "height_m": 0.95,
+     "id": "wall_south_south_win_1_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.1,
+     "x": 2.0,
+     "y": 2.325,
+     "z": 3.0
+    },
+    {
+     "colour": "#ebe5d9",
+     "depth_m": 0.16,
+     "height_m": 2.8,
+     "id": "wall_south_pier_3",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.85,
+     "x": 2.975,
+     "y": 1.4,
+     "z": 3.0
+    },
+    {
+     "colour": "#ebe5d9",
+     "depth_m": 6.0,
+     "height_m": 2.8,
+     "id": "wall_west_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -3.4,
+     "y": 1.4,
+     "z": 0.0
+    },
+    {
+     "colour": "#ebe5d9",
+     "depth_m": 6.0,
+     "height_m": 2.8,
+     "id": "wall_east_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 3.4,
+     "y": 1.4,
+     "z": 0.0
+    },
+    {
+     "colour": "#ebe5d9",
+     "depth_m": 0.14,
+     "height_m": 2.8,
+     "id": "wall_partition_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 2.8,
+     "x": -2.0,
+     "y": 1.4,
+     "z": 0.0
+    },
+    {
+     "colour": "#ebe5d9",
+     "depth_m": 0.14,
+     "height_m": 0.65,
+     "id": "wall_partition_partition_door_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.2,
+     "x": 0.0,
+     "y": 2.475,
+     "z": 0.0
+    },
+    {
+     "colour": "#ebe5d9",
+     "depth_m": 0.14,
+     "height_m": 2.8,
+     "id": "wall_partition_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 2.8,
+     "x": 2.0,
+     "y": 1.4,
+     "z": 0.0
+    }
+   ],
+   "width_m": 6.8,
+   "world_id": "market-town",
+   "world_revision": "v1"
+  },
+  "house_42": {
+   "building_id": "house_42",
+   "building_instance_id": "urn:strata:instance:bldg-house-42",
+   "contents_known": true,
+   "depth_m": 7.6,
+   "exit_door_pos": [
+    0.0,
+    0.0,
+    3.8
+   ],
+   "floorplan": {
+    "depth_m": 7.6,
+    "exit_door_pos": [
+     0.0,
+     0.0,
+     3.8
+    ],
+    "height_m": 3.0,
+    "id": "house_42",
+    "name": "42 Market Row",
+    "rooms": [
+     {
+      "concept_id": "urn:strata:concept:hallway",
+      "depth_m": 3.8,
+      "floor_colour": "#b99e7e",
+      "id": "hallway",
+      "name": "Hallway",
+      "wall_colour": "#efe7da",
+      "width_m": 6.4,
+      "x": 0.0,
+      "z": 1.9
+     },
+     {
+      "concept_id": "urn:strata:concept:kitchen",
+      "depth_m": 3.8,
+      "floor_colour": "#d7d2c6",
+      "id": "kitchen",
+      "name": "Kitchen",
+      "wall_colour": "#e5e9e2",
+      "width_m": 6.4,
+      "x": 0.0,
+      "z": -1.9
+     }
+    ],
+    "schema_version": 1,
+    "spawn_pos": [
+     0.0,
+     1.55,
+     2.7
+    ],
+    "spawn_yaw_deg": 0.0,
+    "walls": [
+     {
+      "colour": "#efe7da",
+      "end": [
+       3.2,
+       -3.8
+      ],
+      "exterior": true,
+      "height_m": 3.0,
+      "id": "wall_north",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 1.15,
+        "id": "north_win_0",
+        "kind": "window",
+        "offset_m": 0.0,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       }
+      ],
+      "room_ids": [
+       "hallway",
+       "kitchen"
+      ],
+      "start": [
+       -3.2,
+       -3.8
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#efe7da",
+      "end": [
+       3.2,
+       3.8
+      ],
+      "exterior": true,
+      "height_m": 3.0,
+      "id": "wall_south",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 2.15,
+        "id": "front_door",
+        "kind": "door",
+        "offset_m": 0.0,
+        "sill_m": 0.0,
+        "target_room_id": null,
+        "width_m": 1.2
+       },
+       {
+        "height_m": 1.15,
+        "id": "south_win_0",
+        "kind": "window",
+        "offset_m": -1.9,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       },
+       {
+        "height_m": 1.15,
+        "id": "south_win_1",
+        "kind": "window",
+        "offset_m": 1.9,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       }
+      ],
+      "room_ids": [
+       "hallway",
+       "kitchen"
+      ],
+      "start": [
+       -3.2,
+       3.8
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#efe7da",
+      "end": [
+       -3.2,
+       3.8
+      ],
+      "exterior": true,
+      "height_m": 3.0,
+      "id": "wall_west",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 1.15,
+        "id": "west_win_0",
+        "kind": "window",
+        "offset_m": -1.9,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       },
+       {
+        "height_m": 1.15,
+        "id": "west_win_1",
+        "kind": "window",
+        "offset_m": 1.9,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       }
+      ],
+      "room_ids": [
+       "hallway",
+       "kitchen"
+      ],
+      "start": [
+       -3.2,
+       -3.8
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#efe7da",
+      "end": [
+       3.2,
+       3.8
+      ],
+      "exterior": true,
+      "height_m": 3.0,
+      "id": "wall_east",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 1.15,
+        "id": "east_win_0",
+        "kind": "window",
+        "offset_m": -1.9,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       },
+       {
+        "height_m": 1.15,
+        "id": "east_win_1",
+        "kind": "window",
+        "offset_m": 1.9,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       }
+      ],
+      "room_ids": [
+       "hallway",
+       "kitchen"
+      ],
+      "start": [
+       3.2,
+       -3.8
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#efe7da",
+      "end": [
+       3.2,
+       0.0
+      ],
+      "exterior": false,
+      "height_m": 3.0,
+      "id": "wall_partition",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 2.15,
+        "id": "partition_door",
+        "kind": "door",
+        "offset_m": 0.0,
+        "sill_m": 0.0,
+        "target_room_id": null,
+        "width_m": 1.2
+       }
+      ],
+      "room_ids": [
+       "hallway",
+       "kitchen"
+      ],
+      "start": [
+       -3.2,
+       0.0
+      ],
+      "thickness_m": 0.14
+     }
+    ],
+    "width_m": 6.4
+   },
+   "frame": {
+    "front_axis": "+Z",
+    "handedness": "right",
+    "meters_per_unit": 1.0,
+    "up_axis": "Y"
+   },
+   "furniture": [
+    {
+     "asset": null,
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#9e764e",
+     "concept_id": "urn:strata:concept:cabinet",
+     "contents_known": true,
+     "depth_m": 0.6,
+     "drawer_concept_id": "urn:strata:concept:drawer",
+     "drawer_instance_id": "urn:strata:instance:drawer-4201",
+     "height_m": 0.9,
+     "id": "cabinet_4201",
+     "instance_id": "urn:strata:instance:cabinet-4201",
+     "joint": {
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "default_openness": 0.4,
+      "joint_id": "drawer_4201_slide",
+      "kind": "prismatic",
+      "lower_limit": 0.0,
+      "upper_limit": 0.35
+     },
+     "kind": "cabinet",
+     "name": "Oak Cutlery Cabinet",
+     "room_id": "kitchen",
+     "tiers": [],
+     "trim_colour": "#ded7ca",
+     "usable_volume": {
+      "center": [
+       0.0,
+       0.24,
+       0.0
+      ],
+      "size": [
+       0.76,
+       0.16,
+       0.46
+      ]
+     },
+     "width_m": 0.9,
+     "x": 0.0,
+     "y": 0.45,
+     "z": -3.25
+    },
+    {
+     "asset": null,
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#7b8783",
+     "concept_id": "urn:strata:concept:counter",
+     "contents_known": true,
+     "depth_m": 0.6,
+     "drawer_concept_id": null,
+     "drawer_instance_id": null,
+     "height_m": 0.9,
+     "id": "counter_4201",
+     "instance_id": "urn:strata:instance:counter-4201",
+     "joint": null,
+     "kind": "counter",
+     "name": "Side Counter",
+     "room_id": "kitchen",
+     "tiers": [],
+     "trim_colour": "#f0ebe2",
+     "usable_volume": null,
+     "width_m": 2.0,
+     "x": 1.55,
+     "y": 0.45,
+     "z": -3.25
+    },
+    {
+     "asset": {
+      "etch_name": "table",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 0.75,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#a57d56",
+     "concept_id": "urn:strata:concept:table",
+     "contents_known": true,
+     "depth_m": 0.9,
+     "drawer_concept_id": null,
+     "drawer_instance_id": null,
+     "height_m": 0.76,
+     "id": "table_4201",
+     "instance_id": "urn:strata:instance:table-4201",
+     "joint": null,
+     "kind": "table",
+     "name": "Kitchen Table",
+     "room_id": "kitchen",
+     "tiers": [],
+     "trim_colour": "#755336",
+     "usable_volume": null,
+     "width_m": 1.4,
+     "x": -1.65,
+     "y": 0.38,
+     "z": -1.6
+    }
+   ],
+   "game_slug": null,
+   "height_m": 3.0,
+   "items": [
+    {
+     "asset": null,
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#c6ced6",
+     "concept_id": "urn:strata:concept:fork",
+     "instance_id": "urn:strata:instance:fork-7841",
+     "local_pos": [
+      -0.25,
+      0.22,
+      0.0
+     ],
+     "name": "Stainless Fork #1",
+     "parent_instance_id": "urn:strata:instance:drawer-4201",
+     "relation": "inside",
+     "room_id": "kitchen",
+     "shape": "fork",
+     "size": [
+      0.03,
+      0.02,
+      0.18
+     ]
+    },
+    {
+     "asset": null,
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#c6ced6",
+     "concept_id": "urn:strata:concept:fork",
+     "instance_id": "urn:strata:instance:fork-7842",
+     "local_pos": [
+      -0.15,
+      0.22,
+      0.0
+     ],
+     "name": "Stainless Fork #2",
+     "parent_instance_id": "urn:strata:instance:drawer-4201",
+     "relation": "inside",
+     "room_id": "kitchen",
+     "shape": "fork",
+     "size": [
+      0.03,
+      0.02,
+      0.18
+     ]
+    },
+    {
+     "asset": null,
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#c6ced6",
+     "concept_id": "urn:strata:concept:fork",
+     "instance_id": "urn:strata:instance:fork-7843",
+     "local_pos": [
+      -0.04999999999999999,
+      0.22,
+      0.0
+     ],
+     "name": "Stainless Fork #3",
+     "parent_instance_id": "urn:strata:instance:drawer-4201",
+     "relation": "inside",
+     "room_id": "kitchen",
+     "shape": "fork",
+     "size": [
+      0.03,
+      0.02,
+      0.18
+     ]
+    },
+    {
+     "asset": null,
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#c6ced6",
+     "concept_id": "urn:strata:concept:fork",
+     "instance_id": "urn:strata:instance:fork-7844",
+     "local_pos": [
+      0.050000000000000044,
+      0.22,
+      0.0
+     ],
+     "name": "Stainless Fork #4",
+     "parent_instance_id": "urn:strata:instance:drawer-4201",
+     "relation": "inside",
+     "room_id": "kitchen",
+     "shape": "fork",
+     "size": [
+      0.03,
+      0.02,
+      0.18
+     ]
+    },
+    {
+     "asset": null,
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#c6ced6",
+     "concept_id": "urn:strata:concept:fork",
+     "instance_id": "urn:strata:instance:fork-7845",
+     "local_pos": [
+      0.15000000000000002,
+      0.22,
+      0.0
+     ],
+     "name": "Stainless Fork #5",
+     "parent_instance_id": "urn:strata:instance:drawer-4201",
+     "relation": "inside",
+     "room_id": "kitchen",
+     "shape": "fork",
+     "size": [
+      0.03,
+      0.02,
+      0.18
+     ]
+    },
+    {
+     "asset": null,
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#c6ced6",
+     "concept_id": "urn:strata:concept:fork",
+     "instance_id": "urn:strata:instance:fork-7846",
+     "local_pos": [
+      0.25,
+      0.22,
+      0.0
+     ],
+     "name": "Stainless Fork #6",
+     "parent_instance_id": "urn:strata:instance:drawer-4201",
+     "relation": "inside",
+     "room_id": "kitchen",
+     "shape": "fork",
+     "size": [
+      0.03,
+      0.02,
+      0.18
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "cup",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": true,
+      "yaw_deg": 0.0
+     },
+     "colour": "#c46d4c",
+     "concept_id": "urn:strata:concept:mug",
+     "instance_id": "urn:strata:instance:mug-7850",
+     "local_pos": [
+      0.25,
+      0.44,
+      0.05
+     ],
+     "name": "Ceramic Mug",
+     "parent_instance_id": "urn:strata:instance:table-4201",
+     "relation": "ontop",
+     "room_id": "kitchen",
+     "shape": "mug",
+     "size": [
+      0.1,
+      0.12,
+      0.1
+     ]
+    }
+   ],
+   "name": "42 Market Row",
+   "notes": "Six stainless forks sit inside drawer-4201 (limits 0.00-0.35 m; 40% open = 0.14 m).",
+   "openings": [
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_north_north_win_0",
+     "kind": "window",
+     "opening_id": "north_win_0",
+     "wall_id": "wall_north",
+     "width_m": 1.1,
+     "x": 0.0,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": -3.8
+    },
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 2.15,
+     "id": "wall_south_front_door",
+     "kind": "door",
+     "opening_id": "front_door",
+     "wall_id": "wall_south",
+     "width_m": 1.2,
+     "x": 0.0,
+     "y": 1.075,
+     "yaw_deg": 0.0,
+     "z": 3.8
+    },
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_south_south_win_0",
+     "kind": "window",
+     "opening_id": "south_win_0",
+     "wall_id": "wall_south",
+     "width_m": 1.1,
+     "x": -1.9,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": 3.8
+    },
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_south_south_win_1",
+     "kind": "window",
+     "opening_id": "south_win_1",
+     "wall_id": "wall_south",
+     "width_m": 1.1,
+     "x": 1.9,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": 3.8
+    },
+    {
+     "depth_m": 1.1,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_west_west_win_0",
+     "kind": "window",
+     "opening_id": "west_win_0",
+     "wall_id": "wall_west",
+     "width_m": 0.16,
+     "x": -3.2,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": -1.9
+    },
+    {
+     "depth_m": 1.1,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_west_west_win_1",
+     "kind": "window",
+     "opening_id": "west_win_1",
+     "wall_id": "wall_west",
+     "width_m": 0.16,
+     "x": -3.2,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": 1.9
+    },
+    {
+     "depth_m": 1.1,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_east_east_win_0",
+     "kind": "window",
+     "opening_id": "east_win_0",
+     "wall_id": "wall_east",
+     "width_m": 0.16,
+     "x": 3.2,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": -1.9
+    },
+    {
+     "depth_m": 1.1,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_east_east_win_1",
+     "kind": "window",
+     "opening_id": "east_win_1",
+     "wall_id": "wall_east",
+     "width_m": 0.16,
+     "x": 3.2,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": 1.9
+    },
+    {
+     "depth_m": 0.14,
+     "exterior": false,
+     "height_m": 2.15,
+     "id": "wall_partition_partition_door",
+     "kind": "door",
+     "opening_id": "partition_door",
+     "wall_id": "wall_partition",
+     "width_m": 1.2,
+     "x": 0.0,
+     "y": 1.075,
+     "yaw_deg": 0.0,
+     "z": 0.0
+    }
+   ],
+   "portals": [
+    {
+     "height_m": 2.15,
+     "id": "portal_wall_south_front_door",
+     "kind": "exterior_door",
+     "local_pos": [
+      0.0,
+      0.0,
+      3.8
+     ],
+     "normal": [
+      -0.0,
+      0.0,
+      1.0
+     ],
+     "opening_id": "front_door",
+     "room_ids": [
+      "hallway",
+      "kitchen"
+     ],
+     "wall_id": "wall_south",
+     "width_m": 1.2
+    },
+    {
+     "height_m": 2.15,
+     "id": "portal_wall_partition_partition_door",
+     "kind": "interior_door",
+     "local_pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "normal": [
+      -0.0,
+      0.0,
+      1.0
+     ],
+     "opening_id": "partition_door",
+     "room_ids": [
+      "hallway",
+      "kitchen"
+     ],
+     "wall_id": "wall_partition",
+     "width_m": 1.2
+    }
+   ],
+   "rooms": [
+    {
+     "concept_id": "urn:strata:concept:hallway",
+     "depth_m": 3.8,
+     "floor_colour": "#b99e7e",
+     "id": "hallway",
+     "name": "Hallway",
+     "wall_colour": "#efe7da",
+     "width_m": 6.4,
+     "x": 0.0,
+     "z": 1.9
+    },
+    {
+     "concept_id": "urn:strata:concept:kitchen",
+     "depth_m": 3.8,
+     "floor_colour": "#d7d2c6",
+     "id": "kitchen",
+     "name": "Kitchen",
+     "wall_colour": "#e5e9e2",
+     "width_m": 6.4,
+     "x": 0.0,
+     "z": -1.9
+    }
+   ],
+   "spawn_pos": [
+    0.0,
+    1.55,
+    2.7
+   ],
+   "spawn_yaw_deg": 0.0,
+   "walls": [
+    {
+     "colour": "#efe7da",
+     "depth_m": 0.16,
+     "height_m": 3.0,
+     "id": "wall_north_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 2.65,
+     "x": -1.875,
+     "y": 1.5,
+     "z": -3.8
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 0.16,
+     "height_m": 0.95,
+     "id": "wall_north_north_win_0_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 1.1,
+     "x": 0.0,
+     "y": 0.475,
+     "z": -3.8
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 0.16,
+     "height_m": 0.9,
+     "id": "wall_north_north_win_0_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.1,
+     "x": 0.0,
+     "y": 2.55,
+     "z": -3.8
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 0.16,
+     "height_m": 3.0,
+     "id": "wall_north_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 2.65,
+     "x": 1.875,
+     "y": 1.5,
+     "z": -3.8
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 0.16,
+     "height_m": 3.0,
+     "id": "wall_south_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.75,
+     "x": -2.825,
+     "y": 1.5,
+     "z": 3.8
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 0.16,
+     "height_m": 0.95,
+     "id": "wall_south_south_win_0_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 1.1,
+     "x": -1.9,
+     "y": 0.475,
+     "z": 3.8
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 0.16,
+     "height_m": 0.9,
+     "id": "wall_south_south_win_0_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.1,
+     "x": -1.9,
+     "y": 2.55,
+     "z": 3.8
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 0.16,
+     "height_m": 3.0,
+     "id": "wall_south_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.75,
+     "x": -0.975,
+     "y": 1.5,
+     "z": 3.8
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 0.16,
+     "height_m": 0.85,
+     "id": "wall_south_front_door_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.2,
+     "x": 0.0,
+     "y": 2.575,
+     "z": 3.8
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 0.16,
+     "height_m": 3.0,
+     "id": "wall_south_pier_2",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.75,
+     "x": 0.975,
+     "y": 1.5,
+     "z": 3.8
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 0.16,
+     "height_m": 0.95,
+     "id": "wall_south_south_win_1_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 1.1,
+     "x": 1.9,
+     "y": 0.475,
+     "z": 3.8
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 0.16,
+     "height_m": 0.9,
+     "id": "wall_south_south_win_1_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.1,
+     "x": 1.9,
+     "y": 2.55,
+     "z": 3.8
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 0.16,
+     "height_m": 3.0,
+     "id": "wall_south_pier_3",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.75,
+     "x": 2.825,
+     "y": 1.5,
+     "z": 3.8
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 1.35,
+     "height_m": 3.0,
+     "id": "wall_west_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -3.2,
+     "y": 1.5,
+     "z": -3.125
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 1.1,
+     "height_m": 0.95,
+     "id": "wall_west_west_win_0_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 0.16,
+     "x": -3.2,
+     "y": 0.475,
+     "z": -1.9
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 1.1,
+     "height_m": 0.9,
+     "id": "wall_west_west_win_0_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -3.2,
+     "y": 2.55,
+     "z": -1.9
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 2.7,
+     "height_m": 3.0,
+     "id": "wall_west_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -3.2,
+     "y": 1.5,
+     "z": 0.0
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 1.1,
+     "height_m": 0.95,
+     "id": "wall_west_west_win_1_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 0.16,
+     "x": -3.2,
+     "y": 0.475,
+     "z": 1.9
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 1.1,
+     "height_m": 0.9,
+     "id": "wall_west_west_win_1_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -3.2,
+     "y": 2.55,
+     "z": 1.9
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 1.35,
+     "height_m": 3.0,
+     "id": "wall_west_pier_2",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -3.2,
+     "y": 1.5,
+     "z": 3.125
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 1.35,
+     "height_m": 3.0,
+     "id": "wall_east_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 3.2,
+     "y": 1.5,
+     "z": -3.125
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 1.1,
+     "height_m": 0.95,
+     "id": "wall_east_east_win_0_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 0.16,
+     "x": 3.2,
+     "y": 0.475,
+     "z": -1.9
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 1.1,
+     "height_m": 0.9,
+     "id": "wall_east_east_win_0_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 3.2,
+     "y": 2.55,
+     "z": -1.9
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 2.7,
+     "height_m": 3.0,
+     "id": "wall_east_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 3.2,
+     "y": 1.5,
+     "z": 0.0
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 1.1,
+     "height_m": 0.95,
+     "id": "wall_east_east_win_1_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 0.16,
+     "x": 3.2,
+     "y": 0.475,
+     "z": 1.9
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 1.1,
+     "height_m": 0.9,
+     "id": "wall_east_east_win_1_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 3.2,
+     "y": 2.55,
+     "z": 1.9
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 1.35,
+     "height_m": 3.0,
+     "id": "wall_east_pier_2",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 3.2,
+     "y": 1.5,
+     "z": 3.125
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 0.14,
+     "height_m": 3.0,
+     "id": "wall_partition_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 2.6,
+     "x": -1.9,
+     "y": 1.5,
+     "z": 0.0
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 0.14,
+     "height_m": 0.85,
+     "id": "wall_partition_partition_door_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.2,
+     "x": 0.0,
+     "y": 2.575,
+     "z": 0.0
+    },
+    {
+     "colour": "#efe7da",
+     "depth_m": 0.14,
+     "height_m": 3.0,
+     "id": "wall_partition_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 2.6,
+     "x": 1.9,
+     "y": 1.5,
+     "z": 0.0
+    }
+   ],
+   "width_m": 6.4,
+   "world_id": "market-town",
+   "world_revision": "v1"
+  },
+  "house_43": {
+   "building_id": "house_43",
+   "building_instance_id": "urn:strata:instance:bldg-house-43",
+   "contents_known": true,
+   "depth_m": 7.6,
+   "exit_door_pos": [
+    0.0,
+    0.0,
+    3.8
+   ],
+   "floorplan": {
+    "depth_m": 7.6,
+    "exit_door_pos": [
+     0.0,
+     0.0,
+     3.8
+    ],
+    "height_m": 3.0,
+    "id": "house_43",
+    "name": "43 Market Row",
+    "rooms": [
+     {
+      "concept_id": "urn:strata:concept:hallway",
+      "depth_m": 3.8,
+      "floor_colour": "#b7a489",
+      "id": "hallway",
+      "name": "Hallway",
+      "wall_colour": "#eef0e8",
+      "width_m": 6.4,
+      "x": 0.0,
+      "z": 1.9
+     },
+     {
+      "concept_id": "urn:strata:concept:kitchen",
+      "depth_m": 3.8,
+      "floor_colour": "#cfd5cc",
+      "id": "kitchen",
+      "name": "Kitchen",
+      "wall_colour": "#e5eae2",
+      "width_m": 6.4,
+      "x": 0.0,
+      "z": -1.9
+     }
+    ],
+    "schema_version": 1,
+    "spawn_pos": [
+     0.0,
+     1.55,
+     2.7
+    ],
+    "spawn_yaw_deg": 0.0,
+    "walls": [
+     {
+      "colour": "#eef0e8",
+      "end": [
+       3.2,
+       -3.8
+      ],
+      "exterior": true,
+      "height_m": 3.0,
+      "id": "wall_north",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 1.15,
+        "id": "north_win_0",
+        "kind": "window",
+        "offset_m": 0.0,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       }
+      ],
+      "room_ids": [
+       "hallway",
+       "kitchen"
+      ],
+      "start": [
+       -3.2,
+       -3.8
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#eef0e8",
+      "end": [
+       3.2,
+       3.8
+      ],
+      "exterior": true,
+      "height_m": 3.0,
+      "id": "wall_south",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 2.15,
+        "id": "front_door",
+        "kind": "door",
+        "offset_m": 0.0,
+        "sill_m": 0.0,
+        "target_room_id": null,
+        "width_m": 1.2
+       },
+       {
+        "height_m": 1.15,
+        "id": "south_win_0",
+        "kind": "window",
+        "offset_m": -1.9,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       },
+       {
+        "height_m": 1.15,
+        "id": "south_win_1",
+        "kind": "window",
+        "offset_m": 1.9,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       }
+      ],
+      "room_ids": [
+       "hallway",
+       "kitchen"
+      ],
+      "start": [
+       -3.2,
+       3.8
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#eef0e8",
+      "end": [
+       -3.2,
+       3.8
+      ],
+      "exterior": true,
+      "height_m": 3.0,
+      "id": "wall_west",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 1.15,
+        "id": "west_win_0",
+        "kind": "window",
+        "offset_m": -1.9,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       },
+       {
+        "height_m": 1.15,
+        "id": "west_win_1",
+        "kind": "window",
+        "offset_m": 1.9,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       }
+      ],
+      "room_ids": [
+       "hallway",
+       "kitchen"
+      ],
+      "start": [
+       -3.2,
+       -3.8
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#eef0e8",
+      "end": [
+       3.2,
+       3.8
+      ],
+      "exterior": true,
+      "height_m": 3.0,
+      "id": "wall_east",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 1.15,
+        "id": "east_win_0",
+        "kind": "window",
+        "offset_m": -1.9,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       },
+       {
+        "height_m": 1.15,
+        "id": "east_win_1",
+        "kind": "window",
+        "offset_m": 1.9,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       }
+      ],
+      "room_ids": [
+       "hallway",
+       "kitchen"
+      ],
+      "start": [
+       3.2,
+       -3.8
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#eef0e8",
+      "end": [
+       3.2,
+       0.0
+      ],
+      "exterior": false,
+      "height_m": 3.0,
+      "id": "wall_partition",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 2.15,
+        "id": "partition_door",
+        "kind": "door",
+        "offset_m": 0.0,
+        "sill_m": 0.0,
+        "target_room_id": null,
+        "width_m": 1.2
+       }
+      ],
+      "room_ids": [
+       "hallway",
+       "kitchen"
+      ],
+      "start": [
+       -3.2,
+       0.0
+      ],
+      "thickness_m": 0.14
+     }
+    ],
+    "width_m": 6.4
+   },
+   "frame": {
+    "front_axis": "+Z",
+    "handedness": "right",
+    "meters_per_unit": 1.0,
+    "up_axis": "Y"
+   },
+   "furniture": [
+    {
+     "asset": null,
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#5d7868",
+     "concept_id": "urn:strata:concept:cabinet",
+     "contents_known": true,
+     "depth_m": 0.56,
+     "drawer_concept_id": "urn:strata:concept:drawer",
+     "drawer_instance_id": "urn:strata:instance:drawer-4301",
+     "height_m": 0.9,
+     "id": "cabinet_4301",
+     "instance_id": "urn:strata:instance:cabinet-4301",
+     "joint": {
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "default_openness": 0.0,
+      "joint_id": "drawer_4301_slide",
+      "kind": "prismatic",
+      "lower_limit": 0.0,
+      "upper_limit": 0.28
+     },
+     "kind": "cabinet",
+     "name": "Painted Cutlery Cabinet",
+     "room_id": "kitchen",
+     "tiers": [],
+     "trim_colour": "#ebe7dc",
+     "usable_volume": {
+      "center": [
+       0.0,
+       0.24,
+       0.0
+      ],
+      "size": [
+       0.66,
+       0.16,
+       0.42
+      ]
+     },
+     "width_m": 0.8,
+     "x": 0.0,
+     "y": 0.45,
+     "z": -3.25
+    }
+   ],
+   "game_slug": null,
+   "height_m": 3.0,
+   "items": [],
+   "name": "43 Market Row",
+   "notes": "Known empty drawer (0 items, shorter 0.28 m rail) ready as the Milestone 1 fork-move destination.",
+   "openings": [
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_north_north_win_0",
+     "kind": "window",
+     "opening_id": "north_win_0",
+     "wall_id": "wall_north",
+     "width_m": 1.1,
+     "x": 0.0,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": -3.8
+    },
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 2.15,
+     "id": "wall_south_front_door",
+     "kind": "door",
+     "opening_id": "front_door",
+     "wall_id": "wall_south",
+     "width_m": 1.2,
+     "x": 0.0,
+     "y": 1.075,
+     "yaw_deg": 0.0,
+     "z": 3.8
+    },
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_south_south_win_0",
+     "kind": "window",
+     "opening_id": "south_win_0",
+     "wall_id": "wall_south",
+     "width_m": 1.1,
+     "x": -1.9,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": 3.8
+    },
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_south_south_win_1",
+     "kind": "window",
+     "opening_id": "south_win_1",
+     "wall_id": "wall_south",
+     "width_m": 1.1,
+     "x": 1.9,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": 3.8
+    },
+    {
+     "depth_m": 1.1,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_west_west_win_0",
+     "kind": "window",
+     "opening_id": "west_win_0",
+     "wall_id": "wall_west",
+     "width_m": 0.16,
+     "x": -3.2,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": -1.9
+    },
+    {
+     "depth_m": 1.1,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_west_west_win_1",
+     "kind": "window",
+     "opening_id": "west_win_1",
+     "wall_id": "wall_west",
+     "width_m": 0.16,
+     "x": -3.2,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": 1.9
+    },
+    {
+     "depth_m": 1.1,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_east_east_win_0",
+     "kind": "window",
+     "opening_id": "east_win_0",
+     "wall_id": "wall_east",
+     "width_m": 0.16,
+     "x": 3.2,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": -1.9
+    },
+    {
+     "depth_m": 1.1,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_east_east_win_1",
+     "kind": "window",
+     "opening_id": "east_win_1",
+     "wall_id": "wall_east",
+     "width_m": 0.16,
+     "x": 3.2,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": 1.9
+    },
+    {
+     "depth_m": 0.14,
+     "exterior": false,
+     "height_m": 2.15,
+     "id": "wall_partition_partition_door",
+     "kind": "door",
+     "opening_id": "partition_door",
+     "wall_id": "wall_partition",
+     "width_m": 1.2,
+     "x": 0.0,
+     "y": 1.075,
+     "yaw_deg": 0.0,
+     "z": 0.0
+    }
+   ],
+   "portals": [
+    {
+     "height_m": 2.15,
+     "id": "portal_wall_south_front_door",
+     "kind": "exterior_door",
+     "local_pos": [
+      0.0,
+      0.0,
+      3.8
+     ],
+     "normal": [
+      -0.0,
+      0.0,
+      1.0
+     ],
+     "opening_id": "front_door",
+     "room_ids": [
+      "hallway",
+      "kitchen"
+     ],
+     "wall_id": "wall_south",
+     "width_m": 1.2
+    },
+    {
+     "height_m": 2.15,
+     "id": "portal_wall_partition_partition_door",
+     "kind": "interior_door",
+     "local_pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "normal": [
+      -0.0,
+      0.0,
+      1.0
+     ],
+     "opening_id": "partition_door",
+     "room_ids": [
+      "hallway",
+      "kitchen"
+     ],
+     "wall_id": "wall_partition",
+     "width_m": 1.2
+    }
+   ],
+   "rooms": [
+    {
+     "concept_id": "urn:strata:concept:hallway",
+     "depth_m": 3.8,
+     "floor_colour": "#b7a489",
+     "id": "hallway",
+     "name": "Hallway",
+     "wall_colour": "#eef0e8",
+     "width_m": 6.4,
+     "x": 0.0,
+     "z": 1.9
+    },
+    {
+     "concept_id": "urn:strata:concept:kitchen",
+     "depth_m": 3.8,
+     "floor_colour": "#cfd5cc",
+     "id": "kitchen",
+     "name": "Kitchen",
+     "wall_colour": "#e5eae2",
+     "width_m": 6.4,
+     "x": 0.0,
+     "z": -1.9
+    }
+   ],
+   "spawn_pos": [
+    0.0,
+    1.55,
+    2.7
+   ],
+   "spawn_yaw_deg": 0.0,
+   "walls": [
+    {
+     "colour": "#eef0e8",
+     "depth_m": 0.16,
+     "height_m": 3.0,
+     "id": "wall_north_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 2.65,
+     "x": -1.875,
+     "y": 1.5,
+     "z": -3.8
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 0.16,
+     "height_m": 0.95,
+     "id": "wall_north_north_win_0_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 1.1,
+     "x": 0.0,
+     "y": 0.475,
+     "z": -3.8
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 0.16,
+     "height_m": 0.9,
+     "id": "wall_north_north_win_0_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.1,
+     "x": 0.0,
+     "y": 2.55,
+     "z": -3.8
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 0.16,
+     "height_m": 3.0,
+     "id": "wall_north_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 2.65,
+     "x": 1.875,
+     "y": 1.5,
+     "z": -3.8
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 0.16,
+     "height_m": 3.0,
+     "id": "wall_south_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.75,
+     "x": -2.825,
+     "y": 1.5,
+     "z": 3.8
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 0.16,
+     "height_m": 0.95,
+     "id": "wall_south_south_win_0_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 1.1,
+     "x": -1.9,
+     "y": 0.475,
+     "z": 3.8
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 0.16,
+     "height_m": 0.9,
+     "id": "wall_south_south_win_0_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.1,
+     "x": -1.9,
+     "y": 2.55,
+     "z": 3.8
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 0.16,
+     "height_m": 3.0,
+     "id": "wall_south_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.75,
+     "x": -0.975,
+     "y": 1.5,
+     "z": 3.8
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 0.16,
+     "height_m": 0.85,
+     "id": "wall_south_front_door_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.2,
+     "x": 0.0,
+     "y": 2.575,
+     "z": 3.8
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 0.16,
+     "height_m": 3.0,
+     "id": "wall_south_pier_2",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.75,
+     "x": 0.975,
+     "y": 1.5,
+     "z": 3.8
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 0.16,
+     "height_m": 0.95,
+     "id": "wall_south_south_win_1_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 1.1,
+     "x": 1.9,
+     "y": 0.475,
+     "z": 3.8
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 0.16,
+     "height_m": 0.9,
+     "id": "wall_south_south_win_1_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.1,
+     "x": 1.9,
+     "y": 2.55,
+     "z": 3.8
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 0.16,
+     "height_m": 3.0,
+     "id": "wall_south_pier_3",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.75,
+     "x": 2.825,
+     "y": 1.5,
+     "z": 3.8
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 1.35,
+     "height_m": 3.0,
+     "id": "wall_west_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -3.2,
+     "y": 1.5,
+     "z": -3.125
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 1.1,
+     "height_m": 0.95,
+     "id": "wall_west_west_win_0_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 0.16,
+     "x": -3.2,
+     "y": 0.475,
+     "z": -1.9
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 1.1,
+     "height_m": 0.9,
+     "id": "wall_west_west_win_0_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -3.2,
+     "y": 2.55,
+     "z": -1.9
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 2.7,
+     "height_m": 3.0,
+     "id": "wall_west_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -3.2,
+     "y": 1.5,
+     "z": 0.0
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 1.1,
+     "height_m": 0.95,
+     "id": "wall_west_west_win_1_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 0.16,
+     "x": -3.2,
+     "y": 0.475,
+     "z": 1.9
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 1.1,
+     "height_m": 0.9,
+     "id": "wall_west_west_win_1_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -3.2,
+     "y": 2.55,
+     "z": 1.9
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 1.35,
+     "height_m": 3.0,
+     "id": "wall_west_pier_2",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -3.2,
+     "y": 1.5,
+     "z": 3.125
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 1.35,
+     "height_m": 3.0,
+     "id": "wall_east_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 3.2,
+     "y": 1.5,
+     "z": -3.125
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 1.1,
+     "height_m": 0.95,
+     "id": "wall_east_east_win_0_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 0.16,
+     "x": 3.2,
+     "y": 0.475,
+     "z": -1.9
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 1.1,
+     "height_m": 0.9,
+     "id": "wall_east_east_win_0_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 3.2,
+     "y": 2.55,
+     "z": -1.9
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 2.7,
+     "height_m": 3.0,
+     "id": "wall_east_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 3.2,
+     "y": 1.5,
+     "z": 0.0
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 1.1,
+     "height_m": 0.95,
+     "id": "wall_east_east_win_1_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 0.16,
+     "x": 3.2,
+     "y": 0.475,
+     "z": 1.9
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 1.1,
+     "height_m": 0.9,
+     "id": "wall_east_east_win_1_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 3.2,
+     "y": 2.55,
+     "z": 1.9
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 1.35,
+     "height_m": 3.0,
+     "id": "wall_east_pier_2",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 3.2,
+     "y": 1.5,
+     "z": 3.125
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 0.14,
+     "height_m": 3.0,
+     "id": "wall_partition_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 2.6,
+     "x": -1.9,
+     "y": 1.5,
+     "z": 0.0
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 0.14,
+     "height_m": 0.85,
+     "id": "wall_partition_partition_door_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.2,
+     "x": 0.0,
+     "y": 2.575,
+     "z": 0.0
+    },
+    {
+     "colour": "#eef0e8",
+     "depth_m": 0.14,
+     "height_m": 3.0,
+     "id": "wall_partition_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 2.6,
+     "x": 1.9,
+     "y": 1.5,
+     "z": 0.0
+    }
+   ],
+   "width_m": 6.4,
+   "world_id": "market-town",
+   "world_revision": "v1"
+  },
+  "potion_shop": {
+   "building_id": "potion_shop",
+   "building_instance_id": "urn:strata:instance:bldg-potion-shop",
+   "contents_known": true,
+   "depth_m": 6.0,
+   "exit_door_pos": [
+    0.0,
+    0.0,
+    3.0
+   ],
+   "floorplan": {
+    "depth_m": 6.0,
+    "exit_door_pos": [
+     0.0,
+     0.0,
+     3.0
+    ],
+    "height_m": 3.32,
+    "id": "potion_shop",
+    "name": "Bramble's Potion Shop",
+    "rooms": [
+     {
+      "concept_id": "urn:strata:concept:shop",
+      "depth_m": 6.0,
+      "floor_colour": "#4a2d19",
+      "id": "shop_floor",
+      "name": "Shop Floor",
+      "wall_colour": "#3d2415",
+      "width_m": 7.4,
+      "x": 0.0,
+      "z": 0.0
+     }
+    ],
+    "schema_version": 1,
+    "spawn_pos": [
+     0.0,
+     1.55,
+     2.0
+    ],
+    "spawn_yaw_deg": 0.0,
+    "walls": [
+     {
+      "colour": "#3d2415",
+      "end": [
+       3.7,
+       -3.0
+      ],
+      "exterior": true,
+      "height_m": 3.32,
+      "id": "wall_north",
+      "material": null,
+      "openings": [],
+      "room_ids": [
+       "shop_floor"
+      ],
+      "start": [
+       -3.7,
+       -3.0
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#3d2415",
+      "end": [
+       3.7,
+       3.0
+      ],
+      "exterior": true,
+      "height_m": 3.32,
+      "id": "wall_south",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 2.15,
+        "id": "front_door",
+        "kind": "door",
+        "offset_m": 0.0,
+        "sill_m": 0.0,
+        "target_room_id": null,
+        "width_m": 1.2
+       },
+       {
+        "height_m": 1.15,
+        "id": "south_win_0",
+        "kind": "window",
+        "offset_m": -2.1,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       },
+       {
+        "height_m": 1.15,
+        "id": "south_win_1",
+        "kind": "window",
+        "offset_m": 2.1,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       }
+      ],
+      "room_ids": [
+       "shop_floor"
+      ],
+      "start": [
+       -3.7,
+       3.0
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#3d2415",
+      "end": [
+       -3.7,
+       3.0
+      ],
+      "exterior": true,
+      "height_m": 3.32,
+      "id": "wall_west",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 1.15,
+        "id": "west_win_0",
+        "kind": "window",
+        "offset_m": 0.0,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       }
+      ],
+      "room_ids": [
+       "shop_floor"
+      ],
+      "start": [
+       -3.7,
+       -3.0
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#3d2415",
+      "end": [
+       3.7,
+       3.0
+      ],
+      "exterior": true,
+      "height_m": 3.32,
+      "id": "wall_east",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 1.15,
+        "id": "east_win_0",
+        "kind": "window",
+        "offset_m": 0.0,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       }
+      ],
+      "room_ids": [
+       "shop_floor"
+      ],
+      "start": [
+       3.7,
+       -3.0
+      ],
+      "thickness_m": 0.16
+     }
+    ],
+    "width_m": 7.4
+   },
+   "frame": {
+    "front_axis": "+Z",
+    "handedness": "right",
+    "meters_per_unit": 1.0,
+    "up_axis": "Y"
+   },
+   "furniture": [
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "counter"
+     },
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#4d2a14",
+     "concept_id": "urn:strata:concept:counter",
+     "contents_known": true,
+     "depth_m": 0.9,
+     "drawer_concept_id": null,
+     "drawer_instance_id": null,
+     "height_m": 0.96,
+     "id": "potion_counter",
+     "instance_id": "urn:strata:instance:counter-potion-1",
+     "joint": null,
+     "kind": "counter",
+     "name": "Potion Counter",
+     "room_id": "shop_floor",
+     "tiers": [],
+     "trim_colour": "#9a82b5",
+     "usable_volume": null,
+     "width_m": 3.6,
+     "x": 1.55,
+     "y": 0.48,
+     "z": 0.0
+    },
+    {
+     "asset": null,
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#24120a",
+     "concept_id": "urn:strata:concept:shelf",
+     "contents_known": true,
+     "depth_m": 0.42,
+     "drawer_concept_id": null,
+     "drawer_instance_id": null,
+     "height_m": 2.85,
+     "id": "potion_shelves",
+     "instance_id": "urn:strata:instance:shelf-potion-1",
+     "joint": null,
+     "kind": "shelf",
+     "name": "Apothecary Shelves",
+     "room_id": "shop_floor",
+     "tiers": [
+      1.3,
+      2.02,
+      2.74
+     ],
+     "trim_colour": "#d7b97c",
+     "usable_volume": null,
+     "width_m": 3.9,
+     "x": 1.35,
+     "y": 1.43,
+     "z": -2.2
+    }
+   ],
+   "game_slug": "potion-shop",
+   "height_m": 3.32,
+   "items": [
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "bottle-round"
+     },
+     "asset_hint": {
+      "colour": "#f9ad50",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#f9ad50",
+     "concept_id": "urn:strata:concept:bottle",
+     "instance_id": "urn:strata:instance:potion-9001",
+     "local_pos": [
+      -1.575,
+      0.15,
+      0.03
+     ],
+     "name": "Potion Bottle #1",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "bottle",
+     "size": [
+      0.31,
+      0.45,
+      0.31
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "bottle-flask"
+     },
+     "asset_hint": {
+      "colour": "#ad7ce7",
+      "material": "",
+      "model_scale": 0.8,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#ad7ce7",
+     "concept_id": "urn:strata:concept:bottle",
+     "instance_id": "urn:strata:instance:potion-9002",
+     "local_pos": [
+      -1.178,
+      0.15,
+      0.03
+     ],
+     "name": "Potion Bottle #2",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "bottle",
+     "size": [
+      0.38,
+      0.45,
+      0.38
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "book-plain"
+     },
+     "asset_hint": {
+      "colour": "#b77f38",
+      "material": "leather material",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#b77f38",
+     "concept_id": "urn:strata:concept:book",
+     "instance_id": "urn:strata:instance:book-9001",
+     "local_pos": [
+      -0.733,
+      0.115,
+      0.03
+     ],
+     "name": "Spellbook #1",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "box",
+     "size": [
+      0.086,
+      0.38,
+      0.28
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "book-fat"
+     },
+     "asset_hint": {
+      "colour": "#7e59aa",
+      "material": "cardboard material",
+      "model_scale": 0.8,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#7e59aa",
+     "concept_id": "urn:strata:concept:book",
+     "instance_id": "urn:strata:instance:book-9002",
+     "local_pos": [
+      -0.622,
+      0.075,
+      0.03
+     ],
+     "name": "Spellbook #2",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "box",
+     "size": [
+      0.14,
+      0.3,
+      0.26
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "book-plain"
+     },
+     "asset_hint": {
+      "colour": "#ae5975",
+      "material": "leather material",
+      "model_scale": 1.15,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#ae5975",
+     "concept_id": "urn:strata:concept:book",
+     "instance_id": "urn:strata:instance:book-9003",
+     "local_pos": [
+      -0.505,
+      0.115,
+      0.03
+     ],
+     "name": "Spellbook #3",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "box",
+     "size": [
+      0.086,
+      0.38,
+      0.28
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "book-fat"
+     },
+     "asset_hint": {
+      "colour": "#509769",
+      "material": "cardboard material",
+      "model_scale": 0.9,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#509769",
+     "concept_id": "urn:strata:concept:book",
+     "instance_id": "urn:strata:instance:book-9004",
+     "local_pos": [
+      -0.38,
+      0.075,
+      0.03
+     ],
+     "name": "Spellbook #4",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "box",
+     "size": [
+      0.14,
+      0.3,
+      0.26
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "bottle-gourd"
+     },
+     "asset_hint": {
+      "colour": "#ee7ca2",
+      "material": "porcelain",
+      "model_scale": 1.15,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#ee7ca2",
+     "concept_id": "urn:strata:concept:bottle",
+     "instance_id": "urn:strata:instance:potion-9003",
+     "local_pos": [
+      0.004,
+      0.175,
+      0.03
+     ],
+     "name": "Potion Bottle #3",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "bottle",
+     "size": [
+      0.26,
+      0.5,
+      0.26
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "cactus"
+     },
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "",
+     "concept_id": "urn:strata:concept:plant",
+     "instance_id": "urn:strata:instance:cactus-9001",
+     "local_pos": [
+      0.544,
+      0.175,
+      0.03
+     ],
+     "name": "Potted Cactus #1",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "box",
+     "size": [
+      0.27,
+      0.5,
+      0.27
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "cactus"
+     },
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "",
+     "concept_id": "urn:strata:concept:plant",
+     "instance_id": "urn:strata:instance:cactus-9002",
+     "local_pos": [
+      -1.59,
+      0.895,
+      0.03
+     ],
+     "name": "Potted Cactus #2",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "box",
+     "size": [
+      0.27,
+      0.5,
+      0.27
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "bottle-flask"
+     },
+     "asset_hint": {
+      "colour": "#ad7ce7",
+      "material": "",
+      "model_scale": 0.8,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#ad7ce7",
+     "concept_id": "urn:strata:concept:bottle",
+     "instance_id": "urn:strata:instance:potion-9004",
+     "local_pos": [
+      -1.058,
+      0.87,
+      0.03
+     ],
+     "name": "Potion Bottle #4",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "bottle",
+     "size": [
+      0.38,
+      0.45,
+      0.38
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "book-thin"
+     },
+     "asset_hint": {
+      "colour": "#ae5975",
+      "material": "cardboard material",
+      "model_scale": 1.15,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#ae5975",
+     "concept_id": "urn:strata:concept:book",
+     "instance_id": "urn:strata:instance:book-9005",
+     "local_pos": [
+      -0.627,
+      0.865,
+      0.03
+     ],
+     "name": "Spellbook #5",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "box",
+     "size": [
+      0.05,
+      0.44,
+      0.26
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "book-small"
+     },
+     "asset_hint": {
+      "colour": "#509769",
+      "material": "leather material",
+      "model_scale": 0.9,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#509769",
+     "concept_id": "urn:strata:concept:book",
+     "instance_id": "urn:strata:instance:book-9006",
+     "local_pos": [
+      -0.557,
+      0.775,
+      0.03
+     ],
+     "name": "Spellbook #6",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "box",
+     "size": [
+      0.066,
+      0.26,
+      0.21
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "book-thin"
+     },
+     "asset_hint": {
+      "colour": "#457eae",
+      "material": "cardboard material",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#457eae",
+     "concept_id": "urn:strata:concept:book",
+     "instance_id": "urn:strata:instance:book-9007",
+     "local_pos": [
+      -0.49,
+      0.865,
+      0.03
+     ],
+     "name": "Spellbook #7",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "box",
+     "size": [
+      0.05,
+      0.44,
+      0.26
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "bottle-gourd"
+     },
+     "asset_hint": {
+      "colour": "#ee7ca2",
+      "material": "silver metal",
+      "model_scale": 1.15,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#ee7ca2",
+     "concept_id": "urn:strata:concept:bottle",
+     "instance_id": "urn:strata:instance:potion-9005",
+     "local_pos": [
+      -0.144,
+      0.895,
+      0.03
+     ],
+     "name": "Potion Bottle #5",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "bottle",
+     "size": [
+      0.26,
+      0.5,
+      0.26
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "bottle-tall"
+     },
+     "asset_hint": {
+      "colour": "#6fcf90",
+      "material": "",
+      "model_scale": 0.9,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#6fcf90",
+     "concept_id": "urn:strata:concept:bottle",
+     "instance_id": "urn:strata:instance:potion-9006",
+     "local_pos": [
+      0.177,
+      0.945,
+      0.03
+     ],
+     "name": "Potion Bottle #6",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "bottle",
+     "size": [
+      0.18,
+      0.6,
+      0.18
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "bottle-gourd"
+     },
+     "asset_hint": {
+      "colour": "#ee7ca2",
+      "material": "copper",
+      "model_scale": 1.15,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#ee7ca2",
+     "concept_id": "urn:strata:concept:bottle",
+     "instance_id": "urn:strata:instance:potion-9007",
+     "local_pos": [
+      -1.581,
+      1.615,
+      0.03
+     ],
+     "name": "Potion Bottle #7",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "bottle",
+     "size": [
+      0.26,
+      0.5,
+      0.26
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "book-plain"
+     },
+     "asset_hint": {
+      "colour": "#509769",
+      "material": "cardboard material",
+      "model_scale": 0.9,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#509769",
+     "concept_id": "urn:strata:concept:book",
+     "instance_id": "urn:strata:instance:book-9008",
+     "local_pos": [
+      -1.302,
+      1.555,
+      0.03
+     ],
+     "name": "Spellbook #8",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "box",
+     "size": [
+      0.086,
+      0.38,
+      0.28
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "book-fat"
+     },
+     "asset_hint": {
+      "colour": "#457eae",
+      "material": "leather material",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#457eae",
+     "concept_id": "urn:strata:concept:book",
+     "instance_id": "urn:strata:instance:book-9009",
+     "local_pos": [
+      -1.182,
+      1.515,
+      0.03
+     ],
+     "name": "Spellbook #9",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "box",
+     "size": [
+      0.14,
+      0.3,
+      0.26
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "book-plain"
+     },
+     "asset_hint": {
+      "colour": "#b77f38",
+      "material": "cardboard material",
+      "model_scale": 0.8,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#b77f38",
+     "concept_id": "urn:strata:concept:book",
+     "instance_id": "urn:strata:instance:book-9010",
+     "local_pos": [
+      -1.065,
+      1.555,
+      0.03
+     ],
+     "name": "Spellbook #10",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "box",
+     "size": [
+      0.086,
+      0.38,
+      0.28
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "bottle-tall"
+     },
+     "asset_hint": {
+      "colour": "#6fcf90",
+      "material": "",
+      "model_scale": 0.9,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#6fcf90",
+     "concept_id": "urn:strata:concept:bottle",
+     "instance_id": "urn:strata:instance:potion-9008",
+     "local_pos": [
+      -0.938,
+      1.665,
+      0.03
+     ],
+     "name": "Potion Bottle #8",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "bottle",
+     "size": [
+      0.18,
+      0.6,
+      0.18
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "cactus"
+     },
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "",
+     "concept_id": "urn:strata:concept:plant",
+     "instance_id": "urn:strata:instance:cactus-9003",
+     "local_pos": [
+      -0.467,
+      1.615,
+      0.03
+     ],
+     "name": "Potted Cactus #3",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "box",
+     "size": [
+      0.27,
+      0.5,
+      0.27
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "bottle-square"
+     },
+     "asset_hint": {
+      "colour": "#61adee",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#61adee",
+     "concept_id": "urn:strata:concept:bottle",
+     "instance_id": "urn:strata:instance:potion-9009",
+     "local_pos": [
+      0.028,
+      1.57,
+      0.03
+     ],
+     "name": "Potion Bottle #9",
+     "parent_instance_id": "urn:strata:instance:shelf-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "bottle",
+     "size": [
+      0.23,
+      0.41,
+      0.23
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "book-fat"
+     },
+     "asset_hint": {
+      "colour": "#509769",
+      "material": "leather material",
+      "model_scale": 1.1,
+      "supports_lod": false,
+      "yaw_deg": -90.0
+     },
+     "colour": "#509769",
+     "concept_id": "urn:strata:concept:book",
+     "instance_id": "urn:strata:instance:book-9011",
+     "local_pos": [
+      0.8,
+      0.65,
+      -0.32
+     ],
+     "name": "Spellbook #11",
+     "parent_instance_id": "urn:strata:instance:counter-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "box",
+     "size": [
+      0.14,
+      0.3,
+      0.26
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "bottle-gourd"
+     },
+     "asset_hint": {
+      "colour": "#ad7ce7",
+      "material": "",
+      "model_scale": 0.85,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#ad7ce7",
+     "concept_id": "urn:strata:concept:bottle",
+     "instance_id": "urn:strata:instance:potion-9010",
+     "local_pos": [
+      -1.27,
+      0.75,
+      -0.3
+     ],
+     "name": "Potion Bottle #10",
+     "parent_instance_id": "urn:strata:instance:counter-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "bottle",
+     "size": [
+      0.26,
+      0.5,
+      0.26
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "bottle-flask"
+     },
+     "asset_hint": {
+      "colour": "#f9ad50",
+      "material": "porcelain",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#f9ad50",
+     "concept_id": "urn:strata:concept:bottle",
+     "instance_id": "urn:strata:instance:potion-9011",
+     "local_pos": [
+      -2.05,
+      0.225,
+      -1.7
+     ],
+     "name": "Potion Bottle #11",
+     "parent_instance_id": null,
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "bottle",
+     "size": [
+      0.38,
+      0.45,
+      0.38
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "cactus"
+     },
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "",
+     "concept_id": "urn:strata:concept:plant",
+     "instance_id": "urn:strata:instance:cactus-9004",
+     "local_pos": [
+      1.65,
+      0.75,
+      -0.3
+     ],
+     "name": "Potted Cactus #4",
+     "parent_instance_id": "urn:strata:instance:counter-potion-1",
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "box",
+     "size": [
+      0.27,
+      0.5,
+      0.27
+     ]
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": null,
+      "generator_type": null,
+      "params": {},
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "cactus"
+     },
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "",
+     "concept_id": "urn:strata:concept:plant",
+     "instance_id": "urn:strata:instance:cactus-9005",
+     "local_pos": [
+      -2.55,
+      0.25,
+      -1.5
+     ],
+     "name": "Potted Cactus #5",
+     "parent_instance_id": null,
+     "relation": "ontop",
+     "room_id": "shop_floor",
+     "shape": "box",
+     "size": [
+      0.27,
+      0.5,
+      0.27
+     ]
+    }
+   ],
+   "name": "Bramble's Potion Shop",
+   "notes": "Shared Potion Shop interior from potion_shop.json; launch Potion Shop for the full game.",
+   "openings": [
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 2.15,
+     "id": "wall_south_front_door",
+     "kind": "door",
+     "opening_id": "front_door",
+     "wall_id": "wall_south",
+     "width_m": 1.2,
+     "x": 0.0,
+     "y": 1.075,
+     "yaw_deg": 0.0,
+     "z": 3.0
+    },
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_south_south_win_0",
+     "kind": "window",
+     "opening_id": "south_win_0",
+     "wall_id": "wall_south",
+     "width_m": 1.1,
+     "x": -2.1,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": 3.0
+    },
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_south_south_win_1",
+     "kind": "window",
+     "opening_id": "south_win_1",
+     "wall_id": "wall_south",
+     "width_m": 1.1,
+     "x": 2.1,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": 3.0
+    },
+    {
+     "depth_m": 1.1,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_west_west_win_0",
+     "kind": "window",
+     "opening_id": "west_win_0",
+     "wall_id": "wall_west",
+     "width_m": 0.16,
+     "x": -3.7,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": 0.0
+    },
+    {
+     "depth_m": 1.1,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_east_east_win_0",
+     "kind": "window",
+     "opening_id": "east_win_0",
+     "wall_id": "wall_east",
+     "width_m": 0.16,
+     "x": 3.7,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": 0.0
+    }
+   ],
+   "portals": [
+    {
+     "height_m": 2.15,
+     "id": "portal_wall_south_front_door",
+     "kind": "exterior_door",
+     "local_pos": [
+      0.0,
+      0.0,
+      3.0
+     ],
+     "normal": [
+      -0.0,
+      0.0,
+      1.0
+     ],
+     "opening_id": "front_door",
+     "room_ids": [
+      "shop_floor"
+     ],
+     "wall_id": "wall_south",
+     "width_m": 1.2
+    }
+   ],
+   "rooms": [
+    {
+     "concept_id": "urn:strata:concept:shop",
+     "depth_m": 6.0,
+     "floor_colour": "#4a2d19",
+     "id": "shop_floor",
+     "name": "Shop Floor",
+     "wall_colour": "#3d2415",
+     "width_m": 7.4,
+     "x": 0.0,
+     "z": 0.0
+    }
+   ],
+   "spawn_pos": [
+    0.0,
+    1.55,
+    2.0
+   ],
+   "spawn_yaw_deg": 0.0,
+   "walls": [
+    {
+     "colour": "#3d2415",
+     "depth_m": 0.16,
+     "height_m": 3.32,
+     "id": "wall_north_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 7.4,
+     "x": 0.0,
+     "y": 1.66,
+     "z": -3.0
+    },
+    {
+     "colour": "#3d2415",
+     "depth_m": 0.16,
+     "height_m": 3.32,
+     "id": "wall_south_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 1.05,
+     "x": -3.175,
+     "y": 1.66,
+     "z": 3.0
+    },
+    {
+     "colour": "#3d2415",
+     "depth_m": 0.16,
+     "height_m": 0.95,
+     "id": "wall_south_south_win_0_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 1.1,
+     "x": -2.1,
+     "y": 0.475,
+     "z": 3.0
+    },
+    {
+     "colour": "#3d2415",
+     "depth_m": 0.16,
+     "height_m": 1.22,
+     "id": "wall_south_south_win_0_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.1,
+     "x": -2.1,
+     "y": 2.71,
+     "z": 3.0
+    },
+    {
+     "colour": "#3d2415",
+     "depth_m": 0.16,
+     "height_m": 3.32,
+     "id": "wall_south_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.95,
+     "x": -1.075,
+     "y": 1.66,
+     "z": 3.0
+    },
+    {
+     "colour": "#3d2415",
+     "depth_m": 0.16,
+     "height_m": 1.17,
+     "id": "wall_south_front_door_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.2,
+     "x": 0.0,
+     "y": 2.735,
+     "z": 3.0
+    },
+    {
+     "colour": "#3d2415",
+     "depth_m": 0.16,
+     "height_m": 3.32,
+     "id": "wall_south_pier_2",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.95,
+     "x": 1.075,
+     "y": 1.66,
+     "z": 3.0
+    },
+    {
+     "colour": "#3d2415",
+     "depth_m": 0.16,
+     "height_m": 0.95,
+     "id": "wall_south_south_win_1_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 1.1,
+     "x": 2.1,
+     "y": 0.475,
+     "z": 3.0
+    },
+    {
+     "colour": "#3d2415",
+     "depth_m": 0.16,
+     "height_m": 1.22,
+     "id": "wall_south_south_win_1_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.1,
+     "x": 2.1,
+     "y": 2.71,
+     "z": 3.0
+    },
+    {
+     "colour": "#3d2415",
+     "depth_m": 0.16,
+     "height_m": 3.32,
+     "id": "wall_south_pier_3",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 1.05,
+     "x": 3.175,
+     "y": 1.66,
+     "z": 3.0
+    },
+    {
+     "colour": "#3d2415",
+     "depth_m": 2.45,
+     "height_m": 3.32,
+     "id": "wall_west_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -3.7,
+     "y": 1.66,
+     "z": -1.775
+    },
+    {
+     "colour": "#3d2415",
+     "depth_m": 1.1,
+     "height_m": 0.95,
+     "id": "wall_west_west_win_0_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 0.16,
+     "x": -3.7,
+     "y": 0.475,
+     "z": 0.0
+    },
+    {
+     "colour": "#3d2415",
+     "depth_m": 1.1,
+     "height_m": 1.22,
+     "id": "wall_west_west_win_0_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -3.7,
+     "y": 2.71,
+     "z": 0.0
+    },
+    {
+     "colour": "#3d2415",
+     "depth_m": 2.45,
+     "height_m": 3.32,
+     "id": "wall_west_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -3.7,
+     "y": 1.66,
+     "z": 1.775
+    },
+    {
+     "colour": "#3d2415",
+     "depth_m": 2.45,
+     "height_m": 3.32,
+     "id": "wall_east_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 3.7,
+     "y": 1.66,
+     "z": -1.775
+    },
+    {
+     "colour": "#3d2415",
+     "depth_m": 1.1,
+     "height_m": 0.95,
+     "id": "wall_east_east_win_0_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 0.16,
+     "x": 3.7,
+     "y": 0.475,
+     "z": 0.0
+    },
+    {
+     "colour": "#3d2415",
+     "depth_m": 1.1,
+     "height_m": 1.22,
+     "id": "wall_east_east_win_0_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 3.7,
+     "y": 2.71,
+     "z": 0.0
+    },
+    {
+     "colour": "#3d2415",
+     "depth_m": 2.45,
+     "height_m": 3.32,
+     "id": "wall_east_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 3.7,
+     "y": 1.66,
+     "z": 1.775
+    }
+   ],
+   "width_m": 7.4,
+   "world_id": "market-town",
+   "world_revision": "v1"
+  },
+  "theatre": {
+   "building_id": "theatre",
+   "building_instance_id": "urn:strata:instance:bldg-theatre",
+   "contents_known": true,
+   "depth_m": 7.4,
+   "exit_door_pos": [
+    0.0,
+    0.0,
+    3.7
+   ],
+   "floorplan": {
+    "depth_m": 7.4,
+    "exit_door_pos": [
+     0.0,
+     0.0,
+     3.7
+    ],
+    "height_m": 3.6,
+    "id": "theatre",
+    "name": "Market Theatre",
+    "rooms": [
+     {
+      "concept_id": "urn:strata:concept:foyer",
+      "depth_m": 3.7,
+      "floor_colour": "#7d5f47",
+      "id": "foyer",
+      "name": "Foyer",
+      "wall_colour": "#8d3f3c",
+      "width_m": 9.0,
+      "x": 0.0,
+      "z": 1.85
+     },
+     {
+      "concept_id": "urn:strata:concept:theatre",
+      "depth_m": 3.7,
+      "floor_colour": "#5a2e32",
+      "id": "auditorium",
+      "name": "Auditorium & Stage",
+      "wall_colour": "#6b2e2d",
+      "width_m": 9.0,
+      "x": 0.0,
+      "z": -1.85
+     }
+    ],
+    "schema_version": 1,
+    "spawn_pos": [
+     0.0,
+     1.55,
+     2.6
+    ],
+    "spawn_yaw_deg": 0.0,
+    "walls": [
+     {
+      "colour": "#6b2e2d",
+      "end": [
+       4.5,
+       -3.7
+      ],
+      "exterior": true,
+      "height_m": 3.6,
+      "id": "wall_north",
+      "material": null,
+      "openings": [],
+      "room_ids": [
+       "foyer",
+       "auditorium"
+      ],
+      "start": [
+       -4.5,
+       -3.7
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#6b2e2d",
+      "end": [
+       4.5,
+       3.7
+      ],
+      "exterior": true,
+      "height_m": 3.6,
+      "id": "wall_south",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 2.15,
+        "id": "front_door",
+        "kind": "door",
+        "offset_m": 0.0,
+        "sill_m": 0.0,
+        "target_room_id": null,
+        "width_m": 1.2
+       },
+       {
+        "height_m": 1.15,
+        "id": "south_win_0",
+        "kind": "window",
+        "offset_m": -2.8,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       },
+       {
+        "height_m": 1.15,
+        "id": "south_win_1",
+        "kind": "window",
+        "offset_m": 2.8,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       }
+      ],
+      "room_ids": [
+       "foyer",
+       "auditorium"
+      ],
+      "start": [
+       -4.5,
+       3.7
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#6b2e2d",
+      "end": [
+       -4.5,
+       3.7
+      ],
+      "exterior": true,
+      "height_m": 3.6,
+      "id": "wall_west",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 1.15,
+        "id": "west_win_0",
+        "kind": "window",
+        "offset_m": -1.8,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       },
+       {
+        "height_m": 1.15,
+        "id": "west_win_1",
+        "kind": "window",
+        "offset_m": 1.8,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       }
+      ],
+      "room_ids": [
+       "foyer",
+       "auditorium"
+      ],
+      "start": [
+       -4.5,
+       -3.7
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#6b2e2d",
+      "end": [
+       4.5,
+       3.7
+      ],
+      "exterior": true,
+      "height_m": 3.6,
+      "id": "wall_east",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 1.15,
+        "id": "east_win_0",
+        "kind": "window",
+        "offset_m": -1.8,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       },
+       {
+        "height_m": 1.15,
+        "id": "east_win_1",
+        "kind": "window",
+        "offset_m": 1.8,
+        "sill_m": 0.95,
+        "target_room_id": null,
+        "width_m": 1.1
+       }
+      ],
+      "room_ids": [
+       "foyer",
+       "auditorium"
+      ],
+      "start": [
+       4.5,
+       -3.7
+      ],
+      "thickness_m": 0.16
+     },
+     {
+      "colour": "#6b2e2d",
+      "end": [
+       4.5,
+       0.0
+      ],
+      "exterior": false,
+      "height_m": 3.6,
+      "id": "wall_partition",
+      "material": null,
+      "openings": [
+       {
+        "height_m": 2.15,
+        "id": "partition_door",
+        "kind": "door",
+        "offset_m": 0.0,
+        "sill_m": 0.0,
+        "target_room_id": null,
+        "width_m": 1.2
+       }
+      ],
+      "room_ids": [
+       "foyer",
+       "auditorium"
+      ],
+      "start": [
+       -4.5,
+       0.0
+      ],
+      "thickness_m": 0.14
+     }
+    ],
+    "width_m": 9.0
+   },
+   "frame": {
+    "front_axis": "+Z",
+    "handedness": "right",
+    "meters_per_unit": 1.0,
+    "up_axis": "Y"
+   },
+   "furniture": [
+    {
+     "asset": null,
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#8d5e3a",
+     "concept_id": "urn:strata:concept:stage",
+     "contents_known": true,
+     "depth_m": 1.6,
+     "drawer_concept_id": null,
+     "drawer_instance_id": null,
+     "height_m": 0.7,
+     "id": "theatre_stage",
+     "instance_id": "urn:strata:instance:stage-theatre-1",
+     "joint": null,
+     "kind": "table",
+     "name": "Puppet Stage",
+     "room_id": "auditorium",
+     "tiers": [],
+     "trim_colour": "#e2c98d",
+     "usable_volume": null,
+     "width_m": 4.6,
+     "x": 0.0,
+     "y": 0.35,
+     "z": -2.7
+    },
+    {
+     "asset": null,
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#6f4331",
+     "concept_id": "urn:strata:concept:counter",
+     "contents_known": true,
+     "depth_m": 0.6,
+     "drawer_concept_id": null,
+     "drawer_instance_id": null,
+     "height_m": 0.9,
+     "id": "ticket_counter",
+     "instance_id": "urn:strata:instance:counter-theatre-1",
+     "joint": null,
+     "kind": "counter",
+     "name": "Ticket Desk",
+     "room_id": "foyer",
+     "tiers": [],
+     "trim_colour": "#e2c98d",
+     "usable_volume": null,
+     "width_m": 1.6,
+     "x": -2.5,
+     "y": 0.45,
+     "z": 1.5
+    }
+   ],
+   "game_slug": "silly-theatre",
+   "height_m": 3.6,
+   "items": [
+    {
+     "asset": null,
+     "asset_hint": {
+      "colour": "",
+      "material": "",
+      "model_scale": 1.0,
+      "supports_lod": false,
+      "yaw_deg": 0.0
+     },
+     "colour": "#b88d55",
+     "concept_id": "urn:strata:concept:box",
+     "instance_id": "urn:strata:instance:prop-theatre-box-1",
+     "local_pos": [
+      -1.2,
+      0.5,
+      0.0
+     ],
+     "name": "Prop Crate",
+     "parent_instance_id": "urn:strata:instance:stage-theatre-1",
+     "relation": "ontop",
+     "room_id": "auditorium",
+     "shape": "box",
+     "size": [
+      0.35,
+      0.3,
+      0.35
+     ]
+    }
+   ],
+   "name": "Market Theatre",
+   "notes": "Step into the auditorium or launch The Silly Theatre to direct the puppets.",
+   "openings": [
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 2.15,
+     "id": "wall_south_front_door",
+     "kind": "door",
+     "opening_id": "front_door",
+     "wall_id": "wall_south",
+     "width_m": 1.2,
+     "x": 0.0,
+     "y": 1.075,
+     "yaw_deg": 0.0,
+     "z": 3.7
+    },
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_south_south_win_0",
+     "kind": "window",
+     "opening_id": "south_win_0",
+     "wall_id": "wall_south",
+     "width_m": 1.1,
+     "x": -2.8,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": 3.7
+    },
+    {
+     "depth_m": 0.16,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_south_south_win_1",
+     "kind": "window",
+     "opening_id": "south_win_1",
+     "wall_id": "wall_south",
+     "width_m": 1.1,
+     "x": 2.8,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": 3.7
+    },
+    {
+     "depth_m": 1.1,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_west_west_win_0",
+     "kind": "window",
+     "opening_id": "west_win_0",
+     "wall_id": "wall_west",
+     "width_m": 0.16,
+     "x": -4.5,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": -1.8
+    },
+    {
+     "depth_m": 1.1,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_west_west_win_1",
+     "kind": "window",
+     "opening_id": "west_win_1",
+     "wall_id": "wall_west",
+     "width_m": 0.16,
+     "x": -4.5,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": 1.8
+    },
+    {
+     "depth_m": 1.1,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_east_east_win_0",
+     "kind": "window",
+     "opening_id": "east_win_0",
+     "wall_id": "wall_east",
+     "width_m": 0.16,
+     "x": 4.5,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": -1.8
+    },
+    {
+     "depth_m": 1.1,
+     "exterior": true,
+     "height_m": 1.15,
+     "id": "wall_east_east_win_1",
+     "kind": "window",
+     "opening_id": "east_win_1",
+     "wall_id": "wall_east",
+     "width_m": 0.16,
+     "x": 4.5,
+     "y": 1.525,
+     "yaw_deg": 0.0,
+     "z": 1.8
+    },
+    {
+     "depth_m": 0.14,
+     "exterior": false,
+     "height_m": 2.15,
+     "id": "wall_partition_partition_door",
+     "kind": "door",
+     "opening_id": "partition_door",
+     "wall_id": "wall_partition",
+     "width_m": 1.2,
+     "x": 0.0,
+     "y": 1.075,
+     "yaw_deg": 0.0,
+     "z": 0.0
+    }
+   ],
+   "portals": [
+    {
+     "height_m": 2.15,
+     "id": "portal_wall_south_front_door",
+     "kind": "exterior_door",
+     "local_pos": [
+      0.0,
+      0.0,
+      3.7
+     ],
+     "normal": [
+      -0.0,
+      0.0,
+      1.0
+     ],
+     "opening_id": "front_door",
+     "room_ids": [
+      "foyer",
+      "auditorium"
+     ],
+     "wall_id": "wall_south",
+     "width_m": 1.2
+    },
+    {
+     "height_m": 2.15,
+     "id": "portal_wall_partition_partition_door",
+     "kind": "interior_door",
+     "local_pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "normal": [
+      -0.0,
+      0.0,
+      1.0
+     ],
+     "opening_id": "partition_door",
+     "room_ids": [
+      "foyer",
+      "auditorium"
+     ],
+     "wall_id": "wall_partition",
+     "width_m": 1.2
+    }
+   ],
+   "rooms": [
+    {
+     "concept_id": "urn:strata:concept:foyer",
+     "depth_m": 3.7,
+     "floor_colour": "#7d5f47",
+     "id": "foyer",
+     "name": "Foyer",
+     "wall_colour": "#8d3f3c",
+     "width_m": 9.0,
+     "x": 0.0,
+     "z": 1.85
+    },
+    {
+     "concept_id": "urn:strata:concept:theatre",
+     "depth_m": 3.7,
+     "floor_colour": "#5a2e32",
+     "id": "auditorium",
+     "name": "Auditorium & Stage",
+     "wall_colour": "#6b2e2d",
+     "width_m": 9.0,
+     "x": 0.0,
+     "z": -1.85
+    }
+   ],
+   "spawn_pos": [
+    0.0,
+    1.55,
+    2.6
+   ],
+   "spawn_yaw_deg": 0.0,
+   "walls": [
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 0.16,
+     "height_m": 3.6,
+     "id": "wall_north_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 9.0,
+     "x": 0.0,
+     "y": 1.8,
+     "z": -3.7
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 0.16,
+     "height_m": 3.6,
+     "id": "wall_south_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 1.15,
+     "x": -3.925,
+     "y": 1.8,
+     "z": 3.7
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 0.16,
+     "height_m": 0.95,
+     "id": "wall_south_south_win_0_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 1.1,
+     "x": -2.8,
+     "y": 0.475,
+     "z": 3.7
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 0.16,
+     "height_m": 1.5,
+     "id": "wall_south_south_win_0_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.1,
+     "x": -2.8,
+     "y": 2.85,
+     "z": 3.7
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 0.16,
+     "height_m": 3.6,
+     "id": "wall_south_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 1.65,
+     "x": -1.425,
+     "y": 1.8,
+     "z": 3.7
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 0.16,
+     "height_m": 1.45,
+     "id": "wall_south_front_door_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.2,
+     "x": 0.0,
+     "y": 2.875,
+     "z": 3.7
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 0.16,
+     "height_m": 3.6,
+     "id": "wall_south_pier_2",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 1.65,
+     "x": 1.425,
+     "y": 1.8,
+     "z": 3.7
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 0.16,
+     "height_m": 0.95,
+     "id": "wall_south_south_win_1_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 1.1,
+     "x": 2.8,
+     "y": 0.475,
+     "z": 3.7
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 0.16,
+     "height_m": 1.5,
+     "id": "wall_south_south_win_1_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.1,
+     "x": 2.8,
+     "y": 2.85,
+     "z": 3.7
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 0.16,
+     "height_m": 3.6,
+     "id": "wall_south_pier_3",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 1.15,
+     "x": 3.925,
+     "y": 1.8,
+     "z": 3.7
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 1.35,
+     "height_m": 3.6,
+     "id": "wall_west_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -4.5,
+     "y": 1.8,
+     "z": -3.025
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 1.1,
+     "height_m": 0.95,
+     "id": "wall_west_west_win_0_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 0.16,
+     "x": -4.5,
+     "y": 0.475,
+     "z": -1.8
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 1.1,
+     "height_m": 1.5,
+     "id": "wall_west_west_win_0_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -4.5,
+     "y": 2.85,
+     "z": -1.8
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 2.5,
+     "height_m": 3.6,
+     "id": "wall_west_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -4.5,
+     "y": 1.8,
+     "z": 0.0
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 1.1,
+     "height_m": 0.95,
+     "id": "wall_west_west_win_1_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 0.16,
+     "x": -4.5,
+     "y": 0.475,
+     "z": 1.8
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 1.1,
+     "height_m": 1.5,
+     "id": "wall_west_west_win_1_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -4.5,
+     "y": 2.85,
+     "z": 1.8
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 1.35,
+     "height_m": 3.6,
+     "id": "wall_west_pier_2",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": -4.5,
+     "y": 1.8,
+     "z": 3.025
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 1.35,
+     "height_m": 3.6,
+     "id": "wall_east_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 4.5,
+     "y": 1.8,
+     "z": -3.025
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 1.1,
+     "height_m": 0.95,
+     "id": "wall_east_east_win_0_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 0.16,
+     "x": 4.5,
+     "y": 0.475,
+     "z": -1.8
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 1.1,
+     "height_m": 1.5,
+     "id": "wall_east_east_win_0_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 4.5,
+     "y": 2.85,
+     "z": -1.8
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 2.5,
+     "height_m": 3.6,
+     "id": "wall_east_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 4.5,
+     "y": 1.8,
+     "z": 0.0
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 1.1,
+     "height_m": 0.95,
+     "id": "wall_east_east_win_1_sill",
+     "is_lintel": false,
+     "is_sill": true,
+     "width_m": 0.16,
+     "x": 4.5,
+     "y": 0.475,
+     "z": 1.8
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 1.1,
+     "height_m": 1.5,
+     "id": "wall_east_east_win_1_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 4.5,
+     "y": 2.85,
+     "z": 1.8
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 1.35,
+     "height_m": 3.6,
+     "id": "wall_east_pier_2",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 0.16,
+     "x": 4.5,
+     "y": 1.8,
+     "z": 3.025
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 0.14,
+     "height_m": 3.6,
+     "id": "wall_partition_pier_0",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 3.9,
+     "x": -2.55,
+     "y": 1.8,
+     "z": 0.0
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 0.14,
+     "height_m": 1.45,
+     "id": "wall_partition_partition_door_lintel",
+     "is_lintel": true,
+     "is_sill": false,
+     "width_m": 1.2,
+     "x": 0.0,
+     "y": 2.875,
+     "z": 0.0
+    },
+    {
+     "colour": "#6b2e2d",
+     "depth_m": 0.14,
+     "height_m": 3.6,
+     "id": "wall_partition_pier_1",
+     "is_lintel": false,
+     "is_sill": false,
+     "width_m": 3.9,
+     "x": 2.55,
+     "y": 1.8,
+     "z": 0.0
+    }
+   ],
+   "width_m": 9.0,
+   "world_id": "market-town",
+   "world_revision": "v1"
+  }
+ },
+ "slice": {
+  "buildings_meta": {
+   "bakery": {
+    "approach_node_id": "n_bakery",
+    "asset_hint": {
+     "colour": "",
+     "material": "",
+     "model_scale": 0.82,
+     "supports_lod": false,
+     "yaw_deg": 0.0
+    },
+    "concept_id": "urn:strata:concept:bakery",
+    "contents_known": true,
+    "district": "market_square",
+    "enterable": true,
+    "game_slug": "cube-cakes",
+    "instance_id": "urn:strata:instance:bldg-bakery",
+    "kind": "shop",
+    "roof_colour": "#8d5536",
+    "roof_style": "gable",
+    "summary": "Warm corner bakery sharing its floorplan with Turn the Day and Cube Cakes.",
+    "trim_colour": "#5b412e",
+    "wall_colour": "#e4cda8"
+   },
+   "bandstand": {
+    "approach_node_id": "n_bandstand",
+    "asset_hint": {
+     "colour": "",
+     "material": "",
+     "model_scale": 0.78,
+     "supports_lod": false,
+     "yaw_deg": 0.0
+    },
+    "concept_id": "urn:strata:concept:bandstand",
+    "contents_known": false,
+    "district": "riverside_park",
+    "enterable": false,
+    "game_slug": "treasure-maze",
+    "instance_id": "urn:strata:instance:bldg-bandstand",
+    "kind": "civic",
+    "roof_colour": "#4c685e",
+    "roof_style": "spire",
+    "summary": "Hedge-garden bandstand linked to The Treasure Maze.",
+    "trim_colour": "#5c4a39",
+    "wall_colour": "#e6e0d2"
+   },
+   "boathouse": {
+    "approach_node_id": "n_boathouse",
+    "asset_hint": {
+     "colour": "",
+     "material": "",
+     "model_scale": 0.78,
+     "supports_lod": false,
+     "yaw_deg": 0.0
+    },
+    "concept_id": "urn:strata:concept:boathouse",
+    "contents_known": false,
+    "district": "riverside_park",
+    "enterable": false,
+    "game_slug": null,
+    "instance_id": "urn:strata:instance:bldg-boathouse",
+    "kind": "civic",
+    "roof_colour": "#4d5962",
+    "roof_style": "gable",
+    "summary": "River landing earmarked for The Ferry.",
+    "trim_colour": "#ede5d7",
+    "wall_colour": "#6d8898"
+   },
+   "clock_tower": {
+    "approach_node_id": "n_clock",
+    "asset_hint": {
+     "colour": "",
+     "material": "",
+     "model_scale": 0.64,
+     "supports_lod": false,
+     "yaw_deg": 0.0
+    },
+    "concept_id": "urn:strata:concept:clock_tower",
+    "contents_known": false,
+    "district": "market_square",
+    "enterable": false,
+    "game_slug": "turn-the-day",
+    "instance_id": "urn:strata:instance:bldg-clock-tower",
+    "kind": "landmark",
+    "roof_colour": "#46515c",
+    "roof_style": "spire",
+    "summary": "Central town landmark hosting Turn the Day.",
+    "trim_colour": "#6c5642",
+    "wall_colour": "#d7cbb8"
+   },
+   "cottage_1": {
+    "approach_node_id": "n_cottage",
+    "asset_hint": {
+     "colour": "",
+     "material": "",
+     "model_scale": 0.83,
+     "supports_lod": false,
+     "yaw_deg": 0.0
+    },
+    "concept_id": "urn:strata:concept:cottage",
+    "contents_known": false,
+    "district": "riverside_park",
+    "enterable": true,
+    "game_slug": null,
+    "instance_id": "urn:strata:instance:bldg-cottage-1",
+    "kind": "cottage",
+    "roof_colour": "#9a7d4c",
+    "roof_style": "hip",
+    "summary": "Cross the stone bridge to inspect an unpopulated house (`contents_known = false`).",
+    "trim_colour": "#5b6e52",
+    "wall_colour": "#ebe1cd"
+   },
+   "freight_depot": {
+    "approach_node_id": "n_depot",
+    "asset_hint": {
+     "colour": "",
+     "material": "",
+     "model_scale": 0.68,
+     "supports_lod": false,
+     "yaw_deg": 0.0
+    },
+    "concept_id": "urn:strata:concept:station",
+    "contents_known": false,
+    "district": "east_quarter",
+    "enterable": false,
+    "game_slug": "freight-shift",
+    "instance_id": "urn:strata:instance:bldg-freight-depot",
+    "kind": "civic",
+    "roof_colour": "#767b80",
+    "roof_style": "gable",
+    "summary": "Loading bay and station yard linked to Freight Shift.",
+    "trim_colour": "#dfd4c0",
+    "wall_colour": "#a45335"
+   },
+   "house_42": {
+    "approach_node_id": "n_h42",
+    "asset_hint": {
+     "colour": "",
+     "material": "",
+     "model_scale": 0.78,
+     "supports_lod": false,
+     "yaw_deg": 0.0
+    },
+    "concept_id": "urn:strata:concept:terraced_house",
+    "contents_known": true,
+    "district": "market_square",
+    "enterable": true,
+    "game_slug": null,
+    "instance_id": "urn:strata:instance:bldg-house-42",
+    "kind": "terraced_house",
+    "roof_colour": "#7f4332",
+    "roof_style": "gable",
+    "summary": "Terraced home with a hallway, kitchen, articulated drawer cabinet, and six forks.",
+    "trim_colour": "#ede7da",
+    "wall_colour": "#d9b29a"
+   },
+   "house_43": {
+    "approach_node_id": "n_h43",
+    "asset_hint": {
+     "colour": "",
+     "material": "",
+     "model_scale": 0.84,
+     "supports_lod": false,
+     "yaw_deg": 0.0
+    },
+    "concept_id": "urn:strata:concept:terraced_house",
+    "contents_known": true,
+    "district": "market_square",
+    "enterable": true,
+    "game_slug": null,
+    "instance_id": "urn:strata:instance:bldg-house-43",
+    "kind": "terraced_house",
+    "roof_colour": "#5f4a3f",
+    "roof_style": "gable",
+    "summary": "Neighbouring terraced home with an interchangeable cabinet and known empty drawer.",
+    "trim_colour": "#f0ebe0",
+    "wall_colour": "#c8d0be"
+   },
+   "house_44": {
+    "approach_node_id": "n_h44",
+    "asset_hint": {
+     "colour": "",
+     "material": "",
+     "model_scale": 0.84,
+     "supports_lod": false,
+     "yaw_deg": 0.0
+    },
+    "concept_id": "urn:strata:concept:terraced_house",
+    "contents_known": false,
+    "district": "east_quarter",
+    "enterable": false,
+    "game_slug": null,
+    "instance_id": "urn:strata:instance:bldg-house-44",
+    "kind": "terraced_house",
+    "roof_colour": "#b45f3f",
+    "roof_style": "gable",
+    "summary": "Limestone terrace house demonstrating live Etch material overrides.",
+    "trim_colour": "#4f5954",
+    "wall_colour": "#ded6c4"
+   },
+   "house_45": {
+    "approach_node_id": "n_h45",
+    "asset_hint": {
+     "colour": "",
+     "material": "",
+     "model_scale": 0.84,
+     "supports_lod": false,
+     "yaw_deg": 0.0
+    },
+    "concept_id": "urn:strata:concept:terraced_house",
+    "contents_known": false,
+    "district": "east_quarter",
+    "enterable": false,
+    "game_slug": null,
+    "instance_id": "urn:strata:instance:bldg-house-45",
+    "kind": "terraced_house",
+    "roof_colour": "#4a5159",
+    "roof_style": "gable",
+    "summary": "Sandstone terrace house styled with live Etch colour and material overrides.",
+    "trim_colour": "#f2ece0",
+    "wall_colour": "#d9b29a"
+   },
+   "library": {
+    "approach_node_id": "n_library",
+    "asset_hint": {
+     "colour": "",
+     "material": "",
+     "model_scale": 0.63,
+     "supports_lod": false,
+     "yaw_deg": 0.0
+    },
+    "concept_id": "urn:strata:concept:library",
+    "contents_known": false,
+    "district": "market_square",
+    "enterable": false,
+    "game_slug": null,
+    "instance_id": "urn:strata:instance:bldg-library",
+    "kind": "civic",
+    "roof_colour": "#46515c",
+    "roof_style": "flat",
+    "summary": "Quiet stone library on the east side of the cobble square.",
+    "trim_colour": "#edeae3",
+    "wall_colour": "#c5cbd4"
+   },
+   "market_stall": {
+    "approach_node_id": "n_stall",
+    "asset_hint": {
+     "colour": "",
+     "material": "",
+     "model_scale": 0.9,
+     "supports_lod": false,
+     "yaw_deg": 0.0
+    },
+    "concept_id": "urn:strata:concept:market_stall",
+    "contents_known": false,
+    "district": "market_square",
+    "enterable": false,
+    "game_slug": null,
+    "instance_id": "urn:strata:instance:bldg-market-stall",
+    "kind": "shop",
+    "roof_colour": "#c95b3c",
+    "roof_style": "flat",
+    "summary": "Striped-awning stall on the cobble square.",
+    "trim_colour": "#7a5233",
+    "wall_colour": "#c79d6c"
+   },
+   "post_office": {
+    "approach_node_id": "n_post",
+    "asset_hint": {
+     "colour": "",
+     "material": "",
+     "model_scale": 0.72,
+     "supports_lod": false,
+     "yaw_deg": 0.0
+    },
+    "concept_id": "urn:strata:concept:post_office",
+    "contents_known": false,
+    "district": "market_square",
+    "enterable": false,
+    "game_slug": "post-island",
+    "instance_id": "urn:strata:instance:bldg-post-office",
+    "kind": "civic",
+    "roof_colour": "#6f3f34",
+    "roof_style": "hip",
+    "summary": "Sorting office linked to Post Island.",
+    "trim_colour": "#9c2f29",
+    "wall_colour": "#d7cab4"
+   },
+   "potion_shop": {
+    "approach_node_id": "n_potion",
+    "asset_hint": {
+     "colour": "",
+     "material": "",
+     "model_scale": 0.79,
+     "supports_lod": false,
+     "yaw_deg": 0.0
+    },
+    "concept_id": "urn:strata:concept:shop",
+    "contents_known": true,
+    "district": "market_square",
+    "enterable": true,
+    "game_slug": "potion-shop",
+    "instance_id": "urn:strata:instance:bldg-potion-shop",
+    "kind": "shop",
+    "roof_colour": "#3e3552",
+    "roof_style": "gable",
+    "summary": "Enter to peek inside or launch the standalone Potion Shop game.",
+    "trim_colour": "#e2c68f",
+    "wall_colour": "#6f5a7e"
+   },
+   "school": {
+    "approach_node_id": "n_school",
+    "asset_hint": {
+     "colour": "",
+     "material": "",
+     "model_scale": 0.84,
+     "supports_lod": false,
+     "yaw_deg": 0.0
+    },
+    "concept_id": "urn:strata:concept:school",
+    "contents_known": false,
+    "district": "market_square",
+    "enterable": false,
+    "game_slug": null,
+    "instance_id": "urn:strata:instance:bldg-school",
+    "kind": "civic",
+    "roof_colour": "#484f59",
+    "roof_style": "hip",
+    "summary": "Exterior school hall completing the north edge of the square.",
+    "trim_colour": "#f3efe6",
+    "wall_colour": "#c68f6f"
+   },
+   "theatre": {
+    "approach_node_id": "n_theatre",
+    "asset_hint": {
+     "colour": "",
+     "material": "",
+     "model_scale": 0.62,
+     "supports_lod": false,
+     "yaw_deg": 0.0
+    },
+    "concept_id": "urn:strata:concept:theatre",
+    "contents_known": true,
+    "district": "east_quarter",
+    "enterable": true,
+    "game_slug": "silly-theatre",
+    "instance_id": "urn:strata:instance:bldg-theatre",
+    "kind": "civic",
+    "roof_colour": "#3e3f4b",
+    "roof_style": "hip",
+    "summary": "Enter the foyer and auditorium or launch The Silly Theatre.",
+    "trim_colour": "#e2c98d",
+    "wall_colour": "#9c3b34"
+   }
+  },
+  "chunk_size_m": 32.0,
+  "chunks": [
+   {
+    "building_ids": [],
+    "chunk_x": -2,
+    "chunk_z": -2,
+    "origin_x": -64.0,
+    "origin_z": -64.0,
+    "patch_names": [
+     "ground_north"
+    ],
+    "prop_ids": [],
+    "size_m": 32.0
+   },
+   {
+    "building_ids": [],
+    "chunk_x": -2,
+    "chunk_z": -1,
+    "origin_x": -64.0,
+    "origin_z": -32.0,
+    "patch_names": [
+     "ground_north"
+    ],
+    "prop_ids": [],
+    "size_m": 32.0
+   },
+   {
+    "building_ids": [],
+    "chunk_x": -2,
+    "chunk_z": 0,
+    "origin_x": -64.0,
+    "origin_z": 0.0,
+    "patch_names": [
+     "ground_north",
+     "ground_south",
+     "main_street",
+     "river",
+     "park_green"
+    ],
+    "prop_ids": [],
+    "size_m": 32.0
+   },
+   {
+    "building_ids": [],
+    "chunk_x": -2,
+    "chunk_z": 1,
+    "origin_x": -64.0,
+    "origin_z": 32.0,
+    "patch_names": [
+     "ground_south",
+     "park_green"
+    ],
+    "prop_ids": [],
+    "size_m": 32.0
+   },
+   {
+    "building_ids": [],
+    "chunk_x": -1,
+    "chunk_z": -2,
+    "origin_x": -32.0,
+    "origin_z": -64.0,
+    "patch_names": [
+     "ground_north"
+    ],
+    "prop_ids": [],
+    "size_m": 32.0
+   },
+   {
+    "building_ids": [
+     "house_42",
+     "house_43"
+    ],
+    "chunk_x": -1,
+    "chunk_z": -1,
+    "origin_x": -32.0,
+    "origin_z": -32.0,
+    "patch_names": [
+     "ground_north",
+     "square"
+    ],
+    "prop_ids": [
+     "tree_nw",
+     "lamp_h42",
+     "bench_sq_w"
+    ],
+    "size_m": 32.0
+   },
+   {
+    "building_ids": [
+     "bakery",
+     "potion_shop",
+     "bandstand"
+    ],
+    "chunk_x": -1,
+    "chunk_z": 0,
+    "origin_x": -32.0,
+    "origin_z": 0.0,
+    "patch_names": [
+     "ground_north",
+     "ground_south",
+     "square",
+     "main_street",
+     "bridge_path",
+     "river",
+     "bridge",
+     "park_green"
+    ],
+    "prop_ids": [
+     "lamp_sq_w",
+     "hedgerow_band_w",
+     "hedgerow_band_e",
+     "lamp_road_w",
+     "lamp_bridge",
+     "tree_sw",
+     "bush_sq_w",
+     "bench_park",
+     "tree_park_w",
+     "bush_park"
+    ],
+    "size_m": 32.0
+   },
+   {
+    "building_ids": [],
+    "chunk_x": -1,
+    "chunk_z": 1,
+    "origin_x": -32.0,
+    "origin_z": 32.0,
+    "patch_names": [
+     "ground_south",
+     "park_green"
+    ],
+    "prop_ids": [
+     "hedgerow_band_sw",
+     "hedgerow_band_se"
+    ],
+    "size_m": 32.0
+   },
+   {
+    "building_ids": [],
+    "chunk_x": 0,
+    "chunk_z": -2,
+    "origin_x": 0.0,
+    "origin_z": -64.0,
+    "patch_names": [
+     "ground_north"
+    ],
+    "prop_ids": [],
+    "size_m": 32.0
+   },
+   {
+    "building_ids": [
+     "clock_tower",
+     "school",
+     "post_office",
+     "library",
+     "market_stall"
+    ],
+    "chunk_x": 0,
+    "chunk_z": -1,
+    "origin_x": 0.0,
+    "origin_z": -32.0,
+    "patch_names": [
+     "ground_north",
+     "square",
+     "east_plaza"
+    ],
+    "prop_ids": [
+     "postbox_1",
+     "tree_ne",
+     "bench_sq_e",
+     "tree_east_n"
+    ],
+    "size_m": 32.0
+   },
+   {
+    "building_ids": [
+     "cottage_1",
+     "boathouse"
+    ],
+    "chunk_x": 0,
+    "chunk_z": 0,
+    "origin_x": 0.0,
+    "origin_z": 0.0,
+    "patch_names": [
+     "ground_north",
+     "ground_south",
+     "square",
+     "east_plaza",
+     "main_street",
+     "bridge_path",
+     "river",
+     "bridge",
+     "park_green"
+    ],
+    "prop_ids": [
+     "lamp_sq_e",
+     "fountain_sq",
+     "lamp_park",
+     "tree_se",
+     "bush_sq_e",
+     "tree_park_e",
+     "bush_cottage"
+    ],
+    "size_m": 32.0
+   },
+   {
+    "building_ids": [],
+    "chunk_x": 0,
+    "chunk_z": 1,
+    "origin_x": 0.0,
+    "origin_z": 32.0,
+    "patch_names": [
+     "ground_south",
+     "park_green"
+    ],
+    "prop_ids": [],
+    "size_m": 32.0
+   },
+   {
+    "building_ids": [],
+    "chunk_x": 1,
+    "chunk_z": -2,
+    "origin_x": 32.0,
+    "origin_z": -64.0,
+    "patch_names": [
+     "ground_north"
+    ],
+    "prop_ids": [],
+    "size_m": 32.0
+   },
+   {
+    "building_ids": [
+     "theatre",
+     "house_44",
+     "house_45"
+    ],
+    "chunk_x": 1,
+    "chunk_z": -1,
+    "origin_x": 32.0,
+    "origin_z": -32.0,
+    "patch_names": [
+     "ground_north",
+     "east_plaza"
+    ],
+    "prop_ids": [
+     "lamp_east_plaza",
+     "bench_east"
+    ],
+    "size_m": 32.0
+   },
+   {
+    "building_ids": [
+     "freight_depot"
+    ],
+    "chunk_x": 1,
+    "chunk_z": 0,
+    "origin_x": 32.0,
+    "origin_z": 0.0,
+    "patch_names": [
+     "ground_north",
+     "ground_south",
+     "east_plaza",
+     "main_street",
+     "river",
+     "park_green"
+    ],
+    "prop_ids": [
+     "lamp_depot"
+    ],
+    "size_m": 32.0
+   },
+   {
+    "building_ids": [],
+    "chunk_x": 1,
+    "chunk_z": 1,
+    "origin_x": 32.0,
+    "origin_z": 32.0,
+    "patch_names": [
+     "ground_south",
+     "park_green"
+    ],
+    "prop_ids": [],
+    "size_m": 32.0
+   }
+  ],
+  "complexity": 3,
+  "complexity_name": "detailed",
+  "depth_m": 80.0,
+  "districts": [
+   {
+    "building_ids": [
+     "clock_tower",
+     "house_42",
+     "house_43",
+     "school",
+     "post_office",
+     "bakery",
+     "library",
+     "potion_shop",
+     "market_stall"
+    ],
+    "center_x": -1.53,
+    "center_z": -5.62,
+    "chunk_coords": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    "id": "market_square",
+    "name": "Market Square",
+    "summary": "Clock Tower square, shops, market stall, and original cottages."
+   },
+   {
+    "building_ids": [
+     "theatre",
+     "house_44",
+     "house_45",
+     "freight_depot"
+    ],
+    "center_x": 41.62,
+    "center_z": -6.22,
+    "chunk_coords": [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "id": "east_quarter",
+    "name": "East Quarter",
+    "summary": "Theatre plaza, terrace houses, and the Freight Shift depot."
+   },
+   {
+    "building_ids": [
+     "cottage_1",
+     "boathouse",
+     "bandstand"
+    ],
+    "center_x": 9.67,
+    "center_z": 27.23,
+    "chunk_coords": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "id": "riverside_park",
+    "name": "Riverside Park",
+    "summary": "Across the stone bridge: bandstand hedge garden, cottage, and boathouse."
+   }
+  ],
+  "frame": {
+   "front_axis": "+Z",
+   "handedness": "right",
+   "meters_per_unit": 1.0,
+   "up_axis": "Y"
+  },
+  "name": "Market Town",
+  "prop_hints": {
+   "bench": {
+    "colour": "",
+    "material": "",
+    "model_scale": 1.0,
+    "supports_lod": true,
+    "yaw_deg": 0.0
+   },
+   "bollard": {
+    "colour": "",
+    "material": "",
+    "model_scale": 1.0,
+    "supports_lod": false,
+    "yaw_deg": 0.0
+   },
+   "bush": {
+    "colour": "",
+    "material": "",
+    "model_scale": 1.0,
+    "supports_lod": true,
+    "yaw_deg": 0.0
+   },
+   "fountain": {
+    "colour": "",
+    "material": "",
+    "model_scale": 0.6,
+    "supports_lod": true,
+    "yaw_deg": 0.0
+   },
+   "hedgerow": {
+    "colour": "",
+    "material": "",
+    "model_scale": 1.0,
+    "supports_lod": false,
+    "yaw_deg": 0.0
+   },
+   "lamp": {
+    "colour": "",
+    "material": "",
+    "model_scale": 1.0,
+    "supports_lod": false,
+    "yaw_deg": 0.0
+   },
+   "postbox": {
+    "colour": "",
+    "material": "",
+    "model_scale": 1.0,
+    "supports_lod": true,
+    "yaw_deg": 0.0
+   },
+   "tree": {
+    "colour": "",
+    "material": "",
+    "model_scale": 1.22,
+    "supports_lod": true,
+    "yaw_deg": 0.0
+   }
+  },
+  "seed": 0,
+  "start_node_id": "n_sq_south",
+  "town": {
+   "buildings": [
+    {
+     "asset": {
+      "etch_name": "clock tower",
+      "generator_kind": "building",
+      "generator_type": "clock_tower",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 5398,
+      "variant": ""
+     },
+     "building_type": "clock_tower",
+     "camera_spot": [
+      0.0,
+      8.0,
+      10.0
+     ],
+     "clock_spot": null,
+     "door_world": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "id": "clock_tower",
+     "label": "Clock Tower",
+     "lot_id": "lot_clock_tower",
+     "size_m": [
+      4.0,
+      14.0,
+      4.0
+     ],
+     "smoke_spots": [],
+     "stand_spot": [
+      0.0,
+      0.0,
+      1.2
+     ],
+     "state": {},
+     "unlock_level": 1,
+     "x": 0.0,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": -2.0
+    },
+    {
+     "asset": {
+      "etch_name": "townhouse",
+      "generator_kind": "building",
+      "generator_type": "townhouse",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {
+       "roof": "slate",
+       "walls": "brick material"
+      },
+      "seed": 8414,
+      "variant": ""
+     },
+     "building_type": "townhouse",
+     "camera_spot": [
+      -16.0,
+      8.0,
+      1.8000000000000007
+     ],
+     "clock_spot": null,
+     "door_world": [
+      -16.0,
+      0.0,
+      -8.2
+     ],
+     "id": "house_42",
+     "label": "42 Market Row",
+     "lot_id": "lot_house_42",
+     "size_m": [
+      6.4,
+      7.2,
+      7.6
+     ],
+     "smoke_spots": [],
+     "stand_spot": [
+      -16.0,
+      0.0,
+      -5.6
+     ],
+     "state": {},
+     "unlock_level": 1,
+     "x": -16.0,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": -12.0
+    },
+    {
+     "asset": {
+      "etch_name": "house",
+      "generator_kind": "building",
+      "generator_type": "house",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {
+       "roof": "slate",
+       "walls": "plaster"
+      },
+      "seed": 3102,
+      "variant": "town"
+     },
+     "building_type": "house",
+     "camera_spot": [
+      -9.6,
+      8.0,
+      1.8000000000000007
+     ],
+     "clock_spot": null,
+     "door_world": [
+      -9.6,
+      0.0,
+      -8.2
+     ],
+     "id": "house_43",
+     "label": "43 Market Row",
+     "lot_id": "lot_house_43",
+     "size_m": [
+      6.4,
+      7.2,
+      7.6
+     ],
+     "smoke_spots": [],
+     "stand_spot": [
+      -9.6,
+      0.0,
+      -5.6
+     ],
+     "state": {},
+     "unlock_level": 1,
+     "x": -9.6,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": -12.0
+    },
+    {
+     "asset": {
+      "etch_name": "school",
+      "generator_kind": "building",
+      "generator_type": "school",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 6277,
+      "variant": "town"
+     },
+     "building_type": "school",
+     "camera_spot": [
+      2.0,
+      8.0,
+      -2.8000000000000007
+     ],
+     "clock_spot": null,
+     "door_world": [
+      2.0,
+      0.0,
+      -12.8
+     ],
+     "id": "school",
+     "label": "Market School",
+     "lot_id": "lot_school",
+     "size_m": [
+      11.0,
+      6.8,
+      7.4
+     ],
+     "smoke_spots": [],
+     "stand_spot": [
+      2.0,
+      0.0,
+      -10.2
+     ],
+     "state": {},
+     "unlock_level": 1,
+     "x": 2.0,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": -16.5
+    },
+    {
+     "asset": {
+      "etch_name": "post office",
+      "generator_kind": "building",
+      "generator_type": "post_office",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 786,
+      "variant": "town"
+     },
+     "building_type": "post_office",
+     "camera_spot": [
+      15.5,
+      8.0,
+      0.0
+     ],
+     "clock_spot": null,
+     "door_world": [
+      15.5,
+      0.0,
+      -10.0
+     ],
+     "id": "post_office",
+     "label": "Post Office",
+     "lot_id": "lot_post_office",
+     "size_m": [
+      7.6,
+      6.4,
+      7.0
+     ],
+     "smoke_spots": [],
+     "stand_spot": [
+      15.5,
+      0.0,
+      -7.8
+     ],
+     "state": {},
+     "unlock_level": 1,
+     "x": 15.5,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": -13.5
+    },
+    {
+     "asset": {
+      "etch_name": "bakery",
+      "generator_kind": "building",
+      "generator_type": "bakery",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 3121,
+      "variant": ""
+     },
+     "building_type": "bakery",
+     "camera_spot": [
+      -5.6,
+      8.0,
+      0.0
+     ],
+     "clock_spot": null,
+     "door_world": [
+      -15.6,
+      0.0,
+      0.0
+     ],
+     "id": "bakery",
+     "label": "Corner Bakery",
+     "lot_id": "lot_bakery",
+     "size_m": [
+      7.2,
+      5.8,
+      6.8
+     ],
+     "smoke_spots": [],
+     "stand_spot": [
+      -13.2,
+      0.0,
+      0.0
+     ],
+     "state": {},
+     "unlock_level": 1,
+     "x": -19.0,
+     "y": 0.0,
+     "yaw_deg": 90.0,
+     "z": 0.0
+    },
+    {
+     "asset": {
+      "etch_name": "library",
+      "generator_kind": "building",
+      "generator_type": "library",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 1862,
+      "variant": "town"
+     },
+     "building_type": "library",
+     "camera_spot": [
+      4.9,
+      8.0,
+      -1.0
+     ],
+     "clock_spot": null,
+     "door_world": [
+      14.9,
+      0.0,
+      -1.0
+     ],
+     "id": "library",
+     "label": "Town Library",
+     "lot_id": "lot_library",
+     "size_m": [
+      7.4,
+      6.6,
+      7.2
+     ],
+     "smoke_spots": [],
+     "stand_spot": [
+      12.6,
+      0.0,
+      -1.0
+     ],
+     "state": {},
+     "unlock_level": 1,
+     "x": 18.5,
+     "y": 0.0,
+     "yaw_deg": -90.0,
+     "z": -1.0
+    },
+    {
+     "asset": {
+      "etch_name": "potion shop",
+      "generator_kind": "building",
+      "generator_type": "potion_shop",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 2374,
+      "variant": ""
+     },
+     "building_type": "potion_shop",
+     "camera_spot": [
+      -12.0,
+      8.0,
+      -0.40000000000000036
+     ],
+     "clock_spot": null,
+     "door_world": [
+      -12.0,
+      0.0,
+      9.6
+     ],
+     "id": "potion_shop",
+     "label": "Bramble's Potion Shop",
+     "lot_id": "lot_potion_shop",
+     "size_m": [
+      7.0,
+      6.0,
+      6.0
+     ],
+     "smoke_spots": [],
+     "stand_spot": [
+      -12.0,
+      0.0,
+      8.0
+     ],
+     "state": {},
+     "unlock_level": 1,
+     "x": -12.0,
+     "y": 0.0,
+     "yaw_deg": 180.0,
+     "z": 12.6
+    },
+    {
+     "asset": {
+      "etch_name": "cottage",
+      "generator_kind": "building",
+      "generator_type": "cottage",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {
+       "roof": "thatch",
+       "walls": "sandstone"
+      },
+      "seed": 3696,
+      "variant": "town"
+     },
+     "building_type": "cottage",
+     "camera_spot": [
+      10.5,
+      8.0,
+      12.5
+     ],
+     "clock_spot": null,
+     "door_world": [
+      10.5,
+      0.0,
+      22.5
+     ],
+     "id": "cottage_1",
+     "label": "Meadow Cottage",
+     "lot_id": "lot_cottage_1",
+     "size_m": [
+      6.8,
+      5.2,
+      6.0
+     ],
+     "smoke_spots": [],
+     "stand_spot": [
+      10.5,
+      0.0,
+      21.6
+     ],
+     "state": {},
+     "unlock_level": 1,
+     "x": 10.5,
+     "y": 0.0,
+     "yaw_deg": 180.0,
+     "z": 25.5
+    },
+    {
+     "asset": {
+      "etch_name": "market stall",
+      "generator_kind": "building",
+      "generator_type": "market_stall",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {
+       "awning": "#c95b3c"
+      },
+      "part_materials": {},
+      "seed": 2886,
+      "variant": ""
+     },
+     "building_type": "market_stall",
+     "camera_spot": [
+      6.8,
+      8.0,
+      5.3
+     ],
+     "clock_spot": null,
+     "door_world": [
+      6.8,
+      0.0,
+      -4.7
+     ],
+     "id": "market_stall",
+     "label": "Market Stall",
+     "lot_id": "lot_market_stall",
+     "size_m": [
+      3.3,
+      2.4,
+      3.0
+     ],
+     "smoke_spots": [],
+     "stand_spot": [
+      6.8,
+      0.0,
+      -3.5
+     ],
+     "state": {},
+     "unlock_level": 1,
+     "x": 6.8,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": -6.2
+    },
+    {
+     "asset": {
+      "etch_name": "theatre",
+      "generator_kind": "building",
+      "generator_type": "theatre",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 2571,
+      "variant": ""
+     },
+     "building_type": "theatre",
+     "camera_spot": [
+      34.0,
+      8.0,
+      1.1999999999999993
+     ],
+     "clock_spot": null,
+     "door_world": [
+      34.0,
+      0.0,
+      -8.8
+     ],
+     "id": "theatre",
+     "label": "Market Theatre",
+     "lot_id": "lot_theatre",
+     "size_m": [
+      9.0,
+      7.8,
+      7.4
+     ],
+     "smoke_spots": [],
+     "stand_spot": [
+      34.0,
+      0.0,
+      -6.2
+     ],
+     "state": {},
+     "unlock_level": 1,
+     "x": 34.0,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": -12.5
+    },
+    {
+     "asset": {
+      "etch_name": "terrace house",
+      "generator_kind": "building",
+      "generator_type": "terrace_house",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {
+       "roof": "terracotta",
+       "walls": "limestone"
+      },
+      "seed": 465,
+      "variant": ""
+     },
+     "building_type": "terrace_house",
+     "camera_spot": [
+      43.5,
+      8.0,
+      1.3000000000000007
+     ],
+     "clock_spot": null,
+     "door_world": [
+      43.5,
+      0.0,
+      -8.7
+     ],
+     "id": "house_44",
+     "label": "44 East Terrace",
+     "lot_id": "lot_house_44",
+     "size_m": [
+      5.4,
+      7.8,
+      7.6
+     ],
+     "smoke_spots": [],
+     "stand_spot": [
+      43.5,
+      0.0,
+      -6.2
+     ],
+     "state": {},
+     "unlock_level": 1,
+     "x": 43.5,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": -12.5
+    },
+    {
+     "asset": {
+      "etch_name": "terrace house",
+      "generator_kind": "building",
+      "generator_type": "terrace_house",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {
+       "walls": "#d9b29a"
+      },
+      "part_materials": {
+       "roof": "slate",
+       "walls": "sandstone"
+      },
+      "seed": 5510,
+      "variant": ""
+     },
+     "building_type": "terrace_house",
+     "camera_spot": [
+      49.0,
+      8.0,
+      1.3000000000000007
+     ],
+     "clock_spot": null,
+     "door_world": [
+      49.0,
+      0.0,
+      -8.7
+     ],
+     "id": "house_45",
+     "label": "45 East Terrace",
+     "lot_id": "lot_house_45",
+     "size_m": [
+      5.4,
+      7.8,
+      7.6
+     ],
+     "smoke_spots": [],
+     "stand_spot": [
+      49.0,
+      0.0,
+      -6.2
+     ],
+     "state": {},
+     "unlock_level": 1,
+     "x": 49.0,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": -12.5
+    },
+    {
+     "asset": {
+      "etch_name": "station",
+      "generator_kind": "building",
+      "generator_type": "station",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 2429,
+      "variant": "town"
+     },
+     "building_type": "station",
+     "camera_spot": [
+      40.0,
+      8.0,
+      -0.40000000000000036
+     ],
+     "clock_spot": null,
+     "door_world": [
+      40.0,
+      0.0,
+      9.6
+     ],
+     "id": "freight_depot",
+     "label": "Freight Depot",
+     "lot_id": "lot_freight_depot",
+     "size_m": [
+      9.8,
+      6.5,
+      6.0
+     ],
+     "smoke_spots": [],
+     "stand_spot": [
+      40.0,
+      0.0,
+      8.2
+     ],
+     "state": {},
+     "unlock_level": 1,
+     "x": 40.0,
+     "y": 0.0,
+     "yaw_deg": 180.0,
+     "z": 12.6
+    },
+    {
+     "asset": {
+      "etch_name": "boathouse",
+      "generator_kind": "building",
+      "generator_type": "boathouse",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 6112,
+      "variant": ""
+     },
+     "building_type": "boathouse",
+     "camera_spot": [
+      30.5,
+      8.0,
+      11.899999999999999
+     ],
+     "clock_spot": null,
+     "door_world": [
+      30.5,
+      0.0,
+      21.9
+     ],
+     "id": "boathouse",
+     "label": "River Boathouse",
+     "lot_id": "lot_boathouse",
+     "size_m": [
+      6.2,
+      5.0,
+      6.6
+     ],
+     "smoke_spots": [],
+     "stand_spot": [
+      30.5,
+      0.0,
+      21.4
+     ],
+     "state": {},
+     "unlock_level": 1,
+     "x": 30.5,
+     "y": 0.0,
+     "yaw_deg": 180.0,
+     "z": 25.2
+    },
+    {
+     "asset": {
+      "etch_name": "bandstand",
+      "generator_kind": "building",
+      "generator_type": "bandstand",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 5121,
+      "variant": ""
+     },
+     "building_type": "bandstand",
+     "camera_spot": [
+      -12.0,
+      8.0,
+      18.2
+     ],
+     "clock_spot": null,
+     "door_world": [
+      -12.0,
+      0.0,
+      28.2
+     ],
+     "id": "bandstand",
+     "label": "Hedge Bandstand",
+     "lot_id": "lot_bandstand",
+     "size_m": [
+      5.2,
+      5.5,
+      5.6
+     ],
+     "smoke_spots": [],
+     "stand_spot": [
+      -12.0,
+      0.0,
+      26.8
+     ],
+     "state": {},
+     "unlock_level": 1,
+     "x": -12.0,
+     "y": 0.0,
+     "yaw_deg": 180.0,
+     "z": 31.0
+    }
+   ],
+   "environment": {
+    "default_look": "lamplit",
+    "overview_camera_look_at": [
+     6.0,
+     0.8,
+     2.0
+    ],
+    "overview_camera_pos": [
+     0.0,
+     34.0,
+     52.0
+    ],
+    "river_flow_dir": [
+     1.0,
+     0.0
+    ],
+    "sun_azimuth_offset_deg": 0.0
+   },
+   "grid": {
+    "chunk_size": 8,
+    "depth_tiles": 20,
+    "patches": [
+     {
+      "depth_m": 56.5,
+      "name": "ground_north",
+      "surface": "grass",
+      "tags": [],
+      "width_m": 112.0,
+      "x": 0.0,
+      "y": -0.02,
+      "z": -11.75,
+      "zone": "none"
+     },
+     {
+      "depth_m": 19.5,
+      "name": "ground_south",
+      "surface": "grass",
+      "tags": [],
+      "width_m": 112.0,
+      "x": 0.0,
+      "y": -0.02,
+      "z": 30.25,
+      "zone": "none"
+     },
+     {
+      "depth_m": 13.0,
+      "name": "square",
+      "surface": "cobble",
+      "tags": [],
+      "width_m": 22.0,
+      "x": 0.0,
+      "y": 0.0,
+      "z": -2.0,
+      "zone": "civic"
+     },
+     {
+      "depth_m": 13.0,
+      "name": "east_plaza",
+      "surface": "plaza",
+      "tags": [],
+      "width_m": 24.0,
+      "x": 39.0,
+      "y": 0.0,
+      "z": -3.0,
+      "zone": "commercial"
+     },
+     {
+      "depth_m": 4.0,
+      "name": "main_street",
+      "surface": "road",
+      "tags": [],
+      "width_m": 108.0,
+      "x": 0.0,
+      "y": 0.01,
+      "z": 6.5,
+      "zone": "none"
+     },
+     {
+      "depth_m": 16.0,
+      "name": "bridge_path",
+      "surface": "cobble",
+      "tags": [],
+      "width_m": 6.0,
+      "x": 0.0,
+      "y": 0.02,
+      "z": 16.5,
+      "zone": "none"
+     },
+     {
+      "depth_m": 4.0,
+      "name": "river",
+      "surface": "water",
+      "tags": [
+       "unwalkable"
+      ],
+      "width_m": 112.0,
+      "x": 0.0,
+      "y": -0.08,
+      "z": 18.5,
+      "zone": "none"
+     },
+     {
+      "depth_m": 4.6,
+      "name": "bridge",
+      "surface": "bridge",
+      "tags": [],
+      "width_m": 6.4,
+      "x": 0.0,
+      "y": 0.06,
+      "z": 18.5,
+      "zone": "none"
+     },
+     {
+      "depth_m": 17.5,
+      "name": "park_green",
+      "surface": "park",
+      "tags": [],
+      "width_m": 106.0,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 29.25,
+      "zone": "park"
+     }
+    ],
+    "tile_m": 4.0,
+    "width_tiles": 28
+   },
+   "id": "market-town",
+   "lots": [
+    {
+     "approach_node_id": "n_clock",
+     "depth_m": 4.0,
+     "id": "lot_clock_tower",
+     "tags": [],
+     "unlock_level": 1,
+     "width_m": 4.0,
+     "x": 0.0,
+     "yaw_deg": 0.0,
+     "z": -2.0,
+     "zone": "civic"
+    },
+    {
+     "approach_node_id": "n_h42",
+     "depth_m": 7.6,
+     "id": "lot_house_42",
+     "tags": [],
+     "unlock_level": 1,
+     "width_m": 6.4,
+     "x": -16.0,
+     "yaw_deg": 0.0,
+     "z": -12.0,
+     "zone": "residential"
+    },
+    {
+     "approach_node_id": "n_h43",
+     "depth_m": 7.6,
+     "id": "lot_house_43",
+     "tags": [],
+     "unlock_level": 1,
+     "width_m": 6.4,
+     "x": -9.6,
+     "yaw_deg": 0.0,
+     "z": -12.0,
+     "zone": "residential"
+    },
+    {
+     "approach_node_id": "n_school",
+     "depth_m": 7.4,
+     "id": "lot_school",
+     "tags": [],
+     "unlock_level": 1,
+     "width_m": 11.0,
+     "x": 2.0,
+     "yaw_deg": 0.0,
+     "z": -16.5,
+     "zone": "civic"
+    },
+    {
+     "approach_node_id": "n_post",
+     "depth_m": 7.0,
+     "id": "lot_post_office",
+     "tags": [],
+     "unlock_level": 1,
+     "width_m": 7.6,
+     "x": 15.5,
+     "yaw_deg": 0.0,
+     "z": -13.5,
+     "zone": "civic"
+    },
+    {
+     "approach_node_id": "n_bakery",
+     "depth_m": 6.8,
+     "id": "lot_bakery",
+     "tags": [],
+     "unlock_level": 1,
+     "width_m": 7.2,
+     "x": -19.0,
+     "yaw_deg": 90.0,
+     "z": 0.0,
+     "zone": "commercial"
+    },
+    {
+     "approach_node_id": "n_library",
+     "depth_m": 7.2,
+     "id": "lot_library",
+     "tags": [],
+     "unlock_level": 1,
+     "width_m": 7.4,
+     "x": 18.5,
+     "yaw_deg": -90.0,
+     "z": -1.0,
+     "zone": "civic"
+    },
+    {
+     "approach_node_id": "n_potion",
+     "depth_m": 6.0,
+     "id": "lot_potion_shop",
+     "tags": [],
+     "unlock_level": 1,
+     "width_m": 7.0,
+     "x": -12.0,
+     "yaw_deg": 180.0,
+     "z": 12.6,
+     "zone": "commercial"
+    },
+    {
+     "approach_node_id": "n_cottage",
+     "depth_m": 6.0,
+     "id": "lot_cottage_1",
+     "tags": [],
+     "unlock_level": 1,
+     "width_m": 6.8,
+     "x": 10.5,
+     "yaw_deg": 180.0,
+     "z": 25.5,
+     "zone": "residential"
+    },
+    {
+     "approach_node_id": "n_stall",
+     "depth_m": 3.0,
+     "id": "lot_market_stall",
+     "tags": [],
+     "unlock_level": 1,
+     "width_m": 3.3,
+     "x": 6.8,
+     "yaw_deg": 0.0,
+     "z": -6.2,
+     "zone": "commercial"
+    },
+    {
+     "approach_node_id": "n_theatre",
+     "depth_m": 7.4,
+     "id": "lot_theatre",
+     "tags": [],
+     "unlock_level": 1,
+     "width_m": 9.0,
+     "x": 34.0,
+     "yaw_deg": 0.0,
+     "z": -12.5,
+     "zone": "civic"
+    },
+    {
+     "approach_node_id": "n_h44",
+     "depth_m": 7.6,
+     "id": "lot_house_44",
+     "tags": [],
+     "unlock_level": 1,
+     "width_m": 5.4,
+     "x": 43.5,
+     "yaw_deg": 0.0,
+     "z": -12.5,
+     "zone": "residential"
+    },
+    {
+     "approach_node_id": "n_h45",
+     "depth_m": 7.6,
+     "id": "lot_house_45",
+     "tags": [],
+     "unlock_level": 1,
+     "width_m": 5.4,
+     "x": 49.0,
+     "yaw_deg": 0.0,
+     "z": -12.5,
+     "zone": "residential"
+    },
+    {
+     "approach_node_id": "n_depot",
+     "depth_m": 6.0,
+     "id": "lot_freight_depot",
+     "tags": [],
+     "unlock_level": 1,
+     "width_m": 9.8,
+     "x": 40.0,
+     "yaw_deg": 180.0,
+     "z": 12.6,
+     "zone": "commercial"
+    },
+    {
+     "approach_node_id": "n_boathouse",
+     "depth_m": 6.6,
+     "id": "lot_boathouse",
+     "tags": [],
+     "unlock_level": 1,
+     "width_m": 6.2,
+     "x": 30.5,
+     "yaw_deg": 180.0,
+     "z": 25.2,
+     "zone": "park"
+    },
+    {
+     "approach_node_id": "n_bandstand",
+     "depth_m": 5.6,
+     "id": "lot_bandstand",
+     "tags": [],
+     "unlock_level": 1,
+     "width_m": 5.2,
+     "x": -12.0,
+     "yaw_deg": 180.0,
+     "z": 31.0,
+     "zone": "park"
+    }
+   ],
+   "name": "Market Town",
+   "network": {
+    "edges": [
+     {
+      "bidirectional": true,
+      "end": "n_sq_south",
+      "id": "e_road_w",
+      "kerb": false,
+      "kind": "road",
+      "start": "n_sq_west",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_sq_east",
+      "id": "e_road_e",
+      "kerb": false,
+      "kind": "road",
+      "start": "n_sq_south",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_east_road",
+      "id": "e_road_east_q",
+      "kerb": false,
+      "kind": "road",
+      "start": "n_sq_east",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_east_end",
+      "id": "e_road_east_end",
+      "kerb": false,
+      "kind": "road",
+      "start": "n_east_road",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_sq_center",
+      "id": "e_sq_axis",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_sq_south",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_clock",
+      "id": "e_clock",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_sq_center",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_sq_nw",
+      "id": "e_sq_nw",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_sq_center",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_sq_ne",
+      "id": "e_sq_ne",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_sq_center",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_bakery",
+      "id": "e_w_bakery",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_sq_nw",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_sq_west",
+      "id": "e_bakery_road",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_bakery",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_h42",
+      "id": "e_h42_nw",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_sq_nw",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_h43",
+      "id": "e_h42_h43",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_h42",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_sq_nw",
+      "id": "e_h43_nw",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_h43",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_school",
+      "id": "e_school_nw",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_sq_nw",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_school",
+      "id": "e_school_ne",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_sq_ne",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_stall",
+      "id": "e_stall_ne",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_sq_ne",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_post",
+      "id": "e_post_ne",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_sq_ne",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_library",
+      "id": "e_lib_ne",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_sq_ne",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_sq_east",
+      "id": "e_lib_road",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_library",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_potion",
+      "id": "e_potion",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_sq_west",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_east_plaza",
+      "id": "e_east_plaza",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_east_road",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_theatre",
+      "id": "e_theatre",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_east_plaza",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_h44",
+      "id": "e_h44",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_east_plaza",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_h45",
+      "id": "e_h45",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_h44",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_depot",
+      "id": "e_depot",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_east_road",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_bridge_n",
+      "id": "e_bridge_approach",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_sq_south",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_bridge_s",
+      "id": "e_bridge_span",
+      "kerb": false,
+      "kind": "bridge",
+      "start": "n_bridge_n",
+      "tags": [],
+      "width_m": 4.6
+     },
+     {
+      "bidirectional": true,
+      "end": "n_cottage",
+      "id": "e_cottage",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_bridge_s",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_boathouse",
+      "id": "e_boathouse",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_cottage",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_park_west",
+      "id": "e_park_west",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_bridge_s",
+      "tags": [],
+      "width_m": 4.0
+     },
+     {
+      "bidirectional": true,
+      "end": "n_bandstand",
+      "id": "e_bandstand",
+      "kerb": false,
+      "kind": "footpath",
+      "start": "n_park_west",
+      "tags": [],
+      "width_m": 4.0
+     }
+    ],
+    "nodes": [
+     {
+      "id": "n_sq_south",
+      "kind": "junction",
+      "tags": [],
+      "x": 0.0,
+      "y": 0.0,
+      "z": 6.5
+     },
+     {
+      "id": "n_sq_west",
+      "kind": "junction",
+      "tags": [],
+      "x": -12.0,
+      "y": 0.0,
+      "z": 6.5
+     },
+     {
+      "id": "n_sq_east",
+      "kind": "junction",
+      "tags": [],
+      "x": 12.0,
+      "y": 0.0,
+      "z": 6.5
+     },
+     {
+      "id": "n_sq_center",
+      "kind": "junction",
+      "tags": [],
+      "x": 0.0,
+      "y": 0.0,
+      "z": 2.0
+     },
+     {
+      "id": "n_sq_nw",
+      "kind": "junction",
+      "tags": [],
+      "x": -11.5,
+      "y": 0.0,
+      "z": -3.5
+     },
+     {
+      "id": "n_sq_ne",
+      "kind": "junction",
+      "tags": [],
+      "x": 11.5,
+      "y": 0.0,
+      "z": -3.5
+     },
+     {
+      "id": "n_clock",
+      "kind": "door",
+      "tags": [],
+      "x": 0.0,
+      "y": 0.0,
+      "z": 1.2
+     },
+     {
+      "id": "n_h42",
+      "kind": "door",
+      "tags": [],
+      "x": -16.0,
+      "y": 0.0,
+      "z": -5.6
+     },
+     {
+      "id": "n_h43",
+      "kind": "door",
+      "tags": [],
+      "x": -9.6,
+      "y": 0.0,
+      "z": -5.6
+     },
+     {
+      "id": "n_school",
+      "kind": "door",
+      "tags": [],
+      "x": 2.0,
+      "y": 0.0,
+      "z": -10.2
+     },
+     {
+      "id": "n_stall",
+      "kind": "door",
+      "tags": [],
+      "x": 6.8,
+      "y": 0.0,
+      "z": -3.5
+     },
+     {
+      "id": "n_post",
+      "kind": "door",
+      "tags": [],
+      "x": 15.5,
+      "y": 0.0,
+      "z": -7.8
+     },
+     {
+      "id": "n_bakery",
+      "kind": "door",
+      "tags": [],
+      "x": -13.2,
+      "y": 0.0,
+      "z": 0.0
+     },
+     {
+      "id": "n_library",
+      "kind": "door",
+      "tags": [],
+      "x": 12.6,
+      "y": 0.0,
+      "z": -1.0
+     },
+     {
+      "id": "n_potion",
+      "kind": "door",
+      "tags": [],
+      "x": -12.0,
+      "y": 0.0,
+      "z": 8.0
+     },
+     {
+      "id": "n_east_road",
+      "kind": "junction",
+      "tags": [],
+      "x": 34.0,
+      "y": 0.0,
+      "z": 6.5
+     },
+     {
+      "id": "n_east_end",
+      "kind": "junction",
+      "tags": [],
+      "x": 46.0,
+      "y": 0.0,
+      "z": 6.5
+     },
+     {
+      "id": "n_east_plaza",
+      "kind": "junction",
+      "tags": [],
+      "x": 39.0,
+      "y": 0.0,
+      "z": -2.5
+     },
+     {
+      "id": "n_theatre",
+      "kind": "door",
+      "tags": [],
+      "x": 34.0,
+      "y": 0.0,
+      "z": -6.2
+     },
+     {
+      "id": "n_h44",
+      "kind": "door",
+      "tags": [],
+      "x": 43.5,
+      "y": 0.0,
+      "z": -6.2
+     },
+     {
+      "id": "n_h45",
+      "kind": "door",
+      "tags": [],
+      "x": 49.0,
+      "y": 0.0,
+      "z": -6.2
+     },
+     {
+      "id": "n_depot",
+      "kind": "door",
+      "tags": [],
+      "x": 40.0,
+      "y": 0.0,
+      "z": 8.2
+     },
+     {
+      "id": "n_bridge_n",
+      "kind": "crossing",
+      "tags": [],
+      "x": 0.0,
+      "y": 0.0,
+      "z": 14.8
+     },
+     {
+      "id": "n_bridge_s",
+      "kind": "crossing",
+      "tags": [],
+      "x": 0.0,
+      "y": 0.0,
+      "z": 22.2
+     },
+     {
+      "id": "n_cottage",
+      "kind": "door",
+      "tags": [],
+      "x": 10.5,
+      "y": 0.0,
+      "z": 21.6
+     },
+     {
+      "id": "n_boathouse",
+      "kind": "door",
+      "tags": [],
+      "x": 30.5,
+      "y": 0.0,
+      "z": 21.4
+     },
+     {
+      "id": "n_park_west",
+      "kind": "junction",
+      "tags": [],
+      "x": -12.0,
+      "y": 0.0,
+      "z": 23.0
+     },
+     {
+      "id": "n_bandstand",
+      "kind": "door",
+      "tags": [],
+      "x": -12.0,
+      "y": 0.0,
+      "z": 26.8
+     }
+    ]
+   },
+   "places": {
+    "bakery": {
+     "approach_node_id": "n_bakery",
+     "bell_note": null,
+     "camera_look_at": [
+      -19.0,
+      2.32,
+      0.0
+     ],
+     "camera_spot": [
+      -5.6,
+      8.0,
+      0.0
+     ],
+     "game": "cube-cakes",
+     "id": "bakery",
+     "jobs": [],
+     "label": "Corner Bakery",
+     "lot_id": "lot_bakery",
+     "stand_spots": [
+      [
+       -13.2,
+       0.0,
+       0.0
+      ]
+     ],
+     "target_id": "bakery"
+    },
+    "bandstand": {
+     "approach_node_id": "n_bandstand",
+     "bell_note": null,
+     "camera_look_at": [
+      -12.0,
+      2.2,
+      31.0
+     ],
+     "camera_spot": [
+      -12.0,
+      8.0,
+      18.2
+     ],
+     "game": "treasure-maze",
+     "id": "bandstand",
+     "jobs": [],
+     "label": "Hedge Bandstand",
+     "lot_id": "lot_bandstand",
+     "stand_spots": [
+      [
+       -12.0,
+       0.0,
+       26.8
+      ]
+     ],
+     "target_id": "bandstand"
+    },
+    "boathouse": {
+     "approach_node_id": "n_boathouse",
+     "bell_note": null,
+     "camera_look_at": [
+      30.5,
+      2.0,
+      25.2
+     ],
+     "camera_spot": [
+      30.5,
+      8.0,
+      11.899999999999999
+     ],
+     "game": null,
+     "id": "boathouse",
+     "jobs": [],
+     "label": "River Boathouse",
+     "lot_id": "lot_boathouse",
+     "stand_spots": [
+      [
+       30.5,
+       0.0,
+       21.4
+      ]
+     ],
+     "target_id": "boathouse"
+    },
+    "clock_tower": {
+     "approach_node_id": "n_clock",
+     "bell_note": null,
+     "camera_look_at": [
+      0.0,
+      5.6000000000000005,
+      -2.0
+     ],
+     "camera_spot": [
+      0.0,
+      8.0,
+      10.0
+     ],
+     "game": "turn-the-day",
+     "id": "clock_tower",
+     "jobs": [],
+     "label": "Clock Tower",
+     "lot_id": "lot_clock_tower",
+     "stand_spots": [
+      [
+       0.0,
+       0.0,
+       1.2
+      ]
+     ],
+     "target_id": "clock_tower"
+    },
+    "cottage_1": {
+     "approach_node_id": "n_cottage",
+     "bell_note": null,
+     "camera_look_at": [
+      10.5,
+      2.08,
+      25.5
+     ],
+     "camera_spot": [
+      10.5,
+      8.0,
+      12.5
+     ],
+     "game": null,
+     "id": "cottage_1",
+     "jobs": [],
+     "label": "Meadow Cottage",
+     "lot_id": "lot_cottage_1",
+     "stand_spots": [
+      [
+       10.5,
+       0.0,
+       21.6
+      ]
+     ],
+     "target_id": "cottage_1"
+    },
+    "freight_depot": {
+     "approach_node_id": "n_depot",
+     "bell_note": null,
+     "camera_look_at": [
+      40.0,
+      2.6,
+      12.6
+     ],
+     "camera_spot": [
+      40.0,
+      8.0,
+      -0.40000000000000036
+     ],
+     "game": "freight-shift",
+     "id": "freight_depot",
+     "jobs": [],
+     "label": "Freight Depot",
+     "lot_id": "lot_freight_depot",
+     "stand_spots": [
+      [
+       40.0,
+       0.0,
+       8.2
+      ]
+     ],
+     "target_id": "freight_depot"
+    },
+    "house_42": {
+     "approach_node_id": "n_h42",
+     "bell_note": null,
+     "camera_look_at": [
+      -16.0,
+      2.8800000000000003,
+      -12.0
+     ],
+     "camera_spot": [
+      -16.0,
+      8.0,
+      1.8000000000000007
+     ],
+     "game": null,
+     "id": "house_42",
+     "jobs": [],
+     "label": "42 Market Row",
+     "lot_id": "lot_house_42",
+     "stand_spots": [
+      [
+       -16.0,
+       0.0,
+       -5.6
+      ]
+     ],
+     "target_id": "house_42"
+    },
+    "house_43": {
+     "approach_node_id": "n_h43",
+     "bell_note": null,
+     "camera_look_at": [
+      -9.6,
+      2.8800000000000003,
+      -12.0
+     ],
+     "camera_spot": [
+      -9.6,
+      8.0,
+      1.8000000000000007
+     ],
+     "game": null,
+     "id": "house_43",
+     "jobs": [],
+     "label": "43 Market Row",
+     "lot_id": "lot_house_43",
+     "stand_spots": [
+      [
+       -9.6,
+       0.0,
+       -5.6
+      ]
+     ],
+     "target_id": "house_43"
+    },
+    "house_44": {
+     "approach_node_id": "n_h44",
+     "bell_note": null,
+     "camera_look_at": [
+      43.5,
+      3.12,
+      -12.5
+     ],
+     "camera_spot": [
+      43.5,
+      8.0,
+      1.3000000000000007
+     ],
+     "game": null,
+     "id": "house_44",
+     "jobs": [],
+     "label": "44 East Terrace",
+     "lot_id": "lot_house_44",
+     "stand_spots": [
+      [
+       43.5,
+       0.0,
+       -6.2
+      ]
+     ],
+     "target_id": "house_44"
+    },
+    "house_45": {
+     "approach_node_id": "n_h45",
+     "bell_note": null,
+     "camera_look_at": [
+      49.0,
+      3.12,
+      -12.5
+     ],
+     "camera_spot": [
+      49.0,
+      8.0,
+      1.3000000000000007
+     ],
+     "game": null,
+     "id": "house_45",
+     "jobs": [],
+     "label": "45 East Terrace",
+     "lot_id": "lot_house_45",
+     "stand_spots": [
+      [
+       49.0,
+       0.0,
+       -6.2
+      ]
+     ],
+     "target_id": "house_45"
+    },
+    "library": {
+     "approach_node_id": "n_library",
+     "bell_note": null,
+     "camera_look_at": [
+      18.5,
+      2.64,
+      -1.0
+     ],
+     "camera_spot": [
+      4.9,
+      8.0,
+      -1.0
+     ],
+     "game": null,
+     "id": "library",
+     "jobs": [],
+     "label": "Town Library",
+     "lot_id": "lot_library",
+     "stand_spots": [
+      [
+       12.6,
+       0.0,
+       -1.0
+      ]
+     ],
+     "target_id": "library"
+    },
+    "market_stall": {
+     "approach_node_id": "n_stall",
+     "bell_note": null,
+     "camera_look_at": [
+      6.8,
+      0.96,
+      -6.2
+     ],
+     "camera_spot": [
+      6.8,
+      8.0,
+      5.3
+     ],
+     "game": null,
+     "id": "market_stall",
+     "jobs": [],
+     "label": "Market Stall",
+     "lot_id": "lot_market_stall",
+     "stand_spots": [
+      [
+       6.8,
+       0.0,
+       -3.5
+      ]
+     ],
+     "target_id": "market_stall"
+    },
+    "post_office": {
+     "approach_node_id": "n_post",
+     "bell_note": null,
+     "camera_look_at": [
+      15.5,
+      2.5600000000000005,
+      -13.5
+     ],
+     "camera_spot": [
+      15.5,
+      8.0,
+      0.0
+     ],
+     "game": "post-island",
+     "id": "post_office",
+     "jobs": [],
+     "label": "Post Office",
+     "lot_id": "lot_post_office",
+     "stand_spots": [
+      [
+       15.5,
+       0.0,
+       -7.8
+      ]
+     ],
+     "target_id": "post_office"
+    },
+    "potion_shop": {
+     "approach_node_id": "n_potion",
+     "bell_note": null,
+     "camera_look_at": [
+      -12.0,
+      2.4000000000000004,
+      12.6
+     ],
+     "camera_spot": [
+      -12.0,
+      8.0,
+      -0.40000000000000036
+     ],
+     "game": "potion-shop",
+     "id": "potion_shop",
+     "jobs": [],
+     "label": "Bramble's Potion Shop",
+     "lot_id": "lot_potion_shop",
+     "stand_spots": [
+      [
+       -12.0,
+       0.0,
+       8.0
+      ]
+     ],
+     "target_id": "potion_shop"
+    },
+    "school": {
+     "approach_node_id": "n_school",
+     "bell_note": null,
+     "camera_look_at": [
+      2.0,
+      2.72,
+      -16.5
+     ],
+     "camera_spot": [
+      2.0,
+      8.0,
+      -2.8000000000000007
+     ],
+     "game": null,
+     "id": "school",
+     "jobs": [],
+     "label": "Market School",
+     "lot_id": "lot_school",
+     "stand_spots": [
+      [
+       2.0,
+       0.0,
+       -10.2
+      ]
+     ],
+     "target_id": "school"
+    },
+    "theatre": {
+     "approach_node_id": "n_theatre",
+     "bell_note": null,
+     "camera_look_at": [
+      34.0,
+      3.12,
+      -12.5
+     ],
+     "camera_spot": [
+      34.0,
+      8.0,
+      1.1999999999999993
+     ],
+     "game": "silly-theatre",
+     "id": "theatre",
+     "jobs": [],
+     "label": "Market Theatre",
+     "lot_id": "lot_theatre",
+     "stand_spots": [
+      [
+       34.0,
+       0.0,
+       -6.2
+      ]
+     ],
+     "target_id": "theatre"
+    }
+   },
+   "props": [
+    {
+     "asset": {
+      "etch_name": "street lamp",
+      "generator_kind": "street_prop",
+      "generator_type": "lamp",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "edge_id": null,
+     "id": "lamp_sq_w",
+     "label": "Lamp",
+     "lot_id": null,
+     "prop_type": "lamp",
+     "size_m": [
+      0.45,
+      3.44,
+      0.45
+     ],
+     "state": {},
+     "x": -5.5,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": 2.2
+    },
+    {
+     "asset": {
+      "etch_name": "street lamp",
+      "generator_kind": "street_prop",
+      "generator_type": "lamp",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "edge_id": null,
+     "id": "lamp_sq_e",
+     "label": "Lamp",
+     "lot_id": null,
+     "prop_type": "lamp",
+     "size_m": [
+      0.45,
+      3.44,
+      0.45
+     ],
+     "state": {},
+     "x": 5.5,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": 2.2
+    },
+    {
+     "asset": {
+      "etch_name": "fountain",
+      "generator_kind": "street_prop",
+      "generator_type": "fountain",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "edge_id": null,
+     "id": "fountain_sq",
+     "label": "Fountain",
+     "lot_id": null,
+     "prop_type": "fountain",
+     "size_m": [
+      3.0,
+      2.4,
+      3.0
+     ],
+     "state": {},
+     "x": 0.0,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": 2.0
+    },
+    {
+     "asset": {
+      "etch_name": "postbox",
+      "generator_kind": "street_prop",
+      "generator_type": "postbox",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "edge_id": null,
+     "id": "postbox_1",
+     "label": "Postbox",
+     "lot_id": null,
+     "prop_type": "postbox",
+     "size_m": [
+      0.84,
+      1.4,
+      0.6
+     ],
+     "state": {},
+     "x": 10.8,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": -8.2
+    },
+    {
+     "asset": {
+      "etch_name": "deciduous tree",
+      "generator_kind": "street_prop",
+      "generator_type": "tree",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "oak"
+     },
+     "edge_id": null,
+     "id": "tree_nw",
+     "label": "Tree",
+     "lot_id": null,
+     "prop_type": "tree",
+     "size_m": [
+      2.8600000000000003,
+      5.5,
+      2.8600000000000003
+     ],
+     "state": {},
+     "x": -24.5,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": -10.0
+    },
+    {
+     "asset": {
+      "etch_name": "deciduous tree",
+      "generator_kind": "street_prop",
+      "generator_type": "tree",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "birch"
+     },
+     "edge_id": null,
+     "id": "tree_ne",
+     "label": "Tree",
+     "lot_id": null,
+     "prop_type": "tree",
+     "size_m": [
+      2.9899999999999998,
+      5.75,
+      2.9899999999999998
+     ],
+     "state": {},
+     "x": 25.0,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": -10.5
+    },
+    {
+     "asset": {
+      "etch_name": "hedgerow",
+      "generator_kind": "street_prop",
+      "generator_type": "hedgerow",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "edge_id": null,
+     "id": "hedgerow_band_w",
+     "label": "Hedgerow",
+     "lot_id": null,
+     "prop_type": "hedgerow",
+     "size_m": [
+      2.95,
+      1.29,
+      0.68
+     ],
+     "state": {},
+     "x": -16.5,
+     "y": 0.0,
+     "yaw_deg": 90.0,
+     "z": 31.0
+    },
+    {
+     "asset": {
+      "etch_name": "hedgerow",
+      "generator_kind": "street_prop",
+      "generator_type": "hedgerow",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "edge_id": null,
+     "id": "hedgerow_band_e",
+     "label": "Hedgerow",
+     "lot_id": null,
+     "prop_type": "hedgerow",
+     "size_m": [
+      2.95,
+      1.29,
+      0.68
+     ],
+     "state": {},
+     "x": -7.5,
+     "y": 0.0,
+     "yaw_deg": 90.0,
+     "z": 31.0
+    },
+    {
+     "asset": {
+      "etch_name": "street lamp",
+      "generator_kind": "street_prop",
+      "generator_type": "lamp",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "edge_id": null,
+     "id": "lamp_h42",
+     "label": "Lamp",
+     "lot_id": null,
+     "prop_type": "lamp",
+     "size_m": [
+      0.45,
+      3.44,
+      0.45
+     ],
+     "state": {},
+     "x": -14.0,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": -5.5
+    },
+    {
+     "asset": {
+      "etch_name": "street lamp",
+      "generator_kind": "street_prop",
+      "generator_type": "lamp",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "edge_id": null,
+     "id": "lamp_road_w",
+     "label": "Lamp",
+     "lot_id": null,
+     "prop_type": "lamp",
+     "size_m": [
+      0.45,
+      3.44,
+      0.45
+     ],
+     "state": {},
+     "x": -10.0,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": 8.8
+    },
+    {
+     "asset": {
+      "etch_name": "street lamp",
+      "generator_kind": "street_prop",
+      "generator_type": "lamp",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "edge_id": null,
+     "id": "lamp_bridge",
+     "label": "Lamp",
+     "lot_id": null,
+     "prop_type": "lamp",
+     "size_m": [
+      0.45,
+      3.44,
+      0.45
+     ],
+     "state": {},
+     "x": -3.2,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": 15.8
+    },
+    {
+     "asset": {
+      "etch_name": "street lamp",
+      "generator_kind": "street_prop",
+      "generator_type": "lamp",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "edge_id": null,
+     "id": "lamp_park",
+     "label": "Lamp",
+     "lot_id": null,
+     "prop_type": "lamp",
+     "size_m": [
+      0.45,
+      3.44,
+      0.45
+     ],
+     "state": {},
+     "x": 4.0,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": 22.0
+    },
+    {
+     "asset": {
+      "etch_name": "street lamp",
+      "generator_kind": "street_prop",
+      "generator_type": "lamp",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "edge_id": null,
+     "id": "lamp_east_plaza",
+     "label": "Lamp",
+     "lot_id": null,
+     "prop_type": "lamp",
+     "size_m": [
+      0.45,
+      3.44,
+      0.45
+     ],
+     "state": {},
+     "x": 39.0,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": -4.5
+    },
+    {
+     "asset": {
+      "etch_name": "street lamp",
+      "generator_kind": "street_prop",
+      "generator_type": "lamp",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "edge_id": null,
+     "id": "lamp_depot",
+     "label": "Lamp",
+     "lot_id": null,
+     "prop_type": "lamp",
+     "size_m": [
+      0.45,
+      3.44,
+      0.45
+     ],
+     "state": {},
+     "x": 34.0,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": 9.2
+    },
+    {
+     "asset": {
+      "etch_name": "deciduous tree",
+      "generator_kind": "street_prop",
+      "generator_type": "tree",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "apple"
+     },
+     "edge_id": null,
+     "id": "tree_sw",
+     "label": "Tree",
+     "lot_id": null,
+     "prop_type": "tree",
+     "size_m": [
+      2.9899999999999998,
+      5.75,
+      2.9899999999999998
+     ],
+     "state": {},
+     "x": -22.5,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": 12.0
+    },
+    {
+     "asset": {
+      "etch_name": "evergreen tree",
+      "generator_kind": "street_prop",
+      "generator_type": "tree",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "spruce"
+     },
+     "edge_id": null,
+     "id": "tree_se",
+     "label": "Tree",
+     "lot_id": null,
+     "prop_type": "tree",
+     "size_m": [
+      2.9899999999999998,
+      5.75,
+      2.9899999999999998
+     ],
+     "state": {},
+     "x": 16.5,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": 12.5
+    },
+    {
+     "asset": {
+      "etch_name": "bush",
+      "generator_kind": "street_prop",
+      "generator_type": "bush",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "flowering"
+     },
+     "edge_id": null,
+     "id": "bush_sq_w",
+     "label": "Bush",
+     "lot_id": null,
+     "prop_type": "bush",
+     "size_m": [
+      1.7,
+      1.1,
+      1.6
+     ],
+     "state": {},
+     "x": -8.8,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": 3.6
+    },
+    {
+     "asset": {
+      "etch_name": "bush",
+      "generator_kind": "street_prop",
+      "generator_type": "bush",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "berry"
+     },
+     "edge_id": null,
+     "id": "bush_sq_e",
+     "label": "Bush",
+     "lot_id": null,
+     "prop_type": "bush",
+     "size_m": [
+      1.7,
+      1.1,
+      1.6
+     ],
+     "state": {},
+     "x": 8.8,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": 3.6
+    },
+    {
+     "asset": {
+      "etch_name": "hedgerow",
+      "generator_kind": "street_prop",
+      "generator_type": "hedgerow",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "edge_id": null,
+     "id": "hedgerow_band_sw",
+     "label": "Hedgerow",
+     "lot_id": null,
+     "prop_type": "hedgerow",
+     "size_m": [
+      2.95,
+      1.29,
+      0.68
+     ],
+     "state": {},
+     "x": -14.0,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": 35.0
+    },
+    {
+     "asset": {
+      "etch_name": "hedgerow",
+      "generator_kind": "street_prop",
+      "generator_type": "hedgerow",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "edge_id": null,
+     "id": "hedgerow_band_se",
+     "label": "Hedgerow",
+     "lot_id": null,
+     "prop_type": "hedgerow",
+     "size_m": [
+      2.95,
+      1.29,
+      0.68
+     ],
+     "state": {},
+     "x": -10.0,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": 35.0
+    },
+    {
+     "asset": {
+      "etch_name": "bench",
+      "generator_kind": "street_prop",
+      "generator_type": "bench",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "detailed"
+     },
+     "edge_id": null,
+     "id": "bench_sq_w",
+     "label": "Bench",
+     "lot_id": null,
+     "prop_type": "bench",
+     "size_m": [
+      1.8,
+      0.85,
+      0.6
+     ],
+     "state": {},
+     "x": -6.2,
+     "y": 0.0,
+     "yaw_deg": 90.0,
+     "z": -1.5
+    },
+    {
+     "asset": {
+      "etch_name": "bench",
+      "generator_kind": "street_prop",
+      "generator_type": "bench",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "detailed"
+     },
+     "edge_id": null,
+     "id": "bench_sq_e",
+     "label": "Bench",
+     "lot_id": null,
+     "prop_type": "bench",
+     "size_m": [
+      1.8,
+      0.85,
+      0.6
+     ],
+     "state": {},
+     "x": 6.2,
+     "y": 0.0,
+     "yaw_deg": -90.0,
+     "z": -1.5
+    },
+    {
+     "asset": {
+      "etch_name": "bench",
+      "generator_kind": "street_prop",
+      "generator_type": "bench",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "detailed"
+     },
+     "edge_id": null,
+     "id": "bench_park",
+     "label": "Bench",
+     "lot_id": null,
+     "prop_type": "bench",
+     "size_m": [
+      1.8,
+      0.85,
+      0.6
+     ],
+     "state": {},
+     "x": -6.0,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": 24.0
+    },
+    {
+     "asset": {
+      "etch_name": "bench",
+      "generator_kind": "street_prop",
+      "generator_type": "bench",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "detailed"
+     },
+     "edge_id": null,
+     "id": "bench_east",
+     "label": "Bench",
+     "lot_id": null,
+     "prop_type": "bench",
+     "size_m": [
+      1.8,
+      0.85,
+      0.6
+     ],
+     "state": {},
+     "x": 39.0,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": -0.5
+    },
+    {
+     "asset": {
+      "etch_name": "deciduous tree",
+      "generator_kind": "street_prop",
+      "generator_type": "tree",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "willow"
+     },
+     "edge_id": null,
+     "id": "tree_park_w",
+     "label": "Tree",
+     "lot_id": null,
+     "prop_type": "tree",
+     "size_m": [
+      2.9899999999999998,
+      5.75,
+      2.9899999999999998
+     ],
+     "state": {},
+     "x": -14.5,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": 25.5
+    },
+    {
+     "asset": {
+      "etch_name": "deciduous tree",
+      "generator_kind": "street_prop",
+      "generator_type": "tree",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "poplar"
+     },
+     "edge_id": null,
+     "id": "tree_park_e",
+     "label": "Tree",
+     "lot_id": null,
+     "prop_type": "tree",
+     "size_m": [
+      2.7300000000000004,
+      5.25,
+      2.7300000000000004
+     ],
+     "state": {},
+     "x": 22.0,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": 25.0
+    },
+    {
+     "asset": {
+      "etch_name": "deciduous tree",
+      "generator_kind": "street_prop",
+      "generator_type": "tree",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "oak"
+     },
+     "edge_id": null,
+     "id": "tree_east_n",
+     "label": "Tree",
+     "lot_id": null,
+     "prop_type": "tree",
+     "size_m": [
+      2.8600000000000003,
+      5.5,
+      2.8600000000000003
+     ],
+     "state": {},
+     "x": 28.0,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": -14.5
+    },
+    {
+     "asset": {
+      "etch_name": "bush",
+      "generator_kind": "street_prop",
+      "generator_type": "bush",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": "flowering"
+     },
+     "edge_id": null,
+     "id": "bush_cottage",
+     "label": "Bush",
+     "lot_id": null,
+     "prop_type": "bush",
+     "size_m": [
+      1.7,
+      1.1,
+      1.6
+     ],
+     "state": {},
+     "x": 6.2,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": 23.6
+    },
+    {
+     "asset": {
+      "etch_name": "bush",
+      "generator_kind": "street_prop",
+      "generator_type": "bush",
+      "params": {
+       "complexity": 3
+      },
+      "part_colours": {},
+      "part_materials": {},
+      "seed": 0,
+      "variant": ""
+     },
+     "edge_id": null,
+     "id": "bush_park",
+     "label": "Bush",
+     "lot_id": null,
+     "prop_type": "bush",
+     "size_m": [
+      1.7,
+      1.1,
+      1.6
+     ],
+     "state": {},
+     "x": -10.5,
+     "y": 0.0,
+     "yaw_deg": 0.0,
+     "z": 24.5
+    }
+   ],
+   "schema_version": 1,
+   "seed": 0,
+   "sim": {},
+   "style_region": "market_town"
+  },
+  "width_m": 112.0,
+  "world_id": "market-town",
+  "world_revision": "v1"
+ }
+}

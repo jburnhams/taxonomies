@@ -4,6 +4,13 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-29
 
+**New domain: `world`, the words for describing a game world** (branch `claude/project-thread-nqvozd`). Jonathan asked for consistent terms "all the way from highways to cutlery in a drawer", through the full process, before any world data is built. Process steps 0 to 6 are drafted; no rater round or name test has run. Nothing breaking.
+
+- `domains/world/` **new**: scope, samples (172 items and the script that drew them), harvest with counts, three facet sets with one recommended, 81 candidate terms, outside matches for 34 of them, map, backlog.
+- `sources/` **new**: `bot`, `asam-opendrive`, `citygml-3`, `indoorgml-2`, `openstreetmap-wiki`, `hughes-2023-spatial-perception`, `omnigibson-object-states`, each read in part; rows in `sources.md`. `to-fetch.md`: the OpenUSD glossary and CityGML's data dictionary.
+- `design/strataville.md`: corrected to Jonathan's decision that a town's data is kept in strata-taxonomy, not in the game's files, and to Y up, which our code uses.
+- `README.md`: the domain.
+
 **[Strataville world model](design/strataville.md)** proposes how shared meanings and road connections guide an offline OpenUSD build while preserving hand-authored locations. The Westhaven example covers one-way travel and restrictions across multiple junctions.
 
 **Weekly term intake: nothing open, 27 requested terms approved** (branch `claude/term-intake-2026-12-29`). No open term requests and none waiting in the prompts or ux-research changelogs. Nothing breaking.

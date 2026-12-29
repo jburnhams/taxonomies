@@ -44,3 +44,8 @@ These sites refused the container (bot challenges or reset connections), not the
 - [`guarino-welty-ontoclean/`](./sources/guarino-welty-ontoclean/): the 2004 chapter is stored; a longer draft at https://pubs.dbs.uni-leipzig.de/dc/files/GuarinoWeltyOntoCleanv3.pdf timed out.
 - [`biological-nomenclature-codes/`](./sources/biological-nomenclature-codes/) and [`phylocode-2020/`](./sources/phylocode-2020/): the codes are published as interactive websites (https://code.iczn.org/, https://www.iaptglobal.org/madrid-code-online, http://phylonames.org/code/), not single files, so nothing was mirrored. Save the relevant articles by hand if wanted.
 - [`wordnet-1995/`](./sources/wordnet-1995/): the article is stored; wordnet.princeton.edu refuses the container, which only matters for the database itself.
+
+## Outside vocabularies for the `world` domain
+
+- **OpenUSD, "USD Terms and Concepts"** (https://openusd.org/dev/glossary.html): the web tool cut the page off after the first entries (2026-12-29). Needed for kind, prim, reference, payload and instancing.
+- [`citygml-3/`](./sources/citygml-3/): the data dictionary of the conceptual model (https://docs.ogc.org/is/20-010/20-010.html, clause 8), cut off in the same way. It has the formal definitions behind the `citygml` rows of [`domains/world/matches.sssom.tsv`](./domains/world/matches.sssom.tsv).

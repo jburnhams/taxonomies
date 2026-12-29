@@ -1,5 +1,7 @@
 # Strataville • From a taxonomy to a playable town
 
+> **Amended 2026-12-29** by Jonathan's decision on who keeps what. The words are being agreed in [`domains/world/`](../domains/world/scope.md). A town's logical layout and exact dimensions are data in strata-taxonomy, marked as fictional. strata-game builds the OpenUSD world from them, asks strata-taxonomy questions such as driving directions, and keeps what changes in play.
+
 **Design proposal for discussion.** A designer should be able to add a road and a shop in a few lines, check who can reach the shop, then build the town offline. A player selecting the shop door should be able to discover which business it serves and which street it opens onto. Both operations use the same identities.
 
 ## 1. Start with meanings
@@ -17,7 +19,7 @@ A shop can change its name, move to another building or close. The building can 
 
 ### Reuse the existing tables
 
-Follow the [places design](places.md) distinction between kinds and individual places. Keep reusable knowledge in the taxonomy project and town instances in the game's world files.
+Follow the [places design](places.md) distinction between kinds and individual places. Keep the vocabulary in this repository, and both the reusable knowledge and the town instances in strata-taxonomy's database, with each world's facts apart from facts about the real one.
 
 - [Meaning links](../data/meanings/links.csv) distinguish the noun shop (`oewn-04209460-n`) from the verb (`oewn-02330964-v`). Preserve each mapping's scope and review status. A broader match cannot justify treating two concepts as identical.
 - [Meanings](../data/meanings/meanings.csv) links the eating fork (`oewn-03388794-n`) to Wikidata [Q81881](https://www.wikidata.org/wiki/Q81881). Every fork in town can share that meaning. Each individually tracked fork gets its own world ID.
@@ -75,7 +77,7 @@ Fix individual properties independently. The same building can have a surveyed o
 
 For imported OSM data, retain source IDs, ordered way nodes and restriction relations. For an authored game location supplied as geometry alone, annotate entry points, permitted modes and connections once. A mesh cannot tell us whether a gate admits delivery vans.
 
-Use a documented local metre coordinate frame and record its geographic transform for real places. Convert imported axis and unit conventions at the boundary. Give fixed areas explicit connection points with position, heading, elevation and allowed connections. If an approach road cannot meet a fixed bridge at a legal gradient, report the conflicting constraints and leave the bridge untouched.
+Use the frame our code already has (right-handed, Y up, +Z to the front, in metres) and record its geographic transform for real places. Convert imported axis and unit conventions at the boundary. Give fixed areas explicit connection points with position, heading, elevation and allowed connections. If an approach road cannot meet a fixed bridge at a legal gradient, report the conflicting constraints and leave the bridge untouched.
 
 ## 4. Link the layout to OpenUSD at every scale
 
@@ -95,7 +97,7 @@ A minimal proposed binding uses an ordinary OpenUSD custom attribute. The namesp
 #usda 1.0
 (
     metersPerUnit = 1
-    upAxis = "Z"
+    upAxis = "Y"
 )
 
 def Xform "Westhaven"
