@@ -40,6 +40,8 @@ The following is proposed authoring shorthand. A reader expands it into entities
 
 ```yaml
 town: westhaven
+local_types:
+  bakery: {kind: business, definition: "A business that makes and sells baked goods."}
 junctions: [exit_4, market, station]
 roads:
   - {id: ramp, from: exit_4, to: market, direction: one_way}
@@ -48,9 +50,13 @@ shops:
   - {id: bakery, type: bakery, frontage: high_st, access: [walk, van]}
 ```
 
-Here `bakery` is a local ID in Westhaven. Its type resolves through the vocabulary. The shop entry requests premises and access. The build assigns a unit, a customer entrance and a legal delivery stop, reusing existing ones where possible. The business can later move without changing its ID.
+Here `bakery` is a local ID in Westhaven. Its type resolves in the local vocabulary under `local_types`, separately from the instance ID. The shop entry requests premises and access. The build assigns a unit, a customer entrance and a legal delivery stop, reusing existing ones where possible. The business can later move without changing its ID.
 
-**Roads connect through named junctions.** Expand each two-way segment into two directed edges. In this example allow compatible movements at shared endpoints by default, excluding U-turns. Record exceptions by incoming edge, junction, outgoing edge, mode and any time restriction. Split a long named street into segments at junctions while retaining the street ID. Crossing lines on a map create no connection by themselves.
+**Roads connect through named junctions.** Expand each two-way segment into two directed edges. In this example allow compatible movements at shared endpoints by default, excluding U-turns. Record each restriction as an ordered sequence of directed edges with a rule (prohibited or only permitted), travel mode and applicable times. A simple turn spans two edges.
+
+For an OSM restriction through a way, expand the approach, all intervening segments and the departure in travel order. Preserve the source relation ID and flag ambiguous mappings before publishing. The router tracks matching sequence prefixes alongside its current junction so arrivals with different histories remain distinct. For example, a ban on `A → B → C` still allows `D → B → C` even though both trips share the final turn.
+
+Split a long named street into segments at junctions while retaining the street ID. Crossing lines on a map create no connection by themselves.
 
 A van can travel from exit 4 through Market onto High Street. It cannot return up the one-way ramp. Adding a van turn restriction from the ramp onto High Street removes the outbound route too. None of these tests requires a mesh.
 
@@ -119,11 +125,12 @@ The game streams prebuilt assets. Opening a drawer reveals its prepared contents
 
 ## 6. First proof in Westhaven
 
-Build one fixed station and one generated street with a bakery, a kitchen and a drawer. Use the same small world for four acceptance tests.
+Build one fixed station and one generated street with a bakery, a kitchen and a drawer. Use the same small world for five acceptance tests.
 
 | Change | Expected result |
 |---|---|
-| Restrict the van turn at Market | Routing reports the lost delivery route with USD unloaded. |
+| Test the ramp with USD unloaded, then ban the van turn at Market | Before the ban a van can travel from exit 4 to Station but cannot return to exit 4. After the ban the outbound trip also fails. |
+| Import a ban on the directed edges A → B → C in a separate network | Reject A → B → C and allow D → B → C for the same vehicle and time. |
 | Add a second shop | The build finds accessible premises or reports why it cannot. The station and existing drawer stay unchanged. |
 | Select the shop door, then rename its USD prim and rebuild | Both selections resolve to the same entrance and occupant. |
 | Take the fork, save and reload the district | The fork exists once, in its new location, with the same meaning and identity. |

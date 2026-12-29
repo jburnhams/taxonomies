@@ -4,7 +4,13 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-29
 
-**[Strataville world model](design/strataville.md)** proposes how shared meanings and road connections guide an offline OpenUSD build while preserving hand-authored locations.
+**[Strataville world model](design/strataville.md)** proposes how shared meanings and road connections guide an offline OpenUSD build while preserving hand-authored locations. The Westhaven example covers one-way travel and restrictions across multiple junctions.
+
+**Weekly term intake: nothing open, 27 requested terms approved** (branch `claude/term-intake-2026-12-29`). No open term requests and none waiting in the prompts or ux-research changelogs. Nothing breaking.
+
+- `domains/learning/glossary.md`, `domains/learning/changelog.md`: 24 candidates approved.
+- `domains/agents/glossary.md`, `domains/agents/changelog.md`: `effort-level`, `artifact`, `acceptance-policy` approved.
+- Not promoted: requested candidates with no name test (voice's five, and agents' `retrieval`, `content-bound-approval`, `model-capability`, `sleep-time-compute`), and those whose test or use falls short of J28.
 
 ## 2026-12-28
 

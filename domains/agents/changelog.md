@@ -4,6 +4,11 @@ Every change as a named operation (spec G4), newest day first. The approving age
 named on each line (G1); Jonathan can reverse any of them.
 
 
+## 2026-12-29
+
+**3 requested terms approved (J28, weekly intake, branch `claude/term-intake-2026-12-29`).** Nothing breaking: status only.
+- **approve** `effort-level`, `artifact`, `acceptance-policy`. Each was requested by an issue, was read clearly by a non-Claude reader in the 2026-12-21 name test and missed by no non-Claude reader, and is used in two or more docs in prompts or agent-design. Approved by: Claude (J28).
+
 ## 2026-12-25
 
 - **record** the test of old entries against new ([`rounds/old-vs-new/`](./rounds/old-vs-new/results.md)): Category and Relations did not
