@@ -1,14 +1,14 @@
 # World taxonomy: facets
 
 **In one line**: three sorting questions for every fact about a game world (how big is the thing, what does the fact say
-about it, and where does it hold), recommended as set A, with two alternatives.
+about it, and where does it hold), chosen as set A, with the two alternatives kept.
 
 **In plain words**: take "fork 7841 is in the cutlery drawer". It is about an *item*, it says where it is (*placement*),
 and it holds in this one world as released (a *world fact*). Together the answers say who should store it and which
 question it helps with: driving directions need `network` and `passage`, "which drawer?" needs `item` and `placement`.
 
-**Status**: proposed 2026-12-29 (process steps 4 and 5). **The choice of set is Jonathan's.** The glossary is drafted on
-set A so that work can go on; the other terms do not depend on it.
+**Status**: set A chosen by Jonathan 2026-12-29 (process steps 4 and 5). Sets B and C are kept below as the alternatives
+he did not take. Agreement is tested in [`rounds/`](./rounds/).
 
 ## How these were found
 
@@ -18,7 +18,7 @@ set A so that work can go on; the other terms do not depend on it.
 - **From the competency questions**: questions 1, 2, 7 and 8 need `level` and `aspect`; question 10 is `standing`.
 - **From Jonathan's split** of who keeps what (scope.md): `standing` separates them.
 
-## Set A (recommended): level, aspect, standing
+## Set A (chosen): level, aspect, standing
 
 One sorter put all 60 build items into it ([`first-sort.csv`](./first-sort.csv)). Counts in brackets.
 

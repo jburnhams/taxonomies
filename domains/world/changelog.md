@@ -2,6 +2,13 @@
 
 ## 2026-12-29
 
+**Facet set A chosen; round 1 and the name test prepared** (branch `claude/project-thread-nqvozd`). Jonathan chose
+`level`, `aspect`, `standing`.
+
+- `facets.md`: status; sets B and C kept as the alternatives not taken.
+- `rounds/round-1/` **new**: 50 unread items, one prompt per rater, and `name-test/` with the key ideas for all 81 terms,
+  written before any reader saw a label.
+
 **Stage 1 drafted** (branch `claude/project-thread-nqvozd`). Jonathan: "get the world terms right first, at every level".
 
 - `scope.md`, `backlog.md` **new**: purpose, who keeps which facts, stages, 12 competency questions, ending conditions.
