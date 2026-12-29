@@ -1,0 +1,1 @@
+The degree to which something that can open and close (a door, drawer, window, lid, gate or curtain) is currently open, given as a position on a range from fully shut to fully open, such as a fraction, angle or distance. It describes the object's present state rather than whether it is able to open or is locked.

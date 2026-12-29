@@ -1,0 +1,1 @@
+An entrance is the point or feature through which people, vehicles or creatures get into a place, such as a building's doorway, a gate in a wall, a cave mouth or the way into a site. It most likely marks where the outside connects to the inside, rather than the physical door itself.

@@ -1,0 +1,1 @@
+A rule at a road junction that limits which movements vehicles may make from one road or lane to another, such as "no left turn", "no U-turn" or "right turn only", possibly applying only to certain vehicle types or times of day.

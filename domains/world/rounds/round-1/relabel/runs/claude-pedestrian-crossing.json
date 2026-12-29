@@ -1,0 +1,22 @@
+{
+  "family": "claude",
+  "route": "cli",
+  "tool": "claude",
+  "tool_version": "2.1.358 (Claude Code)",
+  "model": "claude-opus-5-6",
+  "effort": "unset (CLI default)",
+  "date_utc": "2026-12-29T22:48Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (--setting-sources '')"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [],
+  "prompt_file": "prompt-pedestrian-crossing.md",
+  "prompt_sha256": "65ffd2acd33fa8d8f6497f4504553160eaf2434f2befb381c3963fe125a2e153",
+  "answer_file": "answers/claude-pedestrian-crossing.md",
+  "answer_sha256": "c4689cb578113f7ac1d5af9929a91b58b87772969fed4bc4eacb3eacdd3aa92d",
+  "raw_file": "claude-pedestrian-crossing.raw.txt"
+}

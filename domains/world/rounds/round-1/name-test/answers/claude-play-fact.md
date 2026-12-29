@@ -1,0 +1,1 @@
+A "play fact" is most likely a piece of information about a thing in the game world that matters to gameplay rather than to its appearance or backstory, such as whether a door can be opened, a knife can be picked up, or a road can be driven on. It describes how the thing functions for the player, as opposed to what it looks like or what it is in the fiction.

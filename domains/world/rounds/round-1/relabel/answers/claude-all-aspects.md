@@ -1,0 +1,1 @@
+"All aspects" most likely means a catch-all value indicating that a description, rule or tag applies to every facet of a thing in the game world (its look, shape, material, function, behaviour and so on) rather than to one particular facet. It would probably be used as the broadest scope setting, when no narrower aspect is singled out.

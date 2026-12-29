@@ -1,0 +1,1 @@
+A single enclosed interior space within a building, bounded by walls, floor and ceiling and usually having a particular function (such as a kitchen or bedroom). It sits between the building or storey that contains it and the furniture and objects placed inside it.

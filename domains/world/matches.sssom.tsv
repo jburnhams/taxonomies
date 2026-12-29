@@ -1,0 +1,59 @@
+#curie_map:
+#  bot: https://w3id.org/bot#
+#  citygml: https://docs.ogc.org/is/20-010/20-010.html#
+#  indoorgml: https://docs.ogc.org/is/22-045r5/22-045r5.html#
+#  omnigibson: https://behavior.stanford.edu/omnigibson/object_states.html#
+#  opendrive: https://publications.pages.asam.net/standards/ASAM_OpenDRIVE/ASAM_OpenDRIVE_Specification/1.8.0/specification/03_terms_and_definitions/03_terms_and_definitions.html#
+#  osm: https://wiki.openstreetmap.org/wiki/Key:highway#
+#  scenegraph: https://arxiv.org/abs/2305.07154#
+#  semapv: https://w3id.org/semapv/vocab/
+#  skos: http://www.w3.org/2004/02/skos/core#
+#  sssom: https://w3id.org/sssom/
+#  world: https://jburnhams.github.io/taxonomies/#/d/world/term/
+#mapping_set_id: https://github.com/jburnhams/taxonomies/blob/main/domains/world/matches.sssom.tsv
+#mapping_set_title: "World terms matched to building, road, map and robotics standards"
+#mapping_date: "2026-12-29"
+#comment: "Read by Claude Opus 5.6 from page summaries, then read again by GPT-6.3-astra and Gemini 4 Neon high, who saw our definitions and standards.csv and no earlier answer (second-reading/). A row says where the readers differed. No exact match is claimed: none of the three found one. Terms with no row: both second readers looked through all 58 standard terms and found none, except where second-reading/README.md says otherwise."
+subject_id	subject_label	predicate_id	object_id	object_label	mapping_justification	object_source	object_source_version	author_label	comment
+world:building	building	skos:closeMatch	bot:Building	Building	semapv:ManualMappingCuration	bot:	0.3.2	Claude Opus 5.6	BOT asks only for an independent unit of the built environment; ours has a roof and walls. Both second readers agree.
+world:storey	storey	skos:closeMatch	bot:Storey	Storey	semapv:ManualMappingCuration	bot:	0.3.2	Claude Opus 5.6	BOT's holds spaces that are horizontally connected; ours holds rooms at about one height, joined or not. Both second readers agree.
+world:room	room	skos:broadMatch	bot:Space	Space	semapv:ManualMappingCuration	bot:	0.3.2	Claude Opus 5.6	BOT's space may be bounded only in theory and need not be in a building.
+world:room	room	skos:closeMatch	indoorgml:CellSpace	CellSpace	semapv:ManualMappingCuration	indoorgml:	2.0	Claude Opus 5.6	IndoorGML's may be a corridor cell; ours may be a stage area that is part of one cell. First read as broader; both second readers say close.
+world:plot	plot	skos:closeMatch	bot:Site	Site	semapv:ManualMappingCuration	bot:	0.3.2	Claude Opus 5.6	A BOT site is meant to hold buildings; our plot may be set aside for a park. Both second readers agree.
+world:adjacency	adjacency	skos:narrowMatch	bot:adjacentZone	adjacentZone	semapv:ManualMappingCuration	bot:	0.3.2	Claude Opus 5.6	BOT's holds between zones, which have volume; ours also holds between two plots. First read as close; both second readers say narrower.
+world:containment	containment	skos:narrowMatch	bot:containsZone	containsZone	semapv:ManualMappingCuration	bot:	0.3.2	Claude Opus 5.6	BOT's is for zones only: a fork in a drawer is not one. Both second readers agree.
+world:containment	containment	skos:closeMatch	omnigibson:Inside	Inside	semapv:ManualMappingCuration	omnigibson:	docs read 2026-12-29	Claude Opus 5.6	OmniGibson works it out from geometry; ours is stated and may be known before anything is placed. Gemini agrees; GPT says narrower, as ours includes rooms in buildings.
+world:support	support link	skos:closeMatch	omnigibson:OnTop	OnTop	semapv:ManualMappingCuration	omnigibson:	docs read 2026-12-29	Claude Opus 5.6	OmniGibson tests touch and height; ours is stated. Both second readers agree.
+world:attachment	attachment link	skos:closeMatch	omnigibson:AttachedTo	AttachedTo	semapv:ManualMappingCuration	omnigibson:	docs read 2026-12-29	Claude Opus 5.6	OmniGibson counts a flexible join; ours moves with the object it is fixed to. Both second readers agree.
+world:road	road	skos:closeMatch	opendrive:road	Road	semapv:ManualMappingCuration	opendrive:	1.8.0	Claude Opus 5.6	An OpenDRIVE road ends where its reference line does, so one named road is often many of them. Both second readers agree.
+world:lane	lane	skos:broadMatch	opendrive:lane	Lane	semapv:ManualMappingCuration	opendrive:	1.8.0	Claude Opus 5.6	OpenDRIVE's lanes include verges and pavements; ours are only for vehicles. Gemini agrees; GPT says close.
+world:junction	junction	skos:narrowMatch	opendrive:junction	Junction	semapv:ManualMappingCuration	opendrive:	1.8.0	Claude Opus 5.6	OpenDRIVE's joins roads only; ours also joins footpaths. First read as close; both second readers say narrower.
+world:junction	junction	skos:narrowMatch	citygml:Intersection	Intersection	semapv:ManualMappingCuration	citygml:	3.0	Claude Opus 5.6	CityGML's is shared by roads; ours also joins footpaths. First read as close; Gemini says narrower, GPT did not list it.
+world:bridge	bridge	skos:closeMatch	opendrive:bridge	Bridge	semapv:ManualMappingCuration	opendrive:	1.8.0	Claude Opus 5.6	In OpenDRIVE it is a feature of a stretch of road; ours is a structure and may carry only a path. Not read a second time: standards.csv leaves this term out.
+world:road-segment	road segment	skos:closeMatch	citygml:Section	Section	semapv:ManualMappingCuration	citygml:	3.0	Claude Opus 5.6	CityGML's belongs to one road and may be cut anywhere; ours runs between neighbouring junctions. Not read a second time: standards.csv leaves this term out.
+world:network	travel network	skos:closeMatch	opendrive:static-road-network	Static road network	semapv:ManualMappingCuration	opendrive:	1.8.0	Claude Opus 5.6	OpenDRIVE's has roads and the fixed objects by them; ours has footpaths and no objects. First read as narrower; both second readers say close.
+world:motorway	motorway	skos:broadMatch	osm:highway=motorway	motorway	semapv:ManualMappingCuration	osm:	wiki read 2026-12-29	Claude Opus 5.6	OSM's may be a divided road that also lets bicycles or crossings on in some countries. First read as close; both second readers say broader.
+world:slip-road	slip road	skos:broadMatch	osm:highway=motorway_link	motorway link	semapv:ManualMappingCuration	osm:	wiki read 2026-12-29	Claude Opus 5.6	OSM's may run in both directions; ours runs one way. First read as close; both second readers say broader.
+world:street	street	skos:narrowMatch	osm:highway=residential	residential road	semapv:ManualMappingCuration	osm:	wiki read 2026-12-29	Claude Opus 5.6	OSM's gives access to housing only; ours may be lined with shops. Gemini agrees; GPT chose the pedestrian street only.
+world:footpath	footpath	skos:broadMatch	osm:highway=footway	footway	semapv:ManualMappingCuration	osm:	wiki read 2026-12-29	Claude Opus 5.6	OSM's includes pavements beside a road, which we keep apart. Both second readers agree.
+world:pavement	pavement	skos:closeMatch	osm:footway=sidewalk	sidewalk	semapv:ManualMappingCuration	osm:	wiki read 2026-12-29	Claude Opus 5.6	OSM's need not be raised. Not read a second time: standards.csv leaves this term out.
+world:crossing	pedestrian crossing	skos:closeMatch	osm:footway=crossing	crossing	semapv:ManualMappingCuration	osm:	wiki read 2026-12-29	Claude Opus 5.6	OSM's joins two pavements and need not be marked. Gemini agrees; GPT says broader.
+world:turn-restriction	turn restriction	skos:narrowMatch	osm:restriction	restriction relation	semapv:ManualMappingCuration	osm:	wiki read 2026-12-29	Claude Opus 5.6	OSM's is for vehicles; ours may also bind people on foot. First read as close; both second readers say narrower.
+world:network-node	network node	skos:broadMatch	indoorgml:Node	Node	semapv:ManualMappingCuration	indoorgml:	2.0	Claude Opus 5.6	IndoorGML's stands for a whole cell of indoor space; ours is a point on a way. Not read a second time: standards.csv leaves this term out.
+world:network-link	network link	skos:broadMatch	indoorgml:Edge	Edge	semapv:ManualMappingCuration	indoorgml:	2.0	Claude Opus 5.6	IndoorGML's may mean that two cells touch with no way through. GPT agrees; Gemini chose the OpenDRIVE road instead.
+world:doorway	doorway	skos:broadMatch	indoorgml:TransferSpace	TransferSpace	semapv:ManualMappingCuration	indoorgml:	2.0	Claude Opus 5.6	IndoorGML's is any space that gives passage, a corridor included. Both second readers agree.
+world:premises	premises	skos:narrowMatch	citygml:BuildingUnit	BuildingUnit	semapv:ManualMappingCuration	citygml:	3.0	Claude Opus 5.6	CityGML's is part of a larger building; ours may be a whole house. First read as close; both second readers say narrower.
+world:street-furniture	street furniture	skos:broadMatch	citygml:CityFurniture	CityFurniture	semapv:ManualMappingCuration	citygml:	3.0	Claude Opus 5.6	CityGML's may stand in an indoor public hall; ours is outdoors. First read as close; both second readers say broader.
+world:being	being	skos:narrowMatch	scenegraph:agent	agent	semapv:ManualMappingCuration	scenegraph:	arXiv 2305.07154	Claude Opus 5.6	Their only agent is the robot itself. Gemini says close; GPT found no match.
+world:permitted-movement	permitted movement	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	opendrive:	1.8.0	Claude Opus 5.6	Looked at the terms list: a connecting road carries such a movement but is a road.
+world:stopping-place	stopping place	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	opendrive:	1.8.0	Claude Opus 5.6	Looked at the terms list: parking boxes and signals only, no place to stop and load.
+world:usable-volume	usable volume	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	omnigibson:	docs read 2026-12-29	Claude Opus 5.6	Looked at the object states page: containers there have an annotated volume with no name of its own.
+world:openness	degree of opening	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	omnigibson:	docs read 2026-12-29	Claude Opus 5.6	Looked at the object states page: Open is true or false, with no amount. GPT agrees; Gemini says close to Open.
+world:fixture	fixture	skos:narrowMatch	citygml:CityFurniture	CityFurniture	semapv:ManualMappingCuration	citygml:	3.0	Claude Opus 5.6	CityGML's is in public space; ours includes a kitchen cabinet. Found by both second readers.
+world:pavement	pavement	skos:broadMatch	osm:highway=footway	footway	semapv:ManualMappingCuration	osm:	wiki read 2026-12-29	Claude Opus 5.6	OSM's includes a path through a park. Found by both second readers.
+world:street	street	skos:narrowMatch	osm:highway=pedestrian	pedestrian street	semapv:ManualMappingCuration	osm:	wiki read 2026-12-29	Claude Opus 5.6	OSM's is mainly for people on foot; ours may be full of cars. Found by both second readers.
+world:road-segment	road segment	skos:closeMatch	opendrive:road	Road	semapv:ManualMappingCuration	opendrive:	1.8.0	Claude Opus 5.6	An OpenDRIVE road may be cut anywhere or run on past a junction. Found by both second readers.
+world:stairway	stairway	skos:narrowMatch	osm:highway=steps	steps	semapv:ManualMappingCuration	osm:	wiki read 2026-12-29	Claude Opus 5.6	OSM's are on a footway; ours also join two storeys indoors. Found by both second readers.
+world:wall	wall	skos:broadMatch	bot:Element	Element	semapv:ManualMappingCuration	bot:	0.3.2	Claude Opus 5.6	BOT's is any constituent of a building, a roof or a door included. Found by both second readers.
+world:carriageway	carriageway	skos:broadMatch	citygml:TrafficSpace	TrafficSpace	semapv:ManualMappingCuration	citygml:	3.0	Claude Opus 5.6	CityGML's includes the space people walk in. Found by both second readers.
+world:clearance	clearance	skos:broadMatch	citygml:AbstractUnoccupiedSpace	AbstractUnoccupiedSpace	semapv:ManualMappingCuration	citygml:	3.0	Claude Opus 5.6	CityGML's is any space that is not blocked, an ordinary room included; ours must be kept empty. First read as no match. Found by both second readers.

@@ -1,0 +1,37 @@
+id,kind,target,draft,cites,source_passage,level,aspect,standing
+p01,target,condition,The bakery's front door is locked and will stay so until the player finds the key.,design/strataville.md,The door is locked and the delivery van is waiting.,building,condition,play-fact
+p02,target,condition,"A drawer is closed, open, locked or unlocked.",data/world/physical.csv,closed|locked|open|unlocked,fixture,condition,typical-fact
+p03,target,condition,A candle is either lit or unlit.,data/world/physical.csv,lit|unlit,item,condition,typical-fact
+p04,target,condition,A jar may be full or empty.,data/world/physical.csv,closed|empty|full|open,item,condition,typical-fact
+p05,target,condition,In this save the cutlery drawer at 42 Market Row has been left half open.,design/strataville.md,Opening a drawer reveals its prepared contents.,fixture,condition,play-fact
+p06,target,condition,The kitchen chair at 42 Market Row got broken on this go.,data/world/physical.csv,broken|whole,item,condition,play-fact
+p07,target,condition,Meadow Cottage's front door starts the game unlocked.,data/world/physical.csv,closed|locked|open|unlocked,building,condition,world-fact
+p08,target,condition,The sign on the potion shop's door says closed when the town is first loaded.,design/strataville.md,What changed during play?,building,condition,world-fact
+p09,near,condition,The cutlery drawer slides out by up to 0.35 m.,domains/world/market-world.json,"""upper_limit"": 0.35",fixture,form,world-fact
+p10,near,condition,An umbrella folds up along its own length.,data/world/physical.csv,closed|open,item,form,typical-fact
+p11,target,play-fact,"The player has put Stainless Fork #3 on the kitchen table, so it is no longer in the drawer.",design/strataville.md,Moving a fork records its new container and pose in the save.,item,placement,play-fact
+p12,target,play-fact,The piano is still on the depot floor and the sofa is already in the van.,web/src/games/freight-shift/depot.ts,Where each piece waits on the apron,item,placement,play-fact
+p13,target,play-fact,"The squirrel has picked up the key, so the gate now lets it through.",web/src/games/treasure-maze/rules.ts,A locked gate on the way and the key that opens it,being,placement,play-fact
+p14,target,play-fact,The robot postie is waiting two squares short of the red door.,web/src/games/post-island/rules.ts,Delivered means stopped on the (last) doormat after the last card.,being,placement,play-fact
+p15,near,play-fact,Stainless Fork #3 is in the drawer at 42 Market Row when the town is loaded for the first time.,domains/world/market-world.json,Stainless Fork #3,item,placement,world-fact
+p16,near,play-fact,"A save records only what a player has changed, never the whole town.",design/strataville.md,"Keep fixed sources, generated layers and deliberate overrides separate.",any-level,any-aspect,build-rule
+p17,near,play-fact,"If a later build removes something that a save mentions, the game reports it before loading.",design/strataville.md,"If a later build removes a saved entity, require an explicit migration or flag the unresolved ID before loading that save.",any-level,identity,build-rule
+p18,target,permitted-use,You can sit on the benches in the market square.,domains/world/market-world.json,"""bench""",fixture,permitted-use,world-fact
+p19,target,permitted-use,An elephant can be ridden and a cow cannot.,data/world/physical.csv,living|rideable,being,permitted-use,typical-fact
+p20,target,permitted-use,Customers order at the display counter in Corner Bakery.,domains/world/market-world.json,Display Counter,fixture,permitted-use,world-fact
+p21,target,permitted-use,Plays are put on in the auditorium of Market Theatre.,domains/world/market-world.json,Auditorium & Stage,room,permitted-use,world-fact
+p22,target,permitted-use,"A jar can be opened, held and filled.",data/world/physical.csv,container|holdable|openable,item,permitted-use,typical-fact
+p23,near,permitted-use,The auditorium of Market Theatre has a stage at one end.,domains/world/market-world.json,Auditorium & Stage,room,form,world-fact
+p24,near,permitted-use,Behind the display counter is where the baker stands.,domains/world/market-world.json,Display Counter,being,placement,world-fact
+p25,target,passage,From the hallway of Meadow Cottage you can walk into the main room.,domains/world/market-world.json,portal_wall_partition_partition_door,room,passage,world-fact
+p26,target,passage,A van can drive from exit 4 to the station but cannot come back up the ramp.,design/strataville.md,It cannot return up the one-way ramp.,network,passage,world-fact
+p27,target,passage,The gate is too narrow for a delivery van and wide enough for a bicycle.,design/strataville.md,A mesh cannot tell us whether a gate admits delivery vans.,network,passage,world-fact
+p28,target,passage,A mouse can get into the bakery through the gap under the door.,domains/world/market-world.json,Corner Bakery,building,passage,world-fact
+p29,near,passage,High Street runs between Market and Station.,design/strataville.md,"{id: high_st, from: market, to: station, direction: both}",network,placement,world-fact
+p30,near,passage,The hallway of Meadow Cottage lies along the front of the house.,domains/world/market-world.json,Hallway,room,placement,world-fact
+p31,target,any-aspect,"Loading a district brings everything known about its streets, buildings and rooms.",design/strataville.md,Publish together.,any-level,any-aspect,build-rule
+p32,target,any-aspect,"Here is all we have on 43 Market Row: its size, its rooms, its doors and who lives there.",domains/world/market-world.json,43 Market Row,building,any-aspect,world-fact
+p33,target,any-aspect,Every fact about a building carries the number of the edition it was published in.,design/strataville.md,"Write the resolved graph, routing data, USD layers, reverse index and build manifest as one version.",building,any-aspect,build-rule
+p34,target,any-aspect,A copy of a fork takes over all of the first fork's facts except its ID.,design/strataville.md,Keep per-copy identities outside shared prototypes.,item,any-aspect,build-rule
+p35,near,any-aspect,Swapping the bakery's sign changes how the shop looks and nothing else about it.,design/strataville.md,a changed shop sign rebuilds its appearance,building,form,build-rule
+p36,near,any-aspect,"Every fork keeps one ID for good, wherever it is put.",design/strataville.md,Each individually tracked fork gets its own world ID.,item,identity,build-rule

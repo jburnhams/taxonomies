@@ -1,0 +1,30 @@
+An object is physically attached to another object or surface, so it stays in place relative to it.
+Warning: -c/--config for web_search is deprecated. Use --web-search <MODE>.
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--approvals-reviewer auto-review` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.180.0
+--------
+workdir: /tmp/rater-x87mdenb
+model: gpt-6.3-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a2c3fc-7d33-7090-97f5-e67e93637012
+--------
+user
+You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about describing made-up game worlds, everything in them from motorways down to the cutlery in a drawer. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.
+
+Label: fixed to
+
+Reply with only your guess.
+
+codex
+An object is physically attached to another object or surface, so it stays in place relative to it.
+tokens used
+4,713
+
+[effort none]

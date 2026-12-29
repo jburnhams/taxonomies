@@ -1,0 +1,24 @@
+raters: claude, openai, gemini; items compared: 50
+
+| Facet | Unanimous | Fleiss' kappa | claude-openai | claude-gemini | openai-gemini |
+|---|---|---|---|---|---|
+| level | 92% | 0.94 | 0.98 | 0.90 | 0.93 |
+| aspect | 94% | 0.94 | 0.97 | 0.94 | 0.91 |
+| standing | 84% | 0.84 | 0.94 | 0.82 | 0.76 |
+
+Not unanimous (claude / openai / gemini); majority value, or SPLIT when none (M5):
+- `h04` level: fixture / any-level / any-level -> any-level
+- `h18` level: building / building / any-level -> building
+- `h22` level: building / building / any-level -> building
+- `h23` level: building / building / any-level -> building
+- `h18` aspect: placement / placement / any-aspect -> placement
+- `h23` aspect: placement / placement / any-aspect -> placement
+- `h32` aspect: form / identity / form -> form
+- `h10` standing: typical-fact / typical-fact / build-rule -> typical-fact
+- `h18` standing: world-fact / world-fact / build-rule -> world-fact
+- `h19` standing: typical-fact / typical-fact / build-rule -> typical-fact
+- `h22` standing: world-fact / world-fact / build-rule -> world-fact
+- `h23` standing: typical-fact / typical-fact / build-rule -> typical-fact
+- `h32` standing: build-rule / typical-fact / build-rule -> build-rule
+- `h41` standing: build-rule / build-rule / typical-fact -> build-rule
+- `h42` standing: build-rule / typical-fact / build-rule -> build-rule

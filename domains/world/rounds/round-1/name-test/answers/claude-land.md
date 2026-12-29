@@ -1,0 +1,1 @@
+"Land" most likely means the ground of the game world: its natural terrain and surface, such as hills, plains, soil and coastline, as distinct from water, sky, and the things built or placed on top of it. It may also cover how that ground is divided into areas or parcels for different uses.

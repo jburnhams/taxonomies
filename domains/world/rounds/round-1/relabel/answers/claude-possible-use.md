@@ -1,0 +1,1 @@
+A "possible use" is something a person or character could do with an object or place in the world, such as sitting on a chair, cutting with a knife, or driving on a road. It describes what the thing affords or allows, whether or not anyone is currently using it that way or it was designed for that purpose.

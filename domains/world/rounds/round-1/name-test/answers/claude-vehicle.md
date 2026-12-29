@@ -1,0 +1,1 @@
+A movable object in the game world built to carry people or goods from place to place, such as a car, truck, bus, bicycle, boat or aircraft. It likely covers both drivable vehicles and ones that are just parked or passing as scenery.

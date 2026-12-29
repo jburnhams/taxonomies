@@ -1,0 +1,30 @@
+A distinctive place or feature in the game world that people recognise and use as a reference point for navigation.
+Warning: -c/--config for web_search is deprecated. Use --web-search <MODE>.
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--approvals-reviewer auto-review` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.180.0
+--------
+workdir: /tmp/rater-3c5yeuk8
+model: gpt-6.3-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a2c3e6-ad05-7660-93cc-154398e7fbc8
+--------
+user
+You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about describing made-up game worlds, everything in them from motorways down to the cutlery in a drawer. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.
+
+Label: landmark
+
+Reply with only your guess.
+
+codex
+A distinctive place or feature in the game world that people recognise and use as a reference point for navigation.
+tokens used
+4,717
+
+[effort none]

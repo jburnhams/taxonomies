@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "This term most likely refers to the physical shape, geometry, or structural appearance of an entity, object, or environmental feature within the game world.",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 82,
+    "candidatesTokenCount": 29,
+    "totalTokenCount": 570,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 82
+      }
+    ],
+    "thoughtsTokenCount": 459,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "oTM0a_f8NoTe28oP9sjsuQw"
+}

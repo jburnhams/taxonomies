@@ -1,0 +1,51 @@
+id,level,aspect,standing,note
+h01,land,form,typical-fact,"unsure: a sun is in the sky, no level fits"
+h02,any-level,form,build-rule,
+h03,room,identity,build-rule,
+h04,fixture,condition,build-rule,"unsure: no container level offered"
+h05,network,identity,typical-fact,
+h06,fixture,form,world-fact,
+h07,land,identity,build-rule,
+h08,building,form,typical-fact,
+h09,being,form,typical-fact,
+h10,network,identity,typical-fact,"unsure: could be build-rule because of the reference line"
+h11,land,identity,typical-fact,
+h12,any-level,condition,build-rule,"unsure: level could be fixture"
+h13,being,form,typical-fact,
+h14,item,form,typical-fact,
+h15,fixture,form,world-fact,
+h16,network,passage,build-rule,
+h17,building,any-aspect,build-rule,
+h18,building,placement,world-fact,"unsure: about a business, no such level offered"
+h19,network,identity,typical-fact,"unsure: could be build-rule, and level is loose"
+h20,land,identity,build-rule,"unsure: could be placement or any-aspect"
+h21,fixture,placement,world-fact,
+h22,building,placement,world-fact,
+h23,building,placement,typical-fact,"unsure: about a business, no such level offered"
+h24,network,form,world-fact,"unsure: width is named first, but the main point is passage"
+h25,any-level,identity,typical-fact,
+h26,building,any-aspect,build-rule,
+h27,network,identity,typical-fact,
+h28,fixture,form,build-rule,
+h29,building,identity,world-fact,
+h30,land,form,typical-fact,
+h31,land,identity,build-rule,
+h32,network,form,build-rule,"unsure: could be identity"
+h33,building,form,typical-fact,
+h34,network,identity,typical-fact,
+h35,land,form,typical-fact,"unsure: a sunrise is a scene, not a surface"
+h36,any-level,identity,build-rule,
+h37,item,placement,world-fact,
+h38,land,form,typical-fact,"unsure: the milky way is in the sky, no level fits"
+h39,room,identity,world-fact,
+h40,building,identity,world-fact,
+h41,any-level,placement,build-rule,
+h42,network,form,build-rule,
+h43,land,form,typical-fact,"unsure: a wind face fits no level"
+h44,building,identity,world-fact,
+h45,land,form,world-fact,
+h46,any-level,identity,typical-fact,"unsure: level could be building"
+h47,building,permitted-use,world-fact,
+h48,land,form,typical-fact,
+h49,network,identity,world-fact,
+h50,room,form,typical-fact,

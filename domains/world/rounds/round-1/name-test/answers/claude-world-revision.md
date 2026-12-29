@@ -1,0 +1,1 @@
+A numbered or otherwise identified version of the whole game world's description, marking its state at a particular point in its editing history. Each change or batch of changes to the world would produce a new revision, so that people and tools can say exactly which version they are referring to, compare, or roll back to.

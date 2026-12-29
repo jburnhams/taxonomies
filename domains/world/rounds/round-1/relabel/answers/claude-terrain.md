@@ -1,0 +1,1 @@
+"Terrain" most likely means the shape and surface of the land in the game world: its hills, valleys, plains, cliffs and ground cover such as rock, sand, grass or mud. It is the natural ground on which everything else, like roads, buildings and objects, is placed.

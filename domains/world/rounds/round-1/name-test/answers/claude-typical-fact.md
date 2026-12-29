@@ -1,0 +1,1 @@
+A statement about what is normally or usually true of a kind of thing in the game world (for example, "kitchen drawers usually hold cutlery" or "motorways typically have three lanes"). It acts as a default that applies to members of that kind unless a specific instance says otherwise.

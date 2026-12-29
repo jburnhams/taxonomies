@@ -1,0 +1,22 @@
+{
+  "family": "claude",
+  "route": "cli",
+  "tool": "claude",
+  "tool_version": "2.1.358 (Claude Code)",
+  "model": "claude-opus-5-6",
+  "effort": "unset (CLI default)",
+  "date_utc": "2026-12-29T22:47Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (--setting-sources '')"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [],
+  "prompt_file": "prompt-terrain.md",
+  "prompt_sha256": "ccaa8151531bf0dfaae7bcf5a09bcf13542dd751752733ab4fa8ec35f5ef9e56",
+  "answer_file": "answers/claude-terrain.md",
+  "answer_sha256": "57a22fe6c677e0617c95c6024ac3ce84c21de2e0de48c41f845a707750d89115",
+  "raw_file": "claude-terrain.raw.txt"
+}

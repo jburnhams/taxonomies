@@ -1,0 +1,1 @@
+The things held inside a container or enclosed space, such as the items in a drawer, cupboard, box, room or vehicle. It most likely lists or describes what is found within a given object or place, as distinct from the container itself.

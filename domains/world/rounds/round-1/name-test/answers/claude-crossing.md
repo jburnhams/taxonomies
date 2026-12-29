@@ -1,0 +1,1 @@
+A place where one route passes over, under, or through another route or an obstacle, such as a pedestrian crossing on a road, a level crossing on a railway, or a bridge or ford over a river. It most likely describes the point where travellers can get from one side to the other.

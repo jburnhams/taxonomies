@@ -1,0 +1,22 @@
+{
+  "family": "claude",
+  "route": "cli",
+  "tool": "claude",
+  "tool_version": "2.1.358 (Claude Code)",
+  "model": "claude-opus-5-6",
+  "effort": "high",
+  "date_utc": "2026-12-29T22:59Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (--setting-sources '')"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [],
+  "prompt_file": "prompt-claude.md",
+  "prompt_sha256": "db55d432c1af0ba27a270b081e662e96396541aab7eaa6daee2b9df972e5eaf1",
+  "answer_file": "answers/claude.csv",
+  "answer_sha256": "22caae0a5b37081abe4b9f3a3350a85d36cbb289a7f08dc46d87c1328be971ea",
+  "raw_file": "claude.raw.txt"
+}

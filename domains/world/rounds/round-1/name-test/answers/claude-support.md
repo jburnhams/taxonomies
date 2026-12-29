@@ -1,0 +1,1 @@
+"Support" most likely describes what physically holds an object up or what it rests on: the surface, structure or fixture bearing its weight, such as a table under a plate, a wall behind a shelf, or pillars under a motorway bridge. It probably records the relationship between a thing and whatever keeps it in place, so that nothing in the world floats unsupported.

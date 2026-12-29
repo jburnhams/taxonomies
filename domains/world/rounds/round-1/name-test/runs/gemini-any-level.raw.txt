@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "This term most likely refers to a property, element, or category that can apply across any scale or level of detail within the world hierarchy, from macro-environments down to individual small objects.",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 83,
+    "candidatesTokenCount": 38,
+    "totalTokenCount": 585,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 83
+      }
+    ],
+    "thoughtsTokenCount": 464,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "WzM0a8jdD-zMkdUP5K74-AI"
+}

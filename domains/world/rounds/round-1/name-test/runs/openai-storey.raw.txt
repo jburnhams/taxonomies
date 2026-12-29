@@ -1,0 +1,30 @@
+A single level or floor of a building, including the rooms and spaces on that level.
+Warning: -c/--config for web_search is deprecated. Use --web-search <MODE>.
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--approvals-reviewer auto-review` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.180.0
+--------
+workdir: /tmp/rater-bfg4m94q
+model: gpt-6.3-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a2c3e7-9718-7941-9a6c-fe3e91a233d2
+--------
+user
+You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about describing made-up game worlds, everything in them from motorways down to the cutlery in a drawer. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.
+
+Label: storey
+
+Reply with only your guess.
+
+codex
+A single level or floor of a building, including the rooms and spaces on that level.
+tokens used
+4,713
+
+[effort none]

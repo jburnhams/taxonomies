@@ -1,0 +1,1 @@
+"Any level" most likely marks a descriptor or rule that can apply at every scale of the world's hierarchy, from whole regions and motorways down through buildings and rooms to small objects like cutlery, rather than being tied to one particular tier.

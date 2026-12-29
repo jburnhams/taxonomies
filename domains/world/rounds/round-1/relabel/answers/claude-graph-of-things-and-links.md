@@ -1,0 +1,1 @@
+A way of representing the game world as a network, where every item in it (a road, a building, a drawer, a fork) is a node and the relationships between them (contains, connects to, sits on, belongs to) are the connecting edges. It likely serves as the underlying structure that describes what exists and how it all relates, rather than how it looks.

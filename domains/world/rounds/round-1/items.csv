@@ -1,0 +1,51 @@
+id,item,from
+r01,A typical water wave is 3 m high.,data/world/physical.csv
+r02,Spellbook #1 (book-9001) is on top of shelf-potion-1 in Bramble's Potion Shop.,market-world.json
+r03,[CoordinateFrame] Explicit coordinate convention carried by every world slice and payload.,strata-game world.py
+r04,Road intersection: a stretch of traffic space that several roads share.,citygml-3
+r05,"[6. First proof in Westhaven] Take the fork, save and reload the district: The fork exists once, in its new location, with the same meaning and identity.",design/strataville.md
+r06,Meadow Cottage is a cottage standing on lot_cottage_1.,market-world.json
+r07,A typical factory is 20 m high.,data/world/physical.csv
+r08,Brick Oven stands in Corner Bakery.,market-world.json
+r09,A typical sun behind rain cloud is 3 m long.,data/world/physical.csv
+r10,A typical king has 2 foot (support).,data/world/parts.csv
+r11,Prop Crate (prop-theatre-box-1) is on top of stage-theatre-1 in Market Theatre.,market-world.json
+r12,Junction: the place where three or more roads meet and traffic can change from one to another.,opendrive
+r13,Motorway: a restricted-access major road with its two directions divided.,osm-highway
+r14,A typical cyclone is 3 m long.,data/world/physical.csv
+r15,[4. Link the layout to OpenUSD at every scale] Fork: Individual item and shared meaning: Who owns it and where is it now?,design/strataville.md
+r16,"Inside: whether one object is within another, tested by rays along the axes.",omnigibson-states
+r17,A typical rainbow is 3 m long.,data/world/physical.csv
+r18,Going into Market Theatre can start the game silly-theatre.,market-world.json
+r19,"Lane: a strip of a road, attached to the reference line, that serves one function such as driving or biking.",opendrive
+r20,"A typical desk is 0.75 m high and can be used as: immovable, support_surface.",data/world/physical.csv
+r21,"Object: a thing with a class, a centre and a bounding box, linked to the room it is in.",scene-graph
+r22,[SceneSynthesizerAdapter] Replaceable adapter wrapping optional scene_synthesizer (or an injected callable in tests).,strata-python model3d/placement.py
+r23,Town Library is a library standing on lot_library.,market-world.json
+r24,Attached to: a rigid or flexible join from a child object to its one parent.,omnigibson-states
+r25,A typical mount fuji is 3 m high.,data/world/physical.csv
+r26,Bramble's Potion Shop is a potion shop standing on lot_potion_shop.,market-world.json
+r27,"[1. Ownership] What is inside?: Persistent master instance IDs and containment (or unknown): Tray geometry, packing and contact surfaces: Ephemeral moves during a game/run",strata-game docs/world-plan.md
+r28,A typical town is 10 m high.,data/world/physical.csv
+r29,Bakery Floor is a room 7.2 by 6.8 m in Corner Bakery.,market-world.json
+r30,portal_wall_south_front_door is an exterior door you can walk through in Corner Bakery.,market-world.json
+r31,"n_clock is a door on the street network at x 0, z 1.2.",market-world.json
+r32,"Turn restriction: a from way, a via and a to way that vehicles may not, or may only, follow in that order.",osm-restriction
+r33,Storey: a level part of a building that holds horizontally connected spaces.,bot
+r34,Corner Bakery is a bakery standing on lot_bakery.,market-world.json
+r35,[1. Start with meanings] What is typical?: Reusable defaults: A drawer is usually openable.,design/strataville.md
+r36,"lot_boathouse is a 6.2 by 6.6 m plot zoned park, reached from n_boathouse.",market-world.json
+r37,"[5. Build offline and save changes separately] Validate the graph. Check endpoints, movements and required destinations. Distinguish an intentional one-way route from an inaccessible shop.",design/strataville.md
+r38,[BddlReport] Result of evaluating grounded BDDL goal predicates against a WorldStateSnapshot.,strata-python model3d/placement.py
+r39,[WorldFurniture] Interior furniture item or articulated container in building-local coordinates.,strata-game world.py
+r40,A typical queen has 2 foot (support).,data/world/parts.csv
+r41,"Cell space: the basic unit of indoor space, such as a room or a corridor.",indoorgml-2
+r42,"[1. Start with meanings] Which sense of the word?: Shared vocabulary: “Shop” as a place, distinct from the verb",design/strataville.md
+r43,Navigable space: an indoor space that people can move through.,indoorgml-2
+r44,"[5. Build offline and save changes separately] Resolve meanings. Pin the vocabulary snapshot, mappings, rules, assets and world seed. Flag ambiguous types and missing references.",design/strataville.md
+r45,"A typical desk has 1 drawer (storage), joined by a slide joint.",data/world/parts.csv
+r46,Cell boundary: the surface or line that bounds a cell of indoor space.,indoorgml-2
+r47,A typical rabbit has 1 head (body).,data/world/parts.csv
+r48,[Reuse the existing tables] Parts describes four spinning wheels for a typical automobile. A wheel is a component. A fork in a drawer is movable contents. Taking out the fork changes containment without changing the drawer's design.,design/strataville.md
+r49,A patch of cobble 22 by 13 m covers part of the ground.,market-world.json
+r50,A typical robot has 2 hand (limb).,data/world/parts.csv

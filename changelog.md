@@ -2,6 +2,33 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-29
+
+**The term request form offers `sounds` and `world`** (branch `claude/project-thread-nqvozd`): `.github/ISSUE_TEMPLATE/term-request.yml` had no option for either domain, so a request for one could not be filed through the form. `tools/test_tools.py`: a test that the form offers every domain with a glossary.
+
+**World domain stage 1 in use** (branch `claude/project-thread-nqvozd`): round 3 agrees at κ 0.96, 0.93 and 1.00 with nothing unsorted; 82 terms approved, subject to Jonathan's veto. `README.md`: status. Details in `domains/world/changelog.md`.
+
+**World domain: round 2, and a ninth level value, `sky`** (branch `claude/project-thread-nqvozd`): all three raters found statements about the sun and weather that no level fits; round 3 tests the fix. Details in `domains/world/changelog.md`.
+
+**World domain: round 1 passed, thirteen names replaced** (branch `claude/project-thread-nqvozd`): results, name-test scores, the second reading of the outside matches, and prompts for round 2. Details in `domains/world/changelog.md`.
+
+**World domain: facet set A chosen, round 1 prepared** (branch `claude/project-thread-nqvozd`): `domains/world/facets.md`, `domains/world/rounds/round-1/` **new** (items, prompts, name-test key ideas, three raters' answers); `probes/`, `rounds/round-1/relabel/` and `second-reading/` **new**, prompts for the next readers. Review findings fixed; `sources/road2citygml3/` and `sources/openusd-glossary/` **new**; `sources/hughes-2023-spatial-perception/` corrected on what a link means.
+
+**New domain: `world`, the words for describing a game world** (branch `claude/project-thread-nqvozd`). Jonathan asked for consistent terms "all the way from highways to cutlery in a drawer", through the full process, before any world data is built. Process steps 0 to 6 are drafted; no rater round or name test has run. Nothing breaking.
+
+- `domains/world/` **new**: scope, samples (172 items and the script that drew them), harvest with counts, three facet sets with one recommended, 81 candidate terms, outside matches for 34 of them, map, backlog.
+- `sources/` **new**: `bot`, `asam-opendrive`, `citygml-3`, `indoorgml-2`, `openstreetmap-wiki`, `hughes-2023-spatial-perception`, `omnigibson-object-states`, each read in part; rows in `sources.md`. `to-fetch.md`: the OpenUSD glossary and CityGML's data dictionary.
+- `design/strataville.md`: corrected to Jonathan's decision that a town's data is kept in strata-taxonomy, not in the game's files, and to Y up, which our code uses.
+- `README.md`: the domain.
+
+**[Strataville world model](design/strataville.md)** proposes how shared meanings and road connections guide an offline OpenUSD build while preserving hand-authored locations. The Westhaven example covers one-way travel and restrictions across multiple junctions.
+
+**Weekly term intake: nothing open, 27 requested terms approved** (branch `claude/term-intake-2026-12-29`). No open term requests and none waiting in the prompts or ux-research changelogs. Nothing breaking.
+
+- `domains/learning/glossary.md`, `domains/learning/changelog.md`: 24 candidates approved.
+- `domains/agents/glossary.md`, `domains/agents/changelog.md`: `effort-level`, `artifact`, `acceptance-policy` approved.
+- Not promoted: requested candidates with no name test (voice's five, and agents' `retrieval`, `content-bound-approval`, `model-capability`, `sleep-time-compute`), and those whose test or use falls short of J28.
+
 ## 2026-12-28
 
 **Term intake: 20 learning requests** (branch `claude/project-thread-yi72l3`, taxonomies#238 to #257). Jonathan asked for the new issues to be processed. 18 new `candidate` terms and 2 aliases; first `domains/learning/matches.sssom.tsv`. Details in `domains/learning/changelog.md`. Nothing breaking.

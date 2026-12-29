@@ -1,0 +1,22 @@
+{
+  "family": "claude",
+  "route": "cli",
+  "tool": "claude",
+  "tool_version": "2.1.358 (Claude Code)",
+  "model": "claude-opus-5-6",
+  "effort": "unset (CLI default)",
+  "date_utc": "2026-12-29T22:48Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (--setting-sources '')"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [],
+  "prompt_file": "prompt-saved-game-fact.md",
+  "prompt_sha256": "6796b67d65a062fc6264d499eece278de871e41930f42967d2e576a06545c644",
+  "answer_file": "answers/claude-saved-game-fact.md",
+  "answer_sha256": "76d4fe1db34d3bece4ab4761b62fe7e8207d4b49b05f3352d75827aef378444f",
+  "raw_file": "claude-saved-game-fact.raw.txt"
+}

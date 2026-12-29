@@ -1,0 +1,1 @@
+Adjacency most likely describes which things sit directly next to or touch each other in the world, such as rooms sharing a wall, districts sharing a border, or a fork beside a knife. It probably records that neighbouring relationship, or rules about what may or must be placed beside what, rather than any property of the things themselves.

@@ -7,6 +7,10 @@
 - **redefine** (aliases added): `decimal-notation` (issue-245), `turn` (issue-252).
 - **redefine** (parent recorded and wording to match): `direct-proportion` under `proportionality`.
 - **new** `matches.sssom.tsv`: Wikidata and Open English WordNet 2024 matches for the new terms (J38), single reader.
+## 2026-12-29
+
+**24 requested terms approved (J28, weekly intake, branch `claude/term-intake-2026-12-29`).** Nothing breaking: status only.
+- **approve** `skill-graph`, `decoding`, `affix`, `contraction`, `homophone`, `letter-formation`, `place-value`, `subitising`, `alliteration`, `rhyme`, `letter-name`, `syllable`, `digraph`, `grapheme`, `phoneme`, `rime`, `continent`, `sorting`, `equals-sign`, `number-sequence`, `expanded-form`, `ten-frame`, `schwa`, `onset`. Each was requested by an issue, was read clearly by at least one non-Claude reader in the 2026-12-14 name test (framing A, the taxonomy's own) and missed by no non-Claude reader, and is used in two or more learning-research docs. Approved by: Claude (J28).
 
 ## 2026-12-24
 

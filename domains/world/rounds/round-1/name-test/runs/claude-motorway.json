@@ -1,0 +1,22 @@
+{
+  "family": "claude",
+  "route": "cli",
+  "tool": "claude",
+  "tool_version": "2.1.358 (Claude Code)",
+  "model": "claude-opus-5-6",
+  "effort": "unset (CLI default)",
+  "date_utc": "2026-12-29T22:47Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (--setting-sources '')"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [],
+  "prompt_file": "prompt-motorway.md",
+  "prompt_sha256": "b92f1ba58c1fcf5fd6014c3081783734e49f903eadc83cb6e939d482a89583ab",
+  "answer_file": "answers/claude-motorway.md",
+  "answer_sha256": "1c0c1cc3336e5b4f1063ad674f48754676382608ec0b48973afcf3dba67a1202",
+  "raw_file": "claude-motorway.raw.txt"
+}

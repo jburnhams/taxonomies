@@ -74,6 +74,7 @@ Changes for large domains are proposed in
 - [`domains/visual/`](./domains/visual/scope.md): `jburnhams/visual-research` (visual AI: longitudinal faces
   first, then photo restoration and video generation), stage 1 (kernel) in use since 2026-12-07: facet set A (task, grounding, evidence), 54 approved terms.
 - [`domains/pictures/`](./domains/pictures/scope.md): `jburnhams/strata-etch` (the pictures the strata apps show: the design's words and what a picture shows), stage 1 started 2026-12-20: one proposed facet (`subject-group`), 16 candidate terms, no rounds yet.
+- [`domains/world/`](./domains/world/scope.md): the worlds of `jburnhams/strata-game`, held in `jburnhams/strata-taxonomy` (what a game world contains, from motorways to a fork in a drawer), stage 1 (every level) in use since 2026-12-29: facets level, aspect and standing, 82 approved terms.
 
 ## Data
 
@@ -84,6 +85,8 @@ relations, for maps. Not a glossary ([`design/places.md`](./design/places.md)).
 
 [`data/meanings/`](./data/meanings/README.md): the WordNet meaning of each word on the word lists, each picture and each
 place, so they can be joined by meaning.
+
+[Strataville world model](./design/strataville.md) (proposal). How shared meanings and a logical town plan drive fixed and offline-generated OpenUSD layouts.
 
 ## Domains and the explorer site
 

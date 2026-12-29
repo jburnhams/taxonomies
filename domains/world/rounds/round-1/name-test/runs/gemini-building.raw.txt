@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Any permanent or semi-permanent architectural structure within the game world designed for shelter, occupation, or specific activities, such as a house, shop, or castle.",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 82,
+    "candidatesTokenCount": 32,
+    "totalTokenCount": 434,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 82
+      }
+    ],
+    "thoughtsTokenCount": 320,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "sDI0a834HYD7nsEP2cy10Qo"
+}

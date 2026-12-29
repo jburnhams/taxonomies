@@ -1,0 +1,73 @@
+id,level,aspect,standing,hesitation
+b01,network,passage,typical-fact,
+b02,land,form,world-fact,
+b03,network,identity,typical-fact,
+b04,building,identity,typical-fact,
+b05,building,passage,build-rule,
+b06,any-level,placement,build-rule,
+b07,land,form,world-fact,
+b08,land,form,typical-fact,
+b09,being,form,typical-fact,
+b10,fixture,identity,typical-fact,
+b11,network,passage,typical-fact,"standing: a question to be answered of any motorway deck, so typical; build was close"
+b12,being,form,typical-fact,
+b13,network,passage,world-fact,
+b14,any-level,placement,typical-fact,
+b15,item,form,build-rule,
+b16,being,form,typical-fact,
+b17,fixture,form,typical-fact,level: a drawer is part of a cabinet; a part takes the level of its whole
+b18,room,form,world-fact,
+b19,any-level,passage,typical-fact,aspect: adjacency is placement and connectivity is passage; one standard names both
+b20,being,form,typical-fact,
+b21,any-level,placement,build-rule,
+b22,any-level,placement,build-rule,
+b23,land,form,world-fact,"aspect: size, zone and approach in one record; the first named decides"
+b24,building,form,typical-fact,
+b25,land,form,typical-fact,
+b26,any-level,identity,typical-fact,
+b27,land,form,world-fact,
+b28,building,form,build-rule,
+b29,item,placement,build-rule,
+b30,network,identity,typical-fact,
+b31,any-level,any-aspect,build-rule,
+b32,building,form,typical-fact,
+b33,network,passage,typical-fact,standing: a test case and not a world anyone visits
+b34,land,form,world-fact,
+b35,land,form,typical-fact,
+b36,any-level,identity,typical-fact,
+b37,item,form,typical-fact,
+b38,network,identity,typical-fact,
+b39,land,form,world-fact,"level: a patch of road surface, land and not the way along it"
+b40,land,placement,build-rule,
+b41,item,placement,world-fact,
+b42,building,identity,world-fact,aspect: what it is and which plot it stands on; the first named decides
+b43,network,identity,typical-fact,
+b44,network,passage,typical-fact,
+b45,any-level,identity,build-rule,
+b46,building,form,typical-fact,
+b47,building,permitted-use,world-fact,
+b48,network,identity,typical-fact,
+b49,fixture,placement,world-fact,
+b50,item,form,typical-fact,
+b51,item,placement,world-fact,
+b52,network,form,typical-fact,
+b53,room,form,build-rule,
+b54,Unsorted,form,typical-fact,"level: a shadow is at no level, and any-level is a poor home for it"
+b55,room,passage,typical-fact,level: a doorway is part of the building and a corridor is a room
+b56,being,form,typical-fact,
+b57,building,form,typical-fact,
+b58,item,placement,build-rule,
+b59,fixture,placement,world-fact,
+b60,building,identity,world-fact,
+t01,building,passage,build-rule,aspect: finding accessible premises is passage; that the rest stays put is placement
+t02,Unsorted,form,typical-fact,level: a planet is at no level of a town
+t03,fixture,placement,world-fact,
+t04,any-level,identity,typical-fact,
+t05,network,identity,typical-fact,
+t06,fixture,placement,typical-fact,standing: a question asked of any drawer
+t07,building,identity,typical-fact,
+t08,network,form,typical-fact,
+t09,land,form,typical-fact,
+t10,building,form,build-rule,
+t11,fixture,placement,world-fact,
+t12,room,form,world-fact,

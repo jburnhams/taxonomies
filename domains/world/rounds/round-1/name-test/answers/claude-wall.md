@@ -1,0 +1,1 @@
+A solid, upright structural surface that encloses, divides or supports a space, such as the side of a room or building, or a freestanding barrier around a garden or town. In the taxonomy it most likely names that built element as a component of a building or boundary, to which things like doors, windows and finishes can be attached.

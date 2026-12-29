@@ -1,0 +1,22 @@
+{
+  "family": "claude",
+  "route": "cli",
+  "tool": "claude",
+  "tool_version": "2.1.358 (Claude Code)",
+  "model": "claude-opus-5-6",
+  "effort": "unset (CLI default)",
+  "date_utc": "2026-12-29T22:48Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (--setting-sources '')"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [],
+  "prompt_file": "prompt-graph-of-things-and-links.md",
+  "prompt_sha256": "086b7de5f2385ff284e9686a06ba3ba1d39aea6b481b9b4f0189fdb586e699c3",
+  "answer_file": "answers/claude-graph-of-things-and-links.md",
+  "answer_sha256": "6b8008ba3b803d7f14215a332a08ad89b72df360db455422aebf73c3da558d33",
+  "raw_file": "claude-graph-of-things-and-links.raw.txt"
+}

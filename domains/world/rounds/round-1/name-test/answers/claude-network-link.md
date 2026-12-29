@@ -1,0 +1,1 @@
+A network link is most likely a single connecting segment between two points (nodes) in a world's network, such as a stretch of road between two junctions, or a section of rail, path, pipe or cable. It would describe what joins to what and how things travel along it, rather than the detailed physical look of the segment.

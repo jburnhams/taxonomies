@@ -1,0 +1,1 @@
+Most likely the basic surface type of an area in the game world: whether a given spot is solid land or a body of water such as a sea, lake or river. It probably covers the base terrain layer that everything else (roads, buildings, objects) sits on.

@@ -1,0 +1,1 @@
+A fixture is an object permanently attached to or built into a building or place, such as a sink, light fitting, toilet, built-in counter or street lamp. It stays put as part of its setting, unlike loose furniture or small items that can be picked up and moved.

@@ -1,0 +1,1 @@
+An anchor is most likely a fixed reference point on an object or place that other things are positioned against or attached to, such as the spot on a wall where a shelf mounts or the point on a table where a place setting sits. It tells you where something belongs relative to its parent, rather than describing a ship's anchor.

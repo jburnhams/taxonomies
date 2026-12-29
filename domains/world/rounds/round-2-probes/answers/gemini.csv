@@ -1,0 +1,24 @@
+id,level,aspect,standing,note
+q01,item,placement,play-fact,
+q02,item,placement,world-fact,
+q03,room,permitted-use,world-fact,
+q04,fixture,permitted-use,world-fact,
+q05,any-level,any-aspect,build-rule,
+q06,item,placement,play-fact,
+q07,item,condition,typical-fact,
+q08,fixture,form,world-fact,
+q09,item,identity,build-rule,
+q10,network,passage,world-fact,
+q11,fixture,condition,play-fact,
+q12,item,condition,play-fact,
+q13,room,passage,world-fact,
+q14,building,form,typical-fact,unsure: could be build-rule
+q15,fixture,passage,world-fact,unsure: gate could be network or building
+q16,building,condition,world-fact,
+q17,being,placement,play-fact,
+q18,being,passage,play-fact,unsure: first clause is item placement
+q19,room,form,world-fact,
+q20,network,passage,world-fact,
+q21,being,placement,world-fact,
+q22,room,placement,world-fact,
+q23,fixture,permitted-use,world-fact,

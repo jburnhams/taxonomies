@@ -1,0 +1,22 @@
+{
+  "family": "claude",
+  "route": "cli",
+  "tool": "claude",
+  "tool_version": "2.1.358 (Claude Code)",
+  "model": "claude-opus-5-6",
+  "effort": "unset (CLI default)",
+  "date_utc": "2026-12-29T22:48Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (--setting-sources '')"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [],
+  "prompt_file": "prompt-degree-of-opening.md",
+  "prompt_sha256": "10fcec858b0aa8d534a71c7852b2d4a8a811c48e0db66cb1eaea1b04e1bc105c",
+  "answer_file": "answers/claude-degree-of-opening.md",
+  "answer_sha256": "c8c7aa33b577618b724ca9dc7d1d0408a0f31db7b3d1309eb4bbb3a3b8f89698",
+  "raw_file": "claude-degree-of-opening.raw.txt"
+}

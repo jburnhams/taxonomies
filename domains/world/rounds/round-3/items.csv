@@ -1,0 +1,65 @@
+id,item,from
+v01,Puppet Stage stands in Market Theatre.,market-world.json
+v02,Traffic space: the part of a road that vehicles or people move through.,citygml-3
+v03,Main Room is a room 6.8 by 3 m in Meadow Cottage.,market-world.json
+v04,Potion Bottle #1 (potion-9001) is on top of shelf-potion-1 in Bramble's Potion Shop.,market-world.json
+v05,Corridor: a hallway inside a building.,osm-highway
+v06,A typical waning crescent moon is 1 m across.,data/world/physical.csv
+v07,Going into Freight Depot can start the game freight-shift.,market-world.json
+v08,A typical elephant has 2 ear (sense).,data/world/parts.csv
+v09,"[BuildingState] Lightweight semantic state for a building, queryable without loading 3D geometry.",strata-python model3d/placement.py
+v10,"A footpath 4 m wide joins n_sq_south to n_sq_center, open both ways.",market-world.json
+v11,[ContainerState] One articulated drawer or surface container inside a building snapshot.,strata-python model3d/placement.py
+v12,A typical rain cloud is 3 m long.,data/world/physical.csv
+v13,"A typical top hat is 0.18 m high and can be used as: holdable, wearable.",data/world/physical.csv
+v14,Kitchen Table stands in 42 Market Row.,market-world.json
+v15,Going into Post Office can start the game post-island.,market-world.json
+v16,[WorldBuildingMeta] Market World metadata paired with each TownDocument PlacedBuilding.,strata-game world.py
+v17,"Agent: something that moves through the scene, kept as a trail of poses over time.",scene-graph
+v18,"A typical umbrella is 0.9 m long and can be used as: holdable, openable, tool.",data/world/physical.csv
+v19,[TerrainPatch] Rectangular terrain surface patch on layer 0.,strata-python model3d/town.py
+v20,A typical sun behind large cloud is 3 m long.,data/world/physical.csv
+v21,[WorldDistrictSlice] Read-only district slice of the immutable master world.,strata-game world.py
+v22,"A hedgerow stands at x -16.5, z 31 in the street.",market-world.json
+v23,"A typical cat is 0.35 m high and can be used as: holdable, living.",data/world/physical.csv
+v24,[TownDocument] Complete serializable 6-layer town description shared by strata-etch and strata-game.,strata-python model3d/town.py
+v25,A typical corridor is 2.7 m high.,data/world/physical.csv
+v26,"[3. Coordinate frames (three frames, one transform layer)] ignifx / Babylon Lite / Havok runtime: left-handed, Y-up, +Z forward (ADR-0011; Babylon Lite places scale(-1, 1, 1) on __root__).",strata-game docs/world-plan.md
+v27,"Nobody has recorded what is inside Meadow Cottage, which is not the same as it being empty.",market-world.json
+v28,A typical bedroom is 2.7 m high.,data/world/physical.csv
+v29,[RoomSpec] One interior room footprint in building-local coordinates.,strata-python model3d/floorplan.py
+v30,[1. Start with meanings] What changed during play?: Saved state: The door is locked and the delivery van is waiting.,design/strataville.md
+v31,A typical ewe has 4 leg (support).,data/world/parts.csv
+v32,Connecting road: a road inside a junction that links an incoming road to an outgoing one.,opendrive
+v33,"Riverside Park is a district of Market Town: Across the stone bridge: bandstand hedge garden, cottage, and boathouse.",market-world.json
+v34,A typical owl is 0.45 m high and can be used as: living.,data/world/physical.csv
+v35,Traffic island: a safe place to stand between two halves of a crossing.,osm-highway
+v36,A typical cliff is 3 m high.,data/world/physical.csv
+v37,A typical soil is 0.6 m long.,data/world/physical.csv
+v38,43 Market Row is a house standing on lot_house_43.,market-world.json
+v39,"n_sq_south is a junction on the street network at x 0, z 6.5.",market-world.json
+v40,"A bridge 4.6 m wide joins n_bridge_n to n_bridge_s, open both ways.",market-world.json
+v41,Contains zone: one zone lies wholly inside another.,bot
+v42,"[TownNetwork] Layer 1: graph of footpaths, roads, railway tracks, rivers, and bridges.",strata-python model3d/town.py
+v43,Shop Floor is a room 7.4 by 6 m in Bramble's Potion Shop.,market-world.json
+v44,Freight Depot is a station standing on lot_freight_depot.,market-world.json
+v45,"A typical bucket is 0.3 m high and can be used as: container, holdable.",data/world/physical.csv
+v46,A typical cloud with lightning and rain is 3 m long.,data/world/physical.csv
+v47,Market Theatre is a theatre standing on lot_theatre.,market-world.json
+v48,"A postbox stands at x 10.8, z -8.2 in the street.",market-world.json
+v49,A typical desert island is 3 m high.,data/world/physical.csv
+v50,Hallway is a room 6.8 by 3 m in Meadow Cottage.,market-world.json
+v51,A typical pirate has 2 eye (sense).,data/world/parts.csv
+v52,A patch of plaza 24 by 13 m covers part of the ground.,market-world.json
+v53,"A typical bicycle is 1.05 m high and can be used as: rideable, rollable.",data/world/physical.csv
+v54,A typical sunrise is 3 m high.,data/world/physical.csv
+v55,A typical queen has 2 hand (limb).,data/world/parts.csv
+v56,"[3. Coordinate frames (three frames, one transform layer)] Strata canonical & OpenUSD default / glTF 2.0: right-handed, Y-up, +Z front, metres (kilogramsPerUnit = 1).",strata-game docs/world-plan.md
+v57,The drawer in 43 Market Row is known to be empty.,market-world.json
+v58,"A fountain stands at x 0, z 2 in the street.",market-world.json
+v59,[4. Link the layout to OpenUSD at every scale] Lane marking: Lane and permitted movements: Can a van turn here?,design/strataville.md
+v60,"[TownEnvironment] Layer 5: default look, framing camera, sun arc offset, and river flow direction.",strata-python model3d/town.py
+v61,"[5. Build offline and save changes separately] Publish together. Write the resolved graph, routing data, USD layers, reverse index and build manifest as one version. Check that every link resolves before replacing the previous build.",design/strataville.md
+v62,Stainless Fork #1 (fork-7841) is inside drawer-4201 in 42 Market Row.,market-world.json
+v63,[PlacementResult] Result emitted by any PlacementBackend.,strata-python model3d/placement.py
+v64,"[6. First proof in Westhaven] Test the ramp with USD unloaded, then ban the van turn at Market: Before the ban a van can travel from exit 4 to Station but cannot return to exit 4. After the ban the outbound trip also fails.",design/strataville.md

@@ -1,0 +1,1 @@
+A modelling rule is most likely a guideline for how things in the game world should be represented in the taxonomy or data. For example, it might say when something counts as its own object rather than a part or property of another, or how much detail to describe it in, so that everything from motorways to cutlery is handled consistently.

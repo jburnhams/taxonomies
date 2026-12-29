@@ -1,0 +1,1 @@
+An "individual thing" is most likely one specific, particular object in the game world (this exact fork in this drawer, or that particular stretch of motorway), as opposed to the general kind or type it belongs to. It would be the single instance that has its own identity, location and condition.

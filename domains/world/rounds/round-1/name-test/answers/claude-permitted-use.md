@@ -1,0 +1,1 @@
+The activity or type of user that a place, route, or object is officially allowed to be used for under the game world's rules or laws, such as a lane reserved for buses, a building zoned for housing, or a door for staff only. It describes what is allowed, as distinct from what the thing is physically capable of or how it is actually used.

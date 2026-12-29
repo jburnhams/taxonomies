@@ -1,0 +1,1 @@
+"Standing on" most likely describes a spatial support relationship: one object rests upright on top of another surface or object, which holds it up, such as a lamp on a table, a cup on a shelf or a building on a plot of ground. It probably distinguishes this from other placements such as hanging from, leaning against, lying on or being inside something.

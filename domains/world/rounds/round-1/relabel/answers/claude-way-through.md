@@ -1,0 +1,1 @@
+A "way through" is most likely an opening or passage that lets someone or something get from one space to another through a barrier, such as a doorway, gate, archway, tunnel or gap in a wall. It probably describes the connection itself rather than the spaces on either side or whatever might close it off, like a door.

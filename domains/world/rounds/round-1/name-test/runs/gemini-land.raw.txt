@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "This term most likely refers to the solid terrestrial surfaces and natural terrain of a game world, distinguishing ground and landforms from bodies of water or the sky. It may also broadly encompass geographic territories, realms, or regions within that world.",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 82,
+    "candidatesTokenCount": 47,
+    "totalTokenCount": 564,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 82
+      }
+    ],
+    "thoughtsTokenCount": 435,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "sDI0a7n_HYWE28oP5dbAwQE"
+}

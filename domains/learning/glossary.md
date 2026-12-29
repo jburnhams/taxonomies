@@ -1278,9 +1278,9 @@ learning-research (private) at `d6e1959`.
 - **Example**: [design/graph-gaps.md](https://github.com/jburnhams/learning-research/blob/claude/project-thread-ztyfrc/design/graph-gaps.md) in learning-research: the gaps found by auditing the skill graph.
 - **Near miss**: A knowledge graph of facts such as Wikidata: it links entities and their properties, not skills to learn, so "knowledge graph" is not an alias.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#105): "graph" or "skill graph" 40+ times in its curriculum README, changelog and design; this glossary already says "skill graph" (`content`, `skill`, `parameter-dimension`), "canonical graph" (9) and "curriculum graph" (3) without an entry
-- **History**: 2026-12-08 added as candidate (issue-105). Label weighed under N2 against "curriculum graph" (on J8 item 5 for veto); "knowledge graph" rejected, because the wider field uses it for graphs of facts.
+- **History**: 2026-12-08 added as candidate (issue-105). Label weighed under N2 against "curriculum graph" (on J8 item 5 for veto); "knowledge graph" rejected, because the wider field uses it for graphs of facts. 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### schooling year (`schooling-year`)
 
@@ -2298,9 +2298,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: /k/ in *cat*, written c; /sh/ in *ship*, written sh.
 - **Near miss**: The letter c: it is a `grapheme`, which can write /k/ or /s/.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#108): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-108).
+- **History**: 2026-12-08 added as candidate (issue-108). 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### grapheme (`grapheme`)
 
@@ -2309,9 +2309,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: igh in *night* writes /ie/; a-e in *cake* writes /ai/.
 - **Near miss**: The letter name "aitch": it names the letter h, it is not a grapheme's sound or the grapheme itself (`letter-name`).
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#109): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-109).
+- **History**: 2026-12-08 added as candidate (issue-109). 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### digraph (`digraph`)
 
@@ -2322,9 +2322,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Near miss**: st in *stop*: two letters for two phonemes (/s/ /t/), so not a digraph.
 - **Kind**: thing
 - **Broader**: `grapheme`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#110): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-110). 2026-12-24 redefined: Broader `grapheme` recorded.
+- **History**: 2026-12-08 added as candidate (issue-110). 2026-12-24 redefined: Broader `grapheme` recorded. 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### syllable (`syllable`)
 
@@ -2333,9 +2333,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: *rab-bit* has two syllables; *el-e-phant* has three.
 - **Near miss**: Splitting *cat* into c-a-t: three phonemes, one syllable (`segmenting`).
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#111): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-111).
+- **History**: 2026-12-08 added as candidate (issue-111). 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### letter name (`letter-name`)
 
@@ -2344,9 +2344,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: "bee" for b; "em" for m.
 - **Near miss**: Saying /b/ for b: a letter's sound, the phonics use, not its name.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#112): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-112).
+- **History**: 2026-12-08 added as candidate (issue-112). 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### alphabetical order (`alphabetical-order`)
 
@@ -2477,9 +2477,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: *cat* and *hat*; *light* and *kite*.
 - **Near miss**: *big* and *ball*: alike at the start, so `alliteration`.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#123): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-123). 2026-12-08 scope names `rime` (issue-146); no boundary moved.
+- **History**: 2026-12-08 added as candidate (issue-123). 2026-12-08 scope names `rime` (issue-146); no boundary moved. 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### alliteration (`alliteration`)
 
@@ -2488,9 +2488,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: *big blue ball*.
 - **Near miss**: *cat*, *hat*: alike at the end, so `rhyme`.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#124): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-124).
+- **History**: 2026-12-08 added as candidate (issue-124). 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### repeating pattern (`repeating-pattern`)
 
@@ -2511,9 +2511,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: Buttons sorted into red and not red, then into big and small.
 - **Near miss**: Dragging pictures into hoops on screen: the interaction mechanic `sort-classify`, which can test sorting or other skills.
 - **Kind**: happening
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#126): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-126).
+- **History**: 2026-12-08 added as candidate (issue-126). 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### seriation (`seriation`)
 
@@ -2584,9 +2584,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: Seeing the five on a die face without counting the dots.
 - **Near miss**: Pointing to and counting seven scattered counters: counting, not subitising.
 - **Kind**: happening
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#132): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-132).
+- **History**: 2026-12-08 added as candidate (issue-132). 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### cardinality (`cardinality`)
 
@@ -2620,9 +2620,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: The 3 in 34 is worth thirty; 34 is 3 tens and 4 ones.
 - **Near miss**: Knowing 3 and 4 make 7: a `number-bond`, with no tens.
 - **Kind**: property
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#135): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-135).
+- **History**: 2026-12-08 added as candidate (issue-135). 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### number bond (`number-bond`)
 
@@ -2668,9 +2668,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: Starting a at the top right and going round anticlockwise.
 - **Near miss**: Drawing loops and zigzags: `pre-writing`.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#139): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-139).
+- **History**: 2026-12-08 added as candidate (issue-139). 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### homophone (`homophone`)
 
@@ -2679,9 +2679,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: *there* and *their*; *see* and *sea*.
 - **Near miss**: *hot* and *cold*: reverse in meaning, not alike in sound (`antonym`).
 - **Kind**: role
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#140): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-140).
+- **History**: 2026-12-08 added as candidate (issue-140). 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### contraction (`contraction`)
 
@@ -2690,9 +2690,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: *don't* for *do not*; *it's* for *it is*.
 - **Near miss**: *the dog's bone*: an apostrophe for possession, not missing letters.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#141): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-141).
+- **History**: 2026-12-08 added as candidate (issue-141). 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### affix (`affix`)
 
@@ -2702,9 +2702,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: *un-* in *unkind*; *-ful* in *helpful*.
 - **Near miss**: *foot* in *football*: a whole word, so `compound-word`.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#142): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-142).
+- **History**: 2026-12-08 added as candidate (issue-142). 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### high-frequency word (`high-frequency-word`)
 
@@ -2726,9 +2726,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: Reading *shop* as /sh/ /o/ /p/, *shop*.
 - **Near miss**: Joining /sh/ /o/ /p/ heard aloud: oral `blending`, with no print.
 - **Kind**: happening
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#144): a term of art in skill titles and descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-144).
+- **History**: 2026-12-08 added as candidate (issue-144). 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### phonics (`phonics`)
 
@@ -2762,9 +2762,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: -at in *cat*, *hat* and *flat*; -ight in *light* and *night*.
 - **Near miss**: *cat* and *hat*: two words that share a rime, which is a `rhyme`; the rime is only their -at.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#146): a term of art in its rhyme skills' descriptions
-- **History**: 2026-12-08 added as candidate (issue-146).
+- **History**: 2026-12-08 added as candidate (issue-146). 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### musical pulse (`pulse`)
 
@@ -2886,9 +2886,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: Africa; Antarctica.
 - **Near miss**: France: a country in the continent of Europe.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#155): a term of art in skill titles or descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-155).
+- **History**: 2026-12-08 added as candidate (issue-155). 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### ocean (`ocean`)
 
@@ -3016,9 +3016,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: 3 + 4 = 7 and 7 = 3 + 4 both true.
 - **Near miss**: Writing 3 + 4 = 7 + 2 = 9 as a running total: the "answer comes next" misuse, not equality.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#162): a term of art in skill titles or descriptions of its skill graph
-- **History**: 2026-12-08 added as candidate (issue-162).
+- **History**: 2026-12-08 added as candidate (issue-162). 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### food chain role (`food-chain-role`)
 
@@ -3119,9 +3119,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: 2, 5, 8, 11 follows a rule of adding 3.
 - **Near miss**: A set of four numbers without an order has no next position.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: learning-research maths skill graph, issue-170
-- **History**: 2026-12-12 added as candidate.
+- **History**: 2026-12-12 added as candidate. 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### expanded form (`expanded-form`)
 
@@ -3131,9 +3131,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Near miss**: 607 = 500 + 107 is a partition that does not separate the place values.
 - **Kind**: thing
 - **Broader**: `representation`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: learning-research maths skill graph, issue-168
-- **History**: 2026-12-12 added as candidate. 2026-12-24 redefined: Broader `representation` recorded.
+- **History**: 2026-12-12 added as candidate. 2026-12-24 redefined: Broader `representation` recorded. 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### ten-frame (`ten-frame`)
 
@@ -3143,9 +3143,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Near miss**: A row of ten numbered positions is a number track.
 - **Kind**: thing
 - **Broader**: `representation`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: learning-research maths skill graph, issue-167
-- **History**: 2026-12-12 added as candidate. 2026-12-24 redefined: Broader `representation` recorded, wording clarified (`representation`'s scope already names it, and a box with ten spaces has no crossing lines).
+- **History**: 2026-12-12 added as candidate. 2026-12-24 redefined: Broader `representation` recorded, wording clarified (`representation`'s scope already names it, and a box with ten spaces has no crossing lines). 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### addition (`addition`)
 
@@ -4343,9 +4343,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: The onset of *flat* is *fl* and its rime is -at; blending the two reads the word.
 - **Near miss**: The -at in *mat*: it comes after the onset and is the `rime`.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#172): 4 uses in its curriculum and exercises, `english.word_reading.blend_onset_rime`
-- **History**: 2026-12-14 added as candidate (issue-172). `rime`'s scope already named it.
+- **History**: 2026-12-14 added as candidate (issue-172). `rime`'s scope already named it. 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### schwa (`schwa`)
 
@@ -4354,9 +4354,9 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Example**: The last sound of *ladder*; saying "muh" for /m/ adds a schwa.
 - **Near miss**: The /u/ in *cup*: a full short vowel, not a schwa.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: asked by learning-research 2026-12-08 (taxonomies#173): 5 uses in its curriculum, exercises and changelog, `english.word_reading.schwa_er_ending`
-- **History**: 2026-12-14 added as candidate (issue-173).
+- **History**: 2026-12-14 added as candidate (issue-173). 2026-12-29 approved (J28: name test of 2026-12-14, used in two or more docs).
 
 ### minimal pair (`minimal-pair`)
 
