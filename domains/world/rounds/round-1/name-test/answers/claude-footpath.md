@@ -1,0 +1,1 @@
+A narrow route meant for people travelling on foot rather than vehicles, such as a pavement beside a road or a trail through a park, field or woodland. In the taxonomy it is probably the smallest, pedestrian-only type in the family of roads and routes that has motorways at the top.

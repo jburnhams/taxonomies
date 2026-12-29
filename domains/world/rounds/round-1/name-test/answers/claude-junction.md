@@ -1,0 +1,1 @@
+A place where two or more routes, such as roads, motorways, railways or paths, meet, cross or split, described by how they connect and how traffic passes between them (for example a crossroads, roundabout or motorway interchange).

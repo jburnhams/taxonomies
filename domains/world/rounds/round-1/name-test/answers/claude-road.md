@@ -1,0 +1,1 @@
+A road is a built, linear route through the game world, with a prepared or worn surface, that vehicles, riders or people travel along to get between places. It probably covers everything from motorways to streets and country lanes, as distinct from footpaths, railways or the buildings alongside.

@@ -1,0 +1,1 @@
+A spot along a route where travellers or vehicles pause before continuing, such as a bus stop, lay-by, rest area, station platform or roadside inn. It is defined by its role as a temporary halt on a journey rather than as a final destination.

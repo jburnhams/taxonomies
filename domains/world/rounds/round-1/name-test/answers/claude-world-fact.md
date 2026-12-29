@@ -1,0 +1,1 @@
+A world fact is most likely a single statement that is held to be true across the whole made-up world, such as "cars drive on the left" or "the power grid failed ten years ago". Individual places and objects in the world, large or small, would then have to be consistent with it.

@@ -1,0 +1,1 @@
+The side of a building or plot that faces onto a street or other public way, including how wide that edge is and what it presents to passers-by (shopfronts, doors, fences, setbacks). It likely describes how a property meets and addresses the road it sits on.

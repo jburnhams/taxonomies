@@ -1,0 +1,22 @@
+{
+  "family": "claude",
+  "route": "cli",
+  "tool": "claude",
+  "tool_version": "2.1.358 (Claude Code)",
+  "model": "claude-opus-5-6",
+  "effort": "unset (CLI default)",
+  "date_utc": "2026-12-29T22:48Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (--setting-sources '')"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [],
+  "prompt_file": "prompt-relationship-graph.md",
+  "prompt_sha256": "3caa99c9b144c5b480dffb05cff6926ca7db5b62abb4d6df9408af801552f386",
+  "answer_file": "answers/claude-relationship-graph.md",
+  "answer_sha256": "04acdb20f97e13add40a8cc107ba1c16de11d9522f38df54689f5e143acb1044",
+  "raw_file": "claude-relationship-graph.raw.txt"
+}

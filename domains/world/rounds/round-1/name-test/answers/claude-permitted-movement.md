@@ -1,0 +1,1 @@
+The directions or kinds of travel allowed along a route or through a space, such as one-way or two-way traffic, turns allowed at a junction, or whether vehicles, cyclists or pedestrians may pass. It describes what the rules of the world allow, not what is physically possible.

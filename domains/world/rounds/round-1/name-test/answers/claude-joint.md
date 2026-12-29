@@ -1,0 +1,1 @@
+A joint is the place where two parts or pieces of an object or structure meet and are connected, such as a hinge, weld, seam or dovetail. It probably describes how the parts are attached and whether, or how, they can move relative to each other.

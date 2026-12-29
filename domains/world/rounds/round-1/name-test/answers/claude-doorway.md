@@ -1,0 +1,1 @@
+An opening in a wall or boundary that lets characters pass from one space to another, such as between two rooms or from outside to inside a building. It likely refers to the opening and its frame as a connection point between spaces, whether or not an actual door is fitted in it.

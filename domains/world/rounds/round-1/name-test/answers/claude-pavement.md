@@ -1,0 +1,1 @@
+The raised, hard-surfaced walkway for pedestrians running alongside a road (a sidewalk), including its surface material such as slabs, asphalt or concrete. It could possibly also mean the paved surface of a road or other ground area more generally, but the pedestrian footway is the more likely sense.

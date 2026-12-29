@@ -1,0 +1,1 @@
+The connected system of routes that lets people and vehicles move around the game world, such as roads, motorways, paths, railways and bridges, along with the junctions and stops that link them. It likely describes how places are joined up as a whole rather than any single road or vehicle.

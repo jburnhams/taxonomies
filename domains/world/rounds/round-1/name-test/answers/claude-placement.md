@@ -1,0 +1,1 @@
+"Placement" most likely means where and how a thing is positioned in the world relative to its surroundings: its location, orientation and what it sits on, in or against, such as a fork lying in a drawer or a lamp post standing at the edge of a road. It may also cover the rules that decide where such items are put.

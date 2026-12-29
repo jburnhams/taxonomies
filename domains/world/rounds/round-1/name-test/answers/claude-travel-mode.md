@@ -1,0 +1,1 @@
+The means by which people or goods move along a route or through the world, such as on foot, by bicycle, car, bus, train, boat or aircraft. It is probably used to say which kinds of movement a road, path or other link in the game world supports.

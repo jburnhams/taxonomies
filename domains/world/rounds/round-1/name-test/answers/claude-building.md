@@ -1,0 +1,1 @@
+A single enclosed, constructed structure in the game world, such as a house, shop, office or warehouse, typically with walls, a roof and an interior. It most likely sits at the level between larger outdoor areas (streets, blocks, districts) and the smaller things inside it (floors, rooms, furniture, objects).

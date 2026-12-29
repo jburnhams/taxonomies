@@ -1,0 +1,1 @@
+A short, usually one-way road that lets vehicles join or leave a motorway or other major road, giving them space to speed up or slow down away from the main traffic (the British term for an on-ramp or off-ramp).

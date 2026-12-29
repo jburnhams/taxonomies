@@ -1,0 +1,1 @@
+An occupant is a person, creature or character that lives in, uses or is currently inside a particular space, such as a building, room, vehicle or seat. It probably describes who or what fills that space, as distinct from the space itself or its furnishings.

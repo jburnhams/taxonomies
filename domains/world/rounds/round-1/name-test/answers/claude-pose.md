@@ -1,0 +1,1 @@
+The position and orientation of an object within the world or relative to its parent (where it sits and which way it faces), such as a fork's placement and rotation in a drawer. It could possibly also cover the arrangement of a character's or articulated object's joints at a given moment.

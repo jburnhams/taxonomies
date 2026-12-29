@@ -1,0 +1,1 @@
+A route is a defined path that people, vehicles or goods follow through the world from one place to another, such as a road, trail, bus line or patrol path. It probably describes the course of travel and the points it links, rather than the physical surface itself.

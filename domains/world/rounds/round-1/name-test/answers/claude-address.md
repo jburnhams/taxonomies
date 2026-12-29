@@ -1,0 +1,1 @@
+The location identifier of a place in the game world, such as the street name, building number, unit and district that say where a building or room is and let it be found or referred to. It probably applies to a property or premises, as it would appear on a door, sign, map or letter.

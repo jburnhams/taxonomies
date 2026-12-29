@@ -1,0 +1,1 @@
+The outline or area of ground (or supporting surface) that an object occupies when seen from above, such as the plan shape and dimensions a building, road or piece of furniture takes up in the world, used for placement and spacing.

@@ -1,0 +1,1 @@
+"Attachment" most likely describes how one object is physically fixed or connected to another object or surface, such as a sign bolted to a wall, a handle joined to a drawer, or a lamp hanging from a ceiling. It probably covers the point and method of connection, and so whether the item moves with, or can be detached from, the thing that holds it.

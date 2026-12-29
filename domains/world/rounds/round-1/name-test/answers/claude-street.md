@@ -1,0 +1,1 @@
+A public road within a town or city in the game world, typically lined with buildings and pavements, and smaller in scale than a motorway or major road. It likely covers the street as a place or route segment, including its carriageway, pavements and the features along it.

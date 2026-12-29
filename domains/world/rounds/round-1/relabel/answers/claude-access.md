@@ -1,0 +1,1 @@
+"Access" most likely describes how a place, building, room or container can be entered or reached, such as by road, door, stairs or hatch. It probably also covers who or what is allowed in, for example whether it is public, private, locked or restricted.

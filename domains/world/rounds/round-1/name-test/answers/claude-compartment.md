@@ -1,0 +1,1 @@
+A compartment is most likely an enclosed or partitioned section inside a larger object that holds or separates contents, such as a slot in a cutlery drawer, a glovebox in a car, or a section of a cabinet or bag. It describes a subdivision of a container or piece of furniture, not a full room or a standalone container.

@@ -1,0 +1,30 @@
+A fact about the game world that is true in a particular playthrough, but may differ in another depending on player choices or events.
+Warning: -c/--config for web_search is deprecated. Use --web-search <MODE>.
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--approvals-reviewer auto-review` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.180.0
+--------
+workdir: /tmp/rater-9yzhwl8i
+model: gpt-6.3-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a2c3fc-25ff-7b81-a697-96f8560e3ff8
+--------
+user
+You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about describing made-up game worlds, everything in them from motorways down to the cutlery in a drawer. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.
+
+Label: playthrough fact
+
+Reply with only your guess.
+
+codex
+A fact about the game world that is true in a particular playthrough, but may differ in another depending on player choices or events.
+tokens used
+34
+
+[effort none]

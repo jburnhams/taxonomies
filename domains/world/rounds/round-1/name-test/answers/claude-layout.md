@@ -1,0 +1,1 @@
+"Physical layout" most likely means how the tangible things in the world are arranged in space: where they sit, how they are oriented, and how they connect or fit together, at any scale from road networks to rooms to the contents of a drawer. It covers spatial arrangement itself, as opposed to what things look like, what they are for, or the story behind them.

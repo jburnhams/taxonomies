@@ -1,0 +1,22 @@
+{
+  "family": "claude",
+  "route": "cli",
+  "tool": "claude",
+  "tool_version": "2.1.358 (Claude Code)",
+  "model": "claude-opus-5-6",
+  "effort": "unset (CLI default)",
+  "date_utc": "2026-12-29T22:48Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (--setting-sources '')"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [],
+  "prompt_file": "prompt-modelling-rule.md",
+  "prompt_sha256": "af53e4ed712f5a9caa2314fc7e2dae81c309a5d8d44df852b633cfc73a58e90e",
+  "answer_file": "answers/claude-modelling-rule.md",
+  "answer_sha256": "d4601b5d9a81cd50aeba580d8707c8f7c9760bcca0ece4f26f88f23bfc263318",
+  "raw_file": "claude-modelling-rule.raw.txt"
+}

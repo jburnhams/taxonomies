@@ -1,0 +1,1 @@
+A storey is one level or floor of a building: the horizontal slice between one floor surface and the next, containing the rooms, corridors and other spaces on that level. It most likely sits between the whole building and the individual room in the hierarchy.

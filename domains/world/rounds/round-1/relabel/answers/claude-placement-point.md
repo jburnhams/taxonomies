@@ -1,0 +1,1 @@
+A placement point is a defined spot, on a surface, within a space, or on another object, where an item can be positioned, such as the place on a table where a fork goes or the spot on a pavement where a lamppost stands. It probably records the position, and perhaps the orientation and what kinds of thing may go there, so that objects can be put into the world consistently.

@@ -1,0 +1,22 @@
+{
+  "family": "claude",
+  "route": "cli",
+  "tool": "claude",
+  "tool_version": "2.1.358 (Claude Code)",
+  "model": "claude-opus-5-6",
+  "effort": "unset (CLI default)",
+  "date_utc": "2026-12-29T22:47Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (--setting-sources '')"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [],
+  "prompt_file": "prompt-slip-road.md",
+  "prompt_sha256": "2914134a0de08e7a01d2a5060232efeff70b7d64ed17e652cf9760ad0b7e362f",
+  "answer_file": "answers/claude-slip-road.md",
+  "answer_sha256": "6e32353f611f8089a31479c30d298ab545ac434a68403a7d96d51c23b7dc722e",
+  "raw_file": "claude-slip-road.raw.txt"
+}

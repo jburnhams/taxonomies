@@ -1,0 +1,1 @@
+The part of a road that vehicles travel on, made up of one or more lanes and distinct from pavements, verges and central reservations. On a divided road such as a motorway, it most likely means one of the separate strips carrying traffic in a single direction.

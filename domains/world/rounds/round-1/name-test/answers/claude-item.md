@@ -1,0 +1,1 @@
+An item is most likely a single, discrete, usually movable object in the game world, such as a fork, a book or a tool, that can be placed, picked up or used. It sits at the small end of the scale, as distinct from larger things like buildings, rooms, roads or fixed structures.

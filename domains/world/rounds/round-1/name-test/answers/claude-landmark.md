@@ -1,0 +1,1 @@
+A landmark is a prominent, easily recognised feature of the game world, such as a tower, statue, unusual building or distinctive natural formation, that stands out from its surroundings. People use it to orient themselves, navigate, or identify a place.

@@ -1,0 +1,1 @@
+"Fixed to" most likely describes a relationship where one object is physically attached to another object or surface, such as a shelf to a wall, a sign to a post, or a tap to a sink. It means the object stays in place and moves with its host, and can't simply be picked up or moved on its own.

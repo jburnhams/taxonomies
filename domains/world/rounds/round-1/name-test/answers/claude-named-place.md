@@ -1,0 +1,1 @@
+A location in the game world that has its own proper name, such as a town, district, landmark, or notable building, so that it can be referred to, mapped, or navigated to as a distinct place rather than as a generic or anonymous bit of terrain.

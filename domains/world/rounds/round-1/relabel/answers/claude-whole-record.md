@@ -1,0 +1,1 @@
+"Whole record" most likely means the complete description of a single thing in the game world (a road, a building, a fork), with all of its fields and details taken together as one entry. It would be used in contrast to a single attribute or part of that entry, for example to say that a rule, source or change applies to everything recorded about the item.

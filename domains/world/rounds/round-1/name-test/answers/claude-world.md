@@ -1,0 +1,1 @@
+The complete made-up place in which a game is set: the top-level container that holds everything else being described, from landscapes, roads and buildings down to the smallest objects, along with the rules or style that make it one coherent setting.

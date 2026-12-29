@@ -1,0 +1,1 @@
+"Openness" most likely describes how exposed or enclosed a space or object is, on a scale from fully open (a plain, a plaza, an open shelf) to fully closed in (a tunnel, a sealed room, a shut drawer). It probably covers how much sky, sightline or access there is, rather than how freely the player can roam the game.

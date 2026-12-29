@@ -1,0 +1,1 @@
+A marked place on a road where people on foot can cross from one side to the other, such as a zebra crossing or a signal-controlled crossing, including its road markings and any associated lights, signs or kerb features.

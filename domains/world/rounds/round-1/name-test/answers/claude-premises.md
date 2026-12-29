@@ -1,0 +1,1 @@
+A single property or site occupied by one establishment or household: a building (or part of one) together with its grounds and outbuildings, such as a shop, pub, house or factory plot. It likely sits between the street or neighbourhood level above it and the individual buildings, rooms and contents below.

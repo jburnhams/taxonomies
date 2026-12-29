@@ -1,0 +1,93 @@
+id,relation,theirs,differs
+land,none,,
+network,close,opendrive:static-road-network,fixed roadside objects or park footpaths
+building,close,bot:building,an open-air stadium or a room interior
+room,close,indoorgml-2:cell-space,a cupboard or a stage area within a hall
+room,close,scene-graph:room,a one-room shed or a graph-node abstraction
+fixture,narrow,citygml-3:city-furniture,a kitchen cabinet or shop counter
+item,none,,
+being,close,scene-graph:agent,a moving robot or a stationary resident
+any-level,none,,
+identity,none,,
+form,none,,
+placement,none,,
+passage,none,,
+permitted-use,none,,
+condition,none,,
+any-aspect,none,,
+typical-fact,none,,
+world-fact,none,,
+play-fact,none,,
+build-rule,none,,
+world,none,,
+world-instance,none,,
+world-revision,none,,
+play-state,none,,
+world-graph,none,,
+layout,none,,
+named-place,none,,
+address,none,,
+landmark,none,,
+town,none,,
+district,none,,
+plot,close,bot:site,a multi-building campus or a building-free park plot
+plot,broad,citygml-3:land-use,a whole residential zone spanning many plots
+ground-patch,none,,
+network-link,narrow,opendrive:road,a footpath stretch or a ferry crossing
+network-node,narrow,opendrive:junction,a bus stop or a spot outside a door
+road,close,opendrive:road,a named road spanning junctions or a nameless connecting road
+road,narrow,osm-highway:service-road,a motorway or a main street
+motorway,broad,osm-highway:motorway,a divided expressway allowing cyclists or lay-bys
+slip-road,broad,osm-highway:motorway-link,a two-way slip road
+street,narrow,osm-highway:residential-road,a shopping high street or a through-town street
+street,narrow,osm-highway:pedestrian-street,a normal street open to cars all day
+road-segment,close,opendrive:road,a junctionless whole street or a connecting road
+road-segment,close,opendrive:lane-section,a road segment where a turn lane begins mid-block
+carriageway,broad,citygml-3:traffic-space,a pavement beside the road
+lane,broad,opendrive:lane,a pavement or roadside verge strip
+junction,narrow,opendrive:junction,a footpath junction or a roundabout
+junction,narrow,citygml-3:road-intersection,a footpath junction
+stopping-place,none,,
+footpath,broad,osm-highway:footway,a pavement beside a road or a shared cycle path
+pavement,broad,osm-highway:footway,a park footpath with no road beside it
+pavement,broad,citygml-3:traffic-space,a vehicle carriageway
+crossing,close,osm-highway:crossing,an unmarked crossing or one without a footway
+bridge,none,,
+travel-mode,none,,
+permitted-movement,none,,
+turn-restriction,narrow,osm-restriction:turn-restriction,a pedestrian rule or a four-link sequence
+turn-restriction,narrow,osm-restriction:conditional-restriction,an all-day ban or a mandatory turn
+route,none,,
+premises,narrow,citygml-3:building-unit,a whole detached house
+premises,broad,citygml-3:logical-space,a building's fire zone or heating zone
+storey,close,bot:storey,a floor split into disconnected flats
+wall,broad,bot:element,"a roof, door or floor slab"
+opening,none,,
+doorway,broad,indoorgml-2:transfer-space,a corridor or a staircase
+entrance,none,,
+frontage,none,,
+stairway,narrow,osm-highway:steps,an indoor staircase between storeys
+street-furniture,broad,citygml-3:city-furniture,a fixed bench inside a public station hall
+part,none,,
+joint,none,,
+container,none,,
+compartment,none,,
+support-surface,none,,
+contents,none,,
+vehicle,none,,
+resident,none,,
+business,none,,
+occupant,none,,
+containment,close,omnigibson-states:inside,"a kitchen in a house, or a chair tucked under a table"
+containment,narrow,bot:contains-zone,a fork inside a drawer
+support,close,omnigibson-states:on-top,"a building on a plot, or a fork resting inside a drawer"
+adjacency,narrow,bot:adjacent-zone,two adjacent 2D ground patches
+adjacency,close,indoorgml-2:edge,"two adjacent outdoor plots, or a connectivity edge"
+attachment,close,omnigibson-states:attached-to,"a wheel on a van, or a banner fixed to two posts"
+pose,none,,
+coordinate-frame,none,,
+anchor,none,,
+footprint,none,,
+clearance,broad,citygml-3:unoccupied-space,empty space in a room not needed for access
+usable-volume,none,,
+openness,close,omnigibson-states:open,a half-open vs fully open drawer

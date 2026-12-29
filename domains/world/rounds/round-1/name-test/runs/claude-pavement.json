@@ -1,0 +1,22 @@
+{
+  "family": "claude",
+  "route": "cli",
+  "tool": "claude",
+  "tool_version": "2.1.358 (Claude Code)",
+  "model": "claude-opus-5-6",
+  "effort": "unset (CLI default)",
+  "date_utc": "2026-12-29T22:47Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (--setting-sources '')"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [],
+  "prompt_file": "prompt-pavement.md",
+  "prompt_sha256": "0dddbb436fbb8d497fbcf02e1e8e6817599adf6b136ecfafae48adf40c3f2655",
+  "answer_file": "answers/claude-pavement.md",
+  "answer_sha256": "11c05c52282dde68ead1bd4ae1a7329adfec072196027f126decdfeb580cd205",
+  "raw_file": "claude-pavement.raw.txt"
+}

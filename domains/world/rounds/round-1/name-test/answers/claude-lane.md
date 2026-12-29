@@ -1,0 +1,1 @@
+A lane is most likely a single marked strip running along a road's carriageway, wide enough for one line of vehicles travelling in a given direction, with properties such as width, direction and permitted use (e.g. driving, bus, cycle or turning). Less likely, it could mean a narrow minor road or country lane as a type of street.
