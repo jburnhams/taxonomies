@@ -14,6 +14,21 @@
 - `matches.sssom.tsv`: reconciled with two blind second readers: ten changed, two withdrawn, eight added
   (`second-reading/README.md` **new**).
 - `probes/shortlist.md` **new**: 23 of 36 drafts pass. `rounds/round-2/`, `rounds/round-2-probes/` **new**: prompts for the next rounds.
+- **T10**, competency questions, each answered from the glossary by ID:
+  1. A `route` of `permitted-movement`s over `network-link`s for one `travel-mode`, from the `motorway` by a `slip-road` to the
+     bakery's `stopping-place`. The way back is a second route, since a one-way link or `turn-restriction` holds in one direction.
+  2. `containment`, step by step: fork, drawer (a `part` of its cabinet), cabinet, `room`, `building`.
+  3. `contents` has three answers: known, known to be empty, unknown.
+  4. `business` (keeps its identity when it moves), `premises` (the portion it occupies), `building` (the structure); `occupant` joins them.
+  5. `road` (one name along its length), `street` (a road with buildings), `road-segment` (a stretch between junctions),
+     `carriageway` (the strip driven on), `lane` (one line of vehicles).
+  6. A `junction` joins the ways. A `bridge` has no join with what it passes over.
+  7. `frontage` faces the street and proves no access. `entrance` says which street it opens onto. `stopping-place` is where the van waits.
+  8. The size of the `opening`, then the piano's `footprint` and its `clearance`.
+  9. `part` (goes with its object), `fixture` (stays put), `item` (can be carried off), `contents` (what items are while inside).
+  10. `standing`: `typical-fact`, `world-fact`, `play-fact`.
+  11. A `world-instance` keeps its ID. Its `pose`, `footprint` and `clearance` are measured again.
+  12. `matches.sssom.tsv` for near meanings (none is exact) and `map.md` for words that only look the same.
 
 **Facet set A chosen; round 1 and the name test prepared** (branch `claude/project-thread-nqvozd`). Jonathan chose
 `level`, `aspect`, `standing`.

@@ -375,8 +375,8 @@ Choices made while drafting, which the readers understood:
 
 ### physical layout (`layout`)
 
-- **Definition**: A physical layout is a set of measured positions, sizes and directions for the instances in a game world.
-- **Scope**: Includes lot sizes and where a mug stands on a table. Excludes what joins to what (`world-graph`) and the meshes that draw it.
+- **Definition**: A physical layout is a set of measured positions, sizes and directions for the individual things in a game world.
+- **Scope**: Includes plot sizes and where a mug stands on a table. Excludes what joins to what (`world-graph`) and the meshes that draw it.
 - **Aliases**: layout, floor plan, town plan
 - **Example**: TownDocument positions, in strata-game [world.py](https://github.com/jburnhams/strata-game/blob/facaae0/src/strata_game/world.py).
 - **Near miss**: The layout of a screen (`ux:layout`).
