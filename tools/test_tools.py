@@ -6,6 +6,7 @@ import csv
 import hashlib
 import json
 import os
+import re
 import sys
 import tempfile
 import unittest
@@ -541,3 +542,12 @@ class IntakeTests(unittest.TestCase):
         self.assertEqual((term.issue_domain(i), term.issue_word(i)), ("learning", "equator"))
         i = {"title": "Term request: equator (learning)"}
         self.assertEqual((term.issue_domain(i), term.issue_word(i)), ("learning", "equator"))
+
+    def test_form_offers_every_domain(self) -> None:
+        # Intake finds domains from the glossaries, but the form lists them by hand: `sounds` and `world` were missed.
+        root = Path(__file__).resolve().parent.parent
+        form = (root / ".github" / "ISSUE_TEMPLATE" / "term-request.yml").read_text(encoding="utf-8")
+        found = re.search(r"id: domain\n.*?options: \[([^\]]*)\]", form, re.S)
+        assert found, "the form has no one-line list of domains"
+        offered = [d.strip() for d in found[1].split(",")]
+        self.assertCountEqual(offered, [p.parent.name for p in (root / "domains").glob("*/glossary.md")])

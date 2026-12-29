@@ -4,6 +4,8 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-29
 
+**The term request form offers `sounds` and `world`** (branch `claude/project-thread-nqvozd`): `.github/ISSUE_TEMPLATE/term-request.yml` had no option for either domain, so a request for one could not be filed through the form. `tools/test_tools.py`: a test that the form offers every domain with a glossary.
+
 **World domain stage 1 in use** (branch `claude/project-thread-nqvozd`): round 3 agrees at κ 0.96, 0.93 and 1.00 with nothing unsorted; 82 terms approved, subject to Jonathan's veto. `README.md`: status. Details in `domains/world/changelog.md`.
 
 **World domain: round 2, and a ninth level value, `sky`** (branch `claude/project-thread-nqvozd`): all three raters found statements about the sun and weather that no level fits; round 3 tests the fix. Details in `domains/world/changelog.md`.
