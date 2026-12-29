@@ -187,3 +187,7 @@ attachment,attachment link,openai,clear,,now in use
 attachment,attachment link,claude,clear,,now in use
 openness,degree of opening,openai,clear,,now in use
 openness,degree of opening,claude,clear,,now in use
+land,landscape,openai,partial,takes in what people built as well,not used
+land,landscape,claude,partial,land and its plants; no water but the coast,not used
+land,world surface,openai,clear,,now in use
+land,world surface,claude,clear,,now in use

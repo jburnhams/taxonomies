@@ -4,6 +4,8 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-29
 
+**World domain: round 2, and a ninth level value, `sky`** (branch `claude/project-thread-nqvozd`): all three raters found statements about the sun and weather that no level fits; round 3 tests the fix. Details in `domains/world/changelog.md`.
+
 **World domain: round 1 passed, thirteen names replaced** (branch `claude/project-thread-nqvozd`): results, name-test scores, the second reading of the outside matches, and prompts for round 2. Details in `domains/world/changelog.md`.
 
 **World domain: facet set A chosen, round 1 prepared** (branch `claude/project-thread-nqvozd`): `domains/world/facets.md`, `domains/world/rounds/round-1/` **new** (items, prompts, name-test key ideas, three raters' answers); `probes/`, `rounds/round-1/relabel/` and `second-reading/` **new**, prompts for the next readers. Review findings fixed; `sources/road2citygml3/` and `sources/openusd-glossary/` **new**; `sources/hughes-2023-spatial-perception/` corrected on what a link means.

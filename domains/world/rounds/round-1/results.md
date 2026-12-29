@@ -41,5 +41,6 @@ Jonathan can score them again. Gemini read 11 before its free quota ran out; tho
 T9 clear: 65/81 by both readers (68 for each reader alone). 80% is needed.
 
 Thirteen names were replaced and three kept with a note (`anchor`, `footpath`, `world-graph`). The replacements were read the same way, by the same two
-families, in [`relabel/`](./relabel/); twelve of them are clear to both. The thirteenth, "ground or water" for `land`, was clear too,
-but a name may not hold an "or" (spec T3), so "landscape" is being read.
+families, in [`relabel/`](./relabel/), and are clear to both. For `land` it took four tries: "terrain" and
+"landscape" left out part of the idea, and "ground or water" was clear but a name may not hold an "or" (spec T3), so it is
+"world surface". With the replacements, T9 clear is 78 of 81.

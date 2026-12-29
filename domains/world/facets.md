@@ -25,11 +25,12 @@ One sorter put 59 of the 60 build items into it and left one unsorted ([`first-s
 ### Level (`level`)
 
 - **Question**: what is it about, by size?
-- **Principle**: the smallest thing the statement is about. A part takes the level of its whole, and a boundary the level of what it bounds.
+- **Principle**: the smallest thing the statement is about. A part takes the level of its whole, and a boundary the level of what it bounds. A business or household takes the level of its premises, `building`.
 - **Kind**: thing
-- **Values**: `land`, `network`, `building`, `room`, `fixture`, `item`, `being`, `any-level`
+- **Values**: `sky`, `land`, `network`, `building`, `room`, `fixture`, `item`, `being`, `any-level`
 - **Order**: large to small, then beings, then what has no size
 - **Value notes**:
+  - `sky` (0): sun, clouds, weather. Added after round 2.
   - `land` (10): ground, water, plots, districts.
   - `network` (11): roads, paths, junctions, rules of travel.
   - `building` (10): buildings, premises, storeys, walls, doorways.
@@ -38,8 +39,8 @@ One sorter put 59 of the 60 build items into it and left one unsorted ([`first-s
   - `item` (7): what can be carried off, vehicles included.
   - `being` (5): people and animals.
   - `any-level` (9): frames, IDs, links in general.
-- **Unsorted**: `b54` and `t02` (a shadow, a planet), typical facts of picture words that no world of ours holds. Neither holds at several levels, so neither is `any-level` (corrected 2026-12-29).
-- **Agreement**: round 1: Fleiss' κ 1.00, all 50 items unanimous ([results](./rounds/round-1/results.md))
+- **Unsorted**: `b54` (a shadow). `t02` (a planet) was, until `sky` was added. Both are typical facts of picture words that no world of ours holds. Neither holds at several levels, so neither is `any-level` (corrected 2026-12-29).
+- **Agreement**: round 1: Fleiss' κ 1.00, all 50 items unanimous. Round 2: 0.94. `sky` added after it ([results](./rounds/round-1/results.md))
 
 ### Aspect (`aspect`)
 
@@ -57,12 +58,12 @@ One sorter put 59 of the 60 build items into it and left one unsorted ([`first-s
   - `condition` (0): the state it is in.
   - `any-aspect` (1): the whole thing at once.
 - **Unsorted**: none
-- **Agreement**: round 1: Fleiss' κ 0.85; OpenAI and Gemini 0.91. `identity` clarified after it ([results](./rounds/round-1/results.md))
+- **Agreement**: round 1: Fleiss' κ 0.85; OpenAI and Gemini 0.91. `identity` clarified after it. Round 2: 0.94 ([results](./rounds/round-1/results.md))
 
 ### Standing (`standing`)
 
 - **Question**: where does it hold?
-- **Principle**: how far you could go and still find it true: every thing of the kind, one world, one playthrough. What a word means is a typical fact, unless the statement says how a thing is recorded or how software tests it. A statement about records or software is a `build-rule`.
+- **Principle**: how far you could go and still find it true: every thing of the kind, one world, one playthrough. A definition in an outside standard is a typical fact, however technical. A statement about our own records, files or software is a `build-rule`.
 - **Kind**: property
 - **Values**: `typical-fact`, `world-fact`, `play-fact`, `build-rule`
 - **Order**: widest to narrowest, then how it is made
@@ -72,7 +73,7 @@ One sorter put 59 of the 60 build items into it and left one unsorted ([`first-s
   - `play-fact` (0): kept by strata-game.
   - `build-rule` (12): kept in code and design docs.
 - **Unsorted**: none
-- **Agreement**: round 1: Fleiss' κ 0.89; OpenAI and Gemini 0.87. Definitions of words clarified after it ([results](./rounds/round-1/results.md))
+- **Agreement**: round 1: Fleiss' κ 0.89; OpenAI and Gemini 0.87. Definitions of words clarified after it. Round 2: 0.84; OpenAI and Gemini 0.76. Clarified again ([results](./rounds/round-1/results.md))
 
 ### Checks
 

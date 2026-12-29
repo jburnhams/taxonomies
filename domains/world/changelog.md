@@ -2,9 +2,16 @@
 
 ## 2026-12-29
 
+**Round 2 agrees but finds a missing level, `sky`; round 3 prepared** (branch `claude/project-thread-nqvozd`).
+
+- `glossary.md`: **add** `sky` (82 entries); **redefine** `typical-fact`, `building`; `land` is now called world surface.
+- `facets.md`: `sky` added to `level`; a business takes the level of its premises; an outside definition is always a typical fact. Jonathan
+  can veto the added value.
+- `rounds/round-2/results.md`, `rounds/round-2-probes/results.md`, `rounds/round-3/` **new**.
+
 **Round 1 written up, thirteen names replaced, outside matches read again** (branch `claude/project-thread-nqvozd`).
 
-- `glossary.md`: **rename** (IDs kept) `land` → landscape (still being read), `passage` → access, `permitted-use` → possible use,
+- `glossary.md`: **rename** (IDs kept) `land` → world surface, `passage` → access, `permitted-use` → possible use,
   `condition` → state, `any-aspect` → whole record, `world-fact` → fact of one world, `play-fact` → playthrough fact,
   `build-rule` → modelling rule, `world-instance` → individual thing, `crossing` → pedestrian crossing, `support` → support link,
   `attachment` → attachment link, `openness` → degree of opening. **Redefine** `identity`, `typical-fact`, `build-rule`,

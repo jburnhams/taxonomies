@@ -3,7 +3,7 @@
 **In one line**: one entry per concept needed to describe a game world, from a motorway to a fork in a drawer, with the
 word to use, the other words people use for it, a definition, an example and a near miss.
 
-**Status**: 2026-12-29. All 81 entries are `candidate`: 19 are the values of the chosen facet set
+**Status**: 2026-12-29. All 82 entries are `candidate`: 20 are the values of the chosen facet set
 ([`facets.md`](./facets.md)) and the rest are the words the world is described in. Every name has been read cold by two
 model families, and round 1 has tested the facet values; round 2 tests the entries changed since. Field rules: [`design/spec.md` §4](../../design/spec.md#4-glossarymd).
 
@@ -21,7 +21,7 @@ Thirteen first-draft names were misread by a reader who saw only the name, and w
 
 | ID | Was | Now |
 |---|---|---|
-| `land` | land | **landscape** |
+| `land` | land | **world surface** |
 | `passage` | passage | **access** |
 | `permitted-use` | permitted use | **possible use** |
 | `condition` | condition | **state** |
@@ -50,9 +50,22 @@ Choices made while drafting, which the readers understood:
 
 ## Level values (`level`)
 
-### landscape (`land`)
+### sky (`sky`)
 
-- **Definition**: Landscape is a surface that everything else in a world stands on, water included.
+- **Definition**: Sky is a space above a world where its sun, moon, clouds and weather are.
+- **Scope**: Includes sunlight, rain, wind and a sunset. Excludes the ground the rain falls on (`land`).
+- **Aliases**: weather, environment
+- **Example**: `TownEnvironment`, the sun's offset, in strata-python [town.py](https://github.com/jburnhams/strata-python/blob/8cda177/src/strata_python/model3d/town.py).
+- **Near miss**: A kite or a bird: it is in the sky and is an `item` or a `being`.
+- **Kind**: thing
+- **Facet**: `level`
+- **Status**: candidate
+- **Warrant**: "sky" 4 / 1, notes 13 / 3; "weather" 2 / 2, notes 13 / 7; "sun" 4 / 2, notes 12 / 4
+- **History**: 2026-12-29 added after round 2: all three raters said that no level fits a sun, a sunrise or the wind.
+
+### world surface (`land`)
+
+- **Definition**: A world surface is a layer that everything else in a world stands on, water included.
 - **Scope**: Includes ground, rivers, districts and plots. Excludes the roads and paths laid over it (`network`).
 - **Aliases**: land, ground, terrain
 - **Example**: grid patches, in strata-game [world.py](https://github.com/jburnhams/strata-game/blob/facaae0/src/strata_game/world.py).
@@ -61,7 +74,7 @@ Choices made while drafting, which the readers understood:
 - **Facet**: `level`
 - **Status**: candidate
 - **Warrant**: "ground" 4 / 2, notes 10 / 6; "terrain" 5 / 1, notes 1 / 1; "river" 10 / 5, notes 29 / 9
-- **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "land" after the name test: OpenAI and Claude both took "land" to leave out water ("ground or water" was understood, but a name may not hold an "or").
+- **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "land" after the name test: OpenAI and Claude both took "land" to leave out water ("ground or water" was understood, but a name may not hold an "or"; "landscape" left out water for one reader).
 
 ### travel network (`network`)
 
@@ -79,7 +92,7 @@ Choices made while drafting, which the readers understood:
 ### building (`building`)
 
 - **Definition**: A building is a structure with a roof and walls that people can go into or use from outside.
-- **Scope**: As a level it takes in the building's own fabric: storeys, premises, walls, roof and openings. Excludes the space inside one room (`room`) and a lamp post or bench (`fixture`).
+- **Scope**: As a level it takes in the building's own fabric: storeys, premises, walls, roof and openings, and the business or household in it. Excludes the space inside one room (`room`) and a lamp post or bench (`fixture`).
 - **Example**: `house_42`, in strata-game [world.py](https://github.com/jburnhams/strata-game/blob/facaae0/src/strata_game/world.py).
 - **Near miss**: A business such as a bakery, which can move out and leave the building standing (`business`).
 - **Kind**: thing
@@ -255,7 +268,7 @@ Choices made while drafting, which the readers understood:
 ### typical fact (`typical-fact`)
 
 - **Definition**: A typical fact is a statement that holds for all or most things of a kind.
-- **Scope**: Includes what a word means and typical sizes. Kept with concepts in strata-taxonomy. Excludes how a record or a software test works (`build-rule`) and a fact about one named drawer (`world-fact`).
+- **Scope**: Includes what a word means and typical sizes. Kept with concepts in strata-taxonomy. Includes a definition in an outside standard, however technical. Excludes a statement about our own records or software (`build-rule`) and a fact about one named drawer (`world-fact`).
 - **Aliases**: default, common knowledge, general fact
 - **Example**: A drawer is usually 0.2 m high in physical defaults ([strataville.md](../../design/strataville.md)).
 - **Near miss**: A default that one world overrides: the override is a `world-fact`.
@@ -263,7 +276,7 @@ Choices made while drafting, which the readers understood:
 - **Facet**: `standing`
 - **Status**: candidate
 - **Warrant**: "typical" 95 / 4, notes 0 / 0; "default" 120 / 9, notes 2 / 1; "fact" 34 / 4, notes 3 / 2
-- **History**: 2026-12-29 added (first draft). 2026-12-29 redefined after round 1: a definition that says how something is recorded or tested is a `build-rule`.
+- **History**: 2026-12-29 added (first draft). 2026-12-29 redefined after round 1: a definition that says how something is recorded or tested is a `build-rule`. Redefined again after round 2: that split one rater from the others, so every outside definition is a typical fact.
 
 ### fact of one world (`world-fact`)
 
