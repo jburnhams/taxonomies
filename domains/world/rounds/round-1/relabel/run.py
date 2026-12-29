@@ -23,6 +23,10 @@ CANDIDATES = {
     "support": ["standing on", "support link"],
     "attachment": ["fixed to", "attachment link"],
     "openness": ["degree of opening", "how far open"],
+    # Added after Claude's reading of the first 81 names, before any reading of these: Claude alone missed part of the idea.
+    "condition": ["current state", "state"],
+    "world-fact": ["fact of one world", "starting fact"],
+    "permitted-use": ["possible use", "available action"],
 }
 PROMPT = re.search(r'PROMPT = """(.*?)"""', (HERE.parent / "name-test" / "run.py").read_text(encoding="utf-8"), re.S)[1]
 LABELS = [(t, label, re.sub(r"\W+", "-", label)) for t, ls in CANDIDATES.items() for label in ls]
