@@ -12,7 +12,7 @@ people, so a word strong in both is a safe one.
 
 | Idea | Words (public; notes) | Chosen |
 |---|---|---|
-| one particular thing | instance 186; 0 · entity 1; 0 | `world-instance` |
+| one particular thing | instance 186; 0 · entity 4; 0 | `world-instance` |
 | land set aside for a building | lot 76; 2 · plot 3; 0 · parcel 3; 9 | `plot` |
 | named part of a town | district 41; 12 · neighbourhood 2; 3 · zone 24; 0 | `district` |
 | a way between two points | edge 58; 8 · segment 8; 0 · link 15; 3 | `network-link`, `road-segment` |
@@ -29,7 +29,7 @@ people, so a word strong in both is a safe one.
 | a fixed copy of the world | revision 46; 1 · master 20; 0 · snapshot 12; 0 · release 0; 11 (a verb) | `world-revision` |
 | what changed in play | session 19; 3 · save 4; 7 · game state 1; 0 | `play-state` |
 | usual for the kind | default 120; 2 · typical 95; 0 | `typical-fact` |
-| person or animal | animal 2; 14 · character 9; 2 · resident 0; 8 · person 1; 7 | `being`, `resident` |
+| person or animal | animal 2; 14 · character 9; 2 · resident 0; 8 · person 2; 17 | `being`, `resident` |
 
 ## Words with two meanings
 

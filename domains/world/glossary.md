@@ -16,7 +16,7 @@ learning-research's private town and driving notes. They take every sense of the
 
 ## Label choices for Jonathan's veto (J8)
 
-1. **`world instance`**, not "entity": our code already says instance (186 uses against 1).
+1. **`world instance`**, not "entity": our code already says instance (186 uses against 4).
 2. **`plot`**, not "lot": the code says lot, which is the American word, and "parcel" is something Post Island posts.
 3. **`premises`** for one flat or shop inside a building, since "unit" also means a measure and a wall unit.
 4. **`fixture`** for what stays put and **`item`** for what can be carried off, because "furniture" is used for both
@@ -120,7 +120,7 @@ learning-research's private town and driving notes. They take every sense of the
 - **Kind**: thing
 - **Facet**: `level`
 - **Status**: candidate
-- **Warrant**: "animal" 2 / 1, notes 14 / 2; "character" 9 / 1, notes 2 / 2; "person" 1 / 1, notes 7 / 5
+- **Warrant**: "animal" 2 / 1, notes 14 / 2; "character" 9 / 1, notes 2 / 2; "person" 2 / 2, notes 17 / 8
 - **History**: 2026-12-29 added (first draft).
 
 ### any level (`any-level`)
@@ -311,7 +311,7 @@ learning-research's private town and driving notes. They take every sense of the
 - **Related**: `world`
 - **Matches**: relatedMatch `pictures:concept` (the kind it is one of)
 - **Status**: candidate
-- **Warrant**: "instance" 186 / 7, notes 0 / 0; "entity" 1 / 1, notes 0 / 0
+- **Warrant**: "instance" 186 / 7, notes 0 / 0; "entity" 4 / 2, notes 0 / 0
 - **History**: 2026-12-29 added (first draft).
 
 ### world revision (`world-revision`)
@@ -417,7 +417,7 @@ learning-research's private town and driving notes. They take every sense of the
 - **Kind**: thing
 - **Related**: `district`
 - **Status**: candidate
-- **Warrant**: "town" 65 / 6, notes 51 / 12; "city" 4 / 2, notes 1 / 1
+- **Warrant**: "town" 65 / 6, notes 51 / 12; "city" 5 / 2, notes 1 / 1
 - **History**: 2026-12-29 added (first draft).
 
 ### district (`district`)
@@ -892,7 +892,7 @@ learning-research's private town and driving notes. They take every sense of the
 - **Kind**: thing
 - **Related**: `support`
 - **Status**: candidate
-- **Warrant**: "surface" 37 / 7, notes 10 / 4; "shelf" 3 / 2, notes 4 / 2; "counter" 12 / 2, notes 10 / 4
+- **Warrant**: "surface" 37 / 7, notes 10 / 4; "shelf" 3 / 2, notes 6 / 3; "counter" 12 / 2, notes 10 / 4
 - **History**: 2026-12-29 added (first draft).
 
 ### contents (`contents`)

@@ -21,8 +21,19 @@ def corpora(game, python, taxonomy, research):
     return public, notes
 
 
+IRREGULAR = {"person": "people", "shelf": "shelves"}
+
+
+def forms(word):
+    """The word and its plural, each part joined by a hyphen, a space, an underscore or nothing."""
+    parts = re.split(r"[-\s_]+", word.lower().strip())
+    last = parts[-1]
+    plurals = [IRREGULAR[last]] if last in IRREGULAR else [last[:-1] + "ies"] if re.search(r"[^aeiou]y$", last) else [last + "s", last + "es"]
+    return "|".join(r"[-\s_]?".join(map(re.escape, [*parts[:-1], end])) for end in [last, *plurals])
+
+
 def count(word, texts):
-    pat = re.compile(r"(?<![a-z])" + r"[-\s_]?".join(map(re.escape, re.split(r"[-\s_]+", word.lower().strip()))) + r"(?:s|es)?(?![a-z])")
+    pat = re.compile(rf"(?<![a-z])(?:{forms(word)})(?![a-z])")
     n = [len(pat.findall(t)) for t in texts]
     return sum(n), sum(1 for x in n if x)
 

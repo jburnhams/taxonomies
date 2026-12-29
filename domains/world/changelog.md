@@ -7,7 +7,8 @@
 
 - After CodeRabbit's review of PR 262: `b54` and `t02` are Unsorted, not `any-level`; `any-level` is a thing, like the rest of its
   facet; `containment` says which links a drawer has; `harvest.md` no longer says CityGML has no loose items; `count.py` reads a
-  hyphenated query as a spaced one, and both scripts read UTF-8.
+  hyphenated query as a spaced one and counts "entities" and "people" (four counts corrected, no label changes), and both
+  scripts read UTF-8.
 - `facets.md`: status; sets B and C kept as the alternatives not taken.
 - `rounds/round-1/` **new**: 50 unread items, one prompt per rater, and `name-test/` with the key ideas for all 81 terms,
   written before any reader saw a label.
