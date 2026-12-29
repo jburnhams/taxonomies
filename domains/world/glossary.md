@@ -3,9 +3,9 @@
 **In one line**: one entry per concept needed to describe a game world, from a motorway to a fork in a drawer, with the
 word to use, the other words people use for it, a definition, an example and a near miss.
 
-**Status**: first draft, 2026-12-29. All 81 entries are `candidate`: 19 are the values of the recommended facet set
-([`facets.md`](./facets.md)) and the rest are the words the world is described in. No rater or name-test reader has seen
-them. Field rules: [`design/spec.md` §4](../../design/spec.md#4-glossarymd).
+**Status**: 2026-12-29. All 81 entries are `candidate`: 19 are the values of the chosen facet set
+([`facets.md`](./facets.md)) and the rest are the words the world is described in. Every name has been read cold by two
+model families, and round 1 has tested the facet values; round 2 tests the entries changed since. Field rules: [`design/spec.md` §4](../../design/spec.md#4-glossarymd).
 
 **What is not here**: the everyday kinds of thing a world holds (bakery, lamp post, fork, oak tree). They are concepts in
 strata-taxonomy, with their sizes and parts. This glossary has the words that say how such things make up a world. Road
@@ -16,32 +16,52 @@ learning-research's private town and driving notes. They take every sense of the
 
 ## Label choices for Jonathan's veto (J8)
 
-1. **`world instance`**, not "entity": our code already says instance (186 uses against 4).
-2. **`plot`**, not "lot": the code says lot, which is the American word, and "parcel" is something Post Island posts.
-3. **`premises`** for one flat or shop inside a building, since "unit" also means a measure and a wall unit.
-4. **`fixture`** for what stays put and **`item`** for what can be carried off, because "furniture" is used for both
+Thirteen first-draft names were misread by a reader who saw only the name, and were replaced by names two readers understood
+([name test](./rounds/round-1/results.md#name-test)). The IDs in code marks did not change.
+
+| ID | Was | Now |
+|---|---|---|
+| `land` | land | **landscape** |
+| `passage` | passage | **access** |
+| `permitted-use` | permitted use | **possible use** |
+| `condition` | condition | **state** |
+| `any-aspect` | any aspect | **whole record** |
+| `world-fact` | world fact | **fact of one world** |
+| `play-fact` | play fact | **playthrough fact** |
+| `build-rule` | build rule | **modelling rule** |
+| `world-instance` | world instance | **individual thing** |
+| `crossing` | crossing | **pedestrian crossing** |
+| `support` | support | **support link** |
+| `attachment` | attachment | **attachment link** |
+| `openness` | openness | **degree of opening** |
+
+Choices made while drafting, which the readers understood:
+
+1. **`plot`**, not "lot": the code says lot, which is the American word, and "parcel" is something Post Island posts.
+2. **`premises`** for one flat or shop inside a building, since "unit" also means a measure and a wall unit.
+3. **`fixture`** for what stays put and **`item`** for what can be carried off, because "furniture" is used for both
    an oven and a chair.
-5. **`doorway`**, not "portal": in a game a portal is also a magic door.
-6. **`road segment`**, not "edge" or "section": "edge" is also the edge of a table.
-7. **`world revision`**, not "release": the field in the API is `world_revision`.
-8. **`footpath`** and **`pavement`** in the British sense.
-9. **`permitted movement`** for one legal step and **`route`** for a chain of them.
-10. **`play state`**, not "game state", which can also mean score and level.
+4. **`doorway`**, not "portal": in a game a portal is also a magic door.
+5. **`road segment`**, not "edge" or "section": "edge" is also the edge of a table.
+6. **`world revision`**, not "release": the field in the API is `world_revision`.
+7. **`footpath`** and **`pavement`** in the British sense.
+8. **`permitted movement`** for one legal step and **`route`** for a chain of them.
+9. **`play state`**, not "game state", which can also mean score and level.
 
 ## Level values (`level`)
 
-### land (`land`)
+### landscape (`land`)
 
-- **Definition**: Land is a surface that everything else in a world stands on, water included.
+- **Definition**: Landscape is a surface that everything else in a world stands on, water included.
 - **Scope**: Includes ground, rivers, districts and plots. Excludes the roads and paths laid over it (`network`).
-- **Aliases**: ground, terrain
+- **Aliases**: land, ground, terrain
 - **Example**: grid patches, in strata-game [world.py](https://github.com/jburnhams/strata-game/blob/facaae0/src/strata_game/world.py).
 - **Near miss**: A road drawn as a grey patch: the patch is land and the way along it is `network`.
 - **Kind**: thing
 - **Facet**: `level`
 - **Status**: candidate
 - **Warrant**: "ground" 4 / 2, notes 10 / 6; "terrain" 5 / 1, notes 1 / 1; "river" 10 / 5, notes 29 / 9
-- **History**: 2026-12-29 added (first draft).
+- **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "land" after the name test: OpenAI and Claude both took "land" to leave out water ("ground or water" was understood, but a name may not hold an "or").
 
 ### travel network (`network`)
 
@@ -141,7 +161,7 @@ learning-research's private town and driving notes. They take every sense of the
 ### identity (`identity`)
 
 - **Definition**: Identity is an aspect that says what something is and what it is called.
-- **Scope**: Includes its concept, its name, its address and the definition of a word. Excludes its shape (`form`).
+- **Scope**: Includes its concept, its name, its address and the definition of a word. Also a record that first says what a thing is and then its size or place. Excludes its shape (`form`).
 - **Aliases**: kind, name, type
 - **Example**: 42 Market Row is a townhouse, in strata-game [world.py](https://github.com/jburnhams/strata-game/blob/facaae0/src/strata_game/world.py).
 - **Near miss**: A size that is typical of a kind: that is `form`.
@@ -150,7 +170,7 @@ learning-research's private town and driving notes. They take every sense of the
 - **Matches**: only the word is shared with `voice:identity`
 - **Status**: candidate
 - **Warrant**: "concept" 303 / 9, notes 2 / 1; "name" 308 / 9, notes 9 / 5; "kind" 121 / 8, notes 2 / 1
-- **History**: 2026-12-29 added (first draft).
+- **History**: 2026-12-29 added (first draft). 2026-12-29 redefined after round 1: what a thing is comes first in a record that says several things.
 
 ### form (`form`)
 
@@ -178,64 +198,64 @@ learning-research's private town and driving notes. They take every sense of the
 - **Warrant**: "placement" 34 / 4, notes 2 / 2; "position" 10 / 4, notes 20 / 6; "inside" 35 / 7, notes 8 / 6
 - **History**: 2026-12-29 added (first draft).
 
-### passage (`passage`)
+### access (`passage`)
 
-- **Definition**: Passage is an aspect that says who or what can get through or along, and to where.
+- **Definition**: Access is an aspect that says who or what can get through or along, and to where.
 - **Scope**: Includes which ways join, directions, turn restrictions, doors and reach. Excludes what you do on arrival (`permitted-use`).
-- **Aliases**: access, connectivity, reachability
+- **Aliases**: passage, connectivity, reachability
 - **Example**: Exit 4 to Market to High Street ([strataville.md](../../design/strataville.md)).
 - **Near miss**: A corridor, which is a `room` that has passage.
 - **Kind**: property
 - **Facet**: `aspect`
 - **Status**: candidate
 - **Warrant**: "path" 142 / 6, notes 20 / 8; "route" 7 / 2, notes 33 / 8; "movement" 5 / 1, notes 6 / 5
-- **History**: 2026-12-29 added (first draft).
+- **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "passage" after the name test: both readers took "passage" for a corridor.
 
-### permitted use (`permitted-use`)
+### possible use (`permitted-use`)
 
-- **Definition**: Permitted use is an aspect that says what can be done with something or at it.
+- **Definition**: A possible use is an aspect that says what can be done with something or at it.
 - **Scope**: Includes opening, holding, sitting, shopping hours and which game starts there. Excludes travelling through (`passage`).
-- **Aliases**: affordance, action, use
+- **Aliases**: permitted use, affordance, action, use
 - **Example**: game_slug on the clock tower, in strata-game [world.py](https://github.com/jburnhams/strata-game/blob/facaae0/src/strata_game/world.py).
 - **Near miss**: A door being open now, which is its `condition`.
 - **Kind**: property
 - **Facet**: `aspect`
 - **Status**: candidate
 - **Warrant**: "affordance" 143 / 4, notes 0 / 0
-- **History**: 2026-12-29 added (first draft).
+- **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "permitted use" after the name test: Claude took "permitted" for what rules allow.
 
-### condition (`condition`)
+### state (`condition`)
 
-- **Definition**: Condition is an aspect that says what state something is in and what may change.
+- **Definition**: State is an aspect that says how something is at a moment, among the ways it can be.
 - **Scope**: Includes open or closed, locked, lit, empty, and whether its contents are known. Excludes the limits it opens between (`form`).
-- **Aliases**: state, status
+- **Aliases**: condition, status
 - **Example**: contents_known on cottage_1, in strata-game [world.py](https://github.com/jburnhams/strata-game/blob/facaae0/src/strata_game/world.py).
 - **Near miss**: A precondition of an action, a rule about conditions.
 - **Kind**: property
 - **Facet**: `aspect`
 - **Status**: candidate
 - **Warrant**: "state" 106 / 6, notes 5 / 3; "openness" 20 / 3, notes 0 / 0; "unknown" 23 / 7, notes 1 / 1
-- **History**: 2026-12-29 added (first draft).
+- **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "condition" after the name test: both readers took "condition" for wear and damage.
 
-### any aspect (`any-aspect`)
+### whole record (`any-aspect`)
 
-- **Definition**: Any aspect is a scope that covers statements about the whole of a thing at once.
+- **Definition**: A whole record is a scope that covers everything said about a thing at once.
 - **Scope**: Includes a slice, a release or a rule about every kind of record. Excludes a statement naming one aspect.
-- **Aliases**: all aspects
+- **Aliases**: any aspect, all aspects
 - **Example**: `get_district_slice`, in strata-game [world.py](https://github.com/jburnhams/strata-game/blob/facaae0/src/strata_game/world.py).
 - **Near miss**: A size and a position in one record: the first named decides.
 - **Kind**: property
 - **Facet**: `aspect`
 - **Status**: candidate
 - **Warrant**: "slice" 29 / 5, notes 0 / 0; "revision" 46 / 4, notes 1 / 1
-- **History**: 2026-12-29 added (first draft).
+- **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "any aspect" after the name test: neither reader saw that "any aspect" means all of it together.
 
 ## Standing values (`standing`)
 
 ### typical fact (`typical-fact`)
 
 - **Definition**: A typical fact is a statement that holds for all or most things of a kind.
-- **Scope**: Includes definitions and typical sizes. Kept with concepts in strata-taxonomy. Excludes a fact about one named drawer (`world-fact`).
+- **Scope**: Includes what a word means and typical sizes. Kept with concepts in strata-taxonomy. Excludes how a record or a software test works (`build-rule`) and a fact about one named drawer (`world-fact`).
 - **Aliases**: default, common knowledge, general fact
 - **Example**: A drawer is usually 0.2 m high in physical defaults ([strataville.md](../../design/strataville.md)).
 - **Near miss**: A default that one world overrides: the override is a `world-fact`.
@@ -243,26 +263,26 @@ learning-research's private town and driving notes. They take every sense of the
 - **Facet**: `standing`
 - **Status**: candidate
 - **Warrant**: "typical" 95 / 4, notes 0 / 0; "default" 120 / 9, notes 2 / 1; "fact" 34 / 4, notes 3 / 2
-- **History**: 2026-12-29 added (first draft).
+- **History**: 2026-12-29 added (first draft). 2026-12-29 redefined after round 1: a definition that says how something is recorded or tested is a `build-rule`.
 
-### world fact (`world-fact`)
+### fact of one world (`world-fact`)
 
-- **Definition**: A world fact is a statement that holds for one named thing or place in one world as released.
+- **Definition**: A fact of one world is a statement that holds for one named thing or place in one world as released.
 - **Scope**: Includes the size of plot 42 and which drawer holds fork 7841 before play. Kept with the world in strata-taxonomy. Excludes what a player has since moved (`play-fact`).
-- **Aliases**: master fact, instance fact
+- **Aliases**: world fact, master fact, instance fact
 - **Example**: drawer-4201 holds six forks, in strata-game [world.py](https://github.com/jburnhams/strata-game/blob/facaae0/src/strata_game/world.py).
-- **Near miss**: A fact about the real world: worlds are fictional, so a world fact never answers a factual question about our own.
+- **Near miss**: A fact about the real world: worlds are fictional, so it never answers a factual question about our own.
 - **Kind**: property
 - **Facet**: `standing`
 - **Status**: candidate
 - **Warrant**: "instance" 186 / 7, notes 0 / 0; "master" 20 / 6, notes 0 / 0
-- **History**: 2026-12-29 added (first draft).
+- **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "world fact" after the name test: Claude took "world fact" for something true everywhere in a world.
 
-### play fact (`play-fact`)
+### playthrough fact (`play-fact`)
 
-- **Definition**: A play fact is a statement that holds only in one playthrough or save.
+- **Definition**: A playthrough fact is a statement that holds only in one playthrough or save.
 - **Scope**: Includes a moved fork, an open door and a waiting van. Kept by strata-game. Excludes the state a thing starts in (`world-fact`).
-- **Aliases**: runtime fact, save state
+- **Aliases**: play fact, runtime fact, save state
 - **Example**: The door is locked and the delivery van is waiting ([strataville.md](../../design/strataville.md)).
 - **Near miss**: A drawer released as open: it starts so for everyone, so it is a `world-fact`.
 - **Kind**: property
@@ -270,20 +290,20 @@ learning-research's private town and driving notes. They take every sense of the
 - **Facet**: `standing`
 - **Status**: candidate
 - **Warrant**: "save" 4 / 1, notes 7 / 6; "session" 19 / 1, notes 3 / 2; "state" 106 / 6, notes 5 / 3
-- **History**: 2026-12-29 added (first draft).
+- **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "play fact" after the name test: both readers took "play fact" for a rule of play.
 
-### build rule (`build-rule`)
+### modelling rule (`build-rule`)
 
-- **Definition**: A build rule is a statement that says how a world is described, checked, generated or stored.
-- **Scope**: Includes coordinate conventions, record types in code and placement algorithms. Excludes what the world then contains (`world-fact`).
-- **Aliases**: tooling, data format
+- **Definition**: A modelling rule is a statement that says how a world is described, checked, generated or stored.
+- **Scope**: Includes coordinate conventions, record types and their fields, tests run by software and placement algorithms. Excludes what the world then contains (`world-fact`).
+- **Aliases**: build rule, tooling, data format
 - **Example**: `DeterministicPlacementBackend`, in strata-python [placement.py](https://github.com/jburnhams/strata-python/blob/8cda177/src/strata_python/model3d/placement.py).
 - **Near miss**: A building regulation, or a rule of a game.
 - **Kind**: property
 - **Facet**: `standing`
 - **Status**: candidate
 - **Warrant**: "placement" 34 / 4, notes 2 / 2; "generator" 35 / 6, notes 11 / 2; "schema" 12 / 5, notes 0 / 0
-- **History**: 2026-12-29 added (first draft).
+- **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "build rule" after the name test: both readers took "build rule" for how a building goes together.
 
 ## The world and its records
 
@@ -300,11 +320,11 @@ learning-research's private town and driving notes. They take every sense of the
 - **Warrant**: "world" 232 / 9, notes 12 / 5; "town" 65 / 6, notes 51 / 12
 - **History**: 2026-12-29 added (first draft).
 
-### world instance (`world-instance`)
+### individual thing (`world-instance`)
 
-- **Definition**: A world instance is a particular thing in a game world, with an identity that lasts when it moves, is renamed or is redrawn.
+- **Definition**: An individual thing is a particular thing in a game world, with an identity that lasts when it moves, is renamed or is redrawn.
 - **Scope**: Includes fork 7841, a junction and a shop. Excludes the kind it belongs to (a concept) and the model that draws it (an asset).
-- **Aliases**: instance, entity, world entity
+- **Aliases**: world instance, instance, entity, world entity
 - **Example**: `urn:strata:instance:fork-7841`, in strata-game [world.py](https://github.com/jburnhams/strata-game/blob/facaae0/src/strata_game/world.py).
 - **Near miss**: A USD instance, a repeated copy of a prototype, which need not have an identity of its own.
 - **Kind**: thing
@@ -312,7 +332,7 @@ learning-research's private town and driving notes. They take every sense of the
 - **Matches**: relatedMatch `pictures:concept` (the kind it is one of)
 - **Status**: candidate
 - **Warrant**: "instance" 186 / 7, notes 0 / 0; "entity" 4 / 2, notes 0 / 0
-- **History**: 2026-12-29 added (first draft).
+- **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "world instance" after the name test: both readers took "world instance" for a running copy of a whole world.
 
 ### world revision (`world-revision`)
 
@@ -342,7 +362,7 @@ learning-research's private town and driving notes. They take every sense of the
 
 ### world graph (`world-graph`)
 
-- **Definition**: A world graph is a set of world instances and the named links between them.
+- **Definition**: A world graph is a set of individual things and the named links between them.
 - **Scope**: Answers questions without anything drawn: what is in the drawer, how to drive to the bakery. Excludes measurements (`layout`).
 - **Aliases**: logical layout, logical representation
 - **Example**: The world graph of Westhaven ([strataville.md](../../design/strataville.md)).
@@ -351,7 +371,7 @@ learning-research's private town and driving notes. They take every sense of the
 - **Related**: `layout`, `network`
 - **Status**: candidate
 - **Warrant**: "graph" 14 / 4, notes 3 / 3
-- **History**: 2026-12-29 added (first draft).
+- **History**: 2026-12-29 added (first draft). 2026-12-29 kept after the name test: OpenAI read places and routes only; the clearer names tried were clumsy.
 
 ### physical layout (`layout`)
 
@@ -619,7 +639,7 @@ learning-research's private town and driving notes. They take every sense of the
 - **Related**: `pavement`
 - **Status**: candidate
 - **Warrant**: "footpath" 30 / 2, notes 3 / 3; "path" 142 / 6, notes 20 / 8
-- **History**: 2026-12-29 added (first draft).
+- **History**: 2026-12-29 added (first draft). 2026-12-29 kept after the name test: Claude also counted a pavement, which has its own entry.
 
 ### pavement (`pavement`)
 
@@ -634,18 +654,18 @@ learning-research's private town and driving notes. They take every sense of the
 - **Warrant**: "pavement" 2 / 2, notes 4 / 4
 - **History**: 2026-12-29 added (first draft).
 
-### crossing (`crossing`)
+### pedestrian crossing (`crossing`)
 
-- **Definition**: A crossing is a marked place where people on foot go over a road.
+- **Definition**: A pedestrian crossing is a marked place where people on foot go over a road.
 - **Scope**: Includes a zebra crossing. Excludes a junction and a boat trip over a river.
-- **Aliases**: pedestrian crossing, zebra crossing
+- **Aliases**: crossing, zebra crossing
 - **Example**: crossing nodes, in strata-python [town.py](https://github.com/jburnhams/strata-python/blob/8cda177/src/strata_python/model3d/town.py).
 - **Near miss**: A footbridge, which passes over with no meeting.
 - **Kind**: thing
 - **Related**: `footpath`
 - **Status**: candidate
 - **Warrant**: "crossing" 7 / 6, notes 15 / 8
-- **History**: 2026-12-29 added (first draft).
+- **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "crossing" after the name test: both readers also counted railways and rivers under "crossing".
 
 ### bridge (`bridge`)
 
@@ -976,18 +996,18 @@ learning-research's private town and driving notes. They take every sense of the
 - **Warrant**: "containment" 4 / 2, notes 0 / 0; "inside" 35 / 7, notes 8 / 6
 - **History**: 2026-12-29 added (first draft).
 
-### support (`support`)
+### support link (`support`)
 
-- **Definition**: Support is a link that says one thing stands on another.
+- **Definition**: A support link is a link that says one thing stands on another.
 - **Scope**: Includes a mug on a table and a building on a plot. Excludes being held inside.
-- **Aliases**: on top of, ontop
+- **Aliases**: support, on top of, ontop
 - **Example**: relation ontop on mug-7850, in strata-game [world.py](https://github.com/jburnhams/strata-game/blob/facaae0/src/strata_game/world.py).
 - **Near miss**: Customer help.
 - **Kind**: property
 - **Related**: `support-surface`
 - **Status**: candidate
 - **Warrant**: "on top" 14 / 4, notes 1 / 1; "ontop" 12 / 2, notes 0 / 0
-- **History**: 2026-12-29 added (first draft).
+- **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "support" after the name test: OpenAI took "support" for a bracket or pillar.
 
 ### adjacency (`adjacency`)
 
@@ -1002,18 +1022,18 @@ learning-research's private town and driving notes. They take every sense of the
 - **Warrant**: "adjacent" 0 / 0, notes 0 / 0
 - **History**: 2026-12-29 added (first draft).
 
-### attachment (`attachment`)
+### attachment link (`attachment`)
 
-- **Definition**: Attachment is a link that says one object is fixed to another and moves with it.
+- **Definition**: An attachment link is a link that says one object is fixed to another and moves with it.
 - **Scope**: Includes a sign on a wall. Excludes a part, which the object is not whole without.
-- **Aliases**: fixed to, mounted on
+- **Aliases**: attachment, fixed to, mounted on
 - **Example**: None yet: nothing in our code is fixed to another object yet.
 - **Near miss**: A file sent with a message.
 - **Kind**: property
 - **Related**: `part`, `anchor`
 - **Status**: candidate
 - **Warrant**: "anchor" 2 / 2, notes 1 / 1
-- **History**: 2026-12-29 added (first draft).
+- **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "attachment" after the name test: OpenAI took "attachment" for an accessory.
 
 ### pose (`pose`)
 
@@ -1052,7 +1072,7 @@ learning-research's private town and driving notes. They take every sense of the
 - **Related**: `attachment`, `pose`
 - **Status**: candidate
 - **Warrant**: "anchor" 2 / 2, notes 1 / 1; "connection point" 2 / 1, notes 0 / 0
-- **History**: 2026-12-29 added (first draft).
+- **History**: 2026-12-29 added (first draft). 2026-12-29 kept after the name test: OpenAI read a reference point for positions, which is close.
 
 ### footprint (`footprint`)
 
@@ -1093,15 +1113,15 @@ learning-research's private town and driving notes. They take every sense of the
 - **Warrant**: "usable volume" 32 / 4, notes 0 / 0
 - **History**: 2026-12-29 added (first draft).
 
-### openness (`openness`)
+### degree of opening (`openness`)
 
-- **Definition**: Openness is a measure of how far a joint has moved between shut and fully open.
+- **Definition**: A degree of opening is a measure of how far a joint has moved between shut and fully open.
 - **Scope**: From 0 to 1, whatever the joint's length. Excludes the limits in metres or degrees.
-- **Aliases**: open amount
+- **Aliases**: openness, open amount
 - **Example**: default_openness on drawer_4201_slide, in strata-game [world.py](https://github.com/jburnhams/strata-game/blob/facaae0/src/strata_game/world.py).
 - **Near miss**: A personality trait.
 - **Kind**: property
 - **Related**: `joint`
 - **Status**: candidate
 - **Warrant**: "openness" 20 / 3, notes 0 / 0
-- **History**: 2026-12-29 added (first draft).
+- **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "openness" after the name test: both readers took "openness" for how exposed a place is.

@@ -27,6 +27,8 @@ CANDIDATES = {
     "condition": ["current state", "state"],
     "world-fact": ["fact of one world", "starting fact"],
     "permitted-use": ["possible use", "available action"],
+    # Added third: "ground or water" was clear, but spec T3 allows no "or" in a label.
+    "land*": ["landscape", "world surface"],
 }
 PROMPT = re.search(r'PROMPT = """(.*?)"""', (HERE.parent / "name-test" / "run.py").read_text(encoding="utf-8"), re.S)[1]
 LABELS = [(t, label, re.sub(r"\W+", "-", label)) for t, ls in CANDIDATES.items() for label in ls]

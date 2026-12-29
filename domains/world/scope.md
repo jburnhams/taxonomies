@@ -21,9 +21,9 @@ Built with the method in [`design/process.md`](../../design/process.md) (version
 - **Readers**, in priority order: Jonathan; the agents that write those repositories; anyone writing a town by hand.
 - **Owner**: Jonathan. Agents approve changes that pass T1-T6 with a logged reason; he reviews
   [`changelog.md`](./changelog.md) and can veto (J8, spec G1).
-- **Status**: started 2026-12-29. Steps 0 to 5 are drafted ([samples](./samples.md), [harvest](./harvest.md),
-  [facets](./facets.md)), and step 6 has a first draft ([glossary](./glossary.md), every entry `candidate`). Jonathan has
-  not yet chosen the facet set, and no rater round or name test has been run. Do not rename code to these words yet.
+- **Status**: started 2026-12-29. Jonathan chose the facets (level, aspect, standing) the same day. [Round 1](./rounds/round-1/results.md)
+  and the name tests are done; round 2 is on the 50 items kept back and on written probe items. Every entry is still
+  `candidate`, so do not rename code to these words yet.
 
 ## Where each kind of fact is kept
 

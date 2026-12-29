@@ -2,6 +2,19 @@
 
 ## 2026-12-29
 
+**Round 1 written up, thirteen names replaced, outside matches read again** (branch `claude/project-thread-nqvozd`).
+
+- `glossary.md`: **rename** (IDs kept) `land` → landscape (still being read), `passage` → access, `permitted-use` → possible use,
+  `condition` → state, `any-aspect` → whole record, `world-fact` → fact of one world, `play-fact` → playthrough fact,
+  `build-rule` → modelling rule, `world-instance` → individual thing, `crossing` → pedestrian crossing, `support` → support link,
+  `attachment` → attachment link, `openness` → degree of opening. **Redefine** `identity`, `typical-fact`, `build-rule`,
+  `condition`, `any-aspect`.
+- `facets.md`: two rules made exact after round 1's splits; agreement figures.
+- `rounds/round-1/results.md`, `name-test/scores.csv` **new**: 65 of 81 names clear to both readers (80% needed).
+- `matches.sssom.tsv`: reconciled with two blind second readers: ten changed, two withdrawn, eight added
+  (`second-reading/README.md` **new**).
+- `probes/shortlist.md` **new**: 23 of 36 drafts pass. `rounds/round-2/`, `rounds/round-2-probes/` **new**: prompts for the next rounds.
+
 **Facet set A chosen; round 1 and the name test prepared** (branch `claude/project-thread-nqvozd`). Jonathan chose
 `level`, `aspect`, `standing`.
 

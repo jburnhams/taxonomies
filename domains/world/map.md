@@ -4,7 +4,7 @@
 
 ## Links (spec §5)
 
-- `world-instance` relatedMatch `pictures:concept`: a concept is a kind (fork); a world instance is one thing of that kind (fork 7841).
+- `world-instance` relatedMatch `pictures:concept`: a concept is a kind (fork); an individual thing is one thing of that kind (fork 7841).
 
 ## Only the word is shared
 
@@ -19,3 +19,8 @@
 
 - `placement` and `pose` against `learning:position`, a child's position words.
 - `usable-volume` against `learning:capacity`, how much a container holds.
+
+## Second reading of outside matches (2026-12-29)
+
+Two more readers, OpenAI and Gemini, matched all 81 terms without seeing the first answers ([`second-reading/`](./second-reading/README.md)).
+Ten matches changed, two were withdrawn and eight were added. No term is an exact match for an outside one.

@@ -4,7 +4,7 @@
 about it, and where does it hold), chosen as set A, with the two alternatives kept.
 
 **In plain words**: take "fork 7841 is in the cutlery drawer". It is about an *item*, it says where it is (*placement*),
-and it holds in this one world as released (a *world fact*). Together the answers say who should store it and which
+and it holds in this one world as released (a *fact of one world*). Together the answers say who should store it and which
 question it helps with: driving directions need `network` and `passage`, "which drawer?" needs `item` and `placement`.
 
 **Status**: set A chosen by Jonathan 2026-12-29 (process steps 4 and 5). Sets B and C are kept below as the alternatives
@@ -39,12 +39,12 @@ One sorter put 59 of the 60 build items into it and left one unsorted ([`first-s
   - `being` (5): people and animals.
   - `any-level` (9): frames, IDs, links in general.
 - **Unsorted**: `b54` and `t02` (a shadow, a planet), typical facts of picture words that no world of ours holds. Neither holds at several levels, so neither is `any-level` (corrected 2026-12-29).
-- **Agreement**: not tested
+- **Agreement**: round 1: Fleiss' κ 1.00, all 50 items unanimous ([results](./rounds/round-1/results.md))
 
 ### Aspect (`aspect`)
 
 - **Question**: what does it say about it?
-- **Principle**: what you would know after reading it. If it says several things, the first one named. A definition of a link or rule takes the aspect that the link or rule records; a definition of a thing is `identity`.
+- **Principle**: what you would know after reading it. If it says several things, the first one named. A record that first says what a thing is ("Ada's kitchen is a room 3 by 4 m") is `identity`. A definition of a link or rule takes the aspect that the link or rule records; a definition of a thing is `identity`.
 - **Kind**: property
 - **Values**: `identity`, `form`, `placement`, `passage`, `permitted-use`, `condition`, `any-aspect`
 - **Order**: what it is, where it is, what can be done, what changes
@@ -57,12 +57,12 @@ One sorter put 59 of the 60 build items into it and left one unsorted ([`first-s
   - `condition` (0): the state it is in.
   - `any-aspect` (1): the whole thing at once.
 - **Unsorted**: none
-- **Agreement**: not tested
+- **Agreement**: round 1: Fleiss' κ 0.85; OpenAI and Gemini 0.91. `identity` clarified after it ([results](./rounds/round-1/results.md))
 
 ### Standing (`standing`)
 
 - **Question**: where does it hold?
-- **Principle**: how far you could go and still find it true: every thing of the kind, one world, one playthrough. A statement about our records or software is a build rule.
+- **Principle**: how far you could go and still find it true: every thing of the kind, one world, one playthrough. What a word means is a typical fact, unless the statement says how a thing is recorded or how software tests it. A statement about records or software is a `build-rule`.
 - **Kind**: property
 - **Values**: `typical-fact`, `world-fact`, `play-fact`, `build-rule`
 - **Order**: widest to narrowest, then how it is made
@@ -72,7 +72,7 @@ One sorter put 59 of the 60 build items into it and left one unsorted ([`first-s
   - `play-fact` (0): kept by strata-game.
   - `build-rule` (12): kept in code and design docs.
 - **Unsorted**: none
-- **Agreement**: not tested
+- **Agreement**: round 1: Fleiss' κ 0.89; OpenAI and Gemini 0.87. Definitions of words clarified after it ([results](./rounds/round-1/results.md))
 
 ### Checks
 

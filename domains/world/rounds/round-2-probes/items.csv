@@ -1,0 +1,24 @@
+id,item,from
+q01,The piano is still on the depot floor and the sofa is already in the van.,web/src/games/freight-shift/depot.ts
+q02,Stainless Fork #3 is in the drawer at 42 Market Row when the town is loaded for the first time.,domains/world/market-world.json
+q03,Plays are put on in the auditorium of Market Theatre.,domains/world/market-world.json
+q04,You can sit on the benches in the market square.,domains/world/market-world.json
+q05,"If a later build removes something that a save mentions, the game reports it before loading.",design/strataville.md
+q06,"The player has put Stainless Fork #3 on the kitchen table, so it is no longer in the drawer.",design/strataville.md
+q07,A jar may be full or empty.,data/world/physical.csv
+q08,The cutlery drawer slides out by up to 0.35 m.,domains/world/market-world.json
+q09,"Every fork keeps one ID for good, wherever it is put.",design/strataville.md
+q10,High Street runs between Market and Station.,design/strataville.md
+q11,In this save the cutlery drawer at 42 Market Row has been left half open.,design/strataville.md
+q12,The kitchen chair at 42 Market Row got broken on this go.,data/world/physical.csv
+q13,From the hallway of Meadow Cottage you can walk into the main room.,domains/world/market-world.json
+q14,Swapping the bakery's sign changes how the shop looks and nothing else about it.,design/strataville.md
+q15,The gate is too narrow for a delivery van and wide enough for a bicycle.,design/strataville.md
+q16,Meadow Cottage's front door starts the game unlocked.,data/world/physical.csv
+q17,The robot postie is waiting two squares short of the red door.,web/src/games/post-island/rules.ts
+q18,"The squirrel has picked up the key, so the gate now lets it through.",web/src/games/treasure-maze/rules.ts
+q19,The auditorium of Market Theatre has a stage at one end.,domains/world/market-world.json
+q20,A van can drive from exit 4 to the station but cannot come back up the ramp.,design/strataville.md
+q21,Behind the display counter is where the baker stands.,domains/world/market-world.json
+q22,The hallway of Meadow Cottage lies along the front of the house.,domains/world/market-world.json
+q23,Customers order at the display counter in Corner Bakery.,domains/world/market-world.json

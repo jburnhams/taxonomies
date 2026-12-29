@@ -24,7 +24,7 @@ the software were cut, the picture words with only a size (a sneeze, a black squ
 classes were added so that the large end is covered. The `r` and `h` items were
 not read as drawn, though the drafter wrote the sentences of the `standard` pool and so had seen those.
 
-**What the draw is short of**: nothing in the build items is a play fact or a condition, because our public text says
+**What the draw is short of**: nothing in the build items is a playthrough fact or a state, because our public text says
 little about play yet. Those values need probe items (M9) after round 1.
 
 **Private notes**: learning-research's StrataVille notes are counted in the [harvest](./harvest.md) and never quoted.
