@@ -1,0 +1,23 @@
+{
+  "family": "gemini",
+  "route": "api",
+  "tool": "Google AI Studio generateContent (v1beta)",
+  "tool_version": "v1beta",
+  "model": "gemini-3.8-flash",
+  "effort": "default (no thinking or sampling settings sent)",
+  "date_utc": "2026-12-29T22:27Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (an API call carries only the prompt)"
+  },
+  "system_prompt_caveat": "No system instruction was sent; the model's own training is the only thing behind the prompt.",
+  "deviations": [],
+  "credential": "GEMINI_FREE_API_KEY (free tier; the paid key was not used)",
+  "prompt_file": "prompt-placement.md",
+  "prompt_sha256": "f775ab51875fd5f4a3ea7f1768f1d2cd318fde75f9d3615dff780eee9e0d9f98",
+  "answer_file": "answers/gemini-placement.md",
+  "answer_sha256": "3e9405a7be82049b0c33680519e8e6964bab10b3effedf77f333ce57890d7f63",
+  "raw_file": "gemini-placement.raw.txt"
+}

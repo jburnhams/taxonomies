@@ -1,0 +1,1 @@
+A ground patch is most likely a small, bounded area of the ground surface that differs from what surrounds it in material, cover or condition, such as a patch of mud, gravel, moss, worn grass or repaired tarmac. It would be described as a surface feature within a larger area, not as a separate object or a whole terrain region.

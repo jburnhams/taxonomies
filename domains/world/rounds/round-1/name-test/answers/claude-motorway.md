@@ -1,0 +1,1 @@
+A large, high-speed, multi-lane road in the game world, with separated carriageways and access limited to junctions or slip roads, built to carry long-distance vehicle traffic between places. It probably sits at the top of the road hierarchy, above main roads, streets and lanes.

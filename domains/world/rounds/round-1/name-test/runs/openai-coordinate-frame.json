@@ -1,0 +1,25 @@
+{
+  "family": "openai",
+  "route": "cli",
+  "tool": "codex",
+  "tool_version": "codex-cli 0.180.0",
+  "model": "gpt-6.3-astra",
+  "effort": "none (reported by the CLI)",
+  "date_utc": "2026-12-29T22:25Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": false,
+    "read_only": true,
+    "user_settings_and_memory": "user config ignored (--ignore-user-config, --ignore-rules, project_doc_max_bytes=0); ~/.codex/AGENTS.md is still loaded"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [
+    "tools_off: codex exec has no tools-off switch; a read-only sandbox in an empty directory instead",
+    "user_settings_and_memory: no supported switch removes the user's ~/.codex/AGENTS.md (a probe on 2026-12-03 showed the reader answering from it); its content is about repo workflow"
+  ],
+  "prompt_file": "prompt-coordinate-frame.md",
+  "prompt_sha256": "1a6c549bcf9cb76f2ac1c18924918f04975b493775466318b3d3c47dacf7ad5d",
+  "answer_file": "answers/openai-coordinate-frame.md",
+  "answer_sha256": "2be23fe19c1ebc0e1a335b638918826de4691c15e4c90d9ec58d765163e921e5",
+  "raw_file": "openai-coordinate-frame.raw.txt"
+}

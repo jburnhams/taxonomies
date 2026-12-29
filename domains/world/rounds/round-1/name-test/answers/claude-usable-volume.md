@@ -1,0 +1,1 @@
+The interior space of an object or structure that can actually hold or fit things, such as the inside of a drawer, cupboard, vehicle or room, as opposed to its overall outer dimensions. It probably excludes space lost to walls, fittings or obstructions, describing how much can really be stored in or occupy it.

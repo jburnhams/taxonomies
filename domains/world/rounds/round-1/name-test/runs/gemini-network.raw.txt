@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "An interconnected system of transit routes and infrastructure—such as roads, railways, shipping lanes, or teleportation portals—used to move people, vehicles, and goods between locations in the world.",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 83,
+    "candidatesTokenCount": 38,
+    "totalTokenCount": 597,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 83
+      }
+    ],
+    "thoughtsTokenCount": 476,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "vDI0a56cO82IxN8PvoqU2QE"
+}

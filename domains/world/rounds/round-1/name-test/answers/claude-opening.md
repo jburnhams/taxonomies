@@ -1,0 +1,1 @@
+An opening is a gap or hole in a wall, building or other solid surface that things can pass or be seen through, such as a doorway, window, archway or hatch. It most likely describes the void itself, including its position, size and shape, rather than the door or window pane that fills it.

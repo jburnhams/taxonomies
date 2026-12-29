@@ -1,0 +1,1 @@
+A commercial establishment or enterprise within the game world, such as a shop, restaurant, garage or company, described as an entity that trades goods or services, probably with attributes like its name, type, owner, premises and opening hours.

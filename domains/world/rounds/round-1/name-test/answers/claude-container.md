@@ -1,0 +1,1 @@
+An object in the game world whose purpose is to hold other things inside it, such as a box, drawer, cupboard, crate, jar or bag. It likely marks items that can have contents placed in or taken out of them, as opposed to solid objects or surfaces that things merely sit on.

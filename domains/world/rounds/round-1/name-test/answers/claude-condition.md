@@ -1,0 +1,1 @@
+The physical state of repair or wear of a thing in the world, such as whether a road, building or fork is new, well kept, worn, dirty, damaged or ruined. It describes how the thing has held up over time, not what kind of thing it is.

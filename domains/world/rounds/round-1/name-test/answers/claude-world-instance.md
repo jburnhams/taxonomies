@@ -1,0 +1,1 @@
+A world instance is most likely one specific, concrete realization of a game world: a particular generated or running copy with its own actual contents and state, as opposed to the general template, rules or definition it was made from.

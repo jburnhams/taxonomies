@@ -1,0 +1,22 @@
+{
+  "family": "claude",
+  "route": "cli",
+  "tool": "claude",
+  "tool_version": "2.1.358 (Claude Code)",
+  "model": "claude-opus-5-6",
+  "effort": "unset (CLI default)",
+  "date_utc": "2026-12-29T22:59Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (--setting-sources '')"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [],
+  "prompt_file": "prompt-landscape.md",
+  "prompt_sha256": "4af6baaa3d6176f1c18575c8c943207d097eb73f5a20571478a9acd956fc32a4",
+  "answer_file": "answers/claude-landscape.md",
+  "answer_sha256": "dd2e738f45c7887adbd88c14f1c104e6159f30c73b873bbd81b9f5559dbd3e6e",
+  "raw_file": "claude-landscape.raw.txt"
+}

@@ -1,0 +1,173 @@
+id,item,kind,from
+b01,Conditional restriction: a banned turn that holds only at certain times of day.,standard,osm-restriction
+b02,A patch of grass 112 by 56.5 m covers part of the ground.,data,market-world.json
+b03,Footway: a path mainly or only for people on foot.,standard,osm-highway
+b04,Building unit: the rooms of one flat or one shop inside a larger building.,standard,citygml-3
+b05,[PortalSpec] Navigable doorway or archway portal derived from a wall opening.,design,strata-python model3d/floorplan.py
+b06,[PlacementRequest] Bounded request shared by the in-house deterministic packer and external Scene Synthesizer adapters.,design,strata-python model3d/placement.py
+b07,A patch of park 106 by 17.5 m covers part of the ground.,data,market-world.json
+b08,A typical lake is 3 m high.,kind,data/world/physical.csv
+b09,"A typical duck is 0.45 m high and can be used as: holdable, living.",kind,data/world/physical.csv
+b10,"City furniture: a fixed object in public space, such as a lamp post or a bench.",standard,citygml-3
+b11,[4. Link the layout to OpenUSD at every scale] Motorway deck: Segment and parent route: Which exits are reachable?,design,design/strataville.md
+b12,A typical pirate has 1 mouth (face).,kind,data/world/parts.csv
+b13,"A footpath 4 m wide joins n_sq_center to n_clock, open both ways.",data,market-world.json
+b14,Next to: whether two objects are close together at about the same height.,standard,omnigibson-states
+b15,[4. Binding Taxonomy to OpenUSD & browser slices] Asset revision: cutlery/stainless-fork/v3.usdc (or Etch instance ID): Shared by instances using that model,design,strata-game docs/world-plan.md
+b16,A typical elephant has 1 head (body).,kind,data/world/parts.csv
+b17,"[Reuse the existing tables] Physical defaults gives a drawer a typical height of 0.2 m, a mass of 3 kg and the affordances container and openable. A particular cabinet can override those values. The 10 m entry for a motorway must never determine the length of a route.",design,design/strataville.md
+b18,Kitchen is a room 6.4 by 3.8 m in 42 Market Row.,data,market-world.json
+b19,Edge: an adjacency or connectivity relationship between two nodes.,standard,indoorgml-2
+b20,A typical frog has 2 foot (support).,kind,data/world/parts.csv
+b21,[PlacementBackend] Protocol satisfied by in-house and external placement generators.,design,strata-python model3d/placement.py
+b22,"[3. Coordinate frames (three frames, one transform layer)] External robotics / CAD / SimReady / Scene Synthesizer / Blender / GIS ENU: right-handed, Z-up (converted at adapter boundaries; never silently rewritten on disk).",design,strata-game docs/world-plan.md
+b23,"lot_bakery is a 7.2 by 6.8 m plot zoned commercial, reached from n_bakery.",data,market-world.json
+b24,A typical convenience store is 8 m high.,kind,data/world/physical.csv
+b25,A typical garden is 3 m high.,kind,data/world/physical.csv
+b26,Zone: a part of the physical world or a virtual world that is inherently both located in it and has a 3D extent.,standard,bot
+b27,"lot_house_42 is a 6.4 by 7.6 m plot zoned residential, reached from n_h42.",data,market-world.json
+b28,[WallBox] Axis-aligned or yaw-rotated solid box derived from a WallSpec.,design,strata-python model3d/floorplan.py
+b29,[PlacementShortfall] Structured explanation for an item that could not be placed.,design,strata-python model3d/placement.py
+b30,Residential road: a road that gives access to housing and does not link settlements.,standard,osm-highway
+b31,"[get_district_slice] Return a deep copy of the immutable Market Town slice, optionally narrowed to chunks.",design,strata-game world.py
+b32,A typical hut is 3 m high.,kind,data/world/physical.csv
+b33,[6. First proof in Westhaven] Import a ban on the directed edges A → B → C in a separate network: Reject A → B → C and allow D → B → C for the same vehicle and time.,design,design/strataville.md
+b34,"lot_clock_tower is a 4 by 4 m plot zoned civic, reached from n_clock.",data,market-world.json
+b35,A typical desert is 3 m high.,kind,data/world/physical.csv
+b36,"Occupied space: a volume that blocks space, such as a building, a bridge or a tree.",standard,citygml-3
+b37,"A typical automobile has 4 door (entry), joined by a hinge joint.",kind,data/world/parts.csv
+b38,Static road network: the connected roads and fixed objects that do not change during a simulation run.,standard,opendrive
+b39,A patch of road 108 by 4 m covers part of the ground.,data,market-world.json
+b40,"[3. Decide what is fixed before generating anything] New neighbourhood: Required destinations, road connections and land budget: Alignments, blocks, plots, buildings and interiors",design,design/strataville.md
+b41,Country Loaf (loaf-8101) is on top of counter-bakery-1 in Corner Bakery.,data,market-world.json
+b42,River Boathouse is a boathouse standing on lot_boathouse.,data,market-world.json
+b43,Direct junction: a motorway entry or exit where lanes split or merge and no traffic crosses.,standard,opendrive
+b44,Except: a list of vehicle types a turn restriction does not apply to.,standard,osm-restriction
+b45,"[TownPlace] Layer 4: semantic location referenced by games (bakery, landing, owl_tree, ...).",design,strata-python model3d/town.py
+b46,A typical house with garden is 8 m high.,kind,data/world/physical.csv
+b47,Going into Hedge Bandstand can start the game treasure-maze.,data,market-world.json
+b48,Steps: a flight of stairs on a footway.,standard,osm-highway
+b49,Bread Shelf stands in Corner Bakery.,data,market-world.json
+b50,A typical candle is 0.25 m high and can be used as: holdable.,kind,data/world/physical.csv
+b51,Ceramic Mug (mug-7850) is on top of table-4201 in 42 Market Row.,data,market-world.json
+b52,Lane section: a stretch of road over which the number and function of lanes stay the same.,standard,opendrive
+b53,[WorldRoom] One interior room footprint in building-local coordinates.,design,strata-game world.py
+b54,A typical shadow is 1.2 m long.,kind,data/world/physical.csv
+b55,"Transfer space: a space that gives passage between other spaces, such as a doorway.",standard,indoorgml-2
+b56,A typical bear is 1.5 m high and can be used as: living.,kind,data/world/physical.csv
+b57,A typical statue of liberty is 93 m high.,kind,data/world/physical.csv
+b58,"[DeterministicPlacementBackend] In-house row packer respecting usable_volume dimensions, spacing, and min_clearance_m.",design,strata-python model3d/placement.py
+b59,Display Counter stands in Corner Bakery.,data,market-world.json
+b60,42 Market Row is a townhouse standing on lot_house_42.,data,market-world.json
+t01,[6. First proof in Westhaven] Add a second shop: The build finds accessible premises or reports why it cannot. The station and existing drawer stay unchanged.,design,design/strataville.md
+t02,A typical planet is 1 m across.,kind,data/world/physical.csv
+t03,"A bench stands at x -6.2, z -1.5 in the street.",data,market-world.json
+t04,"Space: a limited three-dimensional extent, bounded actually or theoretically.",standard,bot
+t05,"Junction group: several junctions that routing treats as one, such as a roundabout or an interchange.",standard,opendrive
+t06,[4. Link the layout to OpenUSD at every scale] Drawer: Cabinet component and containment records: What can I take out?,design,design/strataville.md
+t07,"Element: a constituent of a building with a characteristic technical function, form or position.",standard,bot
+t08,A typical bridge at night is 5 m high.,kind,data/world/physical.csv
+t09,A typical hot springs is 1 m high.,kind,data/world/physical.csv
+t10,[WorldWallSegment] Axis-aligned interior or exterior wall box in building-local RH Y-up metres.,design,strata-game world.py
+t11,"A lamp stands at x -5.5, z 2.2 in the street.",data,market-world.json
+t12,Auditorium & Stage is a room 9 by 3.7 m in Market Theatre.,data,market-world.json
+r01,A typical water wave is 3 m high.,kind,data/world/physical.csv
+r02,Spellbook #1 (book-9001) is on top of shelf-potion-1 in Bramble's Potion Shop.,data,market-world.json
+r03,[CoordinateFrame] Explicit coordinate convention carried by every world slice and payload.,design,strata-game world.py
+r04,Road intersection: a stretch of traffic space that several roads share.,standard,citygml-3
+r05,"[6. First proof in Westhaven] Take the fork, save and reload the district: The fork exists once, in its new location, with the same meaning and identity.",design,design/strataville.md
+r06,Meadow Cottage is a cottage standing on lot_cottage_1.,data,market-world.json
+r07,A typical factory is 20 m high.,kind,data/world/physical.csv
+r08,Brick Oven stands in Corner Bakery.,data,market-world.json
+r09,A typical sun behind rain cloud is 3 m long.,kind,data/world/physical.csv
+r10,A typical king has 2 foot (support).,kind,data/world/parts.csv
+r11,Prop Crate (prop-theatre-box-1) is on top of stage-theatre-1 in Market Theatre.,data,market-world.json
+r12,Junction: the place where three or more roads meet and traffic can change from one to another.,standard,opendrive
+r13,Motorway: a restricted-access major road with its two directions divided.,standard,osm-highway
+r14,A typical cyclone is 3 m long.,kind,data/world/physical.csv
+r15,[4. Link the layout to OpenUSD at every scale] Fork: Individual item and shared meaning: Who owns it and where is it now?,design,design/strataville.md
+r16,"Inside: whether one object is within another, tested by rays along the axes.",standard,omnigibson-states
+r17,A typical rainbow is 3 m long.,kind,data/world/physical.csv
+r18,Going into Market Theatre can start the game silly-theatre.,data,market-world.json
+r19,"Lane: a strip of a road, attached to the reference line, that serves one function such as driving or biking.",standard,opendrive
+r20,"A typical desk is 0.75 m high and can be used as: immovable, support_surface.",kind,data/world/physical.csv
+r21,"Object: a thing with a class, a centre and a bounding box, linked to the room it is in.",standard,scene-graph
+r22,[SceneSynthesizerAdapter] Replaceable adapter wrapping optional scene_synthesizer (or an injected callable in tests).,design,strata-python model3d/placement.py
+r23,Town Library is a library standing on lot_library.,data,market-world.json
+r24,Attached to: a rigid or flexible join from a child object to its one parent.,standard,omnigibson-states
+r25,A typical mount fuji is 3 m high.,kind,data/world/physical.csv
+r26,Bramble's Potion Shop is a potion shop standing on lot_potion_shop.,data,market-world.json
+r27,"[1. Ownership] What is inside?: Persistent master instance IDs and containment (or unknown): Tray geometry, packing and contact surfaces: Ephemeral moves during a game/run",design,strata-game docs/world-plan.md
+r28,A typical town is 10 m high.,kind,data/world/physical.csv
+r29,Bakery Floor is a room 7.2 by 6.8 m in Corner Bakery.,data,market-world.json
+r30,portal_wall_south_front_door is an exterior door you can walk through in Corner Bakery.,data,market-world.json
+r31,"n_clock is a door on the street network at x 0, z 1.2.",data,market-world.json
+r32,"Turn restriction: a from way, a via and a to way that vehicles may not, or may only, follow in that order.",standard,osm-restriction
+r33,Storey: a level part of a building that holds horizontally connected spaces.,standard,bot
+r34,Corner Bakery is a bakery standing on lot_bakery.,data,market-world.json
+r35,[1. Start with meanings] What is typical?: Reusable defaults: A drawer is usually openable.,design,design/strataville.md
+r36,"lot_boathouse is a 6.2 by 6.6 m plot zoned park, reached from n_boathouse.",data,market-world.json
+r37,"[5. Build offline and save changes separately] Validate the graph. Check endpoints, movements and required destinations. Distinguish an intentional one-way route from an inaccessible shop.",design,design/strataville.md
+r38,[BddlReport] Result of evaluating grounded BDDL goal predicates against a WorldStateSnapshot.,design,strata-python model3d/placement.py
+r39,[WorldFurniture] Interior furniture item or articulated container in building-local coordinates.,design,strata-game world.py
+r40,A typical queen has 2 foot (support).,kind,data/world/parts.csv
+r41,"Cell space: the basic unit of indoor space, such as a room or a corridor.",standard,indoorgml-2
+r42,"[1. Start with meanings] Which sense of the word?: Shared vocabulary: “Shop” as a place, distinct from the verb",design,design/strataville.md
+r43,Navigable space: an indoor space that people can move through.,standard,indoorgml-2
+r44,"[5. Build offline and save changes separately] Resolve meanings. Pin the vocabulary snapshot, mappings, rules, assets and world seed. Flag ambiguous types and missing references.",design,design/strataville.md
+r45,"A typical desk has 1 drawer (storage), joined by a slide joint.",kind,data/world/parts.csv
+r46,Cell boundary: the surface or line that bounds a cell of indoor space.,standard,indoorgml-2
+r47,A typical rabbit has 1 head (body).,kind,data/world/parts.csv
+r48,[Reuse the existing tables] Parts describes four spinning wheels for a typical automobile. A wheel is a component. A fork in a drawer is movable contents. Taking out the fork changes containment without changing the drawer's design.,design,design/strataville.md
+r49,A patch of cobble 22 by 13 m covers part of the ground.,data,market-world.json
+r50,A typical robot has 2 hand (limb).,kind,data/world/parts.csv
+h01,A typical sun is 1 m across.,kind,data/world/physical.csv
+h02,"[WorldAssetHint] Client rendering hints for an Etch AssetRef (fitted scale, yaw, recolour/material, and LOD flag).",design,strata-game world.py
+h03,"Room: a node with a centre, joined by edges to the rooms next to it.",standard,scene-graph
+h04,"[ContainerStatusReport] Headless status summary distinguishing unknown, empty, and populated containers.",design,strata-python model3d/placement.py
+h05,Crossing: the part of a footway that takes people over a road.,standard,osm-highway
+h06,Painted Cutlery Cabinet has a drawer that slides from 0 to 0.28 m.,data,market-world.json
+h07,[TownLot] Layer 2: buildable or assigned parcel on the town map.,design,strata-python model3d/town.py
+h08,A typical hotel is 20 m high.,kind,data/world/physical.csv
+h09,A typical duck has 2 foot (support).,kind,data/world/parts.csv
+h10,"Road: the core element of the network, running along one reference line.",standard,opendrive
+h11,Land use: an area of the ground given to one purpose.,standard,citygml-3
+h12,Open: whether a joint of an object has moved past a threshold from closed.,standard,omnigibson-states
+h13,A typical lion is 1.2 m high and can be used as: living.,kind,data/world/physical.csv
+h14,"A typical shortcake is 0.15 m long and can be used as: edible, holdable.",kind,data/world/physical.csv
+h15,Oak Cutlery Cabinet has a drawer that slides from 0 to 0.35 m.,data,market-world.json
+h16,[NetworkEdge] One navigable or infrastructure edge connecting two NetworkNodes.,design,strata-python model3d/town.py
+h17,[get_building_interior] Return the lazy-loaded interior payload for building_id.,design,strata-game world.py
+h18,[1. Start with meanings] What is true here?: World graph: Westhaven Bakery occupies unit 7.,design,design/strataville.md
+h19,Place: an obstacle-free location in a map that a robot can move between in a straight line.,standard,scene-graph
+h20,"[DistrictChunk] One sparse square world chunk indexing the buildings, props, and terrain patches inside it.",design,strata-python model3d/town.py
+h21,Oak Cutlery Cabinet stands in 42 Market Row.,data,market-world.json
+h22,[1. Start with meanings] Where is this one?: Physical layout: Unit 7 faces High Street. Its door is 12 m from the corner.,design,design/strataville.md
+h23,"[1. Start with meanings] What kinds of things can be related, and how?: Domain ontology: A business occupies premises. A door provides access to a space.",design,design/strataville.md
+h24,"A footpath 4 m wide joins n_h42 to n_h43, open both ways.",data,market-world.json
+h25,"Unoccupied space: a volume that does not block space, such as a room or the clear height above a road.",standard,citygml-3
+h26,[WorldInteriorPayload] Lazy-loaded building interior slice in building-local RH Y-up metres.,design,strata-game world.py
+h27,"Pedestrian street: a street mainly for people on foot, sometimes open to vehicles for part of the day.",standard,osm-highway
+h28,[3. Decide what is fixed before generating anything] Kitchen: Cabinet dimensions and drawer travel: Utensils that fit the drawer,design,design/strataville.md
+h29,portal_wall_partition_partition_door is an interior door you can walk through in Meadow Cottage.,data,market-world.json
+h30,A typical landslide is 3 m high.,kind,data/world/physical.csv
+h31,[WorldDistrictSummary] Named neighbourhood grouping sparse town chunks and building IDs.,design,strata-game world.py
+h32,"Road reference line: the horizontal alignment of a road, from which everything else on it is positioned.",standard,opendrive
+h33,A typical window is 1.2 m high.,kind,data/world/physical.csv
+h34,Track: a road mainly for farm or forestry use.,standard,osm-highway
+h35,A typical sunrise over mountains is 3 m high.,kind,data/world/physical.csv
+h36,[Reuse the existing tables] Meaning links distinguish the noun shop (oewn-04209460-n) from the verb (oewn-02330964-v). Preserve each mapping's scope and review status. A broader match cannot justify treating two concepts as identical.,design,design/strataville.md
+h37,Potted Cactus #1 (cactus-9001) is on top of shelf-potion-1 in Bramble's Potion Shop.,data,market-world.json
+h38,A typical milky way is 3 m high.,kind,data/world/physical.csv
+h39,Foyer is a room 9 by 3.7 m in Market Theatre.,data,market-world.json
+h40,44 East Terrace is a terrace house standing on lot_house_44.,data,market-world.json
+h41,On top: whether one object touches another that lies beneath it.,standard,omnigibson-states
+h42,Road elevation: the height profile along the reference line of a road.,standard,opendrive
+h43,A typical wind face is 3 m long.,kind,data/world/physical.csv
+h44,Hedge Bandstand is a bandstand standing on lot_bandstand.,data,market-world.json
+h45,A patch of water 112 by 4 m covers part of the ground.,data,market-world.json
+h46,"Interface: the surface where two elements, two zones, or an element and a zone meet.",standard,bot
+h47,Going into Corner Bakery can start the game cube-cakes.,data,market-world.json
+h48,A typical valley is 3 m high.,kind,data/world/physical.csv
+h49,"n_bridge_n is a crossing on the street network at x 0, z 14.8.",data,market-world.json
+h50,A typical room is 2.7 m high.,kind,data/world/physical.csv

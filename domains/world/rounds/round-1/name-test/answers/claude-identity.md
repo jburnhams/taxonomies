@@ -1,0 +1,1 @@
+The part of a description that says what a thing is and marks it out as that particular thing: its name, its type or category, and perhaps a unique identifier. This is separate from its other properties, such as its location, appearance, materials or behaviour, and could apply to anything in the world from a motorway to a fork.

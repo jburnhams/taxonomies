@@ -1,0 +1,1 @@
+A settlement of middling size, larger than a village but smaller than a city, made up of streets, buildings, shops, homes and public spaces where a community of people lives. In the taxonomy it most likely serves as a place-level category that contains smaller things such as districts, streets and buildings.

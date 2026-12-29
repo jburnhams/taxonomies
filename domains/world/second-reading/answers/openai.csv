@@ -1,0 +1,96 @@
+id,relation,theirs,differs
+land,narrow,citygml-3:land-use,ours includes unassigned ground
+network,close,opendrive:static-road-network,ours includes footpath-only networks
+building,close,bot:building,theirs includes a roofless stadium
+building,broad,citygml-3:occupied-space,theirs includes a tree
+room,close,indoorgml-2:cell-space,ours includes a stage within a larger cell
+room,broad,citygml-3:unoccupied-space,theirs includes clearance above a road
+fixture,narrow,citygml-3:city-furniture,ours includes a private kitchen cabinet
+item,none,,
+being,none,,
+any-level,none,,
+identity,none,,
+form,none,,
+placement,none,,
+passage,none,,
+permitted-use,none,,
+condition,none,,
+any-aspect,none,,
+typical-fact,none,,
+world-fact,none,,
+play-fact,none,,
+build-rule,none,,
+world,none,,
+world-instance,none,,
+world-revision,none,,
+play-state,none,,
+world-graph,none,,
+layout,none,,
+named-place,none,,
+address,none,,
+landmark,none,,
+town,broad,bot:site,theirs includes a single-building site
+district,broad,citygml-3:logical-space,theirs includes a flat
+plot,narrow,citygml-3:land-use,ours includes a mixed-use building plot
+plot,close,bot:site,ours includes a building-free allotment
+ground-patch,none,,
+network-link,broad,indoorgml-2:edge,theirs includes adjacency without passage
+network-node,none,,
+road,close,opendrive:road,theirs allows an unnamed reference-line road
+motorway,broad,osm-highway:motorway,theirs allows a divided road with at-grade access
+slip-road,broad,osm-highway:motorway-link,theirs allows a two-way motorway link
+street,narrow,osm-highway:pedestrian-street,ours includes a vehicle-dominated street
+road-segment,close,opendrive:road,theirs allows a road spanning several junctions
+carriageway,broad,citygml-3:traffic-space,theirs includes pedestrian space
+lane,close,opendrive:lane,theirs includes a parking lane
+lane,broad,citygml-3:traffic-space,theirs includes a whole carriageway
+junction,narrow,opendrive:junction,ours includes a footpath fork
+junction,narrow,opendrive:direct-junction,ours includes a crossroads
+stopping-place,none,,
+footpath,broad,osm-highway:footway,theirs includes a roadside pavement
+pavement,broad,osm-highway:footway,theirs includes a park path
+pavement,broad,citygml-3:traffic-space,theirs includes vehicle lanes
+crossing,broad,osm-highway:crossing,theirs allows an unmarked crossing
+bridge,broad,citygml-3:occupied-space,theirs includes a tree
+travel-mode,none,,
+permitted-movement,none,,
+turn-restriction,narrow,osm-restriction:turn-restriction,ours includes pedestrian-only turn bans
+turn-restriction,narrow,osm-restriction:conditional-restriction,ours includes permanent turn bans
+route,none,,
+premises,narrow,citygml-3:building-unit,ours includes a whole house
+premises,broad,citygml-3:logical-space,theirs includes rooms grouped by function
+storey,close,bot:storey,ours allows horizontally disconnected rooms
+wall,broad,bot:element,theirs includes a roof
+opening,broad,bot:space,theirs includes an entire room
+doorway,broad,indoorgml-2:transfer-space,theirs includes a connecting corridor
+entrance,broad,indoorgml-2:transfer-space,theirs includes an internal doorway
+frontage,none,,
+stairway,narrow,osm-highway:steps,ours includes stairs between indoor storeys
+stairway,broad,indoorgml-2:transfer-space,theirs includes a doorway
+street-furniture,broad,citygml-3:city-furniture,theirs includes a fixed indoor public bench
+part,none,,
+joint,none,,
+container,none,,
+compartment,broad,bot:space,theirs includes an entire room
+compartment,broad,citygml-3:unoccupied-space,theirs includes clearance above a road
+support-surface,none,,
+contents,none,,
+vehicle,none,,
+resident,none,,
+business,none,,
+occupant,none,,
+containment,narrow,bot:contains-zone,ours includes a fork inside a drawer
+containment,narrow,omnigibson-states:inside,ours includes rooms inside buildings
+support,close,omnigibson-states:on-top,ours includes a building on a plot
+adjacency,narrow,bot:adjacent-zone,ours includes neighbouring two-dimensional plots
+adjacency,broad,indoorgml-2:edge,theirs includes connectivity without shared boundaries
+attachment,close,omnigibson-states:attached-to,theirs allows a flexible tether
+pose,none,,
+coordinate-frame,none,,
+anchor,none,,
+footprint,none,,
+clearance,broad,citygml-3:unoccupied-space,theirs includes an ordinary room
+clearance,broad,bot:space,theirs includes space occupied by a wall
+usable-volume,broad,bot:space,theirs includes an entire room
+usable-volume,broad,citygml-3:unoccupied-space,theirs includes clearance above a road
+openness,none,,

@@ -1,0 +1,13 @@
+raters: claude, openai, gemini; items compared: 23
+
+| Facet | Unanimous | Fleiss' kappa | claude-openai | claude-gemini | openai-gemini |
+|---|---|---|---|---|---|
+| level | 91% | 0.91 | 0.89 | 0.95 | 0.89 |
+| aspect | 96% | 0.95 | 0.95 | 0.95 | 0.95 |
+| standing | 96% | 0.93 | 0.92 | 0.93 | 0.92 |
+
+Not unanimous (claude / openai / gemini); majority value, or SPLIT when none (M5):
+- `q15` level: land / building / fixture -> SPLIT
+- `q18` level: being / item / being -> being
+- `q18` aspect: condition / placement / passage -> SPLIT
+- `q14` standing: build-rule / world-fact / typical-fact -> SPLIT

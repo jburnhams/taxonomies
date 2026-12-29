@@ -1,0 +1,1 @@
+Containment most likely means the relationship in which one thing sits inside or belongs within another, such as a fork in a drawer, a drawer in a kitchen, a kitchen in a house, or a house in a district. It would describe how the world's places and objects nest into a hierarchy of parents and contents.

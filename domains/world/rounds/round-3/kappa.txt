@@ -1,0 +1,17 @@
+raters: claude, openai, gemini; items compared: 64
+
+| Facet | Unanimous | Fleiss' kappa | claude-openai | claude-gemini | openai-gemini |
+|---|---|---|---|---|---|
+| level | 95% | 0.96 | 0.98 | 0.96 | 0.95 |
+| aspect | 92% | 0.93 | 0.90 | 1.00 | 0.90 |
+| standing | 100% | 1.00 | 1.00 | 1.00 | 1.00 |
+
+Not unanimous (claude / openai / gemini); majority value, or SPLIT when none (M5):
+- `v21` level: land / land / any-level -> land
+- `v30` level: building / building / any-level -> building
+- `v60` level: sky / any-level / sky -> sky
+- `v10` aspect: passage / form / passage -> passage
+- `v11` aspect: condition / identity / condition -> condition
+- `v19` aspect: form / identity / form -> form
+- `v40` aspect: passage / form / passage -> passage
+- `v42` aspect: passage / identity / passage -> passage

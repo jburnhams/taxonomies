@@ -1,0 +1,37 @@
+id,faithful,plain,ambiguous,rewrite,note
+p02,yes,no,2,"You can open, close, lock or unlock a drawer.",The list reads like a catalogue of states.
+p09,yes,yes,1,The cutlery drawer slides out up to 35 cm.,The distance matches the recorded limit.
+p29,yes,yes,1,,The street connects the two named places.
+p34,no,no,3,"When you copy a fork, everything about it stays the same except its ID.",Separate identities do not guarantee that every other fact is copied.
+p18,yes,yes,2,,Sitting is an ordinary use of a bench.
+p14,yes,yes,1,,A plausible moment before the postie reaches the doormat.
+p10,no,yes,2,,The two states say nothing about how the umbrella folds.
+p31,no,yes,3,,Publishing things together does not establish what loading a district retrieves.
+p04,yes,yes,1,,Both possibilities are recorded.
+p03,yes,no,1,A candle can be burning or out.,The original reads like a definition of the two states.
+p20,yes,yes,2,,Ordering is a plausible use of a bakery counter.
+p36,no,yes,2,,The passage covers individually tracked forks and does not promise permanent IDs.
+p27,yes,yes,2,,The passage raises vehicle clearance as a property a gate might have.
+p13,yes,yes,1,,The key opens the gate in the stated situation.
+p08,no,yes,1,,The passage gives no ground for the sign or its initial state.
+p05,yes,yes,1,,A partly open drawer is a plausible detail of a particular save.
+p07,yes,yes,1,,Unlocked is a recorded state that could hold at the start.
+p33,no,yes,3,,A shared build version does not imply a version number on every fact.
+p32,no,yes,3,,The address alone cannot support an exhaustive account of the information kept.
+p28,no,yes,2,,The bakery name gives no ground for a mouse access route.
+p26,yes,yes,2,,The one-way restriction supports the example journey.
+p01,no,yes,2,,The passage establishes the lock but gives no rule about finding a key.
+p25,yes,yes,2,,The doorway supports a plausible connection between rooms.
+p24,yes,yes,2,The baker stands behind the display counter.,A plausible customary position for the baker.
+p15,yes,yes,1,,The named fork can be given a particular starting location.
+p30,yes,yes,1,,The position is a plausible layout detail for the named hallway.
+p11,yes,yes,1,,The move changes where the fork is kept.
+p35,no,yes,2,,Rebuilding the appearance does not rule out other changes.
+p06,yes,yes,1,The kitchen chair at 42 Market Row broke during this game.,Broken is a recorded state.
+p12,yes,yes,1,,A plausible moment during loading at the depot.
+p17,no,yes,2,,An explicit migration can resolve the problem without reporting a missing ID.
+p22,yes,no,1,"You can pick up a jar, open it and fill it.",The original closely follows the list of capabilities.
+p21,yes,yes,2,,Putting on plays is a plausible use of the auditorium and stage.
+p16,no,yes,3,,Separating sources and overrides does not establish what a save contains.
+p23,yes,yes,1,,The stage is recorded and its position is a plausible detail.
+p19,no,yes,2,,The rideable tag gives no ground for excluding cows.

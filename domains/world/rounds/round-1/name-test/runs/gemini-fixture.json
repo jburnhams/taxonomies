@@ -1,0 +1,23 @@
+{
+  "family": "gemini",
+  "route": "api",
+  "tool": "Google AI Studio generateContent (v1beta)",
+  "tool_version": "v1beta",
+  "model": "gemini-3.8-flash",
+  "effort": "default (no thinking or sampling settings sent)",
+  "date_utc": "2026-12-29T22:25Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (an API call carries only the prompt)"
+  },
+  "system_prompt_caveat": "No system instruction was sent; the model's own training is the only thing behind the prompt.",
+  "deviations": [],
+  "credential": "GEMINI_FREE_API_KEY (free tier; the paid key was not used)",
+  "prompt_file": "prompt-fixture.md",
+  "prompt_sha256": "b21be30bd0097f5ab3a8ee3535c0049e5d4f9bb1efe1964b01de35f08e004edb",
+  "answer_file": "answers/gemini-fixture.md",
+  "answer_sha256": "cb75ba1666171d6c97ed9f6141e56a0cc0e3c1f4d01b4fcf38994565d477cafa",
+  "raw_file": "gemini-fixture.raw.txt"
+}

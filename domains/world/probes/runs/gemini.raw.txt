@@ -1,0 +1,37 @@
+id,faithful,plain,ambiguous,rewrite,note
+p02,yes,no,1,"A drawer can be open or shut, and locked or unlocked.",Reads like a recited state list and blurs open/closed with locked/unlocked.
+p09,yes,yes,2,,"Matches the 0.35 upper limit, though it is slightly unclear whether this holds for one specific drawer or all cutlery drawers."
+p29,yes,yes,1,,Clear and faithful description of a bidirectional street between two places.
+p34,no,no,3,A copied fork keeps everything about the original except its ID.,"Passage separates per-copy identity from shared prototypes rather than cloning an instance's facts; wording is jargon-heavy and unclear on what facts covers."
+p18,yes,yes,2,,"Sitting fits a bench in the market world, though it slightly blurs general bench use with an interactive mechanic on specific benches."
+p14,yes,yes,1,,Plausible play-state snapshot for the grid delivery game described in the passage.
+p10,no,no,2,An umbrella folds shut along its shaft.,Passage only records closed/open states and gives no ground for folding kinematics; wording reads like a technical definition.
+p31,no,yes,3,,Publish together refers to building/publishing artifacts rather than a runtime district-loading guarantee; spans multiple scales and vague scope.
+p04,yes,no,1,A jar can be filled up or left empty.,Grounded in empty|full but reads like an enum label being illustrated.
+p03,yes,no,1,A candle can be burning or out.,Grounded in lit|unlit but reads like a binary tag definition.
+p20,yes,yes,2,,"Natural bakery role for Display Counter, though slightly unclear if it describes typical purpose or simulated NPC behavior."
+p36,yes,yes,1,Every fork keeps the same ID no matter where it gets moved.,Matches per-fork world IDs for individually tracked forks with minor simplification.
+p27,yes,yes,2,,"Matches the passage's gate-admission example for delivery vans, though the specific gate is unnamed and mixes geometry with access rules."
+p13,yes,yes,2,,Direct play-state instance of the locked gate and key rule; combines a runtime event with the underlying unlock rule.
+p08,no,yes,1,,Passage only asks what changed during play and gives no ground for a potion shop or its initial door sign.
+p05,yes,yes,1,,Plausible save-state detail grounded in opening drawers during play.
+p07,yes,yes,1,,Valid initial-state instance using the unlocked state from physical.csv.
+p33,no,no,3,Every detail about a building is tagged with the edition number it came out in.,Passage versions the whole published bundle as one version rather than tagging individual building facts; stiff schema wording and unclear scope.
+p32,no,yes,3,,Just the building name gives no ground for claiming a complete inventory of stored fields or resident data; meta-statement spanning many scales.
+p28,no,yes,2,,Just naming Corner Bakery gives no ground for mice or an under-door gap traversal rule; unclear whether general rule or one door's gap.
+p26,yes,yes,2,,"Matches the one-way ramp restriction, though naming a van leaves slightly open whether all vehicles are barred."
+p01,no,yes,2,The bakery's front door is locked until the player finds the key.,Passage mentions a locked door and waiting van but gives no ground for a key or unlock progression rule.
+p25,yes,yes,1,,Natural room-connectivity detail grounded in the interior partition door portal.
+p24,yes,yes,2,The baker stands behind the display counter.,"Reasonable detail for a bakery display counter, though the shop is unnamed and mixes layout with habitual role."
+p15,yes,yes,1,,Clear initial placement detail for a named item from market-world.json.
+p30,yes,yes,1,,Clear layout detail for a named room in market-world.json.
+p11,yes,yes,1,,Direct play-state example of moving a fork to a new container.
+p35,yes,yes,3,,"Matches rebuilding only appearance for a changed sign, but takes thought to see whether it is an in-world fact, a gameplay mechanic, or a build rule."
+p06,yes,yes,1,,Natural play-state instance using the broken state from physical.csv.
+p12,yes,yes,1,,Plausible mid-play snapshot of freight waiting on the depot apron and loaded in the van.
+p17,yes,yes,1,,Plain summary of flagging removed saved entities before loading (omits the explicit migration option).
+p22,yes,no,1,"You can pick up a jar, open it, and fill it.",Grounded in container|holdable|openable but reads like a list of affordance tags.
+p21,yes,yes,2,,"Fits Auditorium & Stage in Market Theatre, though slightly blurs room purpose with active in-game events."
+p16,no,yes,1,,Passage is about separating authoring and generated build layers rather than what player save files store.
+p23,yes,yes,1,,Directly grounded in Auditorium & Stage with clear room scale and fixed layout scope.
+p19,no,no,1,"You can ride an elephant, but not a cow.",Passage only lists living|rideable and gives no ground for a rule that cows cannot be ridden; reads like a label contrast.

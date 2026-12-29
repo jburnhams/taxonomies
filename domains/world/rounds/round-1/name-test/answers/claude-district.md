@@ -1,0 +1,1 @@
+A district is a distinct area within a larger settlement such as a city or town, bigger than a street or block, and set apart by its shared character, function or administrative boundary (e.g. a harbour, market or residential quarter).

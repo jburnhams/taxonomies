@@ -1,0 +1,1 @@
+A plot is a bounded parcel of land in the game world, such as the piece of ground a building, garden or field sits on, typically set within a larger block or district and fronting a street. It most likely serves as the unit that divides up land and holds whatever is built or placed on it, rather than meaning a storyline.

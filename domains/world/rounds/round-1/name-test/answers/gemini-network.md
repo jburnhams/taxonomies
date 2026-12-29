@@ -1,0 +1,1 @@
+An interconnected system of transit routes and infrastructure—such as roads, railways, shipping lanes, or teleportation portals—used to move people, vehicles, and goods between locations in the world.

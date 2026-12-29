@@ -1,0 +1,22 @@
+{
+  "family": "claude",
+  "route": "cli",
+  "tool": "claude",
+  "tool_version": "2.1.358 (Claude Code)",
+  "model": "claude-opus-5-6",
+  "effort": "unset (CLI default)",
+  "date_utc": "2026-12-29T22:47Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (--setting-sources '')"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [],
+  "prompt_file": "prompt-adjacency.md",
+  "prompt_sha256": "a6f179a914f0d172f51c0872380691eb48d09fb9af0d2372f10f175a25cd194a",
+  "answer_file": "answers/claude-adjacency.md",
+  "answer_sha256": "42ce006e408ba7c84c7afe4e010dfbada520289281e52c6e2d87cf99cc472ff2",
+  "raw_file": "claude-adjacency.raw.txt"
+}

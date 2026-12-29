@@ -1,0 +1,1 @@
+Fixed objects placed along streets and pavements for public use or traffic management, such as benches, lampposts, bins, bollards, signposts, bus shelters, post boxes and hydrants. It covers the small outdoor fittings that dress a road or public space, as distinct from the road itself, the buildings, or indoor furniture.

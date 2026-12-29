@@ -1,0 +1,1 @@
+The current condition of something in the game world as changed or tracked during play, such as whether a door is open, a drawer has been emptied, or a car is damaged, as opposed to its fixed, authored description.

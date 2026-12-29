@@ -1,0 +1,1 @@
+A piece of information about the game world that has to be stored in the player's save file because it can change during play and can't be regenerated from the original world description, such as a door left open, a drawer emptied of its cutlery, or a bridge destroyed. It contrasts with facts that are fixed by the world's design or can be recomputed whenever needed.

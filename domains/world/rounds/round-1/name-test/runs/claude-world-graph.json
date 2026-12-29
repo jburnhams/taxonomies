@@ -1,0 +1,22 @@
+{
+  "family": "claude",
+  "route": "cli",
+  "tool": "claude",
+  "tool_version": "2.1.358 (Claude Code)",
+  "model": "claude-opus-5-6",
+  "effort": "unset (CLI default)",
+  "date_utc": "2026-12-29T22:47Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (--setting-sources '')"
+  },
+  "system_prompt_caveat": "The CLI's built-in system prompt cannot be removed (M6).",
+  "deviations": [],
+  "prompt_file": "prompt-world-graph.md",
+  "prompt_sha256": "aad57e236b288887c0be626af0dc100e105aca92081d1b9600b8ef90a1ae8f7b",
+  "answer_file": "answers/claude-world-graph.md",
+  "answer_sha256": "58fb5185f4eeed0ec026311f1756e20310bcacfdcfcfd33d3ee8d363622be87e",
+  "raw_file": "claude-world-graph.raw.txt"
+}

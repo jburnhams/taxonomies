@@ -1,0 +1,1 @@
+The visible expanse above the game world, covering how it looks overhead: its colour, clouds, sun, moon, stars and other backdrop features, probably including how these change with time of day or weather.

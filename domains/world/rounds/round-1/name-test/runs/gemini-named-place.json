@@ -1,0 +1,23 @@
+{
+  "family": "gemini",
+  "route": "api",
+  "tool": "Google AI Studio generateContent (v1beta)",
+  "tool_version": "v1beta",
+  "model": "gemini-3.8-flash",
+  "effort": "default (no thinking or sampling settings sent)",
+  "date_utc": "2026-12-29T22:41Z",
+  "isolation": {
+    "empty_cwd": true,
+    "tools_off": true,
+    "read_only": true,
+    "user_settings_and_memory": "not loaded (an API call carries only the prompt)"
+  },
+  "system_prompt_caveat": "No system instruction was sent; the model's own training is the only thing behind the prompt.",
+  "deviations": [],
+  "credential": "GEMINI_FREE_API_KEY (free tier; the paid key was not used)",
+  "prompt_file": "prompt-named-place.md",
+  "prompt_sha256": "dd03619a4c58f5294d1b79b343b10723f56481a153510b99e1ff2ba93d62ad40",
+  "answer_file": "answers/gemini-named-place.md",
+  "answer_sha256": "919c7b758e6a7d5f326a69689eb44be021465536b23c4ecfb8229486e5b9082e",
+  "raw_file": "gemini-named-place.raw.txt"
+}

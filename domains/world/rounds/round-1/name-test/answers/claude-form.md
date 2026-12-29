@@ -1,0 +1,1 @@
+"Form" most likely means the overall physical shape or three-dimensional configuration of a thing in the world, such as its silhouette, geometry and proportions, as distinct from its material, colour, function or style. It would apply at any scale, from the curve of a motorway interchange to the profile of a spoon.

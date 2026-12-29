@@ -1,0 +1,1 @@
+The condition or mode that a thing in the game world is in right now, out of the several it could be in, such as a door being open or locked, a lamp being on or off, or a plate being clean, dirty or broken. It describes something that can change during play, as opposed to the thing's fixed or permanent properties.

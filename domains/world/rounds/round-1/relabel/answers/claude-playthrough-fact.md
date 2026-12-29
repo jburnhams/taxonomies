@@ -1,0 +1,1 @@
+A playthrough fact is a piece of information about the game world that is true only within one particular player's run, such as a door they left open, a character who died, or an item they moved. It contrasts with facts that are built into the world and hold for every player.

@@ -1,0 +1,1 @@
+An attachment link most likely describes a relationship recording that one object is physically fixed to or mounted on another, such as a handle on a drawer, a lamp on a wall, or a sign on a motorway gantry. It probably specifies which item is attached to which, and perhaps where or how they join, so the attached item moves with its parent.

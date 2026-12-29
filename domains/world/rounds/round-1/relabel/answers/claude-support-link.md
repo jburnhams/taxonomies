@@ -1,0 +1,1 @@
+A relationship recording that one object physically holds up or bears the weight of another, such as a table supporting a plate or a pillar supporting a bridge deck. It tells you what each thing rests on or is attached to, and so what would fall or move if the supporting thing were taken away.

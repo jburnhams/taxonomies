@@ -1,0 +1,1 @@
+A "tracked thing" is most likely an individual object in the game world that the system keeps a persistent record of, with its own identity, location and state (such as a specific car, door or knife). This would set it apart from generic scenery or bulk items that are only described in aggregate or generated when needed.

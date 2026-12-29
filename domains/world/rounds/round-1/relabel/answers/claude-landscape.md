@@ -1,0 +1,1 @@
+The broad, large-scale outdoor terrain and natural scenery of a game world: landforms such as hills, valleys, plains and coastlines, along with their general ground cover and vegetation. It most likely describes the overall shape and character of the land that roads, settlements and smaller objects sit on, rather than those things themselves.

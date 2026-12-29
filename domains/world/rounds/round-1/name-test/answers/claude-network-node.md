@@ -1,0 +1,1 @@
+A network node is a point in a connected system of routes, such as roads, railways, paths or utility lines, where links meet, end or branch. Examples would be a junction, interchange, station or terminus that joins the segments of the world's network together.

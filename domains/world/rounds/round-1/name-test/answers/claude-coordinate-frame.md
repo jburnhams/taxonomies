@@ -1,0 +1,1 @@
+The reference system that positions, orientations and scales are measured against: its origin, axis directions, handedness and units. It might belong to the whole world, a region, a building or a single object, so that something like a fork can be placed relative to its drawer and the drawer relative to the world.

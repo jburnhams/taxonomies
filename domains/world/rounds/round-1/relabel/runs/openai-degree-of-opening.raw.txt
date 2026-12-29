@@ -1,0 +1,30 @@
+How far something like a door, window, or drawer is open, ranging from fully closed to fully open.
+Warning: -c/--config for web_search is deprecated. Use --web-search <MODE>.
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--approvals-reviewer auto-review` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.180.0
+--------
+workdir: /tmp/rater-3tx1sj95
+model: gpt-6.3-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a2c3fc-8c1a-7f90-9599-fa4575e73960
+--------
+user
+You are a fresh reader for a taxonomy name test. You have no glossary and no other context. The taxonomy is about describing made-up game worlds, everything in them from motorways down to the cutlery in a drawer. Do not use any tools. Based only on the label, say in one or two sentences what the term most likely means.
+
+Label: degree of opening
+
+Reply with only your guess.
+
+codex
+How far something like a door, window, or drawer is open, ranging from fully closed to fully open.
+tokens used
+1,390
+
+[effort none]

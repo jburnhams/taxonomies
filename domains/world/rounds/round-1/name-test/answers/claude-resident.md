@@ -1,0 +1,1 @@
+A person or other character who lives in a particular place in the game world, such as a house, building or neighbourhood, as opposed to someone who only visits, works there or passes through. It most likely links that inhabitant to the dwelling or area that is their home.

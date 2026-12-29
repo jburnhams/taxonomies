@@ -1,0 +1,1 @@
+A single continuous stretch of road between two points, such as two junctions or a change in the road's character, treated as one unit of the larger road network. It would likely carry its own properties, such as length, width, lanes, surface and speed limit, and connect end to end with other segments to form whole roads.

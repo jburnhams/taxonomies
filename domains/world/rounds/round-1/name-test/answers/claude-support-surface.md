@@ -1,0 +1,1 @@
+A surface in the world that other things can rest on or be placed upon, such as a tabletop, shelf, floor or drawer bottom, which holds them up against gravity. It likely describes where an object sits, or which part of an object can have items placed on it.

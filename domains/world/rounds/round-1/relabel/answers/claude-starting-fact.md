@@ -1,0 +1,1 @@
+A starting fact is most likely something declared true about the game world at the outset, before play or any simulation begins, such as "this door is locked" or "the drawer holds six forks". It is given by the author as part of the world's initial state, not derived from other facts or caused by later events, and it may change as things happen.

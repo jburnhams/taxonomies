@@ -1,0 +1,1 @@
+A "part" is most likely a component that makes up a larger object and is described as belonging to that whole rather than as a thing in its own right, such as the handle of a knife, the door of a car, or the leg of a table.

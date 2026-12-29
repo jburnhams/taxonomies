@@ -1,0 +1,1 @@
+A defined spot on an object where another object can be fixed, hung, mounted or connected, such as a hook on a wall, a socket on a lamp post, or the place on a door where the handle goes. It likely records the position (and perhaps the orientation and what kinds of things fit there) so that separate parts can be joined together correctly.

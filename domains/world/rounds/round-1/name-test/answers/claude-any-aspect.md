@@ -1,0 +1,1 @@
+Most likely a wildcard or catch-all value meaning that a description, rule or tag isn't limited to one particular facet of a thing (such as its shape, material, colour, condition or use), but can apply to whichever facet is relevant.
