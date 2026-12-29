@@ -1,5 +1,12 @@
 # Learning taxonomy: changelog
 
+## 2026-12-28
+
+**Term intake of 20 requests (branch `claude/project-thread-yi72l3`).** Jonathan asked for the new issues to be processed. Nothing breaking.
+- **add** `square-number`, `cube-number`, `distributive-law`, `scale-factor`, `percentage`, `ratio`, `proportionality`, `recurring-decimal`, `lowest-terms-fraction`, `acute-angle`, `reflex-angle`, `protractor`, `translation`, `solid-net`, `arithmetic-mean`, `statistical-mode`, `line-graph`, `chance-outcome` as `candidate` (requests #238 to #257). Proposed by: Claude. Approved by: Claude (R3).
+- **redefine** (aliases added): `decimal-notation` (issue-245), `turn` (issue-252).
+- **redefine** (parent recorded and wording to match): `direct-proportion` under `proportionality`.
+- **new** `matches.sssom.tsv`: Wikidata and Open English WordNet 2024 matches for the new terms (J38), single reader.
 ## 2026-12-29
 
 **24 requested terms approved (J28, weekly intake, branch `claude/term-intake-2026-12-29`).** Nothing breaking: status only.

@@ -1,0 +1,44 @@
+#curie_map:
+#  learning: https://jburnhams.github.io/taxonomies/#/d/learning/term/
+#  oewn: https://en-word.net/id/oewn-
+#  semapv: https://w3id.org/semapv/vocab/
+#  skos: http://www.w3.org/2004/02/skos/core#
+#  sssom: https://w3id.org/sssom/
+#  wd: http://www.wikidata.org/entity/
+#mapping_set_id: https://github.com/jburnhams/taxonomies/blob/main/domains/learning/matches.sssom.tsv
+#mapping_set_title: "Learning terms matched to outside sources"
+#mapping_date: "2026-12-28"
+#comment: "Single-reader first pass, for the terms of the 2026-12-28 intake only."
+subject_id	subject_label	predicate_id	object_id	object_label	mapping_justification	object_source	object_source_version	author_label	comment
+learning:square-number	square number	skos:exactMatch	wd:Q50705	square number	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	
+learning:square-number	square number	skos:broadMatch	oewn:13753131-n	square	semapv:ManualMappingCuration	oewn:	2024	Claude	Any product of two equal terms; ours is of whole numbers.
+learning:cube-number	cube number	skos:exactMatch	wd:Q3006684	cube number	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	
+learning:cube-number	cube number	skos:broadMatch	oewn:13753351-n	cube	semapv:ManualMappingCuration	oewn:	2024	Claude	Any product of three equal terms; ours is of whole numbers.
+learning:distributive-law	distributive law	skos:broadMatch	wd:Q187959	distributive property	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	Stated for any two operations; ours is multiplication over sums.
+learning:scale-factor	scale factor	skos:broadMatch	oewn:13756225-n	scale factor	semapv:ManualMappingCuration	oewn:	2024	Claude	Any multiplier used in scaling; ours is applied to the lengths of a shape.
+learning:percentage	percentage	skos:closeMatch	wd:Q137985650	percentage	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	A ratio expressed in percent; ours is a fraction of a hundred.
+learning:percentage	percentage	skos:closeMatch	oewn:13839738-n	percentage	semapv:ManualMappingCuration	oewn:	2024	Claude	A proportion of a whole; ours may exceed the whole.
+learning:ratio	ratio	skos:closeMatch	wd:Q3481047	ratio	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	A quotient of two numbers; ours compares two or more quantities.
+learning:ratio	ratio	skos:closeMatch	oewn:13841419-n	ratio	semapv:ManualMappingCuration	oewn:	2024	Claude	The relative size of two quantities; ours may compare more.
+learning:proportionality	proportionality	skos:closeMatch	wd:Q51379	proportionality	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	Says a constant links them; ours names both direct and inverse cases.
+learning:proportionality	proportionality	skos:narrowMatch	oewn:13846887-n	proportionality	semapv:ManualMappingCuration	oewn:	2024	Claude	A constant ratio only, so not inverse proportion.
+learning:decimal-notation	decimal notation	skos:closeMatch	wd:Q81365	decimal	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	The base-ten numeral system; ours is the writing with a point.
+learning:recurring-decimal	recurring decimal	skos:exactMatch	wd:Q389208	repeating decimal	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	
+learning:recurring-decimal	recurring decimal	skos:exactMatch	oewn:13758516-n	recurring decimal	semapv:ManualMappingCuration	oewn:	2024	Claude	
+learning:lowest-terms-fraction	fraction in lowest terms	skos:exactMatch	wd:Q263865	irreducible fraction	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	
+learning:acute-angle	acute angle	skos:exactMatch	wd:Q3250296	acute angle	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	
+learning:acute-angle	acute angle	skos:exactMatch	oewn:13914630-n	acute angle	semapv:ManualMappingCuration	oewn:	2024	Claude	
+learning:reflex-angle	reflex angle	skos:exactMatch	wd:Q10396169	reflex angle	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	
+learning:reflex-angle	reflex angle	skos:exactMatch	oewn:13915255-n	reflex angle	semapv:ManualMappingCuration	oewn:	2024	Claude	
+learning:protractor	protractor	skos:exactMatch	wd:Q204984	protractor	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	
+learning:protractor	protractor	skos:exactMatch	oewn:04022302-n	protractor	semapv:ManualMappingCuration	oewn:	2024	Claude	
+learning:translation	translation of a shape	skos:exactMatch	wd:Q211459	translation	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	
+learning:translation	translation of a shape	skos:closeMatch	oewn:07461004-n	translation	semapv:ManualMappingCuration	oewn:	2024	Claude	Any uniform movement; ours moves a shape.
+learning:turn	turn of a shape	skos:broadMatch	wd:Q848368	rotation	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	Any rotation of a space; ours turns a shape about a point.
+learning:solid-net	net of a solid	skos:broadMatch	wd:Q253829	net	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	Nets of shapes in any number of dimensions; ours fold to solids.
+learning:arithmetic-mean	arithmetic mean	skos:exactMatch	wd:Q19033	arithmetic mean	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	
+learning:arithmetic-mean	arithmetic mean	skos:closeMatch	oewn:06033638-n	arithmetic mean	semapv:ManualMappingCuration	oewn:	2024	Claude	Stated for a random variable; ours is for listed values.
+learning:statistical-mode	mode of a data set	skos:exactMatch	wd:Q188224	mode	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	
+learning:statistical-mode	mode of a data set	skos:closeMatch	oewn:06033024-n	mode	semapv:ManualMappingCuration	oewn:	2024	Claude	Stated for a random variable; ours is for listed values.
+learning:line-graph	line graph	skos:exactMatch	wd:Q776115	line chart	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	
+learning:chance-outcome	outcome of a chance event	skos:exactMatch	wd:Q17104930	outcome	semapv:ManualMappingCuration	wd:	read 2026-12-28	Claude	

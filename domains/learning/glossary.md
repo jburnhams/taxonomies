@@ -32,6 +32,7 @@ learning-research (private) at `d6e1959`.
 15. **Relabelled after the name test** (2026-12-14, rounds/candidates-2026-12-14). Read alone in a learning-app taxonomy, 33 of 181 candidate labels were missed by two or more of three reader families, because the bare word has another sense there (a `face` is a flashcard side, a `vertex` a graph node, `area` and `length` are a facet and a lesson length, a `turn` a tutoring exchange, `pulse`, `loop` and `product` meanings in apps). Read as a primary-school term, 95% were clear, so the concepts are fine and the words collide. For 23 of them a qualified label read clearly (by Claude and Gemini, and two of three readers) where the bare one did not, and each took it, with the old label as an alias (the principle: the clear label that needs no context, ambiguous ones become aliases). `left-right direction` is the label because "left and right" read best (clear 3/3) but a label may not contain "and" (T3); "left-right direction" read partial and the bare "lateral direction" was missed 3/3; `segmenting into sounds`, `congruence of shapes`, `similarity of shapes` and `product of numbers` are singular in head (T3 plural flag). Kept despite a miss in the taxonomy framing, because they have one dominant meaning: `omnivore`, `herbivore`, `carnivore`, `deciduous`, `evergreen`, `equator`, `ocean`. Kept with no better label found: `parameter scale`, `block diagram` (no alternative beat it), `direction`, `array`, `temperature`.
 16. **Content units** (2026-12-14, issues 179 to 183). "lesson" reads as a class period (missed by all three readers) so the label is `spoken lesson`, with "lesson" an alias; "claim" read as a legal or insurance claim, so `key claim` (it pairs with a story's key fact), "claim" an alias. `story`, `read-aloud text` and `diagram brief` keep the asked words; all three read as partly or fully clear.
 17. **Name test of the 2026-12-20 template terms** (2026-12-21, `rounds/candidates-2026-12-21`). The eight terms added with the learning architecture were read alone by Claude, Gemini Neon and OpenCode. Read in the taxonomy's own framing, `template revision` (partial, partial, missed) and `template overlay` (partial 3 of 3) and `template role` (missed by Claude and OpenCode, who took a person's role) read only roughly; `item generator`, `word list`, `parametric manipulative` and `scaffolding stage` were partial to clear; `template input` was clear for two. In the primary-school framing the four `template-` labels were missed by all three, which is expected: they name the app's own parts and no child-facing word applies. Three alternatives for `template role` (`template scheduling role`, `template use`, `template purpose`) read no better (none clear for both Claude and Gemini), so no label changed; the architecture's field names keep matching the labels. Left for Jonathan's veto if he would rather rename.
+18. **Number, shape and data terms** (2026-12-28, issues 238 to 257). Where the bare word has another everyday or app sense, the label says which and the bare word is an alias: `translation of a shape`, `net of a solid`, `mode of a data set`, `outcome of a chance event`, `fraction in lowest terms`. `arithmetic mean` over "mean" (also "intends" and "unkind"); "average" is not an alias, since it covers median and mode too. `proportionality` over "proportion", which also means a share of a whole. "Rotation" is an alias of the existing `turn of a shape` and "decimal" of `decimal notation`, not new terms. None has had a name test.
 
 ## Area values (`area`)
 
@@ -3364,12 +3365,13 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 
 - **Definition**: Decimal notation is a base-ten representation in which positions after a point show powers of one tenth.
 - **Scope**: Include trailing zeros.
+- **Aliases**: decimal, decimal number
 - **Example**: 0.50 represents one half.
 - **Near miss**: The fraction 1/2 uses a division bar.
 - **Kind**: thing
 - **Status**: candidate
 - **Warrant**: learning-research, maths.measurement.money.decimal_notation
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-28 redefined: aliases added (issue-245).
 
 ### denominator (`denominator`)
 
@@ -3900,13 +3902,13 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 
 - **Definition**: A turn of a shape is a rotation about a fixed point.
 - **Scope**: Specify direction and angle.
-- **Aliases**: turn
+- **Aliases**: turn, rotation, rotation of a shape
 - **Example**: A clockwise rotation of 90 degrees.
 - **Near miss**: A sideways slide changes location without rotation.
 - **Kind**: happening
 - **Status**: candidate
 - **Warrant**: learning-research, maths.geometry.position.turns_and_direction
-- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-14 relabelled from "turn" after the name test (rounds/candidates-2026-12-14).
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-14 relabelled from "turn" after the name test (rounds/candidates-2026-12-14). 2026-12-28 redefined: aliases added (issue-252).
 
 ### two-dimensional shape (`two-dimensional-shape`)
 
@@ -4222,14 +4224,15 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 
 ### direct proportion (`direct-proportion`)
 
-- **Definition**: Direct proportion is a relationship in which one quantity equals a constant times the other.
+- **Definition**: Direct proportion is a proportionality in which one quantity equals a constant times the other.
 - **Scope**: Doubling the input doubles the output.
 - **Example**: Three pounds per ticket without fees.
 - **Near miss**: A fixed booking fee breaks the relationship.
 - **Kind**: property
+- **Broader**: `proportionality`
 - **Status**: candidate
 - **Warrant**: learning-research, MEP lesson headings and exercise families
-- **History**: 2026-12-12 added as a primary maths candidate.
+- **History**: 2026-12-12 added as a primary maths candidate. 2026-12-28 redefined: Broader `proportionality` recorded.
 
 ### digit (`digit`)
 
@@ -4524,3 +4527,223 @@ Words that skill titles and descriptions in learning-research's skill graph use,
 - **Status**: candidate
 - **Warrant**: learning-architecture agreed design 2026-12-20 (three-way visual boundary).
 - **History**: 2026-12-20 added as candidate (learning-architecture phase 1). 2026-12-21 name test (T9, Claude/Gemini/OpenCode; frame a: partial, partial, partial; frame b: partial, partial, partial); label kept, see J8 item 17.
+
+## Number, angle, shape and data terms (2026-12-28)
+
+Asked for by learning-research (taxonomies#238 to #257). All `candidate`; none is a facet value.
+
+### square number (`square-number`)
+
+- **Definition**: A square number is a whole number made by multiplying a whole number by itself.
+- **Scope**: Includes 0, 1, 4, 9 and 16. Excludes the four-sided shape (`square-shape`).
+- **Example**: 9 is 3 × 3, so 9 dots make 3 rows of 3.
+- **Near miss**: 6 is 2 × 3, two different numbers, so it is not a square number.
+- **Kind**: thing
+- **Broader**: `whole-number`
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-28 (taxonomies#238)
+- **History**: 2026-12-28 added as candidate (issue-238).
+
+### cube number (`cube-number`)
+
+- **Definition**: A cube number is a whole number made by multiplying a whole number by itself, and by itself again.
+- **Scope**: Includes 0, 1, 8, 27 and 64. Excludes the solid shape (`cube`).
+- **Example**: 27 is 3 × 3 × 3.
+- **Near miss**: 9 is 3 × 3, a square number but not a cube number.
+- **Kind**: thing
+- **Broader**: `whole-number`
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-28 (taxonomies#239)
+- **History**: 2026-12-28 added as candidate (issue-239).
+
+### distributive law (`distributive-law`)
+
+- **Definition**: A distributive law is a rule that multiplying a sum gives the same answer as multiplying each part and adding the results.
+- **Scope**: Includes multiplication over addition and subtraction, as used to split a factor. Excludes changing the order (commutativity) or the grouping (associativity) of the numbers.
+- **Aliases**: distributive property
+- **Example**: 14 × 6 = 10 × 6 + 4 × 6.
+- **Near miss**: 3 × 4 = 4 × 3 changes the order and splits nothing.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-28 (taxonomies#240)
+- **History**: 2026-12-28 added as candidate (issue-240). Label on J8 item 18.
+
+### scale factor (`scale-factor`)
+
+- **Definition**: A scale factor is a number that every length of a shape is multiplied by to make an enlarged or reduced copy of it.
+- **Scope**: Applies to lengths: areas and volumes change by its square and cube. Excludes the change itself (`enlargement`).
+- **Example**: Scale factor 2 makes every side twice as long and the area 4 times as big.
+- **Near miss**: Adding 2 cm to every side changes the proportions, so 2 is not a scale factor.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-28 (taxonomies#241)
+- **History**: 2026-12-28 added as candidate (issue-241).
+
+### percentage (`percentage`)
+
+- **Definition**: A percentage is a fraction written as a number of parts in every hundred.
+- **Scope**: Includes percentages of quantities and percentages over 100. Excludes percentage points, the difference between two percentages.
+- **Aliases**: percent, per cent
+- **Example**: 25% of 80 is 20.
+- **Near miss**: A rise from 20% to 25% is 5 percentage points, not a rise of 5%.
+- **Kind**: thing
+- **Broader**: `fraction`
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-28 (taxonomies#242)
+- **History**: 2026-12-28 added as candidate (issue-242). Label on J8 item 18.
+
+### ratio (`ratio`)
+
+- **Definition**: A ratio is a comparison of two or more quantities of one kind that says how many of one there are for each so many of another.
+- **Scope**: Includes part-to-part comparisons and writing them in simplest form. Excludes a part compared with the whole (`fraction`).
+- **Example**: 2 red to every 3 blue is 2:3.
+- **Near miss**: 2 red out of 5 counters is the fraction 2/5.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-28 (taxonomies#243)
+- **History**: 2026-12-28 added as candidate (issue-243).
+
+### proportionality (`proportionality`)
+
+- **Definition**: Proportionality is a relationship between two quantities in which one changes by the same factor as the other, or by its reciprocal.
+- **Scope**: Includes direct proportion (`direct-proportion`) and inverse proportion. Excludes the share a part is of a whole, which everyday English also calls a proportion (`fraction`). The alias "proportion" means this relationship only, not a share.
+- **Aliases**: proportion, proportional relationship
+- **Example**: Twice as many buns need twice the flour; twice as many bakers take half the time.
+- **Near miss**: A taxi fare with a fixed charge rises with distance but not in proportion to it.
+- **Kind**: property
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-28 (taxonomies#244)
+- **History**: 2026-12-28 added as candidate (issue-244). Label on J8 item 18.
+
+### recurring decimal (`recurring-decimal`)
+
+- **Definition**: A recurring decimal is a decimal notation whose digits after some place repeat for ever.
+- **Scope**: Includes one repeating digit or a repeating block. Excludes decimals that stop.
+- **Aliases**: repeating decimal
+- **Example**: 1/3 = 0.333...
+- **Near miss**: 0.25 stops after two places.
+- **Kind**: thing
+- **Broader**: `decimal-notation`
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-28 (taxonomies#246)
+- **History**: 2026-12-28 added as candidate (issue-246). Label on J8 item 18.
+
+### fraction in lowest terms (`lowest-terms-fraction`)
+
+- **Definition**: A fraction in lowest terms is a fraction whose numerator and denominator share no whole-number factor above 1.
+- **Scope**: Includes reducing a fraction by dividing both numbers by a shared factor. Excludes other fractions of the same value (`equivalent-fraction`).
+- **Aliases**: lowest terms, simplest form, irreducible fraction
+- **Example**: 36/48 in lowest terms is 3/4.
+- **Near miss**: 6/8 can still be divided top and bottom by 2.
+- **Kind**: thing
+- **Broader**: `fraction`
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-28 (taxonomies#247)
+- **History**: 2026-12-28 added as candidate (issue-247). Label on J8 item 18.
+
+### acute angle (`acute-angle`)
+
+- **Definition**: An acute angle is an angle greater than zero and smaller than a right angle.
+- **Scope**: Measures between 0 and 90 degrees, neither end included.
+- **Example**: 60 degrees.
+- **Near miss**: 90 degrees is a right angle.
+- **Kind**: thing
+- **Broader**: `angle`
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-28 (taxonomies#248)
+- **History**: 2026-12-28 added as candidate (issue-248).
+
+### reflex angle (`reflex-angle`)
+
+- **Definition**: A reflex angle is an angle greater than a half turn and less than a whole turn.
+- **Scope**: Measures between 180 and 360 degrees, neither end included.
+- **Example**: 250 degrees.
+- **Near miss**: 180 degrees is a straight angle.
+- **Kind**: thing
+- **Broader**: `angle`
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-28 (taxonomies#249)
+- **History**: 2026-12-28 added as candidate (issue-249).
+
+### protractor (`protractor`)
+
+- **Definition**: A protractor is a measuring tool marked in degrees, used to measure or draw angles.
+- **Scope**: Includes half and full circle protractors and their on-screen versions. Excludes tools that measure length (a ruler).
+- **Example**: Measuring a 70 degree angle.
+- **Near miss**: A set square gives fixed angles and measures none.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-28 (taxonomies#250)
+- **History**: 2026-12-28 added as candidate (issue-250).
+
+### translation of a shape (`translation`)
+
+- **Definition**: A translation of a shape is a transformation that moves every point the same distance in the same direction.
+- **Scope**: Includes describing it as squares across and up. Excludes changing the words of a language, and turning or reflecting the shape. The alias "translation" means this movement of a shape only.
+- **Aliases**: translation
+- **Example**: Slide 3 right and 2 up.
+- **Near miss**: A quarter turn moves different points by different distances.
+- **Kind**: happening
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-28 (taxonomies#251)
+- **History**: 2026-12-28 added as candidate (issue-251). Label on J8 item 18.
+
+### net of a solid (`solid-net`)
+
+- **Definition**: A net of a solid is a flat shape that folds up to make the surface of that solid.
+- **Scope**: Includes nets of cubes, cuboids, prisms and pyramids. Excludes netting, a computer network and money left after costs (`net-balance`). The alias "net" means the net of a solid only.
+- **Aliases**: net
+- **Example**: Six squares in a cross fold into a cube.
+- **Near miss**: Six squares in one straight row do not fold into a cube.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-28 (taxonomies#253)
+- **History**: 2026-12-28 added as candidate (issue-253). Label on J8 item 18.
+
+### arithmetic mean (`arithmetic-mean`)
+
+- **Definition**: An arithmetic mean is a measure of centre found by adding the values and dividing by how many there are.
+- **Scope**: Use for primary "mean". "Average" is not an alias, because it also covers the median and mode.
+- **Aliases**: mean, mean value
+- **Example**: The mean of 2, 3 and 7 is 4.
+- **Near miss**: The median of 2, 3 and 7 is 3 (`median`).
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-28 (taxonomies#254)
+- **History**: 2026-12-28 added as candidate (issue-254). Label on J8 item 18.
+
+### mode of a data set (`statistical-mode`)
+
+- **Definition**: A mode of a data set is a value that occurs most often in it.
+- **Scope**: A set can have more than one mode. Excludes a way of operating, a musical scale and a verb form.
+- **Aliases**: mode, modal value
+- **Example**: The mode of 2, 3, 3 and 7 is 3.
+- **Near miss**: The mean of 2, 3, 3 and 7 is 3.75, which is not in the set (`arithmetic-mean`).
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-28 (taxonomies#255)
+- **History**: 2026-12-28 added as candidate (issue-255). Label on J8 item 18.
+
+### line graph (`line-graph`)
+
+- **Definition**: A line graph is a graph that joins points with lines to show how a quantity changes along a scale.
+- **Scope**: Includes reading and drawing graphs of change over time. Excludes bars for separate categories (`bar-chart`).
+- **Aliases**: line chart
+- **Example**: Temperature through a day.
+- **Near miss**: Votes for four pets have no order to join.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-28 (taxonomies#256)
+- **History**: 2026-12-28 added as candidate (issue-256). Label on J8 item 18.
+
+### outcome of a chance event (`chance-outcome`)
+
+- **Definition**: An outcome of a chance event is a result that the event can have.
+- **Scope**: Includes listing all outcomes before finding a probability (`probability`). Excludes a curriculum objective, often called a learning outcome.
+- **Aliases**: outcome, chance outcome
+- **Example**: Heads is an outcome of tossing a coin.
+- **Near miss**: "A head is likely" is a judgement of chance, not an outcome.
+- **Kind**: thing
+- **Status**: candidate
+- **Warrant**: asked by learning-research 2026-12-28 (taxonomies#257)
+- **History**: 2026-12-28 added as candidate (issue-257). Label on J8 item 18.
