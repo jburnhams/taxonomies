@@ -1,0 +1,1 @@
+The current condition or mode of a thing in the world, which can change over time without it becoming a different thing, such as a door being open or closed, a lamp on or off, or a fork clean, dirty or broken. (Less likely, it could mean a political territory or region within the world.)

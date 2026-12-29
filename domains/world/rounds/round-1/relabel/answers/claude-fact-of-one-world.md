@@ -1,0 +1,1 @@
+A statement that holds true only within one particular made-up world, such as "in this world, cars drive on the left" or "this town's forks have three prongs", rather than a general rule or definition that applies across all worlds. It likely marks specific, world-bound content as distinct from the shared vocabulary or kinds of things that any world could reuse.

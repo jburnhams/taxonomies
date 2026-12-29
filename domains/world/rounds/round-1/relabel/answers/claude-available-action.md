@@ -1,0 +1,1 @@
+An available action is something a player or character can do with or to a particular object, place, or thing in the game world, such as opening a drawer, picking up a fork, or driving on a road. It likely describes the interactions a thing offers, possibly only those possible in its current state or situation.
