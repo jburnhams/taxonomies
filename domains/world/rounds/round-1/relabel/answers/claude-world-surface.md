@@ -1,0 +1,1 @@
+The outermost ground layer of the game world: the continuous terrain or base surface (land, water, paving and so on) that everything else sits on, as opposed to the objects, buildings and interiors placed on or beneath it.
