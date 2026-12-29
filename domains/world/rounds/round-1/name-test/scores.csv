@@ -191,3 +191,5 @@ land,landscape,openai,partial,takes in what people built as well,not used
 land,landscape,claude,partial,land and its plants; no water but the coast,not used
 land,world surface,openai,clear,,now in use
 land,world surface,claude,clear,,now in use
+sky,sky,openai,clear,,added after round 2
+sky,sky,claude,clear,,added after round 2

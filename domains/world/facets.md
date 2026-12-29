@@ -40,7 +40,7 @@ One sorter put 59 of the 60 build items into it and left one unsorted ([`first-s
   - `being` (5): people and animals.
   - `any-level` (9): frames, IDs, links in general.
 - **Unsorted**: `b54` (a shadow). `t02` (a planet) was, until `sky` was added. Both are typical facts of picture words that no world of ours holds. Neither holds at several levels, so neither is `any-level` (corrected 2026-12-29).
-- **Agreement**: round 1: Fleiss' κ 1.00, all 50 items unanimous. Round 2: 0.94. `sky` added after it ([results](./rounds/round-1/results.md))
+- **Agreement**: round 1: Fleiss' κ 1.00, all 50 items unanimous. Round 2: 0.94. `sky` added after it. Round 3: 0.96 ([results](./rounds/round-1/results.md))
 
 ### Aspect (`aspect`)
 
@@ -58,7 +58,7 @@ One sorter put 59 of the 60 build items into it and left one unsorted ([`first-s
   - `condition` (0): the state it is in.
   - `any-aspect` (1): the whole thing at once.
 - **Unsorted**: none
-- **Agreement**: round 1: Fleiss' κ 0.85; OpenAI and Gemini 0.91. `identity` clarified after it. Round 2: 0.94 ([results](./rounds/round-1/results.md))
+- **Agreement**: round 1: Fleiss' κ 0.85; OpenAI and Gemini 0.91. `identity` clarified after it. Round 2: 0.94. Round 3: 0.93 ([results](./rounds/round-1/results.md))
 
 ### Standing (`standing`)
 
@@ -73,7 +73,7 @@ One sorter put 59 of the 60 build items into it and left one unsorted ([`first-s
   - `play-fact` (0): kept by strata-game.
   - `build-rule` (12): kept in code and design docs.
 - **Unsorted**: none
-- **Agreement**: round 1: Fleiss' κ 0.89; OpenAI and Gemini 0.87. Definitions of words clarified after it. Round 2: 0.84; OpenAI and Gemini 0.76. Clarified again ([results](./rounds/round-1/results.md))
+- **Agreement**: round 1: Fleiss' κ 0.89; OpenAI and Gemini 0.87. Definitions of words clarified after it. Round 2: 0.84; OpenAI and Gemini 0.76. Clarified again. Round 3: 1.00 ([results](./rounds/round-1/results.md))
 
 ### Checks
 

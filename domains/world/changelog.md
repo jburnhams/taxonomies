@@ -2,6 +2,15 @@
 
 ## 2026-12-29
 
+**Stage 1 adopted** (branch `claude/project-thread-nqvozd`). Approved by Claude under spec G1; Jonathan can veto.
+
+- **adopt**: all 82 entries `candidate` → `approved`; `scope.md` in use.
+- `rounds/round-3/results.md` **new**, the evidence. T1-T6: no hard problem; `premises` and `contents` are plural in form only. T7: 0 of 64
+  Unsorted, six or more for every level. T8: Fleiss' κ 0.96, 0.93, 1.00; OpenAI and Gemini 0.95, 0.90, 1.00. T9: 79 of 82 clear to two
+  families. T10: below. T11: no unmarked synonym found; the missing level was found in round 2 and none in round 3. No facet
+  or value changed after round 3.
+- **Not done**: the outside matches of four terms have had one reader; the code has not been renamed.
+
 **Round 2 agrees but finds a missing level, `sky`; round 3 prepared** (branch `claude/project-thread-nqvozd`).
 
 - `glossary.md`: **add** `sky` (82 entries); **redefine** `typical-fact`, `building`; `land` is now called world surface.

@@ -3,9 +3,9 @@
 **In one line**: one entry per concept needed to describe a game world, from a motorway to a fork in a drawer, with the
 word to use, the other words people use for it, a definition, an example and a near miss.
 
-**Status**: 2026-12-29. All 82 entries are `candidate`: 20 are the values of the chosen facet set
-([`facets.md`](./facets.md)) and the rest are the words the world is described in. Every name has been read cold by two
-model families, and round 1 has tested the facet values; round 2 tests the entries changed since. Field rules: [`design/spec.md` §4](../../design/spec.md#4-glossarymd).
+**Status**: in use since 2026-12-29. All 82 entries are `approved`, subject to Jonathan's veto: 20 are the values of the chosen
+facet set ([`facets.md`](./facets.md)) and the rest are the words the world is described in. Three rounds tested the values, and two
+model families read every name cold. Field rules: [`design/spec.md` §4](../../design/spec.md#4-glossarymd).
 
 **What is not here**: the everyday kinds of thing a world holds (bakery, lamp post, fork, oak tree). They are concepts in
 strata-taxonomy, with their sizes and parts. This glossary has the words that say how such things make up a world. Road
@@ -59,7 +59,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A kite or a bird: it is in the sky and is an `item` or a `being`.
 - **Kind**: thing
 - **Facet**: `level`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "sky" 4 / 1, notes 13 / 3; "weather" 2 / 2, notes 13 / 7; "sun" 4 / 2, notes 12 / 4
 - **History**: 2026-12-29 added after round 2: all three raters said that no level fits a sun, a sunrise or the wind.
 
@@ -72,7 +72,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A road drawn as a grey patch: the patch is land and the way along it is `network`.
 - **Kind**: thing
 - **Facet**: `level`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "ground" 4 / 2, notes 10 / 6; "terrain" 5 / 1, notes 1 / 1; "river" 10 / 5, notes 29 / 9
 - **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "land" after the name test: OpenAI and Claude both took "land" to leave out water ("ground or water" was understood, but a name may not hold an "or"; "landscape" left out water for one reader).
 
@@ -85,7 +85,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A computer network, which shares only the word.
 - **Kind**: thing
 - **Facet**: `level`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "network" 15 / 3, notes 3 / 3; "road" 33 / 4, notes 67 / 13; "footpath" 30 / 2, notes 3 / 3
 - **History**: 2026-12-29 added (first draft).
 
@@ -98,7 +98,7 @@ Choices made while drafting, which the readers understood:
 - **Kind**: thing
 - **Facet**: `level`
 - **Matches**: only the word is shared with `taxonomies:building` (making a taxonomy)
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "building" 200 / 10, notes 35 / 9; "house" 61 / 6, notes 3 / 3
 - **History**: 2026-12-29 added (first draft).
 
@@ -111,7 +111,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A drawer's inside, which is a `compartment`.
 - **Kind**: thing
 - **Facet**: `level`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "room" 122 / 5, notes 11 / 5
 - **History**: 2026-12-29 added (first draft).
 
@@ -125,7 +125,7 @@ Choices made while drafting, which the readers understood:
 - **Kind**: thing
 - **Related**: `street-furniture`
 - **Facet**: `level`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "furniture" 32 / 5, notes 5 / 2; "fixture" 18 / 1, notes 1 / 1; "prop" 175 / 5, notes 15 / 8
 - **History**: 2026-12-29 added (first draft).
 
@@ -139,7 +139,7 @@ Choices made while drafting, which the readers understood:
 - **Kind**: thing
 - **Facet**: `level`
 - **Matches**: only the word is shared with `learning:item` and `taxonomies:item`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "item" 200 / 8, notes 3 / 2; "object" 6 / 3, notes 7 / 5
 - **History**: 2026-12-29 added (first draft).
 
@@ -152,7 +152,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A business, which acts through people (`business`).
 - **Kind**: thing
 - **Facet**: `level`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "animal" 2 / 1, notes 14 / 2; "character" 9 / 1, notes 2 / 2; "person" 2 / 2, notes 17 / 8
 - **History**: 2026-12-29 added (first draft).
 
@@ -165,7 +165,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A fork in a drawer: two levels are named, and it is about the fork, so `item`.
 - **Kind**: thing
 - **Facet**: `level`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "frame" 67 / 8, notes 10 / 7; "id" 971 / 10, notes 0 / 0
 - **History**: 2026-12-29 added (first draft).
 
@@ -181,7 +181,7 @@ Choices made while drafting, which the readers understood:
 - **Kind**: property
 - **Facet**: `aspect`
 - **Matches**: only the word is shared with `voice:identity`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "concept" 303 / 9, notes 2 / 1; "name" 308 / 9, notes 9 / 5; "kind" 121 / 8, notes 2 / 1
 - **History**: 2026-12-29 added (first draft). 2026-12-29 redefined after round 1: what a thing is comes first in a record that says several things.
 
@@ -194,7 +194,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A drawer being half open, which is its `condition`.
 - **Kind**: property
 - **Facet**: `aspect`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "size" 251 / 7, notes 11 / 5; "part" 247 / 7, notes 19 / 7; "shape" 87 / 6, notes 12 / 6
 - **History**: 2026-12-29 added (first draft).
 
@@ -207,7 +207,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A road joining two junctions: that is `passage`.
 - **Kind**: property
 - **Facet**: `aspect`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "placement" 34 / 4, notes 2 / 2; "position" 10 / 4, notes 20 / 6; "inside" 35 / 7, notes 8 / 6
 - **History**: 2026-12-29 added (first draft).
 
@@ -220,7 +220,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A corridor, which is a `room` that has passage.
 - **Kind**: property
 - **Facet**: `aspect`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "path" 142 / 6, notes 20 / 8; "route" 7 / 2, notes 33 / 8; "movement" 5 / 1, notes 6 / 5
 - **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "passage" after the name test: both readers took "passage" for a corridor.
 
@@ -233,7 +233,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A door being open now, which is its `condition`.
 - **Kind**: property
 - **Facet**: `aspect`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "affordance" 143 / 4, notes 0 / 0
 - **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "permitted use" after the name test: Claude took "permitted" for what rules allow.
 
@@ -246,7 +246,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A precondition of an action, a rule about conditions.
 - **Kind**: property
 - **Facet**: `aspect`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "state" 106 / 6, notes 5 / 3; "openness" 20 / 3, notes 0 / 0; "unknown" 23 / 7, notes 1 / 1
 - **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "condition" after the name test: both readers took "condition" for wear and damage.
 
@@ -259,7 +259,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A size and a position in one record: the first named decides.
 - **Kind**: property
 - **Facet**: `aspect`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "slice" 29 / 5, notes 0 / 0; "revision" 46 / 4, notes 1 / 1
 - **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "any aspect" after the name test: neither reader saw that "any aspect" means all of it together.
 
@@ -274,7 +274,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A default that one world overrides: the override is a `world-fact`.
 - **Kind**: property
 - **Facet**: `standing`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "typical" 95 / 4, notes 0 / 0; "default" 120 / 9, notes 2 / 1; "fact" 34 / 4, notes 3 / 2
 - **History**: 2026-12-29 added (first draft). 2026-12-29 redefined after round 1: a definition that says how something is recorded or tested is a `build-rule`. Redefined again after round 2: that split one rater from the others, so every outside definition is a typical fact.
 
@@ -287,7 +287,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A fact about the real world: worlds are fictional, so it never answers a factual question about our own.
 - **Kind**: property
 - **Facet**: `standing`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "instance" 186 / 7, notes 0 / 0; "master" 20 / 6, notes 0 / 0
 - **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "world fact" after the name test: Claude took "world fact" for something true everywhere in a world.
 
@@ -301,7 +301,7 @@ Choices made while drafting, which the readers understood:
 - **Kind**: property
 - **Related**: `play-state`
 - **Facet**: `standing`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "save" 4 / 1, notes 7 / 6; "session" 19 / 1, notes 3 / 2; "state" 106 / 6, notes 5 / 3
 - **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "play fact" after the name test: both readers took "play fact" for a rule of play.
 
@@ -314,7 +314,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A building regulation, or a rule of a game.
 - **Kind**: property
 - **Facet**: `standing`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "placement" 34 / 4, notes 2 / 2; "generator" 35 / 6, notes 11 / 2; "schema" 12 / 5, notes 0 / 0
 - **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "build rule" after the name test: both readers took "build rule" for how a building goes together.
 
@@ -329,7 +329,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A scene: what is drawn at one moment of a world.
 - **Kind**: thing
 - **Related**: `world-graph`, `layout`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "world" 232 / 9, notes 12 / 5; "town" 65 / 6, notes 51 / 12
 - **History**: 2026-12-29 added (first draft).
 
@@ -343,7 +343,7 @@ Choices made while drafting, which the readers understood:
 - **Kind**: thing
 - **Related**: `world`
 - **Matches**: relatedMatch `pictures:concept` (the kind it is one of)
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "instance" 186 / 7, notes 0 / 0; "entity" 4 / 2, notes 0 / 0
 - **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "world instance" after the name test: both readers took "world instance" for a running copy of a whole world.
 
@@ -356,7 +356,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A new version of one model, an asset revision.
 - **Kind**: thing
 - **Related**: `play-state`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "revision" 46 / 4, notes 1 / 1; "snapshot" 12 / 2, notes 0 / 0; "master" 20 / 6, notes 0 / 0
 - **History**: 2026-12-29 added (first draft).
 
@@ -369,7 +369,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A learner's progress through levels, which is about the player and not the world.
 - **Kind**: thing
 - **Related**: `world-revision`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "save" 4 / 1, notes 7 / 6; "session" 19 / 1, notes 3 / 2; "game state" 1 / 1, notes 0 / 0
 - **History**: 2026-12-29 added (first draft).
 
@@ -382,7 +382,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: The travel network, which is one part of it (`network`).
 - **Kind**: thing
 - **Related**: `layout`, `network`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "graph" 14 / 4, notes 3 / 3
 - **History**: 2026-12-29 added (first draft). 2026-12-29 kept after the name test: OpenAI read places and routes only; the clearer names tried were clumsy.
 
@@ -396,7 +396,7 @@ Choices made while drafting, which the readers understood:
 - **Kind**: thing
 - **Related**: `world-graph`
 - **Matches**: only the word is shared with `ux:layout`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "layout" 7 / 3, notes 7 / 3; "position" 10 / 4, notes 20 / 6
 - **History**: 2026-12-29 added (first draft).
 
@@ -409,7 +409,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: The premises a business occupies: the name can move with the business.
 - **Kind**: role
 - **Matches**: only the word is shared with `pictures:place` (a group of pictures)
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "place" 69 / 8, notes 40 / 12; "location" 4 / 2, notes 11 / 4
 - **History**: 2026-12-29 added (first draft).
 
@@ -422,7 +422,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A web address.
 - **Kind**: property
 - **Related**: `named-place`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "address" 1 / 1, notes 6 / 4
 - **History**: 2026-12-29 added (first draft).
 
@@ -434,7 +434,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A famous building that is out of sight.
 - **Kind**: role
 - **Related**: `route`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "landmark" 3 / 1, notes 11 / 7
 - **History**: 2026-12-29 added (first draft).
 
@@ -449,7 +449,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A district, one part of a town.
 - **Kind**: thing
 - **Related**: `district`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "town" 65 / 6, notes 51 / 12; "city" 5 / 2, notes 1 / 1
 - **History**: 2026-12-29 added (first draft).
 
@@ -462,7 +462,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A chunk: it has an edge every 32 m whatever stands there.
 - **Kind**: thing
 - **Related**: `town`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "district" 41 / 4, notes 12 / 6; "neighbourhood" 2 / 2, notes 3 / 2
 - **History**: 2026-12-29 added (first draft).
 
@@ -475,7 +475,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A parcel, which here means something posted.
 - **Kind**: thing
 - **Related**: `footprint`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "plot" 3 / 1, notes 0 / 0; "lot" 76 / 2, notes 2 / 2
 - **History**: 2026-12-29 added (first draft).
 
@@ -488,7 +488,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: The travel network that runs over it.
 - **Kind**: thing
 - **Related**: `plot`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "patch" 37 / 2, notes 6 / 5; "surface" 37 / 7, notes 10 / 4
 - **History**: 2026-12-29 added (first draft).
 
@@ -503,7 +503,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A link in a world graph that is not a way to travel, such as ownership.
 - **Kind**: thing
 - **Related**: `network`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "edge" 58 / 4, notes 8 / 5; "link" 15 / 4, notes 3 / 3
 - **History**: 2026-12-29 added (first draft).
 
@@ -516,7 +516,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A node in a scene file, which only groups what is drawn.
 - **Kind**: thing
 - **Related**: `network`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "node" 131 / 4, notes 0 / 0
 - **History**: 2026-12-29 added (first draft).
 
@@ -529,7 +529,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A road segment, one stretch of it between junctions.
 - **Kind**: thing
 - **Related**: `road-segment`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "road" 33 / 4, notes 67 / 13
 - **History**: 2026-12-29 added (first draft).
 
@@ -543,7 +543,7 @@ Choices made while drafting, which the readers understood:
 - **Kind**: thing
 - **Broader**: `road`
 - **Related**: `slip-road`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "motorway" 3 / 1, notes 0 / 0; "highway" 0 / 0, notes 0 / 0
 - **History**: 2026-12-29 added (first draft).
 
@@ -557,7 +557,7 @@ Choices made while drafting, which the readers understood:
 - **Kind**: thing
 - **Broader**: `road`
 - **Related**: `motorway`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "slip road" 0 / 0, notes 0 / 0; "ramp" 4 / 1, notes 4 / 3
 - **History**: 2026-12-29 added (first draft).
 
@@ -571,7 +571,7 @@ Choices made while drafting, which the readers understood:
 - **Kind**: thing
 - **Broader**: `road`
 - **Related**: `frontage`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "street" 29 / 6, notes 39 / 9
 - **History**: 2026-12-29 added (first draft).
 
@@ -585,7 +585,7 @@ Choices made while drafting, which the readers understood:
 - **Kind**: thing
 - **Broader**: `network-link`
 - **Related**: `road`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "segment" 8 / 2, notes 0 / 0; "edge" 58 / 4, notes 8 / 5
 - **History**: 2026-12-29 added (first draft).
 
@@ -598,7 +598,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A lane, one strip of it.
 - **Kind**: thing
 - **Related**: `lane`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "carriageway" 2 / 1, notes 0 / 0
 - **History**: 2026-12-29 added (first draft).
 
@@ -611,7 +611,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A road named Mill Lane.
 - **Kind**: thing
 - **Related**: `carriageway`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "lane" 4 / 1, notes 4 / 4
 - **History**: 2026-12-29 added (first draft).
 
@@ -624,7 +624,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A crossing, where people go over a road and do not join it.
 - **Kind**: thing
 - **Broader**: `network-node`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "junction" 19 / 3, notes 17 / 7; "intersection" 1 / 1, notes 0 / 0
 - **History**: 2026-12-29 added (first draft).
 
@@ -637,7 +637,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A stop sign or a stop line.
 - **Kind**: thing
 - **Broader**: `network-node`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "stop" 5 / 3, notes 52 / 12; "delivery stop" 2 / 1, notes 1 / 1; "loading bay" 1 / 1, notes 4 / 3
 - **History**: 2026-12-29 added (first draft).
 
@@ -650,7 +650,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A pedestrian street, a road closed to vehicles.
 - **Kind**: thing
 - **Related**: `pavement`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "footpath" 30 / 2, notes 3 / 3; "path" 142 / 6, notes 20 / 8
 - **History**: 2026-12-29 added (first draft). 2026-12-29 kept after the name test: Claude also counted a pavement, which has its own entry.
 
@@ -663,7 +663,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A footpath away from any road.
 - **Kind**: thing
 - **Related**: `footpath`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "pavement" 2 / 2, notes 4 / 4
 - **History**: 2026-12-29 added (first draft).
 
@@ -676,7 +676,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A footbridge, which passes over with no meeting.
 - **Kind**: thing
 - **Related**: `footpath`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "crossing" 7 / 6, notes 15 / 8
 - **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "crossing" after the name test: both readers also counted railways and rivers under "crossing".
 
@@ -687,7 +687,7 @@ Choices made while drafting, which the readers understood:
 - **Example**: bridge edge, in strata-game [world.py](https://github.com/jburnhams/strata-game/blob/facaae0/src/strata_game/world.py).
 - **Near miss**: A junction: two lines cross on the map in both, and only a junction lets you turn.
 - **Kind**: thing
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "bridge" 30 / 6, notes 16 / 4
 - **History**: 2026-12-29 added (first draft).
 
@@ -700,7 +700,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A vehicle, the thing used.
 - **Kind**: property
 - **Related**: `permitted-movement`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "travel mode" 1 / 1, notes 0 / 0
 - **History**: 2026-12-29 added (first draft).
 
@@ -713,7 +713,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: An animation of someone moving.
 - **Kind**: property
 - **Related**: `turn-restriction`, `travel-mode`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "movement" 5 / 1, notes 6 / 5
 - **History**: 2026-12-29 added (first draft).
 
@@ -726,7 +726,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A road closed for the day, a `play-fact`.
 - **Kind**: property
 - **Related**: `permitted-movement`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "turn restriction" 1 / 1, notes 0 / 0; "restriction" 5 / 1, notes 0 / 0
 - **History**: 2026-12-29 added (first draft).
 
@@ -739,7 +739,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A trail of where somebody went.
 - **Kind**: thing
 - **Related**: `permitted-movement`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "route" 7 / 2, notes 33 / 8; "path" 142 / 6, notes 20 / 8
 - **History**: 2026-12-29 added (first draft).
 
@@ -754,7 +754,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: The business in it, which can move.
 - **Kind**: thing
 - **Related**: `occupant`, `building`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "premises" 4 / 1, notes 0 / 0; "unit" 35 / 7, notes 0 / 0
 - **History**: 2026-12-29 added (first draft).
 
@@ -767,7 +767,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A floor covering such as tiles.
 - **Kind**: thing
 - **Related**: `room`, `building`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "storey" 0 / 0, notes 0 / 0; "floor" 45 / 6, notes 12 / 3
 - **History**: 2026-12-29 added (first draft).
 
@@ -779,7 +779,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A room's boundary with nothing built on it.
 - **Kind**: thing
 - **Related**: `opening`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "wall" 237 / 6, notes 7 / 4
 - **History**: 2026-12-29 added (first draft).
 
@@ -792,7 +792,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: The time a shop opens.
 - **Kind**: thing
 - **Related**: `wall`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "opening" 81 / 7, notes 14 / 7; "window" 66 / 5, notes 23 / 11; "archway" 6 / 1, notes 0 / 0
 - **History**: 2026-12-29 added (first draft).
 
@@ -806,7 +806,7 @@ Choices made while drafting, which the readers understood:
 - **Kind**: thing
 - **Broader**: `opening`
 - **Related**: `entrance`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "portal" 30 / 5, notes 0 / 0; "doorway" 6 / 3, notes 3 / 2; "door" 117 / 7, notes 36 / 13
 - **History**: 2026-12-29 added (first draft).
 
@@ -819,7 +819,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: An exit from a motorway.
 - **Kind**: role
 - **Related**: `doorway`, `network-node`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "entrance" 16 / 2, notes 6 / 3; "door" 117 / 7, notes 36 / 13
 - **History**: 2026-12-29 added (first draft).
 
@@ -832,7 +832,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A façade, how that side looks.
 - **Kind**: thing
 - **Related**: `street`, `entrance`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "frontage" 3 / 1, notes 1 / 1
 - **History**: 2026-12-29 added (first draft).
 
@@ -845,7 +845,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A stage, or one step.
 - **Kind**: thing
 - **Related**: `storey`, `travel-mode`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "steps" 15 / 3, notes 11 / 6
 - **History**: 2026-12-29 added (first draft).
 
@@ -860,7 +860,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: Garden furniture.
 - **Kind**: thing
 - **Broader**: `fixture`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "street furniture" 5 / 3, notes 4 / 1; "prop" 175 / 5, notes 15 / 8
 - **History**: 2026-12-29 added (first draft).
 
@@ -873,7 +873,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A fork in a drawer: take it out and the drawer is still whole.
 - **Kind**: thing
 - **Related**: `joint`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "part" 247 / 7, notes 19 / 7
 - **History**: 2026-12-29 added (first draft).
 
@@ -886,7 +886,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A road junction.
 - **Kind**: property
 - **Related**: `part`, `openness`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "joint" 81 / 7, notes 5 / 3
 - **History**: 2026-12-29 added (first draft).
 
@@ -899,7 +899,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A shipping container, one example of it.
 - **Kind**: thing
 - **Related**: `compartment`, `contents`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "container" 120 / 5, notes 0 / 0
 - **History**: 2026-12-29 added (first draft).
 
@@ -911,7 +911,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: The drawer itself, a `part` that has a compartment.
 - **Kind**: thing
 - **Related**: `container`, `usable-volume`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "compartment" 0 / 0, notes 0 / 0; "drawer" 69 / 7, notes 0 / 0
 - **History**: 2026-12-29 added (first draft).
 
@@ -924,7 +924,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: The inside of a drawer, where things are contained.
 - **Kind**: thing
 - **Related**: `support`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "surface" 37 / 7, notes 10 / 4; "shelf" 3 / 2, notes 6 / 3; "counter" 12 / 2, notes 10 / 4
 - **History**: 2026-12-29 added (first draft).
 
@@ -936,7 +936,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A table of contents.
 - **Kind**: role
 - **Related**: `containment`, `container`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "contents" 33 / 4, notes 0 / 0; "container" 120 / 5, notes 0 / 0
 - **History**: 2026-12-29 added (first draft).
 
@@ -949,7 +949,7 @@ Choices made while drafting, which the readers understood:
 - **Kind**: thing
 - **Broader**: `item`
 - **Related**: `travel-mode`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "vehicle" 1 / 1, notes 16 / 8; "van" 9 / 1, notes 71 / 8
 - **History**: 2026-12-29 added (first draft).
 
@@ -964,7 +964,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A player, who visits.
 - **Kind**: role
 - **Related**: `being`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "resident" 0 / 0, notes 8 / 5; "character" 9 / 1, notes 2 / 2
 - **History**: 2026-12-29 added (first draft).
 
@@ -977,7 +977,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A shop as a building.
 - **Kind**: thing
 - **Related**: `premises`, `occupant`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "business" 7 / 1, notes 2 / 2; "shop" 86 / 5, notes 28 / 10
 - **History**: 2026-12-29 added (first draft).
 
@@ -990,7 +990,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A person who is in the room at the moment.
 - **Kind**: role
 - **Related**: `premises`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "occupant" 2 / 1, notes 0 / 0
 - **History**: 2026-12-29 added (first draft).
 
@@ -1005,7 +1005,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A cabinet and its handle: the handle is a `part` and nothing is inside anything. A drawer has both links: it is a part of its cabinet and is inside it.
 - **Kind**: property
 - **Related**: `contents`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "containment" 4 / 2, notes 0 / 0; "inside" 35 / 7, notes 8 / 6
 - **History**: 2026-12-29 added (first draft).
 
@@ -1018,7 +1018,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: Customer help.
 - **Kind**: property
 - **Related**: `support-surface`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "on top" 14 / 4, notes 1 / 1; "ontop" 12 / 2, notes 0 / 0
 - **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "support" after the name test: OpenAI took "support" for a bracket or pillar.
 
@@ -1031,7 +1031,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: Two rooms joined by a doorway: that is `passage` as well.
 - **Kind**: property
 - **Related**: `passage`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "adjacent" 0 / 0, notes 0 / 0
 - **History**: 2026-12-29 added (first draft).
 
@@ -1044,7 +1044,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A file sent with a message.
 - **Kind**: property
 - **Related**: `part`, `anchor`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "anchor" 2 / 2, notes 1 / 1
 - **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "attachment" after the name test: OpenAI took "attachment" for an accessory.
 
@@ -1057,7 +1057,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A character's stance in an animation.
 - **Kind**: property
 - **Related**: `coordinate-frame`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "pose" 3 / 3, notes 7 / 3; "position" 10 / 4, notes 20 / 6; "facing" 9 / 1, notes 9 / 7
 - **History**: 2026-12-29 added (first draft).
 
@@ -1070,7 +1070,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A frame of an animation.
 - **Kind**: property
 - **Related**: `pose`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "frame" 67 / 8, notes 10 / 7; "coordinate" 22 / 7, notes 3 / 2
 - **History**: 2026-12-29 added (first draft).
 
@@ -1083,7 +1083,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A boat's anchor, or a link target in a page.
 - **Kind**: thing
 - **Related**: `attachment`, `pose`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "anchor" 2 / 2, notes 1 / 1; "connection point" 2 / 1, notes 0 / 0
 - **History**: 2026-12-29 added (first draft). 2026-12-29 kept after the name test: OpenAI read a reference point for positions, which is close.
 
@@ -1096,7 +1096,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A mark left by a foot.
 - **Kind**: property
 - **Related**: `plot`, `clearance`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "footprint" 2 / 2, notes 11 / 5
 - **History**: 2026-12-29 added (first draft).
 
@@ -1109,7 +1109,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A clearance sale.
 - **Kind**: property
 - **Related**: `footprint`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "clearance" 32 / 4, notes 1 / 1
 - **History**: 2026-12-29 added (first draft).
 
@@ -1122,7 +1122,7 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: The capacity of a jug in litres.
 - **Kind**: property
 - **Related**: `compartment`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "usable volume" 32 / 4, notes 0 / 0
 - **History**: 2026-12-29 added (first draft).
 
@@ -1135,6 +1135,6 @@ Choices made while drafting, which the readers understood:
 - **Near miss**: A personality trait.
 - **Kind**: property
 - **Related**: `joint`
-- **Status**: candidate
+- **Status**: approved
 - **Warrant**: "openness" 20 / 3, notes 0 / 0
 - **History**: 2026-12-29 added (first draft). 2026-12-29 renamed from "openness" after the name test: both readers took "openness" for how exposed a place is.

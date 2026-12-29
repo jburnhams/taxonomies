@@ -4,6 +4,8 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-29
 
+**World domain stage 1 in use** (branch `claude/project-thread-nqvozd`): round 3 agrees at κ 0.96, 0.93 and 1.00 with nothing unsorted; 82 terms approved, subject to Jonathan's veto. `README.md`: status. Details in `domains/world/changelog.md`.
+
 **World domain: round 2, and a ninth level value, `sky`** (branch `claude/project-thread-nqvozd`): all three raters found statements about the sun and weather that no level fits; round 3 tests the fix. Details in `domains/world/changelog.md`.
 
 **World domain: round 1 passed, thirteen names replaced** (branch `claude/project-thread-nqvozd`): results, name-test scores, the second reading of the outside matches, and prompts for round 2. Details in `domains/world/changelog.md`.

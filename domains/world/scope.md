@@ -21,9 +21,8 @@ Built with the method in [`design/process.md`](../../design/process.md) (version
 - **Readers**, in priority order: Jonathan; the agents that write those repositories; anyone writing a town by hand.
 - **Owner**: Jonathan. Agents approve changes that pass T1-T6 with a logged reason; he reviews
   [`changelog.md`](./changelog.md) and can veto (J8, spec G1).
-- **Status**: started 2026-12-29. Jonathan chose the facets (level, aspect, standing) the same day. [Round 1](./rounds/round-1/results.md)
-  and the name tests are done; round 2 is on the 50 items kept back and on written probe items. Every entry is still
-  `candidate`, so do not rename code to these words yet.
+- **Status**: `in use`, 2026-12-29 (stage 1, approved by an agent under spec G1; Jonathan chose the facets and can veto any term).
+  Steps 0 to 10 are done: 82 approved entries, [rounds 1 to 3](./rounds/). The code still uses its old words; new names use these.
 
 ## Where each kind of fact is kept
 
@@ -43,7 +42,7 @@ many forks are in a drawer?" from Market World.
 
 | Stage | Covers | Status |
 |---|---|---|
-| 1. Kernel, every level | the words needed from motorway to drawer, and the questions that sort every fact | drafted |
+| 1. Kernel, every level | the words needed from motorway to drawer, and the questions that sort every fact | in use since 2026-12-29 |
 | 2. Roads in depth | signals, signs, lane types, parking, priority, public transport, rail and water | not started |
 | 3. Buildings in depth | roofs, services, stairs and lifts, gardens and yards, furnishing a room from a template | not started |
 | 4. Time and people | opening hours, timetables, residents' days, events, weather | not started |
