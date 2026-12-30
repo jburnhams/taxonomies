@@ -3,7 +3,7 @@ sheep,sheep,,animal,,,sheep,,,,/ʃiːp/,1,0,ewe,candidate
 cow,cow,,animal,,,,,,,/kaʊ/,1,0,cow,candidate
 pig,pig,,animal,,,,,,,/pɪɡ/,1,0,pig,candidate
 horse,horse,,animal,,,,,,,/hɔːs/,1,0,horse,candidate
-chicken,chicken,rooster,animal,,,,,,,/ˈtʃɪkɪn/,2,0,rooster,candidate
+chicken,chicken,,animal,,,,,,,/ˈtʃɪkɪn/,2,0,chicken,candidate
 dog,dog,,animal,,,,,,,/dɒɡ/,1,0,dog,candidate
 cat,cat,,animal,,,,,,,/kæt/,1,0,cat,candidate
 duck,duck,,animal,,,,,,,/dʌk/,1,0,duck,candidate
