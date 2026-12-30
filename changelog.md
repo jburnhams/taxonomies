@@ -2,6 +2,14 @@
 
 All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md).
 
+## 2026-12-30
+
+**Priority word list (claude/project-thread-qfdov0).** Jonathan asked for the word list to live in the taxonomy, with words and our own columns only.
+
+- **new** `domains/learning/wordlists/priority-words.csv`: ranked words from `learning-research`, with age ratings (asked for afterwards) and without the datasets' share figures; all `candidate`.
+- Correction after review: the American spellings `realized`, `realizing`, `recognize` and `recognized` were dropped or respelled (`realising`), leaving 4,996 words; `base word` ages now match the lemma's.
+- `domains/learning/wordlists/README.md`: its columns, and that it needs no meanings rows.
+
 ## 2026-12-29
 
 **The term request form offers `sounds` and `world`** (branch `claude/project-thread-nqvozd`): `.github/ISSUE_TEMPLATE/term-request.yml` had no option for either domain, so a request for one could not be filed through the form. `tools/test_tools.py`: a test that the form offers every domain with a glossary.

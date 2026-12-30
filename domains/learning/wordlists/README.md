@@ -20,7 +20,7 @@ This folder supersedes the retired `domains/flashtap-words/` domain (PR #199, re
 ## Meanings
 
 Each word's meaning, the pictures that share it and what it is a kind of are in
-[`data/meanings/`](../../../data/meanings/README.md), joined by the word. A word added here needs a row there too.
+[`data/meanings/`](../../../data/meanings/README.md), joined by the word. A word added here needs a row there too, except in `priority-words.csv`, which lists frequency, not meanings.
 
 ## `spelling-words.csv`
 
@@ -60,3 +60,18 @@ All 192 rows match headings in [`../../pictures/concepts.csv`](../../pictures/co
 
 - Shapes (`903`-`913`, `flashtap_category=shapes`): `red circle`, `blue circle`, `green circle`, `yellow circle`, `red square`, `blue square`, `green square`, `orange square`, `white square`, `black square`, `orange diamond`
 - Other (`914`-`919`): `ten` (`keycap 10`, `symbols`), `tooth` (`tooth`, `body`), `thumb` (`thumbs up`, `gestures`), `mother` (`woman`, `people`), `father` (`man`, `people`), `brother` (`boy`, `people`)
+
+## `priority-words.csv`
+
+Common words in teaching order, most widely met first. The order was worked out in `learning-research` (`design/priority-words.md`) from how many children's texts hold each word; their share figures are not copied here. The age ratings are.
+
+| Column | Rule |
+| --- | --- |
+| `id`, `word` | As in the other lists; unique |
+| `rank` | 1 is the most widely met |
+| `aoa_years`, `aoa_source` | Age of acquisition, in years. `rating`: the Kuperman et al. 2012 adult mean; `second rating`: the other rating column in CPB-Lex (Green et al. 2023); `base word`: the lemma's rating; `estimate`: our own linear fit (mean error about a year). The ratings are adults' memories, not tests of children, and the datasets state no separate data licence |
+| `lemma` | The base word |
+| `ipa`, `sound_count`, `syllables` | From eSpeak NG (British), not checked word by word |
+| `correspondences` | Which letters spell which sound (`-` is silent) |
+| `phase`, `tricky_parts`, `patterns` | Letters and Sounds phase by which every correspondence is met, what it does not teach, and spelling patterns; our own labelling, not teacher-reviewed |
+| `status` | `candidate` until reviewed |
