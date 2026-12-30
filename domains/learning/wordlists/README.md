@@ -63,12 +63,13 @@ All 192 rows match headings in [`../../pictures/concepts.csv`](../../pictures/co
 
 ## `priority-words.csv`
 
-Common words in teaching order, most widely met first. The order was worked out in `learning-research` (`design/priority-words.md`) from how many children's texts hold each word; the figures from those datasets are not copied here.
+Common words in teaching order, most widely met first. The order was worked out in `learning-research` (`design/priority-words.md`) from how many children's texts hold each word; their share figures are not copied here. The age ratings are.
 
 | Column | Rule |
 | --- | --- |
 | `id`, `word` | As in the other lists; unique |
 | `rank` | 1 is the most widely met |
+| `aoa_years`, `aoa_source` | Age of acquisition, in years. `rating`: the Kuperman et al. 2012 adult mean; `second rating`: the other rating column in CPB-Lex (Green et al. 2023); `base word`: the lemma's rating; `estimate`: our own linear fit (mean error about a year). The ratings are adults' memories, not tests of children, and the datasets state no separate data licence |
 | `lemma` | The base word |
 | `ipa`, `sound_count`, `syllables` | From eSpeak NG (British), not checked word by word |
 | `correspondences` | Which letters spell which sound (`-` is silent) |

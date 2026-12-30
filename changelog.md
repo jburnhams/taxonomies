@@ -6,7 +6,7 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 **Priority word list (claude/project-thread-qfdov0).** Jonathan asked for the word list to live in the taxonomy, with words and our own columns only.
 
-- **new** `domains/learning/wordlists/priority-words.csv`: ranked words from `learning-research`, without the research datasets' figures; all `candidate`.
+- **new** `domains/learning/wordlists/priority-words.csv`: ranked words from `learning-research`, with age ratings (asked for afterwards) and without the datasets' share figures; all `candidate`.
 - `domains/learning/wordlists/README.md`: its columns, and that it needs no meanings rows.
 
 ## 2026-12-29
