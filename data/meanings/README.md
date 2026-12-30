@@ -20,7 +20,7 @@ English words, written a definition for each and said what each is a kind of. We
 | `overrides.csv` | our correction, with the reason | yes |
 | `snapshot/wikidata.json` | what Wikidata answered, dated | no |
 
-- **`list`** in `links.csv`: `word` (joined by the word itself: every word in [`wordlists/`](../../domains/learning/wordlists/README.md),
+- **`list`** in `links.csv`: `word` (joined by the word itself: every word in [`wordlists/`](../../domains/learning/wordlists/README.md) except `priority-words.csv`, which needs no rows of its own because it follows the next clause,
   and the 5,000 words of learning-research's `design/priority-words.csv` by their `lemma`), `picture` (the `id` in
   [`concepts.csv`](../../domains/pictures/concepts.csv); variants take their concept's) or `place` (the `id` in [`data/places/`](../places/README.md)).
 - An inflected form has its own row only where it has a meaning of its own ("left", "felt"). `none` there means it is only a form of its lemma.
