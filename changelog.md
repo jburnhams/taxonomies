@@ -4,6 +4,10 @@ All notable changes, grouped by day, newest first. See [`CLAUDE.md`](./CLAUDE.md
 
 ## 2026-12-30
 
+**README opens with links a visitor can follow (claude/project-thread-lxcjqj).** Jonathan asked for the public pages to be reshaped; the README is the site's front page, and its first link went to `jburnhams/prompts`, which is private (a 404 for anyone else).
+
+- `README.md`: the agent design link goes to the public `jburnhams/agent-design`, with `prompts` named as the private research repo; "Laid out like `prompts`" says what the layout is instead.
+
 **The chicken is drawn as a chicken (claude/project-thread-se4xss).** Review agents reported it was drawn as a rooster.
 
 - `domains/learning/wordlists/picture-words.csv`: `chicken` has the picture `chicken`, and `rooster` is no longer its alias.

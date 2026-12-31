@@ -2,10 +2,11 @@
 
 Research into taxonomy, classification and naming: "the science of naming things", and
 a method for agreeing a taxonomy up front that can then be applied to Jonathan's
-domains, starting with agent design ([`jburnhams/prompts`](https://github.com/jburnhams/prompts))
+domains, starting with agent design ([`jburnhams/agent-design`](https://github.com/jburnhams/agent-design), and its
+research in the private `jburnhams/prompts`)
 and UX research ([`jburnhams/ux-research`](https://github.com/jburnhams/ux-research)).
 
-Laid out like `prompts`: **sources** (one folder each), then **topic docs** that synthesise
+Laid out in three layers: **sources** (one folder each), then **topic docs** that synthesise
 across them, then **our own design**. First pass: 2026-11-25. Changes by day are in
 [`changelog.md`](./changelog.md).
 
